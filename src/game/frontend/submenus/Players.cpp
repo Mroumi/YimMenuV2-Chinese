@@ -1,1 +1,130 @@
-77u/I2luY2x1ZGUgIlBsYXllcnMuaHBwIgoKI2luY2x1ZGUgIlBsYXllci9JbmZvLmhwcCIKI2luY2x1ZGUgIlBsYXllci9Ub3hpYy5ocHAiCiNpbmNsdWRlICJQbGF5ZXIvVHJvbGwuaHBwIgojaW5jbHVkZSAiUGxheWVyL0tpY2suaHBwIgojaW5jbHVkZSAiY29yZS9mcm9udGVuZC93aWRnZXRzL2ltZ3VpX2NvbG9ycy5oIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1BsYXllckRhdGEuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1BsYXllcnMuaHBwIgojaW5jbHVkZSAiZ2FtZS9mcm9udGVuZC9pdGVtcy9JdGVtcy5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6U3VibWVudXMKewoJc3RydWN0IFRhZwoJewoJCXN0ZDo6c3RyaW5nIE5hbWU7CgkJSW1WZWM0IENvbG9yOwoJfTsKCglzdGF0aWMgc3RkOjp2ZWN0b3I8VGFnPiBHZXRQbGF5ZXJUYWdzKFlpbU1lbnU6OlBsYXllciBwbGF5ZXIpCgl7CgkJc3RkOjp2ZWN0b3I8VGFnPiB0YWdzOwoKCQlpZiAocGxheWVyLklzSG9zdCgpKQoJCQl0YWdzLnB1c2hfYmFjayh7IkhPU1QiLCBJbUd1aTo6Q29sb3JzOjpEZWVwU2t5Qmx1ZX0pOwoKCQlpZiAocGxheWVyLklzTW9kZGVyKCkpCgkJCXRhZ3MucHVzaF9iYWNrKHsiTU9EIiwgSW1HdWk6OkNvbG9yczo6RGVlcFBpbmt9KTsKCgkJaWYgKHBsYXllci5HZXRQZWQoKSAmJiBwbGF5ZXIuR2V0UGVkKCkuSXNJbnZpbmNpYmxlKCkpCgkJCXRhZ3MucHVzaF9iYWNrKHsiR09EIiwgSW1HdWk6OkNvbG9yczo6Q3JpbXNvbn0pOwoKCQlpZiAocGxheWVyLkdldFBlZCgpICYmICFwbGF5ZXIuR2V0UGVkKCkuSXNWaXNpYmxlKCkgJiYgZmFsc2UpIC8vIGRvZXNuJ3QgcmVhbGx5IHNlZW0gdG8gd29yayBvbiBHVEEKCQkJdGFncy5wdXNoX2JhY2soeyJJTlZJUyIsIEltR3VpOjpDb2xvcnM6Ok1lZGl1bVB1cnBsZX0pOwoKCQlyZXR1cm4gdGFnczsKCX0KCglzdGF0aWMgdm9pZCBEcmF3UGxheWVyTGlzdChib29sIGV4dGVybmFsID0gdHJ1ZSwgZmxvYXQgb2Zmc2V0ID0gMTUuMGYpCgl7CgkJc3RydWN0IENvbXBhcmVQbGF5ZXJOYW1lcwoJCXsKCQkJYm9vbCBvcGVyYXRvcigpKFlpbU1lbnU6OlBsYXllciBhLCBZaW1NZW51OjpQbGF5ZXIgYikgY29uc3QKCQkJewoJCQkJc3RkOjpzdHJpbmcgbmFtZUEgPSBhLkdldE5hbWUoKTsKCQkJCXN0ZDo6c3RyaW5nIG5hbWVCID0gYi5HZXROYW1lKCk7CgkJCQlyZXR1cm4gbmFtZUEgPCBuYW1lQjsKCQkJfQoJCX07CgoJCXN0ZDo6bWFwPHVpbnQ4X3QsIFBsYXllciwgQ29tcGFyZVBsYXllck5hbWVzPiBzb3J0ZWRQbGF5ZXJzKFlpbU1lbnU6OlBsYXllcnM6OkdldFBsYXllcnMoKS5iZWdpbigpLAoJCSAgICBZaW1NZW51OjpQbGF5ZXJzOjpHZXRQbGF5ZXJzKCkuZW5kKCkpOwoKCQlpZiAoZXh0ZXJuYWwpCgkJewoJCQlJbUd1aTo6U2V0TmV4dFdpbmRvd1BvcygKCQkJICAgIEltVmVjMihJbUd1aTo6R2V0V2luZG93UG9zKCkueCArIEltR3VpOjpHZXRXaW5kb3dTaXplKCkueCArIG9mZnNldCwgSW1HdWk6OkdldFdpbmRvd1BvcygpLnkpKTsKCQkJSW1HdWk6OlNldE5leHRXaW5kb3dTaXplKEltVmVjMigyMTUsIEltR3VpOjpHZXRXaW5kb3dTaXplKCkueSkpOwoJCQlJbUd1aTo6QmVnaW4oIlBsYXllciBMaXN0IiwgbnVsbHB0ciwgSW1HdWlXaW5kb3dGbGFnc19Ob0RlY29yYXRpb24pOwoKCQkJQm9vbENvbW1hbmRJdGVtKCJzcGVjdGF0ZSJfSikuRHJhdygpOwoJCQlmb3IgKGF1dG8mIFtpZCwgcGxheWVyXSA6IHNvcnRlZFBsYXllcnMpCgkJCXsKCQkJCXN0ZDo6c3RyaW5nIGRpc3BsYXlfbmFtZSA9IHBsYXllci5HZXROYW1lKCk7CgoJCQkJSW1HdWk6OlB1c2hJRChpZCk7CgkJCQlpZiAoSW1HdWk6OlNlbGVjdGFibGUoZGlzcGxheV9uYW1lLmNfc3RyKCksIChZaW1NZW51OjpQbGF5ZXJzOjpHZXRTZWxlY3RlZCgpID09IHBsYXllcikpKQoJCQkJewoJCQkJCVlpbU1lbnU6OlBsYXllcnM6OlNldFNlbGVjdGVkKGlkKTsKCQkJCX0KCQkJCUltR3VpOjpQb3BJRCgpOwoKI2lmIDAKCQkJCWlmIChwbGF5ZXIuSXNNb2RkZXIoKSAmJiBJbUd1aTo6SXNJdGVtSG92ZXJlZCgpKQoJCQkJewoJCQkJCUltR3VpOjpCZWdpblRvb2x0aXAoKTsKCQkJCQlmb3IgKGF1dG8gZGV0ZWN0aW9uIDogcGxheWVyLkdldERhdGEoKS5tX0RldGVjdGlvbnMpCgkJCQkJCUltR3VpOjpCdWxsZXRUZXh0KCIlcyIsIGdfUGxheWVyRGF0YWJhc2UtPkNvbnZlcnREZXRlY3Rpb25Ub0Rlc2NyaXB0aW9uKGRldGVjdGlvbikuY19zdHIoKSk7CgkJCQkJSW1HdWk6OkVuZFRvb2x0aXAoKTsKCQkJCX0KI2VuZGlmCgoJCQkJYXV0byB0YWdzID0gR2V0UGxheWVyVGFncyhwbGF5ZXIpOwoKCQkJCWF1dG8gb2xkX2l0ZW1fc3BhY2luZyA9IEltR3VpOjpHZXRTdHlsZSgpLkl0ZW1TcGFjaW5nLng7CgoJCQkJZm9yIChhdXRvJiB0YWcgOiB0YWdzKQoJCQkJewoJCQkJCUltR3VpOjpTYW1lTGluZSgpOwoJCQkJCUltR3VpOjpQdXNoU3R5bGVDb2xvcihJbUd1aUNvbF9UZXh0LCB0YWcuQ29sb3IpOwoJCQkJCUltR3VpOjpUZXh0KCIlcyIsICgiWyIgKyB0YWcuTmFtZSArICJdIikuY19zdHIoKSk7CgkJCQkJSW1HdWk6OlBvcFN0eWxlQ29sb3IoKTsKCQkJCQlJbUd1aTo6R2V0U3R5bGUoKS5JdGVtU3BhY2luZy54ID0gMTsKCQkJCX0KCgkJCQlJbUd1aTo6R2V0U3R5bGUoKS5JdGVtU3BhY2luZy54ID0gb2xkX2l0ZW1fc3BhY2luZzsKCQkJfQoJCQlJbUd1aTo6RW5kKCk7CgkJfQoJCWVsc2UKCQl7CgkJCWlmIChJbUd1aTo6QmVnaW5Db21ibygiUGxheWVycyIsIFlpbU1lbnU6OlBsYXllcnM6OkdldFNlbGVjdGVkKCkuR2V0TmFtZSgpKSkKCQkJewoJCQkJZm9yIChhdXRvJiBbaWQsIHBsYXllcl0gOiBzb3J0ZWRQbGF5ZXJzKQoJCQkJewoJCQkJCWlmIChJbUd1aTo6U2VsZWN0YWJsZShwbGF5ZXIuR2V0TmFtZSgpLCAoWWltTWVudTo6UGxheWVyczo6R2V0U2VsZWN0ZWQoKSA9PSBwbGF5ZXIpKSkKCQkJCQl7CgkJCQkJCVlpbU1lbnU6OlBsYXllcnM6OlNldFNlbGVjdGVkKGlkKTsKCQkJCQl9CgkJCQl9CgkJCQlJbUd1aTo6RW5kQ29tYm8oKTsKCQkJfQoJCX0KCX0KCglQbGF5ZXJzOjpQbGF5ZXJzKCkgOgoJCSNkZWZpbmUgSUNPTl9GQV9VU0VSUyAiXHhlZlx4ODNceDgwIgoJICAgIFN1Ym1lbnU6OlN1Ym1lbnUoIueOqeWutiIsIElDT05fRkFfVVNFUlMpCgl7CgkJQWRkQ2F0ZWdvcnkoc3RkOjptb3ZlKEJ1aWxkSW5mb01lbnUoKSkpOwoJCUFkZENhdGVnb3J5KHN0ZDo6bW92ZShCdWlsZFRyb2xsTWVudSgpKSk7CgkJQWRkQ2F0ZWdvcnkoc3RkOjptb3ZlKEJ1aWxkVG94aWNNZW51KCkpKTsKCQlBZGRDYXRlZ29yeShzdGQ6Om1vdmUoQnVpbGRLaWNrTWVudSgpKSk7CgoJCWZvciAoYXV0byYgY2F0ZWdvcnkgOiBtX0NhdGVnb3JpZXMpCgkJCWNhdGVnb3J5LT5QcmVwZW5kSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEltR3VpSXRlbT4oW10gewoJCQkJRHJhd1BsYXllckxpc3QoKTsKCQkJfSkpOwoJfQp9
+﻿#include "Players.hpp"
+
+#include "Player/Info.hpp"
+#include "Player/Toxic.hpp"
+#include "Player/Troll.hpp"
+#include "Player/Kick.hpp"
+#include "core/frontend/widgets/imgui_colors.h"
+#include "game/backend/PlayerData.hpp"
+#include "game/backend/Players.hpp"
+#include "game/frontend/items/Items.hpp"
+
+namespace YimMenu::Submenus
+{
+	struct Tag
+	{
+		std::string Name;
+		ImVec4 Color;
+	};
+
+	static std::vector<Tag> GetPlayerTags(YimMenu::Player player)
+	{
+		std::vector<Tag> tags;
+
+		if (player.IsHost())
+			tags.push_back({"HOST", ImGui::Colors::DeepSkyBlue});
+
+		if (player.IsModder())
+			tags.push_back({"MOD", ImGui::Colors::DeepPink});
+
+		if (player.GetPed() && player.GetPed().IsInvincible())
+			tags.push_back({"GOD", ImGui::Colors::Crimson});
+
+		if (player.GetPed() && !player.GetPed().IsVisible() && false) // doesn't really seem to work on GTA
+			tags.push_back({"INVIS", ImGui::Colors::MediumPurple});
+
+		return tags;
+	}
+
+	static void DrawPlayerList(bool external = true, float offset = 15.0f)
+	{
+		struct ComparePlayerNames
+		{
+			bool operator()(YimMenu::Player a, YimMenu::Player b) const
+			{
+				std::string nameA = a.GetName();
+				std::string nameB = b.GetName();
+				return nameA < nameB;
+			}
+		};
+
+		std::map<uint8_t, Player, ComparePlayerNames> sortedPlayers(YimMenu::Players::GetPlayers().begin(),
+		    YimMenu::Players::GetPlayers().end());
+
+		if (external)
+		{
+			ImGui::SetNextWindowPos(
+			    ImVec2(ImGui::GetWindowPos().x + ImGui::GetWindowSize().x + offset, ImGui::GetWindowPos().y));
+			ImGui::SetNextWindowSize(ImVec2(215, ImGui::GetWindowSize().y));
+			ImGui::Begin("Player List", nullptr, ImGuiWindowFlags_NoDecoration);
+
+			BoolCommandItem("spectate"_J).Draw();
+			for (auto& [id, player] : sortedPlayers)
+			{
+				std::string display_name = player.GetName();
+
+				ImGui::PushID(id);
+				if (ImGui::Selectable(display_name.c_str(), (YimMenu::Players::GetSelected() == player)))
+				{
+					YimMenu::Players::SetSelected(id);
+				}
+				ImGui::PopID();
+
+#if 0
+				if (player.IsModder() && ImGui::IsItemHovered())
+				{
+					ImGui::BeginTooltip();
+					for (auto detection : player.GetData().m_Detections)
+						ImGui::BulletText("%s", g_PlayerDatabase->ConvertDetectionToDescription(detection).c_str());
+					ImGui::EndTooltip();
+				}
+#endif
+
+				auto tags = GetPlayerTags(player);
+
+				auto old_item_spacing = ImGui::GetStyle().ItemSpacing.x;
+
+				for (auto& tag : tags)
+				{
+					ImGui::SameLine();
+					ImGui::PushStyleColor(ImGuiCol_Text, tag.Color);
+					ImGui::Text("%s", ("[" + tag.Name + "]").c_str());
+					ImGui::PopStyleColor();
+					ImGui::GetStyle().ItemSpacing.x = 1;
+				}
+
+				ImGui::GetStyle().ItemSpacing.x = old_item_spacing;
+			}
+			ImGui::End();
+		}
+		else
+		{
+			if (ImGui::BeginCombo("Players", YimMenu::Players::GetSelected().GetName()))
+			{
+				for (auto& [id, player] : sortedPlayers)
+				{
+					if (ImGui::Selectable(player.GetName(), (YimMenu::Players::GetSelected() == player)))
+					{
+						YimMenu::Players::SetSelected(id);
+					}
+				}
+				ImGui::EndCombo();
+			}
+		}
+	}
+
+	Players::Players() :
+		#define ICON_FA_USERS "\xef\x83\x80"
+	    Submenu::Submenu("玩家", ICON_FA_USERS)
+	{
+		AddCategory(std::move(BuildInfoMenu()));
+		AddCategory(std::move(BuildTrollMenu()));
+		AddCategory(std::move(BuildToxicMenu()));
+		AddCategory(std::move(BuildKickMenu()));
+
+		for (auto& category : m_Categories)
+			category->PrependItem(std::make_shared<ImGuiItem>([] {
+				DrawPlayerList();
+			}));
+	}
+}

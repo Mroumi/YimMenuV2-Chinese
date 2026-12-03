@@ -1,1 +1,29 @@
-IyBZaW1NZW51VjINCg0KRXhwZXJpbWVudGFsIG1lbnUgZm9yIEdUQSA1OiBFbmhhbmNlZA0KDQojIyBIb3cgdG8gdXNlDQoNCjEuIERvd25sb2FkIHRoZSBsYXRlc3QgdmVyc2lvbiBvZiBGU0wgZnJvbSBbaGVyZV0oaHR0cHM6Ly93d3cudW5rbm93bmNoZWF0cy5tZS9mb3J1bS9ncmFuZC10aGVmdC1hdXRvLXYvNjE2OTc3LWZzbC1sb2NhbC1ndGFvLXNhdmVzLmh0bWwpIGFuZCBwbGFjZSBXSU5NTS5kbGwgaW4geW91ciBHVEEgViBkaXJlY3RvcnkuIFVzaW5nIEZTTCBpcyBub3cgb3B0aW9uYWwgYnV0IGhpZ2hseSByZWNvbW1lbmRlZCBmb3IgYWNjb3VudCBzYWZldHkNCjIuIERvd25sb2FkIFlpbU1lbnVWMiBmcm9tIFtHaXRIdWIgUmVsZWFzZXNdKGh0dHBzOi8vZ2l0aHViLmNvbS9ZaW1NZW51L1lpbU1lbnVWMi9yZWxlYXNlcy90YWcvbmlnaHRseSkNCjMuIERvd25sb2FkIGFuIGluamVjdG9yLCBzdWNoIGFzIFtYZW5vc10oaHR0cHM6Ly93d3cudW5rbm93bmNoZWF0cy5tZS9mb3J1bS9nZW5lcmFsLXByb2dyYW1taW5nLWFuZC1yZXZlcnNpbmcvMTI0MDEzLXhlbm9zLWluamVjdG9yLXYyLTMtMi1hLmh0bWwpDQo0LiBPcGVuIFJvY2tzdGFyIExhdW5jaGVyLCBzZWxlY3QgR3JhbmQgVGhlZnQgQXV0byBWIEVuaGFuY2VkLCBnbyB0byBzZXR0aW5ncywgYW5kIGRpc2FibGUgQmF0dGxFeWUuIElmIHlvdSBhcmUgdXNpbmcgU3RlYW0gb3IgRXBpYyBHYW1lcywgeW91IG1heSBoYXZlIHRvIHBhc3MgdGhlIC1ub2JhdHRsZXllIGNvbW1hbmQgbGluZSBwYXJhbWV0ZXIgYXMgd2VsbA0KNS4gTGF1bmNoIEdUQSBWLCB0aGVuIHVzZSB5b3VyIGluamVjdG9yIHRvIGluamVjdCBZaW1NZW51VjIuZGxsIGF0IHRoZSBtYWluIG1lbnUNCg0KIyMgSG93IHRvIG9wZW4gdGhlIG1lbnU/DQoNClByZXNzIHRoZSBgSU5TRVJUYCBrZXkgb3IgYEN0cmwrXGAgdG8gb3BlbiB0aGUgbWVudQ0KIA0KIyMgQ29tbW9uIGlzc3Vlcw0KDQojIyMgSSBrZWVwIGdldHRpbmcgZGVzeW5jZWQgZnJvbSBwdWJsaWMgc2Vzc2lvbnMgZXZlcnkgZml2ZSBtaW51dGVzDQoNCldlIGN1cnJlbnRseSBkbyBub3QgaGF2ZSBhIEJhdHRsRXllIGJ5cGFzcywgYW5kIGxlZ2l0aW1hdGUgaG9zdHMgd2lsbCBldmVudHVhbGx5IHJlbW92ZSB5b3UgZHVlIHRvIGEgaGVhcnRiZWF0IGZhaWx1cmUuIFRoZXJlIGlzIGN1cnJlbnRseSBubyB3YXkgdG8gc3RvcCB0aGlzIG90aGVyIHRoYW4gdXNpbmcgYW4gYWN0dWFsIChwcml2YXRlKSBieXBhc3MNCg0KIyMjIEkgcmVtb3ZlZCBGU0wgYW5kIGFsbCBteSBwcm9ncmVzcyBkaXNhcHBlYXJlZCENCg0KRlNMIHJlcm91dGVzIGFjY291bnQgc2F2ZSBkYXRhIHRvIGRpc2ssIHNvIGFueSBwcm9ncmVzcyBtYWRlIHdpdGggRlNMIHdpbGwgb25seSBzaG93IHVwIGlmIHlvdSBoYXZlIEZTTCBlbmFibGVkLiBJZiB5b3UgZG9uJ3Qgd2FudCB0aGlzLCB5b3UgY2FuIGFsc28gdXNlIFlpbU1lbnVWMiB3aXRob3V0IEZTTCwgYnV0IHRoaXMgaXMgbm90IHJlY29tbWVuZGVkDQoNCiMjIyBJIHJlbW92ZWQgRlNMIGFuZCB0aGUgZ2FtZSBkb2Vzbid0IHN0YXJ0IHVwIGFueW1vcmUNCg0KVGhpcyBpcyBhIGtub3duIGlzc3VlOyBkZWxldGUgIkRvY3VtZW50cy9HVEFWIEVuaGFuY2VkL1Byb2ZpbGVzIiB0byBmaXg=
+# YimMenuV2
+
+Experimental menu for GTA 5: Enhanced
+
+## How to use
+
+1. Download the latest version of FSL from [here](https://www.unknowncheats.me/forum/grand-theft-auto-v/616977-fsl-local-gtao-saves.html) and place WINMM.dll in your GTA V directory. Using FSL is now optional but highly recommended for account safety
+2. Download YimMenuV2 from [GitHub Releases](https://github.com/YimMenu/YimMenuV2/releases/tag/nightly)
+3. Download an injector, such as [Xenos](https://www.unknowncheats.me/forum/general-programming-and-reversing/124013-xenos-injector-v2-3-2-a.html)
+4. Open Rockstar Launcher, select Grand Theft Auto V Enhanced, go to settings, and disable BattlEye. If you are using Steam or Epic Games, you may have to pass the -nobattleye command line parameter as well
+5. Launch GTA V, then use your injector to inject YimMenuV2.dll at the main menu
+
+## How to open the menu?
+
+Press the `INSERT` key or `Ctrl+\` to open the menu
+ 
+## Common issues
+
+### I keep getting desynced from public sessions every five minutes
+
+We currently do not have a BattlEye bypass, and legitimate hosts will eventually remove you due to a heartbeat failure. There is currently no way to stop this other than using an actual (private) bypass
+
+### I removed FSL and all my progress disappeared!
+
+FSL reroutes account save data to disk, so any progress made with FSL will only show up if you have FSL enabled. If you don't want this, you can also use YimMenuV2 without FSL, but this is not recommended
+
+### I removed FSL and the game doesn't start up anymore
+
+This is a known issue; delete "Documents/GTAV Enhanced/Profiles" to fix

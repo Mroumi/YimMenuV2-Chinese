@@ -1,1 +1,45 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQojaW5jbHVkZSAidHlwZXMvcmFnZS92ZWN0b3IuaHBwIg0KDQpzdHJ1Y3QgT2JqZWN0Q3JlYXRpb25UZWxlbWV0cnkNCnsNCgl1aW50MzJfdCB1bmtfMDAwMDsgICAgIC8vMHgwMDAwICJldCINCgl1aW50MzJfdCBtX1NjcmlwdEhhc2g7IC8vMHgwMDA0ICJlcyINCgl1aW50MzJfdCB1bmtfMDAwODsgICAgIC8vMHgwMDA4ICJlcCINCglib29sIHVua18wMDBDOyAgICAgICAgIC8vMHgwMDBDICJlYyINCglib29sIG1fSGFzRGF0YTsgICAgICAgIC8vMHgwMDBEDQp9Ow0KDQpjbGFzcyBDT2JqZWN0Q3JlYXRpb25EYXRhTm9kZSA6IENQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZQ0Kew0KcHVibGljOg0KCU9iamVjdENyZWF0aW9uVGVsZW1ldHJ5IG1fVGVsZW1ldHJ5RGF0YTsgLy8weDAwQzAgLS0gbmV0T2JqZWN0ICsgMHgyNzANCgl1aW50MTZfdCB1bmtfMDBEMDsgICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMEQwDQoJY2hhciBwYWRfMHhDMlsxNF07ICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDBEMg0KCXJhZ2U6OmZ2ZWN0b3I0IG1fT2JqZWN0T3JpZW50YXRpb25bNF07ICAgLy8weDAwRTANCglyYWdlOjpmdmVjdG9yMyBtX0R1bW15UG9zaXRpb247ICAgICAgICAgIC8vMHgwMTIwDQoJcmFnZTo6ZnZlY3RvcjMgbV9PYmplY3RQb3NpdGlvbjsgICAgICAgICAvLzB4MDEzMA0KCXJhZ2U6OmZ2ZWN0b3IzIG1fU2NyaXB0R3JhYlBvc2l0aW9uOyAgICAgLy8weDAxNDANCgljaGFyIHBhZF8wMTUwWzhdOyAgICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMTUwDQoJZmxvYXQgbV9TY3JpcHRHcmFiUmFkaXVzOyAgICAgICAgICAgICAgICAvLzB4MDE1OA0KCXVpbnQzMl90IG1fQ3JlYXRlZEJ5OyAgICAgICAgICAgICAgICAgICAgLy8weDAxNUMNCgl1aW50MzJfdCBtX01vZGVsOyAgICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMTYwDQoJdWludDMyX3QgbV9GcmFnR3JvdXBJbmRleDsgICAgICAgICAgICAgICAvLzB4MDE2NA0KCXVpbnQzMl90IG1fT3duZXJzaGlwVG9rZW47ICAgICAgICAgICAgICAgLy8weDAxNjgNCgl1aW50MzJfdCB1bmtfMDE2QzsgICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMTZDDQoJYm9vbCBtX05vUmVhc3NpZ247ICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDE3MA0KCWJvb2wgdW5rXzAxNzE7ICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNzENCglib29sIG1fUGxheWVyV2FudHNDb250cm9sOyAgICAgICAgICAgICAgIC8vMHgwMTcyDQoJYm9vbCBtX0hhc0luaXRQaHlzaWNzOyAgICAgICAgICAgICAgICAgICAvLzB4MDE3Mw0KCWJvb2wgbV9TY3JpcHRHcmFiYmVkRnJvbVdvcmxkOyAgICAgICAgICAgLy8weDAxNzQNCglib29sIG1fSXNGcmFnT2JqZWN0OyAgICAgICAgICAgICAgICAgICAgIC8vMHgwMTc1DQoJYm9vbCBtX0lzQnJva2VuOyAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDE3Ng0KCWJvb2wgdW5rXzAxNzc7ICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNzcNCglib29sIG1fSGFzRXhwbG9kZWQ7ICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMTc4DQoJYm9vbCBtX0tlZXBSZWdpc3RlcmVkOyAgICAgICAgICAgICAgICAgICAvLzB4MDE3OQ0KCWJvb2wgdW5rXzAxN0E7ICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxN0ENCglib29sIHVua18wMTdCOyAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMTdCDQoJYm9vbCB1bmtfMDE3QzsgICAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDE3Qw0KfTsgLy9TaXplOiAweDAxODANCnN0YXRpY19hc3NlcnQoc2l6ZW9mKENPYmplY3RDcmVhdGlvbkRhdGFOb2RlKSA9PSAweDE4MCk7
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+#include "types/rage/vector.hpp"
+
+struct ObjectCreationTelemetry
+{
+	uint32_t unk_0000;     //0x0000 "et"
+	uint32_t m_ScriptHash; //0x0004 "es"
+	uint32_t unk_0008;     //0x0008 "ep"
+	bool unk_000C;         //0x000C "ec"
+	bool m_HasData;        //0x000D
+};
+
+class CObjectCreationDataNode : CProjectBaseSyncDataNode
+{
+public:
+	ObjectCreationTelemetry m_TelemetryData; //0x00C0 -- netObject + 0x270
+	uint16_t unk_00D0;                       //0x00D0
+	char pad_0xC2[14];                       //0x00D2
+	rage::fvector4 m_ObjectOrientation[4];   //0x00E0
+	rage::fvector3 m_DummyPosition;          //0x0120
+	rage::fvector3 m_ObjectPosition;         //0x0130
+	rage::fvector3 m_ScriptGrabPosition;     //0x0140
+	char pad_0150[8];                        //0x0150
+	float m_ScriptGrabRadius;                //0x0158
+	uint32_t m_CreatedBy;                    //0x015C
+	uint32_t m_Model;                        //0x0160
+	uint32_t m_FragGroupIndex;               //0x0164
+	uint32_t m_OwnershipToken;               //0x0168
+	uint32_t unk_016C;                       //0x016C
+	bool m_NoReassign;                       //0x0170
+	bool unk_0171;                           //0x0171
+	bool m_PlayerWantsControl;               //0x0172
+	bool m_HasInitPhysics;                   //0x0173
+	bool m_ScriptGrabbedFromWorld;           //0x0174
+	bool m_IsFragObject;                     //0x0175
+	bool m_IsBroken;                         //0x0176
+	bool unk_0177;                           //0x0177
+	bool m_HasExploded;                      //0x0178
+	bool m_KeepRegistered;                   //0x0179
+	bool unk_017A;                           //0x017A
+	bool unk_017B;                           //0x017B
+	bool unk_017C;                           //0x017C
+}; //Size: 0x0180
+static_assert(sizeof(CObjectCreationDataNode) == 0x180);

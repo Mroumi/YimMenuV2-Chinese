@@ -1,1 +1,10 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiLi4vdHlwZXMuaHBwIg0KDQpzdHJ1Y3QgR1BCRF9NaXNzaW9uTmFtZQ0Kew0KCVNDUl9BUlJBWTxURVhUX0xBQkVMXzYzLCAzMj4gTWlzc2lvbk5hbWVzOw0KDQoJc3RhdGljIEdQQkRfTWlzc2lvbk5hbWUqIEdldCgpOw0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKEdQQkRfTWlzc2lvbk5hbWUpID09IDUxMyAqIDgpOw==
+#pragma once
+#include "../types.hpp"
+
+struct GPBD_MissionName
+{
+	SCR_ARRAY<TEXT_LABEL_63, 32> MissionNames;
+
+	static GPBD_MissionName* Get();
+};
+static_assert(sizeof(GPBD_MissionName) == 513 * 8);

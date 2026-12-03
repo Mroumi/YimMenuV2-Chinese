@@ -1,1 +1,113 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS91dGlsL0pvYWF0LmhwcCINCiNpbmNsdWRlICJjb3JlL2ZpbGVtZ3IvQ2FjaGVGaWxlLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRHbG9iYWwuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCWNvbnN0ZXhwciBpbnQgVFVOQUJMRV9CQVNFX0FERFJFU1MgPSAweDQwMDAxOw0KDQojcHJhZ21hIHBhY2socHVzaCwgMSkNCglzdHJ1Y3QgVHVuYWJsZVNhdmVTdHJ1Y3QNCgl7DQoJCWpvYWF0X3QgbV9IYXNoOw0KCQlzdGQ6OnVpbnQzMl90IG1fT2Zmc2V0Ow0KCX07DQojcHJhZ21hIHBhY2socG9wKQ0KDQoJY2xhc3MgVHVuYWJsZXMNCgl7DQoJCXN0YXRpYyBUdW5hYmxlcyYgR2V0SW5zdGFuY2UoKQ0KCQl7DQoJCQlzdGF0aWMgVHVuYWJsZXMgaW5zdGFuY2U7DQoJCQlyZXR1cm4gaW5zdGFuY2U7DQoJCX0NCg0KCQlib29sIG1fSW5pdGlhbGl6ZWQgPSBmYWxzZTsNCgkJYm9vbCBtX0xvYWRpbmcgPSBmYWxzZTsNCgkJYm9vbCBtX1NjcmlwdFN0YXJ0ZWQgPSBmYWxzZTsNCgkJQ2FjaGVGaWxlIG1fQ2FjaGVGaWxlOw0KCQlzdGQ6OnVub3JkZXJlZF9tYXA8am9hYXRfdCwgaW50PiBtX1R1bmFibGVze307DQoJCXN0ZDo6dW5pcXVlX3B0cjx1aW50NjRfdFtdPiBtX1R1bmFibGVzQmFja3VwOw0KCQlpbnQgbV9OdW1UdW5hYmxlcyA9IDA7DQoJCWludCBtX0N1cnJlbnRKdW5rVmFsID0gMHgxMDAwMDAwOw0KCQlzdGQ6OnVub3JkZXJlZF9tYXA8aW50LCBqb2FhdF90PiBtX0p1bmtWYWx1ZXN7fTsNCg0KCQl2b2lkIFJ1blNjcmlwdEltcGwoKTsNCgkJdm9pZCBTYXZlKCk7DQoJCXZvaWQgTG9hZCgpOw0KDQoJcHVibGljOg0KCQlUdW5hYmxlcygpOw0KDQoJCXN0YXRpYyB2b2lkIFJ1blNjcmlwdCgpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuUnVuU2NyaXB0SW1wbCgpOw0KCQl9DQoNCgkJc3RhdGljIGJvb2wgQ2FjaGluZ1R1bmFibGVzKCkNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkubV9TY3JpcHRTdGFydGVkOw0KCQl9DQoNCgkJc3RhdGljIGJvb2wgSW5pdGlhbGl6ZWQoKQ0KCQl7DQoJCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5tX0luaXRpYWxpemVkOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgQWRkSnVua1ZhbHVlKGludCB2YWx1ZSwgam9hYXRfdCBoYXNoKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLm1fSnVua1ZhbHVlcy5lbXBsYWNlKHZhbHVlLCBoYXNoKTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgR2V0Q3VycmVudEp1bmtWYWwoKQ0KCQl7DQoJCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5tX0N1cnJlbnRKdW5rVmFsOw0KCQl9DQoNCgkJc3RhdGljIGludCBJbmNyZW1lbnRKdW5rVmFsKCkNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkubV9DdXJyZW50SnVua1ZhbCsrOw0KCQl9DQoNCgkJc3RhdGljIHN0ZDo6b3B0aW9uYWw8U2NyaXB0R2xvYmFsPiBHZXRUdW5hYmxlKGpvYWF0X3QgaGFzaCkNCgkJew0KCQkJaWYgKGF1dG8gaXQgPSBHZXRJbnN0YW5jZSgpLm1fVHVuYWJsZXMuZmluZChoYXNoKTsgaXQgIT0gR2V0SW5zdGFuY2UoKS5tX1R1bmFibGVzLmVuZCgpKQ0KCQkJew0KCQkJCWlmIChTY3JpcHRHbG9iYWwoaXQtPnNlY29uZCkuQ2FuQWNjZXNzKCkpDQoJCQkJCXJldHVybiBTY3JpcHRHbG9iYWwoaXQtPnNlY29uZCk7DQoJCQl9DQoNCgkJCXJldHVybiBzdGQ6Om51bGxvcHQ7DQoJCX0NCgl9Ow0KDQoJY2xhc3MgVHVuYWJsZQ0KCXsNCgkJam9hYXRfdCBtX0hhc2g7DQoJCXN0ZDo6b3B0aW9uYWw8U2NyaXB0R2xvYmFsPiBtX0dsb2JhbDsNCg0KCXB1YmxpYzoNCgkJY29uc3RleHByIFR1bmFibGUoam9hYXRfdCBoYXNoKSA6DQoJCSAgICBtX0hhc2goaGFzaCksDQoJCSAgICBtX0dsb2JhbChzdGQ6Om51bGxvcHQpDQoJCXsNCgkJfQ0KDQoJCWJvb2wgSXNSZWFkeSgpOw0KDQoJCS8vIG1ha2Ugc3VyZSB0byBjYWxsIElzUmVhZHkgYmVmb3JlIGFjY2Vzc2luZyB0dW5hYmxlcw0KCQl0ZW1wbGF0ZTx0eXBlbmFtZSBUPg0KCQlUIEdldCgpDQoJCXsNCgkJCXJldHVybiAqbV9HbG9iYWwtPkFzPFQqPigpOw0KCQl9DQoNCgkJLy8gbWFrZSBzdXJlIHRvIGNhbGwgSXNSZWFkeSBiZWZvcmUgYWNjZXNzaW5nIHR1bmFibGVzDQoJCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJCXZvaWQgU2V0KFQgbmV3X3ZhbHVlKQ0KCQl7DQoJCQkqbV9HbG9iYWwtPkFzPFQqPigpID0gbmV3X3ZhbHVlOw0KCQl9DQoJfTsNCn0=
+#pragma once
+#include "core/util/Joaat.hpp"
+#include "core/filemgr/CacheFile.hpp"
+#include "game/gta/ScriptGlobal.hpp"
+
+namespace YimMenu
+{
+	constexpr int TUNABLE_BASE_ADDRESS = 0x40001;
+
+#pragma pack(push, 1)
+	struct TunableSaveStruct
+	{
+		joaat_t m_Hash;
+		std::uint32_t m_Offset;
+	};
+#pragma pack(pop)
+
+	class Tunables
+	{
+		static Tunables& GetInstance()
+		{
+			static Tunables instance;
+			return instance;
+		}
+
+		bool m_Initialized = false;
+		bool m_Loading = false;
+		bool m_ScriptStarted = false;
+		CacheFile m_CacheFile;
+		std::unordered_map<joaat_t, int> m_Tunables{};
+		std::unique_ptr<uint64_t[]> m_TunablesBackup;
+		int m_NumTunables = 0;
+		int m_CurrentJunkVal = 0x1000000;
+		std::unordered_map<int, joaat_t> m_JunkValues{};
+
+		void RunScriptImpl();
+		void Save();
+		void Load();
+
+	public:
+		Tunables();
+
+		static void RunScript()
+		{
+			GetInstance().RunScriptImpl();
+		}
+
+		static bool CachingTunables()
+		{
+			return GetInstance().m_ScriptStarted;
+		}
+
+		static bool Initialized()
+		{
+			return GetInstance().m_Initialized;
+		}
+
+		static void AddJunkValue(int value, joaat_t hash)
+		{
+			GetInstance().m_JunkValues.emplace(value, hash);
+		}
+
+		static int GetCurrentJunkVal()
+		{
+			return GetInstance().m_CurrentJunkVal;
+		}
+
+		static int IncrementJunkVal()
+		{
+			return GetInstance().m_CurrentJunkVal++;
+		}
+
+		static std::optional<ScriptGlobal> GetTunable(joaat_t hash)
+		{
+			if (auto it = GetInstance().m_Tunables.find(hash); it != GetInstance().m_Tunables.end())
+			{
+				if (ScriptGlobal(it->second).CanAccess())
+					return ScriptGlobal(it->second);
+			}
+
+			return std::nullopt;
+		}
+	};
+
+	class Tunable
+	{
+		joaat_t m_Hash;
+		std::optional<ScriptGlobal> m_Global;
+
+	public:
+		constexpr Tunable(joaat_t hash) :
+		    m_Hash(hash),
+		    m_Global(std::nullopt)
+		{
+		}
+
+		bool IsReady();
+
+		// make sure to call IsReady before accessing tunables
+		template<typename T>
+		T Get()
+		{
+			return *m_Global->As<T*>();
+		}
+
+		// make sure to call IsReady before accessing tunables
+		template<typename T>
+		void Set(T new_value)
+		{
+			*m_Global->As<T*>() = new_value;
+		}
+	};
+}

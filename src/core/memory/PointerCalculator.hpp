@@ -1,1 +1,106 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlIDx0eXBlX3RyYWl0cz4NCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgljbGFzcyBQb2ludGVyQ2FsY3VsYXRvciBmaW5hbA0KCXsNCglwcml2YXRlOg0KCQlzdGQ6OnVpbnRwdHJfdCBtX0ludGVybmFsUHRyOw0KDQoJcHVibGljOg0KCQlpbmxpbmUgUG9pbnRlckNhbGN1bGF0b3Iodm9pZCogcHRyID0gbnVsbHB0cik7DQoJCWlubGluZSBQb2ludGVyQ2FsY3VsYXRvcihzdGQ6OnVpbnRwdHJfdCBwdHIpOw0KCQl0ZW1wbGF0ZTx0eXBlbmFtZSBUPg0KCQlpbmxpbmUgUG9pbnRlckNhbGN1bGF0b3IoVCogcHRyKTsNCgkJdmlydHVhbCB+UG9pbnRlckNhbGN1bGF0b3IoKSA9IGRlZmF1bHQ7DQoNCgkJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCgkJc3RkOjplbmFibGVfaWZfdDxzdGQ6OmlzX3BvaW50ZXJfdjxUPiwgVD4gQXMoKSBjb25zdDsNCg0KCQl0ZW1wbGF0ZTx0eXBlbmFtZSBUPg0KCQlzdGQ6OmVuYWJsZV9pZl90PHN0ZDo6aXNfbHZhbHVlX3JlZmVyZW5jZV92PFQ+LCBUPiBBcygpIGNvbnN0Ow0KDQoJCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJCXN0ZDo6ZW5hYmxlX2lmX3Q8c3RkOjppc19zYW1lX3Y8VCwgc3RkOjp1aW50cHRyX3Q+LCBUPiBBcygpIGNvbnN0Ow0KDQoJCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJCVBvaW50ZXJDYWxjdWxhdG9yIEFkZChUIG9mZnNldCkgY29uc3Q7DQoNCgkJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCgkJUG9pbnRlckNhbGN1bGF0b3IgU3ViKFQgb2Zmc2V0KSBjb25zdDsNCg0KCQlQb2ludGVyQ2FsY3VsYXRvciBSaXAoKSBjb25zdDsNCg0KCQlleHBsaWNpdCBvcGVyYXRvciBib29sKCkgY29uc3Q7DQoJCWZyaWVuZCBib29sIG9wZXJhdG9yPT0oUG9pbnRlckNhbGN1bGF0b3ImIGEsIFBvaW50ZXJDYWxjdWxhdG9yJiBiKTsNCgkJZnJpZW5kIGJvb2wgb3BlcmF0b3IhPShQb2ludGVyQ2FsY3VsYXRvciYgYSwgUG9pbnRlckNhbGN1bGF0b3ImIGIpOw0KCX07DQoNCglpbmxpbmUgUG9pbnRlckNhbGN1bGF0b3I6OlBvaW50ZXJDYWxjdWxhdG9yKHZvaWQqIHB0cikgOg0KCSAgICBtX0ludGVybmFsUHRyKHJlaW50ZXJwcmV0X2Nhc3Q8c3RkOjp1aW50cHRyX3Q+KHB0cikpDQoJew0KCX0NCg0KCWlubGluZSBQb2ludGVyQ2FsY3VsYXRvcjo6UG9pbnRlckNhbGN1bGF0b3Ioc3RkOjp1aW50cHRyX3QgcHRyKSA6DQoJICAgIG1fSW50ZXJuYWxQdHIocHRyKQ0KCXsNCgl9DQoNCgl0ZW1wbGF0ZTx0eXBlbmFtZSBUPg0KCWlubGluZSBQb2ludGVyQ2FsY3VsYXRvcjo6UG9pbnRlckNhbGN1bGF0b3IoVCogcHRyKSA6DQoJICAgIG1fSW50ZXJuYWxQdHIocmVpbnRlcnByZXRfY2FzdDxzdGQ6OnVpbnRwdHJfdD4ocHRyKSkNCgl7DQoJfQ0KDQoJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCglpbmxpbmUgc3RkOjplbmFibGVfaWZfdDxzdGQ6OmlzX3BvaW50ZXJfdjxUPiwgVD4gUG9pbnRlckNhbGN1bGF0b3I6OkFzKCkgY29uc3QNCgl7DQoJCXJldHVybiByZWludGVycHJldF9jYXN0PFQ+KG1fSW50ZXJuYWxQdHIpOw0KCX0NCg0KCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJaW5saW5lIHN0ZDo6ZW5hYmxlX2lmX3Q8c3RkOjppc19sdmFsdWVfcmVmZXJlbmNlX3Y8VD4sIFQ+IFBvaW50ZXJDYWxjdWxhdG9yOjpBcygpIGNvbnN0DQoJew0KCQlyZXR1cm4gKnJlaW50ZXJwcmV0X2Nhc3Q8c3RkOjphZGRfcG9pbnRlcl90PHN0ZDo6cmVtb3ZlX3JlZmVyZW5jZV90PFQ+Pj4obV9JbnRlcm5hbFB0cik7DQoJfQ0KDQoJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCglpbmxpbmUgc3RkOjplbmFibGVfaWZfdDxzdGQ6OmlzX3NhbWVfdjxULCBzdGQ6OnVpbnRwdHJfdD4sIFQ+IFBvaW50ZXJDYWxjdWxhdG9yOjpBcygpIGNvbnN0DQoJew0KCQlyZXR1cm4gbV9JbnRlcm5hbFB0cjsNCgl9DQoNCgl0ZW1wbGF0ZTx0eXBlbmFtZSBUPg0KCWlubGluZSBQb2ludGVyQ2FsY3VsYXRvciBQb2ludGVyQ2FsY3VsYXRvcjo6QWRkKFQgb2Zmc2V0KSBjb25zdA0KCXsNCgkJcmV0dXJuIHttX0ludGVybmFsUHRyICsgb2Zmc2V0fTsNCgl9DQoNCgl0ZW1wbGF0ZTx0eXBlbmFtZSBUPg0KCWlubGluZSBQb2ludGVyQ2FsY3VsYXRvciBQb2ludGVyQ2FsY3VsYXRvcjo6U3ViKFQgb2Zmc2V0KSBjb25zdA0KCXsNCgkJcmV0dXJuIHttX0ludGVybmFsUHRyIC0gb2Zmc2V0fTsNCgl9DQoNCglpbmxpbmUgUG9pbnRlckNhbGN1bGF0b3IgUG9pbnRlckNhbGN1bGF0b3I6OlJpcCgpIGNvbnN0DQoJew0KCQlyZXR1cm4gQWRkKEFzPHN0ZDo6aW50MzJfdCY+KCkpLkFkZCg0KTsNCgl9DQoNCglpbmxpbmUgUG9pbnRlckNhbGN1bGF0b3I6Om9wZXJhdG9yIGJvb2woKSBjb25zdA0KCXsNCgkJcmV0dXJuIG1fSW50ZXJuYWxQdHIgIT0gMDsNCgl9DQoNCglpbmxpbmUgYm9vbCBvcGVyYXRvcj09KFBvaW50ZXJDYWxjdWxhdG9yJiBhLCBQb2ludGVyQ2FsY3VsYXRvciYgYikNCgl7DQoJCXJldHVybiBhLm1fSW50ZXJuYWxQdHIgPT0gYi5tX0ludGVybmFsUHRyOw0KCX0NCg0KCWlubGluZSBib29sIG9wZXJhdG9yIT0oUG9pbnRlckNhbGN1bGF0b3ImIGEsIFBvaW50ZXJDYWxjdWxhdG9yJiBiKQ0KCXsNCgkJcmV0dXJuIGEubV9JbnRlcm5hbFB0ciAhPSBiLm1fSW50ZXJuYWxQdHI7DQoJfQ0KfQ==
+#pragma once
+#include <cstdint>
+#include <type_traits>
+
+namespace YimMenu
+{
+	class PointerCalculator final
+	{
+	private:
+		std::uintptr_t m_InternalPtr;
+
+	public:
+		inline PointerCalculator(void* ptr = nullptr);
+		inline PointerCalculator(std::uintptr_t ptr);
+		template<typename T>
+		inline PointerCalculator(T* ptr);
+		virtual ~PointerCalculator() = default;
+
+		template<typename T>
+		std::enable_if_t<std::is_pointer_v<T>, T> As() const;
+
+		template<typename T>
+		std::enable_if_t<std::is_lvalue_reference_v<T>, T> As() const;
+
+		template<typename T>
+		std::enable_if_t<std::is_same_v<T, std::uintptr_t>, T> As() const;
+
+		template<typename T>
+		PointerCalculator Add(T offset) const;
+
+		template<typename T>
+		PointerCalculator Sub(T offset) const;
+
+		PointerCalculator Rip() const;
+
+		explicit operator bool() const;
+		friend bool operator==(PointerCalculator& a, PointerCalculator& b);
+		friend bool operator!=(PointerCalculator& a, PointerCalculator& b);
+	};
+
+	inline PointerCalculator::PointerCalculator(void* ptr) :
+	    m_InternalPtr(reinterpret_cast<std::uintptr_t>(ptr))
+	{
+	}
+
+	inline PointerCalculator::PointerCalculator(std::uintptr_t ptr) :
+	    m_InternalPtr(ptr)
+	{
+	}
+
+	template<typename T>
+	inline PointerCalculator::PointerCalculator(T* ptr) :
+	    m_InternalPtr(reinterpret_cast<std::uintptr_t>(ptr))
+	{
+	}
+
+	template<typename T>
+	inline std::enable_if_t<std::is_pointer_v<T>, T> PointerCalculator::As() const
+	{
+		return reinterpret_cast<T>(m_InternalPtr);
+	}
+
+	template<typename T>
+	inline std::enable_if_t<std::is_lvalue_reference_v<T>, T> PointerCalculator::As() const
+	{
+		return *reinterpret_cast<std::add_pointer_t<std::remove_reference_t<T>>>(m_InternalPtr);
+	}
+
+	template<typename T>
+	inline std::enable_if_t<std::is_same_v<T, std::uintptr_t>, T> PointerCalculator::As() const
+	{
+		return m_InternalPtr;
+	}
+
+	template<typename T>
+	inline PointerCalculator PointerCalculator::Add(T offset) const
+	{
+		return {m_InternalPtr + offset};
+	}
+
+	template<typename T>
+	inline PointerCalculator PointerCalculator::Sub(T offset) const
+	{
+		return {m_InternalPtr - offset};
+	}
+
+	inline PointerCalculator PointerCalculator::Rip() const
+	{
+		return Add(As<std::int32_t&>()).Add(4);
+	}
+
+	inline PointerCalculator::operator bool() const
+	{
+		return m_InternalPtr != 0;
+	}
+
+	inline bool operator==(PointerCalculator& a, PointerCalculator& b)
+	{
+		return a.m_InternalPtr == b.m_InternalPtr;
+	}
+
+	inline bool operator!=(PointerCalculator& a, PointerCalculator& b)
+	{
+		return a.m_InternalPtr != b.m_InternalPtr;
+	}
+}

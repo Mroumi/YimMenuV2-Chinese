@@ -1,1 +1,32 @@
-77u/I2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvU2NyaXB0TWdyLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdHMuaHBwIgojaW5jbHVkZSAidHlwZXMvc2NyaXB0L1NjcmlwdEV2ZW50LmhwcCIKI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9nbG9iYWxzL0dTQkRfUmFuZG9tRXZlbnRzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBTZW5kUGhhbnRvbUNhciA6IHB1YmxpYyBQbGF5ZXJDb21tYW5kCgl7CgkJdXNpbmcgUGxheWVyQ29tbWFuZDo6UGxheWVyQ29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uQ2FsbChQbGF5ZXIgcGxheWVyKSBvdmVycmlkZQoJCXsKCQkJU2NyaXB0czo6Rm9yY2VTY3JpcHRIb3N0KFNjcmlwdHM6OkZpbmRTY3JpcHRUaHJlYWQoImZyZWVtb2RlIl9KKSk7CgoJCQlpZiAoYXV0byBHU0JEUmFuZG9tRXZlbnRzID0gR1NCRF9SYW5kb21FdmVudHM6OkdldCgpKQoJCQl7CgkJCQlTQ1JJUFRfRVZFTlRfUkVRVUVTVF9SQU5ET01fRVZFTlQgZGF0YTsKCQkJCWRhdGEuRk1NQ1R5cGUgPSAyNjk7CgkJCQlkYXRhLlBsYXllcnNUb1NlbmQgPSAxOwoJCQkJZGF0YS5TZW5kKCk7CgoJCQkJU2NyaXB0TWdyOjpZaWVsZCgpOwoKCQkJCUdTQkRSYW5kb21FdmVudHMtPlRhcmdldERhdGEuUGhhbnRvbUNhclRhcmdldCA9IHBsYXllci5HZXRJZCgpOwoJCQl9CgkJfQoJfTsKCglzdGF0aWMgU2VuZFBoYW50b21DYXIgX1NlbmRQaGFudG9tQ2FyeyJzZW5kcGhhbnRvbWNhciIsICLlj5HpgIHlub3ngbXovaYiLCAi5ZCR5oyH5a6a546p5a625Y+R6YCB5bm954G16L2m44CCIn07Cn0=
+﻿#include "game/commands/PlayerCommand.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "game/gta/Scripts.hpp"
+#include "types/script/ScriptEvent.hpp"
+#include "types/script/globals/GSBD_RandomEvents.hpp"
+
+namespace YimMenu::Features
+{
+	class SendPhantomCar : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+
+		virtual void OnCall(Player player) override
+		{
+			Scripts::ForceScriptHost(Scripts::FindScriptThread("freemode"_J));
+
+			if (auto GSBDRandomEvents = GSBD_RandomEvents::Get())
+			{
+				SCRIPT_EVENT_REQUEST_RANDOM_EVENT data;
+				data.FMMCType = 269;
+				data.PlayersToSend = 1;
+				data.Send();
+
+				ScriptMgr::Yield();
+
+				GSBDRandomEvents->TargetData.PhantomCarTarget = player.GetId();
+			}
+		}
+	};
+
+	static SendPhantomCar _SendPhantomCar{"sendphantomcar", "发送幽灵车", "向指定玩家发送幽灵车。"};
+}

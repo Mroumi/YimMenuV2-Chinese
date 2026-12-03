@@ -1,1 +1,12 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3N5bmMvQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlLmhwcCINCg0KY2xhc3MgQ1ZlaGljbGVUYXNrRGF0YU5vZGUgOiBDU3luY0RhdGFOb2RlSW5mcmVxdWVudA0Kew0KcHVibGljOg0KCXVpbnQzMl90IG1fVGFza1R5cGU7ICAgICAvLyAweEMwDQoJdWludDMyX3QgbV9UYXNrRGF0YVNpemU7IC8vIDB4QzQNCgljaGFyIG1fVGFza0RhdGFbMjU1XTsgICAgLy8gMHhDOA0KfTsgLy9TaXplOiAweDAxODANCnN0YXRpY19hc3NlcnQoc2l6ZW9mKENWZWhpY2xlVGFza0RhdGFOb2RlKSA9PSAweDFDOCk7
+#pragma once
+#include <cstdint>
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CVehicleTaskDataNode : CSyncDataNodeInfrequent
+{
+public:
+	uint32_t m_TaskType;     // 0xC0
+	uint32_t m_TaskDataSize; // 0xC4
+	char m_TaskData[255];    // 0xC8
+}; //Size: 0x0180
+static_assert(sizeof(CVehicleTaskDataNode) == 0x1C8);

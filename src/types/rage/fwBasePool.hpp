@@ -1,1 +1,65 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCg0KbmFtZXNwYWNlIHJhZ2UNCnsNCgljbGFzcyBmd0Jhc2VQb29sDQoJew0KCXB1YmxpYzoNCgkJdmlydHVhbCB+ZndCYXNlUG9vbCgpID0gMDsgLy8gMHgwMDAwDQoJCXVpbnRwdHJfdCBtX0VudHJpZXM7ICAgICAgIC8vIDB4MDAwOA0KCQl1aW50OF90KiBtX0ZsYWdzOyAgICAgICAgICAvLyAweDAwMTANCgkJdWludDMyX3QgbV9TaXplOyAgICAgICAgICAgLy8gMHgwMDE4DQoJCXVpbnQzMl90IG1fSXRlbVNpemU7ICAgICAgIC8vIDB4MDAxQw0KCQl1aW50MzJfdCBtX05leHRTbG90SW5kZXg7ICAvLyAweDAwMjANCgkJdWludDMyX3QgbV8wMDI0OyAgICAgICAgICAgLy8gMHgwMDI0DQoJCXVpbnQzMl90IG1fRnJlZVNsb3RJbmRleDsgIC8vIDB4MDAyOA0KDQoJCWJvb2wgRnVsbCgpIGNvbnN0DQoJCXsNCgkJCXJldHVybiBtX1NpemUgLSAobV9GcmVlU2xvdEluZGV4ICYgMHgzRkZGRkZGRikgPD0gMjU2Ow0KCQl9DQoNCgkJaW50NjRfdCBHZXROdW1GcmVlU2xvdHMoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gc3RhdGljX2Nhc3Q8aW50NjRfdD4obV9TaXplKSAtIHN0YXRpY19jYXN0PGludD4oKG1fRnJlZVNsb3RJbmRleCAqIDQpID4+IDIpOw0KCQl9DQoNCgkJaW50MzJfdCBHZXRTY3JpcHRHdWlkKGludDMyX3QgSW5kZXgpIGNvbnN0DQoJCXsNCgkJCXJldHVybiAoSW5kZXggPDwgOCkgKyBtX0ZsYWdzW0luZGV4XTsNCgkJfQ0KDQoJCWludDMyX3QgR2V0SW5kZXgoaW50MzJfdCBTY3JpcHRHdWlkKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gU2NyaXB0R3VpZCA+PiA4Ow0KCQl9DQoNCgkJYm9vbCBJc1ZhbGlkKGludDMyX3QgSW5kZXgpIGNvbnN0DQoJCXsNCgkJCXJldHVybiAhKG1fRmxhZ3NbSW5kZXhdICYgMHg4MCk7DQoJCX0NCg0KCQl2b2lkKiBHZXRBdChzaXplX3QgSW5kZXgpIGNvbnN0DQoJCXsNCgkJCWlmIChtX0ZsYWdzW0luZGV4XSkNCgkJCXsNCgkJCQlpZiAoX2Z3T2JqKiBvYmogPSByZWludGVycHJldF9jYXN0PF9md09iaio+KG1fRW50cmllcyArIEluZGV4ICogbV9JdGVtU2l6ZSk7IG9iai0+bV8wMDEwKQ0KCQkJCQlyZXR1cm4gb2JqOw0KCQkJfQ0KDQoJCQlyZXR1cm4gbnVsbHB0cjsNCgkJfQ0KDQoJCS8vIEhlbHBlciBjbGFzcyB0byBjaGVjayBvYmplY3QgdmFsaWRpdHkgKG1fMDAxMCkNCgkJY2xhc3MgX2Z3T2JqDQoJCXsNCgkJcHVibGljOg0KCQkJdmlydHVhbCB+X2Z3T2JqKCkgPSAwOw0KCQkJdWludDY0X3QgbV8wMDA4Ow0KCQkJdm9pZCogbV8wMDEwOw0KCQl9Ow0KDQoJfTsgLy9TaXplOiAweDAwMzANCglzdGF0aWNfYXNzZXJ0KHNpemVvZihmd0Jhc2VQb29sKSA9PSAweDMwKTsNCn0=
+#pragma once
+#include <cstdint>
+
+namespace rage
+{
+	class fwBasePool
+	{
+	public:
+		virtual ~fwBasePool() = 0; // 0x0000
+		uintptr_t m_Entries;       // 0x0008
+		uint8_t* m_Flags;          // 0x0010
+		uint32_t m_Size;           // 0x0018
+		uint32_t m_ItemSize;       // 0x001C
+		uint32_t m_NextSlotIndex;  // 0x0020
+		uint32_t m_0024;           // 0x0024
+		uint32_t m_FreeSlotIndex;  // 0x0028
+
+		bool Full() const
+		{
+			return m_Size - (m_FreeSlotIndex & 0x3FFFFFFF) <= 256;
+		}
+
+		int64_t GetNumFreeSlots() const
+		{
+			return static_cast<int64_t>(m_Size) - static_cast<int>((m_FreeSlotIndex * 4) >> 2);
+		}
+
+		int32_t GetScriptGuid(int32_t Index) const
+		{
+			return (Index << 8) + m_Flags[Index];
+		}
+
+		int32_t GetIndex(int32_t ScriptGuid) const
+		{
+			return ScriptGuid >> 8;
+		}
+
+		bool IsValid(int32_t Index) const
+		{
+			return !(m_Flags[Index] & 0x80);
+		}
+
+		void* GetAt(size_t Index) const
+		{
+			if (m_Flags[Index])
+			{
+				if (_fwObj* obj = reinterpret_cast<_fwObj*>(m_Entries + Index * m_ItemSize); obj->m_0010)
+					return obj;
+			}
+
+			return nullptr;
+		}
+
+		// Helper class to check object validity (m_0010)
+		class _fwObj
+		{
+		public:
+			virtual ~_fwObj() = 0;
+			uint64_t m_0008;
+			void* m_0010;
+		};
+
+	}; //Size: 0x0030
+	static_assert(sizeof(fwBasePool) == 0x30);
+}

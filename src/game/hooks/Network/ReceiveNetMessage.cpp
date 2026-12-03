@@ -1,1 +1,219 @@
-I2luY2x1ZGUgImNvcmUvaG9va2luZy9EZXRvdXJIb29rLmhwcCINCiNpbmNsdWRlICJjb3JlL3NjcmlwdGluZy9MdWFNYW5hZ2VyLmhwcCINCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvQW50aWNoZWF0QnlwYXNzLmhwcCINCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvUGxheWVycy5ocHAiDQojaW5jbHVkZSAiZ2FtZS9mcm9udGVuZC9DaGF0RGlzcGxheS5ocHAiDQojaW5jbHVkZSAiZ2FtZS9ob29rcy9Ib29rcy5ocHAiDQojaW5jbHVkZSAiZ2FtZS9ndGEvUGFja2V0LmhwcCINCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9uZXRFdmVudC5ocHAiDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9uZXRNZXNzYWdlLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9yYWdlL2RhdEJpdEJ1ZmZlci5ocHAiDQojaW5jbHVkZSAiY29yZS9mcm9udGVuZC93aWRnZXRzL2ltZ3VpX2NvbG9ycy5oIg0KDQpuYW1lc3BhY2UgWWltTWVudTo6SG9va3MNCnsNCglzdGF0aWMgc3RkOjpvcHRpb25hbDxyYWdlOjpuZXRNZXNzYWdlOjpUeXBlPiBSZWFkVHlwZShyYWdlOjpkYXRCaXRCdWZmZXImIGJ1ZmZlcikNCgl7DQoJCWlmIChidWZmZXIuUmVhZDxpbnQ+KDE0KSAhPSAweDMyNDYpDQoJCQlyZXR1cm4gc3RkOjpudWxsb3B0Ow0KDQoJCWF1dG8gZXh0ZW5kZWQgPSBidWZmZXIuUmVhZDxib29sPigxKTsNCgkJcmV0dXJuIGJ1ZmZlci5SZWFkPHJhZ2U6Om5ldE1lc3NhZ2U6OlR5cGU+KGV4dGVuZGVkID8gMTYgOiA4KTsNCgl9DQoNCgl2b2lkIE5ldHdvcms6OlJlY2VpdmVOZXRNZXNzYWdlKHZvaWQqIGExLCByYWdlOjpuZXRDb25uZWN0aW9uTWFuYWdlciogbWdyLCByYWdlOjpuZXRFdmVudCogZXZlbnQpDQoJew0KCQlpZiAoIWdfUnVubmluZykNCgkJCXJldHVybiBCYXNlSG9vazo6R2V0PE5ldHdvcms6OlJlY2VpdmVOZXRNZXNzYWdlLCBEZXRvdXJIb29rPGRlY2x0eXBlKCZOZXR3b3JrOjpSZWNlaXZlTmV0TWVzc2FnZSk+PigpLT5PcmlnaW5hbCgpKGExLCBtZ3IsIGV2ZW50KTsNCg0KCQlpZiAoZXZlbnQtPkdldEV2ZW50VHlwZSgpICE9IHJhZ2U6Om5ldEV2ZW50OjpUeXBlOjpGcmFtZVJlY2VpdmVkKQ0KCQkJcmV0dXJuIEJhc2VIb29rOjpHZXQ8TmV0d29yazo6UmVjZWl2ZU5ldE1lc3NhZ2UsIERldG91ckhvb2s8ZGVjbHR5cGUoJk5ldHdvcms6OlJlY2VpdmVOZXRNZXNzYWdlKT4+KCktPk9yaWdpbmFsKCkoYTEsIG1nciwgZXZlbnQpOw0KDQoJCS8vIFRPRE86IHBvcnQgc2VjdXJpdHkgSUQgc3R1ZmYgZnJvbSBWMQ0KCQlhdXRvIGZyX2V2dCA9IHJlaW50ZXJwcmV0X2Nhc3Q8cmFnZTo6bmV0RXZlbnRGcmFtZVJlY2VpdmVkKj4oZXZlbnQpOw0KCQlyYWdlOjpkYXRCaXRCdWZmZXIgYnVmZmVyKGZyX2V2dC0+bV9EYXRhLCBmcl9ldnQtPm1fTGVuZ3RoLCB0cnVlKTsNCg0KCQlyYWdlOjpuZXRNZXNzYWdlOjpUeXBlIHR5cGUgPSBSZWFkVHlwZShidWZmZXIpLnZhbHVlX29yKHJhZ2U6Om5ldE1lc3NhZ2U6OlR5cGU6OkludmFsaWQpOw0KDQoJCXN3aXRjaCAodHlwZSkNCgkJew0KCQljYXNlIHJhZ2U6Om5ldE1lc3NhZ2U6OlR5cGU6OlRleHRNZXNzYWdlOg0KCQl7DQoJCQlhdXRvIHBsYXllciA9IFBsYXllcnM6OkdldEJ5TWVzc2FnZUlkKGZyX2V2dC0+bV9Nc2dJZCk7DQoJCQlpZiAocGxheWVyKQ0KCQkJew0KCQkJCWNoYXIgbXNnWzI1Nl17fTsNCgkJCQlidWZmZXIuUmVhZFN0cmluZyhtc2csIHNpemVvZihtc2cpKTsgLy8gd2UgZG9uJ3QgbmVlZCB0aGUgcmVzdA0KDQoJCQkJaWYgKCFMdWFNYW5hZ2VyOjpEaXNwYXRjaEV2ZW50KE1lbnVFdmVudDo6Q2hhdE1lc3NhZ2VSZWNlaXZlZCwgW3BsYXllciwgbXNnXShsdWFfU3RhdGUqIHN0YXRlKXsNCgkJCQkJbHVhX3B1c2hpbnRlZ2VyKHN0YXRlLCBwbGF5ZXIuR2V0SWQoKSk7DQoJCQkJCWx1YV9wdXNoc3RyaW5nKHN0YXRlLCBtc2cpOw0KCQkJCQlyZXR1cm4gMjsNCgkJCQl9KSkNCgkJCQkJcmV0dXJuOw0KDQoJCQkJQ2hhdERpc3BsYXk6OlNob3cocGxheWVyLkdldE5hbWUoKSwgbXNnLCBJbUd1aTo6Q29sb3JzOjpMaWdodEJsdWUpOw0KCQkJfQ0KCQkJcmV0dXJuOyAvLyB0aGUgZ2FtZSBkb2Vzbid0IGhhbmRsZSB0aGF0IGFueXdheQ0KCQl9DQoJCWNhc2UgcmFnZTo6bmV0TWVzc2FnZTo6VHlwZTo6UGFja2VkRXZlbnRzOg0KCQl7DQoJCQlhdXRvIHBsYXllciA9IFBsYXllcnM6OkdldEJ5TWVzc2FnZUlkKGZyX2V2dC0+bV9Nc2dJZCk7DQoNCgkJCWlmICghcGxheWVyKQ0KCQkJCWJyZWFrOw0KDQoJCQl1aW50MzJfdCBjb3VudCA9IGJ1ZmZlci5SZWFkPHVpbnQzMl90Pig1KTsNCgkJCXVpbnQzMl90IGJ1ZmZlcl9zaXplID0gYnVmZmVyLlJlYWQ8dWludDMyX3Q+KDE1KTsNCg0KCQkJaWYgKGJ1ZmZlcl9zaXplID4gNzI5NikNCgkJCQlidWZmZXJfc2l6ZSA9IDcyOTY7DQoNCgkJCWludCByZW1haW5pbmcgPSBidWZmZXJfc2l6ZTsNCg0KCQkJd2hpbGUgKHJlbWFpbmluZyA+PSAzOSkNCgkJCXsNCgkJCQlpbnQgYml0c19yZWFkID0gYnVmZmVyLm1fQml0c1JlYWQ7DQoNCgkJCQl1aW50MTZfdCBldmVudF9pZCA9IGJ1ZmZlci5SZWFkPHVpbnQxNl90Pig3KTsNCgkJCQl1aW50MzJfdCBldmVudF9pbmRleCA9IGJ1ZmZlci5SZWFkPHVpbnQzMl90Pig5KTsNCgkJCQl1aW50MzJfdCBldmVudF9oYW5kbGVkX2JpdHMgPSBidWZmZXIuUmVhZDx1aW50MzJfdD4oOCk7DQoJCQkJdWludDMyX3QgZXZlbnRfZGF0YV9zaXplID0gYnVmZmVyLlJlYWQ8dWludDMyX3Q+KDE1KTsNCg0KCQkJCWlmIChidWZmZXIuUmVhZDxib29sPigxKSkNCgkJCQkJYnVmZmVyLlJlYWQ8dWludDMyX3Q+KDE2KTsNCg0KCQkJCWNoYXIgZXZlbnRfZGF0YVs0MDk2ICsgMV07DQoJCQkJaWYgKGV2ZW50X2RhdGFfc2l6ZSkNCgkJCQl7DQoJCQkJCWJ1ZmZlci5SZWFkQXJyYXkoZXZlbnRfZGF0YSwgZXZlbnRfZGF0YV9zaXplKTsNCgkJCQl9DQoNCgkJCQlyYWdlOjpkYXRCaXRCdWZmZXIgZXZlbnRfYnVmZmVyKGV2ZW50X2RhdGEsIHNpemVvZihldmVudF9kYXRhKSwgdHJ1ZSk7DQoJCQkJZXZlbnRfYnVmZmVyLm1fTWF4Qml0ID0gZXZlbnRfZGF0YV9zaXplICsgMTsNCg0KCQkJCVJlY2VpdmVOZXRHYW1lRXZlbnQocGxheWVyLCBldmVudF9pZCwgZXZlbnRfaW5kZXgsIGV2ZW50X2hhbmRsZWRfYml0cywgZXZlbnRfYnVmZmVyKTsNCg0KCQkJCXJlbWFpbmluZyAtPSAoaW50KWJ1ZmZlci5tX0JpdHNSZWFkIC0gYml0c19yZWFkOw0KCQkJfQ0KDQoJCQlicmVhazsNCgkJfQ0KCQljYXNlIHJhZ2U6Om5ldE1lc3NhZ2U6OlR5cGU6OlBhY2tlZFJlbGlhYmxlczoNCgkJew0KCQkJYXV0byBwbGF5ZXIgPSBQbGF5ZXJzOjpHZXRCeU1lc3NhZ2VJZChmcl9ldnQtPm1fTXNnSWQpOw0KDQoJCQlhdXRvIGZsYWdzID0gYnVmZmVyLlJlYWQ8aW50Pig0KTsNCg0KCQkJaWYgKChmbGFncyAmIDEpICE9IDApDQoJCQl7DQoJCQkJYXV0byB0aW1lc3RhbXAgPSBidWZmZXIuUmVhZDxzdGQ6OnVpbnQzMl90PigzMik7DQoJCQkJaWYgKGF1dG8gbnVtX21zZ3MgPSBidWZmZXIuUmVhZDxpbnQ+KDUpKQ0KCQkJCQlidWZmZXIuU2VlayhidWZmZXIuUmVhZDxzdGQ6OnVpbnQzMl90PigxMykpOw0KCQkJfQ0KDQoJCQlpZiAoKGZsYWdzICYgMikgIT0gMCkNCgkJCXsNCgkJCQlpZiAoYXV0byBudW1fbXNncyA9IGJ1ZmZlci5SZWFkPGludD4oNSkpDQoJCQkJCWJ1ZmZlci5TZWVrKGJ1ZmZlci5SZWFkPHN0ZDo6dWludDMyX3Q+KDEzKSk7DQoJCQl9DQoNCgkJCWlmICgoZmxhZ3MgJiA0KSAhPSAwKQ0KCQkJew0KCQkJCWlmIChhdXRvIG51bV9tc2dzID0gYnVmZmVyLlJlYWQ8aW50Pig1KSkNCgkJCQl7DQoJCQkJCWF1dG8gc3ogPSBidWZmZXIuUmVhZDxzdGQ6OnVpbnQzMl90PigxMyk7DQoJCQkJCWF1dG8gcG9zX25vdyA9IGJ1ZmZlci5tX0JpdHNSZWFkOw0KCQkJCQl3aGlsZSAocG9zX25vdyArIHN6ID4gYnVmZmVyLm1fQml0c1JlYWQpDQoJCQkJCXsNCgkJCQkJCWF1dG8gaWQgPSBidWZmZXIuUmVhZDxzdGQ6OnVpbnQxNl90PigxMyk7DQoJCQkJCQlhdXRvIHRva2VuID0gYnVmZmVyLlJlYWQ8aW50Pig1KTsNCgkJCQkJCWJvb2wgcmVqZWN0ID0gZmFsc2U7DQoNCgkJCQkJCWlmIChTZWxmOjpHZXRQZWQoKS5HZXRQb2ludGVyPHZvaWQqPigpICYmIFNlbGY6OkdldFBlZCgpLkdldE5ldHdvcmtPYmplY3RJZCgpID09IGlkKQ0KCQkJCQkJew0KCQkJCQkJCWlmIChwbGF5ZXIpDQoJCQkJCQkJCUxPR0YoV0FSTklORywgIkJsb2NrZWQgcGxheWVyIGRlbGV0aW9uIGNyYXNoIGZyb20ge30iLCBwbGF5ZXIuR2V0TmFtZSgpKTsNCgkJCQkJCQlyZWplY3QgPSB0cnVlOw0KCQkJCQkJfQ0KDQoJCQkJCQlpZiAoU2VsZjo6R2V0VmVoaWNsZSgpICYmIFNlbGY6OkdldFZlaGljbGUoKS5IYXNDb250cm9sKCkgJiYgU2VsZjo6R2V0VmVoaWNsZSgpLkdldE5ldHdvcmtPYmplY3RJZCgpID09IGlkKQ0KCQkJCQkJew0KCQkJCQkJCWlmIChwbGF5ZXIpDQoJCQkJCQkJCUxPR0YoV0FSTklORywgIkJsb2NrZWQgdmVoaWNsZSBkZWxldGlvbiBmcm9tIHt9IiwgcGxheWVyLkdldE5hbWUoKSk7DQoJCQkJCQkJcmVqZWN0ID0gdHJ1ZTsNCgkJCQkJCX0NCg0KCQkJCQkJaWYgKHJlamVjdCkNCgkJCQkJCXsNCgkJCQkJCQlyYWdlOjpkYXRCaXRCdWZmZXIgd3JpdGVfYnVmKGZyX2V2dC0+bV9EYXRhLCBmcl9ldnQtPm1fTGVuZ3RoKTsNCgkJCQkJCQl3cml0ZV9idWYuU2VlayhidWZmZXIubV9CaXRzUmVhZCAtIDUgLSAxMyk7DQoJCQkJCQkJd3JpdGVfYnVmLldyaXRlPHN0ZDo6dWludDE2X3Q+KDB4RkZGRiwgMTYpOw0KCQkJCQkJfQ0KCQkJCQl9DQoJCQkJfQ0KCQkJfQ0KDQoJCQlicmVhazsNCgkJfQ0KCQljYXNlIHJhZ2U6Om5ldE1lc3NhZ2U6OlR5cGU6OktpY2tQbGF5ZXI6DQoJCXsNCgkJCWlmICghQW50aWNoZWF0QnlwYXNzOjpJc0ZTTFByb3ZpZGluZ0JhdHRsRXllQnlwYXNzKCkpDQoJCQkJcmV0dXJuOw0KCQkJYnJlYWs7DQoJCX0NCgkJY2FzZSByYWdlOjpuZXRNZXNzYWdlOjpUeXBlOjpCYXR0bEV5ZUNtZDoNCgkJew0KCQkJaWYgKCFBbnRpY2hlYXRCeXBhc3M6OklzRlNMUHJvdmlkaW5nQmF0dGxFeWVCeXBhc3MoKSAmJiAhQW50aWNoZWF0QnlwYXNzOjpJc0JhdHRsRXllUnVubmluZygpKQ0KCQkJew0KCQkJCWNoYXIgZGF0YVsxMDI4XXt9Ow0KCQkJCWludCBzaXplID0gYnVmZmVyLlJlYWQ8aW50PigxMSk7DQoJCQkJYm9vbCBmcm9tX2NsaWVudCA9IGJ1ZmZlci5SZWFkPGJvb2w+KDEpOw0KCQkJCWJ1ZmZlci5TZWVrKDQpOyAvLyBub3JtYWxpemUgYmVmb3JlIHdlIHJlYWQNCgkJCQlidWZmZXIuUmVhZEFycmF5Qnl0ZXMoJmRhdGEsIHNpemUpOw0KDQoJCQkJaWYgKGZyb21fY2xpZW50KQ0KCQkJCQlicmVhazsNCg0KCQkJCVBhY2tldCByZXBseTsNCgkJCQljaGFyIHJlcGx5X2J1ZlsxMDI4XXt9Ow0KCQkJCWludCByZXBseV9zeiA9IDA7DQoNCgkJCQlhdXRvIG9wID0gZGF0YVswXTsNCg0KCQkJCWlmIChvcCA9PSAwKQ0KCQkJCXsNCgkJCQkJY2hhciBwYXlsb2FkW10gPSB7MHgwLCAweDV9Ow0KCQkJCQlyZXBseV9zeiA9IHNpemVvZihwYXlsb2FkKTsNCgkJCQkJbWVtY3B5KHJlcGx5X2J1ZiwgcGF5bG9hZCwgcmVwbHlfc3opOw0KCQkJCX0NCgkJCQllbHNlIGlmIChvcCA9PSAyIHx8IG9wID09IDQpDQoJCQkJew0KCQkJCQljaGFyIHBheWxvYWRbXSA9IHtvcCwgZGF0YVsxXX07DQoJCQkJCXJlcGx5X3N6ID0gc2l6ZW9mKHBheWxvYWQpOw0KCQkJCQltZW1jcHkocmVwbHlfYnVmLCBwYXlsb2FkLCByZXBseV9zeik7DQoJCQkJfQ0KCQkJCWVsc2UgaWYgKG9wID09IDkpDQoJCQkJew0KCQkJCQlyZXBseV9zeiA9IHNpemU7DQoJCQkJCW1lbWNweShyZXBseV9idWYsIGRhdGEsIHJlcGx5X3N6KTsNCgkJCQl9DQoNCgkJCQlyZXBseS5Xcml0ZU1lc3NhZ2VIZWFkZXIocmFnZTo6bmV0TWVzc2FnZTo6VHlwZTo6QmF0dGxFeWVDbWQpOw0KCQkJCXJlcGx5LkdldEJ1ZmZlcigpLldyaXRlPGludD4ocmVwbHlfc3osIDExKTsNCgkJCQlyZXBseS5HZXRCdWZmZXIoKS5Xcml0ZTxib29sPih0cnVlLCAxKTsNCgkJCQlyZXBseS5HZXRCdWZmZXIoKS5TZWVrKDQpOw0KCQkJCXJlcGx5LkdldEJ1ZmZlcigpLldyaXRlQXJyYXlCeXRlcyhyZXBseV9idWYsIHJlcGx5X3N6KTsNCgkJCQlyZXBseS5TZW5kKGZyX2V2dC0+bV9Nc2dJZCk7DQoJCQkJcmV0dXJuOw0KCQkJfQ0KCQkJYnJlYWs7DQoJCX0NCgkJZGVmYXVsdDoNCgkJCWJyZWFrOw0KCQl9DQoNCgkJQmFzZUhvb2s6OkdldDxOZXR3b3JrOjpSZWNlaXZlTmV0TWVzc2FnZSwgRGV0b3VySG9vazxkZWNsdHlwZSgmTmV0d29yazo6UmVjZWl2ZU5ldE1lc3NhZ2UpPj4oKS0+T3JpZ2luYWwoKShhMSwgbWdyLCBldmVudCk7DQoJfQ0KfQ==
+#include "core/hooking/DetourHook.hpp"
+#include "core/scripting/LuaManager.hpp"
+#include "game/backend/AnticheatBypass.hpp"
+#include "game/backend/Players.hpp"
+#include "game/frontend/ChatDisplay.hpp"
+#include "game/hooks/Hooks.hpp"
+#include "game/gta/Packet.hpp"
+#include "game/backend/Self.hpp"
+#include "types/network/netEvent.hpp"
+#include "types/network/netMessage.hpp"
+#include "types/rage/datBitBuffer.hpp"
+#include "core/frontend/widgets/imgui_colors.h"
+
+namespace YimMenu::Hooks
+{
+	static std::optional<rage::netMessage::Type> ReadType(rage::datBitBuffer& buffer)
+	{
+		if (buffer.Read<int>(14) != 0x3246)
+			return std::nullopt;
+
+		auto extended = buffer.Read<bool>(1);
+		return buffer.Read<rage::netMessage::Type>(extended ? 16 : 8);
+	}
+
+	void Network::ReceiveNetMessage(void* a1, rage::netConnectionManager* mgr, rage::netEvent* event)
+	{
+		if (!g_Running)
+			return BaseHook::Get<Network::ReceiveNetMessage, DetourHook<decltype(&Network::ReceiveNetMessage)>>()->Original()(a1, mgr, event);
+
+		if (event->GetEventType() != rage::netEvent::Type::FrameReceived)
+			return BaseHook::Get<Network::ReceiveNetMessage, DetourHook<decltype(&Network::ReceiveNetMessage)>>()->Original()(a1, mgr, event);
+
+		// TODO: port security ID stuff from V1
+		auto fr_evt = reinterpret_cast<rage::netEventFrameReceived*>(event);
+		rage::datBitBuffer buffer(fr_evt->m_Data, fr_evt->m_Length, true);
+
+		rage::netMessage::Type type = ReadType(buffer).value_or(rage::netMessage::Type::Invalid);
+
+		switch (type)
+		{
+		case rage::netMessage::Type::TextMessage:
+		{
+			auto player = Players::GetByMessageId(fr_evt->m_MsgId);
+			if (player)
+			{
+				char msg[256]{};
+				buffer.ReadString(msg, sizeof(msg)); // we don't need the rest
+
+				if (!LuaManager::DispatchEvent(MenuEvent::ChatMessageReceived, [player, msg](lua_State* state){
+					lua_pushinteger(state, player.GetId());
+					lua_pushstring(state, msg);
+					return 2;
+				}))
+					return;
+
+				ChatDisplay::Show(player.GetName(), msg, ImGui::Colors::LightBlue);
+			}
+			return; // the game doesn't handle that anyway
+		}
+		case rage::netMessage::Type::PackedEvents:
+		{
+			auto player = Players::GetByMessageId(fr_evt->m_MsgId);
+
+			if (!player)
+				break;
+
+			uint32_t count = buffer.Read<uint32_t>(5);
+			uint32_t buffer_size = buffer.Read<uint32_t>(15);
+
+			if (buffer_size > 7296)
+				buffer_size = 7296;
+
+			int remaining = buffer_size;
+
+			while (remaining >= 39)
+			{
+				int bits_read = buffer.m_BitsRead;
+
+				uint16_t event_id = buffer.Read<uint16_t>(7);
+				uint32_t event_index = buffer.Read<uint32_t>(9);
+				uint32_t event_handled_bits = buffer.Read<uint32_t>(8);
+				uint32_t event_data_size = buffer.Read<uint32_t>(15);
+
+				if (buffer.Read<bool>(1))
+					buffer.Read<uint32_t>(16);
+
+				char event_data[4096 + 1];
+				if (event_data_size)
+				{
+					buffer.ReadArray(event_data, event_data_size);
+				}
+
+				rage::datBitBuffer event_buffer(event_data, sizeof(event_data), true);
+				event_buffer.m_MaxBit = event_data_size + 1;
+
+				ReceiveNetGameEvent(player, event_id, event_index, event_handled_bits, event_buffer);
+
+				remaining -= (int)buffer.m_BitsRead - bits_read;
+			}
+
+			break;
+		}
+		case rage::netMessage::Type::PackedReliables:
+		{
+			auto player = Players::GetByMessageId(fr_evt->m_MsgId);
+
+			auto flags = buffer.Read<int>(4);
+
+			if ((flags & 1) != 0)
+			{
+				auto timestamp = buffer.Read<std::uint32_t>(32);
+				if (auto num_msgs = buffer.Read<int>(5))
+					buffer.Seek(buffer.Read<std::uint32_t>(13));
+			}
+
+			if ((flags & 2) != 0)
+			{
+				if (auto num_msgs = buffer.Read<int>(5))
+					buffer.Seek(buffer.Read<std::uint32_t>(13));
+			}
+
+			if ((flags & 4) != 0)
+			{
+				if (auto num_msgs = buffer.Read<int>(5))
+				{
+					auto sz = buffer.Read<std::uint32_t>(13);
+					auto pos_now = buffer.m_BitsRead;
+					while (pos_now + sz > buffer.m_BitsRead)
+					{
+						auto id = buffer.Read<std::uint16_t>(13);
+						auto token = buffer.Read<int>(5);
+						bool reject = false;
+
+						if (Self::GetPed().GetPointer<void*>() && Self::GetPed().GetNetworkObjectId() == id)
+						{
+							if (player)
+								LOGF(WARNING, "Blocked player deletion crash from {}", player.GetName());
+							reject = true;
+						}
+
+						if (Self::GetVehicle() && Self::GetVehicle().HasControl() && Self::GetVehicle().GetNetworkObjectId() == id)
+						{
+							if (player)
+								LOGF(WARNING, "Blocked vehicle deletion from {}", player.GetName());
+							reject = true;
+						}
+
+						if (reject)
+						{
+							rage::datBitBuffer write_buf(fr_evt->m_Data, fr_evt->m_Length);
+							write_buf.Seek(buffer.m_BitsRead - 5 - 13);
+							write_buf.Write<std::uint16_t>(0xFFFF, 16);
+						}
+					}
+				}
+			}
+
+			break;
+		}
+		case rage::netMessage::Type::KickPlayer:
+		{
+			if (!AnticheatBypass::IsFSLProvidingBattlEyeBypass())
+				return;
+			break;
+		}
+		case rage::netMessage::Type::BattlEyeCmd:
+		{
+			if (!AnticheatBypass::IsFSLProvidingBattlEyeBypass() && !AnticheatBypass::IsBattlEyeRunning())
+			{
+				char data[1028]{};
+				int size = buffer.Read<int>(11);
+				bool from_client = buffer.Read<bool>(1);
+				buffer.Seek(4); // normalize before we read
+				buffer.ReadArrayBytes(&data, size);
+
+				if (from_client)
+					break;
+
+				Packet reply;
+				char reply_buf[1028]{};
+				int reply_sz = 0;
+
+				auto op = data[0];
+
+				if (op == 0)
+				{
+					char payload[] = {0x0, 0x5};
+					reply_sz = sizeof(payload);
+					memcpy(reply_buf, payload, reply_sz);
+				}
+				else if (op == 2 || op == 4)
+				{
+					char payload[] = {op, data[1]};
+					reply_sz = sizeof(payload);
+					memcpy(reply_buf, payload, reply_sz);
+				}
+				else if (op == 9)
+				{
+					reply_sz = size;
+					memcpy(reply_buf, data, reply_sz);
+				}
+
+				reply.WriteMessageHeader(rage::netMessage::Type::BattlEyeCmd);
+				reply.GetBuffer().Write<int>(reply_sz, 11);
+				reply.GetBuffer().Write<bool>(true, 1);
+				reply.GetBuffer().Seek(4);
+				reply.GetBuffer().WriteArrayBytes(reply_buf, reply_sz);
+				reply.Send(fr_evt->m_MsgId);
+				return;
+			}
+			break;
+		}
+		default:
+			break;
+		}
+
+		BaseHook::Get<Network::ReceiveNetMessage, DetourHook<decltype(&Network::ReceiveNetMessage)>>()->Original()(a1, mgr, event);
+	}
+}

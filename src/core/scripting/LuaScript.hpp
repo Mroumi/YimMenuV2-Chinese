@@ -1,1 +1,177 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAibHVhLmhwcCINCiNpbmNsdWRlICJMdWFSZXNvdXJjZS5ocHAiDQojaW5jbHVkZSAiTHVhQ29uZmlnLmhwcCINCiNpbmNsdWRlICJMdWFVc2VySW50ZXJmYWNlLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgllbnVtIGNsYXNzIE1lbnVFdmVudA0KCXsNCgkJUGxheWVyTWdySW5pdCwNCgkJUGxheWVyTWdyU2h1dGRvd24sDQoJCVBsYXllckxlYXZlLA0KCQlQbGF5ZXJKb2luLA0KCQlTY3JpcHRlZEdhbWVFdmVudFJlY2VpdmVkLA0KCQlDaGF0TWVzc2FnZVJlY2VpdmVkLA0KCQlVbmxvYWQsDQoJCVduZFByb2MNCgl9Ow0KDQoJY2xhc3MgTHVhU2NyaXB0DQoJew0KCXB1YmxpYzoNCgkJZW51bSBjbGFzcyBMb2FkU3RhdGUNCgkJew0KCQkJRU1QVFksDQoJCQlSVU5OSU5HLA0KCQkJUEFVU0VELA0KCQkJV0FOVF9VTkxPQUQsDQoJCQlXQU5UX1JFTE9BRCwNCgkJCVVOTE9BREVEDQoJCX07DQoNCgkJc3RydWN0IFNjcmlwdENhbGxiYWNrDQoJCXsNCgkJCWludCBtX0Nvcm91dGluZTsNCgkJCXN0ZDo6b3B0aW9uYWw8c3RkOjpjaHJvbm86OmhpZ2hfcmVzb2x1dGlvbl9jbG9jazo6dGltZV9wb2ludD4gbV9UaW1lVG9SZXN1bWU7DQoJCQlib29sIG1fTGFzdFlpZWxkRnJvbUNvZGU7DQoJCQlQVk9JRCBtX0ZpYmVyOw0KCQkJUFZPSUQgbV9QYXJlbnRGaWJlcjsNCgkJCWx1YV9DRnVuY3Rpb24gbV9MYXRlbnRUYXJnZXQ7DQoJCQlsdWFfU3RhdGUqIG1fQ29yb1N0YXRlOw0KCQkJaW50IG1fTGFzdFJldHVyblZhbHVlOw0KCQkJaW50IG1fSW5pdGlhbEFyZ3MgPSAwOw0KDQoJCQl2b2lkIFNldFRpbWVUb1Jlc3VtZShpbnQgbWlsbGlzKTsNCgkJfTsNCg0KCQl1c2luZyBEaXNwYXRjaEV2ZW50Q2FsbGJhY2sgPSBzdGQ6OmZ1bmN0aW9uPGludChsdWFfU3RhdGUqIHN0YXRlKT47DQoNCglwcml2YXRlOg0KCQlMb2FkU3RhdGUgbV9Mb2FkU3RhdGUgPSBMb2FkU3RhdGU6OkVNUFRZOw0KCQlsdWFfU3RhdGUqIG1fU3RhdGUgPSBudWxscHRyOw0KCQlzdGQ6OnN0cmluZyBtX0ZpbGVOYW1lOw0KCQlzdGQ6OnN0cmluZyBtX01vZHVsZU5hbWU7DQoJCWJvb2wgbV9Jc01hbGZ1bmN0aW9uaW5nID0gZmFsc2U7IC8vIHdoZW4gdGhpcyBpcyBzZXQgdG8gdHJ1ZSwgdGhlIHNjcmlwdCB3aWxsIGJlIHVubG9hZGVkIG5leHQgdGljaw0KCQlzdGQ6OnZlY3RvcjxTY3JpcHRDYWxsYmFjaz4gbV9TY3JpcHRDYWxsYmFja3M7DQoJCXN0ZDo6dmVjdG9yPFNjcmlwdENhbGxiYWNrPiBtX1F1ZXVlZFNjcmlwdENhbGxiYWNrczsNCgkJYm9vbCBtX1J1bm5pbmdTY3JpcHRDYWxsYmFja3MgPSBmYWxzZTsNCgkJYm9vbCBtX1J1bm5pbmdSZW5kZXJDYWxsYmFjayA9IGZhbHNlOw0KCQlTY3JpcHRDYWxsYmFjayogbV9DdXJyZW50bHlFeGVjdXRpbmdDYWxsYmFjayA9IG51bGxwdHI7DQoJCXN0ZDo6dW5vcmRlcmVkX21hcDxNZW51RXZlbnQsIHN0ZDo6dmVjdG9yPGludD4+IG1fRXZlbnRIYW5kbGVyczsNCgkJc3RkOjp2ZWN0b3I8c3RkOjp2ZWN0b3I8c3RkOjpzaGFyZWRfcHRyPEx1YVJlc291cmNlPj4+IG1fUmVzb3VyY2VzOyAvLyB5ZXMsIGl0J3MgYSBzaGFyZWQgcG9pbnRlciBzdG9yZWQgaW4gYSB2ZWN0b3Igb2YgcmVzb3VyY2VzIHN0b3JlZCBpbiBhIHZlY3RvciBvZiByZXNvdXJjZSB0eXBlcyBUT0RPOiBjYW4gd2UganVzdCB1c2UgcmF3IHBvaW50ZXJzIG9yIGV2ZW4gc3RvcmUgdGhlIHJlc291cmNlIGRpcmVjdGx5IGluIHRoYXQgYXJyYXk/DQoJCUx1YUNvbmZpZyBtX0NvbmZpZzsNCgkJTHVhVXNlckludGVyZmFjZSBtX0ludGVyZmFjZTsNCgkJDQoJCXN0ZDo6cmVjdXJzaXZlX211dGV4IG1fRXhlY3V0aW9uTG9jazsNCg0KCQlpbnQgUmVzdW1lQ29yb3V0aW5lKGludCBuX2FyZ3MsIGludCBuX3Jlc3VsdHMsIGx1YV9TdGF0ZSogY29yb19zdGF0ZSk7DQoJCXZvaWQgUmVtb3ZlU2NyaXB0Q2FsbGJhY2soU2NyaXB0Q2FsbGJhY2smIGNhbGxiYWNrKTsNCgkJdm9pZCBEaXNhYmxlUmVzb3VyY2VzKCk7DQoJCXZvaWQgRW5hYmxlUmVzb3VyY2VzKCk7DQoNCglwdWJsaWM6DQoJCUx1YVNjcmlwdChzdGQ6OnN0cmluZ192aWV3IGZpbGVfbmFtZSk7DQoJCX5MdWFTY3JpcHQoKTsNCg0KCQlib29sIElzTWFsZnVuY3Rpb25pbmcoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gbV9Jc01hbGZ1bmN0aW9uaW5nOw0KCQl9DQoNCgkJYm9vbCBJc1J1bm5pbmcoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gbV9Mb2FkU3RhdGUgPT0gTG9hZFN0YXRlOjpSVU5OSU5HOw0KCQl9DQoNCgkJTG9hZFN0YXRlIEdldExvYWRTdGF0ZSgpIGNvbnN0DQoJCXsNCgkJCXJldHVybiBtX0xvYWRTdGF0ZTsNCgkJfQ0KDQoJCXZvaWQgU2V0TWFsZnVuY3Rpb25pbmcoKQ0KCQl7DQoJCQltX0lzTWFsZnVuY3Rpb25pbmcgPSB0cnVlOw0KCQl9DQoNCgkJdm9pZCBVbmxvYWQoKTsNCgkJdm9pZCBSZWxvYWQoKTsNCgkJdm9pZCBQYXVzZSgpOw0KCQl2b2lkIFJlc3VtZSgpOw0KDQoJCS8vIFNob3VsZCBvbmx5IGJlIGNhbGxlZCBieSBMdWFNYW5hZ2VyOjpSdW5TY3JpcHRJbXBsDQoJCXZvaWQgTWFya1VubG9hZGVkKCk7DQoNCgkJYm9vbCBTYWZlVG9VbmxvYWQoKTsNCg0KCQlzdGQ6OnN0cmluZ192aWV3IEdldE5hbWUoKQ0KCQl7DQoJCQlyZXR1cm4gbV9Nb2R1bGVOYW1lOw0KCQl9DQoNCgkJc3RkOjpzdHJpbmdfdmlldyBHZXRQYXRoKCkNCgkJew0KCQkJcmV0dXJuIG1fRmlsZU5hbWU7DQoJCX0NCg0KCQl2b2lkIFNldFBhdGgoc3RkOjpzdHJpbmcgcGF0aCkNCgkJew0KCQkJbV9GaWxlTmFtZSA9IHN0ZDo6bW92ZShwYXRoKTsNCgkJfQ0KDQoJCS8vIHdlJ3JlIGd1YXJhbnRlZWQgdG8gaGF2ZSBhIEx1YVNjcmlwdCBmb3IgZWFjaCBsdWFfU3RhdGUsIHNvIHdlIGNhbiByZXR1cm4gaXQgYXMgYSByZWZlcmVuY2UNCgkJc3RhdGljIEx1YVNjcmlwdCYgR2V0U2NyaXB0KGx1YV9TdGF0ZSogc3RhdGUpOw0KDQoJCXZvaWQgQWRkU2NyaXB0Q2FsbGJhY2soaW50IGZ1bmNfaGFuZGxlLCBDYWxsYmFja0FyZyBhcmcgPSB7fSk7DQoNCgkJLy8gbXVzdCBiZSBjYWxsZWQgZnJvbSBhIGNvcm91dGluZQ0KCQl2b2lkIFlpZWxkKGx1YV9TdGF0ZSogc3RhdGUsIGludCBtaWxsaXMgPSAwLCBib29sIGZyb21fY29kZSA9IHRydWUpOw0KDQoJCXZvaWQgVGljaygpOw0KDQoJCVNjcmlwdENhbGxiYWNrKiBHZXRSdW5uaW5nQ2FsbGJhY2soKQ0KCQl7DQoJCQlyZXR1cm4gbV9DdXJyZW50bHlFeGVjdXRpbmdDYWxsYmFjazsNCgkJfQ0KDQoJCWJvb2wgSXNJbnNpZGVSZW5kZXJDYWxsYmFjayhsdWFfU3RhdGUqIHN0YXRlKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gbV9SdW5uaW5nUmVuZGVyQ2FsbGJhY2sgJiYgc3RhdGUgPT0gbV9TdGF0ZTsNCgkJfQ0KDQoJCWJvb2wgSXNJbnNpZGVTY3JpcHRDYWxsYmFjayhsdWFfU3RhdGUqIHN0YXRlKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gbV9DdXJyZW50bHlFeGVjdXRpbmdDYWxsYmFjayAmJiBzdGF0ZSA9PSBtX0N1cnJlbnRseUV4ZWN1dGluZ0NhbGxiYWNrLT5tX0Nvcm9TdGF0ZTsNCgkJfQ0KCQkNCgkJYm9vbCBDYWxsRnVuY3Rpb24oaW50IG5fYXJncywgaW50IG5fcmVzdWx0cywgbHVhX1N0YXRlKiBvdmVycmlkZV9zdGF0ZSA9IG51bGxwdHIpOw0KCQl2b2lkIEFkZEV2ZW50SGFuZGxlcihNZW51RXZlbnQgZXZlbnQsIGludCBoYW5kbGVyKTsNCgkJYm9vbCBEaXNwYXRjaEV2ZW50KE1lbnVFdmVudCBldmVudCwgY29uc3QgRGlzcGF0Y2hFdmVudENhbGxiYWNrJiBhZGRfYXJndW1lbnRzX2NiLCBib29sIGhhbmRsZV9yZXN1bHQgPSBmYWxzZSk7DQoNCgkJLy8gVE9ETzogYWRkIFJlbW92ZVJlc291cmNlDQoJCXZvaWQgQWRkUmVzb3VyY2Uoc3RkOjpzaGFyZWRfcHRyPEx1YVJlc291cmNlPiYmIHJlc291cmNlLCBpbnQgaWR4KTsNCgkJaW50IEdldE51bVJlc291cmNlc09mVHlwZShpbnQgdHlwZSk7DQoJCXN0ZDo6dmVjdG9yPHN0ZDo6c2hhcmVkX3B0cjxMdWFSZXNvdXJjZT4+JiBHZXRBbGxSZXNvdXJjZXNPZlR5cGUoaW50IGlkeCk7DQoNCgkJTHVhVXNlckludGVyZmFjZSYgR2V0VXNlckludGVyZmFjZSgpDQoJCXsNCgkJCXJldHVybiBtX0ludGVyZmFjZTsNCgkJfQ0KDQoJCWx1YV9TdGF0ZSogR2V0U3RhdGUoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gbV9TdGF0ZTsNCgkJfQ0KDQoJCXN0ZDo6cmVjdXJzaXZlX211dGV4JiBHZXRFeGVjdXRpb25Mb2NrKCkNCgkJew0KCQkJcmV0dXJuIG1fRXhlY3V0aW9uTG9jazsNCgkJfQ0KDQoJCS8vIEludm9rZXMgYSByZWdpc3RlcmVkIGZ1bmN0aW9uIHJlZiBmcm9tIGEgbm9uLXNjcmlwdCB0aHJlYWQgKHRoZSBEWA0KCQkvLyByZW5kZXIgdGhyZWFkLCBmb3IgSW1HdWkgZHJhdyBjYWxsYmFja3MpLiBBY3F1aXJlcyBtX0V4ZWN1dGlvbkxvY2sNCgkJLy8gZm9yIG11dHVhbCBleGNsdXNpb24gd2l0aCBUaWNrKCkuIFRoZSBjYWxsYmFjayBtdXN0IG5vdCB5aWVsZC4NCgkJdm9pZCBSdW5SZW5kZXJDYWxsYmFjayhpbnQgZnVuY19yZWYpOw0KCX07DQp9DQo=
+#pragma once
+#include "lua.hpp"
+#include "LuaResource.hpp"
+#include "LuaConfig.hpp"
+#include "LuaUserInterface.hpp"
+
+namespace YimMenu
+{
+	enum class MenuEvent
+	{
+		PlayerMgrInit,
+		PlayerMgrShutdown,
+		PlayerLeave,
+		PlayerJoin,
+		ScriptedGameEventReceived,
+		ChatMessageReceived,
+		Unload,
+		WndProc
+	};
+
+	class LuaScript
+	{
+	public:
+		enum class LoadState
+		{
+			EMPTY,
+			RUNNING,
+			PAUSED,
+			WANT_UNLOAD,
+			WANT_RELOAD,
+			UNLOADED
+		};
+
+		struct ScriptCallback
+		{
+			int m_Coroutine;
+			std::optional<std::chrono::high_resolution_clock::time_point> m_TimeToResume;
+			bool m_LastYieldFromCode;
+			PVOID m_Fiber;
+			PVOID m_ParentFiber;
+			lua_CFunction m_LatentTarget;
+			lua_State* m_CoroState;
+			int m_LastReturnValue;
+			int m_InitialArgs = 0;
+
+			void SetTimeToResume(int millis);
+		};
+
+		using DispatchEventCallback = std::function<int(lua_State* state)>;
+
+	private:
+		LoadState m_LoadState = LoadState::EMPTY;
+		lua_State* m_State = nullptr;
+		std::string m_FileName;
+		std::string m_ModuleName;
+		bool m_IsMalfunctioning = false; // when this is set to true, the script will be unloaded next tick
+		std::vector<ScriptCallback> m_ScriptCallbacks;
+		std::vector<ScriptCallback> m_QueuedScriptCallbacks;
+		bool m_RunningScriptCallbacks = false;
+		bool m_RunningRenderCallback = false;
+		ScriptCallback* m_CurrentlyExecutingCallback = nullptr;
+		std::unordered_map<MenuEvent, std::vector<int>> m_EventHandlers;
+		std::vector<std::vector<std::shared_ptr<LuaResource>>> m_Resources; // yes, it's a shared pointer stored in a vector of resources stored in a vector of resource types TODO: can we just use raw pointers or even store the resource directly in that array?
+		LuaConfig m_Config;
+		LuaUserInterface m_Interface;
+		
+		std::recursive_mutex m_ExecutionLock;
+
+		int ResumeCoroutine(int n_args, int n_results, lua_State* coro_state);
+		void RemoveScriptCallback(ScriptCallback& callback);
+		void DisableResources();
+		void EnableResources();
+
+	public:
+		LuaScript(std::string_view file_name);
+		~LuaScript();
+
+		bool IsMalfunctioning() const
+		{
+			return m_IsMalfunctioning;
+		}
+
+		bool IsRunning() const
+		{
+			return m_LoadState == LoadState::RUNNING;
+		}
+
+		LoadState GetLoadState() const
+		{
+			return m_LoadState;
+		}
+
+		void SetMalfunctioning()
+		{
+			m_IsMalfunctioning = true;
+		}
+
+		void Unload();
+		void Reload();
+		void Pause();
+		void Resume();
+
+		// Should only be called by LuaManager::RunScriptImpl
+		void MarkUnloaded();
+
+		bool SafeToUnload();
+
+		std::string_view GetName()
+		{
+			return m_ModuleName;
+		}
+
+		std::string_view GetPath()
+		{
+			return m_FileName;
+		}
+
+		void SetPath(std::string path)
+		{
+			m_FileName = std::move(path);
+		}
+
+		// we're guaranteed to have a LuaScript for each lua_State, so we can return it as a reference
+		static LuaScript& GetScript(lua_State* state);
+
+		void AddScriptCallback(int func_handle, CallbackArg arg = {});
+
+		// must be called from a coroutine
+		void Yield(lua_State* state, int millis = 0, bool from_code = true);
+
+		void Tick();
+
+		ScriptCallback* GetRunningCallback()
+		{
+			return m_CurrentlyExecutingCallback;
+		}
+
+		bool IsInsideRenderCallback(lua_State* state) const
+		{
+			return m_RunningRenderCallback && state == m_State;
+		}
+
+		bool IsInsideScriptCallback(lua_State* state) const
+		{
+			return m_CurrentlyExecutingCallback && state == m_CurrentlyExecutingCallback->m_CoroState;
+		}
+		
+		bool CallFunction(int n_args, int n_results, lua_State* override_state = nullptr);
+		void AddEventHandler(MenuEvent event, int handler);
+		bool DispatchEvent(MenuEvent event, const DispatchEventCallback& add_arguments_cb, bool handle_result = false);
+
+		// TODO: add RemoveResource
+		void AddResource(std::shared_ptr<LuaResource>&& resource, int idx);
+		int GetNumResourcesOfType(int type);
+		std::vector<std::shared_ptr<LuaResource>>& GetAllResourcesOfType(int idx);
+
+		LuaUserInterface& GetUserInterface()
+		{
+			return m_Interface;
+		}
+
+		lua_State* GetState() const
+		{
+			return m_State;
+		}
+
+		std::recursive_mutex& GetExecutionLock()
+		{
+			return m_ExecutionLock;
+		}
+
+		// Invokes a registered function ref from a non-script thread (the DX
+		// render thread, for ImGui draw callbacks). Acquires m_ExecutionLock
+		// for mutual exclusion with Tick(). The callback must not yield.
+		void RunRenderCallback(int func_ref);
+	};
+}

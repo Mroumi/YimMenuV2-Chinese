@@ -1,1 +1,21 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvUGVyc29uYWxWZWhpY2xlcy5ocHAiCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51CnsKCWNsYXNzIFJlcXVlc3RQZXJzb25hbFZlaGljbGUgOiBwdWJsaWMgQ29tbWFuZAoJewoJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCXsKCQkJaWYgKCEqUG9pbnRlcnMuSXNTZXNzaW9uU3RhcnRlZCkKCQkJCXJldHVybjsKCgkJCVBlcnNvbmFsVmVoaWNsZXM6OkdldEN1cnJlbnQoKS0+UmVxdWVzdCgpOwoJCX0KCX07CgoJc3RhdGljIFJlcXVlc3RQZXJzb25hbFZlaGljbGUgX1JlcXVlc3RQZXJzb25hbFZlaGljbGV7InJlcXVlc3RwdiIsICLor7fmsYLkuKrkurrovb3lhbciLCAi6K+35rGC5L2g5b2T5YmN55qE5Liq5Lq66L295YW344CCIn07Cn0=
+﻿#include "core/commands/Command.hpp"
+#include "game/backend/PersonalVehicles.hpp"
+#include "game/pointers/Pointers.hpp"
+
+namespace YimMenu
+{
+	class RequestPersonalVehicle : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			if (!*Pointers.IsSessionStarted)
+				return;
+
+			PersonalVehicles::GetCurrent()->Request();
+		}
+	};
+
+	static RequestPersonalVehicle _RequestPersonalVehicle{"requestpv", "请求个人载具", "请求你当前的个人载具。"};
+}

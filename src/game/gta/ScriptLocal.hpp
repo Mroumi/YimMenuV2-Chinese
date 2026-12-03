@@ -1,1 +1,77 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGRlZj4NCiNpbmNsdWRlIDx0eXBlX3RyYWl0cz4NCiNpbmNsdWRlIDx0eXBlcy9zY3JpcHQvc2NyVGhyZWFkLmhwcD4NCiNpbmNsdWRlIDxjb3JlL3V0aWwvSm9hYXQuaHBwPg0KI2luY2x1ZGUgPGdhbWUvZ3RhL1NjcmlwdHMuaHBwPg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCWNsYXNzIFNjcmlwdExvY2FsDQoJew0KCXByaXZhdGU6DQoJCXN0ZDo6c2l6ZV90IG1fSW5kZXg7DQoJCXZvaWQqIG1fU3RhY2tQdHI7DQoNCglwdWJsaWM6DQoJCWNvbnN0ZXhwciBTY3JpcHRMb2NhbChzdGQ6OnNpemVfdCBpbmRleCkgOg0KCQkgICAgbV9JbmRleChpbmRleCksDQoJCSAgICBtX1N0YWNrUHRyKG51bGxwdHIpDQoJCXsNCgkJfQ0KDQoJCWNvbnN0ZXhwciBTY3JpcHRMb2NhbCh2b2lkKiBzdGFja1B0ciwgc3RkOjpzaXplX3QgaW5kZXgpIDoNCgkJICAgIG1fSW5kZXgoaW5kZXgpLA0KCQkgICAgbV9TdGFja1B0cihzdGFja1B0cikNCgkJew0KCQl9DQoNCgkJY29uc3RleHByIFNjcmlwdExvY2FsKHJhZ2U6OnNjclRocmVhZCogdGhyZWFkLCBzdGQ6OnNpemVfdCBpbmRleCkgOg0KCQkgICAgU2NyaXB0TG9jYWwodGhyZWFkLT5tX1N0YWNrLCBpbmRleCkNCgkJew0KCQl9DQoNCgkJY29uc3RleHByIFNjcmlwdExvY2FsKGpvYWF0X3Qgc2NyaXB0LCBzdGQ6OnNpemVfdCBpbmRleCkgOg0KCQkgICAgU2NyaXB0TG9jYWwoU2NyaXB0czo6RmluZFNjcmlwdFRocmVhZChzY3JpcHQpLT5tX1N0YWNrLCBpbmRleCkNCgkJew0KCQl9DQoNCgkJY29uc3RleHByIFNjcmlwdExvY2FsIEF0KHN0ZDo6cHRyZGlmZl90IG9mZnNldCkgY29uc3QNCgkJew0KCQkJcmV0dXJuIHttX1N0YWNrUHRyLCBtX0luZGV4ICsgb2Zmc2V0fTsNCgkJfQ0KDQoJCWNvbnN0ZXhwciBTY3JpcHRMb2NhbCBBdChzdGQ6OnB0cmRpZmZfdCBvZmZzZXQsIHN0ZDo6c2l6ZV90IHNpemUpIGNvbnN0DQoJCXsNCgkJCXJldHVybiB7bV9TdGFja1B0ciwgbV9JbmRleCArIDEgKyBvZmZzZXQgKiBzaXplfTsNCgkJfQ0KDQoJCWNvbnN0ZXhwciBTY3JpcHRMb2NhbCBTZXQodm9pZCogc3RhY2tQdHIpDQoJCXsNCgkJCXJldHVybiB7c3RhY2tQdHIsIG1fSW5kZXh9Ow0KCQl9DQoNCgkJLy8gVE9ETzogVW5jb21tZW50IHdoZW4gR1RBVi1DbGFzc2VzIGhhdmUgYmVlbiBhZGRlZA0KCQkvLyBjb25zdGV4cHIgU2NyaXB0TG9jYWwgU2V0KHJhZ2U6OnNjclRocmVhZCogdGhyZWFkKQ0KCQkvLyB7DQoJCS8vICAgICByZXR1cm4geyB0aHJlYWQsIG1fSW5kZXggfTsNCgkJLy8gfQ0KDQoJCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJCXN0ZDo6ZW5hYmxlX2lmX3Q8c3RkOjppc19wb2ludGVyX3Y8VD4sIFQ+IEFzKCkNCgkJew0KCQkJcmV0dXJuIHN0YXRpY19jYXN0PFQ+KEdldCgpKTsNCgkJfQ0KDQoJCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJCXN0ZDo6ZW5hYmxlX2lmX3Q8c3RkOjppc19sdmFsdWVfcmVmZXJlbmNlX3Y8VD4sIFQ+IEFzKCkNCgkJew0KCQkJcmV0dXJuICpzdGF0aWNfY2FzdDxzdGQ6OmFkZF9wb2ludGVyX3Q8c3RkOjpyZW1vdmVfcmVmZXJlbmNlX3Q8VD4+PihHZXQoKSk7DQoJCX0NCg0KCQlib29sIENhbkFjY2VzcygpIGNvbnN0Ow0KDQoJcHJpdmF0ZToNCgkJdm9pZCogR2V0KCkgY29uc3Q7DQoJfTsNCn0=
+#pragma once
+#include <cstddef>
+#include <type_traits>
+#include <types/script/scrThread.hpp>
+#include <core/util/Joaat.hpp>
+#include <game/gta/Scripts.hpp>
+
+namespace YimMenu
+{
+	class ScriptLocal
+	{
+	private:
+		std::size_t m_Index;
+		void* m_StackPtr;
+
+	public:
+		constexpr ScriptLocal(std::size_t index) :
+		    m_Index(index),
+		    m_StackPtr(nullptr)
+		{
+		}
+
+		constexpr ScriptLocal(void* stackPtr, std::size_t index) :
+		    m_Index(index),
+		    m_StackPtr(stackPtr)
+		{
+		}
+
+		constexpr ScriptLocal(rage::scrThread* thread, std::size_t index) :
+		    ScriptLocal(thread->m_Stack, index)
+		{
+		}
+
+		constexpr ScriptLocal(joaat_t script, std::size_t index) :
+		    ScriptLocal(Scripts::FindScriptThread(script)->m_Stack, index)
+		{
+		}
+
+		constexpr ScriptLocal At(std::ptrdiff_t offset) const
+		{
+			return {m_StackPtr, m_Index + offset};
+		}
+
+		constexpr ScriptLocal At(std::ptrdiff_t offset, std::size_t size) const
+		{
+			return {m_StackPtr, m_Index + 1 + offset * size};
+		}
+
+		constexpr ScriptLocal Set(void* stackPtr)
+		{
+			return {stackPtr, m_Index};
+		}
+
+		// TODO: Uncomment when GTAV-Classes have been added
+		// constexpr ScriptLocal Set(rage::scrThread* thread)
+		// {
+		//     return { thread, m_Index };
+		// }
+
+		template<typename T>
+		std::enable_if_t<std::is_pointer_v<T>, T> As()
+		{
+			return static_cast<T>(Get());
+		}
+
+		template<typename T>
+		std::enable_if_t<std::is_lvalue_reference_v<T>, T> As()
+		{
+			return *static_cast<std::add_pointer_t<std::remove_reference_t<T>>>(Get());
+		}
+
+		bool CanAccess() const;
+
+	private:
+		void* Get() const;
+	};
+}

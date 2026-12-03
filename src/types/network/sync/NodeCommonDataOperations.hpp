@@ -1,1 +1,29 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3MgZGF0Qml0QnVmZmVyOw0KCWNsYXNzIG5ldFN5bmNEYXRhTm9kZTsNCn0NCg0KY2xhc3MgTm9kZUNvbW1vbkRhdGFPcGVyYXRpb25zDQp7DQpwdWJsaWM6DQoJdmlydHVhbCB+Tm9kZUNvbW1vbkRhdGFPcGVyYXRpb25zKCkgPSBkZWZhdWx0Ow0KCXZpcnR1YWwgdm9pZCBSZWFkRnJvbUJ1ZmZlcihyYWdlOjpuZXRTeW5jRGF0YU5vZGUqIG5vZGUpIHt9OyAvLyAweDA4DQoJdmlydHVhbCB2b2lkIFdyaXRlVG9CdWZmZXIocmFnZTo6bmV0U3luY0RhdGFOb2RlKiBub2RlKSB7fTsgIC8vIDB4MTANCgl2aXJ0dWFsIHZvaWQgVW5rKCkge307ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gMHgxOA0KCXZpcnR1YWwgaW50IENhbGN1bGF0ZVNpemUocmFnZTo6bmV0U3luY0RhdGFOb2RlKiBub2RlKQ0KCXsNCgkJcmV0dXJuIDA7DQoJfTsgLy8gMHgyMA0KCXZpcnR1YWwgaW50IENhbGN1bGF0ZVNpemUyKHJhZ2U6Om5ldFN5bmNEYXRhTm9kZSogbm9kZSkNCgl7DQoJCXJldHVybiAwOw0KCX07IC8vIDB4MjgNCgl2aXJ0dWFsIHZvaWQgTG9nU3luY0RhdGEocmFnZTo6bmV0U3luY0RhdGFOb2RlKiBub2RlKSB7fTsgIC8vIDB4MzANCgl2aXJ0dWFsIHZvaWQgTG9nU3luY0RhdGEyKHJhZ2U6Om5ldFN5bmNEYXRhTm9kZSogbm9kZSkge307IC8vIDB4MzgNCg0KCXJhZ2U6OmRhdEJpdEJ1ZmZlciogbV9CdWZmZXI7DQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoTm9kZUNvbW1vbkRhdGFPcGVyYXRpb25zKSA9PSAweDEwKTs=
+#pragma once
+
+namespace rage
+{
+	class datBitBuffer;
+	class netSyncDataNode;
+}
+
+class NodeCommonDataOperations
+{
+public:
+	virtual ~NodeCommonDataOperations() = default;
+	virtual void ReadFromBuffer(rage::netSyncDataNode* node) {}; // 0x08
+	virtual void WriteToBuffer(rage::netSyncDataNode* node) {};  // 0x10
+	virtual void Unk() {};                                       // 0x18
+	virtual int CalculateSize(rage::netSyncDataNode* node)
+	{
+		return 0;
+	}; // 0x20
+	virtual int CalculateSize2(rage::netSyncDataNode* node)
+	{
+		return 0;
+	}; // 0x28
+	virtual void LogSyncData(rage::netSyncDataNode* node) {};  // 0x30
+	virtual void LogSyncData2(rage::netSyncDataNode* node) {}; // 0x38
+
+	rage::datBitBuffer* m_Buffer;
+};
+static_assert(sizeof(NodeCommonDataOperations) == 0x10);

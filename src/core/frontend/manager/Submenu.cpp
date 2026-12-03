@@ -1,1 +1,61 @@
-I2luY2x1ZGUgIlN1Ym1lbnUuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCXZvaWQgU3VibWVudTo6U2V0QWN0aXZlQ2F0ZWdvcnkoY29uc3Qgc3RkOjpzaGFyZWRfcHRyPENhdGVnb3J5PiBjYXRlZ29yeSkNCgl7DQoJCW1fQWN0aXZlQ2F0ZWdvcnkgPSBjYXRlZ29yeTsNCgl9DQoNCgl2b2lkIFN1Ym1lbnU6OkFkZENhdGVnb3J5KHN0ZDo6c2hhcmVkX3B0cjxDYXRlZ29yeT4mJiBjYXRlZ29yeSkNCgl7DQoJCWlmICghbV9BY3RpdmVDYXRlZ29yeSkNCgkJCW1fQWN0aXZlQ2F0ZWdvcnkgPSBjYXRlZ29yeTsNCg0KCQltX0NhdGVnb3JpZXMucHVzaF9iYWNrKHN0ZDo6bW92ZShjYXRlZ29yeSkpOw0KCX0NCg0KCXZvaWQgU3VibWVudTo6UmVtb3ZlQ2F0ZWdvcnkoY29uc3Qgc3RkOjpzaGFyZWRfcHRyPENhdGVnb3J5PiYgY2F0ZWdvcnkpDQoJew0KCQlzdGQ6OmVyYXNlKG1fQ2F0ZWdvcmllcywgY2F0ZWdvcnkpOw0KCQlpZiAobV9BY3RpdmVDYXRlZ29yeSA9PSBjYXRlZ29yeSkNCgkJCW1fQWN0aXZlQ2F0ZWdvcnkgPSBtX0NhdGVnb3JpZXMuZW1wdHkoKSA/IG51bGxwdHIgOiBtX0NhdGVnb3JpZXMuZnJvbnQoKTsNCgl9DQoNCgl2b2lkIFN1Ym1lbnU6OkRyYXdDYXRlZ29yeVNlbGVjdG9ycygpDQoJew0KCQlmb3IgKGF1dG8mIGNhdGVnb3J5IDogbV9DYXRlZ29yaWVzKQ0KCQl7DQoJCQlpZiAoY2F0ZWdvcnkpDQoJCQl7DQoJCQkJYXV0byYgc3R5bGUgPSBJbUd1aTo6R2V0U3R5bGUoKTsNCgkJCQlhdXRvIGNvbG9yID0gc3R5bGUuQ29sb3JzW0ltR3VpQ29sX0J1dHRvbl07DQoJCQkJY29sb3IudyAtPSAwLjU7DQoNCgkJCQlhdXRvIGFjdGl2ZSA9IGNhdGVnb3J5ID09IEdldEFjdGl2ZUNhdGVnb3J5KCk7DQoNCgkJCQlpZiAoIWFjdGl2ZSkNCgkJCQkJSW1HdWk6OlB1c2hTdHlsZUNvbG9yKEltR3VpQ29sX0J1dHRvbiwgY29sb3IpOw0KDQoJCQkJaWYgKEltR3VpOjpCdXR0b24oY2F0ZWdvcnktPm1fTmFtZS5kYXRhKCksIEltVmVjMihjYXRlZ29yeS0+R2V0TGVuZ3RoKCksIDM1KSkpDQoJCQkJew0KCQkJCQlTZXRBY3RpdmVDYXRlZ29yeShjYXRlZ29yeSk7DQoJCQkJfQ0KDQoJCQkJaWYgKCFhY3RpdmUpDQoJCQkJCUltR3VpOjpQb3BTdHlsZUNvbG9yKCk7DQoNCgkJCQlpZiAobV9DYXRlZ29yaWVzLmJhY2soKSAhPSBjYXRlZ29yeSkNCgkJCQkJSW1HdWk6OlNhbWVMaW5lKCk7DQoJCQl9DQoJCX0NCgl9DQoNCgl2b2lkIFN1Ym1lbnU6OkRyYXcoKQ0KCXsNCgkJaWYgKG1fQWN0aXZlQ2F0ZWdvcnkpDQoJCXsNCgkJCW1fQWN0aXZlQ2F0ZWdvcnktPkRyYXcoKTsNCgkJfQ0KCX0NCn0=
+#include "Submenu.hpp"
+
+namespace YimMenu
+{
+	void Submenu::SetActiveCategory(const std::shared_ptr<Category> category)
+	{
+		m_ActiveCategory = category;
+	}
+
+	void Submenu::AddCategory(std::shared_ptr<Category>&& category)
+	{
+		if (!m_ActiveCategory)
+			m_ActiveCategory = category;
+
+		m_Categories.push_back(std::move(category));
+	}
+
+	void Submenu::RemoveCategory(const std::shared_ptr<Category>& category)
+	{
+		std::erase(m_Categories, category);
+		if (m_ActiveCategory == category)
+			m_ActiveCategory = m_Categories.empty() ? nullptr : m_Categories.front();
+	}
+
+	void Submenu::DrawCategorySelectors()
+	{
+		for (auto& category : m_Categories)
+		{
+			if (category)
+			{
+				auto& style = ImGui::GetStyle();
+				auto color = style.Colors[ImGuiCol_Button];
+				color.w -= 0.5;
+
+				auto active = category == GetActiveCategory();
+
+				if (!active)
+					ImGui::PushStyleColor(ImGuiCol_Button, color);
+
+				if (ImGui::Button(category->m_Name.data(), ImVec2(category->GetLength(), 35)))
+				{
+					SetActiveCategory(category);
+				}
+
+				if (!active)
+					ImGui::PopStyleColor();
+
+				if (m_Categories.back() != category)
+					ImGui::SameLine();
+			}
+		}
+	}
+
+	void Submenu::Draw()
+	{
+		if (m_ActiveCategory)
+		{
+			m_ActiveCategory->Draw();
+		}
+	}
+}

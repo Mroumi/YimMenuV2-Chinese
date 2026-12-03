@@ -1,1 +1,65 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJc3RhdGljIGlubGluZSBmbG9hdCBtX0NhcmRTaXplWCA9IDM1MC5mOw0KCXN0YXRpYyBpbmxpbmUgZmxvYXQgbV9DYXJkU2l6ZVkgPSAxMDAuZjsNCglzdGF0aWMgaW5saW5lIGZsb2F0IG1fQ2FyZEFuaW1hdGlvblNwZWVkID0gNTAuZjsNCg0KCWVudW0gY2xhc3MgTm90aWZpY2F0aW9uVHlwZQ0KCXsNCgkJSW5mbywNCgkJU3VjY2VzcywNCgkJV2FybmluZywNCgkJRXJyb3INCgl9Ow0KDQoJc3RydWN0IE5vdGlmaWNhdGlvbg0KCXsNCgkJTm90aWZpY2F0aW9uVHlwZSBtX1R5cGU7DQoJCXN0ZDo6c3RyaW5nIG1fVGl0bGU7DQoJCXN0ZDo6c3RyaW5nIG1fTWVzc2FnZTsNCgkJc3RkOjpjaHJvbm86OnRpbWVfcG9pbnQ8c3RkOjpjaHJvbm86OnN5c3RlbV9jbG9jaz4gbV9DcmVhdGVkT247DQoJCWludCBtX0R1cmF0aW9uOw0KCQlzdGQ6OmZ1bmN0aW9uPHZvaWQoKT4gbV9Db250ZXh0RnVuYzsNCgkJc3RkOjpzdHJpbmcgbV9Db250ZXh0RnVuY05hbWU7DQoJCWZsb2F0IG1fQW5pbWF0aW9uT2Zmc2V0ID0gLW1fQ2FyZFNpemVYOw0KCQlib29sIG1fRXJhc2luZyA9IGZhbHNlOw0KCQlzdGQ6OnVpbnQzMl90IG1fSWRlbnRpZmllcjsNCgl9Ow0KDQoJY2xhc3MgTm90aWZpY2F0aW9ucw0KCXsNCglwcml2YXRlOg0KCQlzdGQ6OnVub3JkZXJlZF9tYXA8c3RkOjpzdHJpbmcsIE5vdGlmaWNhdGlvbj4gbV9Ob3RpZmljYXRpb25zID0ge307DQoJCXN0ZDo6bXV0ZXggbV9tdXRleDsNCg0KCQkvLyBkdXJhdGlvbiBpcyBpbiBtaWxsaXNlY29uZHMNCgkJTm90aWZpY2F0aW9uIFNob3dJbXBsKHN0ZDo6c3RyaW5nIHRpdGxlLCBzdGQ6OnN0cmluZyBtZXNzYWdlLCBOb3RpZmljYXRpb25UeXBlIHR5cGUsIGludCBkdXJhdGlvbiwgc3RkOjpmdW5jdGlvbjx2b2lkKCk+IGNvbnRleHRfZnVuY3Rpb24sIHN0ZDo6c3RyaW5nIGNvbnRleHRfZnVuY3Rpb25fbmFtZSk7DQoJCXZvaWQgRHJhd0ltcGwoKTsNCgkJYm9vbCBFcmFzZUltcGwoTm90aWZpY2F0aW9uIG5vdGlmaWNhdGlvbik7DQoNCgkJc3RhdGljIE5vdGlmaWNhdGlvbnMmIEdldEluc3RhbmNlKCkNCgkJew0KCQkJc3RhdGljIE5vdGlmaWNhdGlvbnMgaW5zdGFuY2U7DQoJCQlyZXR1cm4gaW5zdGFuY2U7DQoJCX0NCg0KCXB1YmxpYzoNCgkJc3RhdGljIE5vdGlmaWNhdGlvbiBTaG93KHN0ZDo6c3RyaW5nIHRpdGxlLCBzdGQ6OnN0cmluZyBtZXNzYWdlLCBOb3RpZmljYXRpb25UeXBlIHR5cGUgPSBOb3RpZmljYXRpb25UeXBlOjpJbmZvLCBpbnQgZHVyYXRpb24gPSA1MDAwLCBzdGQ6OmZ1bmN0aW9uPHZvaWQoKT4gY29udGV4dF9mdW5jdGlvbiA9IG51bGxwdHIsIHN0ZDo6c3RyaW5nIGNvbnRleHRfZnVuY3Rpb25fbmFtZSA9ICIiKQ0KCQl7DQoJCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5TaG93SW1wbCh0aXRsZSwgbWVzc2FnZSwgdHlwZSwgZHVyYXRpb24sIGNvbnRleHRfZnVuY3Rpb24sIGNvbnRleHRfZnVuY3Rpb25fbmFtZSk7DQoJCX0NCg0KCQlzdGF0aWMgdm9pZCBEcmF3KCkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5EcmF3SW1wbCgpOw0KCQl9DQoNCgkJc3RhdGljIGJvb2wgRXJhc2UoTm90aWZpY2F0aW9uIG5vdGlmaWNhdGlvbikNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkuRXJhc2VJbXBsKG5vdGlmaWNhdGlvbik7DQoJCX0NCgl9Ow0KDQp9
+#pragma once
+
+namespace YimMenu
+{
+	static inline float m_CardSizeX = 350.f;
+	static inline float m_CardSizeY = 100.f;
+	static inline float m_CardAnimationSpeed = 50.f;
+
+	enum class NotificationType
+	{
+		Info,
+		Success,
+		Warning,
+		Error
+	};
+
+	struct Notification
+	{
+		NotificationType m_Type;
+		std::string m_Title;
+		std::string m_Message;
+		std::chrono::time_point<std::chrono::system_clock> m_CreatedOn;
+		int m_Duration;
+		std::function<void()> m_ContextFunc;
+		std::string m_ContextFuncName;
+		float m_AnimationOffset = -m_CardSizeX;
+		bool m_Erasing = false;
+		std::uint32_t m_Identifier;
+	};
+
+	class Notifications
+	{
+	private:
+		std::unordered_map<std::string, Notification> m_Notifications = {};
+		std::mutex m_mutex;
+
+		// duration is in milliseconds
+		Notification ShowImpl(std::string title, std::string message, NotificationType type, int duration, std::function<void()> context_function, std::string context_function_name);
+		void DrawImpl();
+		bool EraseImpl(Notification notification);
+
+		static Notifications& GetInstance()
+		{
+			static Notifications instance;
+			return instance;
+		}
+
+	public:
+		static Notification Show(std::string title, std::string message, NotificationType type = NotificationType::Info, int duration = 5000, std::function<void()> context_function = nullptr, std::string context_function_name = "")
+		{
+			return GetInstance().ShowImpl(title, message, type, duration, context_function, context_function_name);
+		}
+
+		static void Draw()
+		{
+			GetInstance().DrawImpl();
+		}
+
+		static bool Erase(Notification notification)
+		{
+			return GetInstance().EraseImpl(notification);
+		}
+	};
+
+}

@@ -1,1 +1,45 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiUGxheWVyLmhwcCINCg0KI2luY2x1ZGUgInR5cGVzL3JhZ2UvZGF0Qml0QnVmZmVyLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL25ldE1lc3NhZ2UuaHBwIg0KDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgUGFja2V0DQoJew0KCQljaGFyIG1fRGF0YVsweDQwMF17fTsNCgkJcmFnZTo6ZGF0Qml0QnVmZmVyIG1fQnVmZmVyOw0KDQoJcHVibGljOg0KCQlQYWNrZXQoKTsNCgkJdm9pZCBTZW5kKHVpbnQzMl90IG1zZ19pZCwgYm9vbCByZWxpYWJsZSA9IHRydWUpOw0KDQoJCWlubGluZSBvcGVyYXRvciByYWdlOjpkYXRCaXRCdWZmZXImKCkNCgkJew0KCQkJcmV0dXJuIG1fQnVmZmVyOw0KCQl9DQoNCgkJaW5saW5lIHJhZ2U6OmRhdEJpdEJ1ZmZlciYgR2V0QnVmZmVyKCkNCgkJew0KCQkJcmV0dXJuIG1fQnVmZmVyOw0KCQl9DQoNCgkJaW5saW5lIHZvaWQgV3JpdGVNZXNzYWdlSGVhZGVyKHJhZ2U6Om5ldE1lc3NhZ2U6OlR5cGUgbWVzc2FnZSkNCgkJew0KCQkJR2V0QnVmZmVyKCkuV3JpdGU8aW50PigweDMyNDYsIDE0KTsNCgkJCWlmICgoaW50KW1lc3NhZ2UgPiAweEZGKQ0KCQkJew0KCQkJCUdldEJ1ZmZlcigpLldyaXRlPGJvb2w+KHRydWUsIDEpOw0KCQkJCUdldEJ1ZmZlcigpLldyaXRlPHJhZ2U6Om5ldE1lc3NhZ2U6OlR5cGU+KG1lc3NhZ2UsIDE2KTsNCgkJCX0NCgkJCWVsc2UNCgkJCXsNCgkJCQlHZXRCdWZmZXIoKS5Xcml0ZTxib29sPihmYWxzZSwgMSk7DQoJCQkJR2V0QnVmZmVyKCkuV3JpdGU8cmFnZTo6bmV0TWVzc2FnZTo6VHlwZT4obWVzc2FnZSwgOCk7DQoJCQl9DQoJCX0NCgl9Ow0KDQp9
+#pragma once
+#include "Player.hpp"
+
+#include "types/rage/datBitBuffer.hpp"
+#include "types/network/netMessage.hpp"
+
+
+namespace YimMenu
+{
+	class Packet
+	{
+		char m_Data[0x400]{};
+		rage::datBitBuffer m_Buffer;
+
+	public:
+		Packet();
+		void Send(uint32_t msg_id, bool reliable = true);
+
+		inline operator rage::datBitBuffer&()
+		{
+			return m_Buffer;
+		}
+
+		inline rage::datBitBuffer& GetBuffer()
+		{
+			return m_Buffer;
+		}
+
+		inline void WriteMessageHeader(rage::netMessage::Type message)
+		{
+			GetBuffer().Write<int>(0x3246, 14);
+			if ((int)message > 0xFF)
+			{
+				GetBuffer().Write<bool>(true, 1);
+				GetBuffer().Write<rage::netMessage::Type>(message, 16);
+			}
+			else
+			{
+				GetBuffer().Write<bool>(false, 1);
+				GetBuffer().Write<rage::netMessage::Type>(message, 8);
+			}
+		}
+	};
+
+}

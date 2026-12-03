@@ -1,1 +1,44 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiVUlJdGVtLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgljbGFzcyBDYXRlZ29yeQ0KCXsNCglwdWJsaWM6DQoJCWNvbnN0ZXhwciBDYXRlZ29yeShzdGQ6OnN0cmluZ192aWV3IG5hbWUpIDoNCgkJICAgIG1fTmFtZShuYW1lKQ0KCQl7DQoJCX0NCg0KCQl2b2lkIEFkZEl0ZW0oc3RkOjpzaGFyZWRfcHRyPFVJSXRlbT4mJiBpdGVtKQ0KCQl7DQoJCQltX0l0ZW1zLnB1c2hfYmFjayhzdGQ6Om1vdmUoaXRlbSkpOw0KCQl9DQoNCgkJdm9pZCBQcmVwZW5kSXRlbShzdGQ6OnNoYXJlZF9wdHI8VUlJdGVtPiYmIGl0ZW0pDQoJCXsNCgkJCW1fSXRlbXMuaW5zZXJ0KG1fSXRlbXMuYmVnaW4oKSwgc3RkOjptb3ZlKGl0ZW0pKTsNCgkJfQ0KDQoJCXZvaWQgUmVtb3ZlSXRlbShjb25zdCBzdGQ6OnNoYXJlZF9wdHI8VUlJdGVtPiYgaXRlbSkNCgkJew0KCQkJc3RkOjplcmFzZShtX0l0ZW1zLCBpdGVtKTsNCgkJfQ0KDQoJCWNvbnN0IHN0ZDo6dmVjdG9yPHN0ZDo6c2hhcmVkX3B0cjxVSUl0ZW0+PiYgR2V0SXRlbXMoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gbV9JdGVtczsNCgkJfQ0KDQoJCXZvaWQgRHJhdygpOw0KCQlpbnQgR2V0TGVuZ3RoKCk7DQoNCglwcml2YXRlOg0KCQlzdGQ6OnZlY3RvcjxzdGQ6OnNoYXJlZF9wdHI8VUlJdGVtPj4gbV9JdGVtczsNCgkJc3RkOjpvcHRpb25hbDxpbnQ+IG1fTGVuZ3RoOw0KDQoJcHVibGljOg0KCQlzdGQ6OnN0cmluZyBtX05hbWU7DQoJfTsNCn0=
+#pragma once
+#include "UIItem.hpp"
+
+namespace YimMenu
+{
+	class Category
+	{
+	public:
+		constexpr Category(std::string_view name) :
+		    m_Name(name)
+		{
+		}
+
+		void AddItem(std::shared_ptr<UIItem>&& item)
+		{
+			m_Items.push_back(std::move(item));
+		}
+
+		void PrependItem(std::shared_ptr<UIItem>&& item)
+		{
+			m_Items.insert(m_Items.begin(), std::move(item));
+		}
+
+		void RemoveItem(const std::shared_ptr<UIItem>& item)
+		{
+			std::erase(m_Items, item);
+		}
+
+		const std::vector<std::shared_ptr<UIItem>>& GetItems() const
+		{
+			return m_Items;
+		}
+
+		void Draw();
+		int GetLength();
+
+	private:
+		std::vector<std::shared_ptr<UIItem>> m_Items;
+		std::optional<int> m_Length;
+
+	public:
+		std::string m_Name;
+	};
+}

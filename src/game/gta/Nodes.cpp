@@ -1,1 +1,515 @@
-I2luY2x1ZGUgIk5vZGVzLmhwcCINCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3N5bmMvbmV0U3luY1RyZWUuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCVN5bmNOb2RlSWQmIE5vZGVzOjpGaW5kSW1wbCh1aW50cHRyX3QgYWRkcikNCgl7DQoJCXJldHVybiBtX0ZpbmRlci5tX1N5bmNOb2RlTWFwW2FkZHJdOw0KCX0NCg0KCXZvaWQgTm9kZXM6OkluaXRJbXBsKCkNCgl7DQoJCXN0ZDo6dW5vcmRlcmVkX3NldDxTeW5jTm9kZUlkPiB2aXN0ZWROb2RlSWRzOw0KCQlmb3IgKGludCBpID0gKGludClyYWdlOjpuZXRPYmplY3Q6OlR5cGU6OkFVVE9NT0JJTEU7IGkgPCAoaW50KXJhZ2U6Om5ldE9iamVjdDo6VHlwZTo6TUFYOyBpKyspDQoJCXsNCgkJCXJhZ2U6Om5ldFN5bmNUcmVlKiB0cmVlID0gUG9pbnRlcnMuR2V0U3luY1RyZWVGb3JUeXBlKG51bGxwdHIsIGkpOw0KDQoJCQlpZiAodHJlZS0+bV9DaGlsZE5vZGVDb3VudCAhPSBtX0ZpbmRlci5tX1N5bmNUcmVlTm9kZUlkc01hcFtpXS5zaXplKCkpDQoJCQl7DQoJCQkJTE9HKEZBVEFMKSA8PCAiQ2FjaGUgbm9kZXMgZmFpbGVkICIgPDwgaSA8PCAiICIgPDwgdHJlZS0+bV9DaGlsZE5vZGVDb3VudCA8PCAiICE9ICIgPDwgbV9GaW5kZXIubV9TeW5jVHJlZU5vZGVJZHNNYXBbaV0uc2l6ZSgpOw0KDQoJCQkJdGhyb3cgc3RkOjpydW50aW1lX2Vycm9yKCJGYWlsZWQgdG8gY2FjaGUgbm9kZXMiKTsNCgkJCX0NCg0KCQkJZm9yIChpbnQgaiA9IDA7IGogPCB0cmVlLT5tX0NoaWxkTm9kZUNvdW50OyBqKyspDQoJCQl7DQoJCQkJY29uc3QgdWludHB0cl90IGFkZHIgPSAodWludHB0cl90KXRyZWUtPm1fQ2hpbGROb2Rlc1tqXTsNCg0KCQkJCWNvbnN0IFN5bmNOb2RlSWQgbm9kZV9pZCA9IG1fRmluZGVyLm1fU3luY1RyZWVOb2RlSWRzTWFwW2ldW2pdOw0KDQoJCQkJbV9GaW5kZXIubV9TeW5jTm9kZU1hcC5lbXBsYWNlKGFkZHIsIG5vZGVfaWQpOw0KDQoJCQkJaWYgKCF2aXN0ZWROb2RlSWRzLmNvbnRhaW5zKG5vZGVfaWQpKQ0KCQkJCXsNCgkJCQkJbV9GaW5kZXIubV9HbG9iYWxOb2RlSWRzLnB1c2hfYmFjayhub2RlX2lkKTsNCgkJCQkJdmlzdGVkTm9kZUlkcy5pbnNlcnQobm9kZV9pZCk7DQoJCQkJfQ0KCQkJfQ0KCQl9DQoNCgkJbV9Jbml0aWFsaXplZCA9IHRydWU7DQoJfQ0KDQoJU3luY05vZGVGaW5kZXI6OlN5bmNOb2RlRmluZGVyKCkNCgl7DQoJCW1fU3luY1RyZWVOb2RlSWRzTWFwID0gew0KCQkgICAgew0KCQkgICAgICAgIC8vIEFVVE9NT0JJTEUNCgkJICAgICAgICB7DQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVDcmVhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ0F1dG9tb2JpbGVDcmVhdGlvbkRhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDR2xvYmFsRmxhZ3NEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNEeW5hbWljRW50aXR5R2FtZVN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlR2FtZVN0YXRlRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNFbnRpdHlTY3JpcHRHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbFNjcmlwdEdhbWVTdGF0ZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVTY3JpcHRHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNFbnRpdHlTY3JpcHRJbmZvRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbEF0dGFjaERhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVBcHBlYXJhbmNlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZURhbWFnZVN0YXR1c0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVDb21wb25lbnRSZXNlcnZhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVIZWFsdGhEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlVGFza0RhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDU2VjdG9yRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDU2VjdG9yUG9zaXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNFbnRpdHlPcmllbnRhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsVmVsb2NpdHlEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlQW5nVmVsb2NpdHlEYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVTdGVlcmluZ0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVDb250cm9sRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZUdhZGdldERhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDTWlncmF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxNaWdyYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbFNjcmlwdE1pZ3JhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVQcm94aW1pdHlNaWdyYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgIH0sDQoJCSAgICAgICAgLy8gQklLRQ0KCQkgICAgICAgIHsNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZUNyZWF0aW9uRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNHbG9iYWxGbGFnc0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ0R5bmFtaWNFbnRpdHlHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbEdhbWVTdGF0ZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNCaWtlR2FtZVN0YXRlRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNFbnRpdHlTY3JpcHRHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbFNjcmlwdEdhbWVTdGF0ZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVTY3JpcHRHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNFbnRpdHlTY3JpcHRJbmZvRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbEF0dGFjaERhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVBcHBlYXJhbmNlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZURhbWFnZVN0YXR1c0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVDb21wb25lbnRSZXNlcnZhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVIZWFsdGhEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlVGFza0RhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDU2VjdG9yRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDU2VjdG9yUG9zaXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNFbnRpdHlPcmllbnRhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsVmVsb2NpdHlEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlQW5nVmVsb2NpdHlEYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVTdGVlcmluZ0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVDb250cm9sRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZUdhZGdldERhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDTWlncmF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxNaWdyYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbFNjcmlwdE1pZ3JhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVQcm94aW1pdHlNaWdyYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgIH0sDQoJCSAgICAgICAgLy8gQk9BVA0KCQkgICAgICAgIHsNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZUNyZWF0aW9uRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNHbG9iYWxGbGFnc0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ0R5bmFtaWNFbnRpdHlHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbEdhbWVTdGF0ZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNCb2F0R2FtZVN0YXRlRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNFbnRpdHlTY3JpcHRHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbFNjcmlwdEdhbWVTdGF0ZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVTY3JpcHRHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNFbnRpdHlTY3JpcHRJbmZvRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbEF0dGFjaERhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVBcHBlYXJhbmNlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZURhbWFnZVN0YXR1c0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVDb21wb25lbnRSZXNlcnZhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVIZWFsdGhEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlVGFza0RhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDU2VjdG9yRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDU2VjdG9yUG9zaXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNFbnRpdHlPcmllbnRhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsVmVsb2NpdHlEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlQW5nVmVsb2NpdHlEYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVTdGVlcmluZ0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVDb250cm9sRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZUdhZGdldERhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDTWlncmF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxNaWdyYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbFNjcmlwdE1pZ3JhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVQcm94aW1pdHlNaWdyYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgIH0sDQoJCSAgICAgICAgLy8gRE9PUg0KCQkgICAgICAgIHsNCgkJICAgICAgICAgICAgeyJDRG9vckNyZWF0aW9uRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNHbG9iYWxGbGFnc0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ0Rvb3JTY3JpcHRJbmZvRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDRG9vclNjcmlwdEdhbWVTdGF0ZURhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDRG9vck1vdmVtZW50RGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNNaWdyYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbFNjcmlwdE1pZ3JhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgfSwNCgkJICAgICAgICAvLyBIRUxJDQoJCSAgICAgICAgew0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlQ3JlYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNBdXRvbW9iaWxlQ3JlYXRpb25EYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ0dsb2JhbEZsYWdzRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDRHluYW1pY0VudGl0eUdhbWVTdGF0ZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsR2FtZVN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZUdhbWVTdGF0ZURhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDRW50aXR5U2NyaXB0R2FtZVN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxTY3JpcHRHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlU2NyaXB0R2FtZVN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDRW50aXR5U2NyaXB0SW5mb0RhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxBdHRhY2hEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlQXBwZWFyYW5jZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVEYW1hZ2VTdGF0dXNEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlQ29tcG9uZW50UmVzZXJ2YXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlSGVhbHRoRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZVRhc2tEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNIZWxpSGVhbHRoRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNTZWN0b3JEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNTZWN0b3JQb3NpdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ0VudGl0eU9yaWVudGF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxWZWxvY2l0eURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVBbmdWZWxvY2l0eURhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZVN0ZWVyaW5nRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZUNvbnRyb2xEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlR2FkZ2V0RGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDSGVsaUNvbnRyb2xEYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ01pZ3JhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsTWlncmF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxTY3JpcHRNaWdyYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlUHJveGltaXR5TWlncmF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICB9LA0KCQkgICAgICAgIC8vIE9CSkVDVA0KCQkgICAgICAgIHsNCgkJICAgICAgICAgICAgeyJDT2JqZWN0Q3JlYXRpb25EYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ0dsb2JhbEZsYWdzRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDRHluYW1pY0VudGl0eUdhbWVTdGF0ZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsR2FtZVN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDT2JqZWN0R2FtZVN0YXRlRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNFbnRpdHlTY3JpcHRHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbFNjcmlwdEdhbWVTdGF0ZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ09iamVjdFNjcmlwdEdhbWVTdGF0ZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ0VudGl0eVNjcmlwdEluZm9EYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsQXR0YWNoRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxIZWFsdGhEYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ1NlY3RvckRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ09iamVjdFNlY3RvclBvc05vZGUifSwNCgkJICAgICAgICAgICAgeyJDT2JqZWN0T3JpZW50YXRpb25Ob2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsVmVsb2NpdHlEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbEFuZ1ZlbG9jaXR5RGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNNaWdyYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbE1pZ3JhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsU2NyaXB0TWlncmF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICB9LA0KCQkgICAgICAgIC8vIFBFRA0KCQkgICAgICAgIHsNCgkJICAgICAgICAgICAgeyJDUGVkQ3JlYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQZWRTY3JpcHRDcmVhdGlvbkRhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDR2xvYmFsRmxhZ3NEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNEeW5hbWljRW50aXR5R2FtZVN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQZWRHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQZWRDb21wb25lbnRSZXNlcnZhdGlvbkRhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDRW50aXR5U2NyaXB0R2FtZVN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxTY3JpcHRHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQZWRTY3JpcHRHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNFbnRpdHlTY3JpcHRJbmZvRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNQZWRBdHRhY2hEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQZWRIZWFsdGhEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQZWRNb3ZlbWVudEdyb3VwRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGVkQUlEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQZWRBcHBlYXJhbmNlRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNQZWRPcmllbnRhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZE1vdmVtZW50RGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNQZWRUYXNrVHJlZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZFRhc2tTcGVjaWZpY0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZFRhc2tTcGVjaWZpY0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZFRhc2tTcGVjaWZpY0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZFRhc2tTcGVjaWZpY0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZFRhc2tTcGVjaWZpY0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZFRhc2tTcGVjaWZpY0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZFRhc2tTcGVjaWZpY0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZFRhc2tTcGVjaWZpY0RhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDU2VjdG9yRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGVkU2VjdG9yUG9zTWFwTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQZWRTZWN0b3JQb3NOYXZNZXNoTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ01pZ3JhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsTWlncmF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxTY3JpcHRNaWdyYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQZWRJbnZlbnRvcnlEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQZWRUYXNrU2VxdWVuY2VEYXRhTm9kZSJ9LA0KCQkgICAgICAgIH0sDQoJCSAgICAgICAgLy8gUElDS1VQDQoJCSAgICAgICAgew0KCQkgICAgICAgICAgICB7IkNQaWNrdXBDcmVhdGlvbkRhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDR2xvYmFsRmxhZ3NEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNEeW5hbWljRW50aXR5R2FtZVN0YXRlRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNQaWNrdXBTY3JpcHRHYW1lU3RhdGVOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsR2FtZVN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDRW50aXR5U2NyaXB0R2FtZVN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxTY3JpcHRHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNFbnRpdHlTY3JpcHRJbmZvRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxIZWFsdGhEYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsQXR0YWNoRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNTZWN0b3JEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaWNrdXBTZWN0b3JQb3NOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ0VudGl0eU9yaWVudGF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxWZWxvY2l0eURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsQW5nVmVsb2NpdHlEYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ01pZ3JhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsTWlncmF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxTY3JpcHRNaWdyYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgIH0sDQoJCSAgICAgICAgLy8gUElDS1VQX1BMQUNFTUVOVA0KCQkgICAgICAgIHsNCgkJICAgICAgICAgICAgeyJDUGlja3VwUGxhY2VtZW50Q3JlYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNNaWdyYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNHbG9iYWxGbGFnc0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BpY2t1cFBsYWNlbWVudFN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICB9LA0KCQkgICAgICAgIC8vIFBMQU5FDQoJCSAgICAgICAgew0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlQ3JlYXRpb25EYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ0dsb2JhbEZsYWdzRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDRHluYW1pY0VudGl0eUdhbWVTdGF0ZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsR2FtZVN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZUdhbWVTdGF0ZURhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDRW50aXR5U2NyaXB0R2FtZVN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxTY3JpcHRHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlU2NyaXB0R2FtZVN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDRW50aXR5U2NyaXB0SW5mb0RhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxBdHRhY2hEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlQXBwZWFyYW5jZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVEYW1hZ2VTdGF0dXNEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlQ29tcG9uZW50UmVzZXJ2YXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlSGVhbHRoRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZVRhc2tEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQbGFuZUdhbWVTdGF0ZURhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDU2VjdG9yRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDU2VjdG9yUG9zaXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNFbnRpdHlPcmllbnRhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsVmVsb2NpdHlEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlQW5nVmVsb2NpdHlEYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVTdGVlcmluZ0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVDb250cm9sRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZUdhZGdldERhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BsYW5lQ29udHJvbERhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDTWlncmF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxNaWdyYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbFNjcmlwdE1pZ3JhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVQcm94aW1pdHlNaWdyYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgIH0sDQoJCSAgICAgICAgLy8gU1VCTUFSSU5FDQoJCSAgICAgICAgew0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlQ3JlYXRpb25EYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ0dsb2JhbEZsYWdzRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDRHluYW1pY0VudGl0eUdhbWVTdGF0ZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsR2FtZVN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZUdhbWVTdGF0ZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1N1Ym1hcmluZUdhbWVTdGF0ZURhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDRW50aXR5U2NyaXB0R2FtZVN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxTY3JpcHRHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlU2NyaXB0R2FtZVN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDRW50aXR5U2NyaXB0SW5mb0RhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxBdHRhY2hEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlQXBwZWFyYW5jZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVEYW1hZ2VTdGF0dXNEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlQ29tcG9uZW50UmVzZXJ2YXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlSGVhbHRoRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZVRhc2tEYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ1NlY3RvckRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1NlY3RvclBvc2l0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDRW50aXR5T3JpZW50YXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbFZlbG9jaXR5RGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZUFuZ1ZlbG9jaXR5RGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlU3RlZXJpbmdEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlQ29udHJvbERhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVHYWRnZXREYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNTdWJtYXJpbmVDb250cm9sRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNNaWdyYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbE1pZ3JhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsU2NyaXB0TWlncmF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZVByb3hpbWl0eU1pZ3JhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgfSwNCgkJICAgICAgICAvLyBQTEFZRVINCgkJICAgICAgICB7DQoJCSAgICAgICAgICAgIHsiQ1BsYXllckNyZWF0aW9uRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNHbG9iYWxGbGFnc0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ0R5bmFtaWNFbnRpdHlHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbEdhbWVTdGF0ZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZEdhbWVTdGF0ZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZENvbXBvbmVudFJlc2VydmF0aW9uRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNFbnRpdHlTY3JpcHRHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQbGF5ZXJHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ1BlZEF0dGFjaERhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZEhlYWx0aERhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZE1vdmVtZW50R3JvdXBEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQZWRBSURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BsYXllckFwcGVhcmFuY2VEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQbGF5ZXJQZWRHcm91cERhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BsYXllckFtYmllbnRNb2RlbFN0cmVhbWluZ05vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGxheWVyR2FtZXJEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQbGF5ZXJFeHRlbmRlZEdhbWVTdGF0ZU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNQZWRPcmllbnRhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZE1vdmVtZW50RGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNQZWRUYXNrVHJlZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZFRhc2tTcGVjaWZpY0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZFRhc2tTcGVjaWZpY0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZFRhc2tTcGVjaWZpY0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZFRhc2tTcGVjaWZpY0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZFRhc2tTcGVjaWZpY0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZFRhc2tTcGVjaWZpY0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZFRhc2tTcGVjaWZpY0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BlZFRhc2tTcGVjaWZpY0RhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDU2VjdG9yRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGxheWVyU2VjdG9yUG9zTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQbGF5ZXJDYW1lcmFEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQbGF5ZXJXYW50ZWRBbmRMT1NEYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ01pZ3JhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsTWlncmF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxTY3JpcHRNaWdyYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgIH0sDQoJCSAgICAgICAgLy8gVFJBSUxFUg0KCQkgICAgICAgIHsNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZUNyZWF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDQXV0b21vYmlsZUNyZWF0aW9uRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNHbG9iYWxGbGFnc0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ0R5bmFtaWNFbnRpdHlHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbEdhbWVTdGF0ZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ0VudGl0eVNjcmlwdEdhbWVTdGF0ZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsU2NyaXB0R2FtZVN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZVNjcmlwdEdhbWVTdGF0ZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ0VudGl0eVNjcmlwdEluZm9EYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsQXR0YWNoRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZUFwcGVhcmFuY2VEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlRGFtYWdlU3RhdHVzRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZUNvbXBvbmVudFJlc2VydmF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZUhlYWx0aERhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVUYXNrRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNTZWN0b3JEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNTZWN0b3JQb3NpdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ0VudGl0eU9yaWVudGF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxWZWxvY2l0eURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVBbmdWZWxvY2l0eURhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZVN0ZWVyaW5nRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZUNvbnRyb2xEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlR2FkZ2V0RGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNNaWdyYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbE1pZ3JhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsU2NyaXB0TWlncmF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZVByb3hpbWl0eU1pZ3JhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgfSwNCgkJICAgICAgICAvLyBUUkFJTg0KCQkgICAgICAgIHsNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZUNyZWF0aW9uRGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNHbG9iYWxGbGFnc0RhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ0R5bmFtaWNFbnRpdHlHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbEdhbWVTdGF0ZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNUcmFpbkdhbWVTdGF0ZURhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDRW50aXR5U2NyaXB0R2FtZVN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxTY3JpcHRHYW1lU3RhdGVEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlU2NyaXB0R2FtZVN0YXRlRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDRW50aXR5U2NyaXB0SW5mb0RhdGFOb2RlIn0sDQoNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxBdHRhY2hEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlQXBwZWFyYW5jZURhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVEYW1hZ2VTdGF0dXNEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlQ29tcG9uZW50UmVzZXJ2YXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlSGVhbHRoRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZVRhc2tEYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ1NlY3RvckRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1NlY3RvclBvc2l0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDRW50aXR5T3JpZW50YXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNQaHlzaWNhbFZlbG9jaXR5RGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDVmVoaWNsZUFuZ1ZlbG9jaXR5RGF0YU5vZGUifSwNCg0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlU3RlZXJpbmdEYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlQ29udHJvbERhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1ZlaGljbGVHYWRnZXREYXRhTm9kZSJ9LA0KDQoJCSAgICAgICAgICAgIHsiQ01pZ3JhdGlvbkRhdGFOb2RlIn0sDQoJCSAgICAgICAgICAgIHsiQ1BoeXNpY2FsTWlncmF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICAgICAgeyJDUGh5c2ljYWxTY3JpcHRNaWdyYXRpb25EYXRhTm9kZSJ9LA0KCQkgICAgICAgICAgICB7IkNWZWhpY2xlUHJveGltaXR5TWlncmF0aW9uRGF0YU5vZGUifSwNCgkJICAgICAgICB9LA0KCQkgICAgfSwNCgkJfTsNCgl9DQp9
+#include "Nodes.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/network/sync/netSyncTree.hpp"
+
+namespace YimMenu
+{
+	SyncNodeId& Nodes::FindImpl(uintptr_t addr)
+	{
+		return m_Finder.m_SyncNodeMap[addr];
+	}
+
+	void Nodes::InitImpl()
+	{
+		std::unordered_set<SyncNodeId> vistedNodeIds;
+		for (int i = (int)rage::netObject::Type::AUTOMOBILE; i < (int)rage::netObject::Type::MAX; i++)
+		{
+			rage::netSyncTree* tree = Pointers.GetSyncTreeForType(nullptr, i);
+
+			if (tree->m_ChildNodeCount != m_Finder.m_SyncTreeNodeIdsMap[i].size())
+			{
+				LOG(FATAL) << "Cache nodes failed " << i << " " << tree->m_ChildNodeCount << " != " << m_Finder.m_SyncTreeNodeIdsMap[i].size();
+
+				throw std::runtime_error("Failed to cache nodes");
+			}
+
+			for (int j = 0; j < tree->m_ChildNodeCount; j++)
+			{
+				const uintptr_t addr = (uintptr_t)tree->m_ChildNodes[j];
+
+				const SyncNodeId node_id = m_Finder.m_SyncTreeNodeIdsMap[i][j];
+
+				m_Finder.m_SyncNodeMap.emplace(addr, node_id);
+
+				if (!vistedNodeIds.contains(node_id))
+				{
+					m_Finder.m_GlobalNodeIds.push_back(node_id);
+					vistedNodeIds.insert(node_id);
+				}
+			}
+		}
+
+		m_Initialized = true;
+	}
+
+	SyncNodeFinder::SyncNodeFinder()
+	{
+		m_SyncTreeNodeIdsMap = {
+		    {
+		        // AUTOMOBILE
+		        {
+		            {"CVehicleCreationDataNode"},
+		            {"CAutomobileCreationDataNode"},
+
+		            {"CGlobalFlagsDataNode"},
+		            {"CDynamicEntityGameStateDataNode"},
+		            {"CPhysicalGameStateDataNode"},
+		            {"CVehicleGameStateDataNode"},
+
+		            {"CEntityScriptGameStateDataNode"},
+		            {"CPhysicalScriptGameStateDataNode"},
+		            {"CVehicleScriptGameStateDataNode"},
+		            {"CEntityScriptInfoDataNode"},
+
+		            {"CPhysicalAttachDataNode"},
+		            {"CVehicleAppearanceDataNode"},
+		            {"CVehicleDamageStatusDataNode"},
+		            {"CVehicleComponentReservationDataNode"},
+		            {"CVehicleHealthDataNode"},
+		            {"CVehicleTaskDataNode"},
+
+		            {"CSectorDataNode"},
+		            {"CSectorPositionDataNode"},
+		            {"CEntityOrientationDataNode"},
+		            {"CPhysicalVelocityDataNode"},
+		            {"CVehicleAngVelocityDataNode"},
+
+		            {"CVehicleSteeringDataNode"},
+		            {"CVehicleControlDataNode"},
+		            {"CVehicleGadgetDataNode"},
+
+		            {"CMigrationDataNode"},
+		            {"CPhysicalMigrationDataNode"},
+		            {"CPhysicalScriptMigrationDataNode"},
+		            {"CVehicleProximityMigrationDataNode"},
+		        },
+		        // BIKE
+		        {
+		            {"CVehicleCreationDataNode"},
+
+		            {"CGlobalFlagsDataNode"},
+		            {"CDynamicEntityGameStateDataNode"},
+		            {"CPhysicalGameStateDataNode"},
+		            {"CVehicleGameStateDataNode"},
+		            {"CBikeGameStateDataNode"},
+
+		            {"CEntityScriptGameStateDataNode"},
+		            {"CPhysicalScriptGameStateDataNode"},
+		            {"CVehicleScriptGameStateDataNode"},
+		            {"CEntityScriptInfoDataNode"},
+
+		            {"CPhysicalAttachDataNode"},
+		            {"CVehicleAppearanceDataNode"},
+		            {"CVehicleDamageStatusDataNode"},
+		            {"CVehicleComponentReservationDataNode"},
+		            {"CVehicleHealthDataNode"},
+		            {"CVehicleTaskDataNode"},
+
+		            {"CSectorDataNode"},
+		            {"CSectorPositionDataNode"},
+		            {"CEntityOrientationDataNode"},
+		            {"CPhysicalVelocityDataNode"},
+		            {"CVehicleAngVelocityDataNode"},
+
+		            {"CVehicleSteeringDataNode"},
+		            {"CVehicleControlDataNode"},
+		            {"CVehicleGadgetDataNode"},
+
+		            {"CMigrationDataNode"},
+		            {"CPhysicalMigrationDataNode"},
+		            {"CPhysicalScriptMigrationDataNode"},
+		            {"CVehicleProximityMigrationDataNode"},
+		        },
+		        // BOAT
+		        {
+		            {"CVehicleCreationDataNode"},
+
+		            {"CGlobalFlagsDataNode"},
+		            {"CDynamicEntityGameStateDataNode"},
+		            {"CPhysicalGameStateDataNode"},
+		            {"CVehicleGameStateDataNode"},
+		            {"CBoatGameStateDataNode"},
+
+		            {"CEntityScriptGameStateDataNode"},
+		            {"CPhysicalScriptGameStateDataNode"},
+		            {"CVehicleScriptGameStateDataNode"},
+		            {"CEntityScriptInfoDataNode"},
+
+		            {"CPhysicalAttachDataNode"},
+		            {"CVehicleAppearanceDataNode"},
+		            {"CVehicleDamageStatusDataNode"},
+		            {"CVehicleComponentReservationDataNode"},
+		            {"CVehicleHealthDataNode"},
+		            {"CVehicleTaskDataNode"},
+
+		            {"CSectorDataNode"},
+		            {"CSectorPositionDataNode"},
+		            {"CEntityOrientationDataNode"},
+		            {"CPhysicalVelocityDataNode"},
+		            {"CVehicleAngVelocityDataNode"},
+
+		            {"CVehicleSteeringDataNode"},
+		            {"CVehicleControlDataNode"},
+		            {"CVehicleGadgetDataNode"},
+
+		            {"CMigrationDataNode"},
+		            {"CPhysicalMigrationDataNode"},
+		            {"CPhysicalScriptMigrationDataNode"},
+		            {"CVehicleProximityMigrationDataNode"},
+		        },
+		        // DOOR
+		        {
+		            {"CDoorCreationDataNode"},
+
+		            {"CGlobalFlagsDataNode"},
+		            {"CDoorScriptInfoDataNode"},
+		            {"CDoorScriptGameStateDataNode"},
+
+		            {"CDoorMovementDataNode"},
+
+		            {"CMigrationDataNode"},
+		            {"CPhysicalScriptMigrationDataNode"},
+		        },
+		        // HELI
+		        {
+		            {"CVehicleCreationDataNode"},
+		            {"CAutomobileCreationDataNode"},
+
+		            {"CGlobalFlagsDataNode"},
+		            {"CDynamicEntityGameStateDataNode"},
+		            {"CPhysicalGameStateDataNode"},
+		            {"CVehicleGameStateDataNode"},
+
+		            {"CEntityScriptGameStateDataNode"},
+		            {"CPhysicalScriptGameStateDataNode"},
+		            {"CVehicleScriptGameStateDataNode"},
+		            {"CEntityScriptInfoDataNode"},
+
+		            {"CPhysicalAttachDataNode"},
+		            {"CVehicleAppearanceDataNode"},
+		            {"CVehicleDamageStatusDataNode"},
+		            {"CVehicleComponentReservationDataNode"},
+		            {"CVehicleHealthDataNode"},
+		            {"CVehicleTaskDataNode"},
+		            {"CHeliHealthDataNode"},
+
+		            {"CSectorDataNode"},
+		            {"CSectorPositionDataNode"},
+		            {"CEntityOrientationDataNode"},
+		            {"CPhysicalVelocityDataNode"},
+		            {"CVehicleAngVelocityDataNode"},
+
+		            {"CVehicleSteeringDataNode"},
+		            {"CVehicleControlDataNode"},
+		            {"CVehicleGadgetDataNode"},
+		            {"CHeliControlDataNode"},
+
+		            {"CMigrationDataNode"},
+		            {"CPhysicalMigrationDataNode"},
+		            {"CPhysicalScriptMigrationDataNode"},
+		            {"CVehicleProximityMigrationDataNode"},
+		        },
+		        // OBJECT
+		        {
+		            {"CObjectCreationDataNode"},
+
+		            {"CGlobalFlagsDataNode"},
+		            {"CDynamicEntityGameStateDataNode"},
+		            {"CPhysicalGameStateDataNode"},
+		            {"CObjectGameStateDataNode"},
+
+		            {"CEntityScriptGameStateDataNode"},
+		            {"CPhysicalScriptGameStateDataNode"},
+		            {"CObjectScriptGameStateDataNode"},
+		            {"CEntityScriptInfoDataNode"},
+
+		            {"CPhysicalAttachDataNode"},
+		            {"CPhysicalHealthDataNode"},
+
+		            {"CSectorDataNode"},
+		            {"CObjectSectorPosNode"},
+		            {"CObjectOrientationNode"},
+		            {"CPhysicalVelocityDataNode"},
+		            {"CPhysicalAngVelocityDataNode"},
+
+		            {"CMigrationDataNode"},
+		            {"CPhysicalMigrationDataNode"},
+		            {"CPhysicalScriptMigrationDataNode"},
+		        },
+		        // PED
+		        {
+		            {"CPedCreationDataNode"},
+		            {"CPedScriptCreationDataNode"},
+
+		            {"CGlobalFlagsDataNode"},
+		            {"CDynamicEntityGameStateDataNode"},
+		            {"CPhysicalGameStateDataNode"},
+		            {"CPedGameStateDataNode"},
+		            {"CPedComponentReservationDataNode"},
+
+		            {"CEntityScriptGameStateDataNode"},
+		            {"CPhysicalScriptGameStateDataNode"},
+		            {"CPedScriptGameStateDataNode"},
+		            {"CEntityScriptInfoDataNode"},
+
+		            {"CPedAttachDataNode"},
+		            {"CPedHealthDataNode"},
+		            {"CPedMovementGroupDataNode"},
+		            {"CPedAIDataNode"},
+		            {"CPedAppearanceDataNode"},
+
+		            {"CPedOrientationDataNode"},
+		            {"CPedMovementDataNode"},
+
+		            {"CPedTaskTreeDataNode"},
+		            {"CPedTaskSpecificDataNode"},
+		            {"CPedTaskSpecificDataNode"},
+		            {"CPedTaskSpecificDataNode"},
+		            {"CPedTaskSpecificDataNode"},
+		            {"CPedTaskSpecificDataNode"},
+		            {"CPedTaskSpecificDataNode"},
+		            {"CPedTaskSpecificDataNode"},
+		            {"CPedTaskSpecificDataNode"},
+
+		            {"CSectorDataNode"},
+		            {"CPedSectorPosMapNode"},
+		            {"CPedSectorPosNavMeshNode"},
+
+		            {"CMigrationDataNode"},
+		            {"CPhysicalMigrationDataNode"},
+		            {"CPhysicalScriptMigrationDataNode"},
+		            {"CPedInventoryDataNode"},
+		            {"CPedTaskSequenceDataNode"},
+		        },
+		        // PICKUP
+		        {
+		            {"CPickupCreationDataNode"},
+
+		            {"CGlobalFlagsDataNode"},
+		            {"CDynamicEntityGameStateDataNode"},
+
+		            {"CPickupScriptGameStateNode"},
+		            {"CPhysicalGameStateDataNode"},
+		            {"CEntityScriptGameStateDataNode"},
+		            {"CPhysicalScriptGameStateDataNode"},
+		            {"CEntityScriptInfoDataNode"},
+		            {"CPhysicalHealthDataNode"},
+
+		            {"CPhysicalAttachDataNode"},
+
+		            {"CSectorDataNode"},
+		            {"CPickupSectorPosNode"},
+		            {"CEntityOrientationDataNode"},
+		            {"CPhysicalVelocityDataNode"},
+		            {"CPhysicalAngVelocityDataNode"},
+
+		            {"CMigrationDataNode"},
+		            {"CPhysicalMigrationDataNode"},
+		            {"CPhysicalScriptMigrationDataNode"},
+		        },
+		        // PICKUP_PLACEMENT
+		        {
+		            {"CPickupPlacementCreationDataNode"},
+		            {"CMigrationDataNode"},
+		            {"CGlobalFlagsDataNode"},
+		            {"CPickupPlacementStateDataNode"},
+		        },
+		        // PLANE
+		        {
+		            {"CVehicleCreationDataNode"},
+
+		            {"CGlobalFlagsDataNode"},
+		            {"CDynamicEntityGameStateDataNode"},
+		            {"CPhysicalGameStateDataNode"},
+		            {"CVehicleGameStateDataNode"},
+
+		            {"CEntityScriptGameStateDataNode"},
+		            {"CPhysicalScriptGameStateDataNode"},
+		            {"CVehicleScriptGameStateDataNode"},
+		            {"CEntityScriptInfoDataNode"},
+
+		            {"CPhysicalAttachDataNode"},
+		            {"CVehicleAppearanceDataNode"},
+		            {"CVehicleDamageStatusDataNode"},
+		            {"CVehicleComponentReservationDataNode"},
+		            {"CVehicleHealthDataNode"},
+		            {"CVehicleTaskDataNode"},
+		            {"CPlaneGameStateDataNode"},
+
+		            {"CSectorDataNode"},
+		            {"CSectorPositionDataNode"},
+		            {"CEntityOrientationDataNode"},
+		            {"CPhysicalVelocityDataNode"},
+		            {"CVehicleAngVelocityDataNode"},
+
+		            {"CVehicleSteeringDataNode"},
+		            {"CVehicleControlDataNode"},
+		            {"CVehicleGadgetDataNode"},
+		            {"CPlaneControlDataNode"},
+
+		            {"CMigrationDataNode"},
+		            {"CPhysicalMigrationDataNode"},
+		            {"CPhysicalScriptMigrationDataNode"},
+		            {"CVehicleProximityMigrationDataNode"},
+		        },
+		        // SUBMARINE
+		        {
+		            {"CVehicleCreationDataNode"},
+
+		            {"CGlobalFlagsDataNode"},
+		            {"CDynamicEntityGameStateDataNode"},
+		            {"CPhysicalGameStateDataNode"},
+		            {"CVehicleGameStateDataNode"},
+		            {"CSubmarineGameStateDataNode"},
+
+		            {"CEntityScriptGameStateDataNode"},
+		            {"CPhysicalScriptGameStateDataNode"},
+		            {"CVehicleScriptGameStateDataNode"},
+		            {"CEntityScriptInfoDataNode"},
+
+		            {"CPhysicalAttachDataNode"},
+		            {"CVehicleAppearanceDataNode"},
+		            {"CVehicleDamageStatusDataNode"},
+		            {"CVehicleComponentReservationDataNode"},
+		            {"CVehicleHealthDataNode"},
+		            {"CVehicleTaskDataNode"},
+
+		            {"CSectorDataNode"},
+		            {"CSectorPositionDataNode"},
+		            {"CEntityOrientationDataNode"},
+		            {"CPhysicalVelocityDataNode"},
+		            {"CVehicleAngVelocityDataNode"},
+
+		            {"CVehicleSteeringDataNode"},
+		            {"CVehicleControlDataNode"},
+		            {"CVehicleGadgetDataNode"},
+		            {"CSubmarineControlDataNode"},
+
+		            {"CMigrationDataNode"},
+		            {"CPhysicalMigrationDataNode"},
+		            {"CPhysicalScriptMigrationDataNode"},
+		            {"CVehicleProximityMigrationDataNode"},
+		        },
+		        // PLAYER
+		        {
+		            {"CPlayerCreationDataNode"},
+
+		            {"CGlobalFlagsDataNode"},
+		            {"CDynamicEntityGameStateDataNode"},
+		            {"CPhysicalGameStateDataNode"},
+		            {"CPedGameStateDataNode"},
+		            {"CPedComponentReservationDataNode"},
+
+		            {"CEntityScriptGameStateDataNode"},
+		            {"CPlayerGameStateDataNode"},
+
+		            {"CPedAttachDataNode"},
+		            {"CPedHealthDataNode"},
+		            {"CPedMovementGroupDataNode"},
+		            {"CPedAIDataNode"},
+		            {"CPlayerAppearanceDataNode"},
+		            {"CPlayerPedGroupDataNode"},
+		            {"CPlayerAmbientModelStreamingNode"},
+		            {"CPlayerGamerDataNode"},
+		            {"CPlayerExtendedGameStateNode"},
+
+		            {"CPedOrientationDataNode"},
+		            {"CPedMovementDataNode"},
+
+		            {"CPedTaskTreeDataNode"},
+		            {"CPedTaskSpecificDataNode"},
+		            {"CPedTaskSpecificDataNode"},
+		            {"CPedTaskSpecificDataNode"},
+		            {"CPedTaskSpecificDataNode"},
+		            {"CPedTaskSpecificDataNode"},
+		            {"CPedTaskSpecificDataNode"},
+		            {"CPedTaskSpecificDataNode"},
+		            {"CPedTaskSpecificDataNode"},
+
+		            {"CSectorDataNode"},
+		            {"CPlayerSectorPosNode"},
+		            {"CPlayerCameraDataNode"},
+		            {"CPlayerWantedAndLOSDataNode"},
+
+		            {"CMigrationDataNode"},
+		            {"CPhysicalMigrationDataNode"},
+		            {"CPhysicalScriptMigrationDataNode"},
+		        },
+		        // TRAILER
+		        {
+		            {"CVehicleCreationDataNode"},
+		            {"CAutomobileCreationDataNode"},
+
+		            {"CGlobalFlagsDataNode"},
+		            {"CDynamicEntityGameStateDataNode"},
+		            {"CPhysicalGameStateDataNode"},
+		            {"CVehicleGameStateDataNode"},
+
+		            {"CEntityScriptGameStateDataNode"},
+		            {"CPhysicalScriptGameStateDataNode"},
+		            {"CVehicleScriptGameStateDataNode"},
+		            {"CEntityScriptInfoDataNode"},
+
+		            {"CPhysicalAttachDataNode"},
+		            {"CVehicleAppearanceDataNode"},
+		            {"CVehicleDamageStatusDataNode"},
+		            {"CVehicleComponentReservationDataNode"},
+		            {"CVehicleHealthDataNode"},
+		            {"CVehicleTaskDataNode"},
+
+		            {"CSectorDataNode"},
+		            {"CSectorPositionDataNode"},
+		            {"CEntityOrientationDataNode"},
+		            {"CPhysicalVelocityDataNode"},
+		            {"CVehicleAngVelocityDataNode"},
+
+		            {"CVehicleSteeringDataNode"},
+		            {"CVehicleControlDataNode"},
+		            {"CVehicleGadgetDataNode"},
+
+		            {"CMigrationDataNode"},
+		            {"CPhysicalMigrationDataNode"},
+		            {"CPhysicalScriptMigrationDataNode"},
+		            {"CVehicleProximityMigrationDataNode"},
+		        },
+		        // TRAIN
+		        {
+		            {"CVehicleCreationDataNode"},
+
+		            {"CGlobalFlagsDataNode"},
+		            {"CDynamicEntityGameStateDataNode"},
+		            {"CPhysicalGameStateDataNode"},
+		            {"CVehicleGameStateDataNode"},
+		            {"CTrainGameStateDataNode"},
+
+		            {"CEntityScriptGameStateDataNode"},
+		            {"CPhysicalScriptGameStateDataNode"},
+		            {"CVehicleScriptGameStateDataNode"},
+		            {"CEntityScriptInfoDataNode"},
+
+		            {"CPhysicalAttachDataNode"},
+		            {"CVehicleAppearanceDataNode"},
+		            {"CVehicleDamageStatusDataNode"},
+		            {"CVehicleComponentReservationDataNode"},
+		            {"CVehicleHealthDataNode"},
+		            {"CVehicleTaskDataNode"},
+
+		            {"CSectorDataNode"},
+		            {"CSectorPositionDataNode"},
+		            {"CEntityOrientationDataNode"},
+		            {"CPhysicalVelocityDataNode"},
+		            {"CVehicleAngVelocityDataNode"},
+
+		            {"CVehicleSteeringDataNode"},
+		            {"CVehicleControlDataNode"},
+		            {"CVehicleGadgetDataNode"},
+
+		            {"CMigrationDataNode"},
+		            {"CPhysicalMigrationDataNode"},
+		            {"CPhysicalScriptMigrationDataNode"},
+		            {"CVehicleProximityMigrationDataNode"},
+		        },
+		    },
+		};
+	}
+}

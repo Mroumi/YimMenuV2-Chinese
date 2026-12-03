@@ -1,1 +1,20 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvcmFnZS9hdEFycmF5LmhwcCINCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL25ldFNvY2tldEFkZHJlc3MuaHBwIg0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCXVzaW5nIGF0RHluU3RyaW5nID0gcmFnZTo6YXRBcnJheTxjaGFyPjsgLy8gdGhpcyBpcyB0ZWNobmljYWxseSB0cnVlDQp9DQoNCmNsYXNzIENCYXR0bEV5ZVBsYXllck1vZGlmeUNvbnRleHQNCnsNCnB1YmxpYzoNCglyYWdlOjphdER5blN0cmluZyBtX1RpY2tldDsNCglyYWdlOjphdER5blN0cmluZyBtX0dhbWVySGFuZGxlSGFzaDsNCgluZXRTb2NrZXRBZGRyZXNzIG1fQWRkcmVzczsNCgl1aW50NjRfdCBtX0hvc3RUb2tlbjsNCgljaGFyIG1fTmFtZVsxN107DQoJYm9vbCBtX0lzTG9jYWw7DQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ0JhdHRsRXllUGxheWVyTW9kaWZ5Q29udGV4dCkgPT0gMHg0OCk7
+#pragma once
+#include "types/rage/atArray.hpp"
+#include "types/network/netSocketAddress.hpp"
+
+namespace rage
+{
+	using atDynString = rage::atArray<char>; // this is technically true
+}
+
+class CBattlEyePlayerModifyContext
+{
+public:
+	rage::atDynString m_Ticket;
+	rage::atDynString m_GamerHandleHash;
+	netSocketAddress m_Address;
+	uint64_t m_HostToken;
+	char m_Name[17];
+	bool m_IsLocal;
+};
+static_assert(sizeof(CBattlEyePlayerModifyContext) == 0x48);

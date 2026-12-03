@@ -1,1 +1,285 @@
-I2luY2x1ZGUgIlNhdmVkVmVoaWNsZXMuaHBwIg0KDQojaW5jbHVkZSAiY29yZS9iYWNrZW5kL1NjcmlwdE1nci5ocHAiDQojaW5jbHVkZSAiY29yZS9mcm9udGVuZC9Ob3RpZmljYXRpb25zLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9WZWhpY2xlTW9kZWwuaHBwIg0KI2luY2x1ZGUgImdhbWUvYmFja2VuZC9TZWxmLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCINCiNpbmNsdWRlICJjb3JlL3V0aWwvU3RyaW5ncy5ocHAiDQojaW5jbHVkZSAiZ2FtZS9ndGEvVmVoaWNsZS5ocHAiDQojaW5jbHVkZSAiZ2FtZS9ndGEvZGF0YS9WZWhpY2xlVmFsdWVzLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglGb2xkZXIgU2F2ZWRWZWhpY2xlczo6Q2hlY2tGb2xkZXIoc3RkOjpzdHJpbmcgZm9sZGVyTmFtZSkNCgl7DQoJCXJldHVybiBGaWxlTWdyOjpHZXRQcm9qZWN0Rm9sZGVyKCIuL3NhdmVkX2pzb25fdmVoaWNsZXMvIiArIGZvbGRlck5hbWUpOw0KCX0NCg0KCXZvaWQgU2F2ZWRWZWhpY2xlczo6UmVmcmVzaExpc3Qoc3RkOjpzdHJpbmcgZm9sZGVyTmFtZSwgc3RkOjp2ZWN0b3I8c3RkOjpzdHJpbmc+JiBmb2xkZXJzLCBzdGQ6OnZlY3RvcjxzdGQ6OnN0cmluZz4mIGZpbGVzKQ0KCXsNCgkJZm9sZGVycy5jbGVhcigpOw0KDQoJCWNvbnN0IGF1dG8gZmlsZV9wYXRoID0gQ2hlY2tGb2xkZXIoKTsNCgkJZm9yIChjb25zdCBhdXRvJiBkaXJlY3RvcnlfZW50cnkgOiBzdGQ6OmZpbGVzeXN0ZW06OmRpcmVjdG9yeV9pdGVyYXRvcihmaWxlX3BhdGguUGF0aCgpKSkNCgkJCWlmIChkaXJlY3RvcnlfZW50cnkuaXNfZGlyZWN0b3J5KCkpDQoJCQkJZm9sZGVycy5wdXNoX2JhY2soZGlyZWN0b3J5X2VudHJ5LnBhdGgoKS5maWxlbmFtZSgpLmdlbmVyaWNfc3RyaW5nKCkpOw0KDQoJCWZpbGVzLmNsZWFyKCk7DQoNCgkJY29uc3QgYXV0byBmaWxlX3BhdGgyID0gQ2hlY2tGb2xkZXIoZm9sZGVyTmFtZSk7DQoJCWZvciAoY29uc3QgYXV0byYgZGlyZWN0b3J5X2VudHJ5IDogc3RkOjpmaWxlc3lzdGVtOjpkaXJlY3RvcnlfaXRlcmF0b3IoZmlsZV9wYXRoMi5QYXRoKCkpKQ0KCQkJaWYgKGRpcmVjdG9yeV9lbnRyeS5wYXRoKCkuZXh0ZW5zaW9uKCkgPT0gIi5qc29uIikNCgkJCQlmaWxlcy5wdXNoX2JhY2soZGlyZWN0b3J5X2VudHJ5LnBhdGgoKS5maWxlbmFtZSgpLmdlbmVyaWNfc3RyaW5nKCkpOw0KCX0NCg0KCW5sb2htYW5uOjpqc29uIFNhdmVkVmVoaWNsZXM6OkdldEpzb24oVmVoaWNsZSB2ZWgpDQoJew0KCQlubG9obWFubjo6anNvbiB2ZWhpY2xlX2pzb247DQoJCWludCBwcmltYXJ5X2NvbG9yLCBzZWNvbmRhcnlfY29sb3I7DQoJCWludCBwZWFybGVzY2VudF9jb2xvciwgd2hlZWxfY29sb3I7DQoJCWF1dG8gdmVoaWNsZSA9IHZlaC5HZXRIYW5kbGUoKTsNCgkJSGFzaCB2ZWhpY2xlX2hhc2ggPSB2ZWguR2V0TW9kZWwoKTsNCgkJc3RkOjptYXA8aW50LCBpbnQ+IHZlaGljbGVfZXh0cmFzOw0KCQlhdXRvIGlzX2Jlbm55cyA9IFZlaGljbGVNb2RlbDo6SXNCZW5ueXModmVoaWNsZSk7DQoNCgkJZm9yIChpbnQgc2xvdCA9IChpbnQpVmVoaWNsZU1vZFR5cGU6Ok1PRF9TUE9JTEVSUzsgc2xvdCA8PSAoaW50KVZlaGljbGVNb2RUeXBlOjpNT0RfTElHSFRCQVI7IHNsb3QrKykNCgkJCWlmIChWRUhJQ0xFOjpHRVRfTlVNX1ZFSElDTEVfTU9EUyh2ZWhpY2xlLCBzbG90KSA+IDApDQoJCQl7DQoJCQkJYXV0byB3aGVlbF9jdXN0b20gPSBWRUhJQ0xFOjpHRVRfVkVISUNMRV9NT0RfVkFSSUFUSU9OKHZlaGljbGUsIHNsb3QpOw0KDQoJCQkJaWYgKHdoZWVsX2N1c3RvbSAmJiBpc19iZW5ueXMpDQoJCQkJCXdoZWVsX2N1c3RvbSA9IDA7DQoNCgkJCQlpbnQgdmVoaWNsZV9tb2RbMl0gPSB7VkVISUNMRTo6R0VUX1ZFSElDTEVfTU9EKHZlaGljbGUsIHNsb3QpLCB3aGVlbF9jdXN0b219Ow0KCQkJCXZlaGljbGVfanNvblttb2RfbmFtZXNbc2xvdF1dID0gdmVoaWNsZV9tb2Q7DQoJCQl9DQoJCQllbHNlIGlmIChWRUhJQ0xFOjpJU19UT0dHTEVfTU9EX09OKHZlaGljbGUsIHNsb3QpKQ0KCQkJew0KCQkJCXZlaGljbGVfanNvblttb2RfbmFtZXNbc2xvdF1dID0gIlRPR0dMRSI7DQoNCgkJCQlpZiAoc2xvdCA9PSAoaW50KVZlaGljbGVNb2RUeXBlOjpNT0RfVFlSRV9TTU9LRSkNCgkJCQl7DQoJCQkJCWludCB0aXJlX3Ntb2tlX2NvbG9yWzNde307DQoJCQkJCVZFSElDTEU6OkdFVF9WRUhJQ0xFX1RZUkVfU01PS0VfQ09MT1IodmVoaWNsZSwgJnRpcmVfc21va2VfY29sb3JbMF0sICZ0aXJlX3Ntb2tlX2NvbG9yWzFdLCAmdGlyZV9zbW9rZV9jb2xvclsyXSk7DQoJCQkJCXZlaGljbGVfanNvblt0aXJlX3Ntb2tlX2NvbG9yX2tleV0gPSB0aXJlX3Ntb2tlX2NvbG9yOw0KCQkJCX0NCgkJCQllbHNlIGlmIChzbG90ID09IChpbnQpVmVoaWNsZU1vZFR5cGU6Ok1PRF9YRU5PTl9MSUdIVFMpDQoJCQkJCXZlaGljbGVfanNvbltoZWFkbGlnaHRfY29sb3Jfa2V5XSA9IFZFSElDTEU6OkdFVF9WRUhJQ0xFX1hFTk9OX0xJR0hUX0NPTE9SX0lOREVYKHZlaGljbGUpOw0KCQkJfQ0KDQoJCWZvciAoaW50IGV4dHJhID0gKGludClDdXN0b21WZWhpY2xlTW9kVHlwZTo6TU9EX0VYVFJBXzE0OyBleHRyYSA8PSAoaW50KUN1c3RvbVZlaGljbGVNb2RUeXBlOjpNT0RfRVhUUkFfMTsgKytleHRyYSkNCgkJCWlmIChhdXRvIGlkID0gKGV4dHJhIC0gKGludClDdXN0b21WZWhpY2xlTW9kVHlwZTo6TU9EX0VYVFJBXzEpICogLTE7IFZFSElDTEU6OkRPRVNfRVhUUkFfRVhJU1QodmVoaWNsZSwgaWQpKQ0KCQkJCXZlaGljbGVfZXh0cmFzW2lkXSA9IFZFSElDTEU6OklTX1ZFSElDTEVfRVhUUkFfVFVSTkVEX09OKHZlaGljbGUsIGlkKTsNCg0KCQlWRUhJQ0xFOjpHRVRfVkVISUNMRV9DT0xPVVJTKHZlaGljbGUsICZwcmltYXJ5X2NvbG9yLCAmc2Vjb25kYXJ5X2NvbG9yKTsNCgkJVkVISUNMRTo6R0VUX1ZFSElDTEVfRVhUUkFfQ09MT1VSUyh2ZWhpY2xlLCAmcGVhcmxlc2NlbnRfY29sb3IsICZ3aGVlbF9jb2xvcik7DQoNCgkJdmVoaWNsZV9qc29uW3ZlaGljbGVfbW9kZWxfaGFzaF9rZXldID0gdmVoaWNsZV9oYXNoOw0KCQl2ZWhpY2xlX2pzb25bcHJpbWFyeV9jb2xvcl9rZXldID0gcHJpbWFyeV9jb2xvcjsNCgkJdmVoaWNsZV9qc29uW3NlY29uZGFyeV9jb2xvcl9rZXldID0gc2Vjb25kYXJ5X2NvbG9yOw0KDQoJCWlmIChWRUhJQ0xFOjpHRVRfSVNfVkVISUNMRV9QUklNQVJZX0NPTE9VUl9DVVNUT00odmVoaWNsZSkpDQoJCXsNCgkJCWludCBjdXN0b21fcHJpbWFyeV9jb2xvclszXXt9Ow0KCQkJVkVISUNMRTo6R0VUX1ZFSElDTEVfQ1VTVE9NX1BSSU1BUllfQ09MT1VSKHZlaGljbGUsICZjdXN0b21fcHJpbWFyeV9jb2xvclswXSwgJmN1c3RvbV9wcmltYXJ5X2NvbG9yWzFdLCAmY3VzdG9tX3ByaW1hcnlfY29sb3JbMl0pOw0KCQkJdmVoaWNsZV9qc29uW2N1c3RvbV9wcmltYXJ5X2NvbG9yX2tleV0gPSBjdXN0b21fcHJpbWFyeV9jb2xvcjsNCgkJfQ0KDQoJCWlmIChWRUhJQ0xFOjpHRVRfSVNfVkVISUNMRV9TRUNPTkRBUllfQ09MT1VSX0NVU1RPTSh2ZWhpY2xlKSkNCgkJew0KCQkJaW50IGN1c3RvbV9zZWNvbmRhcnlfY29sb3JbM117fTsNCgkJCVZFSElDTEU6OkdFVF9WRUhJQ0xFX0NVU1RPTV9TRUNPTkRBUllfQ09MT1VSKHZlaGljbGUsICZjdXN0b21fc2Vjb25kYXJ5X2NvbG9yWzBdLCAmY3VzdG9tX3NlY29uZGFyeV9jb2xvclsxXSwgJmN1c3RvbV9zZWNvbmRhcnlfY29sb3JbMl0pOw0KCQkJdmVoaWNsZV9qc29uW2N1c3RvbV9zZWNvbmRhcnlfY29sb3Jfa2V5XSA9IGN1c3RvbV9zZWNvbmRhcnlfY29sb3I7DQoJCX0NCg0KCQl2ZWhpY2xlX2pzb25bdmVoaWNsZV93aW5kb3dfdGludF9rZXldID0gVkVISUNMRTo6R0VUX1ZFSElDTEVfV0lORE9XX1RJTlQodmVoaWNsZSk7DQoJCXZlaGljbGVfanNvbltwZWFybGVzY2VudF9jb2xvcl9rZXldID0gcGVhcmxlc2NlbnRfY29sb3I7DQoJCXZlaGljbGVfanNvblt3aGVlbF9jb2xvcl9rZXldID0gd2hlZWxfY29sb3I7DQoJCXZlaGljbGVfanNvblt0aXJlX2Nhbl9idXJzdF0gPSBWRUhJQ0xFOjpHRVRfVkVISUNMRV9UWVJFU19DQU5fQlVSU1QodmVoaWNsZSk7DQoJCXZlaGljbGVfanNvblt2ZWhpY2xlX2V4dHJhc19rZXldID0gdmVoaWNsZV9leHRyYXM7DQoJCXZlaGljbGVfanNvblt3aGVlbF90eXBlX2tleV0gPSBWRUhJQ0xFOjpHRVRfVkVISUNMRV9XSEVFTF9UWVBFKHZlaGljbGUpOw0KDQoJCWlmICgoVkVISUNMRTo6R0VUX1ZFSElDTEVfTElWRVJZX0NPVU5UKHZlaGljbGUpID4gMSkgJiYgVkVISUNMRTo6R0VUX1ZFSElDTEVfTElWRVJZKHZlaGljbGUpID49IDApDQoJCQl2ZWhpY2xlX2pzb25bdmVoaWNsZV9saXZlcnlfa2V5XSA9IFZFSElDTEU6OkdFVF9WRUhJQ0xFX0xJVkVSWSh2ZWhpY2xlKTsNCg0KCQlpZiAoVkVISUNMRTo6SVNfVEhJU19NT0RFTF9BX0NBUih2ZWhpY2xlX2hhc2gpIHx8IFZFSElDTEU6OklTX1RISVNfTU9ERUxfQV9CSUtFKHZlaGljbGVfaGFzaCkpDQoJCXsNCgkJCWJvb2wgbmVvbl9saWdodHNbNF17fTsNCgkJCWZvciAoaW50IGkgPSAoaW50KU5lb25MaWdodExvY2F0aW9uczo6TkVPTl9MRUZUOyBpIDw9IChpbnQpTmVvbkxpZ2h0TG9jYXRpb25zOjpORU9OX0JBQ0s7IGkrKykNCgkJCQluZW9uX2xpZ2h0c1tpXSA9IFZFSElDTEU6OkdFVF9WRUhJQ0xFX05FT05fRU5BQkxFRCh2ZWhpY2xlLCBpKTsNCg0KCQkJaW50IG5lb25fY29sb3JbM117fTsNCgkJCVZFSElDTEU6OkdFVF9WRUhJQ0xFX05FT05fQ09MT1VSKHZlaGljbGUsICZuZW9uX2NvbG9yWzBdLCAmbmVvbl9jb2xvclsxXSwgJm5lb25fY29sb3JbMl0pOw0KDQoJCQlpbnQgaW50ZXJpb3JfY29sb3IsIGRhc2hib2FyZF9jb2xvcjsNCgkJCVZFSElDTEU6OkdFVF9WRUhJQ0xFX0VYVFJBX0NPTE9VUl81KHZlaGljbGUsICZpbnRlcmlvcl9jb2xvcik7DQoJCQlWRUhJQ0xFOjpHRVRfVkVISUNMRV9FWFRSQV9DT0xPVVJfNih2ZWhpY2xlLCAmZGFzaGJvYXJkX2NvbG9yKTsNCg0KCQkJdmVoaWNsZV9qc29uW3BsYXRlX3RleHRfa2V5XSA9IFZFSElDTEU6OkdFVF9WRUhJQ0xFX05VTUJFUl9QTEFURV9URVhUKHZlaGljbGUpOw0KCQkJdmVoaWNsZV9qc29uW3BsYXRlX3RleHRfaW5kZXhfa2V5XSA9IFZFSElDTEU6OkdFVF9WRUhJQ0xFX05VTUJFUl9QTEFURV9URVhUX0lOREVYKHZlaGljbGUpOw0KCQkJdmVoaWNsZV9qc29uW2RyaWZ0X3RpcmVzXSA9IFZFSElDTEU6OkdFVF9EUklGVF9UWVJFU19TRVQodmVoaWNsZSk7DQoJCQl2ZWhpY2xlX2pzb25bbmVvbl9jb2xvcl9rZXldID0gbmVvbl9jb2xvcjsNCgkJCXZlaGljbGVfanNvbltuZW9uX2xpZ2h0c19rZXldID0gbmVvbl9saWdodHM7DQoJCQl2ZWhpY2xlX2pzb25baW50ZXJpb3JfY29sb3Jfa2V5XSA9IGludGVyaW9yX2NvbG9yOw0KCQkJdmVoaWNsZV9qc29uW2Rhc2hfY29sb3Jfa2V5XSA9IGRhc2hib2FyZF9jb2xvcjsNCgkJfQ0KDQoJCXJldHVybiB2ZWhpY2xlX2pzb247DQoJfQ0KDQoJdm9pZCBTYXZlZFZlaGljbGVzOjpTYXZlKHN0ZDo6c3RyaW5nIGZvbGRlck5hbWUsIHN0ZDo6c3RyaW5nIGZpbGVOYW1lKQ0KCXsNCgkJaWYgKGF1dG8gdmVoID0gU2VsZjo6R2V0VmVoaWNsZSgpOyB2ZWggJiYgdmVoLklzVmFsaWQoKSkNCgkJew0KCQkJUmVwbGFjZVN0cmluZyhmaWxlTmFtZSwgIi4iLCAiIik7IC8vIGZpbGVuYW1lIHNheSAiYm9iLi4iIHdpbGwgdGhyb3cgcmVsYXRpdmUgcGF0aCBlcnJvciBmcm9tIEZvbGRlcjo6R2V0RmlsZQ0KCQkJZmlsZU5hbWUgKz0gIi5qc29uIjsNCg0KCQkJY29uc3QgYXV0byBmaWxlID0gU2F2ZWRWZWhpY2xlczo6Q2hlY2tGb2xkZXIoZm9sZGVyTmFtZSkuR2V0RmlsZShmaWxlTmFtZSk7DQoJCQlzdGQ6Om9mc3RyZWFtIGZpbGVfc3RyZWFtKGZpbGUuUGF0aCgpLCBzdGQ6Omlvczo6b3V0IHwgc3RkOjppb3M6OnRydW5jKTsNCgkJCWZpbGVfc3RyZWFtIDw8IFNhdmVkVmVoaWNsZXM6OkdldEpzb24odmVoKS5kdW1wKDQpOw0KCQkJZmlsZV9zdHJlYW0uY2xvc2UoKTsNCgkJfQ0KCQllbHNlDQoJCQlOb3RpZmljYXRpb25zOjpTaG93KCJQZXJzaXN0IENhciIsICJUcmllZCB0byBzYXZlIGEgdmVoaWNsZSB3aGljaCBkb2VzIG5vdCBleGlzdCIsIE5vdGlmaWNhdGlvblR5cGU6Oldhcm5pbmcpOw0KCX0NCg0KCXZvaWQgU2F2ZWRWZWhpY2xlczo6TG9hZChzdGQ6OnN0cmluZyBmb2xkZXJOYW1lLCBzdGQ6OnN0cmluZyBmaWxlTmFtZSwgYm9vbCBzcGF3bkluc2lkZSkNCgl7DQoJCWlmICghZmlsZU5hbWUuZW1wdHkoKSkNCgkJew0KCQkJY29uc3QgYXV0byBmaWxlID0gQ2hlY2tGb2xkZXIoZm9sZGVyTmFtZSkuR2V0RmlsZShmaWxlTmFtZSkuUGF0aCgpOw0KDQoJCQlpZiAoIXN0ZDo6ZmlsZXN5c3RlbTo6ZXhpc3RzKGZpbGUpKQ0KCQkJew0KCQkJCU5vdGlmaWNhdGlvbnM6OlNob3coIlBlcnNpc3QgQ2FyIiwgIkZpbGUgZG9lcyBub3QgZXhpc3QuIiwgTm90aWZpY2F0aW9uVHlwZTo6RXJyb3IpOw0KCQkJCXJldHVybjsNCgkJCX0NCg0KCQkJc3RkOjppZnN0cmVhbSBmaWxlX3N0cmVhbShmaWxlKTsNCgkJCW5sb2htYW5uOjpqc29uIHZlaGljbGVfanNvbjsNCg0KCQkJdHJ5DQoJCQl7DQoJCQkJZmlsZV9zdHJlYW0gPj4gdmVoaWNsZV9qc29uOw0KCQkJCWF1dG8gdmVoID0gU3Bhd25Gcm9tSnNvbih2ZWhpY2xlX2pzb24pOw0KDQoJCQkJaWYgKHZlaCkNCgkJCQl7DQoJCQkJCWlmIChzcGF3bkluc2lkZSkNCgkJCQkJCVNlbGY6OkdldFBlZCgpLlNldEluVmVoaWNsZSh2ZWguR2V0SGFuZGxlKCkpOw0KCQkJCQlOb3RpZmljYXRpb25zOjpTaG93KCJQZXJzaXN0IENhciIsIHN0ZDo6Zm9ybWF0KCJTcGF3bmVkIHt9IiwgZmlsZU5hbWUpLCBOb3RpZmljYXRpb25UeXBlOjpTdWNjZXNzKTsNCgkJCQl9DQoJCQkJZWxzZQ0KCQkJCQlOb3RpZmljYXRpb25zOjpTaG93KCJQZXJzaXN0IENhciIsIHN0ZDo6Zm9ybWF0KCJVbmFibGUgdG8gc3Bhd24ge30iLCBmaWxlTmFtZSksIE5vdGlmaWNhdGlvblR5cGU6OkVycm9yKTsNCgkJCX0NCgkJCWNhdGNoIChzdGQ6OmV4Y2VwdGlvbiYgZSkNCgkJCXsNCgkJCQlMT0coV0FSTklORykgPDwgZS53aGF0KCk7DQoJCQl9DQoNCgkJCWZpbGVfc3RyZWFtLmNsb3NlKCk7DQoJCX0NCgkJZWxzZQ0KCQkJTm90aWZpY2F0aW9uczo6U2hvdygiUGVyc2lzdCBDYXIiLCAiU2VsZWN0IGEgZmlsZSBmaXJzdCIsIE5vdGlmaWNhdGlvblR5cGU6Oldhcm5pbmcpOw0KCX0NCg0KCVZlaGljbGUgU2F2ZWRWZWhpY2xlczo6U3Bhd25Gcm9tSnNvbihubG9obWFubjo6anNvbiB2ZWhpY2xlX2pzb24pDQoJew0KCQljb25zdCBIYXNoIHZlaGljbGVfaGFzaCA9IHZlaGljbGVfanNvblt2ZWhpY2xlX21vZGVsX2hhc2hfa2V5XTsNCgkJYXV0byB2ZWggPSBWZWhpY2xlOjpDcmVhdGUodmVoaWNsZV9oYXNoLCBWZWhpY2xlOjpHZXRTcGF3bkxvY1JlbFRvUGVkKFNlbGY6OkdldFBlZCgpLkdldEhhbmRsZSgpLCB2ZWhpY2xlX2hhc2gpLCBTZWxmOjpHZXRQZWQoKS5HZXRIZWFkaW5nKCkpOw0KDQoJCWlmICh2ZWggIT0gbnVsbHB0cikNCgkJew0KCQkJU2NyaXB0TWdyOjpZaWVsZCgpOw0KDQoJCQlhdXRvIHZlaGljbGUgPSB2ZWguR2V0SGFuZGxlKCk7DQoNCgkJCVZFSElDTEU6OlNFVF9WRUhJQ0xFX01PRF9LSVQodmVoaWNsZSwgMCk7DQoNCgkJCWlmICghKHZlaGljbGVfanNvbltwcmltYXJ5X2NvbG9yX2tleV0uaXNfbnVsbCgpIHx8IHZlaGljbGVfanNvbltzZWNvbmRhcnlfY29sb3Jfa2V5XS5pc19udWxsKCkpKQ0KCQkJCVZFSElDTEU6OlNFVF9WRUhJQ0xFX0NPTE9VUlModmVoaWNsZSwgdmVoaWNsZV9qc29uW3ByaW1hcnlfY29sb3Jfa2V5XSwgdmVoaWNsZV9qc29uW3NlY29uZGFyeV9jb2xvcl9rZXldKTsNCg0KCQkJaWYgKCF2ZWhpY2xlX2pzb25bY3VzdG9tX3ByaW1hcnlfY29sb3Jfa2V5XS5pc19udWxsKCkpDQoJCQl7DQoJCQkJc3RkOjp2ZWN0b3I8aW50PiBwcmltYXJ5X2N1c3RvbV9jb2xvciA9IHZlaGljbGVfanNvbltjdXN0b21fcHJpbWFyeV9jb2xvcl9rZXldOw0KCQkJCVZFSElDTEU6OlNFVF9WRUhJQ0xFX0NVU1RPTV9QUklNQVJZX0NPTE9VUih2ZWhpY2xlLCBwcmltYXJ5X2N1c3RvbV9jb2xvclswXSwgcHJpbWFyeV9jdXN0b21fY29sb3JbMV0sIHByaW1hcnlfY3VzdG9tX2NvbG9yWzJdKTsNCgkJCX0NCgkJCWlmICghdmVoaWNsZV9qc29uW2N1c3RvbV9zZWNvbmRhcnlfY29sb3Jfa2V5XS5pc19udWxsKCkpDQoJCQl7DQoJCQkJc3RkOjp2ZWN0b3I8aW50PiBzZWNvbmRhcnlfY3VzdG9tX2NvbG9yID0gdmVoaWNsZV9qc29uW2N1c3RvbV9zZWNvbmRhcnlfY29sb3Jfa2V5XTsNCgkJCQlWRUhJQ0xFOjpTRVRfVkVISUNMRV9DVVNUT01fU0VDT05EQVJZX0NPTE9VUih2ZWhpY2xlLCBzZWNvbmRhcnlfY3VzdG9tX2NvbG9yWzBdLCBzZWNvbmRhcnlfY3VzdG9tX2NvbG9yWzFdLCBzZWNvbmRhcnlfY3VzdG9tX2NvbG9yWzJdKTsNCgkJCX0NCg0KCQkJaWYgKCF2ZWhpY2xlX2pzb25bdmVoaWNsZV93aW5kb3dfdGludF9rZXldLmlzX251bGwoKSkNCgkJCQlWRUhJQ0xFOjpTRVRfVkVISUNMRV9XSU5ET1dfVElOVCh2ZWhpY2xlLCB2ZWhpY2xlX2pzb25bdmVoaWNsZV93aW5kb3dfdGludF9rZXldKTsNCgkJCWlmICghKHZlaGljbGVfanNvbltwZWFybGVzY2VudF9jb2xvcl9rZXldLmlzX251bGwoKSB8fCB2ZWhpY2xlX2pzb25bd2hlZWxfY29sb3Jfa2V5XS5pc19udWxsKCkpKQ0KCQkJCVZFSElDTEU6OlNFVF9WRUhJQ0xFX0VYVFJBX0NPTE9VUlModmVoaWNsZSwgdmVoaWNsZV9qc29uW3BlYXJsZXNjZW50X2NvbG9yX2tleV0sIHZlaGljbGVfanNvblt3aGVlbF9jb2xvcl9rZXldKTsNCgkJCWlmICghdmVoaWNsZV9qc29uW3RpcmVfY2FuX2J1cnN0XS5pc19udWxsKCkpDQoJCQkJVkVISUNMRTo6U0VUX1ZFSElDTEVfVFlSRVNfQ0FOX0JVUlNUKHZlaGljbGUsIHZlaGljbGVfanNvblt0aXJlX2Nhbl9idXJzdF0pOw0KDQoJCQlpZiAoIXZlaGljbGVfanNvblt3aGVlbF90eXBlX2tleV0uaXNfbnVsbCgpKQ0KCQkJCVZFSElDTEU6OlNFVF9WRUhJQ0xFX1dIRUVMX1RZUEUodmVoaWNsZSwgdmVoaWNsZV9qc29uW3doZWVsX3R5cGVfa2V5XSk7DQoNCgkJCWlmICghdmVoaWNsZV9qc29uW3ZlaGljbGVfbGl2ZXJ5X2tleV0uaXNfbnVsbCgpKQ0KCQkJCVZFSElDTEU6OlNFVF9WRUhJQ0xFX0xJVkVSWSh2ZWhpY2xlLCB2ZWhpY2xlX2pzb25bdmVoaWNsZV9saXZlcnlfa2V5XSk7DQoNCgkJCWlmIChWRUhJQ0xFOjpJU19USElTX01PREVMX0FfQ0FSKHZlaGljbGVfaGFzaCkgfHwgVkVISUNMRTo6SVNfVEhJU19NT0RFTF9BX0JJS0UodmVoaWNsZV9oYXNoKSkNCgkJCXsNCgkJCQlpZiAoIXZlaGljbGVfanNvbltuZW9uX2NvbG9yX2tleV0uaXNfbnVsbCgpKQ0KCQkJCXsNCgkJCQkJc3RkOjp2ZWN0b3I8aW50PiBuZW9uX2NvbG9yID0gdmVoaWNsZV9qc29uW25lb25fY29sb3Jfa2V5XTsNCgkJCQkJVkVISUNMRTo6U0VUX1ZFSElDTEVfTkVPTl9DT0xPVVIodmVoaWNsZSwgbmVvbl9jb2xvclswXSwgbmVvbl9jb2xvclsxXSwgbmVvbl9jb2xvclsyXSk7DQoJCQkJfQ0KCQkJCWlmICghdmVoaWNsZV9qc29uW25lb25fbGlnaHRzX2tleV0uaXNfbnVsbCgpKQ0KCQkJCXsNCgkJCQkJc3RkOjp2ZWN0b3I8Ym9vbD4gbmVvbl9saWdodHMgPSB2ZWhpY2xlX2pzb25bbmVvbl9saWdodHNfa2V5XTsNCgkJCQkJZm9yIChpbnQgaSA9IChpbnQpTmVvbkxpZ2h0TG9jYXRpb25zOjpORU9OX0xFRlQ7IGkgPD0gKGludClOZW9uTGlnaHRMb2NhdGlvbnM6Ok5FT05fQkFDSzsgaSsrKQ0KCQkJCQkJVkVISUNMRTo6U0VUX1ZFSElDTEVfTkVPTl9FTkFCTEVEKHZlaGljbGUsIGksIG5lb25fbGlnaHRzW2ldKTsNCgkJCQl9DQoJCQkJaWYgKCF2ZWhpY2xlX2pzb25bcGxhdGVfdGV4dF9rZXldLmlzX251bGwoKSkNCgkJCQkJVkVISUNMRTo6U0VUX1ZFSElDTEVfTlVNQkVSX1BMQVRFX1RFWFQodmVoaWNsZSwgdmVoaWNsZV9qc29uW3BsYXRlX3RleHRfa2V5XS5nZXQ8c3RkOjpzdHJpbmc+KCkuY19zdHIoKSk7DQoJCQkJaWYgKCF2ZWhpY2xlX2pzb25bcGxhdGVfdGV4dF9pbmRleF9rZXldLmlzX251bGwoKSkNCgkJCQkJVkVISUNMRTo6U0VUX1ZFSElDTEVfTlVNQkVSX1BMQVRFX1RFWFRfSU5ERVgodmVoaWNsZSwgdmVoaWNsZV9qc29uW3BsYXRlX3RleHRfaW5kZXhfa2V5XSk7DQoJCQkJaWYgKCF2ZWhpY2xlX2pzb25bZHJpZnRfdGlyZXNdLmlzX251bGwoKSkNCgkJCQkJVkVISUNMRTo6U0VUX0RSSUZUX1RZUkVTKHZlaGljbGUsIHZlaGljbGVfanNvbltkcmlmdF90aXJlc10pOw0KDQoJCQkJaWYgKCF2ZWhpY2xlX2pzb25baW50ZXJpb3JfY29sb3Jfa2V5XS5pc19udWxsKCkpDQoJCQkJCVZFSElDTEU6OlNFVF9WRUhJQ0xFX0VYVFJBX0NPTE9VUl81KHZlaGljbGUsIHZlaGljbGVfanNvbltpbnRlcmlvcl9jb2xvcl9rZXldKTsNCgkJCQlpZiAoIXZlaGljbGVfanNvbltkYXNoX2NvbG9yX2tleV0uaXNfbnVsbCgpKQ0KCQkJCQlWRUhJQ0xFOjpTRVRfVkVISUNMRV9FWFRSQV9DT0xPVVJfNih2ZWhpY2xlLCB2ZWhpY2xlX2pzb25bZGFzaF9jb2xvcl9rZXldKTsNCgkJCX0NCg0KCQkJZm9yIChpbnQgaSA9IChpbnQpVmVoaWNsZU1vZFR5cGU6Ok1PRF9TUE9JTEVSUzsgaSA8IChpbnQpVmVoaWNsZU1vZFR5cGU6Ok1PRF9MSUdIVEJBUjsgaSsrKQ0KCQkJCWlmICghdmVoaWNsZV9qc29uW21vZF9uYW1lc1tpXV0uaXNfbnVsbCgpKQ0KCQkJCXsNCgkJCQkJaWYgKHZlaGljbGVfanNvblttb2RfbmFtZXNbaV1dLmlzX2FycmF5KCkpDQoJCQkJCXsNCgkJCQkJCXN0ZDo6dmVjdG9yPGludD4gbW9kID0gdmVoaWNsZV9qc29uW21vZF9uYW1lc1tpXV07DQoJCQkJCQlWRUhJQ0xFOjpTRVRfVkVISUNMRV9NT0QodmVoaWNsZSwgaSwgbW9kWzBdLCBtb2RbMV0pOw0KCQkJCQl9DQoJCQkJCWVsc2UNCgkJCQkJew0KCQkJCQkJaWYgKGkgPT0gKGludClWZWhpY2xlTW9kVHlwZTo6TU9EX1RZUkVfU01PS0UgJiYgIXZlaGljbGVfanNvblt0aXJlX3Ntb2tlX2NvbG9yX2tleV0uaXNfbnVsbCgpKQ0KCQkJCQkJew0KCQkJCQkJCXN0ZDo6dmVjdG9yPGludD4gdGlyZV9zbW9rZV9jb2xvciA9IHZlaGljbGVfanNvblt0aXJlX3Ntb2tlX2NvbG9yX2tleV07DQoJCQkJCQkJVkVISUNMRTo6U0VUX1ZFSElDTEVfVFlSRV9TTU9LRV9DT0xPUih2ZWhpY2xlLCB0aXJlX3Ntb2tlX2NvbG9yWzBdLCB0aXJlX3Ntb2tlX2NvbG9yWzFdLCB0aXJlX3Ntb2tlX2NvbG9yWzJdKTsNCgkJCQkJCX0NCgkJCQkJCWVsc2UgaWYgKGkgPT0gKGludClWZWhpY2xlTW9kVHlwZTo6TU9EX1hFTk9OX0xJR0hUUyAmJiAhdmVoaWNsZV9qc29uW2hlYWRsaWdodF9jb2xvcl9rZXldLmlzX251bGwoKSkNCgkJCQkJCQlWRUhJQ0xFOjpTRVRfVkVISUNMRV9YRU5PTl9MSUdIVF9DT0xPUl9JTkRFWCh2ZWhpY2xlLCB2ZWhpY2xlX2pzb25baGVhZGxpZ2h0X2NvbG9yX2tleV0pOw0KDQoJCQkJCQlWRUhJQ0xFOjpUT0dHTEVfVkVISUNMRV9NT0QodmVoaWNsZSwgaSwgVFJVRSk7DQoJCQkJCX0NCgkJCQl9DQoNCgkJCWlmICghdmVoaWNsZV9qc29uW3ZlaGljbGVfZXh0cmFzX2tleV0uaXNfbnVsbCgpKQ0KCQkJew0KCQkJCXN0ZDo6bWFwPGludCwgaW50PiB2ZWhpY2xlX2V4dHJhcyA9IHZlaGljbGVfanNvblt2ZWhpY2xlX2V4dHJhc19rZXldOw0KCQkJCWZvciAoY29uc3QgYXV0byYgW2V4dHJhLCBleHRyYV9lbmFibGVkXSA6IHZlaGljbGVfZXh0cmFzKQ0KCQkJCQlWRUhJQ0xFOjpTRVRfVkVISUNMRV9FWFRSQSh2ZWhpY2xlLCBleHRyYSwgZXh0cmFfZW5hYmxlZCA/IDAgOiAxKTsNCgkJCX0NCgkJfQ0KDQoJCXJldHVybiB2ZWg7DQoJfQ0KfQ0K
+#include "SavedVehicles.hpp"
+
+#include "core/backend/ScriptMgr.hpp"
+#include "core/frontend/Notifications.hpp"
+#include "game/gta/VehicleModel.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+#include "core/util/Strings.hpp"
+#include "game/gta/Vehicle.hpp"
+#include "game/gta/data/VehicleValues.hpp"
+
+namespace YimMenu
+{
+	Folder SavedVehicles::CheckFolder(std::string folderName)
+	{
+		return FileMgr::GetProjectFolder("./saved_json_vehicles/" + folderName);
+	}
+
+	void SavedVehicles::RefreshList(std::string folderName, std::vector<std::string>& folders, std::vector<std::string>& files)
+	{
+		folders.clear();
+
+		const auto file_path = CheckFolder();
+		for (const auto& directory_entry : std::filesystem::directory_iterator(file_path.Path()))
+			if (directory_entry.is_directory())
+				folders.push_back(directory_entry.path().filename().generic_string());
+
+		files.clear();
+
+		const auto file_path2 = CheckFolder(folderName);
+		for (const auto& directory_entry : std::filesystem::directory_iterator(file_path2.Path()))
+			if (directory_entry.path().extension() == ".json")
+				files.push_back(directory_entry.path().filename().generic_string());
+	}
+
+	nlohmann::json SavedVehicles::GetJson(Vehicle veh)
+	{
+		nlohmann::json vehicle_json;
+		int primary_color, secondary_color;
+		int pearlescent_color, wheel_color;
+		auto vehicle = veh.GetHandle();
+		Hash vehicle_hash = veh.GetModel();
+		std::map<int, int> vehicle_extras;
+		auto is_bennys = VehicleModel::IsBennys(vehicle);
+
+		for (int slot = (int)VehicleModType::MOD_SPOILERS; slot <= (int)VehicleModType::MOD_LIGHTBAR; slot++)
+			if (VEHICLE::GET_NUM_VEHICLE_MODS(vehicle, slot) > 0)
+			{
+				auto wheel_custom = VEHICLE::GET_VEHICLE_MOD_VARIATION(vehicle, slot);
+
+				if (wheel_custom && is_bennys)
+					wheel_custom = 0;
+
+				int vehicle_mod[2] = {VEHICLE::GET_VEHICLE_MOD(vehicle, slot), wheel_custom};
+				vehicle_json[mod_names[slot]] = vehicle_mod;
+			}
+			else if (VEHICLE::IS_TOGGLE_MOD_ON(vehicle, slot))
+			{
+				vehicle_json[mod_names[slot]] = "TOGGLE";
+
+				if (slot == (int)VehicleModType::MOD_TYRE_SMOKE)
+				{
+					int tire_smoke_color[3]{};
+					VEHICLE::GET_VEHICLE_TYRE_SMOKE_COLOR(vehicle, &tire_smoke_color[0], &tire_smoke_color[1], &tire_smoke_color[2]);
+					vehicle_json[tire_smoke_color_key] = tire_smoke_color;
+				}
+				else if (slot == (int)VehicleModType::MOD_XENON_LIGHTS)
+					vehicle_json[headlight_color_key] = VEHICLE::GET_VEHICLE_XENON_LIGHT_COLOR_INDEX(vehicle);
+			}
+
+		for (int extra = (int)CustomVehicleModType::MOD_EXTRA_14; extra <= (int)CustomVehicleModType::MOD_EXTRA_1; ++extra)
+			if (auto id = (extra - (int)CustomVehicleModType::MOD_EXTRA_1) * -1; VEHICLE::DOES_EXTRA_EXIST(vehicle, id))
+				vehicle_extras[id] = VEHICLE::IS_VEHICLE_EXTRA_TURNED_ON(vehicle, id);
+
+		VEHICLE::GET_VEHICLE_COLOURS(vehicle, &primary_color, &secondary_color);
+		VEHICLE::GET_VEHICLE_EXTRA_COLOURS(vehicle, &pearlescent_color, &wheel_color);
+
+		vehicle_json[vehicle_model_hash_key] = vehicle_hash;
+		vehicle_json[primary_color_key] = primary_color;
+		vehicle_json[secondary_color_key] = secondary_color;
+
+		if (VEHICLE::GET_IS_VEHICLE_PRIMARY_COLOUR_CUSTOM(vehicle))
+		{
+			int custom_primary_color[3]{};
+			VEHICLE::GET_VEHICLE_CUSTOM_PRIMARY_COLOUR(vehicle, &custom_primary_color[0], &custom_primary_color[1], &custom_primary_color[2]);
+			vehicle_json[custom_primary_color_key] = custom_primary_color;
+		}
+
+		if (VEHICLE::GET_IS_VEHICLE_SECONDARY_COLOUR_CUSTOM(vehicle))
+		{
+			int custom_secondary_color[3]{};
+			VEHICLE::GET_VEHICLE_CUSTOM_SECONDARY_COLOUR(vehicle, &custom_secondary_color[0], &custom_secondary_color[1], &custom_secondary_color[2]);
+			vehicle_json[custom_secondary_color_key] = custom_secondary_color;
+		}
+
+		vehicle_json[vehicle_window_tint_key] = VEHICLE::GET_VEHICLE_WINDOW_TINT(vehicle);
+		vehicle_json[pearlescent_color_key] = pearlescent_color;
+		vehicle_json[wheel_color_key] = wheel_color;
+		vehicle_json[tire_can_burst] = VEHICLE::GET_VEHICLE_TYRES_CAN_BURST(vehicle);
+		vehicle_json[vehicle_extras_key] = vehicle_extras;
+		vehicle_json[wheel_type_key] = VEHICLE::GET_VEHICLE_WHEEL_TYPE(vehicle);
+
+		if ((VEHICLE::GET_VEHICLE_LIVERY_COUNT(vehicle) > 1) && VEHICLE::GET_VEHICLE_LIVERY(vehicle) >= 0)
+			vehicle_json[vehicle_livery_key] = VEHICLE::GET_VEHICLE_LIVERY(vehicle);
+
+		if (VEHICLE::IS_THIS_MODEL_A_CAR(vehicle_hash) || VEHICLE::IS_THIS_MODEL_A_BIKE(vehicle_hash))
+		{
+			bool neon_lights[4]{};
+			for (int i = (int)NeonLightLocations::NEON_LEFT; i <= (int)NeonLightLocations::NEON_BACK; i++)
+				neon_lights[i] = VEHICLE::GET_VEHICLE_NEON_ENABLED(vehicle, i);
+
+			int neon_color[3]{};
+			VEHICLE::GET_VEHICLE_NEON_COLOUR(vehicle, &neon_color[0], &neon_color[1], &neon_color[2]);
+
+			int interior_color, dashboard_color;
+			VEHICLE::GET_VEHICLE_EXTRA_COLOUR_5(vehicle, &interior_color);
+			VEHICLE::GET_VEHICLE_EXTRA_COLOUR_6(vehicle, &dashboard_color);
+
+			vehicle_json[plate_text_key] = VEHICLE::GET_VEHICLE_NUMBER_PLATE_TEXT(vehicle);
+			vehicle_json[plate_text_index_key] = VEHICLE::GET_VEHICLE_NUMBER_PLATE_TEXT_INDEX(vehicle);
+			vehicle_json[drift_tires] = VEHICLE::GET_DRIFT_TYRES_SET(vehicle);
+			vehicle_json[neon_color_key] = neon_color;
+			vehicle_json[neon_lights_key] = neon_lights;
+			vehicle_json[interior_color_key] = interior_color;
+			vehicle_json[dash_color_key] = dashboard_color;
+		}
+
+		return vehicle_json;
+	}
+
+	void SavedVehicles::Save(std::string folderName, std::string fileName)
+	{
+		if (auto veh = Self::GetVehicle(); veh && veh.IsValid())
+		{
+			ReplaceString(fileName, ".", ""); // filename say "bob.." will throw relative path error from Folder::GetFile
+			fileName += ".json";
+
+			const auto file = SavedVehicles::CheckFolder(folderName).GetFile(fileName);
+			std::ofstream file_stream(file.Path(), std::ios::out | std::ios::trunc);
+			file_stream << SavedVehicles::GetJson(veh).dump(4);
+			file_stream.close();
+		}
+		else
+			Notifications::Show("Persist Car", "Tried to save a vehicle which does not exist", NotificationType::Warning);
+	}
+
+	void SavedVehicles::Load(std::string folderName, std::string fileName, bool spawnInside)
+	{
+		if (!fileName.empty())
+		{
+			const auto file = CheckFolder(folderName).GetFile(fileName).Path();
+
+			if (!std::filesystem::exists(file))
+			{
+				Notifications::Show("Persist Car", "File does not exist.", NotificationType::Error);
+				return;
+			}
+
+			std::ifstream file_stream(file);
+			nlohmann::json vehicle_json;
+
+			try
+			{
+				file_stream >> vehicle_json;
+				auto veh = SpawnFromJson(vehicle_json);
+
+				if (veh)
+				{
+					if (spawnInside)
+						Self::GetPed().SetInVehicle(veh.GetHandle());
+					Notifications::Show("Persist Car", std::format("Spawned {}", fileName), NotificationType::Success);
+				}
+				else
+					Notifications::Show("Persist Car", std::format("Unable to spawn {}", fileName), NotificationType::Error);
+			}
+			catch (std::exception& e)
+			{
+				LOG(WARNING) << e.what();
+			}
+
+			file_stream.close();
+		}
+		else
+			Notifications::Show("Persist Car", "Select a file first", NotificationType::Warning);
+	}
+
+	Vehicle SavedVehicles::SpawnFromJson(nlohmann::json vehicle_json)
+	{
+		const Hash vehicle_hash = vehicle_json[vehicle_model_hash_key];
+		auto veh = Vehicle::Create(vehicle_hash, Vehicle::GetSpawnLocRelToPed(Self::GetPed().GetHandle(), vehicle_hash), Self::GetPed().GetHeading());
+
+		if (veh != nullptr)
+		{
+			ScriptMgr::Yield();
+
+			auto vehicle = veh.GetHandle();
+
+			VEHICLE::SET_VEHICLE_MOD_KIT(vehicle, 0);
+
+			if (!(vehicle_json[primary_color_key].is_null() || vehicle_json[secondary_color_key].is_null()))
+				VEHICLE::SET_VEHICLE_COLOURS(vehicle, vehicle_json[primary_color_key], vehicle_json[secondary_color_key]);
+
+			if (!vehicle_json[custom_primary_color_key].is_null())
+			{
+				std::vector<int> primary_custom_color = vehicle_json[custom_primary_color_key];
+				VEHICLE::SET_VEHICLE_CUSTOM_PRIMARY_COLOUR(vehicle, primary_custom_color[0], primary_custom_color[1], primary_custom_color[2]);
+			}
+			if (!vehicle_json[custom_secondary_color_key].is_null())
+			{
+				std::vector<int> secondary_custom_color = vehicle_json[custom_secondary_color_key];
+				VEHICLE::SET_VEHICLE_CUSTOM_SECONDARY_COLOUR(vehicle, secondary_custom_color[0], secondary_custom_color[1], secondary_custom_color[2]);
+			}
+
+			if (!vehicle_json[vehicle_window_tint_key].is_null())
+				VEHICLE::SET_VEHICLE_WINDOW_TINT(vehicle, vehicle_json[vehicle_window_tint_key]);
+			if (!(vehicle_json[pearlescent_color_key].is_null() || vehicle_json[wheel_color_key].is_null()))
+				VEHICLE::SET_VEHICLE_EXTRA_COLOURS(vehicle, vehicle_json[pearlescent_color_key], vehicle_json[wheel_color_key]);
+			if (!vehicle_json[tire_can_burst].is_null())
+				VEHICLE::SET_VEHICLE_TYRES_CAN_BURST(vehicle, vehicle_json[tire_can_burst]);
+
+			if (!vehicle_json[wheel_type_key].is_null())
+				VEHICLE::SET_VEHICLE_WHEEL_TYPE(vehicle, vehicle_json[wheel_type_key]);
+
+			if (!vehicle_json[vehicle_livery_key].is_null())
+				VEHICLE::SET_VEHICLE_LIVERY(vehicle, vehicle_json[vehicle_livery_key]);
+
+			if (VEHICLE::IS_THIS_MODEL_A_CAR(vehicle_hash) || VEHICLE::IS_THIS_MODEL_A_BIKE(vehicle_hash))
+			{
+				if (!vehicle_json[neon_color_key].is_null())
+				{
+					std::vector<int> neon_color = vehicle_json[neon_color_key];
+					VEHICLE::SET_VEHICLE_NEON_COLOUR(vehicle, neon_color[0], neon_color[1], neon_color[2]);
+				}
+				if (!vehicle_json[neon_lights_key].is_null())
+				{
+					std::vector<bool> neon_lights = vehicle_json[neon_lights_key];
+					for (int i = (int)NeonLightLocations::NEON_LEFT; i <= (int)NeonLightLocations::NEON_BACK; i++)
+						VEHICLE::SET_VEHICLE_NEON_ENABLED(vehicle, i, neon_lights[i]);
+				}
+				if (!vehicle_json[plate_text_key].is_null())
+					VEHICLE::SET_VEHICLE_NUMBER_PLATE_TEXT(vehicle, vehicle_json[plate_text_key].get<std::string>().c_str());
+				if (!vehicle_json[plate_text_index_key].is_null())
+					VEHICLE::SET_VEHICLE_NUMBER_PLATE_TEXT_INDEX(vehicle, vehicle_json[plate_text_index_key]);
+				if (!vehicle_json[drift_tires].is_null())
+					VEHICLE::SET_DRIFT_TYRES(vehicle, vehicle_json[drift_tires]);
+
+				if (!vehicle_json[interior_color_key].is_null())
+					VEHICLE::SET_VEHICLE_EXTRA_COLOUR_5(vehicle, vehicle_json[interior_color_key]);
+				if (!vehicle_json[dash_color_key].is_null())
+					VEHICLE::SET_VEHICLE_EXTRA_COLOUR_6(vehicle, vehicle_json[dash_color_key]);
+			}
+
+			for (int i = (int)VehicleModType::MOD_SPOILERS; i < (int)VehicleModType::MOD_LIGHTBAR; i++)
+				if (!vehicle_json[mod_names[i]].is_null())
+				{
+					if (vehicle_json[mod_names[i]].is_array())
+					{
+						std::vector<int> mod = vehicle_json[mod_names[i]];
+						VEHICLE::SET_VEHICLE_MOD(vehicle, i, mod[0], mod[1]);
+					}
+					else
+					{
+						if (i == (int)VehicleModType::MOD_TYRE_SMOKE && !vehicle_json[tire_smoke_color_key].is_null())
+						{
+							std::vector<int> tire_smoke_color = vehicle_json[tire_smoke_color_key];
+							VEHICLE::SET_VEHICLE_TYRE_SMOKE_COLOR(vehicle, tire_smoke_color[0], tire_smoke_color[1], tire_smoke_color[2]);
+						}
+						else if (i == (int)VehicleModType::MOD_XENON_LIGHTS && !vehicle_json[headlight_color_key].is_null())
+							VEHICLE::SET_VEHICLE_XENON_LIGHT_COLOR_INDEX(vehicle, vehicle_json[headlight_color_key]);
+
+						VEHICLE::TOGGLE_VEHICLE_MOD(vehicle, i, TRUE);
+					}
+				}
+
+			if (!vehicle_json[vehicle_extras_key].is_null())
+			{
+				std::map<int, int> vehicle_extras = vehicle_json[vehicle_extras_key];
+				for (const auto& [extra, extra_enabled] : vehicle_extras)
+					VEHICLE::SET_VEHICLE_EXTRA(vehicle, extra, extra_enabled ? 0 : 1);
+			}
+		}
+
+		return veh;
+	}
+}

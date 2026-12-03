@@ -1,1 +1,192 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlICJpbWd1aS5oIg0KI2luY2x1ZGUgImltZ3VpX29mZnNldF9yZWN0LmhwcCINCg0KLy8gVHlwZSBmb3J3YXJkIGRlY2xhcmF0aW9ucywgZGVmaW5pdGlvbnMgYmVsb3cgaW4gdGhpcyBmaWxlLg0Kc3RydWN0IEltR3VpVG9nZ2xlQ29uZmlnOyAgICAgIC8vIENvbmZpZ3VyYXRpb24gZGF0YSB0byBmdWxseSBjdXN0b21pemUgYSB0b2dnbGUuDQpzdHJ1Y3QgSW1HdWlUb2dnbGVTdGF0ZUNvbmZpZzsgLy8gVGhlIGRhdGEgZGVzY3JpYmluZyBob3cgdG8gZHJhdyBhIHRvZ2dsZSBpbiBhIGdpdmVuIHN0YXRlLg0Kc3RydWN0IEltR3VpVG9nZ2xlUGFsZXR0ZTsgICAgIC8vIENvbG9yIGRhdGEgdG8gYWRqdXN0IGhvdyBhIHRvZ2dsZSBpcyBkcmF3bi4NCg0KdHlwZWRlZiBpbnQgSW1HdWlUb2dnbGVGbGFnczsgICAgIC8vIC0+IGVudW0gSW1HdWlUb2dnbGVGbGFnc18gICAgICAgIC8vIEZsYWdzOiBmb3IgVG9nZ2xlKCkgbW9kZXMNCnR5cGVkZWYgaW50IEltR3VpVG9nZ2xlQTExeVN0eWxlOyAvLyAtPiBlbnVtIEltR3VpVG9nZ2xlQTExeVN0eWxlXyAgIC8vIERlc2NyaWJlcyBob3cgdG8gZHJhdyBBMTF5IGxhYmVscy4NCg0KbmFtZXNwYWNlIEltR3VpDQp7DQoJLy8gV2lkZ2V0czogVG9nZ2xlIFN3aXRjaGVzDQoJLy8gLSBUb2dnbGVzIGJlaGF2ZSBzaW1pbGFybHkgdG8gSW1HdWk6OkNoZWNrYm94KCkNCgkvLyAtIFNvbWV0aW1lcyBjYWxsZWQgYSB0b2dnbGUgc3dpdGNoLCBzZWUgYWxzbzogaHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvVG9nZ2xlX3N3aXRjaF8od2lkZ2V0KQ0KCS8vIC0gVGhleSByZXByZXNlbnQgdHdvIG11dHVhbGx5IGV4Y2x1c2l2ZSBzdGF0ZXMsIHdpdGggYW4gb3B0aW9uYWwgYW5pbWF0aW9uIG9uIHRoZSBVSSB3aGVuIHRvZ2dsZWQuDQoJLy8gT3B0aW9uYWwgcGFyYW1ldGVyczoNCgkvLyAtIGZsYWdzOiBWYWx1ZXMgZnJvbSB0aGUgSW1HdWlUb2dnbGVGbGFnc18gZW51bWVyYXRpb24gdG8gc2V0IHRvZ2dsZSBtb2Rlcy4NCgkvLyAtIGFuaW1hdGlvbl9kdXJhdGlvbjogQW5pbWF0aW9uIGR1cmF0aW9uLiBBbW91bnQgb2YgdGltZSBpbiBzZWNvbmRzIHRoZSB0b2dnbGUgc2hvdWxkIGFuaW1hdGUuICgwLC4uLl0gZGVmYXVsdDogMS4wZiAoT3ZlcmxvYWRzIHdpdGggdGhpcyBwYXJhbWV0ZXIgaW1wbHkgSW1HdWlUb2dnbGVGbGFnc19BbmltYXRlZCkNCgkvLyAtIGZyYW1lX3JvdW5kaW5nOiBBIHNjYWxhciB0aGF0IGNvbnRyb2xzIGhvdyByb3VuZGVkIHRoZSB0b2dnbGUgZnJhbWUgaXMuIDAgaXMgc3F1YXJlLCAxIGlzIHJvdW5kLiAoMCwgMSkgZGVmYXVsdCAxLjBmDQoJLy8gLSBrbm9iX3JvdW5kaW5nOiBBIHNjYWxhciB0aGF0IGNvbnRyb2xzIGhvdyByb3VuZGVkIHRoZSB0b2dnbGUga25vYiBpcy4gMCBpcyBzcXVhcmUsIDEgaXMgcm91bmQuICgwLCAxKSBkZWZhdWx0IDEuMGYNCgkvLyAtIHNpemU6IEEgd2lkdGggYW5kIGhlaWdodCB0byBkcmF3IHRoZSB0b2dnbGUgYXQuIERlZmF1bHRzIHRvIGBJbUd1aTo6R2V0RnJhbWVIZWlnaHQoKWAgYW5kIHRoYXQgaGVpZ2h0ICogUGhpIGZvciB0aGUgd2lkdGguDQoJLy8gQ29uZmlnIHN0cnVjdHVyZToNCgkvLyAtIFRoZSBvdmVybG9hZCB0YWtpbmcgYSByZWZlcmVuY2UgdG8gYW4gSW1HdWlUb2dnbGVDb25maWcgc3RydWN0dXJlIGFsbG93cyBmb3IgbW9yZSBjb21wbGV0ZSBjb250cm9sIG92ZXIgdGhlIHdpZGdldC4NCglJTUdVSV9BUEkgYm9vbCBUb2dnbGUoY29uc3QgY2hhciogbGFiZWwsIGJvb2wqIHYsIGNvbnN0IEltVmVjMiYgc2l6ZSA9IEltVmVjMigpKTsNCglJTUdVSV9BUEkgYm9vbCBUb2dnbGUoY29uc3QgY2hhciogbGFiZWwsIGJvb2wqIHYsIEltR3VpVG9nZ2xlRmxhZ3MgZmxhZ3MsIGNvbnN0IEltVmVjMiYgc2l6ZSA9IEltVmVjMigpKTsNCglJTUdVSV9BUEkgYm9vbCBUb2dnbGUoY29uc3QgY2hhciogbGFiZWwsIGJvb2wqIHYsIEltR3VpVG9nZ2xlRmxhZ3MgZmxhZ3MsIGZsb2F0IGFuaW1hdGlvbl9kdXJhdGlvbiwgY29uc3QgSW1WZWMyJiBzaXplID0gSW1WZWMyKCkpOw0KCUlNR1VJX0FQSSBib29sIFRvZ2dsZShjb25zdCBjaGFyKiBsYWJlbCwgYm9vbCogdiwgSW1HdWlUb2dnbGVGbGFncyBmbGFncywgZmxvYXQgZnJhbWVfcm91bmRpbmcsIGZsb2F0IGtub2Jfcm91bmRpbmcsIGNvbnN0IEltVmVjMiYgc2l6ZSA9IEltVmVjMigpKTsNCglJTUdVSV9BUEkgYm9vbCBUb2dnbGUoY29uc3QgY2hhciogbGFiZWwsIGJvb2wqIHYsIEltR3VpVG9nZ2xlRmxhZ3MgZmxhZ3MsIGZsb2F0IGFuaW1hdGlvbl9kdXJhdGlvbiwgZmxvYXQgZnJhbWVfcm91bmRpbmcsIGZsb2F0IGtub2Jfcm91bmRpbmcsIGNvbnN0IEltVmVjMiYgc2l6ZSA9IEltVmVjMigpKTsNCglJTUdVSV9BUEkgYm9vbCBUb2dnbGUoY29uc3QgY2hhciogbGFiZWwsIGJvb2wqIHYsIGNvbnN0IEltR3VpVG9nZ2xlQ29uZmlnJiBjb25maWcpOw0KDQp9IC8vIG5hbWVzcGFjZSBJbUd1aQ0KDQoNCi8vIEltR3VpVG9nZ2xlRmxhZ3M6IEEgc2V0IG9mIGZsYWdzIHRoYXQgYWRqdXN0IGJlaGF2aW9yIGFuZCBkaXNwbGF5IGZvciBJbUd1aTo6VG9nZ2xlKCkuDQplbnVtIEltR3VpVG9nZ2xlRmxhZ3NfDQp7DQoJSW1HdWlUb2dnbGVGbGFnc19Ob25lID0gMCwNCglJbUd1aVRvZ2dsZUZsYWdzX0FuaW1hdGVkID0gMSA8PCAwLCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIFRoZSB0b2dnbGUncyBrbm9iIHNob3VsZCBiZSBhbmltYXRlZC4NCgkgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIEJpdHMgMS0yIHJlc2VydmVkLg0KCUltR3VpVG9nZ2xlRmxhZ3NfQm9yZGVyZWRGcmFtZSA9IDEgPDwgMywgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gVGhlIHRvZ2dsZSBzaG91bGQgaGF2ZSBhIGJvcmRlciBkcmF3biBvbiB0aGUgZnJhbWUuDQoJSW1HdWlUb2dnbGVGbGFnc19Cb3JkZXJlZEtub2IgPSAxIDw8IDQsICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBUaGUgdG9nZ2xlIHNob3VsZCBoYXZlIGEgYm9yZGVyIGRyYXduIG9uIHRoZSBrbm9iLg0KCUltR3VpVG9nZ2xlRmxhZ3NfU2hhZG93ZWRGcmFtZSA9IDEgPDwgNSwgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gVGhlIHRvZ2dsZSBzaG91bGQgaGF2ZSBhIHNoYWRvdyBkcmF3biB1bmRlciB0aGUgZnJhbWUuDQoJSW1HdWlUb2dnbGVGbGFnc19TaGFkb3dlZEtub2IgPSAxIDw8IDYsICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBUaGUgdG9nZ2xlIHNob3VsZCBoYXZlIGEgc2hhZG93IGRyYXduIHVuZGVyIHRoZSBrbm9iLg0KCSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gQml0IDcgcmVzZXJ2ZWQuDQoJSW1HdWlUb2dnbGVGbGFnc19BMTF5ID0gMSA8PCA4LCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBUaGUgdG9nZ2xlIHNob3VsZCBkcmF3IG9uIGFuZCBvZmYgZ2x5cGhzIHRvIGhlbHAgaW5kaWNhdGUgaXRzIHN0YXRlLg0KCUltR3VpVG9nZ2xlRmxhZ3NfQm9yZGVyZWQgPSBJbUd1aVRvZ2dsZUZsYWdzX0JvcmRlcmVkRnJhbWUgfCBJbUd1aVRvZ2dsZUZsYWdzX0JvcmRlcmVkS25vYiwgLy8gU2hvcnRoYW5kIGZvciBib3JkZXJlZCBmcmFtZSBhbmQga25vYi4NCglJbUd1aVRvZ2dsZUZsYWdzX1NoYWRvd2VkID0gSW1HdWlUb2dnbGVGbGFnc19TaGFkb3dlZEZyYW1lIHwgSW1HdWlUb2dnbGVGbGFnc19TaGFkb3dlZEtub2IsIC8vIFNob3J0aGFuZCBmb3Igc2hhZG93ZWQgZnJhbWUgYW5kIGtub2IuDQoJSW1HdWlUb2dnbGVGbGFnc19EZWZhdWx0ID0gSW1HdWlUb2dnbGVGbGFnc19Ob25lLCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBUaGUgZGVmYXVsdCBmbGFncyB1c2VkIHdoZW4gbm8gSW1HdWlUb2dnbGVGbGFnc18gYXJlIHNwZWNpZmllZC4NCn07DQoNCi8vIEltR3VpVG9nZ2xlQTExeVN0eWxlOiBTdHlsZXMgdG8gZHJhdyBBMTF5IGxhYmVscy4NCmVudW0gSW1HdWlUb2dnbGVBMTF5U3R5bGVfDQp7DQoJSW1HdWlUb2dnbGVBMTF5U3R5bGVfTGFiZWwsICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBBMTF5IGdseXBocyBkcmF3IGFzIHRleHQgbGFiZWxzLg0KCUltR3VpVG9nZ2xlQTExeVN0eWxlX0dseXBoLCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gQTExeSBnbHlwaHMgZHJhdyBhcyBwb3dlci1pY29uIHN0eWxlICJJL08iIGdseXBocy4NCglJbUd1aVRvZ2dsZUExMXlTdHlsZV9Eb3QsICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIEExMXkgZ2x5cGhzIGRyYXcgYXMgYSBzbWFsbCBkb3QgdGhhdCBjYW4gYmUgY29sb3JlZCBzZXBhcmF0ZWx5IGZyb20gdGhlIGZyYW1lLg0KCUltR3VpVG9nZ2xlQTExeVN0eWxlX0RlZmF1bHQgPSBJbUd1aVRvZ2dsZUExMXlTdHlsZV9MYWJlbCwgLy8gRGVmYXVsdDogdGV4dCBsYWJlbHMuDQp9Ow0KDQovLyBJbUd1aVRvZ2dsZUNvbnN0YW50czogQSBzZXQgb2YgZGVmYXVsdHMgYW5kIGxpbWl0cyB1c2VkIGJ5IEltR3VpVG9nZ2xlQ29uZmlnDQpuYW1lc3BhY2UgSW1HdWlUb2dnbGVDb25zdGFudHMNCnsNCgkvLyBUaGUgZ29sZGVuIHJhdGlvLg0KCWNvbnN0ZXhwciBmbG9hdCBQaGkgPSAxLjYxODAzMzk4ODc0OTg5NDg0ODIwNDVmOw0KDQoJLy8gZCA9IDJyDQoJY29uc3RleHByIGZsb2F0IERpYW1ldGVyVG9SYWRpdXNSYXRpbyA9IDAuNWY7DQoNCgkvLyBBbmltYXRpb24gaXMgZGlzYWJsZWQgd2l0aCBhIGFuaW1hdGlvbl9kdXJhdGlvbiBvZiAwLg0KCWNvbnN0ZXhwciBmbG9hdCBBbmltYXRpb25EdXJhdGlvbkRpc2FibGVkID0gMC4wZjsNCg0KCS8vIFRoZSBkZWZhdWx0IGFuaW1hdGlvbiBkdXJhdGlvbiwgaW4gc2Vjb25kcy4gKDAuMWY6IDEwMCBtcy4pDQoJY29uc3RleHByIGZsb2F0IEFuaW1hdGlvbkR1cmF0aW9uRGVmYXVsdCA9IDAuMWY7DQoNCgkvLyBUaGUgbG93ZXN0IGFsbG93YWJsZSB2YWx1ZSBmb3IgYW5pbWF0aW9uIGR1cmF0aW9uLiAoMC4wZjogRGlzYWJsZWQgYW5pbWF0aW9uLikNCgljb25zdGV4cHIgZmxvYXQgQW5pbWF0aW9uRHVyYXRpb25NaW5pbXVtID0gQW5pbWF0aW9uRHVyYXRpb25EaXNhYmxlZDsNCg0KCS8vIFRoZSBkZWZhdWx0IGZyYW1lIHJvdW5kaW5nIHZhbHVlLiAoMS4wZjogRnVsbCByb3VuZGluZy4pDQoJY29uc3RleHByIGZsb2F0IEZyYW1lUm91bmRpbmdEZWZhdWx0ID0gMS4wZjsNCg0KCS8vIFRoZSBtaW5pbXVtIGZyYW1lIHJvdW5kaW5nIHZhbHVlLiAoMC4wZjogRnVsbCByZWN0YW5nbGUuKQ0KCWNvbnN0ZXhwciBmbG9hdCBGcmFtZVJvdW5kaW5nTWluaW11bSA9IDAuMGY7DQoNCgkvLyBUaGUgbWF4aW11bSBmcmFtZSByb3VuZGluZyB2YWx1ZS4gKDEuMGY6IEZ1bGwgcm91bmRpbmcuKQ0KCWNvbnN0ZXhwciBmbG9hdCBGcmFtZVJvdW5kaW5nTWF4aW11bSA9IDEuMGY7DQoNCgkvLyBUaGUgZGVmYXVsdCBrbm9iIHJvdW5kaW5nIHZhbHVlLiAoMS4wZjogRnVsbCByb3VuZGluZy4pDQoJY29uc3RleHByIGZsb2F0IEtub2JSb3VuZGluZ0RlZmF1bHQgPSAxLjBmOw0KDQoJLy8gVGhlIG1pbmltdW0ga25vYiByb3VuZGluZyB2YWx1ZS4gKDAuMGY6IEZ1bGwgcmVjdGFuZ2xlLikNCgljb25zdGV4cHIgZmxvYXQgS25vYlJvdW5kaW5nTWluaW11bSA9IDAuMGY7DQoNCgkvLyBUaGUgbWF4aW11bSBrbm9iIHJvdW5kaW5nIHZhbHVlLiAoMS4wZjogRnVsbCByb3VuZGluZy4pDQoJY29uc3RleHByIGZsb2F0IEtub2JSb3VuZGluZ01heGltdW0gPSAxLjBmOw0KDQoJLy8gVGhlIGRlZmF1bHQgaGVpZ2h0IHRvIHdpZHRoIHJhdGlvLiAoUGhpOiBUaGUgZ29sZGVuIHJhdGlvLikNCgljb25zdGV4cHIgZmxvYXQgV2lkdGhSYXRpb0RlZmF1bHQgPSBQaGk7DQoNCgkvLyBUaGUgbWluaW11bSBhbGxvd2FibGUgd2lkdGggcmF0aW8uICgxLjBmOiBUb2dnbGUgd2lkdGg9PWhlaWdodCwgbm90IHZlcnkgdXNlZnVsIGJ1dCBpbnRlcmVzdGluZy4pDQoJY29uc3RleHByIGZsb2F0IFdpZHRoUmF0aW9NaW5pbXVtID0gMS4wZjsNCg0KCS8vIFRoZSBtYXhpbXVtIGFsbG93YWJsZSB3aWR0aCByYXRpby4gKDEwLjBmOiBJdCBzdGFydHMgdG8gZ2V0IHNpbGx5IHF1aWNrbHkuKQ0KCWNvbnN0ZXhwciBmbG9hdCBXaWR0aFJhdGlvTWF4aW11bSA9IDEwLjBmOw0KDQoJLy8gVGhlIGRlZmF1bHQgYW1vdW50IG9mIHBpeGVscyB0aGUga25vYiBzaG91bGQgYmUgaW5zZXQgaW50byB0aGUgdG9nZ2xlIGZyYW1lLiAoMS41ZiBpbiBlYWNoIGRpcmVjdGlvbjogUGxlYXNpbmcgdG8gdGhlIGV5ZS4pDQoJY29uc3RleHByIEltT2Zmc2V0UmVjdCBLbm9iSW5zZXREZWZhdWx0ID0gMS41ZjsNCg0KCS8vIFRoZSBtaW5pbXVtIGFtb3VudCBvZiBwaXhlbHMgdGhlIGtub2Igc2hvdWxkIGJlIG5lZ2F0aXZlbHkgaW5zZXQgKG91dHNldCkgZnJvbSB0aGUgdG9nZ2xlIGZyYW1lLiAoLTEwMC4wZjogQmlnIG92ZXJncm93biB0b2dnbGUuKQ0KCWNvbnN0ZXhwciBmbG9hdCBLbm9iSW5zZXRNaW5pbXVtID0gLTEwMC4wZjsNCg0KCS8vIFRoZSBtYXhpbXVtIGFtb3VudCBvZiBwaXhlbHMgdGhlIGtub2Igc2hvdWxkIGJlIGluc2V0IGludG8gdGhlIHRvZ2dsZSBmcmFtZS4gKDEwMC4wZjogVG9nZ2xlIGxpa2VseSBpbnZpc2libGUhKQ0KCWNvbnN0ZXhwciBmbG9hdCBLbm9iSW5zZXRNYXhpbXVtID0gMTAwLjBmOw0KDQoJLy8gVGhlIGRlZmF1bHQgdGhpY2tuZXNzIGZvciBib3JkZXJzIGRyYXduIG9uIHRoZSB0b2dnbGUgZnJhbWUgYW5kIGtub2IuDQoJY29uc3RleHByIGZsb2F0IEJvcmRlclRoaWNrbmVzc0RlZmF1bHQgPSAxLjBmOw0KDQoJLy8gVGhlIGRlZmF1bHQgdGhpY2tuZXNzIGZvciBzaGFkb3dzIGRyYXduIHVuZGVyIHRoZSB0b2dnbGUgZnJhbWUgYW5kIGtub2IuDQoJY29uc3RleHByIGZsb2F0IFNoYWRvd1RoaWNrbmVzc0RlZmF1bHQgPSAyLjBmOw0KDQoJLy8gVGhlIGRlZmF1bHQgYTExeSBzdHJpbmcgdXNlZCB3aGVuIHRoZSB0b2dnbGUgaXMgb24uDQoJY29uc3QgY2hhciogY29uc3QgTGFiZWxBMTF5T25EZWZhdWx0ID0gIjEiOw0KDQoJLy8gVGhlIGRlZmF1bHQgYTExeSBzdHJpbmcgdXNlZCB3aGVuIHRoZSB0b2dnbGUgaXMgb2ZmLg0KCWNvbnN0IGNoYXIqIGNvbnN0IExhYmVsQTExeU9mZkRlZmF1bHQgPSAiMCI7DQp9DQoNCnN0cnVjdCBJbUd1aVRvZ2dsZVN0YXRlQ29uZmlnDQp7DQoJLy8gVGhlIHRoaWNrbmVzcyB0aGUgYm9yZGVyIHNob3VsZCBiZSBkcmF3biBvbiB0aGUgZnJhbWUgd2hlbiBJbUd1aVRvZ2dsZUZsYWdzX0JvcmRlcmVkRnJhbWUgaXMgc3BlY2lmaWVkIGluIGBGbGFnc2AuDQoJZmxvYXQgRnJhbWVCb3JkZXJUaGlja25lc3MgPSBJbUd1aVRvZ2dsZUNvbnN0YW50czo6Qm9yZGVyVGhpY2tuZXNzRGVmYXVsdDsNCg0KCS8vIFRoZSB0aGlja25lc3MgdGhlIHNoYWRvdyBzaG91bGQgYmUgZHJhd24gb24gdGhlIGZyYW1lIHdoZW4gSW1HdWlUb2dnbGVGbGFnc19TaGFkb3dlZEZyYW1lIGlzIHNwZWNpZmllZCBpbiBgRmxhZ3NgLg0KCWZsb2F0IEZyYW1lU2hhZG93VGhpY2tuZXNzID0gSW1HdWlUb2dnbGVDb25zdGFudHM6OlNoYWRvd1RoaWNrbmVzc0RlZmF1bHQ7DQoNCgkvLyBUaGUgdGhpY2tuZXNzIHRoZSBib3JkZXIgc2hvdWxkIGJlIGRyYXduIG9uIHRoZSBmcmFtZSB3aGVuIEltR3VpVG9nZ2xlRmxhZ3NfQm9yZGVyZWRLbm9iIGlzIHNwZWNpZmllZCBpbiBgRmxhZ3NgLg0KCWZsb2F0IEtub2JCb3JkZXJUaGlja25lc3MgPSBJbUd1aVRvZ2dsZUNvbnN0YW50czo6Qm9yZGVyVGhpY2tuZXNzRGVmYXVsdDsNCg0KCS8vIFRoZSB0aGlja25lc3MgdGhlIHNoYWRvdyBzaG91bGQgYmUgZHJhd24gb24gdGhlIGZyYW1lIHdoZW4gSW1HdWlUb2dnbGVGbGFnc19TaGFkb3dlZEtub2IgaXMgc3BlY2lmaWVkIGluIGBGbGFnc2AuDQoJZmxvYXQgS25vYlNoYWRvd1RoaWNrbmVzcyA9IEltR3VpVG9nZ2xlQ29uc3RhbnRzOjpTaGFkb3dUaGlja25lc3NEZWZhdWx0Ow0KDQoJLy8gVGhlIGxhYmVsIGRyYXduIG9uIHRoZSB0b2dnbGUgdG8gc2hvdyB0aGUgdG9nZ2xlIGlzIGluIHRoZSB3aGVuIEltR3VpVG9nZ2xlRmxhZ3NfQTExeUxhYmVscyBpcyBzcGVjaWZpZWQgaW4gYEZsYWdzYC4NCgkvLyBJZiBsZWZ0IG51bGwsIGRlZmF1bHQgc3RyaW5ncyB3aWxsIGJlIHVzZWQuDQoJY29uc3QgY2hhciogTGFiZWwgPSBudWxscHRyOw0KDQoJLy8gVGhlIG51bWJlciBvZiBwaXhlbHMgdGhlIGtub2Igc2hvdWxkIGJlIGluc2V0IGludG8gdGhlIHRvZ2dsZSBmcmFtZS4NCgkvLyBXaXRoIGEgcm91bmQgKGNpcmNsZSkga25vYiwgYW4gYXZlcmFnZSBvZiBlYWNoIG9mZnNldCB3aWxsIGJlIHVzZWQuDQoJLy8gV2l0aCBhIHJlY3Rhbmd1bGFyIGtub2IsIGVhY2ggb2Zmc2V0IHdpbGwgYmUgdXNlZCBpbiBpdCdzIGludGVuZGVkIGRpcmVjdGlvbi4NCglJbU9mZnNldFJlY3QgS25vYkluc2V0ID0gSW1HdWlUb2dnbGVDb25zdGFudHM6Oktub2JJbnNldERlZmF1bHQ7DQoNCgkvLyBBIGN1c3RvbSBhbW91bnQgb2YgcGl4ZWxzIHRvIG9mZnNldCB0aGUga25vYiBieS4gUG9zaXRpdmUgeCB2YWx1ZXMgd2lsbCBtb3ZlIHRoZSBrbm9iIHRvd2FyZHMgdGhlIGluc2lkZSwgbmVnYXRpdmUgdGhlIG91dHNpZGUuDQoJSW1WZWMyIEtub2JPZmZzZXQgPSBJbVZlYzIoMC4wZiwgMC4wZik7DQoNCgkvLyBBbiBvcHRpb25hbCBjdXN0b20gcGFsZXR0ZSB0byB1c2UgZm9yIHRoZSBjb2xvcnMgdG8gdXNlIHdoZW4gZHJhd2luZyB0aGUgdG9nZ2xlLiBJZiBsZWZ0IG51bGwsIHRoZW1lIGNvbG9ycyB3aWxsIGJlIHVzZWQuDQoJLy8gSWYgYW55IG9mIHRoZSB2YWx1ZXMgaW4gdGhlIHBhbGV0dGUgYXJlIHplcm8sIHRob3NlIHNwZWNpZmljIGNvbG9ycyB3aWxsIGRlZmF1bHQgdG8gdGhlbWUgY29sb3JzLg0KCWNvbnN0IEltR3VpVG9nZ2xlUGFsZXR0ZSogUGFsZXR0ZSA9IG51bGxwdHI7DQp9Ow0KDQovLyBJbUd1aVRvZ2dsZUNvbmZpZzogQSBjb2xsZWN0aW9uIG9mIGRhdGEgdXNlZCB0byBjdXN0b21pemUgdGhlIGFwcGVhcmFuY2UgYW5kIGJlaGF2aW9yIG9mIGEgdG9nZ2xlIHdpZGdldC4NCnN0cnVjdCBJbUd1aVRvZ2dsZUNvbmZpZw0Kew0KCS8vIEZsYWdzIHRoYXQgY29udHJvbCB0aGUgdG9nZ2xlJ3MgYmVoYXZpb3IgYW5kIGRpc3BsYXkuDQoJSW1HdWlUb2dnbGVGbGFncyBGbGFncyA9IEltR3VpVG9nZ2xlRmxhZ3NfRGVmYXVsdDsNCg0KCS8vIFdoYXQgc3R5bGUgb2YgQTExeSBnbHlwaCB0byBkcmF3IG9uIHRoZSB3aWRnZXQuDQoJSW1HdWlUb2dnbGVGbGFncyBBMTF5U3R5bGUgPSBJbUd1aVRvZ2dsZUExMXlTdHlsZV9EZWZhdWx0Ow0KDQoJLy8gVGhlIGEgZHVyYXRpb24gaW4gc2Vjb25kcyB0aGF0IHRoZSB0b2dnbGUgc2hvdWxkIGFuaW1hdGUgZm9yLiBJZiAwLCBhbmltYXRpb24gd2lsbCBiZSBkaXNhYmxlZC4NCglmbG9hdCBBbmltYXRpb25EdXJhdGlvbiA9IEltR3VpVG9nZ2xlQ29uc3RhbnRzOjpBbmltYXRpb25EdXJhdGlvbkRlZmF1bHQ7DQoNCgkvLyBBIHNjYWxhciB0aGF0IGNvbnRyb2xzIGhvdyByb3VuZGVkIHRoZSB0b2dnbGUgZnJhbWUgaXMuIDAgaXMgc3F1YXJlLCAxIGlzIHJvdW5kLiAoMCwgMSkgZGVmYXVsdCAxLjBmDQoJZmxvYXQgRnJhbWVSb3VuZGluZyA9IEltR3VpVG9nZ2xlQ29uc3RhbnRzOjpGcmFtZVJvdW5kaW5nRGVmYXVsdDsNCg0KCS8vQSBzY2FsYXIgdGhhdCBjb250cm9scyBob3cgcm91bmRlZCB0aGUgdG9nZ2xlIGtub2IgaXMuIDAgaXMgc3F1YXJlLCAxIGlzIHJvdW5kLiAoMCwgMSkgZGVmYXVsdCAxLjBmDQoJZmxvYXQgS25vYlJvdW5kaW5nID0gSW1HdWlUb2dnbGVDb25zdGFudHM6Oktub2JSb3VuZGluZ0RlZmF1bHQ7DQoNCgkvLyBBIHJhdGlvIHRoYXQgY29udHJvbHMgaG93IHdpZGUgdGhlIHRvZ2dsZSBpcyBjb21wYXJlZCB0byBpdCdzIGhlaWdodC4gSWYgYFNpemUueGAgaXMgbm9uLXplcm8sIHRoaXMgdmFsdWUgaXMgaWdub3JlZC4NCglmbG9hdCBXaWR0aFJhdGlvID0gSW1HdWlUb2dnbGVDb25zdGFudHM6OldpZHRoUmF0aW9EZWZhdWx0Ow0KDQoJLy8gQSBjdXN0b20gc2l6ZSB0byBkcmF3IHRoZSB0b2dnbGUgd2l0aC4gRGVmYXVsdHMgdG8gKDAsIDApLiBJZiBgU2l6ZS54YCBpcyB6ZXJvLCBgV2lkdGhSYXRpb2Agd2lsbCBjb250cm9sIHRoZSB0b2dnbGUgd2lkdGguDQoJLy8gSWYgYFNpemUueWAgaXMgemVybywgdGhlIHRvZ2dsZSBoZWlnaHQgd2lsbCBiZSBzZXQgYnkgYEltR3VpOjpHZXRGcmFtZUhlaWdodCgpYC4NCglJbVZlYzIgU2l6ZSA9IEltVmVjMigwLjBmLCAwLjBmKTsNCg0KCS8vIFNwZWNpZmljIGNvbmZpZ3VyYXRpb24gZGF0YSB0byB1c2Ugd2hlbiB0aGUga25vYiBpcyBpbiB0aGUgb24gc3RhdGUuDQoJSW1HdWlUb2dnbGVTdGF0ZUNvbmZpZyBPbjsNCg0KCS8vIFNwZWNpZmljIGNvbmZpZ3VyYXRpb24gZGF0YSB0byB1c2Ugd2hlbiB0aGUga25vYiBpcyBpbiB0aGUgb2ZmIHN0YXRlLg0KCUltR3VpVG9nZ2xlU3RhdGVDb25maWcgT2ZmOw0KfTsNCg==
+#pragma once
+
+#include "imgui.h"
+#include "imgui_offset_rect.hpp"
+
+// Type forward declarations, definitions below in this file.
+struct ImGuiToggleConfig;      // Configuration data to fully customize a toggle.
+struct ImGuiToggleStateConfig; // The data describing how to draw a toggle in a given state.
+struct ImGuiTogglePalette;     // Color data to adjust how a toggle is drawn.
+
+typedef int ImGuiToggleFlags;     // -> enum ImGuiToggleFlags_        // Flags: for Toggle() modes
+typedef int ImGuiToggleA11yStyle; // -> enum ImGuiToggleA11yStyle_   // Describes how to draw A11y labels.
+
+namespace ImGui
+{
+	// Widgets: Toggle Switches
+	// - Toggles behave similarly to ImGui::Checkbox()
+	// - Sometimes called a toggle switch, see also: https://en.wikipedia.org/wiki/Toggle_switch_(widget)
+	// - They represent two mutually exclusive states, with an optional animation on the UI when toggled.
+	// Optional parameters:
+	// - flags: Values from the ImGuiToggleFlags_ enumeration to set toggle modes.
+	// - animation_duration: Animation duration. Amount of time in seconds the toggle should animate. (0,...] default: 1.0f (Overloads with this parameter imply ImGuiToggleFlags_Animated)
+	// - frame_rounding: A scalar that controls how rounded the toggle frame is. 0 is square, 1 is round. (0, 1) default 1.0f
+	// - knob_rounding: A scalar that controls how rounded the toggle knob is. 0 is square, 1 is round. (0, 1) default 1.0f
+	// - size: A width and height to draw the toggle at. Defaults to `ImGui::GetFrameHeight()` and that height * Phi for the width.
+	// Config structure:
+	// - The overload taking a reference to an ImGuiToggleConfig structure allows for more complete control over the widget.
+	IMGUI_API bool Toggle(const char* label, bool* v, const ImVec2& size = ImVec2());
+	IMGUI_API bool Toggle(const char* label, bool* v, ImGuiToggleFlags flags, const ImVec2& size = ImVec2());
+	IMGUI_API bool Toggle(const char* label, bool* v, ImGuiToggleFlags flags, float animation_duration, const ImVec2& size = ImVec2());
+	IMGUI_API bool Toggle(const char* label, bool* v, ImGuiToggleFlags flags, float frame_rounding, float knob_rounding, const ImVec2& size = ImVec2());
+	IMGUI_API bool Toggle(const char* label, bool* v, ImGuiToggleFlags flags, float animation_duration, float frame_rounding, float knob_rounding, const ImVec2& size = ImVec2());
+	IMGUI_API bool Toggle(const char* label, bool* v, const ImGuiToggleConfig& config);
+
+} // namespace ImGui
+
+
+// ImGuiToggleFlags: A set of flags that adjust behavior and display for ImGui::Toggle().
+enum ImGuiToggleFlags_
+{
+	ImGuiToggleFlags_None = 0,
+	ImGuiToggleFlags_Animated = 1 << 0,                                                         // The toggle's knob should be animated.
+	                                                                                            // Bits 1-2 reserved.
+	ImGuiToggleFlags_BorderedFrame = 1 << 3,                                                    // The toggle should have a border drawn on the frame.
+	ImGuiToggleFlags_BorderedKnob = 1 << 4,                                                     // The toggle should have a border drawn on the knob.
+	ImGuiToggleFlags_ShadowedFrame = 1 << 5,                                                    // The toggle should have a shadow drawn under the frame.
+	ImGuiToggleFlags_ShadowedKnob = 1 << 6,                                                     // The toggle should have a shadow drawn under the knob.
+	                                                                                            // Bit 7 reserved.
+	ImGuiToggleFlags_A11y = 1 << 8,                                                             // The toggle should draw on and off glyphs to help indicate its state.
+	ImGuiToggleFlags_Bordered = ImGuiToggleFlags_BorderedFrame | ImGuiToggleFlags_BorderedKnob, // Shorthand for bordered frame and knob.
+	ImGuiToggleFlags_Shadowed = ImGuiToggleFlags_ShadowedFrame | ImGuiToggleFlags_ShadowedKnob, // Shorthand for shadowed frame and knob.
+	ImGuiToggleFlags_Default = ImGuiToggleFlags_None,                                           // The default flags used when no ImGuiToggleFlags_ are specified.
+};
+
+// ImGuiToggleA11yStyle: Styles to draw A11y labels.
+enum ImGuiToggleA11yStyle_
+{
+	ImGuiToggleA11yStyle_Label,                                // A11y glyphs draw as text labels.
+	ImGuiToggleA11yStyle_Glyph,                                // A11y glyphs draw as power-icon style "I/O" glyphs.
+	ImGuiToggleA11yStyle_Dot,                                  // A11y glyphs draw as a small dot that can be colored separately from the frame.
+	ImGuiToggleA11yStyle_Default = ImGuiToggleA11yStyle_Label, // Default: text labels.
+};
+
+// ImGuiToggleConstants: A set of defaults and limits used by ImGuiToggleConfig
+namespace ImGuiToggleConstants
+{
+	// The golden ratio.
+	constexpr float Phi = 1.6180339887498948482045f;
+
+	// d = 2r
+	constexpr float DiameterToRadiusRatio = 0.5f;
+
+	// Animation is disabled with a animation_duration of 0.
+	constexpr float AnimationDurationDisabled = 0.0f;
+
+	// The default animation duration, in seconds. (0.1f: 100 ms.)
+	constexpr float AnimationDurationDefault = 0.1f;
+
+	// The lowest allowable value for animation duration. (0.0f: Disabled animation.)
+	constexpr float AnimationDurationMinimum = AnimationDurationDisabled;
+
+	// The default frame rounding value. (1.0f: Full rounding.)
+	constexpr float FrameRoundingDefault = 1.0f;
+
+	// The minimum frame rounding value. (0.0f: Full rectangle.)
+	constexpr float FrameRoundingMinimum = 0.0f;
+
+	// The maximum frame rounding value. (1.0f: Full rounding.)
+	constexpr float FrameRoundingMaximum = 1.0f;
+
+	// The default knob rounding value. (1.0f: Full rounding.)
+	constexpr float KnobRoundingDefault = 1.0f;
+
+	// The minimum knob rounding value. (0.0f: Full rectangle.)
+	constexpr float KnobRoundingMinimum = 0.0f;
+
+	// The maximum knob rounding value. (1.0f: Full rounding.)
+	constexpr float KnobRoundingMaximum = 1.0f;
+
+	// The default height to width ratio. (Phi: The golden ratio.)
+	constexpr float WidthRatioDefault = Phi;
+
+	// The minimum allowable width ratio. (1.0f: Toggle width==height, not very useful but interesting.)
+	constexpr float WidthRatioMinimum = 1.0f;
+
+	// The maximum allowable width ratio. (10.0f: It starts to get silly quickly.)
+	constexpr float WidthRatioMaximum = 10.0f;
+
+	// The default amount of pixels the knob should be inset into the toggle frame. (1.5f in each direction: Pleasing to the eye.)
+	constexpr ImOffsetRect KnobInsetDefault = 1.5f;
+
+	// The minimum amount of pixels the knob should be negatively inset (outset) from the toggle frame. (-100.0f: Big overgrown toggle.)
+	constexpr float KnobInsetMinimum = -100.0f;
+
+	// The maximum amount of pixels the knob should be inset into the toggle frame. (100.0f: Toggle likely invisible!)
+	constexpr float KnobInsetMaximum = 100.0f;
+
+	// The default thickness for borders drawn on the toggle frame and knob.
+	constexpr float BorderThicknessDefault = 1.0f;
+
+	// The default thickness for shadows drawn under the toggle frame and knob.
+	constexpr float ShadowThicknessDefault = 2.0f;
+
+	// The default a11y string used when the toggle is on.
+	const char* const LabelA11yOnDefault = "1";
+
+	// The default a11y string used when the toggle is off.
+	const char* const LabelA11yOffDefault = "0";
+}
+
+struct ImGuiToggleStateConfig
+{
+	// The thickness the border should be drawn on the frame when ImGuiToggleFlags_BorderedFrame is specified in `Flags`.
+	float FrameBorderThickness = ImGuiToggleConstants::BorderThicknessDefault;
+
+	// The thickness the shadow should be drawn on the frame when ImGuiToggleFlags_ShadowedFrame is specified in `Flags`.
+	float FrameShadowThickness = ImGuiToggleConstants::ShadowThicknessDefault;
+
+	// The thickness the border should be drawn on the frame when ImGuiToggleFlags_BorderedKnob is specified in `Flags`.
+	float KnobBorderThickness = ImGuiToggleConstants::BorderThicknessDefault;
+
+	// The thickness the shadow should be drawn on the frame when ImGuiToggleFlags_ShadowedKnob is specified in `Flags`.
+	float KnobShadowThickness = ImGuiToggleConstants::ShadowThicknessDefault;
+
+	// The label drawn on the toggle to show the toggle is in the when ImGuiToggleFlags_A11yLabels is specified in `Flags`.
+	// If left null, default strings will be used.
+	const char* Label = nullptr;
+
+	// The number of pixels the knob should be inset into the toggle frame.
+	// With a round (circle) knob, an average of each offset will be used.
+	// With a rectangular knob, each offset will be used in it's intended direction.
+	ImOffsetRect KnobInset = ImGuiToggleConstants::KnobInsetDefault;
+
+	// A custom amount of pixels to offset the knob by. Positive x values will move the knob towards the inside, negative the outside.
+	ImVec2 KnobOffset = ImVec2(0.0f, 0.0f);
+
+	// An optional custom palette to use for the colors to use when drawing the toggle. If left null, theme colors will be used.
+	// If any of the values in the palette are zero, those specific colors will default to theme colors.
+	const ImGuiTogglePalette* Palette = nullptr;
+};
+
+// ImGuiToggleConfig: A collection of data used to customize the appearance and behavior of a toggle widget.
+struct ImGuiToggleConfig
+{
+	// Flags that control the toggle's behavior and display.
+	ImGuiToggleFlags Flags = ImGuiToggleFlags_Default;
+
+	// What style of A11y glyph to draw on the widget.
+	ImGuiToggleFlags A11yStyle = ImGuiToggleA11yStyle_Default;
+
+	// The a duration in seconds that the toggle should animate for. If 0, animation will be disabled.
+	float AnimationDuration = ImGuiToggleConstants::AnimationDurationDefault;
+
+	// A scalar that controls how rounded the toggle frame is. 0 is square, 1 is round. (0, 1) default 1.0f
+	float FrameRounding = ImGuiToggleConstants::FrameRoundingDefault;
+
+	//A scalar that controls how rounded the toggle knob is. 0 is square, 1 is round. (0, 1) default 1.0f
+	float KnobRounding = ImGuiToggleConstants::KnobRoundingDefault;
+
+	// A ratio that controls how wide the toggle is compared to it's height. If `Size.x` is non-zero, this value is ignored.
+	float WidthRatio = ImGuiToggleConstants::WidthRatioDefault;
+
+	// A custom size to draw the toggle with. Defaults to (0, 0). If `Size.x` is zero, `WidthRatio` will control the toggle width.
+	// If `Size.y` is zero, the toggle height will be set by `ImGui::GetFrameHeight()`.
+	ImVec2 Size = ImVec2(0.0f, 0.0f);
+
+	// Specific configuration data to use when the knob is in the on state.
+	ImGuiToggleStateConfig On;
+
+	// Specific configuration data to use when the knob is in the off state.
+	ImGuiToggleStateConfig Off;
+};

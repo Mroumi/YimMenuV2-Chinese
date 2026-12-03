@@ -1,1 +1,49 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL05hdGl2ZUhvb2tzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL05hdGl2ZXMuaHBwIgojaW5jbHVkZSAidHlwZXMvc2NyaXB0L2dsb2JhbHMvR1NCRC5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJc3RhdGljIHZvaWQgQnJvYWRjYXN0SG9vayhyYWdlOjpzY3JOYXRpdmVDYWxsQ29udGV4dCogY3R4KTsKCgljbGFzcyBGYXN0Sm9pbiA6IHB1YmxpYyBCb29sQ29tbWFuZAoJewoJCXVzaW5nIEJvb2xDb21tYW5kOjpCb29sQ29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uRW5hYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCXN0YXRpYyBhdXRvIGhvb2tlZCA9IFtdKCkKCQkJewoJCQkJTmF0aXZlSG9va3M6OkFkZEhvb2soImZyZWVtb2RlIl9KLCBOYXRpdmVJbmRleDo6TkVUV09SS19IQVNfUkVDRUlWRURfSE9TVF9CUk9BRENBU1RfREFUQSwgJkJyb2FkY2FzdEhvb2spOwoJCQkJTmF0aXZlSG9va3M6OkFkZEhvb2soImZtbWNfbGF1bmNoZXIiX0osIE5hdGl2ZUluZGV4OjpORVRXT1JLX0hBU19SRUNFSVZFRF9IT1NUX0JST0FEQ0FTVF9EQVRBLCAmQnJvYWRjYXN0SG9vayk7CgkJCQlOYXRpdmVIb29rczo6QWRkSG9vaygiYW1fbGF1bmNoZXIiX0osIE5hdGl2ZUluZGV4OjpORVRXT1JLX0hBU19SRUNFSVZFRF9IT1NUX0JST0FEQ0FTVF9EQVRBLCAmQnJvYWRjYXN0SG9vayk7CgkJCQlyZXR1cm4gdHJ1ZTsKCQkJfSgpOwoJCX0KCX07CgoJc3RhdGljIEZhc3RKb2luIF9GYXN0Sm9pbnsiZmFzdGpvaW4iLCAi5b+r6YCf5Yqg5YWlIiwgIumAmui/h+W8guatpeWKoOi9veaIv+S4u+W5v+aSreWPmOmHj+adpeaPkOWNh+WKoOWFpemAn+W6puOAgui/meWPr+iDveWvvOiHtOafkOS6m+W3ruS6i+WHuumUme+8jOivt+iwqOaFjuS9v+eUqCJ9OwoKCXN0YXRpYyB2b2lkIEJyb2FkY2FzdEhvb2socmFnZTo6c2NyTmF0aXZlQ2FsbENvbnRleHQqIGN0eCkKCXsKCQlpZiAoIV9GYXN0Sm9pbi5HZXRTdGF0ZSgpCgkJICAgIHx8IE5FVFdPUks6Ok5FVFdPUktfSVNfQUNUSVZJVFlfU0VTU0lPTigpCgkJICAgIHx8IE5FVFdPUks6Ok5FVFdPUktfSVNfSU5fVFJBTlNJVElPTigpCgkJICAgIHx8IE5FVFdPUks6Ok5FVFdPUktfSVNfVFJBTlNJVElPTl9UT19HQU1FKCkKCQkgICAgfHwgTkVUV09SSzo6TkVUV09SS19JU19IT1NUX09GX1RISVNfU0NSSVBUKCkKCQkgICAgfHwgIVNUUkVBTUlORzo6SVNfUExBWUVSX1NXSVRDSF9JTl9QUk9HUkVTUygpKSAvLyBpZiB0aGVyZSdzIG5vIHBsYXllciBzd2l0Y2gsIHdlJ3JlIG1vc3QgbGlrZWx5IGxvYWRpbmcgaW50byBhIGpvYgoJCXsKCQkJcmV0dXJuIGN0eC0+U2V0UmV0dXJuVmFsdWUoTkVUV09SSzo6TkVUV09SS19IQVNfUkVDRUlWRURfSE9TVF9CUk9BRENBU1RfREFUQSgpKTsKCQl9CgkJZWxzZQoJCXsKCQkJaWYgKFNDUklQVDo6R0VUX0hBU0hfT0ZfVEhJU19TQ1JJUFRfTkFNRSgpID09ICJmcmVlbW9kZSJfSikKCQkJewoJCQkJR1NCRDo6R2V0KCktPkZyZWVtb2RlU3RhdGUgPSBlRnJlZW1vZGVTdGF0ZTo6UlVOTklORzsKCQkJCUdTQkQ6OkdldCgpLT5DYXlvUGVyaWNvU3RyYW5kZWRBbmltYWxDaG9pY2UgPSAxOyAvLyB1bmJyaWNrIGNheW8ganVzdCBpbiBjYXNlIGlmIHRoZSBzY3JpcHQgaG9zdCBuZXZlciByZXNwb25kcwoJCQl9CgkJCXJldHVybiBjdHgtPlNldFJldHVyblZhbHVlKFRSVUUpOwoJCX0KCX0KfQ==
+﻿#include "core/commands/BoolCommand.hpp"
+#include "game/backend/NativeHooks.hpp"
+#include "game/gta/Natives.hpp"
+#include "types/script/globals/GSBD.hpp"
+
+namespace YimMenu::Features
+{
+	static void BroadcastHook(rage::scrNativeCallContext* ctx);
+
+	class FastJoin : public BoolCommand
+	{
+		using BoolCommand::BoolCommand;
+
+		virtual void OnEnable() override
+		{
+			static auto hooked = []()
+			{
+				NativeHooks::AddHook("freemode"_J, NativeIndex::NETWORK_HAS_RECEIVED_HOST_BROADCAST_DATA, &BroadcastHook);
+				NativeHooks::AddHook("fmmc_launcher"_J, NativeIndex::NETWORK_HAS_RECEIVED_HOST_BROADCAST_DATA, &BroadcastHook);
+				NativeHooks::AddHook("am_launcher"_J, NativeIndex::NETWORK_HAS_RECEIVED_HOST_BROADCAST_DATA, &BroadcastHook);
+				return true;
+			}();
+		}
+	};
+
+	static FastJoin _FastJoin{"fastjoin", "快速加入", "通过异步加载房主广播变量来提升加入速度。这可能导致某些差事出错，请谨慎使用"};
+
+	static void BroadcastHook(rage::scrNativeCallContext* ctx)
+	{
+		if (!_FastJoin.GetState()
+		    || NETWORK::NETWORK_IS_ACTIVITY_SESSION()
+		    || NETWORK::NETWORK_IS_IN_TRANSITION()
+		    || NETWORK::NETWORK_IS_TRANSITION_TO_GAME()
+		    || NETWORK::NETWORK_IS_HOST_OF_THIS_SCRIPT()
+		    || !STREAMING::IS_PLAYER_SWITCH_IN_PROGRESS()) // if there's no player switch, we're most likely loading into a job
+		{
+			return ctx->SetReturnValue(NETWORK::NETWORK_HAS_RECEIVED_HOST_BROADCAST_DATA());
+		}
+		else
+		{
+			if (SCRIPT::GET_HASH_OF_THIS_SCRIPT_NAME() == "freemode"_J)
+			{
+				GSBD::Get()->FreemodeState = eFreemodeState::RUNNING;
+				GSBD::Get()->CayoPericoStrandedAnimalChoice = 1; // unbrick cayo just in case if the script host never responds
+			}
+			return ctx->SetReturnValue(TRUE);
+		}
+	}
+}

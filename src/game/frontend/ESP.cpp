@@ -1,1 +1,374 @@
-77u/I2luY2x1ZGUgIkVTUC5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9PYmplY3QuaHBwIgojaW5jbHVkZSAiY29tbW9uLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9Db2xvckNvbW1hbmQuaHBwIgojaW5jbHVkZSAiY29yZS91dGlsL01hdGguaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1BsYXllcnMuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1NlbGYuaHBwIgojaW5jbHVkZSAiZ2FtZS9wb2ludGVycy9Qb2ludGVycy5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9Qb29scy5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL2ludm9rZXIvSW52b2tlci5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKCm5hbWVzcGFjZQp7CgkvLyBIdW1hbgoJY29uc3RleHByIGludCBoZWFkQm9uZSA9IDM3MTkzOyAvL0ZCX0Jyb3dfQ2VudHJlXzAwMCBpcyBhIG11Y2ggYmV0dGVyIGJvbmUgdG8gdXNlIGFzIGhlYWQKCWNvbnN0ZXhwciBpbnQgbmVja0JvbmUgPSAzOTMxNzsKCWNvbnN0ZXhwciBpbnQgdG9yc29Cb25lID0gMjM1NTM7Cgljb25zdGV4cHIgaW50IGxlZnRIYW5kQm9uZSA9IDE4OTA1OwoJY29uc3RleHByIGludCByaWdodEhhbmRCb25lID0gNTcwMDU7Cgljb25zdGV4cHIgaW50IGxlZnRGb290Qm9uZSA9IDE0MjAxOwoJY29uc3RleHByIGludCByaWdodEZvb3RCb25lID0gNTIzMDE7Cgljb25zdGV4cHIgaW50IGxlZnRFbGJvd0JvbmUgPSAyMjcxMTsKCWNvbnN0ZXhwciBpbnQgcmlnaHRFbGJvd0JvbmUgPSAyOTkyOwoJY29uc3RleHByIGludCBsZWZ0S25lZUJvbmUgPSA0NjA3ODsKCWNvbnN0ZXhwciBpbnQgcmlnaHRLbmVlQm9uZSA9IDE2MzM1OwoJY29uc3RleHByIGludCBsZWZ0U2hvdWxkZXJCb25lID0gNjExNjM7IC8vIFRPRE8gdmVyaWZ5IGFsbCB0aGUgYm9uZXMKCWNvbnN0ZXhwciBpbnQgcmlnaHRTaG91bGRlckJvbmUgPSAyODI1MjsKfQoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCS8vIFBsYXllcnMKCUJvb2xDb21tYW5kIF9FU1BEcmF3UGxheWVycygiZXNwZHJhd3BsYXllcnMiLCAi57uY5Yi2546p5a62IiwgIumAj+inhuaYr+WQpue7mOWItueOqeWutu+8nyIpOwoJQm9vbENvbW1hbmQgX0VTUERyYXdEZWFkUGxheWVycygiZXNwZHJhd2RlYWRwbGF5ZXJzIiwgIue7mOWItuatu+S6oeeOqeWutiIsICLpgI/op4bmmK/lkKbnu5jliLbmrbvkuqHnjqnlrrbvvJ8iKTsKCglCb29sQ29tbWFuZCBfRVNQTmFtZSgiZXNwbmFtZXBsYXllcnMiLCAi5pi+56S6546p5a625ZCN56ewIiwgIumAj+inhuaYr+WQpue7mOWItueOqeWutuWQjeensO+8nyIpOwoJQm9vbENvbW1hbmQgX0VTUERpc3RhbmNlKCJlc3BkaXN0YW5jZXBsYXllcnMiLCAi5pi+56S6546p5a626Led56a7IiwgIumAj+inhuaYr+WQpue7mOWItueOqeWutui3neemu++8nyIpOwoJQm9vbENvbW1hbmQgX0VTUFNrZWxldG9uKCJlc3Bza2VsZXRvbnBsYXllcnMiLCAi5pi+56S6546p5a626aqo5p62IiwgIumAj+inhuaYr+WQpue7mOWItueOqeWutumqqOaetu+8nyIpOwoKCUNvbG9yQ29tbWFuZCBfTmFtZUNvbG9yUGxheWVycygibmFtZWNvbG9ycGxheWVycyIsICLnjqnlrrblkI3np7DpopzoibIiLCAi5pu05pS5546p5a625ZCN56ew6YCP6KeG55qE6aKc6ImyIiwgSW1WZWM0ezEuMGYsIDEuMGYsIDEuMGYsIDEuMGZ9KTsKCUNvbG9yQ29tbWFuZCBfRGlzdGFuY2VDb2xvclBsYXllcnMoImRpc3RhbmNlY29sb3JwbGF5ZXJzIiwgIueOqeWutui3neemu+minOiJsiIsICLmm7TmlLnnjqnlrrbot53nprvpgI/op4bnmoTpopzoibIiLCBJbVZlYzR7MS4wZiwgMS4wZiwgMS4wZiwgMS4wZn0pOwoJQ29sb3JDb21tYW5kIF9Ta2VsZXRvbkNvbG9yUGxheWVycygic2tlbGV0b25jb2xvcnBsYXllcnMiLCAi546p5a626aqo5p626aKc6ImyIiwgIuabtOaUueeOqeWutumqqOaetumAj+inhueahOminOiJsiIsIEltVmVjNHsxLjBmLCAxLjBmLCAxLjBmLCAxLjBmfSk7CgoJLy8gUGVkcwoJQm9vbENvbW1hbmQgX0VTUERyYXdQZWRzKCJlc3BkcmF3cGVkcyIsICLnu5jliLbooYzkuroiLCAi6YCP6KeG5piv5ZCm57uY5Yi26KGM5Lq677yfIik7CglCb29sQ29tbWFuZCBfRVNQRHJhd0RlYWRQZWRzKCJlc3BkcmF3ZGVhZHBlZHMiLCAi57uY5Yi25q275Lqh6KGM5Lq6IiwgIumAj+inhuaYr+WQpue7mOWItuatu+S6oeihjOS6uu+8nyIpOwoKCUJvb2xDb21tYW5kIF9FU1BNb2RlbFBlZHMoImVzcG1vZGVsc3BlZHMiLCAi5pi+56S66KGM5Lq65qih5Z6LIiwgIumAj+inhuaYr+WQpue7mOWItuihjOS6uuaooeWei++8nyIpOwoJQm9vbENvbW1hbmQgX0VTUE5ldHdvcmtJbmZvUGVkcygiZXNwbmV0aW5mb3BlZHMiLCAi5pi+56S66KGM5Lq6572R57uc5L+h5oGvIiwgIumAj+inhuaYr+WQpue7mOWItue9kee7nOS/oeaBr++8nyIpOwoJQm9vbENvbW1hbmQgX0VTUFNjcmlwdEluZm9QZWRzKCJlc3BzY3JpcHRpbmZvcGVkcyIsICLmmL7npLrooYzkurrohJrmnKzkv6Hmga8iLCAi6YCP6KeG5piv5ZCm57uY5Yi26ISa5pys5L+h5oGv77yfIik7CglCb29sQ29tbWFuZCBfRVNQRGlzdGFuY2VQZWRzKCJlc3BkaXN0YW5jZXBlZHMiLCAi5pi+56S66KGM5Lq66Led56a7IiwgIumAj+inhuaYr+WQpue7mOWItui3neemu++8nyIpOwoJQm9vbENvbW1hbmQgX0VTUFNrZWxldG9uUGVkcygiZXNwc2tlbGV0b25wZWRzIiwgIuaYvuekuuihjOS6uumqqOaetiIsICLpgI/op4bmmK/lkKbnu5jliLbpqqjmnrbvvJ8iKTsKCglDb2xvckNvbW1hbmQgX0hhc2hDb2xvclBlZHMoImhhc2hjb2xvcnBlZHMiLCAi6KGM5Lq65ZOI5biM6aKc6ImyIiwgIuabtOaUueihjOS6uuWTiOW4jOmAj+inhueahOminOiJsiIsIEltVmVjNHsxLjBmLCAxLjBmLCAxLjBmLCAxLjBmfSk7CglDb2xvckNvbW1hbmQgX1NrZWxldG9uQ29sb3JQZWRzKCJza2VsZXRvbmNvbG9ycGVkcyIsICLooYzkurrpqqjmnrbpopzoibIiLCAi5pu05pS56KGM5Lq66aqo5p626YCP6KeG55qE6aKc6ImyIiwgSW1WZWM0ezEuMGYsIDEuMGYsIDEuMGYsIDEuMGZ9KTsKCgkvLyBPYmplY3RzCglCb29sQ29tbWFuZCBfRVNQRHJhd09iamVjdHMoImVzcGRyYXdvYmplY3RzIiwgIue7mOWItueJueauiueJqeS9kyIsICLpgI/op4bmmK/lkKbnu5jliLbnibnmrorniankvZPvvJ8iKTsKCUJvb2xDb21tYW5kIF9FU1BOZXR3b3JrSW5mb09iamVjdHMoImVzcG5ldGluZm9vYmplY3RzIiwgIuaYvuekuueJqeS9k+e9kee7nOS/oeaBryIsICLpgI/op4bmmK/lkKbnu5jliLbnvZHnu5zkv6Hmga/vvJ8iKTsKCUJvb2xDb21tYW5kIF9FU1BTY3JpcHRJbmZvT2JqZWN0cygiZXNwc2NyaXB0aW5mb29iamVjdHMiLCAi5pi+56S654mp5L2T6ISa5pys5L+h5oGvIiwgIumAj+inhuaYr+WQpue7mOWItuiEmuacrOS/oeaBr++8nyIpOwoJQm9vbENvbW1hbmQgX0VTUERpc3RhbmNlT2JqZWN0cygiZXNwZGlzdGFuY2VvYmplY3RzIiwgIuaYvuekuueJqeS9k+i3neemuyIsICLpgI/op4bmmK/lkKbnu5jliLbot53nprvvvJ8iKTsKCglDb2xvckNvbW1hbmQgX0hhc2hDb2xvck9iamVjdHMoImhhc2hjb2xvcm9iamVjdHMiLCAi54mp5L2T5ZOI5biM6aKc6ImyIiwgIuabtOaUueeJqeS9k+WTiOW4jOmAj+inhueahOminOiJsiIsIEltVmVjNHsxLjBmLCAxLjBmLCAxLjBmLCAxLjBmfSk7Cn0KCm5hbWVzcGFjZSBZaW1NZW51CnsKCXN0YXRpYyBJbVZlYzQgZGVhdGhfYmcgPSBJbVZlYzQoMC4xMTdmLCAwLjExM2YsIDAuMTcyZiwgLjc1Zik7CglzdGF0aWMgSW1WZWM0IGFybW9yX2JsdWVfYmcgPSBJbVZlYzQoMC4zNmYsIDAuNzFmLCAwLjg5ZiwgLjc1Zik7CglzdGF0aWMgSW1WZWM0IGFybW9yX2JsdWUgPSBJbVZlYzQoMC4zNmYsIDAuNzFmLCAwLjg5ZiwgMS5mKTsKCXN0YXRpYyBJbVZlYzQgaGVhbHRoX2dyZWVuX2JnID0gSW1WZWM0KDAuMjlmLCAwLjY5ZiwgMC4zNGYsIC43NWYpOwoJc3RhdGljIEltVmVjNCBoZWFsdGhfZ3JlZW4gPSBJbVZlYzQoMC4yOWYsIDAuNjlmLCAwLjM0ZiwgMS5mKTsKCXN0YXRpYyBJbVZlYzQgaGVhbHRoX3llbGxvd19iZyA9IEltVmVjNCgwLjY5ZiwgMC40OWYsIDAuMjlmLCAuNzVmKTsKCXN0YXRpYyBJbVZlYzQgaGVhbHRoX3llbGxvdyA9IEltVmVjNCgwLjY5ZiwgMC40OWYsIDAuMjlmLCAxLmYpOwoJc3RhdGljIEltVmVjNCBoZWFsdGhfcmVkX2JnID0gSW1WZWM0KDAuNjlmLCAwLjI5ZiwgMC4yOWYsIC43NWYpOwoJc3RhdGljIEltVmVjNCBoZWFsdGhfcmVkID0gSW1WZWM0KDAuNjlmLCAwLjI5ZiwgMC4yOWYsIDEuZik7CglzdGF0aWMgSW1WZWM0IEdyZWVuID0gSW1WZWM0KDAuMjlmLCAwLjY5ZiwgMC4zNGYsIDEuZik7CglzdGF0aWMgSW1WZWM0IE9yYW5nZSA9IEltVmVjNCgwLjY5ZiwgMC40OWYsIDAuMjlmLCAxLmYpOwoJc3RhdGljIEltVmVjNCBSZWQgPSBJbVZlYzQoMC42OWYsIDAuMjlmLCAwLjI5ZiwgMS5mKTsKCXN0YXRpYyBJbVZlYzQgQmx1ZSA9IEltVmVjNCgwLjM2ZiwgMC43MWYsIDAuODlmLCAxLmYpOwoJc3RhdGljIEltVmVjNCBXaGl0ZSA9IEltVmVjNCgxLjBmLCAxLjBmLCAxLjBmLCAxLjBmKTsKCgkvLyBXZSB3YW50IHdvcmxkVG9TY3JlZW4gdG8gcmV0dXJuIGEgYm9vbCBzaW5jZSBpdCB3aWxsIHdyaXRlIHswLmYsIDAuZn0gdG8gdGhlIHNjcmVlbiB2ZWN0b3IgaWYgdGhlIGVudGl0eSBpcyBvZmYtc2NyZWVuLCBtZXNzaW5nIHVwIG91ciBkcmF3cwoJc3RhdGljIGF1dG8gd29ybGRUb1NjcmVlbiA9IFtdKHJhZ2U6OmZ2ZWN0b3IzIGNvb3JkcykgLT4gc3RkOjpvcHRpb25hbDxJbVZlYzI+IHsKCQlmbG9hdCBzY3JlZW5feHt9LCBzY3JlZW5feXt9OwoJCWlmICghR1JBUEhJQ1M6OkdFVF9TQ1JFRU5fQ09PUkRfRlJPTV9XT1JMRF9DT09SRChjb29yZHMueCwgY29vcmRzLnksIGNvb3Jkcy56LCAmc2NyZWVuX3gsICZzY3JlZW5feSkpCgkJCXJldHVybiBzdGQ6Om51bGxvcHQ7CgoJCS8vIEluc3RlYWQgb2YgcmV0dXJuaW5nIGEgemVybyB2ZWN0b3IgaWYgdGhlIGJvb2wgaXMgZmFsc2UsIHdlIHdpbGwgcmV0dXJuIGEgbnVsbG9wdAoJCXJldHVybiBJbVZlYzJ7c2NyZWVuX3ggKiAoKlBvaW50ZXJzLlNjcmVlblJlc1gpLCBzY3JlZW5feSAqICgqUG9pbnRlcnMuU2NyZWVuUmVzWSl9OwoJfTsKCgl2b2lkIERyYXdTa2VsZXRvbihQZWQgcGVkLCBJbURyYXdMaXN0KiBkcmF3TGlzdCwgSW1Db2xvciBjb2xvcikKCXsKCQlpZiAoIXBlZC5Jc1ZhbGlkKCkpCgkJCXJldHVybjsKCgkJLy8gTGFtYmRhcyBhcmUgZ3JlYXQ7IHVzZSB0aGVtIHNvIHdlIGRvbid0IGhhdmUgdG8gaW5kaXZpZHVhbGx5IGVkaXQgcGFyYW1ldGVycyBmb3IgZXZlcnkgY2FsbCB0byBBZGRMaW5lCgkJYXV0byBkcmF3Qm9uZUxpbmUgPSBbJl0oaW50IGJvbmVBLCBpbnQgYm9uZUIpIHsKCQkJYXV0byBzY3JlZW5BID0gd29ybGRUb1NjcmVlbihwZWQuR2V0Qm9uZVBvc2l0aW9uKGJvbmVBKSk7CgkJCWF1dG8gc2NyZWVuQiA9IHdvcmxkVG9TY3JlZW4ocGVkLkdldEJvbmVQb3NpdGlvbihib25lQikpOwoKCQkJaWYgKCFzY3JlZW5BIHx8ICFzY3JlZW5CKQoJCQkJcmV0dXJuOwoKCQkJZHJhd0xpc3QtPkFkZExpbmUoKnNjcmVlbkEsICpzY3JlZW5CLCBjb2xvciwgMS4wZik7CgkJfTsKCgkJLy8gV2hhdCdzIHRoZSBwb2ludCBvZiBkcmF3aW5nIGEgc2tlbGV0b24gaWYgd2UgZG9uJ3QgZHJhdyB0aGUgbW9zdCBpbXBvcnRhbnQgYm9uZT8KCQlhdXRvIGhlYWRTY3JlZW4gPSB3b3JsZFRvU2NyZWVuKHBlZC5HZXRCb25lUG9zaXRpb24oaGVhZEJvbmUpKTsKCQlhdXRvIG5lY2tTY3JlZW4gPSB3b3JsZFRvU2NyZWVuKHBlZC5HZXRCb25lUG9zaXRpb24obmVja0JvbmUpKTsKCgkJLy8gV2UgZG9uJ3Qgd2FudCB0aGUgcmFkaXVzIG9mIHRoZSBoZWFkIGNpcmNsZSB0byBiZSBzdGF0aWMgKHRvbyBiaWcgYXQgbG9uZyByYW5nZSBvciB0b28gc21hbGwgY2xvc2UgdXApLCBzbyBsZXQncyBzY2FsZSBpdCBiYXNlZCBvbiB0aGUgbGVuZ3RoIG9mIHRoZSBoZWFkIHRvIG5lY2sgdmVjdG9yCgkJaWYgKGhlYWRTY3JlZW4gJiYgbmVja1NjcmVlbikKCQl7CgkJCWZsb2F0IGR4ID0gaGVhZFNjcmVlbi0+eCAtIG5lY2tTY3JlZW4tPng7CgkJCWZsb2F0IGR5ID0gaGVhZFNjcmVlbi0+eSAtIG5lY2tTY3JlZW4tPnk7CgkJCWZsb2F0IG5lY2tUb0hlYWRMZW5ndGggPSBzdGQ6OnNxcnQoZHggKiBkeCArIGR5ICogZHkpOwoJCQlmbG9hdCByYWRpdXMgPSBuZWNrVG9IZWFkTGVuZ3RoICogMC4yNWY7CgoJCQlkcmF3TGlzdC0+QWRkQ2lyY2xlKCpoZWFkU2NyZWVuLCByYWRpdXMsIGNvbG9yLCAxMiwgMS41Zik7CgkJfQoKCQlkcmF3Qm9uZUxpbmUoaGVhZEJvbmUsIG5lY2tCb25lKTsKCQlkcmF3Qm9uZUxpbmUobmVja0JvbmUsIGxlZnRTaG91bGRlckJvbmUpOwoJCWRyYXdCb25lTGluZShsZWZ0U2hvdWxkZXJCb25lLCBsZWZ0RWxib3dCb25lKTsKCQlkcmF3Qm9uZUxpbmUobGVmdEVsYm93Qm9uZSwgbGVmdEhhbmRCb25lKTsKCQlkcmF3Qm9uZUxpbmUobmVja0JvbmUsIHJpZ2h0U2hvdWxkZXJCb25lKTsKCQlkcmF3Qm9uZUxpbmUocmlnaHRTaG91bGRlckJvbmUsIHJpZ2h0RWxib3dCb25lKTsKCQlkcmF3Qm9uZUxpbmUocmlnaHRFbGJvd0JvbmUsIHJpZ2h0SGFuZEJvbmUpOwoJCWRyYXdCb25lTGluZShuZWNrQm9uZSwgdG9yc29Cb25lKTsKCQlkcmF3Qm9uZUxpbmUodG9yc29Cb25lLCBsZWZ0S25lZUJvbmUpOwoJCWRyYXdCb25lTGluZShsZWZ0S25lZUJvbmUsIGxlZnRGb290Qm9uZSk7CgkJZHJhd0JvbmVMaW5lKHRvcnNvQm9uZSwgcmlnaHRLbmVlQm9uZSk7CgkJZHJhd0JvbmVMaW5lKHJpZ2h0S25lZUJvbmUsIHJpZ2h0Rm9vdEJvbmUpOwoJfQoKCS8vVE9ETyA6IFZlcnkgYmFyZSBib25lcyBjdXJyZW50bHksIGV4cGFuZCBhbmQgcG9zc2libHkgcmVmYWN0b3IKCXN0YXRpYyB2b2lkIERyYXdQbGF5ZXIoUGxheWVyIHBseXIsIEltRHJhd0xpc3QqIGRyYXdMaXN0KQoJewoJCWlmICghcGx5ci5Jc1ZhbGlkKCkgfHwgIXBseXIuR2V0UGVkKCkuSXNWYWxpZCgpIHx8IHBseXIgPT0gU2VsZjo6R2V0UGxheWVyKCkKCQkgICAgfHwgIXdvcmxkVG9TY3JlZW4ocGx5ci5HZXRQZWQoKS5HZXRCb25lUG9zaXRpb24odG9yc29Cb25lKSkKCQkgICAgfHwgKHBseXIuR2V0UGVkKCkuSXNEZWFkKCkgJiYgIUZlYXR1cmVzOjpfRVNQRHJhd0RlYWRQbGF5ZXJzLkdldFN0YXRlKCkpKQoJCQlyZXR1cm47CgoJCWZsb2F0IGRpc3RhbmNlVG9QbGF5ZXIgPSBTZWxmOjpHZXRQZWQoKS5HZXRQb3NpdGlvbigpLkdldERpc3RhbmNlKHBseXIuR2V0UGVkKCkuR2V0Qm9uZVBvc2l0aW9uKHRvcnNvQm9uZSkpOwoJCWludCBhbHBoYUJhc2VkT25EaXN0YW5jZSA9IDI1NTsKCQlJbUNvbG9yIGNvbG9yQmFzZWRPbkRpc3RhbmNlID0gUmVkOwoKCQlpZiAoZGlzdGFuY2VUb1BsYXllciA8IDEwMC5mKQoJCQljb2xvckJhc2VkT25EaXN0YW5jZSA9IEdyZWVuLCBhbHBoYUJhc2VkT25EaXN0YW5jZSA9IDI1NTsKCQllbHNlIGlmIChkaXN0YW5jZVRvUGxheWVyID4gMTAwLmYgJiYgZGlzdGFuY2VUb1BsYXllciA8IDMwMC5mKQoJCQljb2xvckJhc2VkT25EaXN0YW5jZSA9IE9yYW5nZSwgYWxwaGFCYXNlZE9uRGlzdGFuY2UgPSAyMDA7CgkJZWxzZSBpZiAoZGlzdGFuY2VUb1BsYXllciA+IDMwMC5mKQoJCQljb2xvckJhc2VkT25EaXN0YW5jZSA9IFJlZCwgYWxwaGFCYXNlZE9uRGlzdGFuY2UgPSAxMjU7CgoJCWlmIChGZWF0dXJlczo6X0VTUE5hbWUuR2V0U3RhdGUoKSkKCQl7CgkJCWlmIChhdXRvIGhlYWRTY3JlZW4gPSB3b3JsZFRvU2NyZWVuKHBseXIuR2V0UGVkKCkuR2V0Qm9uZVBvc2l0aW9uKGhlYWRCb25lKSkpCgkJCXsKCQkJCWRyYXdMaXN0LT5BZGRUZXh0KCpoZWFkU2NyZWVuLCBwbHlyID09IFBsYXllcnM6OkdldFNlbGVjdGVkKCkgPyBJbUd1aTo6Q29sb3JDb252ZXJ0RmxvYXQ0VG9VMzIoQmx1ZSkgOiBJbUd1aTo6Q29sb3JDb252ZXJ0RmxvYXQ0VG9VMzIoRmVhdHVyZXM6Ol9OYW1lQ29sb3JQbGF5ZXJzLkdldFN0YXRlKCkpLCBwbHlyLkdldE5hbWUoKSk7CgkJCX0KCQl9CgkJaWYgKEZlYXR1cmVzOjpfRVNQRGlzdGFuY2UuR2V0U3RhdGUoKSkKCQl7CgkJCXN0ZDo6c3RyaW5nIGRpc3RhbmNlU3RyID0gc3RkOjp0b19zdHJpbmcoKGludClTZWxmOjpHZXRQZWQoKS5HZXRQb3NpdGlvbigpLkdldERpc3RhbmNlKHBseXIuR2V0UGVkKCkuR2V0Qm9uZVBvc2l0aW9uKHRvcnNvQm9uZSkpKSArICJtIjsKCQkJaWYgKGF1dG8gaGVhZFNjcmVlbiA9IHdvcmxkVG9TY3JlZW4ocGx5ci5HZXRQZWQoKS5HZXRCb25lUG9zaXRpb24oaGVhZEJvbmUpKSkKCQkJCWRyYXdMaXN0LT5BZGRUZXh0KHtoZWFkU2NyZWVuLT54LCBoZWFkU2NyZWVuLT55ICsgMjB9LCBjb2xvckJhc2VkT25EaXN0YW5jZSwgZGlzdGFuY2VTdHIuY19zdHIoKSk7CgkJfQoKCQkvL1RPRE8gQm94ZXMsIERpc3RhbmNlIGNvbG9ycywgRnJpZW5kbGllcywgVHJhY2VycywgSGVhbHRoIGJhcnMKCgkJaWYgKEZlYXR1cmVzOjpfRVNQU2tlbGV0b24uR2V0U3RhdGUoKSAvKiAmJiAhcGx5ci5HZXRQZWQoKS5Jc0FuaW1hbCgpICovKSAvLyB5ZXMsIHRoaXMgaXMgbmVjY2VzYXJ5LgoJCXsKCQkJaWYgKGRpc3RhbmNlVG9QbGF5ZXIgPCAyNTAuZikKCQkJewoJCQkJRHJhd1NrZWxldG9uKHBseXIuR2V0UGVkKCksIGRyYXdMaXN0LCBJbUd1aTo6Q29sb3JDb252ZXJ0RmxvYXQ0VG9VMzIoRmVhdHVyZXM6Ol9Ta2VsZXRvbkNvbG9yUGxheWVycy5HZXRTdGF0ZSgpKSk7CgkJCX0KCQl9Cgl9CgoJc3RhdGljIHZvaWQgRHJhd1BlZChQZWQgcGVkLCBJbURyYXdMaXN0KiBkcmF3TGlzdCkKCXsKCQlpZiAoIXBlZC5Jc1ZhbGlkKCkgfHwgcGVkLklzUGxheWVyKCkgfHwgcGVkID09IFNlbGY6OkdldFBsYXllcigpLkdldFBlZCgpIHx8ICF3b3JsZFRvU2NyZWVuKHBlZC5HZXRCb25lUG9zaXRpb24odG9yc29Cb25lKSkgfHwgKHBlZC5Jc0RlYWQoKSAmJiAhRmVhdHVyZXM6Ol9FU1BEcmF3RGVhZFBlZHMuR2V0U3RhdGUoKSkpCgkJCXJldHVybjsKCgkJZmxvYXQgZGlzdGFuY2VUb1BlZCA9IDAuMGY7CgoJCWlmIChhdXRvIGxvY2FsID0gU2VsZjo6R2V0UGVkKCkpCgkJCWRpc3RhbmNlVG9QZWQgPSBsb2NhbC5HZXRQb3NpdGlvbigpLkdldERpc3RhbmNlKHBlZC5HZXRCb25lUG9zaXRpb24odG9yc29Cb25lKSk7CgoJCWludCBhbHBoYUJhc2VkT25EaXN0YW5jZSA9IDI1NTsKCQlJbUNvbG9yIGNvbG9yQmFzZWRPbkRpc3RhbmNlID0gUmVkOwoKCQlpZiAoZGlzdGFuY2VUb1BlZCA8IDEwMC5mKQoJCQljb2xvckJhc2VkT25EaXN0YW5jZSA9IEdyZWVuLCBhbHBoYUJhc2VkT25EaXN0YW5jZSA9IDI1NTsKCQllbHNlIGlmIChkaXN0YW5jZVRvUGVkID4gMTAwLmYgJiYgZGlzdGFuY2VUb1BlZCA8IDMwMC5mKQoJCQljb2xvckJhc2VkT25EaXN0YW5jZSA9IE9yYW5nZSwgYWxwaGFCYXNlZE9uRGlzdGFuY2UgPSAyMDA7CgkJZWxzZSBpZiAoZGlzdGFuY2VUb1BlZCA+IDMwMC5mKQoJCQljb2xvckJhc2VkT25EaXN0YW5jZSA9IFJlZCwgYWxwaGFCYXNlZE9uRGlzdGFuY2UgPSAxMjU7CgoJCXN0ZDo6c3RyaW5nIGluZm8gPSAiIjsKCgkJaWYgKEZlYXR1cmVzOjpfRVNQTW9kZWxQZWRzLkdldFN0YXRlKCkpCgkJewoJCQkvL2lmIChhdXRvIGl0ID0gRGF0YTo6Z19QZWRNb2RlbHMuZmluZChwZWQuR2V0TW9kZWwoKSk7IGl0ICE9IERhdGE6OmdfUGVkTW9kZWxzLmVuZCgpKQoJCQkvLwlpbmZvICs9IHN0ZDo6Zm9ybWF0KCJ7fSAiLCBpdC0+c2Vjb25kKTsKCQkJLy9lbHNlCgkJCWluZm8gKz0gc3RkOjpmb3JtYXQoIjB4ezowOFh9ICIsIChqb2FhdF90KXBlZC5HZXRNb2RlbCgpKTsKCQl9CgoJCWlmIChGZWF0dXJlczo6X0VTUE5ldHdvcmtJbmZvUGVkcy5HZXRTdGF0ZSgpICYmIHBlZC5Jc05ldHdvcmtlZCgpKQoJCXsKCQkJYXV0byBvd25lciA9IFBsYXllcihwZWQuR2V0T3duZXIoKSk7CgkJCWF1dG8gaWQgPSBwZWQuR2V0TmV0d29ya09iamVjdElkKCk7CgoJCQlpbmZvICs9IHN0ZDo6Zm9ybWF0KCJ7fSB7fSAiLCBpZCwgb3duZXIuR2V0TmFtZSgpKTsKCQl9CgoJCWlmIChGZWF0dXJlczo6X0VTUFNjcmlwdEluZm9QZWRzLkdldFN0YXRlKCkpCgkJewoJCQlpZiAoYXV0byBzY3JpcHQgPSBFTlRJVFk6OkdFVF9FTlRJVFlfU0NSSVBUKHBlZC5HZXRIYW5kbGUoKSwgbnVsbHB0cikpCgkJCXsKCQkJCWluZm8gKz0gc3RkOjpmb3JtYXQoInt9ICIsIHNjcmlwdCk7CgkJCX0KCQl9CgoJCWlmICghaW5mby5lbXB0eSgpKQoJCQlpZiAoYXV0byBoZWFkU2NyZWVuID0gd29ybGRUb1NjcmVlbihwZWQuR2V0Qm9uZVBvc2l0aW9uKGhlYWRCb25lKSkpCgkJCQlkcmF3TGlzdC0+QWRkVGV4dCgqaGVhZFNjcmVlbiwgSW1HdWk6OkNvbG9yQ29udmVydEZsb2F0NFRvVTMyKEZlYXR1cmVzOjpfSGFzaENvbG9yUGVkcy5HZXRTdGF0ZSgpKSwgaW5mby5jX3N0cigpKTsKCgkJaWYgKEZlYXR1cmVzOjpfRVNQRGlzdGFuY2VQZWRzLkdldFN0YXRlKCkpCgkJewoJCQlzdGQ6OnN0cmluZyBkaXN0YW5jZVN0ciA9IHN0ZDo6dG9fc3RyaW5nKChpbnQpZGlzdGFuY2VUb1BlZCkgKyAibSI7CgkJCWlmIChhdXRvIGhlYWRTY3JlZW4gPSB3b3JsZFRvU2NyZWVuKHBlZC5HZXRCb25lUG9zaXRpb24oaGVhZEJvbmUpKSkKCQkJCWRyYXdMaXN0LT5BZGRUZXh0KHtoZWFkU2NyZWVuLT54LCBoZWFkU2NyZWVuLT55ICsgMjB9LCBjb2xvckJhc2VkT25EaXN0YW5jZSwgZGlzdGFuY2VTdHIuY19zdHIoKSk7CgkJfQoKCQkvL1RPRE8gQm94ZXMsIERpc3RhbmNlIGNvbG9ycywgVHJhY2VycywgSGVhbHRoIGJhcnMKCgkJaWYgKEZlYXR1cmVzOjpfRVNQU2tlbGV0b25QZWRzLkdldFN0YXRlKCkgLyogJiYgIXBlZC5Jc0FuaW1hbCgpICovKQoJCXsKCQkJaWYgKGRpc3RhbmNlVG9QZWQgPCAyNTAuZikKCQkJewoJCQkJRHJhd1NrZWxldG9uKHBlZCwgZHJhd0xpc3QsIEZlYXR1cmVzOjpfU2tlbGV0b25Db2xvclBlZHMuR2V0U3RhdGUoKSk7CgkJCX0KCQl9Cgl9CgoJc3RhdGljIHZvaWQgRHJhd09iamVjdChPYmplY3Qgb2JqZWN0LCBJbURyYXdMaXN0KiBkcmF3TGlzdCkKCXsKCQlpZiAoIW9iamVjdC5Jc1ZhbGlkKCkpCgkJCXJldHVybjsKCgkJYm9vbCBpc19jYW1lcmEgPSBvYmplY3QuSXNDYW1lcmEoKTsKCQlib29sIGlzX3NpZ25hbF9qYW1tZXIgPSBvYmplY3QuSXNTaWduYWxKYW1tZXIoKTsKCQlib29sIGlzX21pc3Npb25fb2JqZWN0ID0gb2JqZWN0LklzTWlzc2lvbkVudGl0eSgpOwoKCQlpZiAoIWlzX2NhbWVyYSAmJiAhaXNfc2lnbmFsX2phbW1lciAmJiAhaXNfbWlzc2lvbl9vYmplY3QpCgkJCXJldHVybjsKCgkJZmxvYXQgZGlzdGFuY2VUb09iamVjdCA9IDAuMGY7CgoJCWlmIChhdXRvIGxvY2FsID0gU2VsZjo6R2V0UGVkKCkpCgkJCWRpc3RhbmNlVG9PYmplY3QgPSBsb2NhbC5HZXRQb3NpdGlvbigpLkdldERpc3RhbmNlKG9iamVjdC5HZXRQb3NpdGlvbigpKTsKCgkJaW50IGFscGhhQmFzZWRPbkRpc3RhbmNlID0gMjU1OwoJCUltQ29sb3IgY29sb3JCYXNlZE9uRGlzdGFuY2UgPSBSZWQ7CgoJCWlmIChkaXN0YW5jZVRvT2JqZWN0IDwgMTAwLmYpCgkJCWNvbG9yQmFzZWRPbkRpc3RhbmNlID0gR3JlZW4sIGFscGhhQmFzZWRPbkRpc3RhbmNlID0gMjU1OwoJCWVsc2UgaWYgKGRpc3RhbmNlVG9PYmplY3QgPiAxMDAuZiAmJiBkaXN0YW5jZVRvT2JqZWN0IDwgMzAwLmYpCgkJCWNvbG9yQmFzZWRPbkRpc3RhbmNlID0gT3JhbmdlLCBhbHBoYUJhc2VkT25EaXN0YW5jZSA9IDIwMDsKCQllbHNlIGlmIChkaXN0YW5jZVRvT2JqZWN0ID4gMzAwLmYpCgkJCWNvbG9yQmFzZWRPbkRpc3RhbmNlID0gUmVkLCBhbHBoYUJhc2VkT25EaXN0YW5jZSA9IDEyNTsKCgkJVmVjdG9yMyBjb29yZHMgPSBvYmplY3QuR2V0UG9zaXRpb24oKTsKCQlmbG9hdCBkaXN0YW5jZSA9IFNlbGY6OkdldFBlZCgpLkdldFBvc2l0aW9uKCkuR2V0RGlzdGFuY2UoY29vcmRzKTsKCQlJbUNvbG9yIGNvbG9yID0gSW1HdWk6OkNvbG9yQ29udmVydEZsb2F0NFRvVTMyKEZlYXR1cmVzOjpfSGFzaENvbG9yT2JqZWN0cy5HZXRTdGF0ZSgpKTsKCQlzdGQ6OnN0cmluZyBpbmZvID0gc3RkOjpmb3JtYXQoIjB4ezowOFh9ICIsIChqb2FhdF90KW9iamVjdC5HZXRNb2RlbCgpKTsKCgkJaWYgKEZlYXR1cmVzOjpfRVNQTmV0d29ya0luZm9PYmplY3RzLkdldFN0YXRlKCkgJiYgb2JqZWN0LklzTmV0d29ya2VkKCkpCgkJewoJCQlhdXRvIG93bmVyID0gUGxheWVyKG9iamVjdC5HZXRPd25lcigpKTsKCQkJYXV0byBpZCA9IG9iamVjdC5HZXROZXR3b3JrT2JqZWN0SWQoKTsKCgkJCWluZm8gKz0gc3RkOjpmb3JtYXQoInt9IHt9ICIsIGlkLCBvd25lci5HZXROYW1lKCkpOwoJCX0KCgkJaWYgKEZlYXR1cmVzOjpfRVNQU2NyaXB0SW5mb09iamVjdHMuR2V0U3RhdGUoKSkKCQl7CgkJCWlmIChhdXRvIHNjcmlwdCA9IEVOVElUWTo6R0VUX0VOVElUWV9TQ1JJUFQob2JqZWN0LkdldEhhbmRsZSgpLCBudWxscHRyKSkKCQkJewoJCQkJaW5mbyArPSBzdGQ6OmZvcm1hdCgie30gIiwgc2NyaXB0KTsKCQkJfQoJCX0KCgkJaWYgKGlzX2NhbWVyYSkKCQl7CgkJCWNvbG9yID0gUmVkOwoJCQlpbmZvICs9ICLvvIjmkYTlg4/lpLTvvIkiOwoJCX0KCQllbHNlIGlmIChpc19zaWduYWxfamFtbWVyKQoJCXsKCQkJY29sb3IgPSBSZWQ7CgkJCWluZm8gKz0gIu+8iOS/oeWPt+W5suaJsOWZqO+8iSI7CgkJfQoJCWVsc2UgaWYgKGlzX21pc3Npb25fb2JqZWN0KQoJCXsKCQkJaW5mbyArPSAi77yI5Lu75Yqh77yJIjsKCQl9CgoJCWlmIChhdXRvIHNjcmVlblBvcyA9IHdvcmxkVG9TY3JlZW4oY29vcmRzKSkKCQkJZHJhd0xpc3QtPkFkZFRleHQoKnNjcmVlblBvcywgY29sb3IsIGluZm8uY19zdHIoKSk7CgoJCWlmIChGZWF0dXJlczo6X0VTUERpc3RhbmNlT2JqZWN0cy5HZXRTdGF0ZSgpKQoJCXsKCQkJc3RkOjpzdHJpbmcgZGlzdGFuY2VTdHIgPSBzdGQ6OnRvX3N0cmluZygoaW50KWRpc3RhbmNlVG9PYmplY3QpICsgIm0iOwoJCQlpZiAoYXV0byBzY3JlZW5Qb3MgPSB3b3JsZFRvU2NyZWVuKG9iamVjdC5HZXRQb3NpdGlvbigpKSkKCQkJCWRyYXdMaXN0LT5BZGRUZXh0KHtzY3JlZW5Qb3MtPngsIHNjcmVlblBvcy0+eSArIDIwfSwgY29sb3JCYXNlZE9uRGlzdGFuY2UsIGRpc3RhbmNlU3RyLmNfc3RyKCkpOwoJCX0KCX0KCgl2b2lkIEVTUDo6RHJhdygpCgl7CgkJaWYgKCFOYXRpdmVJbnZva2VyOjpBcmVIYW5kbGVyc0NhY2hlZCgpIHx8IENBTUVSQTo6SVNfU0NSRUVOX0ZBREVEX09VVCgpIHx8IEhVRDo6SVNfV0FSTklOR19NRVNTQUdFX0FDVElWRSgpIHx8IEhVRDo6SVNfUEFVU0VfTUVOVV9BQ1RJVkUoKSB8fCBORVRXT1JLOjpORVRXT1JLX0lTX0lOX01QX0NVVFNDRU5FKCkpCgkJCXJldHVybjsKCgkJY29uc3QgYXV0byBvcmlnaW5hbEZvbnRTaXplID0gSW1HdWk6OkdldEZvbnQoKS0+U2NhbGU7CgkJYXV0byogY3VycmVudEZvbnQgPSBJbUd1aTo6R2V0Rm9udCgpOwoJCWN1cnJlbnRGb250LT5TY2FsZSAqPSAxLjI7CgkJSW1HdWk6OlB1c2hGb250KEltR3VpOjpHZXRGb250KCkpOwoKCQlpZiAoY29uc3QgYXV0byBkcmF3TGlzdCA9IEltR3VpOjpHZXRCYWNrZ3JvdW5kRHJhd0xpc3QoKSkKCQl7CgkJCS8vIGxvdHMgb2YgcmFjZSBjb25kaXRpb25zIGFuZCBvdGhlciB0aGluZ3MgbWFrZSB0aGlzIHBhcnRpY3VsYXJseSBjcmFzaC1wcm9uZQoJCQlfX3RyeQoJCQl7CgkJCQlpZiAoRmVhdHVyZXM6Ol9FU1BEcmF3UGxheWVycy5HZXRTdGF0ZSgpKQoJCQkJewoJCQkJCWZvciAoYXV0byYgW2lkLCBwbGF5ZXJdIDogUGxheWVyczo6R2V0UGxheWVycygpKQoJCQkJCXsKCQkJCQkJRHJhd1BsYXllcihwbGF5ZXIsIGRyYXdMaXN0KTsKCQkJCQl9CgkJCQl9CgkJCQlpZiAoRmVhdHVyZXM6Ol9FU1BEcmF3UGVkcy5HZXRTdGF0ZSgpICYmIEdldFBlZFBvb2woKSkKCQkJCXsKCQkJCQlmb3IgKFBlZCBwZWQgOiBQb29sczo6R2V0UGVkcygpKQoJCQkJCXsKCQkJCQkJaWYgKHBlZCAmJiBwZWQuR2V0UG9pbnRlcjx2b2lkKj4oKSkKCQkJCQkJCURyYXdQZWQocGVkLCBkcmF3TGlzdCk7CgkJCQkJfQoJCQkJfQoJCQkJaWYgKEZlYXR1cmVzOjpfRVNQRHJhd09iamVjdHMuR2V0U3RhdGUoKSAmJiBHZXRPYmplY3RQb29sKCkpCgkJCQl7CgkJCQkJZm9yIChhdXRvIG9iaiA6IFBvb2xzOjpHZXRPYmplY3RzKCkpCgkJCQkJewoJCQkJCQlpZiAob2JqKQoJCQkJCQkJRHJhd09iamVjdChvYmouQXM8T2JqZWN0PigpLCBkcmF3TGlzdCk7CgkJCQkJfQoJCQkJfQoJCQl9CgkJCV9fZXhjZXB0IChFWENFUFRJT05fRVhFQ1VURV9IQU5ETEVSKQoJCQl7CgkJCX0KCQl9CgoJCWN1cnJlbnRGb250LT5TY2FsZSA9IG9yaWdpbmFsRm9udFNpemU7CgkJSW1HdWk6OlBvcEZvbnQoKTsKCX0KfQ==
+﻿#include "ESP.hpp"
+#include "game/gta/Object.hpp"
+#include "common.hpp"
+#include "core/commands/BoolCommand.hpp"
+#include "core/commands/ColorCommand.hpp"
+#include "core/util/Math.hpp"
+#include "game/backend/Players.hpp"
+#include "game/backend/Self.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "game/gta/Pools.hpp"
+#include "game/gta/Scripts.hpp"
+#include "game/gta/invoker/Invoker.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace
+{
+	// Human
+	constexpr int headBone = 37193; //FB_Brow_Centre_000 is a much better bone to use as head
+	constexpr int neckBone = 39317;
+	constexpr int torsoBone = 23553;
+	constexpr int leftHandBone = 18905;
+	constexpr int rightHandBone = 57005;
+	constexpr int leftFootBone = 14201;
+	constexpr int rightFootBone = 52301;
+	constexpr int leftElbowBone = 22711;
+	constexpr int rightElbowBone = 2992;
+	constexpr int leftKneeBone = 46078;
+	constexpr int rightKneeBone = 16335;
+	constexpr int leftShoulderBone = 61163; // TODO verify all the bones
+	constexpr int rightShoulderBone = 28252;
+}
+
+namespace YimMenu::Features
+{
+	// Players
+	BoolCommand _ESPDrawPlayers("espdrawplayers", "绘制玩家", "透视是否绘制玩家？");
+	BoolCommand _ESPDrawDeadPlayers("espdrawdeadplayers", "绘制死亡玩家", "透视是否绘制死亡玩家？");
+
+	BoolCommand _ESPName("espnameplayers", "显示玩家名称", "透视是否绘制玩家名称？");
+	BoolCommand _ESPDistance("espdistanceplayers", "显示玩家距离", "透视是否绘制玩家距离？");
+	BoolCommand _ESPSkeleton("espskeletonplayers", "显示玩家骨架", "透视是否绘制玩家骨架？");
+
+	ColorCommand _NameColorPlayers("namecolorplayers", "玩家名称颜色", "更改玩家名称透视的颜色", ImVec4{1.0f, 1.0f, 1.0f, 1.0f});
+	ColorCommand _DistanceColorPlayers("distancecolorplayers", "玩家距离颜色", "更改玩家距离透视的颜色", ImVec4{1.0f, 1.0f, 1.0f, 1.0f});
+	ColorCommand _SkeletonColorPlayers("skeletoncolorplayers", "玩家骨架颜色", "更改玩家骨架透视的颜色", ImVec4{1.0f, 1.0f, 1.0f, 1.0f});
+
+	// Peds
+	BoolCommand _ESPDrawPeds("espdrawpeds", "绘制行人", "透视是否绘制行人？");
+	BoolCommand _ESPDrawDeadPeds("espdrawdeadpeds", "绘制死亡行人", "透视是否绘制死亡行人？");
+
+	BoolCommand _ESPModelPeds("espmodelspeds", "显示行人模型", "透视是否绘制行人模型？");
+	BoolCommand _ESPNetworkInfoPeds("espnetinfopeds", "显示行人网络信息", "透视是否绘制网络信息？");
+	BoolCommand _ESPScriptInfoPeds("espscriptinfopeds", "显示行人脚本信息", "透视是否绘制脚本信息？");
+	BoolCommand _ESPDistancePeds("espdistancepeds", "显示行人距离", "透视是否绘制距离？");
+	BoolCommand _ESPSkeletonPeds("espskeletonpeds", "显示行人骨架", "透视是否绘制骨架？");
+
+	ColorCommand _HashColorPeds("hashcolorpeds", "行人哈希颜色", "更改行人哈希透视的颜色", ImVec4{1.0f, 1.0f, 1.0f, 1.0f});
+	ColorCommand _SkeletonColorPeds("skeletoncolorpeds", "行人骨架颜色", "更改行人骨架透视的颜色", ImVec4{1.0f, 1.0f, 1.0f, 1.0f});
+
+	// Objects
+	BoolCommand _ESPDrawObjects("espdrawobjects", "绘制特殊物体", "透视是否绘制特殊物体？");
+	BoolCommand _ESPNetworkInfoObjects("espnetinfoobjects", "显示物体网络信息", "透视是否绘制网络信息？");
+	BoolCommand _ESPScriptInfoObjects("espscriptinfoobjects", "显示物体脚本信息", "透视是否绘制脚本信息？");
+	BoolCommand _ESPDistanceObjects("espdistanceobjects", "显示物体距离", "透视是否绘制距离？");
+
+	ColorCommand _HashColorObjects("hashcolorobjects", "物体哈希颜色", "更改物体哈希透视的颜色", ImVec4{1.0f, 1.0f, 1.0f, 1.0f});
+}
+
+namespace YimMenu
+{
+	static ImVec4 death_bg = ImVec4(0.117f, 0.113f, 0.172f, .75f);
+	static ImVec4 armor_blue_bg = ImVec4(0.36f, 0.71f, 0.89f, .75f);
+	static ImVec4 armor_blue = ImVec4(0.36f, 0.71f, 0.89f, 1.f);
+	static ImVec4 health_green_bg = ImVec4(0.29f, 0.69f, 0.34f, .75f);
+	static ImVec4 health_green = ImVec4(0.29f, 0.69f, 0.34f, 1.f);
+	static ImVec4 health_yellow_bg = ImVec4(0.69f, 0.49f, 0.29f, .75f);
+	static ImVec4 health_yellow = ImVec4(0.69f, 0.49f, 0.29f, 1.f);
+	static ImVec4 health_red_bg = ImVec4(0.69f, 0.29f, 0.29f, .75f);
+	static ImVec4 health_red = ImVec4(0.69f, 0.29f, 0.29f, 1.f);
+	static ImVec4 Green = ImVec4(0.29f, 0.69f, 0.34f, 1.f);
+	static ImVec4 Orange = ImVec4(0.69f, 0.49f, 0.29f, 1.f);
+	static ImVec4 Red = ImVec4(0.69f, 0.29f, 0.29f, 1.f);
+	static ImVec4 Blue = ImVec4(0.36f, 0.71f, 0.89f, 1.f);
+	static ImVec4 White = ImVec4(1.0f, 1.0f, 1.0f, 1.0f);
+
+	// We want worldToScreen to return a bool since it will write {0.f, 0.f} to the screen vector if the entity is off-screen, messing up our draws
+	static auto worldToScreen = [](rage::fvector3 coords) -> std::optional<ImVec2> {
+		float screen_x{}, screen_y{};
+		if (!GRAPHICS::GET_SCREEN_COORD_FROM_WORLD_COORD(coords.x, coords.y, coords.z, &screen_x, &screen_y))
+			return std::nullopt;
+
+		// Instead of returning a zero vector if the bool is false, we will return a nullopt
+		return ImVec2{screen_x * (*Pointers.ScreenResX), screen_y * (*Pointers.ScreenResY)};
+	};
+
+	void DrawSkeleton(Ped ped, ImDrawList* drawList, ImColor color)
+	{
+		if (!ped.IsValid())
+			return;
+
+		// Lambdas are great; use them so we don't have to individually edit parameters for every call to AddLine
+		auto drawBoneLine = [&](int boneA, int boneB) {
+			auto screenA = worldToScreen(ped.GetBonePosition(boneA));
+			auto screenB = worldToScreen(ped.GetBonePosition(boneB));
+
+			if (!screenA || !screenB)
+				return;
+
+			drawList->AddLine(*screenA, *screenB, color, 1.0f);
+		};
+
+		// What's the point of drawing a skeleton if we don't draw the most important bone?
+		auto headScreen = worldToScreen(ped.GetBonePosition(headBone));
+		auto neckScreen = worldToScreen(ped.GetBonePosition(neckBone));
+
+		// We don't want the radius of the head circle to be static (too big at long range or too small close up), so let's scale it based on the length of the head to neck vector
+		if (headScreen && neckScreen)
+		{
+			float dx = headScreen->x - neckScreen->x;
+			float dy = headScreen->y - neckScreen->y;
+			float neckToHeadLength = std::sqrt(dx * dx + dy * dy);
+			float radius = neckToHeadLength * 0.25f;
+
+			drawList->AddCircle(*headScreen, radius, color, 12, 1.5f);
+		}
+
+		drawBoneLine(headBone, neckBone);
+		drawBoneLine(neckBone, leftShoulderBone);
+		drawBoneLine(leftShoulderBone, leftElbowBone);
+		drawBoneLine(leftElbowBone, leftHandBone);
+		drawBoneLine(neckBone, rightShoulderBone);
+		drawBoneLine(rightShoulderBone, rightElbowBone);
+		drawBoneLine(rightElbowBone, rightHandBone);
+		drawBoneLine(neckBone, torsoBone);
+		drawBoneLine(torsoBone, leftKneeBone);
+		drawBoneLine(leftKneeBone, leftFootBone);
+		drawBoneLine(torsoBone, rightKneeBone);
+		drawBoneLine(rightKneeBone, rightFootBone);
+	}
+
+	//TODO : Very bare bones currently, expand and possibly refactor
+	static void DrawPlayer(Player plyr, ImDrawList* drawList)
+	{
+		if (!plyr.IsValid() || !plyr.GetPed().IsValid() || plyr == Self::GetPlayer()
+		    || !worldToScreen(plyr.GetPed().GetBonePosition(torsoBone))
+		    || (plyr.GetPed().IsDead() && !Features::_ESPDrawDeadPlayers.GetState()))
+			return;
+
+		float distanceToPlayer = Self::GetPed().GetPosition().GetDistance(plyr.GetPed().GetBonePosition(torsoBone));
+		int alphaBasedOnDistance = 255;
+		ImColor colorBasedOnDistance = Red;
+
+		if (distanceToPlayer < 100.f)
+			colorBasedOnDistance = Green, alphaBasedOnDistance = 255;
+		else if (distanceToPlayer > 100.f && distanceToPlayer < 300.f)
+			colorBasedOnDistance = Orange, alphaBasedOnDistance = 200;
+		else if (distanceToPlayer > 300.f)
+			colorBasedOnDistance = Red, alphaBasedOnDistance = 125;
+
+		if (Features::_ESPName.GetState())
+		{
+			if (auto headScreen = worldToScreen(plyr.GetPed().GetBonePosition(headBone)))
+			{
+				drawList->AddText(*headScreen, plyr == Players::GetSelected() ? ImGui::ColorConvertFloat4ToU32(Blue) : ImGui::ColorConvertFloat4ToU32(Features::_NameColorPlayers.GetState()), plyr.GetName());
+			}
+		}
+		if (Features::_ESPDistance.GetState())
+		{
+			std::string distanceStr = std::to_string((int)Self::GetPed().GetPosition().GetDistance(plyr.GetPed().GetBonePosition(torsoBone))) + "m";
+			if (auto headScreen = worldToScreen(plyr.GetPed().GetBonePosition(headBone)))
+				drawList->AddText({headScreen->x, headScreen->y + 20}, colorBasedOnDistance, distanceStr.c_str());
+		}
+
+		//TODO Boxes, Distance colors, Friendlies, Tracers, Health bars
+
+		if (Features::_ESPSkeleton.GetState() /* && !plyr.GetPed().IsAnimal() */) // yes, this is neccesary.
+		{
+			if (distanceToPlayer < 250.f)
+			{
+				DrawSkeleton(plyr.GetPed(), drawList, ImGui::ColorConvertFloat4ToU32(Features::_SkeletonColorPlayers.GetState()));
+			}
+		}
+	}
+
+	static void DrawPed(Ped ped, ImDrawList* drawList)
+	{
+		if (!ped.IsValid() || ped.IsPlayer() || ped == Self::GetPlayer().GetPed() || !worldToScreen(ped.GetBonePosition(torsoBone)) || (ped.IsDead() && !Features::_ESPDrawDeadPeds.GetState()))
+			return;
+
+		float distanceToPed = 0.0f;
+
+		if (auto local = Self::GetPed())
+			distanceToPed = local.GetPosition().GetDistance(ped.GetBonePosition(torsoBone));
+
+		int alphaBasedOnDistance = 255;
+		ImColor colorBasedOnDistance = Red;
+
+		if (distanceToPed < 100.f)
+			colorBasedOnDistance = Green, alphaBasedOnDistance = 255;
+		else if (distanceToPed > 100.f && distanceToPed < 300.f)
+			colorBasedOnDistance = Orange, alphaBasedOnDistance = 200;
+		else if (distanceToPed > 300.f)
+			colorBasedOnDistance = Red, alphaBasedOnDistance = 125;
+
+		std::string info = "";
+
+		if (Features::_ESPModelPeds.GetState())
+		{
+			//if (auto it = Data::g_PedModels.find(ped.GetModel()); it != Data::g_PedModels.end())
+			//	info += std::format("{} ", it->second);
+			//else
+			info += std::format("0x{:08X} ", (joaat_t)ped.GetModel());
+		}
+
+		if (Features::_ESPNetworkInfoPeds.GetState() && ped.IsNetworked())
+		{
+			auto owner = Player(ped.GetOwner());
+			auto id = ped.GetNetworkObjectId();
+
+			info += std::format("{} {} ", id, owner.GetName());
+		}
+
+		if (Features::_ESPScriptInfoPeds.GetState())
+		{
+			if (auto script = ENTITY::GET_ENTITY_SCRIPT(ped.GetHandle(), nullptr))
+			{
+				info += std::format("{} ", script);
+			}
+		}
+
+		if (!info.empty())
+			if (auto headScreen = worldToScreen(ped.GetBonePosition(headBone)))
+				drawList->AddText(*headScreen, ImGui::ColorConvertFloat4ToU32(Features::_HashColorPeds.GetState()), info.c_str());
+
+		if (Features::_ESPDistancePeds.GetState())
+		{
+			std::string distanceStr = std::to_string((int)distanceToPed) + "m";
+			if (auto headScreen = worldToScreen(ped.GetBonePosition(headBone)))
+				drawList->AddText({headScreen->x, headScreen->y + 20}, colorBasedOnDistance, distanceStr.c_str());
+		}
+
+		//TODO Boxes, Distance colors, Tracers, Health bars
+
+		if (Features::_ESPSkeletonPeds.GetState() /* && !ped.IsAnimal() */)
+		{
+			if (distanceToPed < 250.f)
+			{
+				DrawSkeleton(ped, drawList, Features::_SkeletonColorPeds.GetState());
+			}
+		}
+	}
+
+	static void DrawObject(Object object, ImDrawList* drawList)
+	{
+		if (!object.IsValid())
+			return;
+
+		bool is_camera = object.IsCamera();
+		bool is_signal_jammer = object.IsSignalJammer();
+		bool is_mission_object = object.IsMissionEntity();
+
+		if (!is_camera && !is_signal_jammer && !is_mission_object)
+			return;
+
+		float distanceToObject = 0.0f;
+
+		if (auto local = Self::GetPed())
+			distanceToObject = local.GetPosition().GetDistance(object.GetPosition());
+
+		int alphaBasedOnDistance = 255;
+		ImColor colorBasedOnDistance = Red;
+
+		if (distanceToObject < 100.f)
+			colorBasedOnDistance = Green, alphaBasedOnDistance = 255;
+		else if (distanceToObject > 100.f && distanceToObject < 300.f)
+			colorBasedOnDistance = Orange, alphaBasedOnDistance = 200;
+		else if (distanceToObject > 300.f)
+			colorBasedOnDistance = Red, alphaBasedOnDistance = 125;
+
+		Vector3 coords = object.GetPosition();
+		float distance = Self::GetPed().GetPosition().GetDistance(coords);
+		ImColor color = ImGui::ColorConvertFloat4ToU32(Features::_HashColorObjects.GetState());
+		std::string info = std::format("0x{:08X} ", (joaat_t)object.GetModel());
+
+		if (Features::_ESPNetworkInfoObjects.GetState() && object.IsNetworked())
+		{
+			auto owner = Player(object.GetOwner());
+			auto id = object.GetNetworkObjectId();
+
+			info += std::format("{} {} ", id, owner.GetName());
+		}
+
+		if (Features::_ESPScriptInfoObjects.GetState())
+		{
+			if (auto script = ENTITY::GET_ENTITY_SCRIPT(object.GetHandle(), nullptr))
+			{
+				info += std::format("{} ", script);
+			}
+		}
+
+		if (is_camera)
+		{
+			color = Red;
+			info += "（摄像头）";
+		}
+		else if (is_signal_jammer)
+		{
+			color = Red;
+			info += "（信号干扰器）";
+		}
+		else if (is_mission_object)
+		{
+			info += "（任务）";
+		}
+
+		if (auto screenPos = worldToScreen(coords))
+			drawList->AddText(*screenPos, color, info.c_str());
+
+		if (Features::_ESPDistanceObjects.GetState())
+		{
+			std::string distanceStr = std::to_string((int)distanceToObject) + "m";
+			if (auto screenPos = worldToScreen(object.GetPosition()))
+				drawList->AddText({screenPos->x, screenPos->y + 20}, colorBasedOnDistance, distanceStr.c_str());
+		}
+	}
+
+	void ESP::Draw()
+	{
+		if (!NativeInvoker::AreHandlersCached() || CAMERA::IS_SCREEN_FADED_OUT() || HUD::IS_WARNING_MESSAGE_ACTIVE() || HUD::IS_PAUSE_MENU_ACTIVE() || NETWORK::NETWORK_IS_IN_MP_CUTSCENE())
+			return;
+
+		const auto originalFontSize = ImGui::GetFont()->Scale;
+		auto* currentFont = ImGui::GetFont();
+		currentFont->Scale *= 1.2;
+		ImGui::PushFont(ImGui::GetFont());
+
+		if (const auto drawList = ImGui::GetBackgroundDrawList())
+		{
+			// lots of race conditions and other things make this particularly crash-prone
+			__try
+			{
+				if (Features::_ESPDrawPlayers.GetState())
+				{
+					for (auto& [id, player] : Players::GetPlayers())
+					{
+						DrawPlayer(player, drawList);
+					}
+				}
+				if (Features::_ESPDrawPeds.GetState() && GetPedPool())
+				{
+					for (Ped ped : Pools::GetPeds())
+					{
+						if (ped && ped.GetPointer<void*>())
+							DrawPed(ped, drawList);
+					}
+				}
+				if (Features::_ESPDrawObjects.GetState() && GetObjectPool())
+				{
+					for (auto obj : Pools::GetObjects())
+					{
+						if (obj)
+							DrawObject(obj.As<Object>(), drawList);
+					}
+				}
+			}
+			__except (EXCEPTION_EXECUTE_HANDLER)
+			{
+			}
+		}
+
+		currentFont->Scale = originalFontSize;
+		ImGui::PopFont();
+	}
+}

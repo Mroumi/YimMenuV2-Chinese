@@ -1,1 +1,65 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJc3RydWN0IFNhdmVkTG9jYXRpb24NCgl7DQoJCXN0ZDo6c3RyaW5nIG5hbWU7DQoJCWZsb2F0IHgsIHksIHo7DQoJCWZsb2F0IHlhdyA9IDAuMGYsIHBpdGNoID0gMC4wZiwgcm9sbCA9IDAuMGY7DQoJfTsNCg0KCU5MT0hNQU5OX0RFRklORV9UWVBFX05PTl9JTlRSVVNJVkVfV0lUSF9ERUZBVUxUKFNhdmVkTG9jYXRpb24sIG5hbWUsIHgsIHksIHosIHlhdywgcGl0Y2gsIHJvbGwpOw0KDQoJY2xhc3MgU2F2ZWRMb2NhdGlvbnMNCgl7DQoJcHJpdmF0ZToNCgkJc3RkOjpmaWxlc3lzdGVtOjpwYXRoIEdldFNhdmVkTG9jYXRpb25zRmlsZVBhdGgoKTsNCgkJc3RkOjptYXA8c3RkOjpzdHJpbmcsIHN0ZDo6dmVjdG9yPFNhdmVkTG9jYXRpb24+PiBtX0FsbFNhdmVkTG9jYXRpb25zOw0KDQoJcHJpdmF0ZToNCgkJYm9vbCBGZXRjaFNhdmVkTG9jYXRpb25zSW1wbCgpOw0KCQlib29sIFNhdmVOZXdMb2NhdGlvbkltcGwoY29uc3Qgc3RkOjpzdHJpbmcmIGNhdGVnb3J5LCBTYXZlZExvY2F0aW9uIHQpOw0KCQlib29sIERlbGV0ZVNhdmVkTG9jYXRpb25JbXBsKGNvbnN0IHN0ZDo6c3RyaW5nJiBjYXRlZ29yeSwgY29uc3Qgc3RkOjpzdHJpbmcmIGxvY2F0aW9uX25hbWUpOw0KCQlTYXZlZExvY2F0aW9uKiBHZXRTYXZlZExvY2F0aW9uQnlOYW1lSW1wbChzdGQ6OnN0cmluZyk7DQoJCXN0ZDo6dmVjdG9yPFNhdmVkTG9jYXRpb24+IFNhdmVkTG9jYXRpb25zRmlsdGVyZWRMaXN0SW1wbChzdGQ6OnN0cmluZyBmaWx0ZXIgPSAiIik7DQoNCgkJc3RhdGljIFNhdmVkTG9jYXRpb25zJiBHZXRJbnN0YW5jZSgpDQoJCXsNCgkJCXN0YXRpYyBTYXZlZExvY2F0aW9ucyBpbnN0YW5jZXt9Ow0KCQkJcmV0dXJuIGluc3RhbmNlOw0KCQl9DQoNCglwdWJsaWM6DQoJCXN0YXRpYyBzdGQ6Om1hcDxzdGQ6OnN0cmluZywgc3RkOjp2ZWN0b3I8U2F2ZWRMb2NhdGlvbj4+JiBHZXRBbGxTYXZlZExvY2F0aW9ucygpDQoJCXsNCgkJCXJldHVybiBHZXRJbnN0YW5jZSgpLm1fQWxsU2F2ZWRMb2NhdGlvbnM7DQoJCX0NCg0KCQlzdGF0aWMgYm9vbCBGZXRjaFNhdmVkTG9jYXRpb25zKCkNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkuRmV0Y2hTYXZlZExvY2F0aW9uc0ltcGwoKTsNCgkJfTsNCg0KCQlzdGF0aWMgYm9vbCBTYXZlTmV3TG9jYXRpb24oY29uc3Qgc3RkOjpzdHJpbmcmIGNhdGVnb3J5LCBTYXZlZExvY2F0aW9uIHQpDQoJCXsNCgkJCXJldHVybiBHZXRJbnN0YW5jZSgpLlNhdmVOZXdMb2NhdGlvbkltcGwoY2F0ZWdvcnksIHQpOw0KCQl9Ow0KDQoJCXN0YXRpYyBib29sIERlbGV0ZVNhdmVkTG9jYXRpb24oY29uc3Qgc3RkOjpzdHJpbmcmIGNhdGVnb3J5LCBjb25zdCBzdGQ6OnN0cmluZyYgbG9jYXRpb25fbmFtZSkNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkuRGVsZXRlU2F2ZWRMb2NhdGlvbkltcGwoY2F0ZWdvcnksIGxvY2F0aW9uX25hbWUpOw0KCQl9Ow0KDQoJCXN0YXRpYyBTYXZlZExvY2F0aW9uKiBHZXRTYXZlZExvY2F0aW9uQnlOYW1lKHN0ZDo6c3RyaW5nIGxvY2F0aW9uX25hbWUpDQoJCXsNCgkJCXJldHVybiBHZXRJbnN0YW5jZSgpLkdldFNhdmVkTG9jYXRpb25CeU5hbWVJbXBsKGxvY2F0aW9uX25hbWUpOw0KCQl9Ow0KDQoJCXN0YXRpYyBzdGQ6OnZlY3RvcjxTYXZlZExvY2F0aW9uPiBTYXZlZExvY2F0aW9uc0ZpbHRlcmVkTGlzdChzdGQ6OnN0cmluZyBmaWx0ZXIgPSAiIikNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkuU2F2ZWRMb2NhdGlvbnNGaWx0ZXJlZExpc3RJbXBsKGZpbHRlcik7DQoJCX07DQoJfTsNCg0KfQ==
+#pragma once
+
+namespace YimMenu
+{
+	struct SavedLocation
+	{
+		std::string name;
+		float x, y, z;
+		float yaw = 0.0f, pitch = 0.0f, roll = 0.0f;
+	};
+
+	NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE_WITH_DEFAULT(SavedLocation, name, x, y, z, yaw, pitch, roll);
+
+	class SavedLocations
+	{
+	private:
+		std::filesystem::path GetSavedLocationsFilePath();
+		std::map<std::string, std::vector<SavedLocation>> m_AllSavedLocations;
+
+	private:
+		bool FetchSavedLocationsImpl();
+		bool SaveNewLocationImpl(const std::string& category, SavedLocation t);
+		bool DeleteSavedLocationImpl(const std::string& category, const std::string& location_name);
+		SavedLocation* GetSavedLocationByNameImpl(std::string);
+		std::vector<SavedLocation> SavedLocationsFilteredListImpl(std::string filter = "");
+
+		static SavedLocations& GetInstance()
+		{
+			static SavedLocations instance{};
+			return instance;
+		}
+
+	public:
+		static std::map<std::string, std::vector<SavedLocation>>& GetAllSavedLocations()
+		{
+			return GetInstance().m_AllSavedLocations;
+		}
+
+		static bool FetchSavedLocations()
+		{
+			return GetInstance().FetchSavedLocationsImpl();
+		};
+
+		static bool SaveNewLocation(const std::string& category, SavedLocation t)
+		{
+			return GetInstance().SaveNewLocationImpl(category, t);
+		};
+
+		static bool DeleteSavedLocation(const std::string& category, const std::string& location_name)
+		{
+			return GetInstance().DeleteSavedLocationImpl(category, location_name);
+		};
+
+		static SavedLocation* GetSavedLocationByName(std::string location_name)
+		{
+			return GetInstance().GetSavedLocationByNameImpl(location_name);
+		};
+
+		static std::vector<SavedLocation> SavedLocationsFilteredList(std::string filter = "")
+		{
+			return GetInstance().SavedLocationsFilteredListImpl(filter);
+		};
+	};
+
+}

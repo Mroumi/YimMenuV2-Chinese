@@ -1,1 +1,80 @@
-I2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YUxpYnJhcnkuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVNjcmlwdC5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhVXRpbHMuaHBwIg0KI2luY2x1ZGUgImdhbWUvYmFja2VuZC9UdW5hYmxlcy5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51OjpMdWENCnsNCgljbGFzcyBUdW5hYmxlcyA6IEx1YUxpYnJhcnkNCgl7DQoJCXVzaW5nIEx1YUxpYnJhcnk6Okx1YUxpYnJhcnk7DQoNCgkJc3RhdGljIGludCBTZXRJbnQobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJVHVuYWJsZSB0dW5lKEdldEhhc2hBcmd1bWVudChzdGF0ZSwgMSkpOw0KCQkJaWYgKHR1bmUuSXNSZWFkeSgpKQ0KCQkJCXR1bmUuU2V0PGludD4obHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDIpKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBTZXRCb29sKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCVR1bmFibGUgdHVuZShHZXRIYXNoQXJndW1lbnQoc3RhdGUsIDEpKTsNCgkJCWlmICh0dW5lLklzUmVhZHkoKSkNCgkJCQl0dW5lLlNldDxCT09MPihDaGVja0Jvb2xlYW5TYWZlKHN0YXRlLCAyKSk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU2V0RmxvYXQobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJVHVuYWJsZSB0dW5lKEdldEhhc2hBcmd1bWVudChzdGF0ZSwgMSkpOw0KCQkJaWYgKHR1bmUuSXNSZWFkeSgpKQ0KCQkJCXR1bmUuU2V0PGZsb2F0PihsdWFMX2NoZWNrbnVtYmVyKHN0YXRlLCAyKSk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgR2V0SW50KGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWludCB2YWx1ZSA9IDA7DQoJCQlUdW5hYmxlIHR1bmUoR2V0SGFzaEFyZ3VtZW50KHN0YXRlLCAxKSk7DQoJCQlpZiAodHVuZS5Jc1JlYWR5KCkpDQoJCQkJdmFsdWUgPSB0dW5lLkdldDxpbnQ+KCk7DQoJCQlsdWFfcHVzaGludGVnZXIoc3RhdGUsIHZhbHVlKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRCb29sKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWJvb2wgdmFsdWUgPSAwOw0KCQkJVHVuYWJsZSB0dW5lKEdldEhhc2hBcmd1bWVudChzdGF0ZSwgMSkpOw0KCQkJaWYgKHR1bmUuSXNSZWFkeSgpKQ0KCQkJCXZhbHVlID0gdHVuZS5HZXQ8Ym9vbD4oKTsNCgkJCWx1YV9wdXNoYm9vbGVhbihzdGF0ZSwgdmFsdWUpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IEdldEZsb2F0KGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWZsb2F0IHZhbHVlID0gMDsNCgkJCVR1bmFibGUgdHVuZShHZXRIYXNoQXJndW1lbnQoc3RhdGUsIDEpKTsNCgkJCWlmICh0dW5lLklzUmVhZHkoKSkNCgkJCQl2YWx1ZSA9IHR1bmUuR2V0PGZsb2F0PigpOw0KCQkJbHVhX3B1c2hudW1iZXIoc3RhdGUsIHZhbHVlKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJdmlydHVhbCB2b2lkIFJlZ2lzdGVyKGx1YV9TdGF0ZSogc3RhdGUpIG92ZXJyaWRlDQoJCXsNCgkJCWx1YV9uZXd0YWJsZShzdGF0ZSk7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgU2V0SW50LCAic2V0X2ludCIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFNldEJvb2wsICJzZXRfYm9vbCIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFNldEZsb2F0LCAic2V0X2Zsb2F0Iik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgR2V0SW50LCAiZ2V0X2ludCIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEdldEJvb2wsICJnZXRfYm9vbCIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEdldEZsb2F0LCAiZ2V0X2Zsb2F0Iik7DQoJCQlsdWFfc2V0Z2xvYmFsKHN0YXRlLCAidHVuYWJsZXMiKTsNCgkJfQ0KCX07DQoNCglUdW5hYmxlcyBfVHVuYWJsZXM7DQp9
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "game/backend/Tunables.hpp"
+
+namespace YimMenu::Lua
+{
+	class Tunables : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+
+		static int SetInt(lua_State* state)
+		{
+			Tunable tune(GetHashArgument(state, 1));
+			if (tune.IsReady())
+				tune.Set<int>(luaL_checkinteger(state, 2));
+			return 0;
+		}
+
+		static int SetBool(lua_State* state)
+		{
+			Tunable tune(GetHashArgument(state, 1));
+			if (tune.IsReady())
+				tune.Set<BOOL>(CheckBooleanSafe(state, 2));
+			return 0;
+		}
+
+		static int SetFloat(lua_State* state)
+		{
+			Tunable tune(GetHashArgument(state, 1));
+			if (tune.IsReady())
+				tune.Set<float>(luaL_checknumber(state, 2));
+			return 0;
+		}
+
+		static int GetInt(lua_State* state)
+		{
+			int value = 0;
+			Tunable tune(GetHashArgument(state, 1));
+			if (tune.IsReady())
+				value = tune.Get<int>();
+			lua_pushinteger(state, value);
+			return 1;
+		}
+
+		static int GetBool(lua_State* state)
+		{
+			bool value = 0;
+			Tunable tune(GetHashArgument(state, 1));
+			if (tune.IsReady())
+				value = tune.Get<bool>();
+			lua_pushboolean(state, value);
+			return 1;
+		}
+
+		static int GetFloat(lua_State* state)
+		{
+			float value = 0;
+			Tunable tune(GetHashArgument(state, 1));
+			if (tune.IsReady())
+				value = tune.Get<float>();
+			lua_pushnumber(state, value);
+			return 1;
+		}
+
+		virtual void Register(lua_State* state) override
+		{
+			lua_newtable(state);
+			SetFunction(state, SetInt, "set_int");
+			SetFunction(state, SetBool, "set_bool");
+			SetFunction(state, SetFloat, "set_float");
+			SetFunction(state, GetInt, "get_int");
+			SetFunction(state, GetBool, "get_bool");
+			SetFunction(state, GetFloat, "get_float");
+			lua_setglobal(state, "tunables");
+		}
+	};
+
+	Tunables _Tunables;
+}

@@ -1,1 +1,9 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCmNsYXNzIENQZWRTY3JpcHRDcmVhdGlvbkRhdGFOb2RlIDogQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlDQp7DQpwdWJsaWM6DQoJYm9vbCBtX1N0YXlJbkNhcldoZW5KYWNrZWQ7IC8vMHgwMEMwDQp9OyAvL1NpemU6IDB4MDBDMQ0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ1BlZFNjcmlwdENyZWF0aW9uRGF0YU5vZGUpID09IDB4QzgpOw==
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CPedScriptCreationDataNode : CProjectBaseSyncDataNode
+{
+public:
+	bool m_StayInCarWhenJacked; //0x00C0
+}; //Size: 0x00C1
+static_assert(sizeof(CPedScriptCreationDataNode) == 0xC8);

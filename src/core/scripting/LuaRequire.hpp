@@ -1,1 +1,7 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAibHVhLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okx1YQ0Kew0KCXZvaWQgUmVnaXN0ZXJSZXF1aXJlKGx1YV9TdGF0ZSogc3RhdGUpOw0KfQ0K
+#pragma once
+#include "lua.hpp"
+
+namespace YimMenu::Lua
+{
+	void RegisterRequire(lua_State* state);
+}

@@ -1,1 +1,126 @@
-I2luY2x1ZGUgImNvcmUvbWVtb3J5L1BvaW50ZXJDYWxjdWxhdG9yLmhwcCINCiNpbmNsdWRlICJjb3JlL3NjcmlwdGluZy9MdWFMaWJyYXJ5LmhwcCINCiNpbmNsdWRlICJjb3JlL3NjcmlwdGluZy9MdWFTY3JpcHQuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVV0aWxzLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRMb2NhbC5ocHAiDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L3NjclZlY3Rvci5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51OjpMdWENCnsNCgljbGFzcyBTY3JpcHRMb2NhbCA6IEx1YUxpYnJhcnkNCgl7DQoJCXVzaW5nIEx1YUxpYnJhcnk6Okx1YUxpYnJhcnk7DQoJCQ0KCQlzdGF0aWMgaW50IE5ldyhsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlhdXRvIHNjcmlwdF9oYXNoID0gR2V0SGFzaEFyZ3VtZW50KHN0YXRlLCAxKTsNCgkJCWF1dG8gaW5kZXggPSBsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgMik7DQoNCgkJCWF1dG8gdGhyZWFkID0gU2NyaXB0czo6RmluZFNjcmlwdFRocmVhZChzY3JpcHRfaGFzaCk7DQoJCQlpZiAoIXRocmVhZCB8fCAhdGhyZWFkLT5tX1N0YWNrKQ0KCQkJew0KCQkJCWx1YV9wdXNobmlsKHN0YXRlKTsNCgkJCQlyZXR1cm4gMTsNCgkJCX0NCg0KCQkJQ3JlYXRlT2JqZWN0PFlpbU1lbnU6OlNjcmlwdExvY2FsPihzdGF0ZSwgdGhyZWFkLT5tX1N0YWNrLCBpbmRleCk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KCQkNCgkJc3RhdGljIGludCBBdChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlhdXRvIG51bV9hcmdzID0gbHVhX2dldHRvcChzdGF0ZSkgLSAxOyAvLyBmaXJzdCBhcmd1bWVudCBpcyBzZWxmDQoJCQlhdXRvJiBsb2NhbCA9IEdldE9iamVjdDxZaW1NZW51OjpTY3JpcHRMb2NhbD4oc3RhdGUsIDEpOw0KDQoJCQlhdXRvIHNpemUgPSBudW1fYXJncyA+IDEgPyBsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgMykgOiAwOw0KCQkJaWYgKHNpemUgIT0gMCkNCgkJCQlDb3B5T2JqZWN0PFlpbU1lbnU6OlNjcmlwdExvY2FsPihzdGF0ZSwgbG9jYWwuQXQobHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDIpLCBzaXplKSk7DQoJCQllbHNlDQoJCQkJQ29weU9iamVjdDxZaW1NZW51OjpTY3JpcHRMb2NhbD4oc3RhdGUsIGxvY2FsLkF0KGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAyKSkpOw0KDQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgR2V0SW50KGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8mIGxvY2FsID0gR2V0T2JqZWN0PFlpbU1lbnU6OlNjcmlwdExvY2FsPihzdGF0ZSwgMSk7DQoJCQlpbnQgdmFsdWUgPSAqbG9jYWwuQXM8aW50Kj4oKTsNCgkJCWx1YV9wdXNoaW50ZWdlcihzdGF0ZSwgdmFsdWUpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IEdldEZsb2F0KGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8mIGxvY2FsID0gR2V0T2JqZWN0PFlpbU1lbnU6OlNjcmlwdExvY2FsPihzdGF0ZSwgMSk7DQoJCQlmbG9hdCB2YWx1ZSA9ICpsb2NhbC5BczxmbG9hdCo+KCk7DQoJCQlsdWFfcHVzaG51bWJlcihzdGF0ZSwgdmFsdWUpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IEdldFZlY3RvcjMobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJYXV0byYgbG9jYWwgPSBHZXRPYmplY3Q8WWltTWVudTo6U2NyaXB0TG9jYWw+KHN0YXRlLCAxKTsNCgkJCXJhZ2U6OnNjclZlY3RvciB2YWx1ZXt9Ow0KCQkJdmFsdWUgPSAqbG9jYWwuQXM8cmFnZTo6c2NyVmVjdG9yKj4oKTsNCgkJCUNyZWF0ZU9iamVjdDxyYWdlOjpmdmVjdG9yMz4oc3RhdGUsIHZhbHVlKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRQb2ludGVyKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8mIGxvY2FsID0gR2V0T2JqZWN0PFlpbU1lbnU6OlNjcmlwdExvY2FsPihzdGF0ZSwgMSk7DQoJCQl2b2lkKiB2YWx1ZSA9IGxvY2FsLkFzPHZvaWQqPigpOw0KCQkJUHVzaE9iamVjdDxQb2ludGVyQ2FsY3VsYXRvcj4oc3RhdGUsIFBvaW50ZXJDYWxjdWxhdG9yKHZhbHVlKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU2V0SW50KGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8mIGxvY2FsID0gR2V0T2JqZWN0PFlpbU1lbnU6OlNjcmlwdExvY2FsPihzdGF0ZSwgMSk7DQoJCQkqbG9jYWwuQXM8aW50Kj4oKSA9IGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAyKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBTZXRGbG9hdChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlhdXRvJiBsb2NhbCA9IEdldE9iamVjdDxZaW1NZW51OjpTY3JpcHRMb2NhbD4oc3RhdGUsIDEpOw0KCQkJKmxvY2FsLkFzPGZsb2F0Kj4oKSA9IHN0YXRpY19jYXN0PGZsb2F0PihsdWFMX2NoZWNrbnVtYmVyKHN0YXRlLCAyKSk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU2V0VmVjdG9yMyhsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlhdXRvJiBsb2NhbCA9IEdldE9iamVjdDxZaW1NZW51OjpTY3JpcHRMb2NhbD4oc3RhdGUsIDEpOw0KCQkJYXV0byYgdmVjID0gR2V0T2JqZWN0PHJhZ2U6OmZ2ZWN0b3IzPihzdGF0ZSwgMik7DQoJCQlhdXRvIHNjcmlwdF92ZWMgPSByYWdlOjpzY3JWZWN0b3IodmVjKTsNCgkJCSpsb2NhbC5BczxyYWdlOjpzY3JWZWN0b3IqPigpID0gc2NyaXB0X3ZlYzsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJdmlydHVhbCB2b2lkIFJlZ2lzdGVyKGx1YV9TdGF0ZSogc3RhdGUpIG92ZXJyaWRlDQoJCXsNCgkJCWx1YUxfbmV3bWV0YXRhYmxlKHN0YXRlLCAiU2NyaXB0TG9jYWwiKTsNCgkJCXsNCgkJCQlsdWFfbmV3dGFibGUoc3RhdGUpOw0KCQkJCXsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEF0LCAiYXQiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEdldEludCwgImdldF9pbnQiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEdldEZsb2F0LCAiZ2V0X2Zsb2F0Iik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBHZXRWZWN0b3IzLCAiZ2V0X3ZlY3RvcjMiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEdldFBvaW50ZXIsICJnZXRfcG9pbnRlciIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgU2V0SW50LCAic2V0X2ludCIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgU2V0RmxvYXQsICJzZXRfZmxvYXQiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFNldFZlY3RvcjMsICJzZXRfdmVjdG9yMyIpOw0KCQkJCX0NCgkJCQlsdWFfc2V0ZmllbGQoc3RhdGUsIC0yLCAiX19pbmRleCIpOyAvLyBwcm90b3R5cGUNCgkJCX0NCgkJCU1ldGF0YWJsZTxZaW1NZW51OjpTY3JpcHRMb2NhbD46OlJlZ2lzdGVyKHN0YXRlKTsNCg0KCQkJbHVhX25ld3RhYmxlKHN0YXRlKTsNCgkJCVNldENvbnN0cnVjdG9yPE5ldz4oc3RhdGUpOw0KCQkJbHVhX3NldGdsb2JhbChzdGF0ZSwgIlNjcmlwdExvY2FsIik7DQoJCX0NCgl9Ow0KDQoJU2NyaXB0TG9jYWwgX1NjcmlwdExvY2FsOw0KfQ==
+#include "core/memory/PointerCalculator.hpp"
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "game/gta/ScriptLocal.hpp"
+#include "types/script/scrVector.hpp"
+
+namespace YimMenu::Lua
+{
+	class ScriptLocal : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+		
+		static int New(lua_State* state)
+		{
+			auto script_hash = GetHashArgument(state, 1);
+			auto index = luaL_checkinteger(state, 2);
+
+			auto thread = Scripts::FindScriptThread(script_hash);
+			if (!thread || !thread->m_Stack)
+			{
+				lua_pushnil(state);
+				return 1;
+			}
+
+			CreateObject<YimMenu::ScriptLocal>(state, thread->m_Stack, index);
+			return 1;
+		}
+		
+		static int At(lua_State* state)
+		{
+			auto num_args = lua_gettop(state) - 1; // first argument is self
+			auto& local = GetObject<YimMenu::ScriptLocal>(state, 1);
+
+			auto size = num_args > 1 ? luaL_checkinteger(state, 3) : 0;
+			if (size != 0)
+				CopyObject<YimMenu::ScriptLocal>(state, local.At(luaL_checkinteger(state, 2), size));
+			else
+				CopyObject<YimMenu::ScriptLocal>(state, local.At(luaL_checkinteger(state, 2)));
+
+			return 1;
+		}
+
+		static int GetInt(lua_State* state)
+		{
+			auto& local = GetObject<YimMenu::ScriptLocal>(state, 1);
+			int value = *local.As<int*>();
+			lua_pushinteger(state, value);
+			return 1;
+		}
+
+		static int GetFloat(lua_State* state)
+		{
+			auto& local = GetObject<YimMenu::ScriptLocal>(state, 1);
+			float value = *local.As<float*>();
+			lua_pushnumber(state, value);
+			return 1;
+		}
+
+		static int GetVector3(lua_State* state)
+		{
+			auto& local = GetObject<YimMenu::ScriptLocal>(state, 1);
+			rage::scrVector value{};
+			value = *local.As<rage::scrVector*>();
+			CreateObject<rage::fvector3>(state, value);
+			return 1;
+		}
+
+		static int GetPointer(lua_State* state)
+		{
+			auto& local = GetObject<YimMenu::ScriptLocal>(state, 1);
+			void* value = local.As<void*>();
+			PushObject<PointerCalculator>(state, PointerCalculator(value));
+			return 1;
+		}
+
+		static int SetInt(lua_State* state)
+		{
+			auto& local = GetObject<YimMenu::ScriptLocal>(state, 1);
+			*local.As<int*>() = luaL_checkinteger(state, 2);
+			return 0;
+		}
+
+		static int SetFloat(lua_State* state)
+		{
+			auto& local = GetObject<YimMenu::ScriptLocal>(state, 1);
+			*local.As<float*>() = static_cast<float>(luaL_checknumber(state, 2));
+			return 0;
+		}
+
+		static int SetVector3(lua_State* state)
+		{
+			auto& local = GetObject<YimMenu::ScriptLocal>(state, 1);
+			auto& vec = GetObject<rage::fvector3>(state, 2);
+			auto script_vec = rage::scrVector(vec);
+			*local.As<rage::scrVector*>() = script_vec;
+			return 0;
+		}
+
+		virtual void Register(lua_State* state) override
+		{
+			luaL_newmetatable(state, "ScriptLocal");
+			{
+				lua_newtable(state);
+				{
+					SetFunction(state, At, "at");
+					SetFunction(state, GetInt, "get_int");
+					SetFunction(state, GetFloat, "get_float");
+					SetFunction(state, GetVector3, "get_vector3");
+					SetFunction(state, GetPointer, "get_pointer");
+					SetFunction(state, SetInt, "set_int");
+					SetFunction(state, SetFloat, "set_float");
+					SetFunction(state, SetVector3, "set_vector3");
+				}
+				lua_setfield(state, -2, "__index"); // prototype
+			}
+			Metatable<YimMenu::ScriptLocal>::Register(state);
+
+			lua_newtable(state);
+			SetConstructor<New>(state);
+			lua_setglobal(state, "ScriptLocal");
+		}
+	};
+
+	ScriptLocal _ScriptLocal;
+}

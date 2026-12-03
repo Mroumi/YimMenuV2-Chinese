@@ -1,1 +1,83 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0xpc3RDb21tYW5kLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvZGF0YS9JUEwuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvTmF0aXZlcy5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgSVBMU2VsZWN0b3JIZWxwZXIKCXsKCXB1YmxpYzoKCQlzdGQ6OnZlY3RvcjxzdGQ6OnBhaXI8aW50LCBjb25zdCBjaGFyKj4+IGF2YWlsYWJsZUlwbE5hbWVzID0ge307CgoJCUlQTFNlbGVjdG9ySGVscGVyKCkKCQl7CgkJCWludCBpID0gMDsKCgkJCWZvciAoY29uc3QgYXV0byYgaXBsIDogSVBMcykKCQkJewoJCQkJYXZhaWxhYmxlSXBsTmFtZXMucHVzaF9iYWNrKHtpLCBpcGwuRnJpZW5kbHlOYW1lLmRhdGEoKX0pOwoJCQkJaSsrOwoJCQl9CgkJfQoJfTsKCglzdGF0aWMgSVBMU2VsZWN0b3JIZWxwZXIgZ19JUExTZWxlY3RvckhlbHBlcnt9OwoJc3RhdGljIExpc3RDb21tYW5kIF9JUExTZWxlY3RvcnsiaXBsc2VsZWN0b3IiLCAiSVBMIiwgIuimgeWKoOi9veeahCBJUEwiLCBnX0lQTFNlbGVjdG9ySGVscGVyLmF2YWlsYWJsZUlwbE5hbWVzLCAwfTsKCgljbGFzcyBJUExMb2FkZXIgOiBwdWJsaWMgQ29tbWFuZAoJewoJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCXsKCQkJYXV0byByZXF1ZXN0ZWRJcGwgPSBfSVBMU2VsZWN0b3IuR2V0U3RhdGUoKTsKCgkJCWZvciAoYXV0byYgaXBsX25hbWUgOiBJUExzW3JlcXVlc3RlZElwbF0uSVBMTmFtZXMpCgkJCQlpZiAoIVNUUkVBTUlORzo6SVNfSVBMX0FDVElWRShpcGxfbmFtZS5kYXRhKCkpKQoJCQkJCVNUUkVBTUlORzo6UkVRVUVTVF9JUEwoaXBsX25hbWUuZGF0YSgpKTsKCgkJCWZvciAoYXV0byYgcmVtb3ZlX2lwbF9uYW1lIDogSVBMc1tyZXF1ZXN0ZWRJcGxdLklQTE5hbWVzUmVtb3ZlV2hlbkxvYWQpCgkJCQlTVFJFQU1JTkc6OlJFTU9WRV9JUEwocmVtb3ZlX2lwbF9uYW1lLmRhdGEoKSk7CgkJfQoJfTsKCgljbGFzcyBJUExVbmxvYWRlciA6IENvbW1hbmQKCXsKCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQl7CgkJCWF1dG8gc2VsZWN0ZWRJcGwgPSBfSVBMU2VsZWN0b3IuR2V0U3RhdGUoKTsKCgkJCWZvciAoYXV0byYgaXBsX25hbWUgOiBJUExzW3NlbGVjdGVkSXBsXS5JUExOYW1lcykKCQkJCWlmIChTVFJFQU1JTkc6OklTX0lQTF9BQ1RJVkUoaXBsX25hbWUuZGF0YSgpKSkKCQkJCQlTVFJFQU1JTkc6OlJFTU9WRV9JUEwoaXBsX25hbWUuZGF0YSgpKTsKCgkJCWZvciAoYXV0byYgaXBsX25hbWUgOiBJUExzW3NlbGVjdGVkSXBsXS5JUExOYW1lc1JlbW92ZSkKCQkJCVNUUkVBTUlORzo6UkVNT1ZFX0lQTChpcGxfbmFtZS5kYXRhKCkpOwoJCX0KCX07CgoJY2xhc3MgSVBMVGVsZXBvcnQgOiBDb21tYW5kCgl7CgkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJewoJCQlpZiAoYXV0byBzZWxmID0gU2VsZjo6R2V0UGVkKCkpCgkJCXsKCQkJCWF1dG8gc2VsZWN0ZWRJcGwgPSBfSVBMU2VsZWN0b3IuR2V0U3RhdGUoKTsKCQkJCWF1dG8gaXBsTG9jYXRpb24gPSBJUExzW3NlbGVjdGVkSXBsXS5Mb2NhdGlvbjsKCgkJCQlzZWxmLlRlbGVwb3J0VG8oaXBsTG9jYXRpb24pOwoJCQl9CgkJfQoJfTsKCglzdGF0aWMgSVBMTG9hZGVyIF9JUExMb2FkZXJ7ImxvYWRpcGwiLCAi5Yqg6L29IElQTCIsICLliqDovb0gSVBMIn07CglzdGF0aWMgSVBMVW5sb2FkZXIgX0lQTFVubG9hZGVyeyJ1bmxvYWRpcGwiLCAi5Y246L29IElQTCIsICLljbjovb0gSVBMIn07CglzdGF0aWMgSVBMVGVsZXBvcnQgX0lQTFRlbGVwb3J0eyJpcGx0cCIsICLkvKDpgIHliLAgSVBMIiwgIuS8oOmAgeWIsOaJgOmAiSBJUEwifTsKfTs=
+﻿#include "core/commands/Command.hpp"
+#include "core/commands/ListCommand.hpp"
+#include "core/commands/BoolCommand.hpp"
+#include "game/gta/data/IPL.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu::Features
+{
+	class IPLSelectorHelper
+	{
+	public:
+		std::vector<std::pair<int, const char*>> availableIplNames = {};
+
+		IPLSelectorHelper()
+		{
+			int i = 0;
+
+			for (const auto& ipl : IPLs)
+			{
+				availableIplNames.push_back({i, ipl.FriendlyName.data()});
+				i++;
+			}
+		}
+	};
+
+	static IPLSelectorHelper g_IPLSelectorHelper{};
+	static ListCommand _IPLSelector{"iplselector", "IPL", "要加载的 IPL", g_IPLSelectorHelper.availableIplNames, 0};
+
+	class IPLLoader : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			auto requestedIpl = _IPLSelector.GetState();
+
+			for (auto& ipl_name : IPLs[requestedIpl].IPLNames)
+				if (!STREAMING::IS_IPL_ACTIVE(ipl_name.data()))
+					STREAMING::REQUEST_IPL(ipl_name.data());
+
+			for (auto& remove_ipl_name : IPLs[requestedIpl].IPLNamesRemoveWhenLoad)
+				STREAMING::REMOVE_IPL(remove_ipl_name.data());
+		}
+	};
+
+	class IPLUnloader : Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			auto selectedIpl = _IPLSelector.GetState();
+
+			for (auto& ipl_name : IPLs[selectedIpl].IPLNames)
+				if (STREAMING::IS_IPL_ACTIVE(ipl_name.data()))
+					STREAMING::REMOVE_IPL(ipl_name.data());
+
+			for (auto& ipl_name : IPLs[selectedIpl].IPLNamesRemove)
+				STREAMING::REMOVE_IPL(ipl_name.data());
+		}
+	};
+
+	class IPLTeleport : Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			if (auto self = Self::GetPed())
+			{
+				auto selectedIpl = _IPLSelector.GetState();
+				auto iplLocation = IPLs[selectedIpl].Location;
+
+				self.TeleportTo(iplLocation);
+			}
+		}
+	};
+
+	static IPLLoader _IPLLoader{"loadipl", "加载 IPL", "加载 IPL"};
+	static IPLUnloader _IPLUnloader{"unloadipl", "卸载 IPL", "卸载 IPL"};
+	static IPLTeleport _IPLTeleport{"ipltp", "传送到 IPL", "传送到所选 IPL"};
+};

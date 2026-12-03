@@ -1,1 +1,18 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiLi4vVGltZXIuaHBwIg0KI2luY2x1ZGUgIi4uL3R5cGVzLmhwcCINCg0Kc3RydWN0IGdfQU1DX3BsYXllckJEX0VudHJ5DQp7DQoJU0NSX0FSUkFZPFRJTUVSLCBOVU1fQ09OVEFDVFM+IFVzZWRDb250YWN0U2VydmljZXNUaW1lcjsgICAvLyBvbmx5IGluZGV4IDIgKG11Z2dlcikgaXMgYWN0dWFsbHkgdXNlZCBieSB0aGUgc2NyaXB0cy4gdGhlIHJlc3QgaXMganVzdCBhIHdhc3RlIG9mIGJhbmR3aWR0aA0KCVNDUl9BUlJBWTx1aW50NjRfdCwgTlVNX0NPTlRBQ1RTPiBDb250YWN0U2VydmljZUNvb2xkb3duczsgLy8gc2FtZSBhcyBhYm92ZQ0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKGdfQU1DX3BsYXllckJEX0VudHJ5KSA9PSAyNjAgKiA4KTsgLy8gLT4gMjUxIGluIGI4MTJnOQ0KDQpzdHJ1Y3QgZ19BTUNfcGxheWVyQkQNCnsNCglTQ1JfQVJSQVk8Z19BTUNfcGxheWVyQkRfRW50cnksIDMyPiBFbnRyaWVzOw0KDQoJc3RhdGljIGdfQU1DX3BsYXllckJEKiBHZXQoKTsNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihnX0FNQ19wbGF5ZXJCRCkgPT0gODMyMSAqIDgpOw==
+#pragma once
+#include "../Timer.hpp"
+#include "../types.hpp"
+
+struct g_AMC_playerBD_Entry
+{
+	SCR_ARRAY<TIMER, NUM_CONTACTS> UsedContactServicesTimer;   // only index 2 (mugger) is actually used by the scripts. the rest is just a waste of bandwidth
+	SCR_ARRAY<uint64_t, NUM_CONTACTS> ContactServiceCooldowns; // same as above
+};
+static_assert(sizeof(g_AMC_playerBD_Entry) == 260 * 8); // -> 251 in b812g9
+
+struct g_AMC_playerBD
+{
+	SCR_ARRAY<g_AMC_playerBD_Entry, 32> Entries;
+
+	static g_AMC_playerBD* Get();
+};
+static_assert(sizeof(g_AMC_playerBD) == 8321 * 8);

@@ -1,1 +1,10 @@
-I2luY2x1ZGUgIkx1YUxpYnJhcnkuaHBwIg0KI2luY2x1ZGUgIkx1YU1hbmFnZXIuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCUx1YUxpYnJhcnk6Okx1YUxpYnJhcnkoKQ0KCXsNCgkJTHVhTWFuYWdlcjo6UmVnaXN0ZXJMaWJyYXJ5KHRoaXMpOw0KCX0NCn0=
+#include "LuaLibrary.hpp"
+#include "LuaManager.hpp"
+
+namespace YimMenu
+{
+	LuaLibrary::LuaLibrary()
+	{
+		LuaManager::RegisterLibrary(this);
+	}
+}

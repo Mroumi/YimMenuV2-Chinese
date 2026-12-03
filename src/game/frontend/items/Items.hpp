@@ -1,1 +1,252 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS9mcm9udGVuZC9tYW5hZ2VyL1VJSXRlbS5ocHAiDQojaW5jbHVkZSAiY29yZS91dGlsL0pvYWF0LmhwcCINCiNpbmNsdWRlICJnYW1lL2Zyb250ZW5kL0dVSS5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgQm9vbENvbW1hbmQ7DQoJY2xhc3MgUGxheWVyQ29tbWFuZDsNCgljbGFzcyBMaXN0Q29tbWFuZDsNCgljbGFzcyBJbnRDb21tYW5kOw0KCWNsYXNzIEZsb2F0Q29tbWFuZDsNCgljbGFzcyBWZWN0b3IzQ29tbWFuZDsNCgljbGFzcyBDb21tYW5kOw0KCWNsYXNzIENvbG9yQ29tbWFuZDsNCgljbGFzcyBTdHJpbmdDb21tYW5kOw0KCWNsYXNzIENvbW1hbmRMaW5rOw0KDQoJY2xhc3MgQnV0dG9uIDogcHVibGljIFVJSXRlbQ0KCXsNCglwdWJsaWM6DQoJCWV4cGxpY2l0IEJ1dHRvbihjb25zdCBzdGQ6OnN0cmluZ192aWV3JiBOYW1lLCBzdGQ6OmZ1bmN0aW9uPHZvaWQoKT4gT25DbGljaywgSW1WZWMyIHNpemUgPSB7MCwgMjV9LCBjb25zdCBzdGQ6OnN0cmluZ192aWV3JiBpbmZvcm1hdGlvbiA9ICJFbXB0eSIpOw0KCQl2b2lkIERyYXcoKSBvdmVycmlkZTsNCg0KCXByaXZhdGU6DQoJCXN0ZDo6c3RyaW5nX3ZpZXcgbV9OYW1lOw0KCQlzdGQ6OnN0cmluZ192aWV3IG1fSW5mb3JtYXRpb247DQoJCXN0ZDo6ZnVuY3Rpb248dm9pZCgpPiBtX09uQ2xpY2s7DQoJCUltVmVjMiBtX1NpemU7DQoJfTsNCg0KCWNsYXNzIENvbW1hbmRJdGVtIDogcHVibGljIFVJSXRlbQ0KCXsNCglwdWJsaWM6DQoJCWV4cGxpY2l0IENvbW1hbmRJdGVtKGpvYWF0X3QgaWQsIHN0ZDo6b3B0aW9uYWw8c3RkOjpzdHJpbmc+IGxhYmVsX292ZXJyaWRlID0gc3RkOjpudWxsb3B0KTsNCgkJdm9pZCBEcmF3KCkgb3ZlcnJpZGU7DQoNCglwcml2YXRlOg0KCQlDb21tYW5kKiBtX0NvbW1hbmQ7DQoJCXN0ZDo6b3B0aW9uYWw8c3RkOjpzdHJpbmc+IG1fTGFiZWxPdmVycmlkZTsNCgl9Ow0KDQoJY2xhc3MgUGxheWVyQ29tbWFuZEl0ZW0gOiBwdWJsaWMgVUlJdGVtDQoJew0KCXB1YmxpYzoNCgkJZXhwbGljaXQgUGxheWVyQ29tbWFuZEl0ZW0oam9hYXRfdCBpZCwgc3RkOjpvcHRpb25hbDxzdGQ6OnN0cmluZz4gbGFiZWxfb3ZlcnJpZGUgPSBzdGQ6Om51bGxvcHQpOw0KCQl2b2lkIERyYXcoKSBvdmVycmlkZTsNCg0KCXByaXZhdGU6DQoJCVBsYXllckNvbW1hbmQqIG1fQ29tbWFuZDsNCgkJc3RkOjpvcHRpb25hbDxzdGQ6OnN0cmluZz4gbV9MYWJlbE92ZXJyaWRlOw0KCX07DQoNCgljbGFzcyBCb29sQ29tbWFuZEl0ZW0gOiBwdWJsaWMgVUlJdGVtDQoJew0KCXB1YmxpYzoNCgkJZXhwbGljaXQgQm9vbENvbW1hbmRJdGVtKGpvYWF0X3QgaWQsIHN0ZDo6b3B0aW9uYWw8c3RkOjpzdHJpbmc+IGxhYmVsX292ZXJyaWRlID0gc3RkOjpudWxsb3B0KTsNCgkJdm9pZCBEcmF3KCkgb3ZlcnJpZGU7DQoNCglwcml2YXRlOg0KCQlCb29sQ29tbWFuZCogbV9Db21tYW5kOw0KCQlzdGQ6Om9wdGlvbmFsPHN0ZDo6c3RyaW5nPiBtX0xhYmVsT3ZlcnJpZGU7DQoJfTsNCg0KCWNsYXNzIEludENvbW1hbmRJdGVtIDogcHVibGljIFVJSXRlbQ0KCXsNCglwdWJsaWM6DQoJCWV4cGxpY2l0IEludENvbW1hbmRJdGVtKGpvYWF0X3QgaWQsIHN0ZDo6b3B0aW9uYWw8c3RkOjpzdHJpbmc+IGxhYmVsX292ZXJyaWRlID0gc3RkOjpudWxsb3B0LCBib29sIHVzZV9zbGlkZXIgPSB0cnVlKTsNCgkJdm9pZCBEcmF3KCkgb3ZlcnJpZGU7DQoNCglwcml2YXRlOg0KCQlib29sIG1fdXNlU2xpZGVyOw0KCQlJbnRDb21tYW5kKiBtX0NvbW1hbmQ7DQoJCXN0ZDo6b3B0aW9uYWw8c3RkOjpzdHJpbmc+IG1fTGFiZWxPdmVycmlkZTsNCgl9Ow0KDQoJY2xhc3MgRmxvYXRDb21tYW5kSXRlbSA6IHB1YmxpYyBVSUl0ZW0NCgl7DQoJcHVibGljOg0KCQlleHBsaWNpdCBGbG9hdENvbW1hbmRJdGVtKGpvYWF0X3QgaWQsIHN0ZDo6b3B0aW9uYWw8c3RkOjpzdHJpbmc+IGxhYmVsX292ZXJyaWRlID0gc3RkOjpudWxsb3B0LCBib29sIHVzZV9zbGlkZXIgPSB0cnVlKTsNCgkJdm9pZCBEcmF3KCkgb3ZlcnJpZGU7DQoNCglwcml2YXRlOg0KCQlib29sIG1fdXNlU2xpZGVyOw0KCQlGbG9hdENvbW1hbmQqIG1fQ29tbWFuZDsNCgkJc3RkOjpvcHRpb25hbDxzdGQ6OnN0cmluZz4gbV9MYWJlbE92ZXJyaWRlOw0KCX07DQoNCgljbGFzcyBWZWN0b3IzQ29tbWFuZEl0ZW0gOiBwdWJsaWMgVUlJdGVtDQoJew0KCXB1YmxpYzoNCgkJZXhwbGljaXQgVmVjdG9yM0NvbW1hbmRJdGVtKGpvYWF0X3QgaWQsIHN0ZDo6b3B0aW9uYWw8c3RkOjpzdHJpbmc+IGxhYmVsX292ZXJyaWRlID0gc3RkOjpudWxsb3B0KTsNCgkJdm9pZCBEcmF3KCkgb3ZlcnJpZGU7DQoNCglwcml2YXRlOg0KCQlWZWN0b3IzQ29tbWFuZCogbV9Db21tYW5kOw0KCQlzdGQ6Om9wdGlvbmFsPHN0ZDo6c3RyaW5nPiBtX0xhYmVsT3ZlcnJpZGU7DQoJCXN0ZDo6c3RyaW5nIG1fQ3VycmVudENhdGVnb3J5e307DQoJCXN0ZDo6c3RyaW5nIG1fQ3VycmVudEZpbHRlcnt9Ow0KCX07DQoNCgljbGFzcyBMaXN0Q29tbWFuZEl0ZW0gOiBwdWJsaWMgVUlJdGVtDQoJew0KCXB1YmxpYzoNCgkJZXhwbGljaXQgTGlzdENvbW1hbmRJdGVtKGpvYWF0X3QgaWQsIHN0ZDo6b3B0aW9uYWw8c3RkOjpzdHJpbmc+IGxhYmVsX292ZXJyaWRlID0gc3RkOjpudWxsb3B0KTsNCgkJdm9pZCBEcmF3KCkgb3ZlcnJpZGU7DQoNCglwcml2YXRlOg0KCQlMaXN0Q29tbWFuZCogbV9Db21tYW5kOw0KCQlzdGQ6Om9wdGlvbmFsPHN0ZDo6c3RyaW5nPiBtX0xhYmVsT3ZlcnJpZGU7DQoJCXN0ZDo6b3B0aW9uYWw8aW50PiBtX0l0ZW1XaWR0aCA9IHN0ZDo6bnVsbG9wdDsNCgkJc3RkOjpvcHRpb25hbDxzdGQ6OnN0cmluZz4gbV9TZWxlY3RlZEl0ZW0gPSBzdGQ6Om51bGxvcHQ7DQoJfTsNCg0KCWNsYXNzIENvbmRpdGlvbmFsSXRlbSA6IHB1YmxpYyBVSUl0ZW0NCgl7DQoJcHVibGljOg0KCQlleHBsaWNpdCBDb25kaXRpb25hbEl0ZW0oam9hYXRfdCBib29sX2NtZF9pZCwgc3RkOjpzaGFyZWRfcHRyPFVJSXRlbT4gdG9fZHJhdywgYm9vbCBuZWdhdGUgPSBmYWxzZSk7DQoJCWV4cGxpY2l0IENvbmRpdGlvbmFsSXRlbShzdGQ6OmZ1bmN0aW9uPGJvb2woKT4gY29uZGl0aW9uX2ZuLCBzdGQ6OnNoYXJlZF9wdHI8VUlJdGVtPiB0b19kcmF3LCBib29sIG5lZ2F0ZSA9IGZhbHNlKTsNCgkJdm9pZCBEcmF3KCkgb3ZlcnJpZGU7DQoJCWJvb2wgQ2FuRHJhdygpIG92ZXJyaWRlOw0KDQoJcHJpdmF0ZToNCgkJQm9vbENvbW1hbmQqIG1fQ29uZGl0aW9uOw0KCQlzdGQ6OmZ1bmN0aW9uPGJvb2woKT4gbV9Db25kaXRpb25GbjsNCgkJc3RkOjpzaGFyZWRfcHRyPFVJSXRlbT4gbV9JdGVtOw0KCQlib29sIG1fTmVnYXRlOw0KCX07DQoNCgljbGFzcyBJbUd1aUl0ZW0gOiBwdWJsaWMgVUlJdGVtDQoJew0KCXB1YmxpYzoNCgkJZXhwbGljaXQgSW1HdWlJdGVtKHN0ZDo6ZnVuY3Rpb248dm9pZCgpPiBjYWxsYmFjayk7DQoJCXZvaWQgRHJhdygpIG92ZXJyaWRlOw0KDQoJcHJpdmF0ZToNCgkJc3RkOjpmdW5jdGlvbjx2b2lkKCk+IG1fQ2FsbGJhY2s7DQoJfTsNCg0KCWNsYXNzIEdyb3VwIDogcHVibGljIFVJSXRlbQ0KCXsNCglwdWJsaWM6DQoJCWV4cGxpY2l0IEdyb3VwKGNvbnN0IHN0ZDo6c3RyaW5nJiBuYW1lLCBpbnQgaXRlbXNfcGVyX3JvdyA9IDcpOw0KCQl2b2lkIERyYXcoKSBvdmVycmlkZTsNCg0KCQl2b2lkIEFkZEl0ZW0oc3RkOjpzaGFyZWRfcHRyPFVJSXRlbT4mJiBpdGVtKQ0KCQl7DQoJCQltX0l0ZW1zLnB1c2hfYmFjayhzdGQ6Om1vdmUoaXRlbSkpOw0KCQl9DQoNCgkJdm9pZCBSZW1vdmVJdGVtKGNvbnN0IHN0ZDo6c2hhcmVkX3B0cjxVSUl0ZW0+JiBpdGVtKQ0KCQl7DQoJCQlzdGQ6OmVyYXNlKG1fSXRlbXMsIGl0ZW0pOw0KCQl9DQoNCgkJY29uc3Qgc3RkOjpzdHJpbmcmIEdldE5hbWUoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gbV9OYW1lOw0KCQl9DQoNCglwcml2YXRlOg0KCQlzdGQ6OnN0cmluZyBtX05hbWU7DQoJCWludCBtX0l0ZW1zUGVyQ29sdW1uOw0KCQlzdGQ6OnZlY3RvcjxzdGQ6OnNoYXJlZF9wdHI8VUlJdGVtPj4gbV9JdGVtczsNCgl9Ow0KDQoJY2xhc3MgSW5wdXRUZXh0V2l0aEhpbnQgOiBwdWJsaWMgVUlJdGVtDQoJew0KCXB1YmxpYzoNCgkJZXhwbGljaXQgSW5wdXRUZXh0V2l0aEhpbnQoc3RkOjpzdHJpbmcgbGFiZWwsIHN0ZDo6c3RyaW5nIGhpbnQsIHN0ZDo6c3RyaW5nKiBidWYsIGludCBmbGFncyA9IEltR3VpSW5wdXRUZXh0RmxhZ3NfTm9uZSwgc3RkOjpmdW5jdGlvbjx2b2lkKCk+IGNiID0gbnVsbHB0ciwgSW1HdWlJbnB1dFRleHRDYWxsYmFjayBpbnB1dENhbGxiYWNrID0gbnVsbHB0cik7DQoJCXZvaWQgRHJhdygpIG92ZXJyaWRlOw0KDQoJcHJpdmF0ZToNCgkJc3RkOjpzdHJpbmcgbV9JZDsNCgkJc3RkOjpzdHJpbmcgbV9IaW50Ow0KCQlzdGQ6OnN0cmluZyogbV9CdWY7DQoJCWludCBtX0ZsYWdzOw0KCQlzdGQ6OmZ1bmN0aW9uPHZvaWQoKT4gbV9DYWxsYmFjazsNCgkJSW1HdWlJbnB1dFRleHRDYWxsYmFjayBtX0ltR3VpSW5wdXRUZXh0Q2FsbGJhY2s7DQoJfTsNCg0KCWNsYXNzIENvbG9yQ29tbWFuZEl0ZW0gOiBwdWJsaWMgVUlJdGVtDQoJew0KCXB1YmxpYzoNCgkJZXhwbGljaXQgQ29sb3JDb21tYW5kSXRlbShqb2FhdF90IGlkLCBzdGQ6Om9wdGlvbmFsPHN0ZDo6c3RyaW5nPiBsYWJlbF9vdmVycmlkZSA9IHN0ZDo6bnVsbG9wdCk7DQoJCXZvaWQgRHJhdygpIG92ZXJyaWRlOw0KDQoJcHJpdmF0ZToNCgkJQ29sb3JDb21tYW5kKiBtX0NvbW1hbmQ7DQoJCXN0ZDo6b3B0aW9uYWw8c3RkOjpzdHJpbmc+IG1fTGFiZWxPdmVycmlkZTsNCgl9Ow0KDQoJY2xhc3MgU3RyaW5nQ29tbWFuZEl0ZW0gOiBwdWJsaWMgVUlJdGVtDQoJew0KCXB1YmxpYzoNCgkJZXhwbGljaXQgU3RyaW5nQ29tbWFuZEl0ZW0oam9hYXRfdCBpZCwgc3RkOjpvcHRpb25hbDxzdGQ6OnN0cmluZz4gbGFiZWxfb3ZlcnJpZGUgPSBzdGQ6Om51bGxvcHQpOw0KCQl2b2lkIERyYXcoKSBvdmVycmlkZTsNCg0KCXByaXZhdGU6DQoJCVN0cmluZ0NvbW1hbmQqIG1fQ29tbWFuZDsNCgkJc3RkOjpvcHRpb25hbDxzdGQ6OnN0cmluZz4gbV9MYWJlbE92ZXJyaWRlOw0KCQlzdGQ6Om9wdGlvbmFsPHN0ZDo6c3RyaW5nPiBtX0N1cnJlbnRJbnB1dCA9IHN0ZDo6bnVsbG9wdDsNCgl9Ow0KDQoJY2xhc3MgVGFiSXRlbSA6IHB1YmxpYyBVSUl0ZW0NCgl7DQoJcHVibGljOg0KCQlleHBsaWNpdCBUYWJJdGVtKGNvbnN0IHN0ZDo6c3RyaW5nJiBuYW1lKTsNCgkJdm9pZCBEcmF3KCkgb3ZlcnJpZGU7DQoNCgkJdm9pZCBBZGRJdGVtKHN0ZDo6c2hhcmVkX3B0cjxVSUl0ZW0+JiYgaXRlbSkNCgkJew0KCQkJbV9JdGVtcy5wdXNoX2JhY2soc3RkOjptb3ZlKGl0ZW0pKTsNCgkJfQ0KDQoJcHJpdmF0ZToNCgkJc3RkOjpzdHJpbmcgbV9OYW1lOw0KCQlzdGQ6OnZlY3RvcjxzdGQ6OnNoYXJlZF9wdHI8VUlJdGVtPj4gbV9JdGVtczsNCgl9Ow0KDQoJY2xhc3MgVGFiQmFySXRlbSA6IHB1YmxpYyBVSUl0ZW0NCgl7DQoJcHVibGljOg0KCQlleHBsaWNpdCBUYWJCYXJJdGVtKGNvbnN0IHN0ZDo6c3RyaW5nJiBpZCk7DQoJCXZvaWQgRHJhdygpIG92ZXJyaWRlOw0KDQoJCXZvaWQgQWRkSXRlbShzdGQ6OnNoYXJlZF9wdHI8VGFiSXRlbT4mJiB0YWIpDQoJCXsNCgkJCW1fVGFicy5wdXNoX2JhY2soc3RkOjptb3ZlKHRhYikpOw0KCQl9DQoNCglwcml2YXRlOg0KCQlzdGQ6OnN0cmluZyBtX0lkOw0KCQlzdGQ6OnZlY3RvcjxzdGQ6OnNoYXJlZF9wdHI8VGFiSXRlbT4+IG1fVGFiczsNCgl9Ow0KDQoJY2xhc3MgQ29sbGFwc2luZ0hlYWRlckl0ZW0gOiBwdWJsaWMgVUlJdGVtDQoJew0KCXB1YmxpYzoNCgkJZXhwbGljaXQgQ29sbGFwc2luZ0hlYWRlckl0ZW0oY29uc3Qgc3RkOjpzdHJpbmcmIG5hbWUpOw0KCQl2b2lkIERyYXcoKSBvdmVycmlkZTsNCg0KCQl2b2lkIEFkZEl0ZW0oc3RkOjpzaGFyZWRfcHRyPFVJSXRlbT4mJiBpdGVtKQ0KCQl7DQoJCQltX0l0ZW1zLnB1c2hfYmFjayhzdGQ6Om1vdmUoaXRlbSkpOw0KCQl9DQoNCglwcml2YXRlOg0KCQlzdGQ6OnN0cmluZyBtX05hbWU7DQoJCXN0ZDo6dmVjdG9yPHN0ZDo6c2hhcmVkX3B0cjxVSUl0ZW0+PiBtX0l0ZW1zOw0KCX07DQp9
+#pragma once
+#include "core/frontend/manager/UIItem.hpp"
+#include "core/util/Joaat.hpp"
+#include "game/frontend/GUI.hpp"
+
+namespace YimMenu
+{
+	class BoolCommand;
+	class PlayerCommand;
+	class ListCommand;
+	class IntCommand;
+	class FloatCommand;
+	class Vector3Command;
+	class Command;
+	class ColorCommand;
+	class StringCommand;
+	class CommandLink;
+
+	class Button : public UIItem
+	{
+	public:
+		explicit Button(const std::string_view& Name, std::function<void()> OnClick, ImVec2 size = {0, 25}, const std::string_view& information = "Empty");
+		void Draw() override;
+
+	private:
+		std::string_view m_Name;
+		std::string_view m_Information;
+		std::function<void()> m_OnClick;
+		ImVec2 m_Size;
+	};
+
+	class CommandItem : public UIItem
+	{
+	public:
+		explicit CommandItem(joaat_t id, std::optional<std::string> label_override = std::nullopt);
+		void Draw() override;
+
+	private:
+		Command* m_Command;
+		std::optional<std::string> m_LabelOverride;
+	};
+
+	class PlayerCommandItem : public UIItem
+	{
+	public:
+		explicit PlayerCommandItem(joaat_t id, std::optional<std::string> label_override = std::nullopt);
+		void Draw() override;
+
+	private:
+		PlayerCommand* m_Command;
+		std::optional<std::string> m_LabelOverride;
+	};
+
+	class BoolCommandItem : public UIItem
+	{
+	public:
+		explicit BoolCommandItem(joaat_t id, std::optional<std::string> label_override = std::nullopt);
+		void Draw() override;
+
+	private:
+		BoolCommand* m_Command;
+		std::optional<std::string> m_LabelOverride;
+	};
+
+	class IntCommandItem : public UIItem
+	{
+	public:
+		explicit IntCommandItem(joaat_t id, std::optional<std::string> label_override = std::nullopt, bool use_slider = true);
+		void Draw() override;
+
+	private:
+		bool m_useSlider;
+		IntCommand* m_Command;
+		std::optional<std::string> m_LabelOverride;
+	};
+
+	class FloatCommandItem : public UIItem
+	{
+	public:
+		explicit FloatCommandItem(joaat_t id, std::optional<std::string> label_override = std::nullopt, bool use_slider = true);
+		void Draw() override;
+
+	private:
+		bool m_useSlider;
+		FloatCommand* m_Command;
+		std::optional<std::string> m_LabelOverride;
+	};
+
+	class Vector3CommandItem : public UIItem
+	{
+	public:
+		explicit Vector3CommandItem(joaat_t id, std::optional<std::string> label_override = std::nullopt);
+		void Draw() override;
+
+	private:
+		Vector3Command* m_Command;
+		std::optional<std::string> m_LabelOverride;
+		std::string m_CurrentCategory{};
+		std::string m_CurrentFilter{};
+	};
+
+	class ListCommandItem : public UIItem
+	{
+	public:
+		explicit ListCommandItem(joaat_t id, std::optional<std::string> label_override = std::nullopt);
+		void Draw() override;
+
+	private:
+		ListCommand* m_Command;
+		std::optional<std::string> m_LabelOverride;
+		std::optional<int> m_ItemWidth = std::nullopt;
+		std::optional<std::string> m_SelectedItem = std::nullopt;
+	};
+
+	class ConditionalItem : public UIItem
+	{
+	public:
+		explicit ConditionalItem(joaat_t bool_cmd_id, std::shared_ptr<UIItem> to_draw, bool negate = false);
+		explicit ConditionalItem(std::function<bool()> condition_fn, std::shared_ptr<UIItem> to_draw, bool negate = false);
+		void Draw() override;
+		bool CanDraw() override;
+
+	private:
+		BoolCommand* m_Condition;
+		std::function<bool()> m_ConditionFn;
+		std::shared_ptr<UIItem> m_Item;
+		bool m_Negate;
+	};
+
+	class ImGuiItem : public UIItem
+	{
+	public:
+		explicit ImGuiItem(std::function<void()> callback);
+		void Draw() override;
+
+	private:
+		std::function<void()> m_Callback;
+	};
+
+	class Group : public UIItem
+	{
+	public:
+		explicit Group(const std::string& name, int items_per_row = 7);
+		void Draw() override;
+
+		void AddItem(std::shared_ptr<UIItem>&& item)
+		{
+			m_Items.push_back(std::move(item));
+		}
+
+		void RemoveItem(const std::shared_ptr<UIItem>& item)
+		{
+			std::erase(m_Items, item);
+		}
+
+		const std::string& GetName() const
+		{
+			return m_Name;
+		}
+
+	private:
+		std::string m_Name;
+		int m_ItemsPerColumn;
+		std::vector<std::shared_ptr<UIItem>> m_Items;
+	};
+
+	class InputTextWithHint : public UIItem
+	{
+	public:
+		explicit InputTextWithHint(std::string label, std::string hint, std::string* buf, int flags = ImGuiInputTextFlags_None, std::function<void()> cb = nullptr, ImGuiInputTextCallback inputCallback = nullptr);
+		void Draw() override;
+
+	private:
+		std::string m_Id;
+		std::string m_Hint;
+		std::string* m_Buf;
+		int m_Flags;
+		std::function<void()> m_Callback;
+		ImGuiInputTextCallback m_ImGuiInputTextCallback;
+	};
+
+	class ColorCommandItem : public UIItem
+	{
+	public:
+		explicit ColorCommandItem(joaat_t id, std::optional<std::string> label_override = std::nullopt);
+		void Draw() override;
+
+	private:
+		ColorCommand* m_Command;
+		std::optional<std::string> m_LabelOverride;
+	};
+
+	class StringCommandItem : public UIItem
+	{
+	public:
+		explicit StringCommandItem(joaat_t id, std::optional<std::string> label_override = std::nullopt);
+		void Draw() override;
+
+	private:
+		StringCommand* m_Command;
+		std::optional<std::string> m_LabelOverride;
+		std::optional<std::string> m_CurrentInput = std::nullopt;
+	};
+
+	class TabItem : public UIItem
+	{
+	public:
+		explicit TabItem(const std::string& name);
+		void Draw() override;
+
+		void AddItem(std::shared_ptr<UIItem>&& item)
+		{
+			m_Items.push_back(std::move(item));
+		}
+
+	private:
+		std::string m_Name;
+		std::vector<std::shared_ptr<UIItem>> m_Items;
+	};
+
+	class TabBarItem : public UIItem
+	{
+	public:
+		explicit TabBarItem(const std::string& id);
+		void Draw() override;
+
+		void AddItem(std::shared_ptr<TabItem>&& tab)
+		{
+			m_Tabs.push_back(std::move(tab));
+		}
+
+	private:
+		std::string m_Id;
+		std::vector<std::shared_ptr<TabItem>> m_Tabs;
+	};
+
+	class CollapsingHeaderItem : public UIItem
+	{
+	public:
+		explicit CollapsingHeaderItem(const std::string& name);
+		void Draw() override;
+
+		void AddItem(std::shared_ptr<UIItem>&& item)
+		{
+			m_Items.push_back(std::move(item));
+		}
+
+	private:
+		std::string m_Name;
+		std::vector<std::shared_ptr<UIItem>> m_Items;
+	};
+}

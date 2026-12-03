@@ -1,1 +1,117 @@
-I2luY2x1ZGUgIkxvZ0hlbHBlci5ocHAiDQoNCiNpbmNsdWRlICJMb2dTaW5rLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglMb2dIZWxwZXI6On5Mb2dIZWxwZXIoKQ0KCXsNCgkJaWYgKGdfUnVubmluZykNCgkJCUdldEluc3RhbmNlKCkuRGVzdHJveUltcGwoKTsNCgl9DQoNCgl2b2lkIExvZ0hlbHBlcjo6RGVzdHJveSgpDQoJew0KCQlHZXRJbnN0YW5jZSgpLkRlc3Ryb3lJbXBsKCk7DQoJfQ0KDQoJYm9vbCBMb2dIZWxwZXI6OkluaXQoY29uc3Qgc3RkOjpzdHJpbmdfdmlldyBjb25zb2xlTmFtZSwgY29uc3Qgc3RkOjpmaWxlc3lzdGVtOjpwYXRoJiBmaWxlLCBjb25zdCBib29sIGF0dGFjaENvbnNvbGUpDQoJew0KCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5Jbml0SW1wbChjb25zb2xlTmFtZSwgZmlsZSwgYXR0YWNoQ29uc29sZSk7DQoJfQ0KDQoJdm9pZCBMb2dIZWxwZXI6OlRvZ2dsZUNvbnNvbGUoYm9vbCB0b2dnbGUpDQoJew0KCQlHZXRJbnN0YW5jZSgpLlRvZ2dsZUNvbnNvbGVJbXBsKHRvZ2dsZSk7DQoJfQ0KDQoJdm9pZCBMb2dIZWxwZXI6OkRlc3Ryb3lJbXBsKCkNCgl7DQoJCUxvZ2dlcjo6RGVzdHJveSgpOw0KCQlDbG9zZU91dHB1dFN0cmVhbXMoKTsNCg0KCQlpZiAobV9EaWRDb25zb2xlRXhpc3QpDQoJCQlTZXRDb25zb2xlTW9kZShtX0NvbnNvbGVIYW5kbGUsIG1fT3JpZ2luYWxDb25zb2xlTW9kZSk7DQoNCgkJaWYgKCFtX0RpZENvbnNvbGVFeGlzdCAmJiBtX0F0dGFjaENvbnNvbGUpDQoJCQlGcmVlQ29uc29sZSgpOw0KCX0NCg0KCWJvb2wgTG9nSGVscGVyOjpJbml0SW1wbChjb25zdCBzdGQ6OnN0cmluZ192aWV3IGNvbnNvbGVOYW1lLCBjb25zdCBzdGQ6OmZpbGVzeXN0ZW06OnBhdGgmIGZpbGUsIGNvbnN0IGJvb2wgYXR0YWNoQ29uc29sZSkNCgl7DQoJCW1fQ29uc29sZVRpdGxlID0gY29uc29sZU5hbWU7DQoJCW1fRmlsZSA9IGZpbGU7DQoJCW1fQXR0YWNoQ29uc29sZSA9IGF0dGFjaENvbnNvbGU7DQoNCgkJaWYgKG1fQXR0YWNoQ29uc29sZSkNCgkJew0KCQkJaWYgKG1fRGlkQ29uc29sZUV4aXN0ID0gOjpBdHRhY2hDb25zb2xlKEdldEN1cnJlbnRQcm9jZXNzSWQoKSk7ICFtX0RpZENvbnNvbGVFeGlzdCkNCgkJCQlBbGxvY0NvbnNvbGUoKTsNCg0KCQkJaWYgKG1fQ29uc29sZUhhbmRsZSA9IEdldFN0ZEhhbmRsZShTVERfT1VUUFVUX0hBTkRMRSk7IG1fQ29uc29sZUhhbmRsZSAhPSBudWxscHRyKQ0KCQkJew0KCQkJCVNldENvbnNvbGVUaXRsZUEobV9Db25zb2xlVGl0bGUuZGF0YSgpKTsNCgkJCQlTZXRDb25zb2xlT3V0cHV0Q1AoQ1BfVVRGOCk7DQoNCgkJCQlEV09SRCBjb25zb2xlTW9kZTsNCgkJCQlHZXRDb25zb2xlTW9kZShtX0NvbnNvbGVIYW5kbGUsICZjb25zb2xlTW9kZSk7DQoJCQkJbV9PcmlnaW5hbENvbnNvbGVNb2RlID0gY29uc29sZU1vZGU7DQoNCgkJCQkvLyB0ZXJtaW5hbCBsaWtlIGJlaGF2aW91ciBlbmFibGUgZnVsbCBjb2xvciBzdXBwb3J0DQoJCQkJY29uc29sZU1vZGUgfD0gRU5BQkxFX1ZJUlRVQUxfVEVSTUlOQUxfUFJPQ0VTU0lORyB8IERJU0FCTEVfTkVXTElORV9BVVRPX1JFVFVSTjsNCgkJCQljb25zb2xlTW9kZSAmPSB+KEVOQUJMRV9RVUlDS19FRElUX01PREUpOw0KDQoJCQkJU2V0Q29uc29sZU1vZGUobV9Db25zb2xlSGFuZGxlLCBjb25zb2xlTW9kZSk7DQoJCQl9DQoJCX0NCg0KCQlPcGVuT3V0cHV0U3RyZWFtcygpOw0KDQoJCUxvZ2dlcjo6SW5pdCgpOw0KCQlMb2dnZXI6OkFkZFNpbmsoW3RoaXNdKExvZ01lc3NhZ2VQdHIgbXNnKSB7DQoJCQltX0NvbnNvbGVPdXQgPDwgTG9nU2luazo6Rm9ybWF0Q29uc29sZShtc2cpOw0KDQoJCQltX0NvbnNvbGVPdXQuZmx1c2goKTsNCgkJfSk7DQoJCUxvZ2dlcjo6QWRkU2luayhbdGhpc10oTG9nTWVzc2FnZVB0ciBtc2cpIHsNCgkJCW1fRmlsZU91dCA8PCBMb2dTaW5rOjpGb3JtYXRGaWxlKG1zZyk7DQoNCgkJCW1fRmlsZU91dC5mbHVzaCgpOw0KCQl9KTsNCg0KCQlyZXR1cm4gdHJ1ZTsNCgl9DQoNCgl2b2lkIExvZ0hlbHBlcjo6VG9nZ2xlQ29uc29sZUltcGwoYm9vbCB0b2dnbGUpDQoJew0KCQlpZiAobV9EaWRDb25zb2xlRXhpc3QpDQoJCQlyZXR1cm47DQoNCgkJaWYgKG1fQXR0YWNoQ29uc29sZSkNCgkJew0KCQkJbV9Db25zb2xlT3V0LmNsb3NlKCk7DQoJCQlGcmVlQ29uc29sZSgpOw0KCQl9DQoJCWVsc2UNCgkJew0KCQkJbV9Db25zb2xlT3V0Lm9wZW4oIkNPTk9VVCQiLCBzdGQ6Omlvc19iYXNlOjpvdXQgfCBzdGQ6Omlvc19iYXNlOjphcHApOw0KCQkJQWxsb2NDb25zb2xlKCk7DQoJCX0NCg0KCQltX0F0dGFjaENvbnNvbGUgPSAhbV9BdHRhY2hDb25zb2xlOw0KCX0NCg0KCXZvaWQgTG9nSGVscGVyOjpDbG9zZU91dHB1dFN0cmVhbXMoKQ0KCXsNCgkJaWYgKG1fQXR0YWNoQ29uc29sZSkNCgkJCW1fQ29uc29sZU91dC5jbG9zZSgpOw0KCQltX0ZpbGVPdXQuY2xvc2UoKTsNCgl9DQoNCgl2b2lkIExvZ0hlbHBlcjo6T3Blbk91dHB1dFN0cmVhbXMoKQ0KCXsNCgkJaWYgKG1fQXR0YWNoQ29uc29sZSkNCgkJCW1fQ29uc29sZU91dC5vcGVuKCJDT05PVVQkIiwgc3RkOjppb3NfYmFzZTo6b3V0IHwgc3RkOjppb3NfYmFzZTo6YXBwKTsNCgkJbV9GaWxlT3V0Lm9wZW4obV9GaWxlLCBzdGQ6Omlvczo6b3V0IHwgc3RkOjppb3M6OnRydW5jKTsNCgl9DQp9
+#include "LogHelper.hpp"
+
+#include "LogSink.hpp"
+
+namespace YimMenu
+{
+	LogHelper::~LogHelper()
+	{
+		if (g_Running)
+			GetInstance().DestroyImpl();
+	}
+
+	void LogHelper::Destroy()
+	{
+		GetInstance().DestroyImpl();
+	}
+
+	bool LogHelper::Init(const std::string_view consoleName, const std::filesystem::path& file, const bool attachConsole)
+	{
+		return GetInstance().InitImpl(consoleName, file, attachConsole);
+	}
+
+	void LogHelper::ToggleConsole(bool toggle)
+	{
+		GetInstance().ToggleConsoleImpl(toggle);
+	}
+
+	void LogHelper::DestroyImpl()
+	{
+		Logger::Destroy();
+		CloseOutputStreams();
+
+		if (m_DidConsoleExist)
+			SetConsoleMode(m_ConsoleHandle, m_OriginalConsoleMode);
+
+		if (!m_DidConsoleExist && m_AttachConsole)
+			FreeConsole();
+	}
+
+	bool LogHelper::InitImpl(const std::string_view consoleName, const std::filesystem::path& file, const bool attachConsole)
+	{
+		m_ConsoleTitle = consoleName;
+		m_File = file;
+		m_AttachConsole = attachConsole;
+
+		if (m_AttachConsole)
+		{
+			if (m_DidConsoleExist = ::AttachConsole(GetCurrentProcessId()); !m_DidConsoleExist)
+				AllocConsole();
+
+			if (m_ConsoleHandle = GetStdHandle(STD_OUTPUT_HANDLE); m_ConsoleHandle != nullptr)
+			{
+				SetConsoleTitleA(m_ConsoleTitle.data());
+				SetConsoleOutputCP(CP_UTF8);
+
+				DWORD consoleMode;
+				GetConsoleMode(m_ConsoleHandle, &consoleMode);
+				m_OriginalConsoleMode = consoleMode;
+
+				// terminal like behaviour enable full color support
+				consoleMode |= ENABLE_VIRTUAL_TERMINAL_PROCESSING | DISABLE_NEWLINE_AUTO_RETURN;
+				consoleMode &= ~(ENABLE_QUICK_EDIT_MODE);
+
+				SetConsoleMode(m_ConsoleHandle, consoleMode);
+			}
+		}
+
+		OpenOutputStreams();
+
+		Logger::Init();
+		Logger::AddSink([this](LogMessagePtr msg) {
+			m_ConsoleOut << LogSink::FormatConsole(msg);
+
+			m_ConsoleOut.flush();
+		});
+		Logger::AddSink([this](LogMessagePtr msg) {
+			m_FileOut << LogSink::FormatFile(msg);
+
+			m_FileOut.flush();
+		});
+
+		return true;
+	}
+
+	void LogHelper::ToggleConsoleImpl(bool toggle)
+	{
+		if (m_DidConsoleExist)
+			return;
+
+		if (m_AttachConsole)
+		{
+			m_ConsoleOut.close();
+			FreeConsole();
+		}
+		else
+		{
+			m_ConsoleOut.open("CONOUT$", std::ios_base::out | std::ios_base::app);
+			AllocConsole();
+		}
+
+		m_AttachConsole = !m_AttachConsole;
+	}
+
+	void LogHelper::CloseOutputStreams()
+	{
+		if (m_AttachConsole)
+			m_ConsoleOut.close();
+		m_FileOut.close();
+	}
+
+	void LogHelper::OpenOutputStreams()
+	{
+		if (m_AttachConsole)
+			m_ConsoleOut.open("CONOUT$", std::ios_base::out | std::ios_base::app);
+		m_FileOut.open(m_File, std::ios::out | std::ios::trunc);
+	}
+}

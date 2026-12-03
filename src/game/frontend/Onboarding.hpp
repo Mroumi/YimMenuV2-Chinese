@@ -1,1 +1,6 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJdm9pZCBQcm9jZXNzT25ib2FyZGluZygpOw0KfQ==
+#pragma once
+
+namespace YimMenu
+{
+	void ProcessOnboarding();
+}

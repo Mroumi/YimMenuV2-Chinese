@@ -1,1 +1,19 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQojaW5jbHVkZSAidHlwZXMvcmFnZS92ZWN0b3IuaHBwIg0KDQojaW5jbHVkZSA8Y3N0ZGludD4NCg0KY2xhc3MgQ0Rvb3JDcmVhdGlvbkRhdGFOb2RlIDogQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlDQp7DQpwdWJsaWM6DQoJdWludDMyX3QgbV9Nb2RlbEhhc2g7ICAgICAgICAgICAvLzB4MDBDMA0KCXJhZ2U6OmZ2ZWN0b3IzIG1fUG9zaXRpb247ICAgICAgLy8weDAwRDANCglmbG9hdCBtX0hlYWRpbmc7ICAgICAgICAgICAgICAgIC8vMHgwMEUwIC0tIGFkZGVkIGIzMjU4DQoJdWludDMyX3QgbV9Eb29yU3lzdGVtSGFzaDsgICAgICAvLzB4MDBFNCAtLSBhZGRlZCBiMzI1OA0KCWNsYXNzIENPYmplY3QqIG1fRG9vcjsgICAgICAgICAgLy8weDAwRTgNCglib29sIG1fSXNTY3JpcHREb29yOyAgICAgICAgICAgIC8vMHgwMEYwDQoJYm9vbCBtX1BsYXllcldhbnRzQ29udHJvbDsgICAgICAvLzB4MDBGMQ0KCWJvb2wgbV9FeGlzdGluZ0Rvb3JTeXN0ZW1FbnRyeTsgLy8weDAwRjIgLS0gYWRkZWQgYjMyNTgNCn07IC8vU2l6ZTogMHgwMTAwDQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDRG9vckNyZWF0aW9uRGF0YU5vZGUpID09IDB4MTAwKTs=
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+#include "types/rage/vector.hpp"
+
+#include <cstdint>
+
+class CDoorCreationDataNode : CProjectBaseSyncDataNode
+{
+public:
+	uint32_t m_ModelHash;           //0x00C0
+	rage::fvector3 m_Position;      //0x00D0
+	float m_Heading;                //0x00E0 -- added b3258
+	uint32_t m_DoorSystemHash;      //0x00E4 -- added b3258
+	class CObject* m_Door;          //0x00E8
+	bool m_IsScriptDoor;            //0x00F0
+	bool m_PlayerWantsControl;      //0x00F1
+	bool m_ExistingDoorSystemEntry; //0x00F2 -- added b3258
+}; //Size: 0x0100
+static_assert(sizeof(CDoorCreationDataNode) == 0x100);

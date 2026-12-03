@@ -1,1 +1,67 @@
-I2luY2x1ZGUgIkxvZ1NpbmsuaHBwIg0KDQojaW5jbHVkZSAiTG9nQ29sb3IuaHBwIg0KDQojaW5jbHVkZSA8Zm9ybWF0Pg0KDQojaW5jbHVkZSAiY29yZS91dGlsL1dpbmUuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCUxvZ0NvbG9yIExvZ1Npbms6OkdldENvbG9yKGNvbnN0IGVMb2dMZXZlbCBsZXZlbCkNCgl7DQoJCXN3aXRjaCAobGV2ZWwpDQoJCXsNCgkJY2FzZSBlTG9nTGV2ZWw6OlZFUkJPU0U6IHJldHVybiBMb2dDb2xvcjo6QkxVRTsNCgkJY2FzZSBlTG9nTGV2ZWw6OklORk86IHJldHVybiBMb2dDb2xvcjo6R1JFRU47DQoJCWNhc2UgZUxvZ0xldmVsOjpXQVJOSU5HOiByZXR1cm4gTG9nQ29sb3I6OllFTExPVzsNCgkJY2FzZSBlTG9nTGV2ZWw6OkZBVEFMOiByZXR1cm4gTG9nQ29sb3I6OlJFRDsNCgkJfQ0KCQlyZXR1cm4gTG9nQ29sb3I6OldISVRFOw0KCX0NCg0KCWNvbnN0IGNoYXIqIExvZ1Npbms6OkdldExldmVsU3RyKGNvbnN0IGVMb2dMZXZlbCBsZXZlbCkNCgl7DQoJCWNvbnN0ZXhwciBzdGQ6OmFycmF5PGNvbnN0IGNoYXIqLCA0PiBsZXZlbFN0cmluZ3MgPSB7IkRFQlVHIiwgIklORk8iLCAiV0FSTiIsICJFUlJPUiJ9Ow0KDQoJCXJldHVybiBsZXZlbFN0cmluZ3NbbGV2ZWxdOw0KCX0NCg0KCXN0ZDo6c3RyaW5nIExvZ1Npbms6OkZvcm1hdENvbnNvbGUoY29uc3QgTG9nTWVzc2FnZVB0ciBtc2cpDQoJew0KCQlzdGQ6OnN0cmluZ3N0cmVhbSBvdXQ7DQoNCgkJc3RhdGljIHN0ZDo6b3B0aW9uYWw8Ym9vbD4gc2ltcGxpZmllZCA9IHN0ZDo6bnVsbG9wdDsNCgkJaWYgKCFzaW1wbGlmaWVkLmhhc192YWx1ZSgpKQ0KCQkJc2ltcGxpZmllZCA9IEluV2luZSgpOw0KCQlpZiAoc2ltcGxpZmllZC52YWx1ZV9vcihmYWxzZSkpDQoJCQlyZXR1cm4gRm9ybWF0RmlsZShtc2cpOw0KDQoJCWNvbnN0IGF1dG8gdGltZXN0YW1wID0gc3RkOjpmb3JtYXQoInswOiVIOiVNOiVTfSIsIG1zZy0+VGltZXN0YW1wKCkpOw0KCQljb25zdCBhdXRvJiBsb2NhdGlvbiA9IG1zZy0+TG9jYXRpb24oKTsNCgkJY29uc3QgYXV0byBsZXZlbCA9IG1zZy0+TGV2ZWwoKTsNCgkJY29uc3QgYXV0byBjb2xvciA9IExvZ1Npbms6OkdldENvbG9yKGxldmVsKTsNCg0KCQljb25zdCBhdXRvIGZpbGUgPSBzdGQ6OmZpbGVzeXN0ZW06OnBhdGgobG9jYXRpb24uZmlsZV9uYW1lKCkpLmZpbGVuYW1lKCkuc3RyaW5nKCk7DQoNCgkJb3V0IDw8ICJbIiA8PCB0aW1lc3RhbXAgPDwgIl0iIDw8IEFERF9DT0xPUl9UT19TVFJFQU0oY29sb3IpIDw8ICJbIiA8PCBHZXRMZXZlbFN0cihsZXZlbCkgPDwgIi8iIDw8IGZpbGUgPDwgIjoiDQoJCSAgICA8PCBsb2NhdGlvbi5saW5lKCkgPDwgIl0gIiA8PCBSRVNFVF9TVFJFQU1fQ09MT1IgPDwgbXNnLT5NZXNzYWdlKCk7DQoNCgkJcmV0dXJuIG91dC5zdHIoKTsNCgl9DQoNCglzdGQ6OnN0cmluZyBMb2dTaW5rOjpGb3JtYXRGaWxlKGNvbnN0IExvZ01lc3NhZ2VQdHIgbXNnKQ0KCXsNCgkJc3RkOjpzdHJpbmdzdHJlYW0gb3V0Ow0KDQoJCWNvbnN0IGF1dG8gdGltZXN0YW1wID0gc3RkOjpmb3JtYXQoInswOiVIOiVNOiVTfSIsIG1zZy0+VGltZXN0YW1wKCkpOw0KCQljb25zdCBhdXRvJiBsb2NhdGlvbiA9IG1zZy0+TG9jYXRpb24oKTsNCgkJY29uc3QgYXV0byBsZXZlbCA9IG1zZy0+TGV2ZWwoKTsNCgkJY29uc3QgYXV0byBmaWxlID0gc3RkOjpmaWxlc3lzdGVtOjpwYXRoKGxvY2F0aW9uLmZpbGVfbmFtZSgpKS5maWxlbmFtZSgpLnN0cmluZygpOw0KDQoJCW91dCA8PCAiWyIgPDwgdGltZXN0YW1wIDw8ICJdIg0KCQkgICAgPDwgIlsiIDw8IEdldExldmVsU3RyKGxldmVsKSA8PCAiLyIgPDwgZmlsZSA8PCAiOiIgPDwgbG9jYXRpb24ubGluZSgpIDw8ICJdICIgPDwgbXNnLT5NZXNzYWdlKCk7DQoNCgkJcmV0dXJuIG91dC5zdHIoKTsNCgl9DQp9DQo=
+#include "LogSink.hpp"
+
+#include "LogColor.hpp"
+
+#include <format>
+
+#include "core/util/Wine.hpp"
+
+namespace YimMenu
+{
+	LogColor LogSink::GetColor(const eLogLevel level)
+	{
+		switch (level)
+		{
+		case eLogLevel::VERBOSE: return LogColor::BLUE;
+		case eLogLevel::INFO: return LogColor::GREEN;
+		case eLogLevel::WARNING: return LogColor::YELLOW;
+		case eLogLevel::FATAL: return LogColor::RED;
+		}
+		return LogColor::WHITE;
+	}
+
+	const char* LogSink::GetLevelStr(const eLogLevel level)
+	{
+		constexpr std::array<const char*, 4> levelStrings = {"DEBUG", "INFO", "WARN", "ERROR"};
+
+		return levelStrings[level];
+	}
+
+	std::string LogSink::FormatConsole(const LogMessagePtr msg)
+	{
+		std::stringstream out;
+
+		static std::optional<bool> simplified = std::nullopt;
+		if (!simplified.has_value())
+			simplified = InWine();
+		if (simplified.value_or(false))
+			return FormatFile(msg);
+
+		const auto timestamp = std::format("{0:%H:%M:%S}", msg->Timestamp());
+		const auto& location = msg->Location();
+		const auto level = msg->Level();
+		const auto color = LogSink::GetColor(level);
+
+		const auto file = std::filesystem::path(location.file_name()).filename().string();
+
+		out << "[" << timestamp << "]" << ADD_COLOR_TO_STREAM(color) << "[" << GetLevelStr(level) << "/" << file << ":"
+		    << location.line() << "] " << RESET_STREAM_COLOR << msg->Message();
+
+		return out.str();
+	}
+
+	std::string LogSink::FormatFile(const LogMessagePtr msg)
+	{
+		std::stringstream out;
+
+		const auto timestamp = std::format("{0:%H:%M:%S}", msg->Timestamp());
+		const auto& location = msg->Location();
+		const auto level = msg->Level();
+		const auto file = std::filesystem::path(location.file_name()).filename().string();
+
+		out << "[" << timestamp << "]"
+		    << "[" << GetLevelStr(level) << "/" << file << ":" << location.line() << "] " << msg->Message();
+
+		return out.str();
+	}
+}

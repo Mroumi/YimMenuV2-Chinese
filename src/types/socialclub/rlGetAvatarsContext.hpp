@@ -1,1 +1,58 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAicmxTY1Rhc2tTdGF0dXMuaHBwIg0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCXN0cnVjdCBybEdldEF2YXRhcnNQbGF5ZXJMaXN0DQoJew0KCQl1bmlvbiB7DQoJCQljaGFyIG1fUGxheWVyTmFtZXNbNTFdWzI1MF07DQoJCQljaGFyIG1fUGxheWVySGFuZGxlc1s1MV1bMjUwXTsNCgkJfTsNCgkJaW50IG1fTnVtRW50cmllczsNCgl9Ow0KCXN0YXRpY19hc3NlcnQoc2l6ZW9mKHJsR2V0QXZhdGFyc1BsYXllckxpc3QpID09IDB4MzFENCk7DQoNCglzdHJ1Y3QgcmxHZXRBdmF0YXJzUmVzdWx0DQoJew0KCQlzdGQ6OnVpbnQ2NF90IG1fUm9ja3N0YXJJZDsgLy8gMHgwMA0KCQljaGFyIG1fTmlja25hbWVbNTFdOyAgICAgICAgLy8gMHgwOA0KCQljaGFyIG1fQXZhdGFyVXJsWzEyN107ICAgICAgLy8gMHgzQg0KCX07DQoJc3RhdGljX2Fzc2VydChzaXplb2YocmxHZXRBdmF0YXJzUmVzdWx0KSA9PSAweEMwKTsNCg0KCXN0cnVjdCBybEdldEF2YXRhcnNSZXN1bHRzDQoJew0KCQlybEdldEF2YXRhcnNSZXN1bHQgbV9SZXN1bHRzWzI1MF07DQoJCWludCBtX051bVJlc3VsdHM7DQoJfTsNCglzdGF0aWNfYXNzZXJ0KHNpemVvZihybEdldEF2YXRhcnNSZXN1bHRzKSA9PSAweEJCODgpOw0KDQoJLy8gdGhpcyBpcyBwcm9iYWJseSBzb21ldGhpbmcgZWxzZSB0aGF0IExMVk0gZGVjaWRlZCB0byBpbmxpbmUgaW50byB0aGUgR2V0QXZhdGFycyBmdW5jDQoJY2xhc3MgcmxHZXRBdmF0YXJzQ29udGV4dA0KCXsNCglwdWJsaWM6DQoJCWVudW0gY2xhc3MgVHlwZSA6IHN0ZDo6dWludDhfdA0KCQl7DQoJCQlCWV9OSUNLTkFNRSwNCgkJCUJZX1JPQ0tTVEFSX0lEDQoJCX07DQoNCgkJZW51bSBjbGFzcyBBdmF0YXJTaXplDQoJCXsNCgkJCVNNQUxMID0gMSwNCgkJCU1FRElVTSA9IDIsDQoJCQlMQVJHRSA9IDQNCgkJfTsNCg0KCQl2aXJ0dWFsIH5ybEdldEF2YXRhcnNDb250ZXh0KCkgPSBkZWZhdWx0Ow0KDQoJCWNoYXIgbV9QYWRbODBdOyAgICAgICAgICAgICAgICAgIC8vIDB4MDgNCgkJdm9pZCogbV9SZXN1bHQ7ICAgICAgICAgICAgICAgICAgLy8gMHg1OA0KCQljaGFyIG1fUGFkMls0XTsgICAgICAgICAgICAgICAgICAvLyAweDYwDQoJCVR5cGUgbV9UeXBlOyAgICAgICAgICAgICAgICAgICAgIC8vIDB4NjQNCgkJQXZhdGFyU2l6ZSBtX0F2YXRhclNpemU7ICAgICAgICAgLy8gMHg2OA0KCQlyYWdlOjpybFNjVGFza1N0YXR1cyBtX1N0YXR1c3t9OyAvLyAweDcwDQoJfTsNCglzdGF0aWNfYXNzZXJ0KHNpemVvZihybEdldEF2YXRhcnNDb250ZXh0KSA9PSAweDgwKTsNCn0=
+#pragma once
+#include "rlScTaskStatus.hpp"
+
+namespace rage
+{
+	struct rlGetAvatarsPlayerList
+	{
+		union {
+			char m_PlayerNames[51][250];
+			char m_PlayerHandles[51][250];
+		};
+		int m_NumEntries;
+	};
+	static_assert(sizeof(rlGetAvatarsPlayerList) == 0x31D4);
+
+	struct rlGetAvatarsResult
+	{
+		std::uint64_t m_RockstarId; // 0x00
+		char m_Nickname[51];        // 0x08
+		char m_AvatarUrl[127];      // 0x3B
+	};
+	static_assert(sizeof(rlGetAvatarsResult) == 0xC0);
+
+	struct rlGetAvatarsResults
+	{
+		rlGetAvatarsResult m_Results[250];
+		int m_NumResults;
+	};
+	static_assert(sizeof(rlGetAvatarsResults) == 0xBB88);
+
+	// this is probably something else that LLVM decided to inline into the GetAvatars func
+	class rlGetAvatarsContext
+	{
+	public:
+		enum class Type : std::uint8_t
+		{
+			BY_NICKNAME,
+			BY_ROCKSTAR_ID
+		};
+
+		enum class AvatarSize
+		{
+			SMALL = 1,
+			MEDIUM = 2,
+			LARGE = 4
+		};
+
+		virtual ~rlGetAvatarsContext() = default;
+
+		char m_Pad[80];                  // 0x08
+		void* m_Result;                  // 0x58
+		char m_Pad2[4];                  // 0x60
+		Type m_Type;                     // 0x64
+		AvatarSize m_AvatarSize;         // 0x68
+		rage::rlScTaskStatus m_Status{}; // 0x70
+	};
+	static_assert(sizeof(rlGetAvatarsContext) == 0x80);
+}

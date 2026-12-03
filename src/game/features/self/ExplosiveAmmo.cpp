@@ -1,1 +1,158 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9Qb29scy5ocHAiCiNpbmNsdWRlICJ0eXBlcy9meC9FeHBsb3Npb25UeXBlLmhwcCIKI2luY2x1ZGUgPGdhbWUvZ3RhL05hdGl2ZXMuaHBwPgojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9MaXN0Q29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0Zsb2F0Q29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CglzdGF0aWMgY29uc3Qgc3RkOjp2ZWN0b3I8c3RkOjpwYWlyPGludCwgY29uc3QgY2hhcio+PiBnX0V4cGxvc2lvblR5cGVBcnJheSA9IHsKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpET05UQ0FSRSksICLml6DmiYDosJMifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpHUkVOQURFKSwgIuaJi+mbtyJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OkdSRU5BREVMQVVOQ0hFUiksICLmprTlvLnlj5HlsITlmagifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpTVElDS1lCT01CKSwgIueymOW8uSJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6Ok1PTE9UT1YpLCAi54eD54On55O2In0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6Uk9DS0VUKSwgIueBq+eurSJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OlRBTktTSEVMTCksICLlnablhYvngq7lvLkifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpISV9PQ1RBTkUpLCAi6auY6L6b54O3In0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6Q0FSKSwgIuaxvei9piJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OlBMQU5FKSwgIumjnuacuiJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OlBFVFJPTF9QVU1QKSwgIuWKoOayueermSJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OkJJS0UpLCAi5pGp5omYIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6RElSX1NURUFNKSwgIuWumuWQkeiSuOaxvSJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OkRJUl9GTEFNRSksICLlrprlkJHngavnhLAifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpESVJfV0FURVJfSFlEUkFOVCksICLlrprlkJHmtojpmLLmoJMifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpESVJfR0FTX0NBTklTVEVSKSwgIuWumuWQkeeFpOawlOe9kCJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OkJPQVQpLCAi6Ii5In0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6U0hJUF9ERVNUUk9ZKSwgIuayieiIuSJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OlRSVUNLKSwgIuWNoei9piJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OkJVTExFVCksICLlrZDlvLkifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpTTU9LRUdSRU5BREVMQVVOQ0hFUiksICLng5/pm77mprTlvLnlj5HlsITlmagifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpTTU9LRUdSRU5BREUpLCAi54Of6Zu+5by5In0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6QlpHQVMpLCAiQlog5q+S5rCUIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6RkxBUkUpLCAi5L+h5Y+35by5In0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6R0FTX0NBTklTVEVSKSwgIueFpOawlOe9kCJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OkVYVElOR1VJU0hFUiksICLnga3ngavlmagifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpQUk9HUkFNTUFCTEVBUiksICLlj6/nvJbnqIsgQVIifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpUUkFJTiksICLngavovaYifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpCQVJSRUwpLCAi5rK55qG2In0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6UFJPUEFORSksICLkuJnng7cifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpCTElNUCksICLpo57oiYcifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpESVJfRkxBTUVfRVhQTE9ERSksICLlrprlkJHngavnhLDniIbngrgifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpUQU5LRVIpLCAi5rK5572Q6L2mIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6UExBTkVfUk9DS0VUKSwgIumjnuacuueBq+eurSJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OlZFSElDTEVfQlVMTEVUKSwgIui9veWFt+WtkOW8uSJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OkdBU19UQU5LKSwgIuayueeusSJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OkJJUkRfQ1JBUCksICLpuJ/nsqoifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpSQUlMR1VOKSwgIueUteejgeeCriJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OkJMSU1QMiksICLpo57oiYcgMiJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OkZJUkVXT1JLKSwgIueDn+iKsSJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OlNOT1dCQUxMKSwgIlNub3diYWxsIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6UFJPWE1JTkUpLCAiUHJveGltaXR5IE1pbmUifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpWQUxLWVJJRV9DQU5OT04pLCAiVmFsa3lyaWUgQ2Fubm9uIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6QUlSX0RFRkVOQ0UpLCAiQWlyIERlZmVuY2UifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpQSVBFQk9NQiksICJQaXBlIEJvbWIifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpWRUhJQ0xFTUlORSksICJWZWhpY2xlIE1pbmUifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpFWFBMT1NJVkVBTU1PKSwgIkV4cGxvc2l2ZSBBbW1vIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6QVBDU0hFTEwpLCAiQVBDIFNoZWxsIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6Qk9NQl9DTFVTVEVSKSwgIkNsdXN0ZXIgQm9tYiJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OkJPTUJfR0FTKSwgIkdhcyBCb21iIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6Qk9NQl9JTkNFTkRJQVJZKSwgIkluY2VuZGlhcnkgQm9tYiJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OkJPTUJfU1RBTkRBUkQpLCAiU3RhbmRhcmQgQm9tYiJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OlRPUlBFRE8pLCAiVG9ycGVkbyJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OlRPUlBFRE9fVU5ERVJXQVRFUiksICJVbmRlcndhdGVyIFRvcnBlZG8ifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpCT01CVVNIS0FfQ0FOTk9OKSwgIkJvbWJ1c2hrYSBDYW5ub24ifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpCT01CX0NMVVNURVJfU0VDT05EQVJZKSwgIkNsdXN0ZXIgQm9tYiAoU2Vjb25kYXJ5KSJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OkhVTlRFUl9CQVJSQUdFKSwgIkh1bnRlciBCYXJyYWdlIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6SFVOVEVSX0NBTk5PTiksICJIdW50ZXIgQ2Fubm9uIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6Uk9HVUVfQ0FOTk9OKSwgIlJvZ3VlIENhbm5vbiJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6Ok1JTkVfVU5ERVJXQVRFUiksICJVbmRlcndhdGVyIE1pbmUifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpPUkJJVEFMX0NBTk5PTiksICJPcmJpdGFsIENhbm5vbiJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OkJPTUJfU1RBTkRBUkRfV0lERSksICJTdGFuZGFyZCBCb21iIChXaWRlKSJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OkVYUExPU0lWRUFNTU9fU0hPVEdVTiksICJFeHBsb3NpdmUgQW1tbyAoU2hvdGd1bikifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpPUFBSRVNTT1IyX0NBTk5PTiksICJPcHByZXNzb3IgTWsgSUkgQ2Fubm9uIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6TU9SVEFSX0tJTkVUSUMpLCAiS2luZXRpYyBNb3J0YXIifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpWRUhJQ0xFTUlORV9LSU5FVElDKSwgIlZlaGljbGUgTWluZSAoS2luZXRpYykifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpWRUhJQ0xFTUlORV9FTVApLCAiVmVoaWNsZSBNaW5lIChFTVApIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6VkVISUNMRU1JTkVfU1BJS0UpLCAiVmVoaWNsZSBNaW5lIChTcGlrZSkifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpWRUhJQ0xFTUlORV9TTElDSyksICJWZWhpY2xlIE1pbmUgKFNsaWNrKSJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OlZFSElDTEVNSU5FX1RBUiksICJWZWhpY2xlIE1pbmUgKFRhcikifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpTQ1JJUFRfRFJPTkUpLCAiU2NyaXB0IERyb25lIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6UkFZR1VOKSwgIlJheSBHdW4ifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpCVVJJRURNSU5FKSwgIkJ1cmllZCBNaW5lIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6U0NSSVBUX01JU1NJTEUpLCAiU2NyaXB0IE1pc3NpbGUifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpSQ1RBTktfUk9DS0VUKSwgIlJDIFRhbmsgUm9ja2V0In0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6Qk9NQl9XQVRFUiksICJXYXRlciBCb21iIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6Qk9NQl9XQVRFUl9TRUNPTkRBUlkpLCAiV2F0ZXIgQm9tYiAoU2Vjb25kYXJ5KSJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6Ol8weEY3MjhDNEE5KSwgIlVua25vd24gRXhwbG9zaW9uIEY3MjhDNEE5In0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6XzB4QkFFQzA1NkYpLCAiVW5rbm93biBFeHBsb3Npb24gQkFFQzA1NkYifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihFeHBsb3Npb25UeXBlOjpGTEFTSEdSRU5BREUpLCAiRmxhc2ggR3JlbmFkZSJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OlNUVU5HUkVOQURFKSwgIlN0dW4gR3JlbmFkZSJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6Ol8weDc2M0QzQjNCKSwgIlVua25vd24gRXhwbG9zaW9uIDc2M0QzQjNCIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6U0NSSVBUX01JU1NJTEVfTEFSR0UpLCAiU2NyaXB0IE1pc3NpbGUgKExhcmdlKSJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OlNVQk1BUklORV9CSUcpLCAiU3VibWFyaW5lIChCaWcpIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oRXhwbG9zaW9uVHlwZTo6RU1QTEFVTkNIRVJfRU1QKSwgIkVNUCBMYXVuY2hlciJ9LAoJfTsKCglzdGF0aWMgTGlzdENvbW1hbmQgX1NlbGVjdGVkRXhwbG9zaW9uewoJICAgICJzZWxlY3RlZGV4cGxvc2lvbiIsICLniIbngrjnsbvlnosiLCAi6YCJ5oup54iG54K457G75Z6LIiwKCSAgICBnX0V4cGxvc2lvblR5cGVBcnJheSwKCSAgICBzdGF0aWNfY2FzdDxpbnQ+KEV4cGxvc2lvblR5cGU6OkJVTExFVCl9OwoKCXN0YXRpYyBGbG9hdENvbW1hbmQgX0V4cGxvc2lvbkRhbWFnZVNjYWxlewoJICAgICJleHBsb3Npb25kYW1hZ2UiLCAi54iG54K45Lyk5a6z5YCN546HIiwgIuiuvue9rueIhueCuOS8pOWus+WAjeeOhyIsCgkgICAgMC4wZiwKCSAgICAxMDAwLjBmLAoJICAgIDEuMGZ9OwoKCXN0YXRpYyBGbG9hdENvbW1hbmQgX0NhbWVyYVNoYWtlewoJICAgICJleHBsb3Npb25jYW1lcmFzaGFrZSIsICLniIbngrjplZzlpLTmmYPliqgiLCAi5o6n5Yi254iG54K45pe26ZWc5aS05pmD5Yqo55qE56iL5bqmIiwKCSAgICAwLjBmLAoJICAgIDEwLjBmLAoJICAgIDAuMWZ9OwoKCWNsYXNzIEV4cGxvc2l2ZUFtbW8gOiBwdWJsaWMgTG9vcGVkQ29tbWFuZAoJewoJCXVzaW5nIExvb3BlZENvbW1hbmQ6Okxvb3BlZENvbW1hbmQ7CgoJCXZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCVRyaWdnZXJFeHBsb3Npb24oKTsKCQl9CgoJCXZvaWQgVHJpZ2dlckV4cGxvc2lvbigpCgkJewoJCQlIYXNoIHdlYXBvbiA9IFdFQVBPTjo6R0VUX1NFTEVDVEVEX1BFRF9XRUFQT04oU2VsZjo6R2V0UGVkKCkuR2V0SGFuZGxlKCkpOwoKCQkJLy8gRW5zdXJlIHBlZCBpcyB1c2luZyBhIG5vbi1tZWxlZS9ub24tZXhwbG9zaXZlIHdlYXBvbiBBTkQgdGhhdCB0aGVpciBub3QgdXNpbmcgbWVsZWUgb2YgYW55IGtpbmQgYmVmb3JlIGFwcGx5aW5nCgkJCWlmIChXRUFQT046OklTX1BFRF9BUk1FRChTZWxmOjpHZXRQZWQoKS5HZXRIYW5kbGUoKSwgNCkgJiYgIVBFRDo6SVNfUEVEX1BFUkZPUk1JTkdfTUVMRUVfQUNUSU9OKFNlbGY6OkdldFBlZCgpLkdldEhhbmRsZSgpKSkKCQkJewoJCQkJVmVjdG9yMyBpbXBhY3RDb29yZHM7CgkJCQlpZiAoV0VBUE9OOjpHRVRfUEVEX0xBU1RfV0VBUE9OX0lNUEFDVF9DT09SRChTZWxmOjpHZXRQZWQoKS5HZXRIYW5kbGUoKSwgJmltcGFjdENvb3JkcykpCgkJCQl7CgkJCQkJYXV0byBleHBsb3Npb25UeXBlID0gc3RhdGljX2Nhc3Q8RXhwbG9zaW9uVHlwZT4oX1NlbGVjdGVkRXhwbG9zaW9uLkdldFN0YXRlKCkpOwoJCQkJCWZsb2F0IGRhbWFnZVNjYWxlID0gX0V4cGxvc2lvbkRhbWFnZVNjYWxlLkdldFN0YXRlKCk7CgkJCQkJZmxvYXQgc2hha2UgPSBfQ2FtZXJhU2hha2UuR2V0U3RhdGUoKTsKCgkJCQkJU2NyaXB0czo6UnVuV2l0aFNwb29mZWRUaHJlYWROYW1lKCJhbV9tcF9vcmJpdGFsX2Nhbm5vbiJfSiwgWz1dIHsKCQkJCQkJRklSRTo6QUREX09XTkVEX0VYUExPU0lPTigKCQkJCQkJICAgIFNlbGY6OkdldFBlZCgpLkdldEhhbmRsZSgpLAoJCQkJCQkgICAgaW1wYWN0Q29vcmRzLngsCgkJCQkJCSAgICBpbXBhY3RDb29yZHMueSwKCQkJCQkJICAgIGltcGFjdENvb3Jkcy56LAoJCQkJCQkgICAgc3RhdGljX2Nhc3Q8aW50PihleHBsb3Npb25UeXBlKSwKCQkJCQkJICAgIGRhbWFnZVNjYWxlLAoJCQkJCQkgICAgdHJ1ZSwgIC8vIGlzQXVkaWJsZQoJCQkJCQkgICAgZmFsc2UsIC8vIGlzSW52aXNpYmxlCgkJCQkJCSAgICBzaGFrZSk7CgkJCQkJfSk7CgkJCQl9CgkJCX0KCQl9Cgl9OwoKCXN0YXRpYyBFeHBsb3NpdmVBbW1vIF9FeHBsb3NpdmVBbW1veyJFeHBsb3NpdmVBbW1vIiwgIueIhueCuOWtkOW8uSIsICLkvaDlsITlh7rnmoTmr4/popflrZDlvLnpg73kvJrniIbngrjjgIIifTsKfQo=
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Pools.hpp"
+#include "types/fx/ExplosionType.hpp"
+#include <game/gta/Natives.hpp>
+#include "core/commands/ListCommand.hpp"
+#include "core/commands/FloatCommand.hpp"
+#include "game/gta/Scripts.hpp"
+
+namespace YimMenu::Features
+{
+	static const std::vector<std::pair<int, const char*>> g_ExplosionTypeArray = {
+	    {static_cast<int>(ExplosionType::DONTCARE), "无所谓"},
+	    {static_cast<int>(ExplosionType::GRENADE), "手雷"},
+	    {static_cast<int>(ExplosionType::GRENADELAUNCHER), "榴弹发射器"},
+	    {static_cast<int>(ExplosionType::STICKYBOMB), "粘弹"},
+	    {static_cast<int>(ExplosionType::MOLOTOV), "燃烧瓶"},
+	    {static_cast<int>(ExplosionType::ROCKET), "火箭"},
+	    {static_cast<int>(ExplosionType::TANKSHELL), "坦克炮弹"},
+	    {static_cast<int>(ExplosionType::HI_OCTANE), "高辛烷"},
+	    {static_cast<int>(ExplosionType::CAR), "汽车"},
+	    {static_cast<int>(ExplosionType::PLANE), "飞机"},
+	    {static_cast<int>(ExplosionType::PETROL_PUMP), "加油站"},
+	    {static_cast<int>(ExplosionType::BIKE), "摩托"},
+	    {static_cast<int>(ExplosionType::DIR_STEAM), "定向蒸汽"},
+	    {static_cast<int>(ExplosionType::DIR_FLAME), "定向火焰"},
+	    {static_cast<int>(ExplosionType::DIR_WATER_HYDRANT), "定向消防栓"},
+	    {static_cast<int>(ExplosionType::DIR_GAS_CANISTER), "定向煤气罐"},
+	    {static_cast<int>(ExplosionType::BOAT), "船"},
+	    {static_cast<int>(ExplosionType::SHIP_DESTROY), "沉船"},
+	    {static_cast<int>(ExplosionType::TRUCK), "卡车"},
+	    {static_cast<int>(ExplosionType::BULLET), "子弹"},
+	    {static_cast<int>(ExplosionType::SMOKEGRENADELAUNCHER), "烟雾榴弹发射器"},
+	    {static_cast<int>(ExplosionType::SMOKEGRENADE), "烟雾弹"},
+	    {static_cast<int>(ExplosionType::BZGAS), "BZ 毒气"},
+	    {static_cast<int>(ExplosionType::FLARE), "信号弹"},
+	    {static_cast<int>(ExplosionType::GAS_CANISTER), "煤气罐"},
+	    {static_cast<int>(ExplosionType::EXTINGUISHER), "灭火器"},
+	    {static_cast<int>(ExplosionType::PROGRAMMABLEAR), "可编程 AR"},
+	    {static_cast<int>(ExplosionType::TRAIN), "火车"},
+	    {static_cast<int>(ExplosionType::BARREL), "油桶"},
+	    {static_cast<int>(ExplosionType::PROPANE), "丙烷"},
+	    {static_cast<int>(ExplosionType::BLIMP), "飞艇"},
+	    {static_cast<int>(ExplosionType::DIR_FLAME_EXPLODE), "定向火焰爆炸"},
+	    {static_cast<int>(ExplosionType::TANKER), "油罐车"},
+	    {static_cast<int>(ExplosionType::PLANE_ROCKET), "飞机火箭"},
+	    {static_cast<int>(ExplosionType::VEHICLE_BULLET), "载具子弹"},
+	    {static_cast<int>(ExplosionType::GAS_TANK), "油箱"},
+	    {static_cast<int>(ExplosionType::BIRD_CRAP), "鸟粪"},
+	    {static_cast<int>(ExplosionType::RAILGUN), "电磁炮"},
+	    {static_cast<int>(ExplosionType::BLIMP2), "飞艇 2"},
+	    {static_cast<int>(ExplosionType::FIREWORK), "烟花"},
+	    {static_cast<int>(ExplosionType::SNOWBALL), "Snowball"},
+	    {static_cast<int>(ExplosionType::PROXMINE), "Proximity Mine"},
+	    {static_cast<int>(ExplosionType::VALKYRIE_CANNON), "Valkyrie Cannon"},
+	    {static_cast<int>(ExplosionType::AIR_DEFENCE), "Air Defence"},
+	    {static_cast<int>(ExplosionType::PIPEBOMB), "Pipe Bomb"},
+	    {static_cast<int>(ExplosionType::VEHICLEMINE), "Vehicle Mine"},
+	    {static_cast<int>(ExplosionType::EXPLOSIVEAMMO), "Explosive Ammo"},
+	    {static_cast<int>(ExplosionType::APCSHELL), "APC Shell"},
+	    {static_cast<int>(ExplosionType::BOMB_CLUSTER), "Cluster Bomb"},
+	    {static_cast<int>(ExplosionType::BOMB_GAS), "Gas Bomb"},
+	    {static_cast<int>(ExplosionType::BOMB_INCENDIARY), "Incendiary Bomb"},
+	    {static_cast<int>(ExplosionType::BOMB_STANDARD), "Standard Bomb"},
+	    {static_cast<int>(ExplosionType::TORPEDO), "Torpedo"},
+	    {static_cast<int>(ExplosionType::TORPEDO_UNDERWATER), "Underwater Torpedo"},
+	    {static_cast<int>(ExplosionType::BOMBUSHKA_CANNON), "Bombushka Cannon"},
+	    {static_cast<int>(ExplosionType::BOMB_CLUSTER_SECONDARY), "Cluster Bomb (Secondary)"},
+	    {static_cast<int>(ExplosionType::HUNTER_BARRAGE), "Hunter Barrage"},
+	    {static_cast<int>(ExplosionType::HUNTER_CANNON), "Hunter Cannon"},
+	    {static_cast<int>(ExplosionType::ROGUE_CANNON), "Rogue Cannon"},
+	    {static_cast<int>(ExplosionType::MINE_UNDERWATER), "Underwater Mine"},
+	    {static_cast<int>(ExplosionType::ORBITAL_CANNON), "Orbital Cannon"},
+	    {static_cast<int>(ExplosionType::BOMB_STANDARD_WIDE), "Standard Bomb (Wide)"},
+	    {static_cast<int>(ExplosionType::EXPLOSIVEAMMO_SHOTGUN), "Explosive Ammo (Shotgun)"},
+	    {static_cast<int>(ExplosionType::OPPRESSOR2_CANNON), "Oppressor Mk II Cannon"},
+	    {static_cast<int>(ExplosionType::MORTAR_KINETIC), "Kinetic Mortar"},
+	    {static_cast<int>(ExplosionType::VEHICLEMINE_KINETIC), "Vehicle Mine (Kinetic)"},
+	    {static_cast<int>(ExplosionType::VEHICLEMINE_EMP), "Vehicle Mine (EMP)"},
+	    {static_cast<int>(ExplosionType::VEHICLEMINE_SPIKE), "Vehicle Mine (Spike)"},
+	    {static_cast<int>(ExplosionType::VEHICLEMINE_SLICK), "Vehicle Mine (Slick)"},
+	    {static_cast<int>(ExplosionType::VEHICLEMINE_TAR), "Vehicle Mine (Tar)"},
+	    {static_cast<int>(ExplosionType::SCRIPT_DRONE), "Script Drone"},
+	    {static_cast<int>(ExplosionType::RAYGUN), "Ray Gun"},
+	    {static_cast<int>(ExplosionType::BURIEDMINE), "Buried Mine"},
+	    {static_cast<int>(ExplosionType::SCRIPT_MISSILE), "Script Missile"},
+	    {static_cast<int>(ExplosionType::RCTANK_ROCKET), "RC Tank Rocket"},
+	    {static_cast<int>(ExplosionType::BOMB_WATER), "Water Bomb"},
+	    {static_cast<int>(ExplosionType::BOMB_WATER_SECONDARY), "Water Bomb (Secondary)"},
+	    {static_cast<int>(ExplosionType::_0xF728C4A9), "Unknown Explosion F728C4A9"},
+	    {static_cast<int>(ExplosionType::_0xBAEC056F), "Unknown Explosion BAEC056F"},
+	    {static_cast<int>(ExplosionType::FLASHGRENADE), "Flash Grenade"},
+	    {static_cast<int>(ExplosionType::STUNGRENADE), "Stun Grenade"},
+	    {static_cast<int>(ExplosionType::_0x763D3B3B), "Unknown Explosion 763D3B3B"},
+	    {static_cast<int>(ExplosionType::SCRIPT_MISSILE_LARGE), "Script Missile (Large)"},
+	    {static_cast<int>(ExplosionType::SUBMARINE_BIG), "Submarine (Big)"},
+	    {static_cast<int>(ExplosionType::EMPLAUNCHER_EMP), "EMP Launcher"},
+	};
+
+	static ListCommand _SelectedExplosion{
+	    "selectedexplosion", "爆炸类型", "选择爆炸类型",
+	    g_ExplosionTypeArray,
+	    static_cast<int>(ExplosionType::BULLET)};
+
+	static FloatCommand _ExplosionDamageScale{
+	    "explosiondamage", "爆炸伤害倍率", "设置爆炸伤害倍率",
+	    0.0f,
+	    1000.0f,
+	    1.0f};
+
+	static FloatCommand _CameraShake{
+	    "explosioncamerashake", "爆炸镜头晃动", "控制爆炸时镜头晃动的程度",
+	    0.0f,
+	    10.0f,
+	    0.1f};
+
+	class ExplosiveAmmo : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		void OnTick() override
+		{
+			TriggerExplosion();
+		}
+
+		void TriggerExplosion()
+		{
+			Hash weapon = WEAPON::GET_SELECTED_PED_WEAPON(Self::GetPed().GetHandle());
+
+			// Ensure ped is using a non-melee/non-explosive weapon AND that their not using melee of any kind before applying
+			if (WEAPON::IS_PED_ARMED(Self::GetPed().GetHandle(), 4) && !PED::IS_PED_PERFORMING_MELEE_ACTION(Self::GetPed().GetHandle()))
+			{
+				Vector3 impactCoords;
+				if (WEAPON::GET_PED_LAST_WEAPON_IMPACT_COORD(Self::GetPed().GetHandle(), &impactCoords))
+				{
+					auto explosionType = static_cast<ExplosionType>(_SelectedExplosion.GetState());
+					float damageScale = _ExplosionDamageScale.GetState();
+					float shake = _CameraShake.GetState();
+
+					Scripts::RunWithSpoofedThreadName("am_mp_orbital_cannon"_J, [=] {
+						FIRE::ADD_OWNED_EXPLOSION(
+						    Self::GetPed().GetHandle(),
+						    impactCoords.x,
+						    impactCoords.y,
+						    impactCoords.z,
+						    static_cast<int>(explosionType),
+						    damageScale,
+						    true,  // isAudible
+						    false, // isInvisible
+						    shake);
+					});
+				}
+			}
+		}
+	};
+
+	static ExplosiveAmmo _ExplosiveAmmo{"ExplosiveAmmo", "爆炸子弹", "你射出的每颗子弹都会爆炸。"};
+}

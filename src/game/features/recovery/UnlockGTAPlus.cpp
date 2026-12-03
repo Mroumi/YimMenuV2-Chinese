@@ -1,1 +1,32 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdEdsb2JhbC5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgVW5sb2NrR1RBUGx1cyA6IHB1YmxpYyBMb29wZWRDb21tYW5kCgl7CgkJdXNpbmcgTG9vcGVkQ29tbWFuZDo6TG9vcGVkQ29tbWFuZDsKCgkJYm9vbCBtX09sZEdUQVBsdXM7CgoJCXZpcnR1YWwgdm9pZCBPbkVuYWJsZSgpIG92ZXJyaWRlCgkJewoJCQltX09sZEdUQVBsdXMgPSAqUG9pbnRlcnMuSGFzR1RBUGx1czsKCQl9CgoJCXZpcnR1YWwgdm9pZCBPblRpY2soKSBvdmVycmlkZQoJCXsKCQkJKlBvaW50ZXJzLkhhc0dUQVBsdXMgPSB0cnVlOwoJCQkqU2NyaXB0R2xvYmFsKDE5NzA1ODYpLkFzPGJvb2wqPigpID0gdHJ1ZTsKCQkJKlNjcmlwdEdsb2JhbCgxOTcwNTg2KS5BdCgzKS5BczxpbnQqPigpID0gKDEgPDwgMykgfCAoMSA8PCAxKTsKCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkRpc2FibGUoKSBvdmVycmlkZQoJCXsKCQkJKlBvaW50ZXJzLkhhc0dUQVBsdXMgPSBtX09sZEdUQVBsdXM7CgkJfQoJfTsKCglzdGF0aWMgVW5sb2NrR1RBUGx1cyBfVW5sb2NrR1RBUGx1c3sidW5sb2NrZ3RhcGx1cyIsICLop6PplIEgR1RBKyIsICLlvLrliLbop6PplIEgR1RBKyDlhoXlrrnjgILor7fosKjmhY7kvb/nlKgifTsKfQ==
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "game/gta/ScriptGlobal.hpp"
+
+namespace YimMenu::Features
+{
+	class UnlockGTAPlus : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		bool m_OldGTAPlus;
+
+		virtual void OnEnable() override
+		{
+			m_OldGTAPlus = *Pointers.HasGTAPlus;
+		}
+
+		virtual void OnTick() override
+		{
+			*Pointers.HasGTAPlus = true;
+			*ScriptGlobal(1970586).As<bool*>() = true;
+			*ScriptGlobal(1970586).At(3).As<int*>() = (1 << 3) | (1 << 1);
+		}
+
+		virtual void OnDisable() override
+		{
+			*Pointers.HasGTAPlus = m_OldGTAPlus;
+		}
+	};
+
+	static UnlockGTAPlus _UnlockGTAPlus{"unlockgtaplus", "解锁 GTA+", "强制解锁 GTA+ 内容。请谨慎使用"};
+}

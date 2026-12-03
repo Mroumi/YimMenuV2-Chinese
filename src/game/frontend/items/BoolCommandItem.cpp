@@ -1,1 +1,53 @@
-77u/I2luY2x1ZGUgIkl0ZW1zLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZHMuaHBwIgojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9Db21tYW5kLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2Zyb250ZW5kL3dpZGdldHMvdG9nZ2xlL2ltZ3VpX3RvZ2dsZS5ocHAiCgpuYW1lc3BhY2UgWWltTWVudQp7CglCb29sQ29tbWFuZEl0ZW06OkJvb2xDb21tYW5kSXRlbShqb2FhdF90IGlkLCBzdGQ6Om9wdGlvbmFsPHN0ZDo6c3RyaW5nPiBsYWJlbF9vdmVycmlkZSkgOgoJICAgIG1fQ29tbWFuZChDb21tYW5kczo6R2V0Q29tbWFuZDxCb29sQ29tbWFuZD4oaWQpKSwKCSAgICBtX0xhYmVsT3ZlcnJpZGUobGFiZWxfb3ZlcnJpZGUpCgl7Cgl9CgoJdm9pZCBCb29sQ29tbWFuZEl0ZW06OkRyYXcoKQoJewoJCWlmICghbV9Db21tYW5kKQoJCXsKCQkJSW1HdWk6OlRleHQoIuacquefpe+8gSIpOwoJCQlyZXR1cm47CgkJfQoKCQlib29sIGVuYWJsZWQgPSBtX0NvbW1hbmQtPkdldFN0YXRlKCk7CgkJaWYgKEltR3VpOjpUb2dnbGUobV9MYWJlbE92ZXJyaWRlLmhhc192YWx1ZSgpID8gbV9MYWJlbE92ZXJyaWRlLnZhbHVlKCkuZGF0YSgpIDogbV9Db21tYW5kLT5HZXRMYWJlbCgpLmRhdGEoKSwgJmVuYWJsZWQpKQoJCQltX0NvbW1hbmQtPlNldFN0YXRlKGVuYWJsZWQpOwoKCQkvLyBUT0RPOiByZWZhY3RvciB0aGlzCgoJCWF1dG8gd2luZG93TGFiZWwgPSBzdGQ6OmZvcm1hdCgie30gSG90a2V5IiwgbV9Db21tYW5kLT5HZXRMYWJlbCgpKTsKCgkJaWYgKEltR3VpOjpJc0l0ZW1Ib3ZlcmVkKCkpCgkJewoJCQlJbUd1aTo6U2V0VG9vbHRpcCgiJXMiLCBtX0NvbW1hbmQtPkdldERlc2NyaXB0aW9uKCkuZGF0YSgpKTsKCQkJaWYgKEdldEFzeW5jS2V5U3RhdGUoVktfT0VNXzMpICYgMHg4MDAwKQoJCQkJSW1HdWk6Ok9wZW5Qb3B1cChzdGQ6OmZvcm1hdCgie30gSG90a2V5IiwgbV9Db21tYW5kLT5HZXRMYWJlbCgpKS5kYXRhKCkpOwoJCX0KCgkJSW1HdWk6OlNldE5leHRXaW5kb3dTaXplKEltVmVjMig1MDAsIDEyMCkpOwoJCWlmIChJbUd1aTo6QmVnaW5Qb3B1cE1vZGFsKHdpbmRvd0xhYmVsLmRhdGEoKSwgbnVsbHB0ciwgSW1HdWlXaW5kb3dGbGFnc19Ob1Jlc2l6ZSB8IEltR3VpV2luZG93RmxhZ3NfTm9TY3JvbGxiYXIpKQoJCXsKCQkJSW1HdWk6OkJ1bGxldFRleHQoIkhvdmVyIG92ZXIgdGhlIGNvbW1hbmQgbmFtZSB0byBjaGFuZ2UgaXRzIGhvdGtleSIpOwoJCQlJbUd1aTo6QnVsbGV0VGV4dCgiUHJlc3MgYW55IHJlZ2lzdGVyZWQga2V5IHRvIHJlbW92ZSIpOwoJCQlJbUd1aTo6U2VwYXJhdG9yKCk7CgoKCQkJSW1HdWk6OlNwYWNpbmcoKTsKCQkJaWYgKEltR3VpOjpCdXR0b24oIuWFs+mXrSIpIHx8ICgoIUltR3VpOjpJc1dpbmRvd0hvdmVyZWQoKSAmJiAhSW1HdWk6OklzQW55SXRlbUhvdmVyZWQoKSkgJiYgSW1HdWk6OklzTW91c2VDbGlja2VkKEltR3VpTW91c2VCdXR0b25fTGVmdCkpKQoJCQkJSW1HdWk6OkNsb3NlQ3VycmVudFBvcHVwKCk7CgoJCQlJbUd1aTo6RW5kUG9wdXAoKTsKCQl9Cgl9Cn0=
+﻿#include "Items.hpp"
+#include "core/commands/Commands.hpp"
+#include "core/commands/Command.hpp"
+#include "core/commands/LoopedCommand.hpp"
+#include "core/frontend/widgets/toggle/imgui_toggle.hpp"
+
+namespace YimMenu
+{
+	BoolCommandItem::BoolCommandItem(joaat_t id, std::optional<std::string> label_override) :
+	    m_Command(Commands::GetCommand<BoolCommand>(id)),
+	    m_LabelOverride(label_override)
+	{
+	}
+
+	void BoolCommandItem::Draw()
+	{
+		if (!m_Command)
+		{
+			ImGui::Text("未知！");
+			return;
+		}
+
+		bool enabled = m_Command->GetState();
+		if (ImGui::Toggle(m_LabelOverride.has_value() ? m_LabelOverride.value().data() : m_Command->GetLabel().data(), &enabled))
+			m_Command->SetState(enabled);
+
+		// TODO: refactor this
+
+		auto windowLabel = std::format("{} Hotkey", m_Command->GetLabel());
+
+		if (ImGui::IsItemHovered())
+		{
+			ImGui::SetTooltip("%s", m_Command->GetDescription().data());
+			if (GetAsyncKeyState(VK_OEM_3) & 0x8000)
+				ImGui::OpenPopup(std::format("{} Hotkey", m_Command->GetLabel()).data());
+		}
+
+		ImGui::SetNextWindowSize(ImVec2(500, 120));
+		if (ImGui::BeginPopupModal(windowLabel.data(), nullptr, ImGuiWindowFlags_NoResize | ImGuiWindowFlags_NoScrollbar))
+		{
+			ImGui::BulletText("Hover over the command name to change its hotkey");
+			ImGui::BulletText("Press any registered key to remove");
+			ImGui::Separator();
+
+
+			ImGui::Spacing();
+			if (ImGui::Button("关闭") || ((!ImGui::IsWindowHovered() && !ImGui::IsAnyItemHovered()) && ImGui::IsMouseClicked(ImGuiMouseButton_Left)))
+				ImGui::CloseCurrentPopup();
+
+			ImGui::EndPopup();
+		}
+	}
+}

@@ -1,1 +1,30 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvcmFnZS9PYmZWYXIuaHBwIg0KDQpzdHJ1Y3QgQ0FudGljaGVhdENvbnRleHQNCnsNCglyYWdlOjpPYmYzMiBtX0xhc3RTY2FuVGltZTsNCglyYWdlOjpPYmYzMiBtX1NjYW5JbnRlcnZhbDsNCgl2b2lkKiBtX1NjYW5EYXRhOw0KCXJhZ2U6Ok9iZjMyIG1fU2NhbkRhdGFTaXplOw0KCXJhZ2U6Ok9iZjMyIG1fU2NhbkRhdGFTaXplMjsNCglyYWdlOjpPYmYzMiBtX0dhbWVCdWlsZDsNCglzdGQ6OnVpbnQ2NF90IHF3b3JkNTg7DQoJc3RkOjp1aW50MzJfdCBkd29yZDYwOw0KCWNoYXIgZ2FwNjRbMjU3Ml07DQoJc3RkOjp1aW50MzJfdCBkd29yZEE3MDsNCglzdGQ6OnVpbnQ2NF90IHF3b3JkQTc4Ow0KCXN0ZDo6dWludDMyX3QgZHdvcmRBODA7DQoJY2hhciBnYXBBODRbM107DQoJY2hhciBieXRlQTg3WzldOw0KCWJvb2wgbV9EZWJ1Z0JhdHRsRXllRW5hYmxlZDsNCglib29sIG1fQmF0dGxFeWVFbmFibGVkOw0KCWJvb2wgbV9Jc0RlYnVnTW9kZTsNCgl2b2xhdGlsZSBfX2ludDMyIG1fQ3VycmVudFNjYW5JbmRleDsNCglzdGQ6OnVpbnQ2NF90IHF3b3JkQTk4Ow0KCXN0ZDo6dWludDY0X3QgbV9UaW1lcjsNCgljaGFyIGJ5dGVBQThbMjRdOw0KCWNoYXIgYnl0ZUFDMFsyNF07DQoJY2hhciBnYXBBRDhbOF07DQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ0FudGljaGVhdENvbnRleHQpID09IDB4QUUwKTs=
+#pragma once
+#include "types/rage/ObfVar.hpp"
+
+struct CAnticheatContext
+{
+	rage::Obf32 m_LastScanTime;
+	rage::Obf32 m_ScanInterval;
+	void* m_ScanData;
+	rage::Obf32 m_ScanDataSize;
+	rage::Obf32 m_ScanDataSize2;
+	rage::Obf32 m_GameBuild;
+	std::uint64_t qword58;
+	std::uint32_t dword60;
+	char gap64[2572];
+	std::uint32_t dwordA70;
+	std::uint64_t qwordA78;
+	std::uint32_t dwordA80;
+	char gapA84[3];
+	char byteA87[9];
+	bool m_DebugBattlEyeEnabled;
+	bool m_BattlEyeEnabled;
+	bool m_IsDebugMode;
+	volatile __int32 m_CurrentScanIndex;
+	std::uint64_t qwordA98;
+	std::uint64_t m_Timer;
+	char byteAA8[24];
+	char byteAC0[24];
+	char gapAD8[8];
+};
+static_assert(sizeof(CAnticheatContext) == 0xAE0);

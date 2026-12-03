@@ -1,1 +1,83 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiRW50aXR5LmhwcCINCiNpbmNsdWRlICJWZWhpY2xlLmhwcCINCg0KZW51bSBjbGFzcyBQZWRDb25maWdGbGFnIDogc3RkOjp1aW50MzJfdDsNCmVudW0gY2xhc3MgUGVkQ29tYmF0QXR0cmlidXRlIDogc3RkOjp1aW50MzJfdDsNCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgljbGFzcyBQZWQgOiBwdWJsaWMgRW50aXR5DQoJew0KCXB1YmxpYzoNCgkJdXNpbmcgRW50aXR5OjpFbnRpdHk7DQoNCgkJc3RhdGljIFBlZCBDcmVhdGUodWludDMyX3QgbW9kZWwsIHJhZ2U6OmZ2ZWN0b3IzIGNvb3JkcywgZmxvYXQgaGVhZGluZyA9IDAuMGYpOw0KDQoJCS8vIHZlaGljbGVzDQoJCVZlaGljbGUgR2V0VmVoaWNsZSgpOw0KCQlWZWhpY2xlIEdldExhc3RWZWhpY2xlKCk7ICAgICAgICAgICAvLyBvbmx5IHJldHVybnMgYSB2YWxpZCBoYW5kbGUgaWYgdGhlIHBlZCBpc24ndCBhbHJlYWR5IGluIGEgdmVoaWNsZQ0KCQlzdGQ6OnVpbnQxNl90IEdldFZlaGljbGVPYmplY3RJZCgpOyAvLyB3b3JrcyBldmVuIGlmIHRoZSB2ZWhpY2xlIGlzbid0IGNsb25lZA0KCQl2b2lkIFNldEluVmVoaWNsZShWZWhpY2xlIHZlaCwgaW50IHNlYXQgPSAtMSk7DQoNCgkJLy8gcmFnZG9sbA0KCQlib29sIEdldFJhZ2RvbGwoKTsNCgkJdm9pZCBTZXRSYWdkb2xsKGJvb2wgZW5hYmxlZCk7DQoNCgkJLy8gYm9uZXMNCgkJcmFnZTo6ZnZlY3RvcjMgR2V0Qm9uZVBvc2l0aW9uKGludCBib25lKTsNCg0KCQkvLyBjb25maWcgZmxhZ3MNCgkJYm9vbCBHZXRDb25maWdGbGFnKFBlZENvbmZpZ0ZsYWcgZmxhZyk7DQoJCXZvaWQgU2V0Q29uZmlnRmxhZyhQZWRDb25maWdGbGFnIGZsYWcsIGJvb2wgdmFsdWUpOw0KDQoJCS8vIGNvbWJhdCBhdHRyaWJ1dGVzDQoJCXZvaWQgU2V0Q29tYmF0QXR0cmlidXRlKFBlZENvbWJhdEF0dHJpYnV0ZSBhdHRyaWJ1dGUsIGJvb2wgdmFsdWUpOw0KDQoJCS8vIHJlbGF0aW9uc2hpcHMNCgkJYm9vbCBJc0VuZW15KCk7DQoNCgkJLy8gYWNjdXJhY3kNCgkJaW50IEdldEFjY3VyYWN5KCk7DQoJCXZvaWQgU2V0QWNjdXJhY3koaW50IGFjY3VyYWN5KTsNCg0KCQkvLyBwbGF5ZXINCgkJLy8gV2UncmUgcmV0dXJuaW5nIGEgaGFuZGxlIGhlcmUgYW5kIG5vdCBhIFBsYXllciBiZWNhdXNlIHdlIGRvbid0IHdhbnQgdG8gY3JlYXRlIGEgY3ljbGljIGltcG9ydCBkZXBlbmRlbmN5DQoJCWludCBHZXRQbGF5ZXIoKTsNCg0KCQkvLyB3ZWFwb25zDQoJCXZvaWQgR2l2ZVdlYXBvbihzdGQ6OnVpbnQzMl90IGhhc2gsIGJvb2wgZXF1aXAgPSBmYWxzZSk7DQoJCXZvaWQgUmVtb3ZlV2VhcG9uKHN0ZDo6dWludDMyX3QgaGFzaCk7DQoJCXN0ZDo6dWludDMyX3QgR2V0Q3VycmVudFdlYXBvbigpOw0KCQlib29sIEhhc1dlYXBvbihzdGQ6OnVpbnQzMl90IGhhc2gpOw0KCQl2b2lkIFNldEluZmluaXRlQW1tbyhib29sIGluZmluaXRlKTsNCgkJdm9pZCBTZXRJbmZpbml0ZUNsaXAoYm9vbCBpbmZpbml0ZSk7DQoJCXZvaWQgU2V0TWF4QW1tb0ZvcldlYXBvbihzdGQ6OnVpbnQzMl90IGhhc2gpOw0KDQoJCS8vIHRlbGVwb3J0DQoJCXZvaWQgVGVsZXBvcnRUbyhjb25zdCByYWdlOjpmdmVjdG9yMyYgcG9zKTsgLy8gc2ltaWxhciB0byBTZXRQb3NpdGlvbiwgYnV0IGhhbmRsZXMgdmVoaWNsZXMgY29ycmVjdGx5DQoNCgkJLy8gYXJtb3VyDQoJCWludCBHZXRBcm1vdXIoKTsNCgkJdm9pZCBTZXRBcm1vdXIoaW50IGFtb3VudCk7DQoNCgkJLy8gZ3JvdXBzDQoJCXZvaWQgU2V0TGVhZGVyT2ZHcm91cChpbnQgZ3JvdXApOw0KCQl2b2lkIEFkZFRvR3JvdXAoaW50IGdyb3VwKTsNCgkJdm9pZCBSZW1vdmVGcm9tR3JvdXAoKTsNCgkJYm9vbCBJc01lbWJlck9mR3JvdXAoaW50IGdyb3VwKTsNCg0KCQkvLyBvdXRmaXRzDQoJCXZvaWQgUmFuZG9taXplT3V0Zml0KCk7DQoJCXZvaWQgUmFuZG9taXplT3V0Zml0MigpOw0KDQoJCS8vIHRhc2tzDQoJCXZvaWQgU3RhcnRTY2VuYXJpbyhzdGQ6OnN0cmluZ192aWV3IG5hbWUsIGludCBkdXJhdGlvbiA9IC0xLCBib29sIGVudHJ5X2FuaW0gPSB0cnVlKTsNCgkJdm9pZCBTZXRLZWVwVGFzayhib29sIGtlZXApOw0KDQoJCS8vIG1pc2MNCgkJdm9pZCBDbGVhckRhbWFnZSgpOw0KCQl2b2lkIFNldE1heFRpbWVVbmRlcndhdGVyKGludCB0aW1lKTsNCgkJdm9pZCBTZXRBc0NvcCgpOw0KCX07DQp9
+#pragma once
+#include "Entity.hpp"
+#include "Vehicle.hpp"
+
+enum class PedConfigFlag : std::uint32_t;
+enum class PedCombatAttribute : std::uint32_t;
+
+namespace YimMenu
+{
+	class Ped : public Entity
+	{
+	public:
+		using Entity::Entity;
+
+		static Ped Create(uint32_t model, rage::fvector3 coords, float heading = 0.0f);
+
+		// vehicles
+		Vehicle GetVehicle();
+		Vehicle GetLastVehicle();           // only returns a valid handle if the ped isn't already in a vehicle
+		std::uint16_t GetVehicleObjectId(); // works even if the vehicle isn't cloned
+		void SetInVehicle(Vehicle veh, int seat = -1);
+
+		// ragdoll
+		bool GetRagdoll();
+		void SetRagdoll(bool enabled);
+
+		// bones
+		rage::fvector3 GetBonePosition(int bone);
+
+		// config flags
+		bool GetConfigFlag(PedConfigFlag flag);
+		void SetConfigFlag(PedConfigFlag flag, bool value);
+
+		// combat attributes
+		void SetCombatAttribute(PedCombatAttribute attribute, bool value);
+
+		// relationships
+		bool IsEnemy();
+
+		// accuracy
+		int GetAccuracy();
+		void SetAccuracy(int accuracy);
+
+		// player
+		// We're returning a handle here and not a Player because we don't want to create a cyclic import dependency
+		int GetPlayer();
+
+		// weapons
+		void GiveWeapon(std::uint32_t hash, bool equip = false);
+		void RemoveWeapon(std::uint32_t hash);
+		std::uint32_t GetCurrentWeapon();
+		bool HasWeapon(std::uint32_t hash);
+		void SetInfiniteAmmo(bool infinite);
+		void SetInfiniteClip(bool infinite);
+		void SetMaxAmmoForWeapon(std::uint32_t hash);
+
+		// teleport
+		void TeleportTo(const rage::fvector3& pos); // similar to SetPosition, but handles vehicles correctly
+
+		// armour
+		int GetArmour();
+		void SetArmour(int amount);
+
+		// groups
+		void SetLeaderOfGroup(int group);
+		void AddToGroup(int group);
+		void RemoveFromGroup();
+		bool IsMemberOfGroup(int group);
+
+		// outfits
+		void RandomizeOutfit();
+		void RandomizeOutfit2();
+
+		// tasks
+		void StartScenario(std::string_view name, int duration = -1, bool entry_anim = true);
+		void SetKeepTask(bool keep);
+
+		// misc
+		void ClearDamage();
+		void SetMaxTimeUnderwater(int time);
+		void SetAsCop();
+	};
+}

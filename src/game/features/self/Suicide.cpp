@@ -1,1 +1,18 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgU3VpY2lkZSA6IHB1YmxpYyBDb21tYW5kCgl7CgkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJewoJCQlTZWxmOjpHZXRQZWQoKS5TZXRJbnZpbmNpYmxlKGZhbHNlKTsKCQkJU2VsZjo6R2V0UGVkKCkuU2V0SGVhbHRoKDApOwoJCX0KCX07CgoJc3RhdGljIFN1aWNpZGUgX1N1aWNpZGV7InN1aWNpZGUiLCAi6Ieq5p2AIiwgIuadgOatu+iHquW3sSJ9Owp9
+﻿#include "core/commands/Command.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu::Features
+{
+	class Suicide : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			Self::GetPed().SetInvincible(false);
+			Self::GetPed().SetHealth(0);
+		}
+	};
+
+	static Suicide _Suicide{"suicide", "自杀", "杀死自己"};
+}

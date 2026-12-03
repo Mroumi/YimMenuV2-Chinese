@@ -1,1 +1,12 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAibmV0UGxheWVyLmhwcCINCg0KY2xhc3MgQ1BsYXllckluZm87DQpjbGFzcyBDTmV0R2FtZVBsYXllciA6IHB1YmxpYyByYWdlOjpuZXRQbGF5ZXINCnsNCnB1YmxpYzoNCgl2b2lkKiBtX1VuazsgICAgICAgICAgICAgICAvLyAweEUwDQoJQ1BsYXllckluZm8qIG1fUGxheWVySW5mbzsgLy8gMHhFOA0KCWNoYXIgbV9QYWQyWzB4MjgwXTsgICAgICAgIC8vIDB4RjANCn07IC8vU2l6ZTogMHgwMkMwDQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDTmV0R2FtZVBsYXllcikgPT0gMHgzNzApOw==
+#pragma once
+#include "netPlayer.hpp"
+
+class CPlayerInfo;
+class CNetGamePlayer : public rage::netPlayer
+{
+public:
+	void* m_Unk;               // 0xE0
+	CPlayerInfo* m_PlayerInfo; // 0xE8
+	char m_Pad2[0x280];        // 0xF0
+}; //Size: 0x02C0
+static_assert(sizeof(CNetGamePlayer) == 0x370);

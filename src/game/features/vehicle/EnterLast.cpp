@@ -1,1 +1,18 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgRW50ZXJMYXN0VmVoaWNsZSA6IENvbW1hbmQKCXsKCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQl7CgkJCWlmIChhdXRvIGxhc3RfdmVoID0gU2VsZjo6R2V0UGVkKCkuR2V0TGFzdFZlaGljbGUoKSkKCQkJCVNlbGY6OkdldFBlZCgpLlNldEluVmVoaWNsZShsYXN0X3ZlaCk7CgkJfQoJfTsKCglzdGF0aWMgRW50ZXJMYXN0VmVoaWNsZSBfRW50ZXJMYXN0VmVoaWNsZXsiZW50ZXJsYXN0dmVoaWNsZSIsICLov5vlhaXkuIrkuIDovobovb3lhbciLCAi6L+b5YWl5L2g5LiK5LiA6L6G5LmY5Z2Q55qE6L295YW3In07Cn07
+﻿#include "core/commands/Command.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu::Features
+{
+	class EnterLastVehicle : Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			if (auto last_veh = Self::GetPed().GetLastVehicle())
+				Self::GetPed().SetInVehicle(last_veh);
+		}
+	};
+
+	static EnterLastVehicle _EnterLastVehicle{"enterlastvehicle", "进入上一辆载具", "进入你上一辆乘坐的载具"};
+};

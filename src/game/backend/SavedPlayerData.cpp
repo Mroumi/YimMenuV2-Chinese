@@ -1,1 +1,43 @@
-I2luY2x1ZGUgIlNhdmVkUGxheWVyRGF0YS5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJc3RkOjpzdHJpbmdfdmlldyBZaW1NZW51OjpGZXRjaGVkUGxheWVyRGF0YTo6R2FtZVN0YXRlVG9TdHJpbmcoR2FtZVN0YXRlIHN0YXRlKQ0KCXsNCgkJaWYgKHN0YXRlID09IEdhbWVTdGF0ZTo6SU5WQUxJRCkNCgkJCXJldHVybiAiSW52YWxpZCI7DQoNCgkJaWYgKHN0YXRlIDwgR2FtZVN0YXRlOjpJTlZBTElEIHx8IHN0YXRlID49IEdhbWVTdGF0ZTo6TUFYKQ0KCQkJcmV0dXJuICJIaWRkZW4gYnkgTW9kZGVyIjsNCg0KCQlzdGF0aWMgY29uc3RleHByIHN0ZDo6YXJyYXkgZ2FtZV9zdGF0ZXMgPQ0KCQkgICAgew0KCQkgICAgICAgICJJbnZpdGUgT25seSIsDQoJCSAgICAgICAgIkZyaWVuZHMgT25seSIsDQoJCSAgICAgICAgIkNsb3NlZCBDcmV3IiwNCgkJICAgICAgICAiQ3JldyIsDQoJCSAgICAgICAgIkpvYiIsDQoJCSAgICAgICAgIlB1YmxpYyIsDQoJCSAgICB9Ow0KDQoJCXJldHVybiBnYW1lX3N0YXRlc1tzdGF0aWNfY2FzdDxpbnQ+KHN0YXRlKV07DQoJfQ0KDQoJc3RkOjpzdHJpbmdfdmlldyBGZXRjaGVkUGxheWVyRGF0YTo6TWlzc2lvblR5cGVUb1N0cmluZyhNaXNzaW9uVHlwZSB0eXBlKQ0KCXsNCgkJc3dpdGNoICh0eXBlKQ0KCQl7DQoJCWNhc2UgTWlzc2lvblR5cGU6Ok5PTkU6IHJldHVybiAiTm9uZSI7DQoJCWNhc2UgTWlzc2lvblR5cGU6Ok1JU1NJT046IHJldHVybiAiTWlzc2lvbiI7DQoJCWNhc2UgTWlzc2lvblR5cGU6OkRFQVRITUFUQ0g6IHJldHVybiAiRGVhdGhtYXRjaCI7DQoJCWNhc2UgTWlzc2lvblR5cGU6OlJBQ0U6IHJldHVybiAiUmFjZSI7DQoJCWNhc2UgTWlzc2lvblR5cGU6OlNVUlZJVkFMOiByZXR1cm4gIlN1cnZpdmFsIjsNCgkJY2FzZSBNaXNzaW9uVHlwZTo6R0FOR19BVFRBQ0s6IHJldHVybiAiR2FuZyBBdHRhY2siOw0KCQljYXNlIE1pc3Npb25UeXBlOjpHT0xGOiByZXR1cm4gIkdvbGYiOw0KCQljYXNlIE1pc3Npb25UeXBlOjpURU5OSVM6IHJldHVybiAiVGVubmlzIjsNCgkJY2FzZSBNaXNzaW9uVHlwZTo6U0hPT1RJTkdfUkFOR0U6IHJldHVybiAiU2hvb3RpbmcgUmFuZ2UiOw0KCQl9DQoNCgkJcmV0dXJuICJVbmtub3duIjsNCgl9DQp9
+#include "SavedPlayerData.hpp"
+
+namespace YimMenu
+{
+	std::string_view YimMenu::FetchedPlayerData::GameStateToString(GameState state)
+	{
+		if (state == GameState::INVALID)
+			return "Invalid";
+
+		if (state < GameState::INVALID || state >= GameState::MAX)
+			return "Hidden by Modder";
+
+		static constexpr std::array game_states =
+		    {
+		        "Invite Only",
+		        "Friends Only",
+		        "Closed Crew",
+		        "Crew",
+		        "Job",
+		        "Public",
+		    };
+
+		return game_states[static_cast<int>(state)];
+	}
+
+	std::string_view FetchedPlayerData::MissionTypeToString(MissionType type)
+	{
+		switch (type)
+		{
+		case MissionType::NONE: return "None";
+		case MissionType::MISSION: return "Mission";
+		case MissionType::DEATHMATCH: return "Deathmatch";
+		case MissionType::RACE: return "Race";
+		case MissionType::SURVIVAL: return "Survival";
+		case MissionType::GANG_ATTACK: return "Gang Attack";
+		case MissionType::GOLF: return "Golf";
+		case MissionType::TENNIS: return "Tennis";
+		case MissionType::SHOOTING_RANGE: return "Shooting Range";
+		}
+
+		return "Unknown";
+	}
+}

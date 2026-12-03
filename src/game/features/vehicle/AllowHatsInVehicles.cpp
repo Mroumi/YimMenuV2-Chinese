@@ -1,1 +1,18 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBBbGxvd0hhdHNJblZlaGljbGVzIDogcHVibGljIExvb3BlZENvbW1hbmQKCXsKCQl1c2luZyBMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCVBFRDo6U0VUX1BFRF9SRVNFVF9GTEFHKFNlbGY6OkdldFBlZCgpLkdldEhhbmRsZSgpLCAzMzcsIHRydWUpOwoJCX0KCX07CgoJc3RhdGljIEFsbG93SGF0c0luVmVoaWNsZXMgX0FsbG93SGF0c0luVmVoaWNsZXN7ImFsbG93aGF0c2ludmVoaWNsZXMiLCAi5YWB6K645Zyo6L295YW35Lit5oi05bi95a2QIiwgIuWFgeiuuOS9oOWcqOi9veWFt+S4reS/neeVmeW4veWtkOaIluWktOmlsOOAgiJ9Owp9Owo=
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Features
+{
+	class AllowHatsInVehicles : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			PED::SET_PED_RESET_FLAG(Self::GetPed().GetHandle(), 337, true);
+		}
+	};
+
+	static AllowHatsInVehicles _AllowHatsInVehicles{"allowhatsinvehicles", "允许在载具中戴帽子", "允许你在载具中保留帽子或头饰。"};
+};

@@ -1,1 +1,7 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAibmV0UGxheWVyTWdyQmFzZS5ocHAiDQoNCmNsYXNzIENOZXR3b3JrUGxheWVyTWdyIDogcHVibGljIHJhZ2U6Om5ldFBsYXllck1nckJhc2UNCnsNCnB1YmxpYzoNCn07
+#pragma once
+#include "netPlayerMgrBase.hpp"
+
+class CNetworkPlayerMgr : public rage::netPlayerMgrBase
+{
+public:
+};

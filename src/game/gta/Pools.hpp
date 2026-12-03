@@ -1,1 +1,100 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiRW50aXR5LmhwcCINCiNpbmNsdWRlICJQZWQuaHBwIg0KI2luY2x1ZGUgIlZlaGljbGUuaHBwIg0KDQojaW5jbHVkZSAidHlwZXMvcmFnZS9md0Jhc2VQb29sLmhwcCINCiNpbmNsdWRlICJ0eXBlcy92ZWhpY2xlL2Z3VmVoaWNsZVBvb2wuaHBwIg0KDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJcmFnZTo6ZndCYXNlUG9vbCogR2V0UGVkUG9vbCgpOw0KCXJhZ2U6OmZ3QmFzZVBvb2wqIEdldE9iamVjdFBvb2woKTsNCglyYWdlOjpmd1ZlaGljbGVQb29sKiBHZXRWZWhpY2xlUG9vbCgpOw0KDQoJdGVtcGxhdGU8dHlwZW5hbWUgV3JhcHBlciwgdHlwZW5hbWUgUG9vbFR5cGU+DQoJY2xhc3MgUG9vbEl0ZXJhdG9yDQoJew0KCXB1YmxpYzoNCgkJUG9vbFR5cGUqIG1fUG9vbCA9IG51bGxwdHI7DQoJCXVpbnQzMl90IG1fSW5kZXggPSAwOw0KDQoJCWV4cGxpY2l0IFBvb2xJdGVyYXRvcihQb29sVHlwZSogcG9vbCwgaW50MzJfdCBpbmRleCA9IDApDQoJCXsNCgkJCXRoaXMtPm1fUG9vbCA9IHBvb2w7DQoJCQl0aGlzLT5tX0luZGV4ID0gaW5kZXg7DQoJCX0NCg0KCQlQb29sSXRlcmF0b3ImIG9wZXJhdG9yKysoKQ0KCQl7DQoJCQlmb3IgKG1fSW5kZXgrKzsgbV9JbmRleCA8IG1fUG9vbC0+bV9TaXplOyBtX0luZGV4KyspDQoJCQl7DQoJCQkJaWYgKG1fUG9vbC0+SXNWYWxpZChtX0luZGV4KSkNCgkJCQl7DQoJCQkJCXJldHVybiAqdGhpczsNCgkJCQl9DQoJCQl9DQoNCgkJCW1fSW5kZXggPSBtX1Bvb2wtPm1fU2l6ZTsNCgkJCXJldHVybiAqdGhpczsNCgkJfQ0KDQoJCVdyYXBwZXIgb3BlcmF0b3IqKCkNCgkJew0KCQkJYXV0byBhZGRyID0gcmVpbnRlcnByZXRfY2FzdDx2b2lkKj4obV9Qb29sLT5HZXRBdChtX0luZGV4KSk7DQoJCQlyZXR1cm4gV3JhcHBlcihhZGRyKTsNCgkJfQ0KDQoJCWJvb2wgb3BlcmF0b3IhPShjb25zdCBQb29sSXRlcmF0b3ImIG90aGVyKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gdGhpcy0+bV9JbmRleCAhPSBvdGhlci5tX0luZGV4Ow0KCQl9DQoJfTsNCg0KCS8vIENvbW1vbiBmdW5jdGlvbnMgZm9yIFZlaGljbGVQb29sIGFuZCBHZW5lcmljUG9vbA0KCXRlbXBsYXRlPHR5cGVuYW1lIFdyYXBwZXIsIHR5cGVuYW1lIFBvb2xUeXBlPg0KCWNsYXNzIFBvb2xVdGlscw0KCXsNCgkJUG9vbFR5cGUqIG1fUG9vbDsNCg0KCXB1YmxpYzoNCgkJUG9vbFV0aWxzKFBvb2xUeXBlKiBwb29sKSA6DQoJCSAgICBtX1Bvb2wocG9vbCkNCgkJew0KCQl9DQoNCgkJYXV0byBiZWdpbigpDQoJCXsNCgkJCXJldHVybiArK1Bvb2xJdGVyYXRvcjxXcmFwcGVyLCBQb29sVHlwZT4obV9Qb29sLCAtMSk7DQoJCX0NCg0KCQlhdXRvIGVuZCgpDQoJCXsNCgkJCXJldHVybiArK1Bvb2xJdGVyYXRvcjxXcmFwcGVyLCBQb29sVHlwZT4obV9Qb29sLCBtX1Bvb2wtPm1fU2l6ZSk7DQoJCX0NCg0KCQlhdXRvIHNpemUoKQ0KCQl7DQoJCQlyZXR1cm4gbV9Qb29sLT5tX1NpemU7DQoJCX0NCgl9Ow0KDQoJbmFtZXNwYWNlIFBvb2xzDQoJew0KCQlpbmxpbmUgUG9vbFV0aWxzPFBlZCwgcmFnZTo6ZndCYXNlUG9vbD4gR2V0UGVkcygpDQoJCXsNCgkJCXJldHVybiBQb29sVXRpbHM8UGVkLCByYWdlOjpmd0Jhc2VQb29sPihHZXRQZWRQb29sKCkpOw0KCQl9DQoNCgkJaW5saW5lIFBvb2xVdGlsczxFbnRpdHksIHJhZ2U6OmZ3QmFzZVBvb2w+IEdldE9iamVjdHMoKQ0KCQl7DQoJCQlyZXR1cm4gUG9vbFV0aWxzPEVudGl0eSwgcmFnZTo6ZndCYXNlUG9vbD4oR2V0T2JqZWN0UG9vbCgpKTsNCgkJfQ0KDQoJCWlubGluZSBQb29sVXRpbHM8VmVoaWNsZSwgcmFnZTo6ZndWZWhpY2xlUG9vbD4gR2V0VmVoaWNsZXMoKQ0KCQl7DQoJCQlyZXR1cm4gUG9vbFV0aWxzPFZlaGljbGUsIHJhZ2U6OmZ3VmVoaWNsZVBvb2w+KEdldFZlaGljbGVQb29sKCkpOw0KCQl9DQoJfQ0KfQ==
+#pragma once
+#include "Entity.hpp"
+#include "Ped.hpp"
+#include "Vehicle.hpp"
+
+#include "types/rage/fwBasePool.hpp"
+#include "types/vehicle/fwVehiclePool.hpp"
+
+
+namespace YimMenu
+{
+	rage::fwBasePool* GetPedPool();
+	rage::fwBasePool* GetObjectPool();
+	rage::fwVehiclePool* GetVehiclePool();
+
+	template<typename Wrapper, typename PoolType>
+	class PoolIterator
+	{
+	public:
+		PoolType* m_Pool = nullptr;
+		uint32_t m_Index = 0;
+
+		explicit PoolIterator(PoolType* pool, int32_t index = 0)
+		{
+			this->m_Pool = pool;
+			this->m_Index = index;
+		}
+
+		PoolIterator& operator++()
+		{
+			for (m_Index++; m_Index < m_Pool->m_Size; m_Index++)
+			{
+				if (m_Pool->IsValid(m_Index))
+				{
+					return *this;
+				}
+			}
+
+			m_Index = m_Pool->m_Size;
+			return *this;
+		}
+
+		Wrapper operator*()
+		{
+			auto addr = reinterpret_cast<void*>(m_Pool->GetAt(m_Index));
+			return Wrapper(addr);
+		}
+
+		bool operator!=(const PoolIterator& other) const
+		{
+			return this->m_Index != other.m_Index;
+		}
+	};
+
+	// Common functions for VehiclePool and GenericPool
+	template<typename Wrapper, typename PoolType>
+	class PoolUtils
+	{
+		PoolType* m_Pool;
+
+	public:
+		PoolUtils(PoolType* pool) :
+		    m_Pool(pool)
+		{
+		}
+
+		auto begin()
+		{
+			return ++PoolIterator<Wrapper, PoolType>(m_Pool, -1);
+		}
+
+		auto end()
+		{
+			return ++PoolIterator<Wrapper, PoolType>(m_Pool, m_Pool->m_Size);
+		}
+
+		auto size()
+		{
+			return m_Pool->m_Size;
+		}
+	};
+
+	namespace Pools
+	{
+		inline PoolUtils<Ped, rage::fwBasePool> GetPeds()
+		{
+			return PoolUtils<Ped, rage::fwBasePool>(GetPedPool());
+		}
+
+		inline PoolUtils<Entity, rage::fwBasePool> GetObjects()
+		{
+			return PoolUtils<Entity, rage::fwBasePool>(GetObjectPool());
+		}
+
+		inline PoolUtils<Vehicle, rage::fwVehiclePool> GetVehicles()
+		{
+			return PoolUtils<Vehicle, rage::fwVehiclePool>(GetVehiclePool());
+		}
+	}
+}

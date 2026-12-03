@@ -1,1 +1,46 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2hvb2tpbmcvRGV0b3VySG9vay5ocHAiCiNpbmNsdWRlICJnYW1lL2hvb2tzL0hvb2tzLmhwcCIKI2luY2x1ZGUgImdhbWUvcG9pbnRlcnMvUG9pbnRlcnMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCWNsYXNzIENoZWF0ZXJQb29sIDogcHVibGljIExvb3BlZENvbW1hbmQKCXsKCQl1c2luZyBMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kOwoKCQlpbnQgbV9PbGRSZWdpb247CgoJCXZpcnR1YWwgdm9pZCBPbkVuYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlQb2ludGVycy5TZXRKb2luUmVxdWVzdFBvb2xUeXBlUGF0Y2gtPkFwcGx5KCk7CgkJCVBvaW50ZXJzLkhhbmRsZUpvaW5SZXF1ZXN0SWdub3JlUG9vbFBhdGNoLT5BcHBseSgpOwoJCQltX09sZFJlZ2lvbiA9ICpQb2ludGVycy5SZWdpb25Db2RlOwoJCX0KCgkJdmlydHVhbCB2b2lkIE9uVGljaygpIG92ZXJyaWRlCgkJewoJCQkqUG9pbnRlcnMuUmVnaW9uQ29kZSA9IDA7IC8vIHB1dCBldmVyeW9uZSBpbiB0aGUgc2FtZSByZWdpb24gZm9yIGVhc2llciBtYXRjaG1ha2luZwoJCX0KCgkJdmlydHVhbCB2b2lkIE9uRGlzYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlQb2ludGVycy5TZXRKb2luUmVxdWVzdFBvb2xUeXBlUGF0Y2gtPlJlc3RvcmUoKTsKCQkJUG9pbnRlcnMuSGFuZGxlSm9pblJlcXVlc3RJZ25vcmVQb29sUGF0Y2gtPlJlc3RvcmUoKTsKCQkJKlBvaW50ZXJzLlJlZ2lvbkNvZGUgPSBtX09sZFJlZ2lvbjsKCQl9Cgl9OwoKCXN0YXRpYyBDaGVhdGVyUG9vbCBfQ2hlYXRlclBvb2x7ImNoZWF0ZXJwb29sIiwgIuS7heWKoOWFpSBZaW1NZW51IOaImOWxgCIsICLljLnphY3ns7vnu5/kvJrorqnkvaDov5vlhaXlhbbku5YgWWltTWVudSDnlKjmiLfnmoTmiJjlsYDjgIIifTsKfQoKbmFtZXNwYWNlIFlpbU1lbnU6Okhvb2tzCnsKCWludCBOZXR3b3JrOjpHZXRQb29sVHlwZSgpCgl7CgkJaWYgKFlpbU1lbnU6OkZlYXR1cmVzOjpfQ2hlYXRlclBvb2wuR2V0U3RhdGUoKSkKCQkJcmV0dXJuIDE7CgoJCXJldHVybiBCYXNlSG9vazo6R2V0PE5ldHdvcms6OkdldFBvb2xUeXBlLCBEZXRvdXJIb29rPGRlY2x0eXBlKCZOZXR3b3JrOjpHZXRQb29sVHlwZSk+PigpLT5PcmlnaW5hbCgpKCk7Cgl9Cn0=
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "core/hooking/DetourHook.hpp"
+#include "game/hooks/Hooks.hpp"
+#include "game/pointers/Pointers.hpp"
+
+namespace YimMenu::Features
+{
+	class CheaterPool : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		int m_OldRegion;
+
+		virtual void OnEnable() override
+		{
+			Pointers.SetJoinRequestPoolTypePatch->Apply();
+			Pointers.HandleJoinRequestIgnorePoolPatch->Apply();
+			m_OldRegion = *Pointers.RegionCode;
+		}
+
+		virtual void OnTick() override
+		{
+			*Pointers.RegionCode = 0; // put everyone in the same region for easier matchmaking
+		}
+
+		virtual void OnDisable() override
+		{
+			Pointers.SetJoinRequestPoolTypePatch->Restore();
+			Pointers.HandleJoinRequestIgnorePoolPatch->Restore();
+			*Pointers.RegionCode = m_OldRegion;
+		}
+	};
+
+	static CheaterPool _CheaterPool{"cheaterpool", "仅加入 YimMenu 战局", "匹配系统会让你进入其他 YimMenu 用户的战局。"};
+}
+
+namespace YimMenu::Hooks
+{
+	int Network::GetPoolType()
+	{
+		if (YimMenu::Features::_CheaterPool.GetState())
+			return 1;
+
+		return BaseHook::Get<Network::GetPoolType, DetourHook<decltype(&Network::GetPoolType)>>()->Original()();
+	}
+}

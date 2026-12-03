@@ -1,1 +1,80 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS9ob29raW5nL1ZNVEhvb2suaHBwIg0KI2luY2x1ZGUgImNvcmUvdXRpbC9Kb2FhdC5ocHAiDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L3Njck5hdGl2ZUhhbmRsZXIuaHBwIg0KDQplbnVtIGNsYXNzIE5hdGl2ZUluZGV4Ow0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCWNsYXNzIHNjclByb2dyYW07DQp9DQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgTmF0aXZlSG9va3MNCgl7DQoJCXN0cnVjdCBIb29rDQoJCXsNCgkJCU5hdGl2ZUluZGV4IG1fSW5kZXg7DQoJCQlyYWdlOjpzY3JOYXRpdmVIYW5kbGVyIG1fUmVwbGFjZW1lbnQ7DQoJCX07DQoNCgkJY2xhc3MgUHJvZ3JhbSBmaW5hbA0KCQl7DQoJCQlyYWdlOjpzY3JQcm9ncmFtKiBtX1Byb2dyYW0gPSBudWxscHRyOw0KCQkJc3RkOjp1bmlxdWVfcHRyPFZNVEhvb2s+IG1fSG9vayA9IG51bGxwdHI7DQoJCQlyYWdlOjpzY3JOYXRpdmVIYW5kbGVyKiBtX09yaWdIYW5kbGVycyA9IG51bGxwdHI7DQoNCgkJcHVibGljOg0KCQkJUHJvZ3JhbShyYWdlOjpzY3JQcm9ncmFtKiBwcm9ncmFtKTsNCgkJCXZvaWQgQXBwbHkoSG9vayBob29rKTsNCgkJCXZvaWQgQ2xlYW51cCgpOw0KCQkJc3RhdGljIHZvaWQgU2NyUHJvZ3JhbV9EdG9yKHJhZ2U6OnNjclByb2dyYW0qIF90aGlzLCBib29sIGZyZWVfbWVtKTsNCgkJfTsNCg0KCQlzdGQ6OnVub3JkZXJlZF9tYXA8cmFnZTo6c2NyUHJvZ3JhbSosIHN0ZDo6dW5pcXVlX3B0cjxQcm9ncmFtPj4gbV9SZWdpc3RlcmVkUHJvZ3JhbXM7DQoJCXN0ZDo6dW5vcmRlcmVkX21hcDxqb2FhdF90LCBzdGQ6OnZlY3RvcjxIb29rPj4gbV9SZWdpc3RlcmVkSG9va3M7DQoNCglwdWJsaWM6DQoJCXN0YXRpYyB2b2lkIFJ1blNjcmlwdCgpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuUnVuU2NyaXB0SW1wbCgpOw0KCQl9DQoNCgkJc3RhdGljIGNvbnN0ZXhwciBhdXRvIEFMTF9TQ1JJUFRTID0gIkFMTF9TQ1JJUFRTIl9KOw0KCQlzdGF0aWMgdm9pZCBBZGRIb29rKGpvYWF0X3Qgc2NyaXB0LCBOYXRpdmVJbmRleCBpbmRleCwgcmFnZTo6c2NyTmF0aXZlSGFuZGxlciBob29rKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLkFkZEhvb2tJbXBsKHNjcmlwdCwgaW5kZXgsIGhvb2spOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgUmVnaXN0ZXJQcm9ncmFtKHJhZ2U6OnNjclByb2dyYW0qIHByb2dyYW0pDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuUmVnaXN0ZXJQcm9ncmFtSW1wbChwcm9ncmFtKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIFVucmVnaXN0ZXJQcm9ncmFtKHJhZ2U6OnNjclByb2dyYW0qIHByb2dyYW0pDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuVW5yZWdpc3RlclByb2dyYW1JbXBsKHByb2dyYW0pOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgRGVzdHJveSgpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuRGVzdHJveUltcGwoKTsNCgkJfQ0KDQoJcHJpdmF0ZToNCgkJTmF0aXZlSG9va3MoKTsNCgkJc3RhdGljIE5hdGl2ZUhvb2tzJiBHZXRJbnN0YW5jZSgpDQoJCXsNCgkJCXN0YXRpYyBOYXRpdmVIb29rcyBJbnN0YW5jZTsNCgkJCXJldHVybiBJbnN0YW5jZTsNCgkJfQ0KDQoJCXZvaWQgUnVuU2NyaXB0SW1wbCgpOw0KCQl2b2lkIEFkZEhvb2tJbXBsKGpvYWF0X3Qgc2NyaXB0LCBOYXRpdmVJbmRleCBpbmRleCwgcmFnZTo6c2NyTmF0aXZlSGFuZGxlciBob29rKTsNCgkJdm9pZCBSZWdpc3RlclByb2dyYW1JbXBsKHJhZ2U6OnNjclByb2dyYW0qIHByb2dyYW0pOw0KCQl2b2lkIFVucmVnaXN0ZXJQcm9ncmFtSW1wbChyYWdlOjpzY3JQcm9ncmFtKiBwcm9ncmFtKTsNCgkJdm9pZCBEZXN0cm95SW1wbCgpOw0KCX07DQp9
+#pragma once
+#include "core/hooking/VMTHook.hpp"
+#include "core/util/Joaat.hpp"
+#include "types/script/scrNativeHandler.hpp"
+
+enum class NativeIndex;
+
+namespace rage
+{
+	class scrProgram;
+}
+
+namespace YimMenu
+{
+	class NativeHooks
+	{
+		struct Hook
+		{
+			NativeIndex m_Index;
+			rage::scrNativeHandler m_Replacement;
+		};
+
+		class Program final
+		{
+			rage::scrProgram* m_Program = nullptr;
+			std::unique_ptr<VMTHook> m_Hook = nullptr;
+			rage::scrNativeHandler* m_OrigHandlers = nullptr;
+
+		public:
+			Program(rage::scrProgram* program);
+			void Apply(Hook hook);
+			void Cleanup();
+			static void ScrProgram_Dtor(rage::scrProgram* _this, bool free_mem);
+		};
+
+		std::unordered_map<rage::scrProgram*, std::unique_ptr<Program>> m_RegisteredPrograms;
+		std::unordered_map<joaat_t, std::vector<Hook>> m_RegisteredHooks;
+
+	public:
+		static void RunScript()
+		{
+			GetInstance().RunScriptImpl();
+		}
+
+		static constexpr auto ALL_SCRIPTS = "ALL_SCRIPTS"_J;
+		static void AddHook(joaat_t script, NativeIndex index, rage::scrNativeHandler hook)
+		{
+			GetInstance().AddHookImpl(script, index, hook);
+		}
+
+		static void RegisterProgram(rage::scrProgram* program)
+		{
+			GetInstance().RegisterProgramImpl(program);
+		}
+
+		static void UnregisterProgram(rage::scrProgram* program)
+		{
+			GetInstance().UnregisterProgramImpl(program);
+		}
+
+		static void Destroy()
+		{
+			GetInstance().DestroyImpl();
+		}
+
+	private:
+		NativeHooks();
+		static NativeHooks& GetInstance()
+		{
+			static NativeHooks Instance;
+			return Instance;
+		}
+
+		void RunScriptImpl();
+		void AddHookImpl(joaat_t script, NativeIndex index, rage::scrNativeHandler hook);
+		void RegisterProgramImpl(rage::scrProgram* program);
+		void UnregisterProgramImpl(rage::scrProgram* program);
+		void DestroyImpl();
+	};
+}

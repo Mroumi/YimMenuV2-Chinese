@@ -1,1 +1,11 @@
-I3ByYWdtYSBvbmNlDQoNCi8vIG9mIGFsbCB0aGUgdGhpbmdzIHRoZXkgYmFja3BvcnRlZCBmcm9tIFJEUiB0aGlzIGlzIHByb2JhYmx5IHRoZSBkdW1iZXN0DQpjbGFzcyBQb29sRW5jcnlwdGlvbg0Kew0KcHVibGljOg0KCWJvb2wgbV9Jc1NldDsgICAgICAvLzB4MDAwMA0KCXVpbnQ2NF90IG1fRmlyc3Q7ICAvLzB4MDAwOA0KCXVpbnQ2NF90IG1fU2Vjb25kOyAvLzB4MDAxMA0KfTsgLy9TaXplOiAweDAwMTgNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKFBvb2xFbmNyeXB0aW9uKSA9PSAweDE4KTs=
+#pragma once
+
+// of all the things they backported from RDR this is probably the dumbest
+class PoolEncryption
+{
+public:
+	bool m_IsSet;      //0x0000
+	uint64_t m_First;  //0x0008
+	uint64_t m_Second; //0x0010
+}; //Size: 0x0018
+static_assert(sizeof(PoolEncryption) == 0x18);

@@ -1,1 +1,99 @@
-77u/I2luY2x1ZGUgImNvcmUvYmFja2VuZC9TY3JpcHRNZ3IuaHBwIgojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9Db21tYW5kLmhwcCIKI2luY2x1ZGUgImNvcmUvZnJvbnRlbmQvTm90aWZpY2F0aW9ucy5ocHAiCiNpbmNsdWRlICJjb3JlL2Zyb250ZW5kL3dpZGdldHMvaW1ndWlfY29sb3JzLmgiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvUGxheWVycy5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2Zyb250ZW5kL0NoYXREaXNwbGF5LmhwcCIKI2luY2x1ZGUgImdhbWUvZnJvbnRlbmQvR1VJLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL05hdGl2ZXMuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvUGFja2V0LmhwcCIKI2luY2x1ZGUgImdhbWUvcG9pbnRlcnMvUG9pbnRlcnMuaHBwIgojaW5jbHVkZSAidHlwZXMvbmV0d29yay9ybEdhbWVySGFuZGxlLmhwcCIKI2luY2x1ZGUgInR5cGVzL25ldHdvcmsvcmxHYW1lckluZm8uaHBwIgoKbmFtZXNwYWNlCnsKCWJvb2wgU2hvd1RleHRCb3goc3RkOjpzdHJpbmdfdmlldyB0aXRsZSwgY2hhciogYnVmLCBpbnQgbWF4X2xlbmd0aCkKCXsKCQlpbnQgZm9udF9mbGFncyA9IDI1NjsKCQlmb250X2ZsYWdzIHw9IDY0OwoJCU1JU0M6Ok5FWFRfT05TQ1JFRU5fS0VZQk9BUkRfUkVTVUxUX1dJTExfRElTUExBWV9VU0lOR19USEVTRV9GT05UUyhmb250X2ZsYWdzKTsKCQlNSVNDOjpESVNQTEFZX09OU0NSRUVOX0tFWUJPQVJEKDAsIHRpdGxlLmRhdGEoKSwgbnVsbHB0ciwgYnVmLCBudWxscHRyLCBudWxscHRyLCBudWxscHRyLCBtYXhfbGVuZ3RoKTsKCgkJd2hpbGUgKHRydWUpCgkJewoJCQlZaW1NZW51OjpDaGF0RGlzcGxheTo6TWFya0FjY2Vzc2VkKCk7CgkJCVlpbU1lbnU6OlNjcmlwdE1ncjo6WWllbGQoKTsKCQkJaW50IHVwZGF0ZV9yZXMgPSBNSVNDOjpVUERBVEVfT05TQ1JFRU5fS0VZQk9BUkQoKTsKCgkJCWlmICh1cGRhdGVfcmVzID09IDEpCgkJCXsKCQkJCXN0cm5jcHkoYnVmLCBNSVNDOjpHRVRfT05TQ1JFRU5fS0VZQk9BUkRfUkVTVUxUKCksIG1heF9sZW5ndGgpOwoJCQkJcmV0dXJuIHRydWU7CgkJCX0KCQkJZWxzZSBpZiAodXBkYXRlX3JlcyA9PSAyIHx8IHVwZGF0ZV9yZXMgPT0gMykKCQkJewoJCQkJTUlTQzo6Q0FOQ0VMX09OU0NSRUVOX0tFWUJPQVJEKCk7CgkJCQlyZXR1cm4gZmFsc2U7CgkJCX0KCQl9Cgl9Cn0KCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBDaGF0IDogcHVibGljIENvbW1hbmQKCXsKCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQlzdGQ6Om11dGV4IG1fQ2hhdE11dGV4OwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQl7CgkJCWlmICgqUG9pbnRlcnMuSXNTZXNzaW9uU3RhcnRlZCAmJiBNSVNDOjpVUERBVEVfT05TQ1JFRU5fS0VZQk9BUkQoKSAhPSAwKQoJCQl7CgkJCQlpZiAoIW1fQ2hhdE11dGV4LnRyeV9sb2NrKCkpCgkJCQkJcmV0dXJuOwoKCQkJCWNoYXIgYnVmZmVyWzI1Nl17fTsKCQkJCWlmIChTaG93VGV4dEJveCgiRW50ZXIgTWVzc2FnZSIsIGJ1ZmZlciwgc2l6ZW9mKGJ1ZmZlcikpKQoJCQkJewoJCQkJCS8vIHdlbGwsIGNoYXQgaXMgcHJldHR5IG11Y2ggZGVhZCBhbnl3YXkgc28gaGFyZGNvZGVkIEdVSURzIHNob3VsZCBiZSBmaW5lCgkJCQkJLy8ge0E4ODk2MUM3LUI0QzgtNEExNi1BNjQ4LUFDMkQ4QzkzMDBEQn0KCQkJCQlzdGF0aWMgY29uc3QgR1VJRCBndWlkID0gezB4YTg4OTYxYzcsIDB4YjRjOCwgMHg0YTE2LCB7MHhhNiwgMHg0OCwgMHhhYywgMHgyZCwgMHg4YywgMHg5MywgMHgwLCAweGRifX07CgkJCQkJY2hhciBndWlkX3N0cls0MF07CgkJCQkJc3RkOjpzcHJpbnRmKGd1aWRfc3RyLCAiJTA4bHgtJTA0eC0lMDR4LSUwMnglMDJ4LSUwMnglMDJ4JTAyeCUwMnglMDJ4JTAyeCIsIGd1aWQuRGF0YTEsIGd1aWQuRGF0YTIsIGd1aWQuRGF0YTMsIGd1aWQuRGF0YTRbMF0sIGd1aWQuRGF0YTRbMV0sIGd1aWQuRGF0YTRbMl0sIGd1aWQuRGF0YTRbM10sIGd1aWQuRGF0YTRbNF0sIGd1aWQuRGF0YTRbNV0sIGd1aWQuRGF0YTRbNl0sIGd1aWQuRGF0YTRbN10pOwoKCQkJCQlQYWNrZXQgcGt0OwoJCQkJCXBrdC5Xcml0ZU1lc3NhZ2VIZWFkZXIocmFnZTo6bmV0TWVzc2FnZTo6VHlwZTo6VGV4dE1lc3NhZ2UpOwoJCQkJCXBrdC5HZXRCdWZmZXIoKS5Xcml0ZVN0cmluZyhidWZmZXIsIHNpemVvZihidWZmZXIpKTsKCQkJCQlwa3QuR2V0QnVmZmVyKCkuV3JpdGVTdHJpbmcoZ3VpZF9zdHIsIHNpemVvZihndWlkX3N0cikpOwoJCQkJCVNlbGY6OkdldFBsYXllcigpLkdldEdhbWVySW5mbygpLT5tX0dhbWVySGFuZGxlLlNlcmlhbGl6ZShwa3QpOwoJCQkJCXBrdC5HZXRCdWZmZXIoKS5Xcml0ZTxib29sPihmYWxzZSwgMSk7IC8vIGlzIHRlYW0KCgkJCQkJZm9yIChhdXRvJiBwbGF5ZXIgOiBQbGF5ZXJzOjpHZXRQbGF5ZXJzKCkpCgkJCQkJCWlmIChwbGF5ZXIuc2Vjb25kLklzVmFsaWQoKSAmJiAhcGxheWVyLnNlY29uZC5Jc0xvY2FsKCkpCgkJCQkJCQlwa3QuU2VuZChwbGF5ZXIuc2Vjb25kLkdldE1lc3NhZ2VJZCgpKTsKCgkJCQkJQ2hhdERpc3BsYXk6OlNob3coU2VsZjo6R2V0UGxheWVyKCkuR2V0TmFtZSgpLCBidWZmZXIsIEltR3VpOjpDb2xvcnM6OkdyZWVuKTsKCQkJCX0KCgkJCQltX0NoYXRNdXRleC51bmxvY2soKTsKCQkJfQoJCX0KCX07CgoJY2xhc3MgQ2xlYXJDaGF0IDogcHVibGljIENvbW1hbmQKCXsKCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQl7CgkJCUNoYXREaXNwbGF5OjpDbGVhcigpOwoJCX0KCX07CgoJc3RhdGljIENoYXQgX0NoYXR7ImNoYXRoZWxwZXIiLCAi6IGK5aSpIiwgIueUqOS6juaJk+W8gOiBiuWkqSJ9OwoJc3RhdGljIENsZWFyQ2hhdCBfQ2xlYXJDaGF0eyJjbGVhcmNoYXQiLCAi5riF56m66IGK5aSpIiwgIueUqOS6jua4heepuuiBiuWkqSJ9Owp9
+﻿#include "core/backend/ScriptMgr.hpp"
+#include "core/commands/Command.hpp"
+#include "core/frontend/Notifications.hpp"
+#include "core/frontend/widgets/imgui_colors.h"
+#include "game/backend/Players.hpp"
+#include "game/backend/Self.hpp"
+#include "game/frontend/ChatDisplay.hpp"
+#include "game/frontend/GUI.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/gta/Packet.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/network/rlGamerHandle.hpp"
+#include "types/network/rlGamerInfo.hpp"
+
+namespace
+{
+	bool ShowTextBox(std::string_view title, char* buf, int max_length)
+	{
+		int font_flags = 256;
+		font_flags |= 64;
+		MISC::NEXT_ONSCREEN_KEYBOARD_RESULT_WILL_DISPLAY_USING_THESE_FONTS(font_flags);
+		MISC::DISPLAY_ONSCREEN_KEYBOARD(0, title.data(), nullptr, buf, nullptr, nullptr, nullptr, max_length);
+
+		while (true)
+		{
+			YimMenu::ChatDisplay::MarkAccessed();
+			YimMenu::ScriptMgr::Yield();
+			int update_res = MISC::UPDATE_ONSCREEN_KEYBOARD();
+
+			if (update_res == 1)
+			{
+				strncpy(buf, MISC::GET_ONSCREEN_KEYBOARD_RESULT(), max_length);
+				return true;
+			}
+			else if (update_res == 2 || update_res == 3)
+			{
+				MISC::CANCEL_ONSCREEN_KEYBOARD();
+				return false;
+			}
+		}
+	}
+}
+
+namespace YimMenu::Features
+{
+	class Chat : public Command
+	{
+		using Command::Command;
+
+		std::mutex m_ChatMutex;
+
+		virtual void OnCall() override
+		{
+			if (*Pointers.IsSessionStarted && MISC::UPDATE_ONSCREEN_KEYBOARD() != 0)
+			{
+				if (!m_ChatMutex.try_lock())
+					return;
+
+				char buffer[256]{};
+				if (ShowTextBox("Enter Message", buffer, sizeof(buffer)))
+				{
+					// well, chat is pretty much dead anyway so hardcoded GUIDs should be fine
+					// {A88961C7-B4C8-4A16-A648-AC2D8C9300DB}
+					static const GUID guid = {0xa88961c7, 0xb4c8, 0x4a16, {0xa6, 0x48, 0xac, 0x2d, 0x8c, 0x93, 0x0, 0xdb}};
+					char guid_str[40];
+					std::sprintf(guid_str, "%08lx-%04x-%04x-%02x%02x-%02x%02x%02x%02x%02x%02x", guid.Data1, guid.Data2, guid.Data3, guid.Data4[0], guid.Data4[1], guid.Data4[2], guid.Data4[3], guid.Data4[4], guid.Data4[5], guid.Data4[6], guid.Data4[7]);
+
+					Packet pkt;
+					pkt.WriteMessageHeader(rage::netMessage::Type::TextMessage);
+					pkt.GetBuffer().WriteString(buffer, sizeof(buffer));
+					pkt.GetBuffer().WriteString(guid_str, sizeof(guid_str));
+					Self::GetPlayer().GetGamerInfo()->m_GamerHandle.Serialize(pkt);
+					pkt.GetBuffer().Write<bool>(false, 1); // is team
+
+					for (auto& player : Players::GetPlayers())
+						if (player.second.IsValid() && !player.second.IsLocal())
+							pkt.Send(player.second.GetMessageId());
+
+					ChatDisplay::Show(Self::GetPlayer().GetName(), buffer, ImGui::Colors::Green);
+				}
+
+				m_ChatMutex.unlock();
+			}
+		}
+	};
+
+	class ClearChat : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			ChatDisplay::Clear();
+		}
+	};
+
+	static Chat _Chat{"chathelper", "聊天", "用于打开聊天"};
+	static ClearChat _ClearChat{"clearchat", "清空聊天", "用于清空聊天"};
+}

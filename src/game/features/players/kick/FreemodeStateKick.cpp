@@ -1,1 +1,29 @@
-77u/I2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRzLmhwcCIKI2luY2x1ZGUgImdhbWUvYmFja2VuZC9QbGF5ZXJEYXRhLmhwcCIKI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9nbG9iYWxzL0dTQkQuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCWNsYXNzIEZyZWVtb2RlU3RhdGVLaWNrIDogcHVibGljIFBsYXllckNvbW1hbmQKCXsKCQl1c2luZyBQbGF5ZXJDb21tYW5kOjpQbGF5ZXJDb21tYW5kOwoKCQl2b2lkIENvcnJ1cHRIaWdoQml0cyh2b2lkKiBzY3JpcHRfdmFyKQoJCXsKCQkJKihyZWludGVycHJldF9jYXN0PHN0ZDo6aW50MzJfdCo+KHNjcmlwdF92YXIpICsgMSkgPSByYW5kKCk7CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKFBsYXllciBwbGF5ZXIpIG92ZXJyaWRlCgkJewoJCQlpZiAoYXV0byBmcmVlbW9kZSA9IFNjcmlwdHM6OkZpbmRTY3JpcHRUaHJlYWQoImZyZWVtb2RlIl9KKTsgZnJlZW1vZGUgJiYgU2NyaXB0czo6U2FmZVRvTW9kaWZ5RnJlZW1vZGVCcm9hZGNhc3RHbG9iYWxzKCkpCgkJCXsKCQkJCVNjcmlwdHM6OkZvcmNlU2NyaXB0SG9zdChmcmVlbW9kZSk7CgkJCQlwbGF5ZXIuR2V0RGF0YSgpLm1fUnVuRnJlZW1vZGVTdGF0ZUtpY2sgPSB0cnVlOwoJCQkJQ29ycnVwdEhpZ2hCaXRzKCZHU0JEOjpHZXQoKS0+RnJlZW1vZGVTdGF0ZSk7CgkJCX0KCQl9Cgl9OwoKCXN0YXRpYyBGcmVlbW9kZVN0YXRlS2ljayBfRnJlZW1vZGVTdGF0ZUtpY2t7ImVuZGtpY2siLCAi6Ieq55Sx5qih5byP54q25oCB6Lii5Ye6IiwgIumAmui/h+W8uuWItueOqeWutue7k+adn+iHqueUseaooeW8j+aImOWxgOadpei4ouWHuueOqeWutiJ9Owp9
+﻿#include "game/commands/PlayerCommand.hpp"
+#include "game/gta/Scripts.hpp"
+#include "game/backend/PlayerData.hpp"
+#include "types/script/globals/GSBD.hpp"
+
+namespace YimMenu::Features
+{
+	class FreemodeStateKick : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+
+		void CorruptHighBits(void* script_var)
+		{
+			*(reinterpret_cast<std::int32_t*>(script_var) + 1) = rand();
+		}
+
+		virtual void OnCall(Player player) override
+		{
+			if (auto freemode = Scripts::FindScriptThread("freemode"_J); freemode && Scripts::SafeToModifyFreemodeBroadcastGlobals())
+			{
+				Scripts::ForceScriptHost(freemode);
+				player.GetData().m_RunFreemodeStateKick = true;
+				CorruptHighBits(&GSBD::Get()->FreemodeState);
+			}
+		}
+	};
+
+	static FreemodeStateKick _FreemodeStateKick{"endkick", "自由模式状态踢出", "通过强制玩家结束自由模式战局来踢出玩家"};
+}

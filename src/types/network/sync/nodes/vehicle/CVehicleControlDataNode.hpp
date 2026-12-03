@@ -1,1 +1,39 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3N5bmMvQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlLmhwcCINCg0KY2xhc3MgQ1ZlaGljbGVDb250cm9sRGF0YU5vZGUgOiBDU3luY0RhdGFOb2RlRnJlcXVlbnQNCnsNCnB1YmxpYzoNCgl1aW50MzJfdCBtX051bVdoZWVsczsNCgl1aW50MzJfdCBkd29yZEM0Ow0KCXVpbnQzMl90IG1fQnJha2VDb250cm9sOw0KCXVpbnQzMl90IGR3b3JkQ0M7DQoJdWludDMyX3QgbV9Sb2FkTm9kZUFkZHJlc3M7DQoJYm9vbCBtX0tlcnNBY3RpdmU7DQoJYm9vbCBtX0JyaW5naW5nVmVoaWNsZVRvSGFsdDsNCglmbG9hdCBtX0hhbHREaXN0YW5jZTsNCglib29sIG1fQ29udHJvbFZlcnRpY2FsVmVsb2NpdHk7DQoJYm9vbCBtX0hhc1N1c3BlbnNpb25EYXRhOw0KCWJvb2wgYnl0ZURFOw0KCWZsb2F0IG1fU3VzcGVuc2lvbkhlaWdodHNbMTBdOw0KCWJvb2wgYnl0ZTEwODsNCglib29sIGJ5dGUxMDk7DQoJYm9vbCBieXRlMTBBOw0KCWJvb2wgYnl0ZTEwQjsNCglib29sIGJ5dGUxMEM7DQoJYm9vbCBieXRlMTBEOw0KCWJvb2wgYnl0ZTEwRTsNCglmbG9hdCBmbG9hdDExMDsNCgl1aW50MzJfdCBkd29yZDExNDsNCgljaGFyIGJ5dGUxMTg7DQoJYm9vbCBtX0lzU3VibWFyaW5lQ2FyOw0KCWNoYXIgZ2FwMTFBWzJdOw0KCWZsb2F0IG1fUnVkZGVyUm90YXRpb25YOw0KCWZsb2F0IG1fUnVkZGVyUm90YXRpb25ZOw0KCWZsb2F0IG1fUnVkZGVyUm90YXRpb25aOw0KCWNoYXIgYnl0ZTEyODsNCgljaGFyIGJ5dGUxMjk7DQoJY2hhciBwYWRbNV07DQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ1ZlaGljbGVDb250cm9sRGF0YU5vZGUpID09IDB4MTMwKTsNCg==
+#pragma once
+#include <cstdint>
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CVehicleControlDataNode : CSyncDataNodeFrequent
+{
+public:
+	uint32_t m_NumWheels;
+	uint32_t dwordC4;
+	uint32_t m_BrakeControl;
+	uint32_t dwordCC;
+	uint32_t m_RoadNodeAddress;
+	bool m_KersActive;
+	bool m_BringingVehicleToHalt;
+	float m_HaltDistance;
+	bool m_ControlVerticalVelocity;
+	bool m_HasSuspensionData;
+	bool byteDE;
+	float m_SuspensionHeights[10];
+	bool byte108;
+	bool byte109;
+	bool byte10A;
+	bool byte10B;
+	bool byte10C;
+	bool byte10D;
+	bool byte10E;
+	float float110;
+	uint32_t dword114;
+	char byte118;
+	bool m_IsSubmarineCar;
+	char gap11A[2];
+	float m_RudderRotationX;
+	float m_RudderRotationY;
+	float m_RudderRotationZ;
+	char byte128;
+	char byte129;
+	char pad[5];
+};
+static_assert(sizeof(CVehicleControlDataNode) == 0x130);

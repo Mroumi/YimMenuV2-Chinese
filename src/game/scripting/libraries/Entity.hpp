@@ -1,1 +1,7 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAibHVhLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okx1YQ0Kew0KCXZvaWQgUmVnaXN0ZXJFbnRpdHlNZXRob2RzKGx1YV9TdGF0ZSogc3RhdGUpOw0KfQ==
+#pragma once
+#include "lua.hpp"
+
+namespace YimMenu::Lua
+{
+	void RegisterEntityMethods(lua_State* state);
+}

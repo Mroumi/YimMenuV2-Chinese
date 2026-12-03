@@ -1,1 +1,100 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiUGVkLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL25ldFNvY2tldEFkZHJlc3MuaHBwIg0KDQpjbGFzcyBDTmV0R2FtZVBsYXllcjsNCnVuaW9uIG5ldEFkZHJlc3M7DQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3MgcmxHYW1lckluZm87DQoJY2xhc3MgcmxHYW1lckluZm9CYXNlOw0KCWNsYXNzIG5ldEFkZHJlc3M7DQp9DQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgUGxheWVyRGF0YTsNCg0KCWNsYXNzIFBsYXllcg0KCXsNCgkJQ05ldEdhbWVQbGF5ZXIqIG1fSGFuZGxlOw0KDQoJcHVibGljOg0KCQlQbGF5ZXIoKSA6DQoJCSAgICBtX0hhbmRsZShudWxscHRyKQ0KCQl7DQoJCX0NCg0KCQlQbGF5ZXIodWludDhfdCBpZCk7DQoNCgkJY29uc3RleHByIFBsYXllcihDTmV0R2FtZVBsYXllciogbmV0R2FtZVBsYXllcikgOg0KCQkgICAgbV9IYW5kbGUobmV0R2FtZVBsYXllcikNCgkJew0KCQl9DQoNCgkJLy8gb2JqZWN0DQoJCWJvb2wgSXNWYWxpZCgpIGNvbnN0Ow0KCQlib29sIElzTG9jYWwoKSBjb25zdDsNCgkJaW50IEdldElkKCkgY29uc3Q7DQoJCWNvbnN0IGNoYXIqIEdldE5hbWUoKTsNCgkJQ05ldEdhbWVQbGF5ZXIqIEdldEhhbmRsZSgpOw0KCQlyYWdlOjpybEdhbWVySW5mbyogR2V0R2FtZXJJbmZvKCk7DQoJCS8vIHJhZ2U6OnJsR2FtZXJJbmZvQmFzZSogR2V0Q29ubmVjdFBlZXJBZGRyZXNzKCk7DQoJCS8vIHJhZ2U6Om5ldEFkZHJlc3MqIEdldEFkZHJlc3MoKTsNCgkJUGVkIEdldFBlZCgpOw0KCQlib29sIElzSG9zdCgpOw0KCQkvLyBib29sIElzRnJpZW5kKCk7DQoJCXVpbnQzMl90IEdldE1lc3NhZ2VJZCgpOw0KCQl1aW50NjRfdCBHZXRSSUQoKTsNCgkJbmV0U29ja2V0QWRkcmVzcyBHZXRFeHRlcm5hbEFkZHJlc3MoKTsNCgkJbmV0U29ja2V0QWRkcmVzcyBHZXRJbnRlcm5hbEFkZHJlc3MoKTsNCgkJLy8gdWludDMyX3QgR2V0Q29ubmVjdGlvblR5cGUoKTsNCgkJZmxvYXQgR2V0QXZlcmFnZUxhdGVuY3koKTsNCgkJZmxvYXQgR2V0QXZlcmFnZVBhY2tldExvc3MoKTsNCg0KCQkvLyBzdGF0cw0KCQlpbnQgR2V0UmFuaygpOw0KCQlpbnQgR2V0UlAoKTsNCgkJaW50IEdldE1vbmV5KCk7DQoNCgkJLy8gd2FudGVkDQoJCWludCBHZXRXYW50ZWRMZXZlbCgpOw0KCQl2b2lkIFNldFdhbnRlZExldmVsKGludCBsZXZlbCk7IC8vIG9ubHkgd29ya3MgZm9yIGxvY2FsIHBsYXllciBmb3Igbm93DQoNCgkJLy8gYmFja2VuZC9kYXRhIHN0b3JlIChzaG91bGQgYmUgcmVmYWN0b3JlZD8pDQoJCVBsYXllckRhdGEmIEdldERhdGEoKTsNCgkJYm9vbCBJc01vZGRlcigpOw0KCQkvLyB2b2lkIEFkZERldGVjdGlvbihEZXRlY3Rpb24gZGV0KTsNCg0KCQkvLyB2aXNpYmlsaXR5DQoJCXZvaWQgU2V0VmlzaWJsZUxvY2FsbHkoYm9vbCB2aXNpYmxlKTsNCg0KCQkvLyB0ZWxlcG9ydGF0aW9uDQoNCgkJLy8vIDxzdW1tYXJ5Pg0KCQkvLy8gVGVsZXBvcnRzIHJlbW90ZSBwbGF5ZXJzIHVzaW5nIHRoZSBtaWdyYXRpb24gZXhwbG9pdC4gUmV0dXJucyBpbW1lZGlhdGVseSBidXQgdGFrZXMgc2V2ZXJhbCB0aWNrcyB0byBwZXJmb3JtIHRoZSB0ZWxlcG9ydC4NCgkJLy8vIFRoZSBsb2NhbCBwbGF5ZXIgaXMgdGVsZXBvcnRlZCBpbnN0YW50bHkNCgkJLy8vIDwvc3VtbWFyeT4NCgkJLy8vIDxwYXJhbSBuYW1lPSJjb29yZHMiPlRoZSBwb3NpdGlvbiB0byB0ZWxlcG9ydCB0bzwvcGFyYW0+DQoJCXZvaWQgVGVsZXBvcnRUbyhjb25zdCByYWdlOjpmdmVjdG9yMyYgY29vcmRzKTsNCg0KCQl2b2lkIFNldEZhbGxEaXN0YW5jZU92ZXJyaWRlKGZsb2F0IG92ZXJyaWRlKTsNCg0KCQlpbnQgR2V0TWF4QXJtb3VyKCk7DQoNCgkJaW50IEdldEdyb3VwKCk7DQoNCgkJdm9pZCBTZXRQZWQoUGVkIHBlZCwgYm9vbCBkZWxldGVfb2xkID0gdHJ1ZSk7DQoNCgkJYm9vbCBvcGVyYXRvcj09KFBsYXllciBvdGhlcik7DQoNCgkJaW5saW5lIG9wZXJhdG9yIGJvb2woKQ0KCQl7DQoJCQlyZXR1cm4gSXNWYWxpZCgpOw0KCQl9DQoNCgkJaW5saW5lIG9wZXJhdG9yIGludCgpID0gZGVsZXRlOw0KCX07DQoJc3RhdGljX2Fzc2VydChzaXplb2YoUGxheWVyKSA9PSA4LCAiZG9uJ3QgYWRkIGFueXRoaW5nIGVsc2UgdG8gUGxheWVyIik7DQp9
+#pragma once
+#include "Ped.hpp"
+#include "types/network/netSocketAddress.hpp"
+
+class CNetGamePlayer;
+union netAddress;
+
+namespace rage
+{
+	class rlGamerInfo;
+	class rlGamerInfoBase;
+	class netAddress;
+}
+
+namespace YimMenu
+{
+	class PlayerData;
+
+	class Player
+	{
+		CNetGamePlayer* m_Handle;
+
+	public:
+		Player() :
+		    m_Handle(nullptr)
+		{
+		}
+
+		Player(uint8_t id);
+
+		constexpr Player(CNetGamePlayer* netGamePlayer) :
+		    m_Handle(netGamePlayer)
+		{
+		}
+
+		// object
+		bool IsValid() const;
+		bool IsLocal() const;
+		int GetId() const;
+		const char* GetName();
+		CNetGamePlayer* GetHandle();
+		rage::rlGamerInfo* GetGamerInfo();
+		// rage::rlGamerInfoBase* GetConnectPeerAddress();
+		// rage::netAddress* GetAddress();
+		Ped GetPed();
+		bool IsHost();
+		// bool IsFriend();
+		uint32_t GetMessageId();
+		uint64_t GetRID();
+		netSocketAddress GetExternalAddress();
+		netSocketAddress GetInternalAddress();
+		// uint32_t GetConnectionType();
+		float GetAverageLatency();
+		float GetAveragePacketLoss();
+
+		// stats
+		int GetRank();
+		int GetRP();
+		int GetMoney();
+
+		// wanted
+		int GetWantedLevel();
+		void SetWantedLevel(int level); // only works for local player for now
+
+		// backend/data store (should be refactored?)
+		PlayerData& GetData();
+		bool IsModder();
+		// void AddDetection(Detection det);
+
+		// visibility
+		void SetVisibleLocally(bool visible);
+
+		// teleportation
+
+		/// <summary>
+		/// Teleports remote players using the migration exploit. Returns immediately but takes several ticks to perform the teleport.
+		/// The local player is teleported instantly
+		/// </summary>
+		/// <param name="coords">The position to teleport to</param>
+		void TeleportTo(const rage::fvector3& coords);
+
+		void SetFallDistanceOverride(float override);
+
+		int GetMaxArmour();
+
+		int GetGroup();
+
+		void SetPed(Ped ped, bool delete_old = true);
+
+		bool operator==(Player other);
+
+		inline operator bool()
+		{
+			return IsValid();
+		}
+
+		inline operator int() = delete;
+	};
+	static_assert(sizeof(Player) == 8, "don't add anything else to Player");
+}

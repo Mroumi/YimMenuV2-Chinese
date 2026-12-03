@@ -1,1 +1,61 @@
-I2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YUxpYnJhcnkuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVNjcmlwdC5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhVXRpbHMuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudTo6THVhDQp7DQoJY2xhc3MgTG9nZ2luZyA6IEx1YUxpYnJhcnkNCgl7DQoJCXVzaW5nIEx1YUxpYnJhcnk6Okx1YUxpYnJhcnk7DQoNCgkJc3RhdGljIGludCBWZXJib3NlKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWNvbnN0IGNoYXIqIG1lc3NhZ2UgPSBsdWFMX2NoZWNrc3RyaW5nKHN0YXRlLCAxKTsNCgkJCUxPR0YoVkVSQk9TRSwgInt9OiB7fSIsIEx1YVNjcmlwdDo6R2V0U2NyaXB0KHN0YXRlKS5HZXROYW1lKCksIG1lc3NhZ2UpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IEluZm8obHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJY29uc3QgY2hhciogbWVzc2FnZSA9IGx1YUxfY2hlY2tzdHJpbmcoc3RhdGUsIDEpOw0KCQkJTE9HRihJTkZPLCAie306IHt9IiwgTHVhU2NyaXB0OjpHZXRTY3JpcHQoc3RhdGUpLkdldE5hbWUoKSwgbWVzc2FnZSk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgV2FybihsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQljb25zdCBjaGFyKiBtZXNzYWdlID0gbHVhTF9jaGVja3N0cmluZyhzdGF0ZSwgMSk7DQoJCQlMT0dGKFdBUk5JTkcsICJ7fToge30iLCBMdWFTY3JpcHQ6OkdldFNjcmlwdChzdGF0ZSkuR2V0TmFtZSgpLCBtZXNzYWdlKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBFcnJvcihsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQljb25zdCBjaGFyKiBtZXNzYWdlID0gbHVhTF9jaGVja3N0cmluZyhzdGF0ZSwgMSk7DQoJCQlMT0dGKEZBVEFMLCAie306IHt9IiwgTHVhU2NyaXB0OjpHZXRTY3JpcHQoc3RhdGUpLkdldE5hbWUoKSwgbWVzc2FnZSk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgVHJhY2UobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJY29uc3QgY2hhciogbWVzc2FnZSA9IGx1YUxfY2hlY2tzdHJpbmcoc3RhdGUsIDEpOw0KCQkJbHVhTF90cmFjZWJhY2soc3RhdGUsIHN0YXRlLCBtZXNzYWdlLCAxKTsNCgkJCUxPR0YoVkVSQk9TRSwgInt9OiB7fSIsIEx1YVNjcmlwdDo6R2V0U2NyaXB0KHN0YXRlKS5HZXROYW1lKCksIGx1YV90b3N0cmluZyhzdGF0ZSwgLTEpKTsNCgkJCWx1YV9wb3Aoc3RhdGUsIDEpOyAvLyBwb3AgdGhlIHRyYWNlYmFjaw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQl2aXJ0dWFsIHZvaWQgUmVnaXN0ZXIobHVhX1N0YXRlKiBzdGF0ZSkgb3ZlcnJpZGUNCgkJew0KCQkJbHVhX25ld3RhYmxlKHN0YXRlKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBWZXJib3NlLCAidmVyYm9zZSIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEluZm8sICJpbmZvIik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgV2FybiwgIndhcm4iKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBFcnJvciwgImVycm9yIik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgVHJhY2UsICJ0cmFjZSIpOw0KCQkgICAgbHVhX3NldGdsb2JhbChzdGF0ZSwgImxvZyIpOw0KCQl9DQoJfTsNCg0KCUxvZ2dpbmcgX0xvZ2dpbmc7DQp9
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+
+namespace YimMenu::Lua
+{
+	class Logging : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+
+		static int Verbose(lua_State* state)
+		{
+			const char* message = luaL_checkstring(state, 1);
+			LOGF(VERBOSE, "{}: {}", LuaScript::GetScript(state).GetName(), message);
+			return 0;
+		}
+
+		static int Info(lua_State* state)
+		{
+			const char* message = luaL_checkstring(state, 1);
+			LOGF(INFO, "{}: {}", LuaScript::GetScript(state).GetName(), message);
+			return 0;
+		}
+
+		static int Warn(lua_State* state)
+		{
+			const char* message = luaL_checkstring(state, 1);
+			LOGF(WARNING, "{}: {}", LuaScript::GetScript(state).GetName(), message);
+			return 0;
+		}
+
+		static int Error(lua_State* state)
+		{
+			const char* message = luaL_checkstring(state, 1);
+			LOGF(FATAL, "{}: {}", LuaScript::GetScript(state).GetName(), message);
+			return 0;
+		}
+
+		static int Trace(lua_State* state)
+		{
+			const char* message = luaL_checkstring(state, 1);
+			luaL_traceback(state, state, message, 1);
+			LOGF(VERBOSE, "{}: {}", LuaScript::GetScript(state).GetName(), lua_tostring(state, -1));
+			lua_pop(state, 1); // pop the traceback
+			return 0;
+		}
+
+		virtual void Register(lua_State* state) override
+		{
+			lua_newtable(state);
+			SetFunction(state, Verbose, "verbose");
+			SetFunction(state, Info, "info");
+			SetFunction(state, Warn, "warn");
+			SetFunction(state, Error, "error");
+			SetFunction(state, Trace, "trace");
+		    lua_setglobal(state, "log");
+		}
+	};
+
+	Logging _Logging;
+}

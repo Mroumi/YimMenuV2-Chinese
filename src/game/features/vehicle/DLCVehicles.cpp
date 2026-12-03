@@ -1,1 +1,55 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1NjcmlwdFBhdGNoZXMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCWNsYXNzIERMQ1ZlaGljbGVzIDogcHVibGljIEJvb2xDb21tYW5kCgl7CgkJdXNpbmcgQm9vbENvbW1hbmQ6OkJvb2xDb21tYW5kOwoKCQlTY3JpcHRQYXRjaCBtX1ZlaGljbGVQT1NJWFBhdGNoe307CgkJU2NyaXB0UGF0Y2ggbV9HZXRWZWhpY2xlUHJpY2VQYXRjaHt9OwoJCVNjcmlwdFBhdGNoIG1fQnV5VmVoaWNsZVBhdGNoe307CgoJCXZpcnR1YWwgdm9pZCBPbkVuYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlpZiAoIW1fVmVoaWNsZVBPU0lYUGF0Y2gpCgkJCXsKCQkJCW1fVmVoaWNsZVBPU0lYUGF0Y2ggPSBTY3JpcHRQYXRjaGVzOjpBZGRQYXRjaCgiYXBwaW50ZXJuZXQiX0osIFNjcmlwdFBvaW50ZXIoIlZlaGljbGVQT1NJWFBhdGNoIiwgIjU5ID8gPyA3MiAyRSAwMiAwMSIpLCB7MHgyQiwgMHgwMCwgMHgwMH0pOwoJCQl9CgkJCW1fVmVoaWNsZVBPU0lYUGF0Y2gtPkVuYWJsZSgpOwoKCQkJaWYgKCFtX0dldFZlaGljbGVQcmljZVBhdGNoKQoJCQl7CgkJCQltX0dldFZlaGljbGVQcmljZVBhdGNoID0gU2NyaXB0UGF0Y2hlczo6QWRkUGF0Y2goImFwcGludGVybmV0Il9KLCBTY3JpcHRQb2ludGVyKCJHZXRWZWhpY2xlUHJpY2VQYXRjaCIsICI1NiA/ID8gNzAgMkUgMDQgMDEgMzggMDEiKSwgezB4NTV9KTsKCQkJfQoJCQltX0dldFZlaGljbGVQcmljZVBhdGNoLT5FbmFibGUoKTsKCgkJCWlmICghbV9CdXlWZWhpY2xlUGF0Y2gpCgkJCXsKCQkJCW1fQnV5VmVoaWNsZVBhdGNoID0gU2NyaXB0UGF0Y2hlczo6QWRkUGF0Y2goImFwcGludGVybmV0Il9KLCBTY3JpcHRQb2ludGVyKCJCdXlWZWhpY2xlUGF0Y2giLCAiNUQgPyA/ID8gMDYgNTYgPyA/IDM4IDAwIDI1ID8gNTAiKS5BZGQoNSksIHsweDU1fSk7CgkJCX0KCQkJbV9CdXlWZWhpY2xlUGF0Y2gtPkVuYWJsZSgpOwoJCX0KCgkJdmlydHVhbCB2b2lkIE9uRGlzYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlpZiAobV9WZWhpY2xlUE9TSVhQYXRjaCkKCQkJewoJCQkJbV9WZWhpY2xlUE9TSVhQYXRjaC0+RGlzYWJsZSgpOwoJCQl9CgoJCQlpZiAobV9HZXRWZWhpY2xlUHJpY2VQYXRjaCkKCQkJewoJCQkJbV9HZXRWZWhpY2xlUHJpY2VQYXRjaC0+RGlzYWJsZSgpOwoJCQl9CgoJCQlpZiAobV9CdXlWZWhpY2xlUGF0Y2gpCgkJCXsKCQkJCW1fQnV5VmVoaWNsZVBhdGNoLT5EaXNhYmxlKCk7CgkJCX0KCQl9Cgl9OwoKCXN0YXRpYyBETENWZWhpY2xlcyBfRExDVmVoaWNsZXN7ImRsY3ZlaGljbGVzIiwgIuWQr+eUqOaJgOaciSBETEMg6L295YW3IiwgIuWcqOe9keermeS4iuWQr+eUqOaJgOaciSBETEMg6L295YW344CCIn07Cn0=
+﻿#include "core/commands/BoolCommand.hpp"
+#include "game/backend/ScriptPatches.hpp"
+
+namespace YimMenu::Features
+{
+	class DLCVehicles : public BoolCommand
+	{
+		using BoolCommand::BoolCommand;
+
+		ScriptPatch m_VehiclePOSIXPatch{};
+		ScriptPatch m_GetVehiclePricePatch{};
+		ScriptPatch m_BuyVehiclePatch{};
+
+		virtual void OnEnable() override
+		{
+			if (!m_VehiclePOSIXPatch)
+			{
+				m_VehiclePOSIXPatch = ScriptPatches::AddPatch("appinternet"_J, ScriptPointer("VehiclePOSIXPatch", "59 ? ? 72 2E 02 01"), {0x2B, 0x00, 0x00});
+			}
+			m_VehiclePOSIXPatch->Enable();
+
+			if (!m_GetVehiclePricePatch)
+			{
+				m_GetVehiclePricePatch = ScriptPatches::AddPatch("appinternet"_J, ScriptPointer("GetVehiclePricePatch", "56 ? ? 70 2E 04 01 38 01"), {0x55});
+			}
+			m_GetVehiclePricePatch->Enable();
+
+			if (!m_BuyVehiclePatch)
+			{
+				m_BuyVehiclePatch = ScriptPatches::AddPatch("appinternet"_J, ScriptPointer("BuyVehiclePatch", "5D ? ? ? 06 56 ? ? 38 00 25 ? 50").Add(5), {0x55});
+			}
+			m_BuyVehiclePatch->Enable();
+		}
+
+		virtual void OnDisable() override
+		{
+			if (m_VehiclePOSIXPatch)
+			{
+				m_VehiclePOSIXPatch->Disable();
+			}
+
+			if (m_GetVehiclePricePatch)
+			{
+				m_GetVehiclePricePatch->Disable();
+			}
+
+			if (m_BuyVehiclePatch)
+			{
+				m_BuyVehiclePatch->Disable();
+			}
+		}
+	};
+
+	static DLCVehicles _DLCVehicles{"dlcvehicles", "启用所有 DLC 载具", "在网站上启用所有 DLC 载具。"};
+}

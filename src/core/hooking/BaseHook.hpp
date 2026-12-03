@@ -1,1 +1,66 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8c3RyaW5nX3ZpZXc+DQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgQmFzZUhvb2sNCgl7DQoJcHJpdmF0ZToNCgkJY29uc3Qgc3RkOjpzdHJpbmdfdmlldyBtX05hbWU7DQoNCglwcm90ZWN0ZWQ6DQoJCWJvb2wgbV9FbmFibGVkOw0KDQoJcHVibGljOg0KCQlCYXNlSG9vayhjb25zdCBzdGQ6OnN0cmluZ192aWV3IG5hbWUpOw0KCQl2aXJ0dWFsIH5CYXNlSG9vaygpID0gZGVmYXVsdDsNCgkJQmFzZUhvb2soY29uc3QgQmFzZUhvb2smKSA9IGRlbGV0ZTsNCgkJQmFzZUhvb2soQmFzZUhvb2smJikgbm9leGNlcHQgPSBkZWxldGU7DQoJCUJhc2VIb29rJiBvcGVyYXRvcj0oY29uc3QgQmFzZUhvb2smKSA9IGRlbGV0ZTsNCgkJQmFzZUhvb2smIG9wZXJhdG9yPShCYXNlSG9vayYmKSBub2V4Y2VwdCA9IGRlbGV0ZTsNCg0KCQljb25zdCBzdGQ6OnN0cmluZ192aWV3IE5hbWUoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gbV9OYW1lOw0KCQl9DQoJCWlubGluZSBib29sIElzRW5hYmxlZCgpIGNvbnN0DQoJCXsNCgkJCXJldHVybiBtX0VuYWJsZWQ7DQoJCX0NCg0KCQl2aXJ0dWFsIGJvb2wgRW5hYmxlKCkgPSAwOw0KCQl2aXJ0dWFsIGJvb2wgRGlzYWJsZSgpID0gMDsNCg0KCXB1YmxpYzoNCgkJdGVtcGxhdGU8YXV0byBIb29rRnVuYz4NCgkJc3RydWN0IEhvb2tIZWxwZXINCgkJew0KCQkJaW5saW5lIHN0YXRpYyBCYXNlSG9vayogbV9Ib29rOw0KCQl9Ow0KDQoJCXRlbXBsYXRlPGF1dG8gSG9va0Z1bmM+DQoJCWlubGluZSBzdGF0aWMgdm9pZCBBZGQoQmFzZUhvb2sqIGhvb2spOw0KCQl0ZW1wbGF0ZTxhdXRvIEhvb2tGdW5jLCB0eXBlbmFtZSBUPg0KCQlpbmxpbmUgc3RhdGljIFQqIEdldCgpOw0KDQoJCXN0YXRpYyBzdGQ6OnZlY3RvcjxCYXNlSG9vayo+JiBIb29rcygpOw0KDQoJCXN0YXRpYyB2b2lkIEVuYWJsZUFsbCgpOw0KCQlzdGF0aWMgdm9pZCBEaXNhYmxlQWxsKCk7DQoNCglwcml2YXRlOg0KCQlpbmxpbmUgc3RhdGljIHN0ZDo6dmVjdG9yPEJhc2VIb29rKj4gbV9Ib29rczsNCgl9Ow0KDQoJdGVtcGxhdGU8YXV0byBIb29rRnVuYz4NCglpbmxpbmUgdm9pZCBCYXNlSG9vazo6QWRkKEJhc2VIb29rKiBob29rKQ0KCXsNCgkJSG9va0hlbHBlcjxIb29rRnVuYz46Om1fSG9vayA9IGhvb2s7DQoJfQ0KDQoJdGVtcGxhdGU8YXV0byBIb29rRnVuYywgdHlwZW5hbWUgVD4NCglpbmxpbmUgVCogQmFzZUhvb2s6OkdldCgpDQoJew0KCQlyZXR1cm4gcmVpbnRlcnByZXRfY2FzdDxUKj4oSG9va0hlbHBlcjxIb29rRnVuYz46Om1fSG9vayk7DQoJfQ0KfQ0K
+#pragma once
+#include <string_view>
+
+namespace YimMenu
+{
+	class BaseHook
+	{
+	private:
+		const std::string_view m_Name;
+
+	protected:
+		bool m_Enabled;
+
+	public:
+		BaseHook(const std::string_view name);
+		virtual ~BaseHook() = default;
+		BaseHook(const BaseHook&) = delete;
+		BaseHook(BaseHook&&) noexcept = delete;
+		BaseHook& operator=(const BaseHook&) = delete;
+		BaseHook& operator=(BaseHook&&) noexcept = delete;
+
+		const std::string_view Name() const
+		{
+			return m_Name;
+		}
+		inline bool IsEnabled() const
+		{
+			return m_Enabled;
+		}
+
+		virtual bool Enable() = 0;
+		virtual bool Disable() = 0;
+
+	public:
+		template<auto HookFunc>
+		struct HookHelper
+		{
+			inline static BaseHook* m_Hook;
+		};
+
+		template<auto HookFunc>
+		inline static void Add(BaseHook* hook);
+		template<auto HookFunc, typename T>
+		inline static T* Get();
+
+		static std::vector<BaseHook*>& Hooks();
+
+		static void EnableAll();
+		static void DisableAll();
+
+	private:
+		inline static std::vector<BaseHook*> m_Hooks;
+	};
+
+	template<auto HookFunc>
+	inline void BaseHook::Add(BaseHook* hook)
+	{
+		HookHelper<HookFunc>::m_Hook = hook;
+	}
+
+	template<auto HookFunc, typename T>
+	inline T* BaseHook::Get()
+	{
+		return reinterpret_cast<T*>(HookHelper<HookFunc>::m_Hook);
+	}
+}

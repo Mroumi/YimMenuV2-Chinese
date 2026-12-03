@@ -1,1 +1,72 @@
-77u/I3ByYWdtYSBvbmNlCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0Jvb2xDb21tYW5kLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29sb3JDb21tYW5kLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvSW50Q29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0xpc3RDb21tYW5kLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL1N0cmluZ0NvbW1hbmQuaHBwIgojaW5jbHVkZSAiY29yZS91dGlsL01hdGguaHBwIgojaW5jbHVkZSAiY29yZS91dGlsL1JhaW5ib3dDb2xvci5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9FbnRpdHkuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvTmF0aXZlcy5ocHAiCiNpbmNsdWRlICJ0eXBlcy9wYWQvQ29udHJvbGxlcklucHV0cy5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJZW51bSBjbGFzcyBDdXN0b21XZWFwb25zCgl7CgkJQ0FHRV9HVU4sCgkJREVMRVRFX0dVTiwKCQlHUkFWSVRZX0dVTiwKCQlTVEVBTF9WRUhJQ0xFX0dVTiwKCQlSRVBBSVJfR1VOLAoJCVZFSElDTEVfR1VOLAoJCVRFTEVQT1JUX0dVTiwKCQlQQUlOVF9HVU4KCX07CgoJc3RhdGljIGNvbnN0IENvbnRyb2xsZXJJbnB1dHMgYXR0YWNrQ29udHJvbHNbXSA9IHsKCQlDb250cm9sbGVySW5wdXRzOjpJTlBVVF9XRUFQT05fV0hFRUxfTkVYVCwKCQlDb250cm9sbGVySW5wdXRzOjpJTlBVVF9XRUFQT05fV0hFRUxfUFJFViwKCQlDb250cm9sbGVySW5wdXRzOjpJTlBVVF9BVFRBQ0ssCgkJQ29udHJvbGxlcklucHV0czo6SU5QVVRfQVRUQUNLMiwKCQlDb250cm9sbGVySW5wdXRzOjpJTlBVVF9WRUhfQVRUQUNLLAoJCUNvbnRyb2xsZXJJbnB1dHM6OklOUFVUX1ZFSF9BVFRBQ0syLAoJCUNvbnRyb2xsZXJJbnB1dHM6OklOUFVUX1ZFSF9QQVNTRU5HRVJfQVRUQUNLLAoJCUNvbnRyb2xsZXJJbnB1dHM6OklOUFVUX1ZFSF9GTFlfQVRUQUNLLAoJCUNvbnRyb2xsZXJJbnB1dHM6OklOUFVUX1ZFSF9GTFlfQVRUQUNLMiwKCX07CgoJc3RhdGljIHN0ZDo6dmVjdG9yPHN0ZDo6cGFpcjxpbnQsIGNvbnN0IGNoYXIqPj4gZ19DdXN0b21XZWFwb25UeXBlcyA9IHsKCQl7c3RhdGljX2Nhc3Q8aW50PihDdXN0b21XZWFwb25zOjpDQUdFX0dVTiksICLniaLnrLzmnqoifSwKCQl7c3RhdGljX2Nhc3Q8aW50PihDdXN0b21XZWFwb25zOjpERUxFVEVfR1VOKSwgIuWIoOmZpOaeqiJ9LAoJCXtzdGF0aWNfY2FzdDxpbnQ+KEN1c3RvbVdlYXBvbnM6OkdSQVZJVFlfR1VOKSwgIumHjeWKm+aeqiJ9LAoJCXtzdGF0aWNfY2FzdDxpbnQ+KEN1c3RvbVdlYXBvbnM6OlNURUFMX1ZFSElDTEVfR1VOKSwgIuWBt+i9puaeqiJ9LAoJCXtzdGF0aWNfY2FzdDxpbnQ+KEN1c3RvbVdlYXBvbnM6OlJFUEFJUl9HVU4pLCAi5L+u55CG5p6qIn0sCgkJe3N0YXRpY19jYXN0PGludD4oQ3VzdG9tV2VhcG9uczo6VkVISUNMRV9HVU4pLCAi6L295YW35p6qIn0sCgkJe3N0YXRpY19jYXN0PGludD4oQ3VzdG9tV2VhcG9uczo6VEVMRVBPUlRfR1VOKSwgIuS8oOmAgeaeqiJ9LAoJCXtzdGF0aWNfY2FzdDxpbnQ+KEN1c3RvbVdlYXBvbnM6OlBBSU5UX0dVTiksICLllrfmvIbmnqoifSwKCX07CglzdGF0aWMgTGlzdENvbW1hbmQgX0N1c3RvbVdlYXBvblR5cGV7ImN1c3RvbXdlYXBvbnR5cGUiLCAi5q2m5Zmo57G75Z6LIiwgIuimgeS9v+eUqOeahOiHquWumuS5ieatpuWZqOexu+WeiyIsIGdfQ3VzdG9tV2VhcG9uVHlwZXMsIHN0YXRpY19jYXN0PGludD4oQ3VzdG9tV2VhcG9uczo6Q0FHRV9HVU4pfTsKCglzdGF0aWMgc3RkOjp2ZWN0b3I8c3RkOjpwYWlyPGludCwgY29uc3QgY2hhcio+PiBnX1BhaW50R3VuUmFpbmJvd0NvbG9yU3R5bGVzID0gewoJCXtzdGF0aWNfY2FzdDxpbnQ+KFJhaW5ib3dDb2xvclN0eWxlOjpGYWRlKSwgIua4kOWPmCJ9LAoJCXtzdGF0aWNfY2FzdDxpbnQ+KFJhaW5ib3dDb2xvclN0eWxlOjpTcGFzbSksICLnl4nmjJsifQoJfTsKCXN0YXRpYyBMaXN0Q29tbWFuZCBfUGFpbnRHdW5SYWluYm93Q29sb3JTdHlsZXsicGFpbnRndW5yYWluYm93Y29sb3JzdHlsZSIsICLlvanombnpopzoibLmoLflvI8iLCAi5Za35ryG5p6q55qE5b2p6Jm56aKc6Imy5qC35byPIiwgZ19QYWludEd1blJhaW5ib3dDb2xvclN0eWxlcywgc3RhdGljX2Nhc3Q8aW50PihSYWluYm93Q29sb3JTdHlsZTo6RmFkZSl9OwoKCWNsYXNzIEN1c3RvbVdlYXBvbiA6IHB1YmxpYyBMb29wZWRDb21tYW5kCgl7CgkJdXNpbmcgTG9vcGVkQ29tbWFuZDo6TG9vcGVkQ29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uVGljaygpIG92ZXJyaWRlOwoJfTsKCglzdGF0aWMgQ3VzdG9tV2VhcG9uIF9DdXN0b21XZWFwb257ImN1c3RvbXdlYXBvbiIsICLoh6rlrprkuYnmrablmagiLCAi5L+u5pS55q2m5Zmo6IO95YqbIn07CglzdGF0aWMgQm9vbENvbW1hbmQgX0N1c3RvbVdlYXBvbkVuYWJsZWRPbldlYXBvbk91dHsiY3VzdG9td2VhcG9uZW5hYmxlZG9ud2VhcG9ub3V0IiwgIuS7heaMgeaequaXtuWQr+eUqCIsICLku4XlnKjmrablmajmi5Tlh7rml7blkK/nlKjoh6rlrprkuYnmrablmagiLCB0cnVlfTsKCXN0YXRpYyBCb29sQ29tbWFuZCBfR3Jhdml0eUd1bkxhdW5jaE9uUmVsZWFzZXsiZ3Jhdml0eWd1bmxhdW5jaG9ucmVsZWFzZSIsICLph4rmlL7ml7blj5HlsITlrp7kvZMiLCAi6YeK5pS+5pe25Y+R5bCE5a6e5L2TIiwgZmFsc2V9OwoJc3RhdGljIFN0cmluZ0NvbW1hbmQgX1ZlaGljbGVHdW5Nb2RlbHsidmVoaWNsZWd1bm1vZGVsIiwgIui9veWFt+aooeWeiyIsICLovb3lhbfnmoTmqKHlnosifTsKCXN0YXRpYyBDb2xvckNvbW1hbmQgX1BhaW50R3VuQ29sb3J7InBhaW50Z3VuY29sb3IiLCAi5Za35ryG5p6q6aKc6ImyIiwgIuWWt+a8huaequeahOminOiJsiJ9OwoJc3RhdGljIEJvb2xDb21tYW5kIF9QYWludEd1blJhaW5ib3dDb2xvckVuYWJsZWR7InBhaW50Z3VucmFpbmJvd2NvbG9yZW5hYmxlZCIsICLlvanombnpopzoibIiLCAi5Li65Za35ryG5p6q5ZCv55So5b2p6Jm56aKc6ImyIiwgZmFsc2V9OwoJc3RhdGljIEludENvbW1hbmQgX1BhaW50R3VuUmFpbmJvd0NvbG9yU3BlZWR7InBhaW50Z3VucmFpbmJvd2NvbG9yc3BlZWQiLCAi5b2p6Jm56aKc6Imy6YCf5bqmIiwgIuWWt+a8huaequW9qeiZueminOiJsueahOmAn+W6piIsIDEsIDEwLCAxfTsKfQ==
+﻿#pragma once
+#include "core/commands/BoolCommand.hpp"
+#include "core/commands/ColorCommand.hpp"
+#include "core/commands/IntCommand.hpp"
+#include "core/commands/ListCommand.hpp"
+#include "core/commands/LoopedCommand.hpp"
+#include "core/commands/StringCommand.hpp"
+#include "core/util/Math.hpp"
+#include "core/util/RainbowColor.hpp"
+#include "game/gta/Entity.hpp"
+#include "game/gta/Natives.hpp"
+#include "types/pad/ControllerInputs.hpp"
+
+namespace YimMenu::Features
+{
+	enum class CustomWeapons
+	{
+		CAGE_GUN,
+		DELETE_GUN,
+		GRAVITY_GUN,
+		STEAL_VEHICLE_GUN,
+		REPAIR_GUN,
+		VEHICLE_GUN,
+		TELEPORT_GUN,
+		PAINT_GUN
+	};
+
+	static const ControllerInputs attackControls[] = {
+		ControllerInputs::INPUT_WEAPON_WHEEL_NEXT,
+		ControllerInputs::INPUT_WEAPON_WHEEL_PREV,
+		ControllerInputs::INPUT_ATTACK,
+		ControllerInputs::INPUT_ATTACK2,
+		ControllerInputs::INPUT_VEH_ATTACK,
+		ControllerInputs::INPUT_VEH_ATTACK2,
+		ControllerInputs::INPUT_VEH_PASSENGER_ATTACK,
+		ControllerInputs::INPUT_VEH_FLY_ATTACK,
+		ControllerInputs::INPUT_VEH_FLY_ATTACK2,
+	};
+
+	static std::vector<std::pair<int, const char*>> g_CustomWeaponTypes = {
+		{static_cast<int>(CustomWeapons::CAGE_GUN), "牢笼枪"},
+		{static_cast<int>(CustomWeapons::DELETE_GUN), "删除枪"},
+		{static_cast<int>(CustomWeapons::GRAVITY_GUN), "重力枪"},
+		{static_cast<int>(CustomWeapons::STEAL_VEHICLE_GUN), "偷车枪"},
+		{static_cast<int>(CustomWeapons::REPAIR_GUN), "修理枪"},
+		{static_cast<int>(CustomWeapons::VEHICLE_GUN), "载具枪"},
+		{static_cast<int>(CustomWeapons::TELEPORT_GUN), "传送枪"},
+		{static_cast<int>(CustomWeapons::PAINT_GUN), "喷漆枪"},
+	};
+	static ListCommand _CustomWeaponType{"customweapontype", "武器类型", "要使用的自定义武器类型", g_CustomWeaponTypes, static_cast<int>(CustomWeapons::CAGE_GUN)};
+
+	static std::vector<std::pair<int, const char*>> g_PaintGunRainbowColorStyles = {
+		{static_cast<int>(RainbowColorStyle::Fade), "渐变"},
+		{static_cast<int>(RainbowColorStyle::Spasm), "痉挛"}
+	};
+	static ListCommand _PaintGunRainbowColorStyle{"paintgunrainbowcolorstyle", "彩虹颜色样式", "喷漆枪的彩虹颜色样式", g_PaintGunRainbowColorStyles, static_cast<int>(RainbowColorStyle::Fade)};
+
+	class CustomWeapon : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override;
+	};
+
+	static CustomWeapon _CustomWeapon{"customweapon", "自定义武器", "修改武器能力"};
+	static BoolCommand _CustomWeaponEnabledOnWeaponOut{"customweaponenabledonweaponout", "仅持枪时启用", "仅在武器拔出时启用自定义武器", true};
+	static BoolCommand _GravityGunLaunchOnRelease{"gravitygunlaunchonrelease", "释放时发射实体", "释放时发射实体", false};
+	static StringCommand _VehicleGunModel{"vehiclegunmodel", "载具模型", "载具的模型"};
+	static ColorCommand _PaintGunColor{"paintguncolor", "喷漆枪颜色", "喷漆枪的颜色"};
+	static BoolCommand _PaintGunRainbowColorEnabled{"paintgunrainbowcolorenabled", "彩虹颜色", "为喷漆枪启用彩虹颜色", false};
+	static IntCommand _PaintGunRainbowColorSpeed{"paintgunrainbowcolorspeed", "彩虹颜色速度", "喷漆枪彩虹颜色的速度", 1, 10, 1};
+}

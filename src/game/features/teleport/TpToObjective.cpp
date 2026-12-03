@@ -1,1 +1,41 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKI2luY2x1ZGUgInR5cGVzL2JsaXAvQmxpcFNwcml0ZS5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJc3RhdGljIGJvb2wgR2V0QmxpcExvY2F0aW9uT2ZUeXBlKFZlY3RvcjMmIGxvY2F0aW9uLCBpbnQgc3ByaXRlKQoJewoJCUJsaXAgYmxpcCA9IEhVRDo6R0VUX0NMT1NFU1RfQkxJUF9JTkZPX0lEKHNwcml0ZSk7CgkJaWYgKGJsaXApCgkJewoJCQlsb2NhdGlvbiA9IEhVRDo6R0VUX0JMSVBfQ09PUkRTKGJsaXApOwoJCQlsb2NhdGlvbi56ICs9IDEuMGY7CgkJCXJldHVybiB0cnVlOwoJCX0KCQlyZXR1cm4gZmFsc2U7Cgl9CgoJY2xhc3MgVHBUb09iamVjdGl2ZSA6IHB1YmxpYyBDb21tYW5kCgl7CgkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCXsKCQkJc3RhdGljIGNvbnN0ZXhwciBCbGlwU3ByaXRlIHNwcml0ZXNbXSA9IHtCbGlwU3ByaXRlOjpSQURBUl9MRVZFTCwgQmxpcFNwcml0ZTo6UkFEQVJfSElHSEVSLCBCbGlwU3ByaXRlOjpSQURBUl9MT1dFUiwgQmxpcFNwcml0ZTo6UkFEQVJfT0JKRUNUSVZFX0JMVUUsIEJsaXBTcHJpdGU6OlJBREFSX09CSkVDVElWRV9HUkVFTiwgQmxpcFNwcml0ZTo6UkFEQVJfT0JKRUNUSVZFX1JFRCwgQmxpcFNwcml0ZTo6UkFEQVJfT0JKRUNUSVZFX1lFTExPVywgQmxpcFNwcml0ZTo6UkFEQVJfQ09OVFJBQkFORCwgQmxpcFNwcml0ZTo6UkFEQVJfVEFSR0VUX0EsIEJsaXBTcHJpdGU6OlJBREFSX1RBUkdFVF9CLCBCbGlwU3ByaXRlOjpSQURBUl9UQVJHRVRfQywgQmxpcFNwcml0ZTo6UkFEQVJfVEFSR0VUX0QsIEJsaXBTcHJpdGU6OlJBREFSX1RBUkdFVF9FLCBCbGlwU3ByaXRlOjpSQURBUl9UQVJHRVRfRiwgQmxpcFNwcml0ZTo6UkFEQVJfVEFSR0VUX0csIEJsaXBTcHJpdGU6OlJBREFSX1RBUkdFVF9ILCBCbGlwU3ByaXRlOjpSQURBUl9QSUNLVVBfTUFDSElORUdVTn07CgkJCVZlY3RvcjMgbG9jYXRpb247CgkJCWZvciAoY29uc3QgYXV0byBzcHJpdGUgOiBzcHJpdGVzKQoJCQl7CgkJCQlpZiAoR2V0QmxpcExvY2F0aW9uT2ZUeXBlKGxvY2F0aW9uLCBzdGF0aWNfY2FzdDxpbnQ+KHNwcml0ZSkpKQoJCQkJewoJCQkJCVNlbGY6OkdldFBlZCgpLlRlbGVwb3J0VG8obG9jYXRpb24pOwoJCQkJCXJldHVybjsKCQkJCX0KCQkJfQoJCX0KCX07CgoJc3RhdGljIFRwVG9PYmplY3RpdmUgX1RwVG9PYmplY3RpdmV7InRwdG9vYmplY3RpdmUiLCAi5Lyg6YCB5Yiw55uu5qCH54K5IiwgIuWwhuS9oOS8oOmAgeWIsOebruagh+eCuSJ9Owp9Cg==
+﻿#include "core/commands/Command.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+#include "types/blip/BlipSprite.hpp"
+
+namespace YimMenu::Features
+{
+	static bool GetBlipLocationOfType(Vector3& location, int sprite)
+	{
+		Blip blip = HUD::GET_CLOSEST_BLIP_INFO_ID(sprite);
+		if (blip)
+		{
+			location = HUD::GET_BLIP_COORDS(blip);
+			location.z += 1.0f;
+			return true;
+		}
+		return false;
+	}
+
+	class TpToObjective : public Command
+	{
+		using Command::Command;
+
+
+		virtual void OnCall() override
+		{
+			static constexpr BlipSprite sprites[] = {BlipSprite::RADAR_LEVEL, BlipSprite::RADAR_HIGHER, BlipSprite::RADAR_LOWER, BlipSprite::RADAR_OBJECTIVE_BLUE, BlipSprite::RADAR_OBJECTIVE_GREEN, BlipSprite::RADAR_OBJECTIVE_RED, BlipSprite::RADAR_OBJECTIVE_YELLOW, BlipSprite::RADAR_CONTRABAND, BlipSprite::RADAR_TARGET_A, BlipSprite::RADAR_TARGET_B, BlipSprite::RADAR_TARGET_C, BlipSprite::RADAR_TARGET_D, BlipSprite::RADAR_TARGET_E, BlipSprite::RADAR_TARGET_F, BlipSprite::RADAR_TARGET_G, BlipSprite::RADAR_TARGET_H, BlipSprite::RADAR_PICKUP_MACHINEGUN};
+			Vector3 location;
+			for (const auto sprite : sprites)
+			{
+				if (GetBlipLocationOfType(location, static_cast<int>(sprite)))
+				{
+					Self::GetPed().TeleportTo(location);
+					return;
+				}
+			}
+		}
+	};
+
+	static TpToObjective _TpToObjective{"tptoobjective", "传送到目标点", "将你传送到目标点"};
+}

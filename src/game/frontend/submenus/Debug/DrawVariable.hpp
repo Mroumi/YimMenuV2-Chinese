@@ -1,1 +1,9 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1NhdmVkVmFyaWFibGVzLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglleHRlcm4gdm9pZCBEcmF3U2F2ZWRWYXJpYWJsZUVkaXQoY29uc3QgU2F2ZWRWYXJpYWJsZUJhc2UmIHZhciwgdm9pZCogdmFsdWUpOw0KCWV4dGVybiB2b2lkIERyYXdTYXZlZFZhcmlhYmxlUHJldmlldyhjb25zdCBTYXZlZFZhcmlhYmxlQmFzZSYgdmFyLCB2b2lkKiB2YWx1ZSk7DQoJZXh0ZXJuIHZvaWQgRHJhd1NhdmVkVmFyaWFibGUoU2F2ZWRWYXJpYWJsZUJhc2UmIHZhcik7DQp9
+#pragma once
+#include "game/backend/SavedVariables.hpp"
+
+namespace YimMenu
+{
+	extern void DrawSavedVariableEdit(const SavedVariableBase& var, void* value);
+	extern void DrawSavedVariablePreview(const SavedVariableBase& var, void* value);
+	extern void DrawSavedVariable(SavedVariableBase& var);
+}

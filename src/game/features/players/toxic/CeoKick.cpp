@@ -1,1 +1,25 @@
-77u/I2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvU2NyaXB0RXZlbnQuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCWNsYXNzIENlb0tpY2sgOiBwdWJsaWMgUGxheWVyQ29tbWFuZAoJewoJCXVzaW5nIFBsYXllckNvbW1hbmQ6OlBsYXllckNvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoUGxheWVyIHBsYXllcikgb3ZlcnJpZGUKCQl7CgkJCU9uQ2FsbChzdGQ6OnZlY3RvcntwbGF5ZXJ9KTsKCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoY29uc3Qgc3RkOjp2ZWN0b3I8UGxheWVyPiYgcGxheWVycykgb3ZlcnJpZGUKCQl7CgkJCVNDUklQVF9FVkVOVF9LSUNLX0ZST01fQ0VPIG1lc3NhZ2U7CgkJCWZvciAoYXV0byYgcGxheWVyIDogcGxheWVycykKCQkJCW1lc3NhZ2UuU2V0UGxheWVyKHBsYXllci5HZXRJZCgpKTsKCQkJbWVzc2FnZS5TZW5kKCk7CgkJfQoJfTsKCglzdGF0aWMgQ2VvS2ljayBfQ2VvS2lja3siY2Vva2ljayIsICJDRU8g6Lii5Ye6IiwgIuWwhueOqeWutuS7juWFtue7hOe7h+aIluaRqeaJmOW4ruS4rei4ouWHuiJ9Owp9
+﻿#include "game/commands/PlayerCommand.hpp"
+#include "types/script/ScriptEvent.hpp"
+
+namespace YimMenu::Features
+{
+	class CeoKick : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+
+		virtual void OnCall(Player player) override
+		{
+			OnCall(std::vector{player});
+		}
+
+		virtual void OnCall(const std::vector<Player>& players) override
+		{
+			SCRIPT_EVENT_KICK_FROM_CEO message;
+			for (auto& player : players)
+				message.SetPlayer(player.GetId());
+			message.Send();
+		}
+	};
+
+	static CeoKick _CeoKick{"ceokick", "CEO 踢出", "将玩家从其组织或摩托帮中踢出"};
+}

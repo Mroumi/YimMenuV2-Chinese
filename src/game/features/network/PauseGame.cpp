@@ -1,1 +1,22 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9wb2ludGVycy9Qb2ludGVycy5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgUGF1c2VHYW1lIDogcHVibGljIEJvb2xDb21tYW5kCgl7CgkJdXNpbmcgQm9vbENvbW1hbmQ6OkJvb2xDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25FbmFibGUoKSBvdmVycmlkZQoJCXsKCQkJUG9pbnRlcnMuQWxsb3dQYXVzaW5nSW5TZXNzaW9uUGF0Y2gtPkFwcGx5KCk7CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25EaXNhYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCVBvaW50ZXJzLkFsbG93UGF1c2luZ0luU2Vzc2lvblBhdGNoLT5SZXN0b3JlKCk7CgkJfQoJfTsKCglzdGF0aWMgUGF1c2VHYW1lIF9QYXVzZUdhbWV7InBhdXNlZ2FtZSIsICLmmoLlgZzmuLjmiI8iLCAi5YWB6K645L2g5Zyo57q/5LiK5pqC5YGc5ri45oiP77yI5LuF5pys5Zyw77yJ44CCIn07Cn0=
+﻿#include "core/commands/BoolCommand.hpp"
+#include "game/pointers/Pointers.hpp"
+
+namespace YimMenu::Features
+{
+	class PauseGame : public BoolCommand
+	{
+		using BoolCommand::BoolCommand;
+
+		virtual void OnEnable() override
+		{
+			Pointers.AllowPausingInSessionPatch->Apply();
+		}
+
+		virtual void OnDisable() override
+		{
+			Pointers.AllowPausingInSessionPatch->Restore();
+		}
+	};
+
+	static PauseGame _PauseGame{"pausegame", "暂停游戏", "允许你在线上暂停游戏（仅本地）。"};
+}

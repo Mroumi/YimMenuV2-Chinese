@@ -1,1 +1,199 @@
-I2luY2x1ZGUgIkx1YUNvbW1hbmRzLmhwcCINCiNpbmNsdWRlICJMdWFTY3JpcHQuaHBwIg0KI2luY2x1ZGUgIkx1YVVzZXJJbnRlcmZhY2UuaHBwIg0KI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZHMuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCXN0YXRpYyB2b2lkIFVucmVmSWZWYWxpZChMdWFVc2VySW50ZXJmYWNlKiBpZmFjZSwgaW50IHJlZikNCgl7DQoJCWlmIChyZWYgPT0gTFVBX05PUkVGIHx8ICFpZmFjZSkNCgkJCXJldHVybjsNCgkJYXV0byogc2NyaXB0ID0gaWZhY2UtPkdldFNjcmlwdCgpOw0KCQlpZiAoIXNjcmlwdCkNCgkJCXJldHVybjsNCgkJYXV0byogc3RhdGUgPSBzY3JpcHQtPkdldFN0YXRlKCk7DQoJCWlmICghc3RhdGUpDQoJCQlyZXR1cm47DQoJCWx1YUxfdW5yZWYoc3RhdGUsIExVQV9SRUdJU1RSWUlOREVYLCByZWYpOw0KCX0NCg0KCUx1YUNvbW1hbmQ6Okx1YUNvbW1hbmQoTHVhVXNlckludGVyZmFjZSogaWZhY2UsIHN0ZDo6c3RyaW5nIG5hbWUsIHN0ZDo6c3RyaW5nIGxhYmVsLCBzdGQ6OnN0cmluZyBkZXNjcmlwdGlvbiwgaW50IG9uX2NhbGwpIDoNCgkgICAgQ29tbWFuZChzdGQ6Om1vdmUobmFtZSksIHN0ZDo6bW92ZShsYWJlbCksIHN0ZDo6bW92ZShkZXNjcmlwdGlvbikpLA0KCSAgICBtX0ludGVyZmFjZShpZmFjZSksDQoJICAgIG1fT25DYWxsKG9uX2NhbGwpDQoJew0KCX0NCg0KCUx1YUNvbW1hbmQ6On5MdWFDb21tYW5kKCkNCgl7DQoJCUNvbW1hbmRzOjpSZW1vdmVDb21tYW5kKHRoaXMpOw0KCQlVbnJlZklmVmFsaWQobV9JbnRlcmZhY2UsIG1fT25DYWxsKTsNCgl9DQoNCgl2b2lkIEx1YUNvbW1hbmQ6Ok9uQ2FsbCgpDQoJew0KCQlpZiAobV9JbnRlcmZhY2UgJiYgbV9PbkNhbGwgIT0gTFVBX05PUkVGKQ0KCQkJbV9JbnRlcmZhY2UtPlF1ZXVlQ29yb3V0aW5lKG1fT25DYWxsLCBmYWxzZSk7DQoJfQ0KDQoJTHVhQm9vbENvbW1hbmQ6Okx1YUJvb2xDb21tYW5kKEx1YVVzZXJJbnRlcmZhY2UqIGlmYWNlLCBzdGQ6OnN0cmluZyBuYW1lLCBzdGQ6OnN0cmluZyBsYWJlbCwgc3RkOjpzdHJpbmcgZGVzY3JpcHRpb24sIGJvb2wgZGVmYXVsdF92YWx1ZSwgaW50IG9uX2VuYWJsZSwgaW50IG9uX2Rpc2FibGUpIDoNCgkgICAgQm9vbENvbW1hbmQoc3RkOjptb3ZlKG5hbWUpLCBzdGQ6Om1vdmUobGFiZWwpLCBzdGQ6Om1vdmUoZGVzY3JpcHRpb24pLCBkZWZhdWx0X3ZhbHVlKSwNCgkgICAgbV9JbnRlcmZhY2UoaWZhY2UpLA0KCSAgICBtX09uRW5hYmxlKG9uX2VuYWJsZSksDQoJICAgIG1fT25EaXNhYmxlKG9uX2Rpc2FibGUpDQoJew0KCX0NCg0KCUx1YUJvb2xDb21tYW5kOjp+THVhQm9vbENvbW1hbmQoKQ0KCXsNCgkJQ29tbWFuZHM6OlJlbW92ZUNvbW1hbmQodGhpcyk7DQoJCVVucmVmSWZWYWxpZChtX0ludGVyZmFjZSwgbV9PbkVuYWJsZSk7DQoJCVVucmVmSWZWYWxpZChtX0ludGVyZmFjZSwgbV9PbkRpc2FibGUpOw0KCX0NCg0KCXZvaWQgTHVhQm9vbENvbW1hbmQ6Ok9uRW5hYmxlKCkNCgl7DQoJCWlmIChtX0ludGVyZmFjZSAmJiBtX09uRW5hYmxlICE9IExVQV9OT1JFRikNCgkJCW1fSW50ZXJmYWNlLT5RdWV1ZUNvcm91dGluZShtX09uRW5hYmxlLCB0cnVlKTsNCgl9DQoNCgl2b2lkIEx1YUJvb2xDb21tYW5kOjpPbkRpc2FibGUoKQ0KCXsNCgkJaWYgKG1fSW50ZXJmYWNlICYmIG1fT25EaXNhYmxlICE9IExVQV9OT1JFRikNCgkJCW1fSW50ZXJmYWNlLT5RdWV1ZUNvcm91dGluZShtX09uRGlzYWJsZSwgdHJ1ZSk7DQoJfQ0KDQoJTHVhTG9vcGVkQ29tbWFuZDo6THVhTG9vcGVkQ29tbWFuZChMdWFVc2VySW50ZXJmYWNlKiBpZmFjZSwgc3RkOjpzdHJpbmcgbmFtZSwgc3RkOjpzdHJpbmcgbGFiZWwsIHN0ZDo6c3RyaW5nIGRlc2NyaXB0aW9uLCBpbnQgb25fdGljaywgaW50IG9uX2VuYWJsZSwgaW50IG9uX2Rpc2FibGUpIDoNCgkgICAgTG9vcGVkQ29tbWFuZChzdGQ6Om1vdmUobmFtZSksIHN0ZDo6bW92ZShsYWJlbCksIHN0ZDo6bW92ZShkZXNjcmlwdGlvbikpLA0KCSAgICBtX0ludGVyZmFjZShpZmFjZSksDQoJICAgIG1fT25UaWNrKG9uX3RpY2spLA0KCSAgICBtX09uRW5hYmxlKG9uX2VuYWJsZSksDQoJICAgIG1fT25EaXNhYmxlKG9uX2Rpc2FibGUpDQoJew0KCX0NCg0KCUx1YUxvb3BlZENvbW1hbmQ6On5MdWFMb29wZWRDb21tYW5kKCkNCgl7DQoJCWlmIChtX1RpY2tSZWdpc3RlcmVkICYmIG1fSW50ZXJmYWNlICYmIG1fT25UaWNrICE9IExVQV9OT1JFRikNCgkJCW1fSW50ZXJmYWNlLT5SZW1vdmVUaWNrRnVuY3Rpb24obV9PblRpY2spOw0KDQoJCUNvbW1hbmRzOjpSZW1vdmVDb21tYW5kKHRoaXMpOw0KDQoJCVVucmVmSWZWYWxpZChtX0ludGVyZmFjZSwgbV9PblRpY2spOw0KCQlVbnJlZklmVmFsaWQobV9JbnRlcmZhY2UsIG1fT25FbmFibGUpOw0KCQlVbnJlZklmVmFsaWQobV9JbnRlcmZhY2UsIG1fT25EaXNhYmxlKTsNCgl9DQoNCgl2b2lkIEx1YUxvb3BlZENvbW1hbmQ6Ok9uRW5hYmxlKCkNCgl7DQoJCWlmICghbV9JbnRlcmZhY2UpDQoJCQlyZXR1cm47DQoNCgkJaWYgKG1fT25UaWNrICE9IExVQV9OT1JFRiAmJiAhbV9UaWNrUmVnaXN0ZXJlZCkNCgkJew0KCQkJbV9JbnRlcmZhY2UtPkFkZFRpY2tGdW5jdGlvbihtX09uVGljayk7DQoJCQltX1RpY2tSZWdpc3RlcmVkID0gdHJ1ZTsNCgkJfQ0KCQlpZiAobV9PbkVuYWJsZSAhPSBMVUFfTk9SRUYpDQoJCQltX0ludGVyZmFjZS0+UXVldWVDb3JvdXRpbmUobV9PbkVuYWJsZSwgdHJ1ZSk7DQoJfQ0KDQoJdm9pZCBMdWFMb29wZWRDb21tYW5kOjpPbkRpc2FibGUoKQ0KCXsNCgkJaWYgKCFtX0ludGVyZmFjZSkNCgkJCXJldHVybjsNCg0KCQlpZiAobV9UaWNrUmVnaXN0ZXJlZCkNCgkJew0KCQkJbV9JbnRlcmZhY2UtPlJlbW92ZVRpY2tGdW5jdGlvbihtX09uVGljayk7DQoJCQltX1RpY2tSZWdpc3RlcmVkID0gZmFsc2U7DQoJCX0NCgkJaWYgKG1fT25EaXNhYmxlICE9IExVQV9OT1JFRikNCgkJCW1fSW50ZXJmYWNlLT5RdWV1ZUNvcm91dGluZShtX09uRGlzYWJsZSwgdHJ1ZSk7DQoJfQ0KDQoJTHVhSW50Q29tbWFuZDo6THVhSW50Q29tbWFuZChMdWFVc2VySW50ZXJmYWNlKiBpZmFjZSwgc3RkOjpzdHJpbmcgbmFtZSwgc3RkOjpzdHJpbmcgbGFiZWwsIHN0ZDo6c3RyaW5nIGRlc2NyaXB0aW9uLCBzdGQ6Om9wdGlvbmFsPGludD4gbWluLCBzdGQ6Om9wdGlvbmFsPGludD4gbWF4LCBpbnQgZGVmYXVsdF92YWx1ZSwgaW50IG9uX2NoYW5nZSkgOg0KCSAgICBJbnRDb21tYW5kKHN0ZDo6bW92ZShuYW1lKSwgc3RkOjptb3ZlKGxhYmVsKSwgc3RkOjptb3ZlKGRlc2NyaXB0aW9uKSwgbWluLCBtYXgsIGRlZmF1bHRfdmFsdWUpLA0KCSAgICBtX0ludGVyZmFjZShpZmFjZSksDQoJICAgIG1fT25DaGFuZ2Uob25fY2hhbmdlKQ0KCXsNCgl9DQoNCglMdWFJbnRDb21tYW5kOjp+THVhSW50Q29tbWFuZCgpDQoJew0KCQlDb21tYW5kczo6UmVtb3ZlQ29tbWFuZCh0aGlzKTsNCgkJVW5yZWZJZlZhbGlkKG1fSW50ZXJmYWNlLCBtX09uQ2hhbmdlKTsNCgl9DQoNCgl2b2lkIEx1YUludENvbW1hbmQ6Ok9uQ2hhbmdlKCkNCgl7DQoJCWlmIChtX0ludGVyZmFjZSAmJiBtX09uQ2hhbmdlICE9IExVQV9OT1JFRikNCgkJew0KCQkJQ2FsbGJhY2tBcmcgYXJnOw0KCQkJYXJnLmtpbmQgPSBDYWxsYmFja0FyZzo6S2luZDo6SW50Ow0KCQkJYXJnLmkgICAgPSBHZXRTdGF0ZSgpOw0KCQkJbV9JbnRlcmZhY2UtPlF1ZXVlQ29yb3V0aW5lKG1fT25DaGFuZ2UsIHRydWUsIGFyZyk7DQoJCX0NCgl9DQoNCglMdWFGbG9hdENvbW1hbmQ6Okx1YUZsb2F0Q29tbWFuZChMdWFVc2VySW50ZXJmYWNlKiBpZmFjZSwgc3RkOjpzdHJpbmcgbmFtZSwgc3RkOjpzdHJpbmcgbGFiZWwsIHN0ZDo6c3RyaW5nIGRlc2NyaXB0aW9uLCBzdGQ6Om9wdGlvbmFsPGZsb2F0PiBtaW4sIHN0ZDo6b3B0aW9uYWw8ZmxvYXQ+IG1heCwgZmxvYXQgZGVmYXVsdF92YWx1ZSwgaW50IG9uX2NoYW5nZSkgOg0KCSAgICBGbG9hdENvbW1hbmQoc3RkOjptb3ZlKG5hbWUpLCBzdGQ6Om1vdmUobGFiZWwpLCBzdGQ6Om1vdmUoZGVzY3JpcHRpb24pLCBtaW4sIG1heCwgZGVmYXVsdF92YWx1ZSksDQoJICAgIG1fSW50ZXJmYWNlKGlmYWNlKSwNCgkgICAgbV9PbkNoYW5nZShvbl9jaGFuZ2UpDQoJew0KCX0NCg0KCUx1YUZsb2F0Q29tbWFuZDo6fkx1YUZsb2F0Q29tbWFuZCgpDQoJew0KCQlDb21tYW5kczo6UmVtb3ZlQ29tbWFuZCh0aGlzKTsNCgkJVW5yZWZJZlZhbGlkKG1fSW50ZXJmYWNlLCBtX09uQ2hhbmdlKTsNCgl9DQoNCgl2b2lkIEx1YUZsb2F0Q29tbWFuZDo6T25DaGFuZ2UoKQ0KCXsNCgkJaWYgKG1fSW50ZXJmYWNlICYmIG1fT25DaGFuZ2UgIT0gTFVBX05PUkVGKQ0KCQl7DQoJCQlDYWxsYmFja0FyZyBhcmc7DQoJCQlhcmcua2luZCA9IENhbGxiYWNrQXJnOjpLaW5kOjpOdW1iZXI7DQoJCQlhcmcubiAgICA9IEdldFN0YXRlKCk7DQoJCQltX0ludGVyZmFjZS0+UXVldWVDb3JvdXRpbmUobV9PbkNoYW5nZSwgdHJ1ZSwgYXJnKTsNCgkJfQ0KCX0NCg0KCUx1YUxpc3RDb21tYW5kOjpMdWFMaXN0Q29tbWFuZChMdWFVc2VySW50ZXJmYWNlKiBpZmFjZSwgc3RkOjpzdHJpbmcgbmFtZSwgc3RkOjpzdHJpbmcgbGFiZWwsIHN0ZDo6c3RyaW5nIGRlc2NyaXB0aW9uLCBzdGQ6OnZlY3RvcjxzdGQ6OnBhaXI8aW50LCBzdGQ6OnN0cmluZz4+IGVudHJpZXMsIGludCBkZWZhdWx0X3ZhbHVlLCBpbnQgb25fY2hhbmdlKSA6DQoJICAgIExpc3RDb21tYW5kKHN0ZDo6bW92ZShuYW1lKSwgc3RkOjptb3ZlKGxhYmVsKSwgc3RkOjptb3ZlKGRlc2NyaXB0aW9uKSwge30sIGRlZmF1bHRfdmFsdWUpLA0KCSAgICBtX0ludGVyZmFjZShpZmFjZSksDQoJICAgIG1fT25DaGFuZ2Uob25fY2hhbmdlKQ0KCXsNCgkJbV9MYWJlbFN0b3JhZ2UucmVzZXJ2ZShlbnRyaWVzLnNpemUoKSk7DQoNCgkJc3RkOjp2ZWN0b3I8c3RkOjpwYWlyPGludCwgY29uc3QgY2hhcio+PiBsaXN0Ow0KCQlsaXN0LnJlc2VydmUoZW50cmllcy5zaXplKCkpOw0KDQoJCWZvciAoYXV0byYgW2ssIHZdIDogZW50cmllcykNCgkJew0KCQkJbV9MYWJlbFN0b3JhZ2UucHVzaF9iYWNrKHN0ZDo6bW92ZSh2KSk7DQoJCQlsaXN0LmVtcGxhY2VfYmFjayhrLCBtX0xhYmVsU3RvcmFnZS5iYWNrKCkuY19zdHIoKSk7DQoJCX0NCg0KCQlTZXRMaXN0KHN0ZDo6bW92ZShsaXN0KSk7DQoJfQ0KDQoJTHVhTGlzdENvbW1hbmQ6On5MdWFMaXN0Q29tbWFuZCgpDQoJew0KCQlDb21tYW5kczo6UmVtb3ZlQ29tbWFuZCh0aGlzKTsNCgkJVW5yZWZJZlZhbGlkKG1fSW50ZXJmYWNlLCBtX09uQ2hhbmdlKTsNCgl9DQoNCgl2b2lkIEx1YUxpc3RDb21tYW5kOjpPbkNoYW5nZSgpDQoJew0KCQlpZiAobV9JbnRlcmZhY2UgJiYgbV9PbkNoYW5nZSAhPSBMVUFfTk9SRUYpDQoJCXsNCgkJCUNhbGxiYWNrQXJnIGFyZzsNCgkJCWFyZy5raW5kID0gQ2FsbGJhY2tBcmc6OktpbmQ6OkludDsNCgkJCWFyZy5pICAgID0gR2V0U3RhdGUoKTsNCgkJCW1fSW50ZXJmYWNlLT5RdWV1ZUNvcm91dGluZShtX09uQ2hhbmdlLCB0cnVlLCBhcmcpOw0KCQl9DQoJfQ0KfQ0K
+#include "LuaCommands.hpp"
+#include "LuaScript.hpp"
+#include "LuaUserInterface.hpp"
+#include "core/commands/Commands.hpp"
+
+namespace YimMenu
+{
+	static void UnrefIfValid(LuaUserInterface* iface, int ref)
+	{
+		if (ref == LUA_NOREF || !iface)
+			return;
+		auto* script = iface->GetScript();
+		if (!script)
+			return;
+		auto* state = script->GetState();
+		if (!state)
+			return;
+		luaL_unref(state, LUA_REGISTRYINDEX, ref);
+	}
+
+	LuaCommand::LuaCommand(LuaUserInterface* iface, std::string name, std::string label, std::string description, int on_call) :
+	    Command(std::move(name), std::move(label), std::move(description)),
+	    m_Interface(iface),
+	    m_OnCall(on_call)
+	{
+	}
+
+	LuaCommand::~LuaCommand()
+	{
+		Commands::RemoveCommand(this);
+		UnrefIfValid(m_Interface, m_OnCall);
+	}
+
+	void LuaCommand::OnCall()
+	{
+		if (m_Interface && m_OnCall != LUA_NOREF)
+			m_Interface->QueueCoroutine(m_OnCall, false);
+	}
+
+	LuaBoolCommand::LuaBoolCommand(LuaUserInterface* iface, std::string name, std::string label, std::string description, bool default_value, int on_enable, int on_disable) :
+	    BoolCommand(std::move(name), std::move(label), std::move(description), default_value),
+	    m_Interface(iface),
+	    m_OnEnable(on_enable),
+	    m_OnDisable(on_disable)
+	{
+	}
+
+	LuaBoolCommand::~LuaBoolCommand()
+	{
+		Commands::RemoveCommand(this);
+		UnrefIfValid(m_Interface, m_OnEnable);
+		UnrefIfValid(m_Interface, m_OnDisable);
+	}
+
+	void LuaBoolCommand::OnEnable()
+	{
+		if (m_Interface && m_OnEnable != LUA_NOREF)
+			m_Interface->QueueCoroutine(m_OnEnable, true);
+	}
+
+	void LuaBoolCommand::OnDisable()
+	{
+		if (m_Interface && m_OnDisable != LUA_NOREF)
+			m_Interface->QueueCoroutine(m_OnDisable, true);
+	}
+
+	LuaLoopedCommand::LuaLoopedCommand(LuaUserInterface* iface, std::string name, std::string label, std::string description, int on_tick, int on_enable, int on_disable) :
+	    LoopedCommand(std::move(name), std::move(label), std::move(description)),
+	    m_Interface(iface),
+	    m_OnTick(on_tick),
+	    m_OnEnable(on_enable),
+	    m_OnDisable(on_disable)
+	{
+	}
+
+	LuaLoopedCommand::~LuaLoopedCommand()
+	{
+		if (m_TickRegistered && m_Interface && m_OnTick != LUA_NOREF)
+			m_Interface->RemoveTickFunction(m_OnTick);
+
+		Commands::RemoveCommand(this);
+
+		UnrefIfValid(m_Interface, m_OnTick);
+		UnrefIfValid(m_Interface, m_OnEnable);
+		UnrefIfValid(m_Interface, m_OnDisable);
+	}
+
+	void LuaLoopedCommand::OnEnable()
+	{
+		if (!m_Interface)
+			return;
+
+		if (m_OnTick != LUA_NOREF && !m_TickRegistered)
+		{
+			m_Interface->AddTickFunction(m_OnTick);
+			m_TickRegistered = true;
+		}
+		if (m_OnEnable != LUA_NOREF)
+			m_Interface->QueueCoroutine(m_OnEnable, true);
+	}
+
+	void LuaLoopedCommand::OnDisable()
+	{
+		if (!m_Interface)
+			return;
+
+		if (m_TickRegistered)
+		{
+			m_Interface->RemoveTickFunction(m_OnTick);
+			m_TickRegistered = false;
+		}
+		if (m_OnDisable != LUA_NOREF)
+			m_Interface->QueueCoroutine(m_OnDisable, true);
+	}
+
+	LuaIntCommand::LuaIntCommand(LuaUserInterface* iface, std::string name, std::string label, std::string description, std::optional<int> min, std::optional<int> max, int default_value, int on_change) :
+	    IntCommand(std::move(name), std::move(label), std::move(description), min, max, default_value),
+	    m_Interface(iface),
+	    m_OnChange(on_change)
+	{
+	}
+
+	LuaIntCommand::~LuaIntCommand()
+	{
+		Commands::RemoveCommand(this);
+		UnrefIfValid(m_Interface, m_OnChange);
+	}
+
+	void LuaIntCommand::OnChange()
+	{
+		if (m_Interface && m_OnChange != LUA_NOREF)
+		{
+			CallbackArg arg;
+			arg.kind = CallbackArg::Kind::Int;
+			arg.i    = GetState();
+			m_Interface->QueueCoroutine(m_OnChange, true, arg);
+		}
+	}
+
+	LuaFloatCommand::LuaFloatCommand(LuaUserInterface* iface, std::string name, std::string label, std::string description, std::optional<float> min, std::optional<float> max, float default_value, int on_change) :
+	    FloatCommand(std::move(name), std::move(label), std::move(description), min, max, default_value),
+	    m_Interface(iface),
+	    m_OnChange(on_change)
+	{
+	}
+
+	LuaFloatCommand::~LuaFloatCommand()
+	{
+		Commands::RemoveCommand(this);
+		UnrefIfValid(m_Interface, m_OnChange);
+	}
+
+	void LuaFloatCommand::OnChange()
+	{
+		if (m_Interface && m_OnChange != LUA_NOREF)
+		{
+			CallbackArg arg;
+			arg.kind = CallbackArg::Kind::Number;
+			arg.n    = GetState();
+			m_Interface->QueueCoroutine(m_OnChange, true, arg);
+		}
+	}
+
+	LuaListCommand::LuaListCommand(LuaUserInterface* iface, std::string name, std::string label, std::string description, std::vector<std::pair<int, std::string>> entries, int default_value, int on_change) :
+	    ListCommand(std::move(name), std::move(label), std::move(description), {}, default_value),
+	    m_Interface(iface),
+	    m_OnChange(on_change)
+	{
+		m_LabelStorage.reserve(entries.size());
+
+		std::vector<std::pair<int, const char*>> list;
+		list.reserve(entries.size());
+
+		for (auto& [k, v] : entries)
+		{
+			m_LabelStorage.push_back(std::move(v));
+			list.emplace_back(k, m_LabelStorage.back().c_str());
+		}
+
+		SetList(std::move(list));
+	}
+
+	LuaListCommand::~LuaListCommand()
+	{
+		Commands::RemoveCommand(this);
+		UnrefIfValid(m_Interface, m_OnChange);
+	}
+
+	void LuaListCommand::OnChange()
+	{
+		if (m_Interface && m_OnChange != LUA_NOREF)
+		{
+			CallbackArg arg;
+			arg.kind = CallbackArg::Kind::Int;
+			arg.i    = GetState();
+			m_Interface->QueueCoroutine(m_OnChange, true, arg);
+		}
+	}
+}

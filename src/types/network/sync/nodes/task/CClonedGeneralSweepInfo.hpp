@@ -1,1 +1,23 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlIDxjc3RkaW50Pg0KDQojcHJhZ21hIHBhY2socHVzaCwgMSkNCmNsYXNzIENDbG9uZWRHZW5lcmFsU3dlZXBJbmZvDQp7DQpwdWJsaWM6DQoJY2hhciBwYWRfMDAwMFs0OF07ICAgICAgICAgLy8weDAwMDANCglmbG9hdCBtX3RyYWNrX3BvaW50WzRdOyAgICAvLzB4MDAzMA0KCXVpbnQxNl90IG1fdHJhY2tlZF9lbnRpdHk7IC8vMHgwMDQwDQoJY2hhciBwYWRfMDA0MlsxNF07ICAgICAgICAgLy8weDAwNDINCglmbG9hdCBtX2RlbHRhX3Blcl9zZWNvbmQ7ICAvLzB4MDA1MA0KCWNoYXIgcGFkXzAwNTRbNF07ICAgICAgICAgIC8vMHgwMDU0DQoJdWludDMyX3QgbV9sb3dfY2xpcDsgICAgICAgLy8weDAwNTgNCgl1aW50MzJfdCBtX21lZF9jbGlwOyAgICAgICAvLzB4MDA1Qw0KCXVpbnQzMl90IG1faGlnaF9jbGlwOyAgICAgIC8vMHgwMDYwDQoJdWludDMyX3QgbV9jbGlwX3NldF9pZDsgICAgLy8weDAwNjQNCgl1aW50MzJfdCBtX3N3ZWVwX2ZsYWdzOyAgICAvLzB4MDA2OA0KCWZsb2F0IG1fdHVybl9yYXRlOyAgICAgICAgIC8vMHgwMDZDDQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ0Nsb25lZEdlbmVyYWxTd2VlcEluZm8pID09IDB4NzApOw0KI3ByYWdtYSBwYWNrKHBvcCk=
+#pragma once
+
+#include <cstdint>
+
+#pragma pack(push, 1)
+class CClonedGeneralSweepInfo
+{
+public:
+	char pad_0000[48];         //0x0000
+	float m_track_point[4];    //0x0030
+	uint16_t m_tracked_entity; //0x0040
+	char pad_0042[14];         //0x0042
+	float m_delta_per_second;  //0x0050
+	char pad_0054[4];          //0x0054
+	uint32_t m_low_clip;       //0x0058
+	uint32_t m_med_clip;       //0x005C
+	uint32_t m_high_clip;      //0x0060
+	uint32_t m_clip_set_id;    //0x0064
+	uint32_t m_sweep_flags;    //0x0068
+	float m_turn_rate;         //0x006C
+};
+static_assert(sizeof(CClonedGeneralSweepInfo) == 0x70);
+#pragma pack(pop)

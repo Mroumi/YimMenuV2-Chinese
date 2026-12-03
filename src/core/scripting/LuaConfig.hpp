@@ -1,1 +1,23 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS9maWxlbWdyL0ZpbGUuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCWNsYXNzIEx1YUNvbmZpZw0KCXsNCgkJYm9vbCBtX0RpcnR5Ow0KCQlGaWxlIG1fQ29uZmlnRmlsZTsNCgkJc3RkOjptdXRleCBtX011dGV4Ow0KCQkNCgkJc3RkOjp1bm9yZGVyZWRfbWFwPHN0ZDo6dWludDMyX3QsIG5sb2htYW5uOjpqc29uPiBtX0l0ZW1TdGF0ZXM7DQoNCglwdWJsaWM6DQoJCUx1YUNvbmZpZyhzdGQ6OnN0cmluZ192aWV3IHNjcmlwdF9uYW1lKTsNCgkJLy8gY2FsbCB3aGVuIGEgc2NyaXB0IGlzIGxvYWRlZA0KCQl2b2lkIExvYWQoKTsNCgkJLy8gc2hvdWxkIGJlIGNhbGxlZCBldmVyeSBub3cgYW5kIHRoZW4gKDEwcz8pIGFuZCBiZWZvcmUgdW5sb2FkDQoJCXZvaWQgVXBkYXRlKCk7DQoJCXN0ZDo6b3B0aW9uYWw8bmxvaG1hbm46Ompzb24+IEdldEl0ZW1TdGF0ZShzdGQ6OnVpbnQzMl90IGhhc2gpOw0KCQl2b2lkIFNldEl0ZW1TdGF0ZShzdGQ6OnVpbnQzMl90IGhhc2gsIG5sb2htYW5uOjpqc29uIHZhbHVlKTsNCgl9Ow0KfQ==
+#pragma once
+#include "core/filemgr/File.hpp"
+
+namespace YimMenu
+{
+	class LuaConfig
+	{
+		bool m_Dirty;
+		File m_ConfigFile;
+		std::mutex m_Mutex;
+		
+		std::unordered_map<std::uint32_t, nlohmann::json> m_ItemStates;
+
+	public:
+		LuaConfig(std::string_view script_name);
+		// call when a script is loaded
+		void Load();
+		// should be called every now and then (10s?) and before unload
+		void Update();
+		std::optional<nlohmann::json> GetItemState(std::uint32_t hash);
+		void SetItemState(std::uint32_t hash, nlohmann::json value);
+	};
+}

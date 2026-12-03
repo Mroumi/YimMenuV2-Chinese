@@ -1,1 +1,10 @@
-I2luY2x1ZGUgImNvcmUvaG9va2luZy9EZXRvdXJIb29rLmhwcCINCiNpbmNsdWRlICJnYW1lL2hvb2tzL0hvb2tzLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okhvb2tzDQp7DQoJc3RkOjp1aW50MzJfdCBBbnRpY2hlYXQ6OkdldEFudGljaGVhdEluaXRpYWxpemVkSGFzaCgpDQoJew0KCQlyZXR1cm4gMHgxMjRFQTQ5RDsNCgl9DQp9
+#include "core/hooking/DetourHook.hpp"
+#include "game/hooks/Hooks.hpp"
+
+namespace YimMenu::Hooks
+{
+	std::uint32_t Anticheat::GetAnticheatInitializedHash()
+	{
+		return 0x124EA49D;
+	}
+}

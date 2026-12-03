@@ -1,1 +1,17 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgRXhjZXB0aW9uSGFuZGxlciBmaW5hbA0KCXsNCglwdWJsaWM6DQoJCUV4Y2VwdGlvbkhhbmRsZXIoKTsNCgkJdmlydHVhbCB+RXhjZXB0aW9uSGFuZGxlcigpOw0KDQoJcHJpdmF0ZToNCgkJdm9pZCogbV9IYW5kbGVyOw0KCQl1aW50MzJfdCBtX09sZEVycm9yTW9kZTsNCgl9Ow0KDQoJZXh0ZXJuIExPTkcgVmVjdG9yZWRFeGNlcHRpb25IYW5kbGVyKEVYQ0VQVElPTl9QT0lOVEVSUyogZXhjZXB0aW9uX2luZm8pOw0KfQ==
+#pragma once
+
+namespace YimMenu
+{
+	class ExceptionHandler final
+	{
+	public:
+		ExceptionHandler();
+		virtual ~ExceptionHandler();
+
+	private:
+		void* m_Handler;
+		uint32_t m_OldErrorMode;
+	};
+
+	extern LONG VectoredExceptionHandler(EXCEPTION_POINTERS* exception_info);
+}

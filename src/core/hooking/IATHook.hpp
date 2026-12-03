@@ -1,1 +1,60 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiQmFzZUhvb2suaHBwIg0KI2luY2x1ZGUgIm1lbW9yeS9Nb2R1bGUuaHBwIg0KI2luY2x1ZGUgIm1lbW9yeS9Qb2ludGVyQ2FsY3VsYXRvci5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJdGVtcGxhdGU8dHlwZW5hbWUgVCA9IGludCo+DQoJY2xhc3MgSUFUSG9vayA6IHB1YmxpYyBCYXNlSG9vaw0KCXsNCglwcml2YXRlOg0KCQl2b2lkKiogbV9Ib29rTG9jYXRpb247DQoJCXZvaWQqIG1fT3JpZ2luYWxGdW5jOw0KCQl2b2lkKiBtX0hvb2tGdW5jOw0KDQoJcHVibGljOg0KCQlJQVRIb29rKGNvbnN0IHN0ZDo6c3RyaW5nX3ZpZXcgbmFtZSwgTW9kdWxlKiBtb2R1bGUsIGNvbnN0IHN0ZDo6c3RyaW5nX3ZpZXcgbGlicmFyeSwgY29uc3Qgc3RkOjpzdHJpbmdfdmlldyBpbXBvcnQsIFQgZGV0b3VyKTsNCgkJdmlydHVhbCB+SUFUSG9vaygpOw0KDQoJCWJvb2wgRW5hYmxlKCk7DQoJCWJvb2wgRGlzYWJsZSgpOw0KDQoJCVQgT3JpZ2luYWwoKSBjb25zdDsNCgl9Ow0KDQoJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCglpbmxpbmUgSUFUSG9vazxUPjo6SUFUSG9vayhjb25zdCBzdGQ6OnN0cmluZ192aWV3IG5hbWUsIE1vZHVsZSogbW9kdWxlLCBjb25zdCBzdGQ6OnN0cmluZ192aWV3IGxpYnJhcnksIGNvbnN0IHN0ZDo6c3RyaW5nX3ZpZXcgaW1wb3J0LCBUIGRldG91cikgOg0KCSAgICBCYXNlSG9vayhuYW1lKQ0KCXsNCgkJbV9Ib29rTG9jYXRpb24gPSBtb2R1bGUtPkdldEltcG9ydChsaWJyYXJ5LCBpbXBvcnQpOw0KCQltX09yaWdpbmFsRnVuYyA9ICptX0hvb2tMb2NhdGlvbjsNCgkJbV9Ib29rRnVuYyA9ICh2b2lkKikoZGV0b3VyKTsNCgl9DQoNCgl0ZW1wbGF0ZTx0eXBlbmFtZSBUPg0KCWlubGluZSBJQVRIb29rPFQ+Ojp+SUFUSG9vaygpDQoJew0KCQlEaXNhYmxlKCk7DQoJfQ0KDQoJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCglpbmxpbmUgYm9vbCBJQVRIb29rPFQ+OjpFbmFibGUoKQ0KCXsNCgkJKm1fSG9va0xvY2F0aW9uID0gbV9Ib29rRnVuYzsNCgkJcmV0dXJuIHRydWU7DQoJfQ0KDQoJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCglpbmxpbmUgYm9vbCBJQVRIb29rPFQ+OjpEaXNhYmxlKCkNCgl7DQoJCSptX0hvb2tMb2NhdGlvbiA9IG1fT3JpZ2luYWxGdW5jOw0KCQlyZXR1cm4gdHJ1ZTsNCgl9DQoNCgl0ZW1wbGF0ZTx0eXBlbmFtZSBUPg0KCWlubGluZSBUIElBVEhvb2s8VD46Ok9yaWdpbmFsKCkgY29uc3QNCgl7DQoJCXJldHVybiByZWludGVycHJldF9jYXN0PFQ+KG1fT3JpZ2luYWxGdW5jKTsNCgl9DQp9DQo=
+#pragma once
+#include "BaseHook.hpp"
+#include "memory/Module.hpp"
+#include "memory/PointerCalculator.hpp"
+
+namespace YimMenu
+{
+	template<typename T = int*>
+	class IATHook : public BaseHook
+	{
+	private:
+		void** m_HookLocation;
+		void* m_OriginalFunc;
+		void* m_HookFunc;
+
+	public:
+		IATHook(const std::string_view name, Module* module, const std::string_view library, const std::string_view import, T detour);
+		virtual ~IATHook();
+
+		bool Enable();
+		bool Disable();
+
+		T Original() const;
+	};
+
+	template<typename T>
+	inline IATHook<T>::IATHook(const std::string_view name, Module* module, const std::string_view library, const std::string_view import, T detour) :
+	    BaseHook(name)
+	{
+		m_HookLocation = module->GetImport(library, import);
+		m_OriginalFunc = *m_HookLocation;
+		m_HookFunc = (void*)(detour);
+	}
+
+	template<typename T>
+	inline IATHook<T>::~IATHook()
+	{
+		Disable();
+	}
+
+	template<typename T>
+	inline bool IATHook<T>::Enable()
+	{
+		*m_HookLocation = m_HookFunc;
+		return true;
+	}
+
+	template<typename T>
+	inline bool IATHook<T>::Disable()
+	{
+		*m_HookLocation = m_OriginalFunc;
+		return true;
+	}
+
+	template<typename T>
+	inline T IATHook<T>::Original() const
+	{
+		return reinterpret_cast<T>(m_OriginalFunc);
+	}
+}

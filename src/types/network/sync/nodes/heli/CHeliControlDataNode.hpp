@@ -1,1 +1,26 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL25vZGVzL3ZlaGljbGUvQ1ZlaGljbGVDb250cm9sRGF0YU5vZGUuaHBwIg0KDQojaW5jbHVkZSA8Y3N0ZGludD4NCg0KY2xhc3MgQ0hlbGlDb250cm9sRGF0YU5vZGUgOiBDVmVoaWNsZUNvbnRyb2xEYXRhTm9kZQ0Kew0KcHVibGljOg0KCXZvaWQqIG1fQ29tbW9uRGF0YU9wc1ZGVDsgIC8vMHgwMTMwIE5vZGVDb21tb25EYXRhT3BlcmF0aW9ucw0KCXZvaWQqIG1fQ29tbW9uRGF0YU9wc05vZGU7IC8vMHgwMTM4DQoNCglmbG9hdCBtX1lhd0NvbnRyb2w7ICAgICAgICAgICAgICAvLzB4MDE0MA0KCWZsb2F0IG1fUGl0Y2hDb250cm9sOyAgICAgICAgICAgIC8vMHgwMTQ0DQoJZmxvYXQgbV9Sb2xsQ29udHJvbDsgICAgICAgICAgICAgLy8weDAxNDgNCglmbG9hdCBtX1Rocm90dGxlQ29udHJvbDsgICAgICAgICAvLzB4MDE0Qw0KCWJvb2wgbV9FbmdpbmVPZmY7ICAgICAgICAgICAgICAgIC8vMHgwMTUwDQoJaW50IG1fTGFuZGluZ0dlYXJTdGF0ZTsgICAgICAgICAgLy8weDAxNTQNCglib29sIG1fSGFzTGFuZGluZ0dlYXI7ICAgICAgICAgICAvLzB4MDE1OA0KCWJvb2wgbV9IYXNWZWhpY2xlVGFzazsgICAgICAgICAgIC8vMHgwMTU5DQoJYm9vbCBtX0lzVGhydXN0ZXJNb2RlbDsgICAgICAgICAgLy8weDAxNUENCglmbG9hdCBtX1RocnVzdGVyU2lkZVJjc1Rocm90dGxlOyAvLzB4MDE1Qw0KCWZsb2F0IG1fVGhydXN0ZXJUaHJvdHRsZTsgICAgICAgIC8vMHgwMTYwDQoJYm9vbCBtX1Vuazg7ICAgICAgICAgICAgICAgICAgICAgLy8weDAxNjQNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDSGVsaUNvbnRyb2xEYXRhTm9kZSkgPT0gMHgxNjgpOw==
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+#include "types/network/sync/nodes/vehicle/CVehicleControlDataNode.hpp"
+
+#include <cstdint>
+
+class CHeliControlDataNode : CVehicleControlDataNode
+{
+public:
+	void* m_CommonDataOpsVFT;  //0x0130 NodeCommonDataOperations
+	void* m_CommonDataOpsNode; //0x0138
+
+	float m_YawControl;              //0x0140
+	float m_PitchControl;            //0x0144
+	float m_RollControl;             //0x0148
+	float m_ThrottleControl;         //0x014C
+	bool m_EngineOff;                //0x0150
+	int m_LandingGearState;          //0x0154
+	bool m_HasLandingGear;           //0x0158
+	bool m_HasVehicleTask;           //0x0159
+	bool m_IsThrusterModel;          //0x015A
+	float m_ThrusterSideRcsThrottle; //0x015C
+	float m_ThrusterThrottle;        //0x0160
+	bool m_Unk8;                     //0x0164
+};
+static_assert(sizeof(CHeliControlDataNode) == 0x168);

@@ -1,1 +1,8 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAic2NyaXB0SGFuZGxlci5ocHAiDQoNCmNsYXNzIENHYW1lU2NyaXB0SGFuZGxlciA6IHB1YmxpYyByYWdlOjpzY3JpcHRIYW5kbGVyDQp7DQpwdWJsaWM6DQoJLy8gVE9ETw0KfTs=
+#pragma once
+#include "scriptHandler.hpp"
+
+class CGameScriptHandler : public rage::scriptHandler
+{
+public:
+	// TODO
+};

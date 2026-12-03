@@ -1,1 +1,11 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCmNsYXNzIENTZWN0b3JQb3NpdGlvbkRhdGFOb2RlIDogQ1N5bmNEYXRhTm9kZUZyZXF1ZW50DQp7DQpwdWJsaWM6DQoJZmxvYXQgbV9TZWN0b3JQb3NYOyAvLzB4MDBDMA0KCWZsb2F0IG1fU2VjdG9yUG9zWTsgLy8weDAwQzQNCglmbG9hdCBtX1NlY3RvclBvc1o7IC8vMHgwMEM4DQp9OyAvL1NpemU6IDB4MDBDQw0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ1NlY3RvclBvc2l0aW9uRGF0YU5vZGUpID09IDB4RDApOw==
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CSectorPositionDataNode : CSyncDataNodeFrequent
+{
+public:
+	float m_SectorPosX; //0x00C0
+	float m_SectorPosY; //0x00C4
+	float m_SectorPosZ; //0x00C8
+}; //Size: 0x00CC
+static_assert(sizeof(CSectorPositionDataNode) == 0xD0);

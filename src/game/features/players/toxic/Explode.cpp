@@ -1,1 +1,18 @@
-77u/I2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJ0eXBlcy9meC9FeHBsb3Npb25UeXBlLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBFeHBsb2RlIDogcHVibGljIFBsYXllckNvbW1hbmQKCXsKCQl1c2luZyBQbGF5ZXJDb21tYW5kOjpQbGF5ZXJDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKFBsYXllciBwbGF5ZXIpIG92ZXJyaWRlCgkJewoJCQlpZiAoYXV0byBwZWQgPSBwbGF5ZXIuR2V0UGVkKCkpCgkJCQlwZWQuRXhwbG9kZShFeHBsb3Npb25UeXBlOjpCTElNUCwgOTAwLmYpOwoJCX0KCX07CgoJc3RhdGljIEV4cGxvZGUgX0V4cGxvZGV7ImV4cGxvZGUiLCAi54iG54K4IiwgIuWwhueOqeWutueCuOmjniJ9Owp9
+﻿#include "game/commands/PlayerCommand.hpp"
+#include "types/fx/ExplosionType.hpp"
+
+namespace YimMenu::Features
+{
+	class Explode : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+
+		virtual void OnCall(Player player) override
+		{
+			if (auto ped = player.GetPed())
+				ped.Explode(ExplosionType::BLIMP, 900.f);
+		}
+	};
+
+	static Explode _Explode{"explode", "爆炸", "将玩家炸飞"};
+}

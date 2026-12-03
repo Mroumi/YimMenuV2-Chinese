@@ -1,1 +1,115 @@
-I2luY2x1ZGUgImltZ3VpX3RvZ2dsZS5ocHAiDQoNCiNpbmNsdWRlICJpbWd1aS5oIg0KI2luY2x1ZGUgImltZ3VpX3RvZ2dsZV9tYXRoLmhwcCINCiNpbmNsdWRlICJpbWd1aV90b2dnbGVfcGFsZXR0ZS5ocHAiDQojaW5jbHVkZSAiaW1ndWlfdG9nZ2xlX3JlbmRlcmVyLmhwcCINCg0KI2lmbmRlZiBJTUdVSV9ERUZJTkVfTUFUSF9PUEVSQVRPUlMNCgkjZGVmaW5lIElNR1VJX0RFRklORV9NQVRIX09QRVJBVE9SUw0KI2VuZGlmIC8vIElNR1VJX0RFRklORV9NQVRIX09QRVJBVE9SUw0KI2luY2x1ZGUgImltZ3VpX2ludGVybmFsLmgiDQoNCnVzaW5nIG5hbWVzcGFjZSBJbUd1aVRvZ2dsZUNvbnN0YW50czsNCnVzaW5nIG5hbWVzcGFjZSBJbUd1aVRvZ2dsZU1hdGg7DQoNCm5hbWVzcGFjZQ0Kew0KCWJvb2wgVG9nZ2xlSW50ZXJuYWwoY29uc3QgY2hhciogbGFiZWwsIGJvb2wqIHZhbHVlLCBjb25zdCBJbUd1aVRvZ2dsZUNvbmZpZyYgY29uZmlnKTsNCg0KCS8vIHNldHMgdGhlIGdpdmVuIGNvbmZpZyBzdHJ1Y3R1cmUncyB2YWx1ZXMgdG8gdGhlDQoJLy8gZGVmYXVsdCBvbmVzIHVzZWQgYnkgdGhlIGBUb2dnbGUoKWAgb3ZlcmxvYWRzLg0KCWlubGluZSB2b2lkIFNldFRvQWxpYXNEZWZhdWx0cyhJbUd1aVRvZ2dsZUNvbmZpZyYgY29uZmlnKQ0KCXsNCgkJY29uZmlnLkZsYWdzID0gSW1HdWlUb2dnbGVGbGFnc19EZWZhdWx0Ow0KCQljb25maWcuQW5pbWF0aW9uRHVyYXRpb24gPSBBbmltYXRpb25EdXJhdGlvbkRpc2FibGVkOw0KCQljb25maWcuRnJhbWVSb3VuZGluZyA9IEZyYW1lUm91bmRpbmdEZWZhdWx0Ow0KCQljb25maWcuS25vYlJvdW5kaW5nID0gS25vYlJvdW5kaW5nRGVmYXVsdDsNCgl9DQoNCgkvLyB0aHJlYWQtbG9jYWwgZGF0YSBmb3IgdGhlIGBUb2dnbGUoKWAgZnVuY3Rpb25zIHRvIGVhc2lseSBjYWxsIGBUb2dnbGVJbnRlcm5hbCgpYC4NCglzdGF0aWMgdGhyZWFkX2xvY2FsIEltR3VpVG9nZ2xlQ29uZmlnIF9pbnRlcm5hbENvbmZpZzsNCn0gLy8gbmFtZXNwYWNlDQoNCmJvb2wgSW1HdWk6OlRvZ2dsZShjb25zdCBjaGFyKiBsYWJlbCwgYm9vbCogdiwgY29uc3QgSW1WZWMyJiBzaXplIC8qPSBJbVZlYzIoKSovKQ0Kew0KCTo6U2V0VG9BbGlhc0RlZmF1bHRzKDo6X2ludGVybmFsQ29uZmlnKTsNCglyZXR1cm4gOjpUb2dnbGVJbnRlcm5hbChsYWJlbCwgdiwgOjpfaW50ZXJuYWxDb25maWcpOw0KfQ0KDQpib29sIEltR3VpOjpUb2dnbGUoY29uc3QgY2hhciogbGFiZWwsIGJvb2wqIHYsIEltR3VpVG9nZ2xlRmxhZ3MgZmxhZ3MsIGNvbnN0IEltVmVjMiYgc2l6ZSAvKj0gSW1WZWMyKCkqLykNCnsNCgk6OlNldFRvQWxpYXNEZWZhdWx0cyg6Ol9pbnRlcm5hbENvbmZpZyk7DQoJOjpfaW50ZXJuYWxDb25maWcuRmxhZ3MgPSBmbGFnczsNCgk6Ol9pbnRlcm5hbENvbmZpZy5TaXplID0gc2l6ZTsNCg0KCS8vIGlmIHRoZSB1c2VyIGlzIHVzaW5nIGFueSBhbmltYXRpb24gZmxhZ3MsDQoJLy8gc2V0IHRoZSBkZWZhdWx0IGFuaW1hdGlvbiBkdXJhdGlvbi4NCglpZiAoKGZsYWdzICYgSW1HdWlUb2dnbGVGbGFnc19BbmltYXRlZCkgIT0gMCkNCgl7DQoJCV9pbnRlcm5hbENvbmZpZy5BbmltYXRpb25EdXJhdGlvbiA9IEFuaW1hdGlvbkR1cmF0aW9uRGVmYXVsdDsNCgl9DQoNCglyZXR1cm4gOjpUb2dnbGVJbnRlcm5hbChsYWJlbCwgdiwgOjpfaW50ZXJuYWxDb25maWcpOw0KfQ0KDQpib29sIEltR3VpOjpUb2dnbGUoY29uc3QgY2hhciogbGFiZWwsIGJvb2wqIHYsIEltR3VpVG9nZ2xlRmxhZ3MgZmxhZ3MsIGZsb2F0IGFuaW1hdGlvbl9kdXJhdGlvbiwgY29uc3QgSW1WZWMyJiBzaXplIC8qPSBJbVZlYzIoKSovKQ0Kew0KCS8vIHRoaXMgb3ZlcmxvYWQgaW1wbGllcyB0aGUgdG9nZ2xlIHNob3VsZCBiZSBhbmltYXRlZC4NCglpZiAoYW5pbWF0aW9uX2R1cmF0aW9uID4gMCAmJiAoZmxhZ3MgJiBJbUd1aVRvZ2dsZUZsYWdzX0FuaW1hdGVkKSAhPSAwKQ0KCXsNCgkJLy8gaWYgdGhlIHVzZXIgZGlkbid0IHNwZWNpZnkgSW1HdWlUb2dnbGVGbGFnc19BbmltYXRlZCwgZW5hYmxlIGl0Lg0KCQlmbGFncyA9IGZsYWdzIHwgKEltR3VpVG9nZ2xlRmxhZ3NfQW5pbWF0ZWQpOw0KCX0NCg0KCTo6U2V0VG9BbGlhc0RlZmF1bHRzKDo6X2ludGVybmFsQ29uZmlnKTsNCgk6Ol9pbnRlcm5hbENvbmZpZy5GbGFncyA9IGZsYWdzOw0KCTo6X2ludGVybmFsQ29uZmlnLkFuaW1hdGlvbkR1cmF0aW9uID0gYW5pbWF0aW9uX2R1cmF0aW9uOw0KCTo6X2ludGVybmFsQ29uZmlnLlNpemUgPSBzaXplOw0KDQoJcmV0dXJuIDo6VG9nZ2xlSW50ZXJuYWwobGFiZWwsIHYsIDo6X2ludGVybmFsQ29uZmlnKTsNCn0NCg0KYm9vbCBJbUd1aTo6VG9nZ2xlKGNvbnN0IGNoYXIqIGxhYmVsLCBib29sKiB2LCBJbUd1aVRvZ2dsZUZsYWdzIGZsYWdzLCBmbG9hdCBmcmFtZV9yb3VuZGluZywgZmxvYXQga25vYl9yb3VuZGluZywgY29uc3QgSW1WZWMyJiBzaXplIC8qPSBJbVZlYzIoKSovKQ0Kew0KCTo6U2V0VG9BbGlhc0RlZmF1bHRzKDo6X2ludGVybmFsQ29uZmlnKTsNCgk6Ol9pbnRlcm5hbENvbmZpZy5GbGFncyA9IGZsYWdzOw0KCTo6X2ludGVybmFsQ29uZmlnLkZyYW1lUm91bmRpbmcgPSBmcmFtZV9yb3VuZGluZzsNCgk6Ol9pbnRlcm5hbENvbmZpZy5Lbm9iUm91bmRpbmcgPSBrbm9iX3JvdW5kaW5nOw0KCTo6X2ludGVybmFsQ29uZmlnLlNpemUgPSBzaXplOw0KDQoJcmV0dXJuIDo6VG9nZ2xlSW50ZXJuYWwobGFiZWwsIHYsIDo6X2ludGVybmFsQ29uZmlnKTsNCn0NCg0KYm9vbCBJbUd1aTo6VG9nZ2xlKGNvbnN0IGNoYXIqIGxhYmVsLCBib29sKiB2LCBJbUd1aVRvZ2dsZUZsYWdzIGZsYWdzLCBmbG9hdCBhbmltYXRpb25fZHVyYXRpb24sIGZsb2F0IGZyYW1lX3JvdW5kaW5nLCBmbG9hdCBrbm9iX3JvdW5kaW5nLCBjb25zdCBJbVZlYzImIHNpemUgLyo9IEltVmVjMigpKi8pDQp7DQoJLy8gdGhpcyBvdmVybG9hZCBpbXBsaWVzIHRoZSB0b2dnbGUgc2hvdWxkIGJlIGFuaW1hdGVkLg0KCWlmIChhbmltYXRpb25fZHVyYXRpb24gPiAwICYmIChmbGFncyAmIEltR3VpVG9nZ2xlRmxhZ3NfQW5pbWF0ZWQpICE9IDApDQoJew0KCQkvLyBpZiB0aGUgdXNlciBkaWRuJ3Qgc3BlY2lmeSBJbUd1aVRvZ2dsZUZsYWdzX0FuaW1hdGVkLCBlbmFibGUgaXQuDQoJCWZsYWdzID0gZmxhZ3MgfCAoSW1HdWlUb2dnbGVGbGFnc19BbmltYXRlZCk7DQoJfQ0KDQoJOjpfaW50ZXJuYWxDb25maWcuRmxhZ3MgPSBmbGFnczsNCgk6Ol9pbnRlcm5hbENvbmZpZy5BbmltYXRpb25EdXJhdGlvbiA9IGFuaW1hdGlvbl9kdXJhdGlvbjsNCgk6Ol9pbnRlcm5hbENvbmZpZy5GcmFtZVJvdW5kaW5nID0gZnJhbWVfcm91bmRpbmc7DQoJOjpfaW50ZXJuYWxDb25maWcuS25vYlJvdW5kaW5nID0ga25vYl9yb3VuZGluZzsNCgk6Ol9pbnRlcm5hbENvbmZpZy5TaXplID0gc2l6ZTsNCg0KCXJldHVybiA6OlRvZ2dsZUludGVybmFsKGxhYmVsLCB2LCA6Ol9pbnRlcm5hbENvbmZpZyk7DQp9DQoNCmJvb2wgSW1HdWk6OlRvZ2dsZShjb25zdCBjaGFyKiBsYWJlbCwgYm9vbCogdiwgY29uc3QgSW1HdWlUb2dnbGVDb25maWcmIGNvbmZpZykNCnsNCglyZXR1cm4gOjpUb2dnbGVJbnRlcm5hbChsYWJlbCwgdiwgY29uZmlnKTsNCn0NCg0KbmFtZXNwYWNlDQp7DQoJYm9vbCBUb2dnbGVJbnRlcm5hbChjb25zdCBjaGFyKiBsYWJlbCwgYm9vbCogdiwgY29uc3QgSW1HdWlUb2dnbGVDb25maWcmIGNvbmZpZykNCgl7DQoJCXN0YXRpYyB0aHJlYWRfbG9jYWwgSW1HdWlUb2dnbGVSZW5kZXJlciByZW5kZXJlcjsNCgkJcmVuZGVyZXIuU2V0Q29uZmlnKGxhYmVsLCB2LCBjb25maWcpOw0KCQlyZXR1cm4gcmVuZGVyZXIuUmVuZGVyKCk7DQoJfQ0KfQ0K
+#include "imgui_toggle.hpp"
+
+#include "imgui.h"
+#include "imgui_toggle_math.hpp"
+#include "imgui_toggle_palette.hpp"
+#include "imgui_toggle_renderer.hpp"
+
+#ifndef IMGUI_DEFINE_MATH_OPERATORS
+	#define IMGUI_DEFINE_MATH_OPERATORS
+#endif // IMGUI_DEFINE_MATH_OPERATORS
+#include "imgui_internal.h"
+
+using namespace ImGuiToggleConstants;
+using namespace ImGuiToggleMath;
+
+namespace
+{
+	bool ToggleInternal(const char* label, bool* value, const ImGuiToggleConfig& config);
+
+	// sets the given config structure's values to the
+	// default ones used by the `Toggle()` overloads.
+	inline void SetToAliasDefaults(ImGuiToggleConfig& config)
+	{
+		config.Flags = ImGuiToggleFlags_Default;
+		config.AnimationDuration = AnimationDurationDisabled;
+		config.FrameRounding = FrameRoundingDefault;
+		config.KnobRounding = KnobRoundingDefault;
+	}
+
+	// thread-local data for the `Toggle()` functions to easily call `ToggleInternal()`.
+	static thread_local ImGuiToggleConfig _internalConfig;
+} // namespace
+
+bool ImGui::Toggle(const char* label, bool* v, const ImVec2& size /*= ImVec2()*/)
+{
+	::SetToAliasDefaults(::_internalConfig);
+	return ::ToggleInternal(label, v, ::_internalConfig);
+}
+
+bool ImGui::Toggle(const char* label, bool* v, ImGuiToggleFlags flags, const ImVec2& size /*= ImVec2()*/)
+{
+	::SetToAliasDefaults(::_internalConfig);
+	::_internalConfig.Flags = flags;
+	::_internalConfig.Size = size;
+
+	// if the user is using any animation flags,
+	// set the default animation duration.
+	if ((flags & ImGuiToggleFlags_Animated) != 0)
+	{
+		_internalConfig.AnimationDuration = AnimationDurationDefault;
+	}
+
+	return ::ToggleInternal(label, v, ::_internalConfig);
+}
+
+bool ImGui::Toggle(const char* label, bool* v, ImGuiToggleFlags flags, float animation_duration, const ImVec2& size /*= ImVec2()*/)
+{
+	// this overload implies the toggle should be animated.
+	if (animation_duration > 0 && (flags & ImGuiToggleFlags_Animated) != 0)
+	{
+		// if the user didn't specify ImGuiToggleFlags_Animated, enable it.
+		flags = flags | (ImGuiToggleFlags_Animated);
+	}
+
+	::SetToAliasDefaults(::_internalConfig);
+	::_internalConfig.Flags = flags;
+	::_internalConfig.AnimationDuration = animation_duration;
+	::_internalConfig.Size = size;
+
+	return ::ToggleInternal(label, v, ::_internalConfig);
+}
+
+bool ImGui::Toggle(const char* label, bool* v, ImGuiToggleFlags flags, float frame_rounding, float knob_rounding, const ImVec2& size /*= ImVec2()*/)
+{
+	::SetToAliasDefaults(::_internalConfig);
+	::_internalConfig.Flags = flags;
+	::_internalConfig.FrameRounding = frame_rounding;
+	::_internalConfig.KnobRounding = knob_rounding;
+	::_internalConfig.Size = size;
+
+	return ::ToggleInternal(label, v, ::_internalConfig);
+}
+
+bool ImGui::Toggle(const char* label, bool* v, ImGuiToggleFlags flags, float animation_duration, float frame_rounding, float knob_rounding, const ImVec2& size /*= ImVec2()*/)
+{
+	// this overload implies the toggle should be animated.
+	if (animation_duration > 0 && (flags & ImGuiToggleFlags_Animated) != 0)
+	{
+		// if the user didn't specify ImGuiToggleFlags_Animated, enable it.
+		flags = flags | (ImGuiToggleFlags_Animated);
+	}
+
+	::_internalConfig.Flags = flags;
+	::_internalConfig.AnimationDuration = animation_duration;
+	::_internalConfig.FrameRounding = frame_rounding;
+	::_internalConfig.KnobRounding = knob_rounding;
+	::_internalConfig.Size = size;
+
+	return ::ToggleInternal(label, v, ::_internalConfig);
+}
+
+bool ImGui::Toggle(const char* label, bool* v, const ImGuiToggleConfig& config)
+{
+	return ::ToggleInternal(label, v, config);
+}
+
+namespace
+{
+	bool ToggleInternal(const char* label, bool* v, const ImGuiToggleConfig& config)
+	{
+		static thread_local ImGuiToggleRenderer renderer;
+		renderer.SetConfig(label, v, config);
+		return renderer.Render();
+	}
+}

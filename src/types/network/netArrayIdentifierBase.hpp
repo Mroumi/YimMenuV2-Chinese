@@ -1,1 +1,29 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvcmFnZS9SVFRJLmhwcCINCg0KY2xhc3MgQ05ldEdhbWVQbGF5ZXI7DQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3MgZGF0Qml0QnVmZmVyOw0KCS8vIHRoaXMgb25lIGlzIGEgcGFpbiB0byByZXZlcnNlDQoJY2xhc3MgbmV0QXJyYXlJZGVudGlmaWVyQmFzZQ0KCXsNCgkJREVGSU5FX1JBR0VfUlRUSShuZXRBcnJheUlkZW50aWZpZXJCYXNlKTsNCg0KCQl2aXJ0dWFsIHZvaWQgSW5pdGlhbGl6ZShDTmV0R2FtZVBsYXllciogcGxheWVyKSA9IDA7ICAgICAgICAgICAvLyAweDM4DQoJCXZpcnR1YWwgdm9pZCBEZXNlcmlhbGl6ZShyYWdlOjpkYXRCaXRCdWZmZXIqIGJ1ZmZlcikgPSAwOyAgICAgIC8vIDB4NDANCgkJdmlydHVhbCB2b2lkIFNlcmlhbGl6ZShyYWdlOjpkYXRCaXRCdWZmZXIqIGJ1ZmZlcikgPSAwOyAgICAgICAgLy8gMHg0OA0KCQl2aXJ0dWFsIGludCBDYWxjdWxhdGVTaXplKCkgPSAwOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyAweDUwDQoJCXZpcnR1YWwgY29uc3QgY2hhciogXzB4NTgoKSA9IDA7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4NTggKGFsd2F5cyByZXR1cm5zIGFuIGVtcHR5IHN0cmluZykNCgkJdmlydHVhbCBib29sIElzRXF1YWwocmFnZTo6bmV0QXJyYXlJZGVudGlmaWVyQmFzZSogb3RoZXIpID0gMDsgLy8gMHg2MA0KCQl2aXJ0dWFsIENOZXRHYW1lUGxheWVyKiBHZXRPd25lcigpID0gMDsgICAgICAgICAgICAgICAgICAgICAgICAvLyAweDY4DQoJCXZpcnR1YWwgdm9pZCBTZXRPd25lcihDTmV0R2FtZVBsYXllciogbmV3X293bmVyKSA9IDA7ICAgICAgICAgIC8vIDB4NzANCgkJdmlydHVhbCBpbnQgR2V0VW5rSWQoKSA9IDA7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gMHg3OA0KCQl2aXJ0dWFsIGludCBHZXRVbmtJZFNpemUoKSA9IDA7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyAweDgwICh6ZXJvIGZvciBzY3JpcHQgaG9zdCBpZGVudGlmaWVycykNCg0KCQlDTmV0R2FtZVBsYXllciogbV9Pd25lcjsgLy8gMHg4DQoJCWludCBtX1Vua0lkOyAgICAgICAgICAgICAvLyAweDEwDQoJfTsNCglzdGF0aWNfYXNzZXJ0KHNpemVvZihuZXRBcnJheUlkZW50aWZpZXJCYXNlKSA9PSAweDE4KTsNCn0=
+#pragma once
+#include "types/rage/RTTI.hpp"
+
+class CNetGamePlayer;
+
+namespace rage
+{
+	class datBitBuffer;
+	// this one is a pain to reverse
+	class netArrayIdentifierBase
+	{
+		DEFINE_RAGE_RTTI(netArrayIdentifierBase);
+
+		virtual void Initialize(CNetGamePlayer* player) = 0;           // 0x38
+		virtual void Deserialize(rage::datBitBuffer* buffer) = 0;      // 0x40
+		virtual void Serialize(rage::datBitBuffer* buffer) = 0;        // 0x48
+		virtual int CalculateSize() = 0;                               // 0x50
+		virtual const char* _0x58() = 0;                               // 0x58 (always returns an empty string)
+		virtual bool IsEqual(rage::netArrayIdentifierBase* other) = 0; // 0x60
+		virtual CNetGamePlayer* GetOwner() = 0;                        // 0x68
+		virtual void SetOwner(CNetGamePlayer* new_owner) = 0;          // 0x70
+		virtual int GetUnkId() = 0;                                    // 0x78
+		virtual int GetUnkIdSize() = 0;                                // 0x80 (zero for script host identifiers)
+
+		CNetGamePlayer* m_Owner; // 0x8
+		int m_UnkId;             // 0x10
+	};
+	static_assert(sizeof(netArrayIdentifierBase) == 0x18);
+}

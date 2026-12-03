@@ -1,1 +1,11 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3N5bmMvQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlLmhwcCINCg0KY2xhc3MgQ0dsb2JhbEZsYWdzRGF0YU5vZGUgOiBDU3luY0RhdGFOb2RlSW5mcmVxdWVudA0Kew0KcHVibGljOg0KCXVpbnQzMl90IG1fR2xvYmFsRmxhZ3M7ICAgIC8vMHgwMEMwDQoJdWludDMyX3QgbV9Pd25lcnNoaXBUb2tlbjsgLy8weDAwQzQNCn07IC8vU2l6ZTogMHgwMEM4DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDR2xvYmFsRmxhZ3NEYXRhTm9kZSkgPT0gMHhDOCk7
+#pragma once
+#include <cstdint>
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CGlobalFlagsDataNode : CSyncDataNodeInfrequent
+{
+public:
+	uint32_t m_GlobalFlags;    //0x00C0
+	uint32_t m_OwnershipToken; //0x00C4
+}; //Size: 0x00C8
+static_assert(sizeof(CGlobalFlagsDataNode) == 0xC8);

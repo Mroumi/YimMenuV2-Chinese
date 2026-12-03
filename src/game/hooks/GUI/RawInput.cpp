@@ -1,1 +1,26 @@
-I2luY2x1ZGUgImNvcmUvaG9va2luZy9EZXRvdXJIb29rLmhwcCINCiNpbmNsdWRlICJjb3JlL3JlbmRlcmVyL1JlbmRlcmVyLmhwcCINCiNpbmNsdWRlICJnYW1lL2hvb2tzL0hvb2tzLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okhvb2tzDQp7DQoJVUlOVCBSYXdJbnB1dDo6R2V0UmF3SW5wdXREYXRhKEhSQVdJTlBVVCBoUmF3SW5wdXQsIFVJTlQgdWlDb21tYW5kLCBMUFZPSUQgcERhdGEsIFBVSU5UIHBjYlNpemUsIFVJTlQgY2JTaXplSGVhZGVyKQ0KCXsNCgkJYXV0byByZXN1bHQgPSBCYXNlSG9vazo6R2V0PFJhd0lucHV0OjpHZXRSYXdJbnB1dERhdGEsIERldG91ckhvb2s8ZGVjbHR5cGUoJlJhd0lucHV0OjpHZXRSYXdJbnB1dERhdGEpPj4oKS0+T3JpZ2luYWwoKShoUmF3SW5wdXQsIHVpQ29tbWFuZCwgcERhdGEsIHBjYlNpemUsIGNiU2l6ZUhlYWRlcik7DQoNCgkJaWYgKHJlc3VsdCA+IDAgJiYgcERhdGEgJiYgdWlDb21tYW5kID09IFJJRF9JTlBVVCkNCgkJew0KCQkJaWYgKFJlbmRlcmVyOjpJc0luaXRpYWxpemVkKCkgJiYgSW1HdWk6OkdldElPKCkuV2FudENhcHR1cmVNb3VzZSkNCgkJCXsNCgkJCQlhdXRvJiByYXcgPSAqKFJBV0lOUFVUKilwRGF0YTsNCgkJCQlpZiAocmF3LmhlYWRlci5kd1R5cGUgPT0gUklNX1RZUEVNT1VTRSAmJiByYXcuZGF0YS5tb3VzZS51c0J1dHRvbkZsYWdzKQ0KCQkJCXsNCgkJCQkJLy8gWmVybyBvdXQgYnV0dG9uIGZsYWdzIHRvIHByZXZlbnQgZ2FtZSBmcm9tIHNlZWluZyBjbGlja3Mgd2hpbGUgbWVudSBpcyBvcGVuDQoJCQkJCXJhdy5kYXRhLm1vdXNlLnVzQnV0dG9uRmxhZ3MgPSAwOw0KCQkJCX0NCgkJCX0NCgkJfQ0KDQoJCXJldHVybiByZXN1bHQ7DQoJfQ0KfQ==
+#include "core/hooking/DetourHook.hpp"
+#include "core/renderer/Renderer.hpp"
+#include "game/hooks/Hooks.hpp"
+
+namespace YimMenu::Hooks
+{
+	UINT RawInput::GetRawInputData(HRAWINPUT hRawInput, UINT uiCommand, LPVOID pData, PUINT pcbSize, UINT cbSizeHeader)
+	{
+		auto result = BaseHook::Get<RawInput::GetRawInputData, DetourHook<decltype(&RawInput::GetRawInputData)>>()->Original()(hRawInput, uiCommand, pData, pcbSize, cbSizeHeader);
+
+		if (result > 0 && pData && uiCommand == RID_INPUT)
+		{
+			if (Renderer::IsInitialized() && ImGui::GetIO().WantCaptureMouse)
+			{
+				auto& raw = *(RAWINPUT*)pData;
+				if (raw.header.dwType == RIM_TYPEMOUSE && raw.data.mouse.usButtonFlags)
+				{
+					// Zero out button flags to prevent game from seeing clicks while menu is open
+					raw.data.mouse.usButtonFlags = 0;
+				}
+			}
+		}
+
+		return result;
+	}
+}

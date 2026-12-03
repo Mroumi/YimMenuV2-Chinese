@@ -1,1 +1,15 @@
-I2luY2x1ZGUgIkl0ZW1zLmhwcCINCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvRmliZXJQb29sLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglJbUd1aUl0ZW06OkltR3VpSXRlbShzdGQ6OmZ1bmN0aW9uPHZvaWQoKT4gY2FsbGJhY2spIDoNCgkgICAgbV9DYWxsYmFjayhjYWxsYmFjaykNCgl7DQoJfQ0KDQoJdm9pZCBJbUd1aUl0ZW06OkRyYXcoKQ0KCXsNCgkJbV9DYWxsYmFjaygpOw0KCX0NCn0=
+#include "Items.hpp"
+#include "core/backend/FiberPool.hpp"
+
+namespace YimMenu
+{
+	ImGuiItem::ImGuiItem(std::function<void()> callback) :
+	    m_Callback(callback)
+	{
+	}
+
+	void ImGuiItem::Draw()
+	{
+		m_Callback();
+	}
+}

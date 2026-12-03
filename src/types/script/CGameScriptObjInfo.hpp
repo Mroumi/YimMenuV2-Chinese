@@ -1,1 +1,13 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiQ0dhbWVTY3JpcHRJZC5ocHAiDQoNCmNsYXNzIENHYW1lU2NyaXB0T2JqSW5mbw0Kew0KcHVibGljOg0KCXZpcnR1YWwgfkNHYW1lU2NyaXB0T2JqSW5mbygpID0gZGVmYXVsdDsNCg0KCWludCBtX05ldHdvcmtJZDsgICAgICAgICAgLy8gMHg4ICh0aGUgb25lIHlvdSBnZXQgZnJvbSBWRUhfVE9fTkVUIGV0Yy4sIG5vdCB0aGUgbmV0d29yayBvYmplY3QgaWQpDQoJdWludDE2X3QgbV9Vbms7ICAgICAgICAgICAvLyAweEMNCglDR2FtZVNjcmlwdElkIG1fU2NyaXB0SWQ7IC8vIDB4MTANCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDR2FtZVNjcmlwdE9iakluZm8pID09IDB4NTApOw==
+#pragma once
+#include "CGameScriptId.hpp"
+
+class CGameScriptObjInfo
+{
+public:
+	virtual ~CGameScriptObjInfo() = default;
+
+	int m_NetworkId;          // 0x8 (the one you get from VEH_TO_NET etc., not the network object id)
+	uint16_t m_Unk;           // 0xC
+	CGameScriptId m_ScriptId; // 0x10
+};
+static_assert(sizeof(CGameScriptObjInfo) == 0x50);

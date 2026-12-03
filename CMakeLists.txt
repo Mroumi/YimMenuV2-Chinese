@@ -1,1 +1,63 @@
-Y21ha2VfbWluaW11bV9yZXF1aXJlZChWRVJTSU9OIDMuMjAueCkNCg0KaW5jbHVkZShjbWFrZS9jcm9zcy1jb21waWxlLmNtYWtlKQ0KDQpwcm9qZWN0KFlpbU1lbnVWMiBWRVJTSU9OIDAuMC4xIERFU0NSSVBUSU9OICJBIG5ldyBiYXNlIHVzaW5nIG5ldyBDKysgZmVhdHVyZXMgb3B0aW1pc2VkIGZvciBzcGVlZCBhbmQgZWFzZSBvZiB1c2UiKQ0KDQojIGxpYnMNCmluY2x1ZGUoY21ha2UvYXN5bmMtbG9nZ2VyLmNtYWtlKQ0KaW5jbHVkZShjbWFrZS9pbWd1aS5jbWFrZSkNCmluY2x1ZGUoY21ha2UvanNvbi5jbWFrZSkNCmluY2x1ZGUoY21ha2UvbWluaG9vay5jbWFrZSkNCmluY2x1ZGUoY21ha2UvbHVhaml0LmNtYWtlKQ0KDQojIHNvdXJjZQ0Kc2V0KFNSQ19ESVIgIiR7UFJPSkVDVF9TT1VSQ0VfRElSfS9zcmMiKQ0KZmlsZShHTE9CX1JFQ1VSU0UgU1JDX0ZJTEVTDQogICAgIiR7U1JDX0RJUn0vKiouaHBwIg0KICAgICIke1NSQ19ESVJ9LyoqLmNwcCIgICAgDQopDQoNCmFkZF9saWJyYXJ5KCR7UFJPSkVDVF9OQU1FfSBNT0RVTEUgJHtTUkNfRklMRVN9KQ0Kc2V0X3Byb3BlcnR5KFRBUkdFVCAke1BST0pFQ1RfTkFNRX0gUFJPUEVSVFkgQ1hYX1NUQU5EQVJEIDIzKQ0KDQp0YXJnZXRfcHJlY29tcGlsZV9oZWFkZXJzKCR7UFJPSkVDVF9OQU1FfSBQVUJMSUMgIiR7U1JDX0RJUn0vY29tbW9uLmhwcCIpDQoNCmFkZF9jb21waWxlX2RlZmluaXRpb25zKA0KICAgIF9DUlRfU0VDVVJFX05PX1dBUk5JTkdTDQogICAgV0lOMzJfTEVBTl9BTkRfTUVBTg0KICAgIE5PTUlOTUFYDQogICAgSU1HVUlfREVGSU5FX01BVEhfT1BFUkFUT1JTDQopDQoNCm1lc3NhZ2UoU1RBVFVTICJTZXR0aW5nIHVwIGluY2x1ZGUgZGlyZWN0b3JpZXMuIikNCnRhcmdldF9pbmNsdWRlX2RpcmVjdG9yaWVzKCR7UFJPSkVDVF9OQU1FfSBQUklWQVRFDQogICAgIiR7U1JDX0RJUn0iDQogICAgIiR7aW1ndWlfU09VUkNFX0RJUn0iDQogICAgIiR7bWluaG9va19TT1VSQ0VfRElSfS9pbmNsdWRlIg0KICAgICIke21pbmhvb2tfU09VUkNFX0RJUn0vc3JjL2hkZSINCiAgICAiJHtsdWFqaXRfU09VUkNFX0RJUn0vc3JjIg0KICAgICIke2x1YWppdF9CSU5BUllfRElSfS9zcmMiDQopDQoNCm1lc3NhZ2UoU1RBVFVTICJTZXR0aW5nIHVwIGxpbmtlZCBsaWJyYXJpZXMiKQ0KdGFyZ2V0X2xpbmtfbGlicmFyaWVzKCR7UFJPSkVDVF9OQU1FfSBQUklWQVRFDQogICAgIyBQcm9qZWN0IGRlcGVuZGVuY2llcw0KICAgIEFzeW5jTG9nZ2VyDQogICAgaW1ndWkNCiAgICBtaW5ob29rDQogICAgbmxvaG1hbm5fanNvbjo6bmxvaG1hbm5fanNvbg0KICAgIGRiZ2hlbHANCg0KICAgICMgSW1HdWkgZGVwZW5kZW5jaWVzDQogICAgJDxJRjokPEJPT0w6JHtDUk9TU0NPTVBJTEV9PixkM2Rjb21waWxlcl80NyxkM2Rjb21waWxlcj4NCiAgICBkd21hcGkNCiAgICBnZGkzMg0KICAgIGxpYmx1YWppdA0KKQ0KDQp0YXJnZXRfY29tcGlsZV9vcHRpb25zKCR7UFJPSkVDVF9OQU1FfSBQUklWQVRFDQogICAgIyBEbyBub3Qgd2FybiBhYm91dCBub24tcmVwcm9kdWNpYmxlIGNvZGUNCiAgICAkPCQ8Q09NUElMRV9MQU5HX0FORF9JRDpDLENsYW5nPjotV25vLWRhdGUtdGltZT4NCiAgICAkPCQ8Q09NUElMRV9MQU5HX0FORF9JRDpDWFgsQ2xhbmc+Oi1Xbm8tZGF0ZS10aW1lPg0KKQ0K
+cmake_minimum_required(VERSION 3.20.x)
+
+include(cmake/cross-compile.cmake)
+
+project(YimMenuV2 VERSION 0.0.1 DESCRIPTION "A new base using new C++ features optimised for speed and ease of use")
+
+# libs
+include(cmake/async-logger.cmake)
+include(cmake/imgui.cmake)
+include(cmake/json.cmake)
+include(cmake/minhook.cmake)
+include(cmake/luajit.cmake)
+
+# source
+set(SRC_DIR "${PROJECT_SOURCE_DIR}/src")
+file(GLOB_RECURSE SRC_FILES
+    "${SRC_DIR}/**.hpp"
+    "${SRC_DIR}/**.cpp"    
+)
+
+add_library(${PROJECT_NAME} MODULE ${SRC_FILES})
+set_property(TARGET ${PROJECT_NAME} PROPERTY CXX_STANDARD 23)
+
+target_precompile_headers(${PROJECT_NAME} PUBLIC "${SRC_DIR}/common.hpp")
+
+add_compile_definitions(
+    _CRT_SECURE_NO_WARNINGS
+    WIN32_LEAN_AND_MEAN
+    NOMINMAX
+    IMGUI_DEFINE_MATH_OPERATORS
+)
+
+message(STATUS "Setting up include directories.")
+target_include_directories(${PROJECT_NAME} PRIVATE
+    "${SRC_DIR}"
+    "${imgui_SOURCE_DIR}"
+    "${minhook_SOURCE_DIR}/include"
+    "${minhook_SOURCE_DIR}/src/hde"
+    "${luajit_SOURCE_DIR}/src"
+    "${luajit_BINARY_DIR}/src"
+)
+
+message(STATUS "Setting up linked libraries")
+target_link_libraries(${PROJECT_NAME} PRIVATE
+    # Project dependencies
+    AsyncLogger
+    imgui
+    minhook
+    nlohmann_json::nlohmann_json
+    dbghelp
+
+    # ImGui dependencies
+    $<IF:$<BOOL:${CROSSCOMPILE}>,d3dcompiler_47,d3dcompiler>
+    dwmapi
+    gdi32
+    libluajit
+)
+
+target_compile_options(${PROJECT_NAME} PRIVATE
+    # Do not warn about non-reproducible code
+    $<$<COMPILE_LANG_AND_ID:C,Clang>:-Wno-date-time>
+    $<$<COMPILE_LANG_AND_ID:CXX,Clang>:-Wno-date-time>
+)

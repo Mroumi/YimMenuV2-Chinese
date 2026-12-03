@@ -1,1 +1,83 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCg0KbmFtZXNwYWNlIHJhZ2UNCnsNCgljbGFzcyBkYXRCaXRCdWZmZXI7DQoJY2xhc3MgbmV0TG9nZ2luZ0ludGVyZmFjZTsNCgljbGFzcyBzY3JUaHJlYWQ7DQoNCgljbGFzcyBzY3JpcHRJZEJhc2UNCgl7DQoJcHVibGljOg0KCQl2aXJ0dWFsIH5zY3JpcHRJZEJhc2UoKSA9IGRlZmF1bHQ7IC8vIDAgKDB4MDApDQoNCgkJLy8gQXNzdW1lcyB0aGUgc2NyaXB0IHRocmVhZCdzIGlkZW50aXR5Lg0KCQl2aXJ0dWFsIHZvaWQgUmVzZXQoc2NyVGhyZWFkKikge307IC8vIDEgKDB4MDgpDQoNCgkJLy8gUmV0dXJucyB3aGV0aGVyIHRoZSBoYXNoIG9mIHRoZSBzY3JpcHQgaWQgaXMgdmFsaWQuDQoJCXZpcnR1YWwgYm9vbCBJc1ZhbGlkKCkNCgkJew0KCQkJcmV0dXJuIGZhbHNlOw0KCQl9OyAvLyAyICgweDEwKQ0KDQoJCS8vIEdldHMgdGhlIGhhc2ggb2YgdGhlIHNjcmlwdCBpZC4NCgkJdmlydHVhbCBzdGQ6OnVpbnQzMl90KiBHZXRIYXNoKHN0ZDo6dWludDMyX3QqIG91dCkNCgkJew0KCQkJcmV0dXJuIDA7DQoJCX07IC8vIDMgKDB4MTgpDQoNCgkJLy8gR2V0cyBhbiB1bmtub3duIHZhbHVlIGZyb20gdGhlIHNjcmlwdCBpZC4NCgkJdmlydHVhbCBzdGQ6OnVpbnQzMl90KiBHZXRVbmlxdWVJZChzdGQ6OnVpbnQzMl90KiBvdXQpDQoJCXsNCgkJCXJldHVybiAwOw0KCQl9OyAvLyA0ICgweDIwKQ0KDQoJCS8vIEdldHMgdGhlIG5hbWUgb2YgdGhlIHNjcmlwdCBpZC4gVGhpcyBmdW5jdGlvbiBpcyBub3QgdGhyZWFkLXNhZmUgYW5kIHRoZSByZXN1bHRpbmcgbmFtZSBtdXN0IGJlIGNvcGllZCBvdXQgb2YgdGhlIHB0ciBpbW1lZGlhdGVseQ0KCQl2aXJ0dWFsIGNvbnN0IGNoYXIqIEdldERlYnVnTmFtZSgpDQoJCXsNCgkJCXJldHVybiBudWxscHRyOw0KCQl9OyAvLyA1ICgweDI4KQ0KDQoJCS8vIFNlcmlhbGl6ZXMgdGhlIHNjcmlwdCBpZCBmcm9tIHRoZSBidWZmZXIuDQoJCXZpcnR1YWwgdm9pZCBEZXNlcmlhbGl6ZShkYXRCaXRCdWZmZXIqIGJ1ZmZlcikge307IC8vIDYgKDB4MzApDQoNCgkJLy8gU2VyaWFsaXplcyB0aGUgc2NyaXB0IGlkIHRvIHRoZSBidWZmZXIuDQoJCXZpcnR1YWwgdm9pZCBTZXJpYWxpemUoZGF0Qml0QnVmZmVyKiBidWZmZXIpIHt9OyAvLyA3ICgweDM4KQ0KDQoJCS8vIENhbGN1bGF0ZXMgc29tZSBpbmZvcm1hdGlvbiB3aXRoIHRoZSBwb3NpdGlvbiBoYXNoICYgaW5zdGFuY2UgaWQuDQoJCXZpcnR1YWwgc3RkOjp1aW50MzJfdCBHZXRTaXplKCkNCgkJew0KCQkJcmV0dXJuIDA7DQoJCX07IC8vIDggKDB4NDApDQoNCgkJLy8gQ2FsbHMgXzB4NDAgYW5kIHJldHVybnMgaXQncyB2YWx1ZSBhZGRlZCB0byBhbm90aGVyIHZhbHVlLg0KCQl2aXJ0dWFsIHN0ZDo6dWludDMyX3QgR2V0U2l6ZVdpdGhIZWFkZXIoKQ0KCQl7DQoJCQlyZXR1cm4gMDsNCgkJfTsgLy8gOSAoMHg0OCkNCg0KCQkvLyBMb2dzIHNvbWUgaW5mb3JtYXRpb24gYWJvdXQgdGhlIHNjcmlwdCBpZC4NCgkJdmlydHVhbCB2b2lkIExvZ0luZm8obmV0TG9nZ2luZ0ludGVyZmFjZSogbG9nZ2VyKSB7fTsgLy8gMTAgKDB4NTApDQoNCgkJLy8gQ29waWVzIHRoZSBpbmZvcm1hdGlvbiBvZiBvdGhlciB0byB0aGlzIG9iamVjdC4NCgkJdmlydHVhbCB2b2lkIENvcHlEYXRhKHNjcmlwdElkQmFzZSogb3RoZXIpDQoJCXsNCgkJfSAvLyAxMSAoMHg1OCkNCg0KCQkvLyBSZXR1cm5zIHdoZXRoZXIgdGhlIG90aGVyIHNjcmlwdCBpZCBpcyBlcXVhbC4NCgkJdmlydHVhbCBib29sIG9wZXJhdG9yPT0oc2NyaXB0SWRCYXNlKikNCgkJew0KCQkJcmV0dXJuIGZhbHNlOw0KCQl9OyAvLyAxMiAoMHg2MCkNCg0KCQkvLyBQb3B1bGF0ZXMgdGhlIHNjcmlwdCBuYW1lIGZyb20gdGhlIGhhc2gNCgkJdmlydHVhbCB2b2lkIFBvcHVsYXRlU2NyaXB0TmFtZSgpIHt9OyAvLyAxMyAoMHg2OCkNCg0KCQkvLyByZXR1cm4gdGhpcy0+SXNWYWxpZCgpICYmIHRoaXMtPm1fSGFzaCA9PSBvdGhlci0+bV9IYXNoOw0KCQl2aXJ0dWFsIGJvb2wgSXNIYW5kbGVyRm9yU2FtZVNjcmlwdChzY3JpcHRJZEJhc2UqIG90aGVyKQ0KCQl7DQoJCQlyZXR1cm4gZmFsc2U7DQoJCX07IC8vIDE0ICgweDcwKQ0KCX07DQp9
+#pragma once
+#include <cstdint>
+
+namespace rage
+{
+	class datBitBuffer;
+	class netLoggingInterface;
+	class scrThread;
+
+	class scriptIdBase
+	{
+	public:
+		virtual ~scriptIdBase() = default; // 0 (0x00)
+
+		// Assumes the script thread's identity.
+		virtual void Reset(scrThread*) {}; // 1 (0x08)
+
+		// Returns whether the hash of the script id is valid.
+		virtual bool IsValid()
+		{
+			return false;
+		}; // 2 (0x10)
+
+		// Gets the hash of the script id.
+		virtual std::uint32_t* GetHash(std::uint32_t* out)
+		{
+			return 0;
+		}; // 3 (0x18)
+
+		// Gets an unknown value from the script id.
+		virtual std::uint32_t* GetUniqueId(std::uint32_t* out)
+		{
+			return 0;
+		}; // 4 (0x20)
+
+		// Gets the name of the script id. This function is not thread-safe and the resulting name must be copied out of the ptr immediately
+		virtual const char* GetDebugName()
+		{
+			return nullptr;
+		}; // 5 (0x28)
+
+		// Serializes the script id from the buffer.
+		virtual void Deserialize(datBitBuffer* buffer) {}; // 6 (0x30)
+
+		// Serializes the script id to the buffer.
+		virtual void Serialize(datBitBuffer* buffer) {}; // 7 (0x38)
+
+		// Calculates some information with the position hash & instance id.
+		virtual std::uint32_t GetSize()
+		{
+			return 0;
+		}; // 8 (0x40)
+
+		// Calls _0x40 and returns it's value added to another value.
+		virtual std::uint32_t GetSizeWithHeader()
+		{
+			return 0;
+		}; // 9 (0x48)
+
+		// Logs some information about the script id.
+		virtual void LogInfo(netLoggingInterface* logger) {}; // 10 (0x50)
+
+		// Copies the information of other to this object.
+		virtual void CopyData(scriptIdBase* other)
+		{
+		} // 11 (0x58)
+
+		// Returns whether the other script id is equal.
+		virtual bool operator==(scriptIdBase*)
+		{
+			return false;
+		}; // 12 (0x60)
+
+		// Populates the script name from the hash
+		virtual void PopulateScriptName() {}; // 13 (0x68)
+
+		// return this->IsValid() && this->m_Hash == other->m_Hash;
+		virtual bool IsHandlerForSameScript(scriptIdBase* other)
+		{
+			return false;
+		}; // 14 (0x70)
+	};
+}

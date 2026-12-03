@@ -1,1 +1,78 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3N5bmMvQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlLmhwcCINCg0KY2xhc3MgQ1ZlaGljbGVHYW1lU3RhdGVEYXRhTm9kZSA6IENTeW5jRGF0YU5vZGVJbmZyZXF1ZW50DQp7DQpwdWJsaWM6DQoJZmxvYXQgbV91bms2NjsNCglmbG9hdCBtX3VuazMyOw0KCWZsb2F0IG1fdW5rMjAwOw0KCWZsb2F0IG1fdW5rMjA0Ow0KCWludCBtX3JhZGlvX3N0YXRpb247DQoJdWludDMyX3QgbV9sb2NrX3N0YXR1czsNCgl1aW50MzJfdCBtX3VuazE3Ow0KCXVpbnQzMl90IG1fdW5icmVha2FibGVfZG9vcnM7DQoJdWludDMyX3QgbV9vcGVuX3dpbmRvd3M7DQoJdWludDMyX3QgbV91bmszNDsNCgl1aW50OF90IG1fdW5rNDlbNF07DQoJdW5zaWduZWQgaW50IG1fdW5rNjJfMTsNCgl1aW50MzJfdCBtX3VuazI0MDsNCgl1aW50MTZfdCBtX3VuazM1Ow0KCXVpbnQxNl90IG1fdW5rMzdbMl07DQoJdWludDE2X3QgbV91bmszOTsNCgl1aW50OF90IG1fdW5rMjUyOw0KCWNoYXIgbV9saWdodF9zdGF0ZTsNCgl1aW50OF90IG1fdW5rMjE7DQoJY2hhciBtX3VuazI3WzhdOw0KCXVpbnQ4X3QgbV9kb29yc19vcGVuOw0KCWNoYXIgbV9kb29yX3Bvc2l0aW9uc1s4XTsNCgl1aW50MzJfdCBtX2xvY2tlZF9wbGF5ZXJzOw0KCXVpbnQ4X3QgbV9pc19lbmdpbmVfb247DQoJYm9vbCBtX2lzX2VuZ2luZV9zdGFydGluZzsNCglib29sIHVuazQ7DQoJYm9vbCBtX2hhbmRicmFrZTsNCglib29sIG1fdW5rNjsNCgl1aW50OF90IG1fc2lyZW5fb247DQoJYm9vbCBtX3VuazE7DQoJdWludDhfdCBtX3VuazEzOw0KCXVpbnQ4X3QgbV91bmsxMjsNCgl1aW50OF90IG1fdW5rMTQ7DQoJdWludDhfdCBtX3VuazI1Ow0KCXVpbnQ4X3QgbV91bmsyNjsNCglib29sIG1fbm9fbG9uZ2VyX25lZWRlZDsNCgl1aW50OF90IG1fdW5rMjg7DQoJdWludDhfdCBtX3VuazMzOw0KCXVpbnQ4X3QgbV91bmszMDsNCglib29sIG1fbGlnaHRzX29uOw0KCWJvb2wgbV9oaWdoYmVhbXNfb247DQoJY2hhciBtX3VuazQzOw0KCWNoYXIgbV91bms0NDsNCglib29sIG1fdW5rNzsNCgljaGFyIG1fdW5rMjk7DQoJY2hhciBtX3VuazQ1Ow0KCWNoYXIgbV91bms0NjsNCgljaGFyIG1fdW5rNDc7DQoJY2hhciBtX3VuazQ4Ow0KCXVpbnQ4X3QgbV91bmszODsNCgljaGFyIG1fdW5rNTE7DQoJYm9vbCBtX2hhc19iZWVuX293bmVkX2J5X3BsYXllcjsNCgljaGFyIG1fdW5rNTM7DQoJY2hhciBtX3VuazU0Ow0KCWNoYXIgbV91bms1NTsNCgljaGFyIG1fdW5rNTY7DQoJY2hhciBtX3VuazU3Ow0KCWNoYXIgbV91bms1ODsNCgljaGFyIG1fdW5rNjE7DQoJdWludDhfdCBtX3VuazYyOw0KCWNoYXIgbV91bms2MzsNCgljaGFyIG1fdW5rNjQ7DQoJY2hhciBtX3VuazY3Ow0KCWNoYXIgbV91bms2ODsNCgljaGFyIG1fdW5rMTM4Ow0KCWNoYXIgbV91bmsxMzk7DQoJY2hhciBtX3VuazU5Ow0KCWNoYXIgbV91bms2MDsNCgljaGFyIHBhZFs2XTsNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDVmVoaWNsZUdhbWVTdGF0ZURhdGFOb2RlKSA9PSAweDE0OCk7
+#pragma once
+#include <cstdint>
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CVehicleGameStateDataNode : CSyncDataNodeInfrequent
+{
+public:
+	float m_unk66;
+	float m_unk32;
+	float m_unk200;
+	float m_unk204;
+	int m_radio_station;
+	uint32_t m_lock_status;
+	uint32_t m_unk17;
+	uint32_t m_unbreakable_doors;
+	uint32_t m_open_windows;
+	uint32_t m_unk34;
+	uint8_t m_unk49[4];
+	unsigned int m_unk62_1;
+	uint32_t m_unk240;
+	uint16_t m_unk35;
+	uint16_t m_unk37[2];
+	uint16_t m_unk39;
+	uint8_t m_unk252;
+	char m_light_state;
+	uint8_t m_unk21;
+	char m_unk27[8];
+	uint8_t m_doors_open;
+	char m_door_positions[8];
+	uint32_t m_locked_players;
+	uint8_t m_is_engine_on;
+	bool m_is_engine_starting;
+	bool unk4;
+	bool m_handbrake;
+	bool m_unk6;
+	uint8_t m_siren_on;
+	bool m_unk1;
+	uint8_t m_unk13;
+	uint8_t m_unk12;
+	uint8_t m_unk14;
+	uint8_t m_unk25;
+	uint8_t m_unk26;
+	bool m_no_longer_needed;
+	uint8_t m_unk28;
+	uint8_t m_unk33;
+	uint8_t m_unk30;
+	bool m_lights_on;
+	bool m_highbeams_on;
+	char m_unk43;
+	char m_unk44;
+	bool m_unk7;
+	char m_unk29;
+	char m_unk45;
+	char m_unk46;
+	char m_unk47;
+	char m_unk48;
+	uint8_t m_unk38;
+	char m_unk51;
+	bool m_has_been_owned_by_player;
+	char m_unk53;
+	char m_unk54;
+	char m_unk55;
+	char m_unk56;
+	char m_unk57;
+	char m_unk58;
+	char m_unk61;
+	uint8_t m_unk62;
+	char m_unk63;
+	char m_unk64;
+	char m_unk67;
+	char m_unk68;
+	char m_unk138;
+	char m_unk139;
+	char m_unk59;
+	char m_unk60;
+	char pad[6];
+};
+static_assert(sizeof(CVehicleGameStateDataNode) == 0x148);

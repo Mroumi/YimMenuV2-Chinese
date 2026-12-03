@@ -1,1 +1,17 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCiNpbmNsdWRlIDxjc3RkaW50Pg0KDQpjbGFzcyBDUGxheWVyQ3JlYXRpb25EYXRhTm9kZSA6IENQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZQ0Kew0KcHVibGljOg0KCXVpbnQzMl90IG1fTW9kZWxIYXNoOyAgICAgIC8vMHgwMEMwDQoJdWludDMyX3QgbV9OdW1Vbms7ICAgICAgICAgLy8weDAwQzQNCgljaGFyIHVua19zdHJ1Y3RfMHhDOFsxOTJdOyAvLzB4MDBDOA0KCXVpbnQzMl90IG1fTnVtU2NhcnM7ICAgICAgIC8vMHgwMTg4DQoJY2hhciBtX3NjYXJfc3RydWN0WzE4MF07ICAgLy8weDAxOTANCglib29sIHVua18wMjQwOyAgICAgICAgICAgICAvLzB4MDI0MA0KCWNoYXIgcGFkXzAyNDFbMTVdOyAgICAgICAgIC8vMHgwMjQxDQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ1BsYXllckNyZWF0aW9uRGF0YU5vZGUpID09IDB4MjUwKTs=
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+#include <cstdint>
+
+class CPlayerCreationDataNode : CProjectBaseSyncDataNode
+{
+public:
+	uint32_t m_ModelHash;      //0x00C0
+	uint32_t m_NumUnk;         //0x00C4
+	char unk_struct_0xC8[192]; //0x00C8
+	uint32_t m_NumScars;       //0x0188
+	char m_scar_struct[180];   //0x0190
+	bool unk_0240;             //0x0240
+	char pad_0241[15];         //0x0241
+};
+static_assert(sizeof(CPlayerCreationDataNode) == 0x250);

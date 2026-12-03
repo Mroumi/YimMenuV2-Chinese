@@ -1,1 +1,21 @@
-77u/I2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0NvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1NlbGYuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvZGF0YS9XZWFwb25zLmhwcCIKCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgR2l2ZVBsYXllckFsbFdlYXBvbiA6IHB1YmxpYyBQbGF5ZXJDb21tYW5kCgl7CgkJdXNpbmcgUGxheWVyQ29tbWFuZDo6UGxheWVyQ29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uQ2FsbChQbGF5ZXIgcGxheWVyKSBvdmVycmlkZQoJCXsKCQkJZm9yIChhdXRvIHdlYXBvbiA6IGdfV2VhcG9uSGFzaGVzKQoJCQkJcGxheWVyLkdldFBlZCgpLkdpdmVXZWFwb24od2VhcG9uKTsKCQl9Cgl9OwoKCXN0YXRpYyBHaXZlUGxheWVyQWxsV2VhcG9uIF9HaXZlUGxheWVyQWxsV2VhcG9ueyJnaXZld2VhcG9ucyIsICLnu5nkuojmrablmagiLCAi57uZ546p5a625omA5pyJ5q2m5ZmoIn07Cn0=
+﻿#include "game/commands/PlayerCommand.hpp"
+#include "core/commands/Command.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/data/Weapons.hpp"
+
+
+namespace YimMenu::Features
+{
+	class GivePlayerAllWeapon : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+
+		virtual void OnCall(Player player) override
+		{
+			for (auto weapon : g_WeaponHashes)
+				player.GetPed().GiveWeapon(weapon);
+		}
+	};
+
+	static GivePlayerAllWeapon _GivePlayerAllWeapon{"giveweapons", "给予武器", "给玩家所有武器"};
+}

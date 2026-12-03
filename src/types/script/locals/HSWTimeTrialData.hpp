@@ -1,1 +1,21 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L3R5cGVzLmhwcCINCg0KbmFtZXNwYWNlIHJhZ2UNCnsNCgljbGFzcyBzY3JUaHJlYWQ7DQp9DQoNCnN0cnVjdCBIU1dUaW1lVHJpYWxEYXRhDQp7DQoJU0NSX0lOVCBTdGF0dXM7IC8vIDANCglTQ1JfQVJSQVk8dWludDY0X3QsIDE+IEZsYWdzOyAvLyAxDQoJU0NSX0lOVCBMb2NhdGlvbjsgLy8gMw0KCVNDUl9JTlQgUGVyc29uYWxCZXN0OyAvLyA0DQoJU0NSX0lOVCBVTktfNTsgLy8gNQ0KCUJMSVBfSU5ERVggQmxpcEluZGV4OyAvLyA2DQoJU0NSX0lOVCBDaGVja3BvaW50SW5kZXg7IC8vIDcNCg0KCXN0YXRpYyBIU1dUaW1lVHJpYWxEYXRhKiBHZXQocmFnZTo6c2NyVGhyZWFkKiB0aHJlYWQpOw0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKEhTV1RpbWVUcmlhbERhdGEpID09IDggKiA4KTs=
+#pragma once
+#include "types/script/types.hpp"
+
+namespace rage
+{
+	class scrThread;
+}
+
+struct HSWTimeTrialData
+{
+	SCR_INT Status; // 0
+	SCR_ARRAY<uint64_t, 1> Flags; // 1
+	SCR_INT Location; // 3
+	SCR_INT PersonalBest; // 4
+	SCR_INT UNK_5; // 5
+	BLIP_INDEX BlipIndex; // 6
+	SCR_INT CheckpointIndex; // 7
+
+	static HSWTimeTrialData* Get(rage::scrThread* thread);
+};
+static_assert(sizeof(HSWTimeTrialData) == 8 * 8);

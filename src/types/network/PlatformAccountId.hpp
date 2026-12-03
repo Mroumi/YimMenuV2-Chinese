@@ -1,1 +1,21 @@
-I3ByYWdtYSBvbmNlDQoNCnN0cnVjdCBQbGF0Zm9ybUFjY291bnRJZA0Kew0KCWVudW0gUGxhdGZvcm0gOiB1aW50OF90DQoJew0KCQlQTEFURk9STV9JTlZBTElEID0gMCwNCgkJUExBVEZPUk1fWEJPWCA9IDEsDQoJCVBMQVRGT1JNX1NURUFNID0gMTAsDQoJCVBMQVRGT1JNX0VQSUMgPSAxNQ0KCX07DQoNCgl1bmlvbiB7DQoJCXVpbnQ2NF90IG1fWGJveFVzZXJJZDsgLy8weDAwMDANCgkJdWludDY0X3QgbV9TdGVhbUlkOw0KCQljaGFyIG1fRXBpY0FjY291bnRJZFszMiArIDFdOw0KCQljaGFyIG1fUGFkWzQwXTsNCgl9Ow0KCVBsYXRmb3JtIG1fUGxhdGZvcm07IC8vMHgwMDI4DQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoUGxhdGZvcm1BY2NvdW50SWQpID09IDB4MzApOw==
+#pragma once
+
+struct PlatformAccountId
+{
+	enum Platform : uint8_t
+	{
+		PLATFORM_INVALID = 0,
+		PLATFORM_XBOX = 1,
+		PLATFORM_STEAM = 10,
+		PLATFORM_EPIC = 15
+	};
+
+	union {
+		uint64_t m_XboxUserId; //0x0000
+		uint64_t m_SteamId;
+		char m_EpicAccountId[32 + 1];
+		char m_Pad[40];
+	};
+	Platform m_Platform; //0x0028
+};
+static_assert(sizeof(PlatformAccountId) == 0x30);

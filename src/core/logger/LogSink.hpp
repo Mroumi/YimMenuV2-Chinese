@@ -1,1 +1,22 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8QXN5bmNMb2dnZXIvTG9nZ2VyLmhwcD4NCiNpbmNsdWRlIDxtZW1vcnk+DQojaW5jbHVkZSA8c3RyaW5nPg0KDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJdXNpbmcgbmFtZXNwYWNlIGFsOw0KCWVudW0gY2xhc3MgTG9nQ29sb3I7DQoNCgljbGFzcyBMb2dTaW5rDQoJew0KCXByaXZhdGU6DQoJCXN0YXRpYyBMb2dDb2xvciBHZXRDb2xvcihjb25zdCBlTG9nTGV2ZWwgbGV2ZWwpOw0KCQlzdGF0aWMgY29uc3QgY2hhciogR2V0TGV2ZWxTdHIoY29uc3QgZUxvZ0xldmVsIGxldmVsKTsNCg0KCXB1YmxpYzoNCgkJc3RhdGljIHN0ZDo6c3RyaW5nIEZvcm1hdENvbnNvbGUoY29uc3QgTG9nTWVzc2FnZVB0ciBtc2cpOw0KCQlzdGF0aWMgc3RkOjpzdHJpbmcgRm9ybWF0RmlsZShjb25zdCBMb2dNZXNzYWdlUHRyIG1zZyk7DQoJfTsNCn0=
+#pragma once
+#include <AsyncLogger/Logger.hpp>
+#include <memory>
+#include <string>
+
+
+namespace YimMenu
+{
+	using namespace al;
+	enum class LogColor;
+
+	class LogSink
+	{
+	private:
+		static LogColor GetColor(const eLogLevel level);
+		static const char* GetLevelStr(const eLogLevel level);
+
+	public:
+		static std::string FormatConsole(const LogMessagePtr msg);
+		static std::string FormatFile(const LogMessagePtr msg);
+	};
+}

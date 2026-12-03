@@ -1,1 +1,104 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiQmFzZUhvb2suaHBwIg0KDQojaW5jbHVkZSA8YXJyYXk+DQojaW5jbHVkZSA8Y3N0ZGRlZj4NCiNpbmNsdWRlIDxzdHJpbmdfdmlldz4NCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgljbGFzcyBWTVRIb29rDQoJew0KCXByaXZhdGU6DQoJCXN0ZDo6c3RyaW5nX3ZpZXcgbV9OYW1lOw0KCQlib29sIG1fRW5hYmxlZDsNCg0KCQlpbnQgbV9OdW1FbnRyaWVzOw0KCQl2b2lkKiogbV9OZXdWTVR7fTsNCgkJdm9pZCoqIG1fT3JpZ2luYWxWTVR7fTsNCgkJdm9pZCoqKiBtX1ZNVEFkZHJlc3M7DQoNCglwdWJsaWM6DQoJCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJCVZNVEhvb2soY29uc3Qgc3RkOjpzdHJpbmdfdmlldyBuYW1lLCBUKiB2bXRBZGRyZXNzLCBpbnQgbnVtRW50cmllcyk7DQoJCX5WTVRIb29rKCk7DQoNCgkJVk1USG9vayhWTVRIb29rJiYgdGhhdCkgPSBkZWxldGU7DQoJCVZNVEhvb2smIG9wZXJhdG9yPShWTVRIb29rJiYgdGhhdCkgPSBkZWxldGU7DQoJCVZNVEhvb2soVk1USG9vayBjb25zdCYpID0gZGVsZXRlOw0KCQlWTVRIb29rJiBvcGVyYXRvcj0oVk1USG9vayBjb25zdCYpID0gZGVsZXRlOw0KDQoJCXZpcnR1YWwgdm9pZCBFbmFibGUoKTsNCgkJdmlydHVhbCB2b2lkIERpc2FibGUoKTsNCg0KCQl0ZW1wbGF0ZTx0eXBlbmFtZSBUPg0KCQlpbmxpbmUgVCBPcmlnaW5hbChjb25zdCBzdGQ6OnVpbnQzMl90IGlkeCkgY29uc3Q7DQoNCgkJdm9pZCBIb29rKGNvbnN0IHN0ZDo6dWludDMyX3QgaWR4LCB2b2lkKiBkZXRvdXIpOw0KCQl2b2lkIFVuSG9vayhjb25zdCBzdGQ6OnVpbnQzMl90IGlkeCk7DQoNCgkJaW5saW5lIGNvbnN0ZXhwciBzdGQ6OnNpemVfdCBWTVRTaXplKCkgY29uc3QNCgkJew0KCQkJcmV0dXJuIG1fTnVtRW50cmllczsNCgkJfQ0KCX07DQoNCg0KCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJaW5saW5lIFZNVEhvb2s6OlZNVEhvb2soY29uc3Qgc3RkOjpzdHJpbmdfdmlldyBuYW1lLCBUKiB2bXRBZGRyZXNzLCBpbnQgbnVtRW50cmllcykgOg0KCSAgICBtX05hbWUobmFtZSksDQoJICAgIG1fVk1UQWRkcmVzcyhyZWludGVycHJldF9jYXN0PHZvaWQqKio+KHZtdEFkZHJlc3MpKSwNCgkgICAgbV9OdW1FbnRyaWVzKG51bUVudHJpZXMpLA0KCSAgICBtX05ld1ZNVChuZXcgdm9pZCpbbV9OdW1FbnRyaWVzXSksDQoJICAgIG1fRW5hYmxlZChmYWxzZSkNCgl7DQoJCW1fT3JpZ2luYWxWTVQgPSAqbV9WTVRBZGRyZXNzOw0KCQltZW1jcHkobV9OZXdWTVQsIG1fT3JpZ2luYWxWTVQsIHNpemVvZih2b2lkKikgKiBtX051bUVudHJpZXMpOw0KCX0NCg0KCWlubGluZSBWTVRIb29rOjp+Vk1USG9vaygpDQoJew0KCQlEaXNhYmxlKCk7DQoJCWRlbGV0ZVtdIG1fTmV3Vk1UOw0KCX0NCg0KDQoJaW5saW5lIHZvaWQgVk1USG9vazo6RW5hYmxlKCkNCgl7DQoJCWlmIChtX0VuYWJsZWQpDQoJCQlyZXR1cm47DQoNCgkJbV9FbmFibGVkID0gdHJ1ZTsNCgkJKm1fVk1UQWRkcmVzcyA9IG1fTmV3Vk1UOw0KCQlyZXR1cm47DQoJfQ0KDQoNCglpbmxpbmUgdm9pZCBWTVRIb29rOjpEaXNhYmxlKCkNCgl7DQoJCWlmICghbV9FbmFibGVkKQ0KCQkJcmV0dXJuOw0KDQoJCSptX1ZNVEFkZHJlc3MgPSBtX09yaWdpbmFsVk1UOw0KCQltX0VuYWJsZWQgPSBmYWxzZTsNCgkJcmV0dXJuOw0KCX0NCg0KCWlubGluZSB2b2lkIFZNVEhvb2s6Okhvb2soY29uc3Qgc3RkOjp1aW50MzJfdCBpZHgsIHZvaWQqIGRldG91cikNCgl7DQoJCW1fTmV3Vk1UW2lkeF0gPSByZWludGVycHJldF9jYXN0PHZvaWQqPihkZXRvdXIpOw0KCX0NCg0KDQoJaW5saW5lIHZvaWQgVk1USG9vazo6VW5Ib29rKGNvbnN0IHN0ZDo6dWludDMyX3QgaWR4KQ0KCXsNCgkJbV9OZXdWTVRbaWR4XSA9IG1fT3JpZ2luYWxWTVRbaWR4XTsNCgl9DQoNCg0KCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJaW5saW5lIFQgVk1USG9vazo6T3JpZ2luYWwoY29uc3Qgc3RkOjp1aW50MzJfdCBpZHgpIGNvbnN0DQoJew0KCQlyZXR1cm4gcmVpbnRlcnByZXRfY2FzdDxUPihtX09yaWdpbmFsVk1UW2lkeF0pOw0KCX0NCn0=
+#pragma once
+#include "BaseHook.hpp"
+
+#include <array>
+#include <cstddef>
+#include <string_view>
+
+namespace YimMenu
+{
+	class VMTHook
+	{
+	private:
+		std::string_view m_Name;
+		bool m_Enabled;
+
+		int m_NumEntries;
+		void** m_NewVMT{};
+		void** m_OriginalVMT{};
+		void*** m_VMTAddress;
+
+	public:
+		template<typename T>
+		VMTHook(const std::string_view name, T* vmtAddress, int numEntries);
+		~VMTHook();
+
+		VMTHook(VMTHook&& that) = delete;
+		VMTHook& operator=(VMTHook&& that) = delete;
+		VMTHook(VMTHook const&) = delete;
+		VMTHook& operator=(VMTHook const&) = delete;
+
+		virtual void Enable();
+		virtual void Disable();
+
+		template<typename T>
+		inline T Original(const std::uint32_t idx) const;
+
+		void Hook(const std::uint32_t idx, void* detour);
+		void UnHook(const std::uint32_t idx);
+
+		inline constexpr std::size_t VMTSize() const
+		{
+			return m_NumEntries;
+		}
+	};
+
+
+	template<typename T>
+	inline VMTHook::VMTHook(const std::string_view name, T* vmtAddress, int numEntries) :
+	    m_Name(name),
+	    m_VMTAddress(reinterpret_cast<void***>(vmtAddress)),
+	    m_NumEntries(numEntries),
+	    m_NewVMT(new void*[m_NumEntries]),
+	    m_Enabled(false)
+	{
+		m_OriginalVMT = *m_VMTAddress;
+		memcpy(m_NewVMT, m_OriginalVMT, sizeof(void*) * m_NumEntries);
+	}
+
+	inline VMTHook::~VMTHook()
+	{
+		Disable();
+		delete[] m_NewVMT;
+	}
+
+
+	inline void VMTHook::Enable()
+	{
+		if (m_Enabled)
+			return;
+
+		m_Enabled = true;
+		*m_VMTAddress = m_NewVMT;
+		return;
+	}
+
+
+	inline void VMTHook::Disable()
+	{
+		if (!m_Enabled)
+			return;
+
+		*m_VMTAddress = m_OriginalVMT;
+		m_Enabled = false;
+		return;
+	}
+
+	inline void VMTHook::Hook(const std::uint32_t idx, void* detour)
+	{
+		m_NewVMT[idx] = reinterpret_cast<void*>(detour);
+	}
+
+
+	inline void VMTHook::UnHook(const std::uint32_t idx)
+	{
+		m_NewVMT[idx] = m_OriginalVMT[idx];
+	}
+
+
+	template<typename T>
+	inline T VMTHook::Original(const std::uint32_t idx) const
+	{
+		return reinterpret_cast<T>(m_OriginalVMT[idx]);
+	}
+}

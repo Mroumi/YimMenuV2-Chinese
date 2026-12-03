@@ -1,1 +1,16 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJc3RydWN0IG5ldENhdGFsb2dCYXNlSXRlbQ0KCXsNCgkJdm9pZCogbV9WZnQ7ICAgICAgICAgICAgICAgICAgICAvLyAweDAwDQoJCXN0ZDo6dWludDMyX3QgbV9IYXNoOyAgICAgICAgICAgLy8gMHgwOA0KCQlzdGQ6OnVpbnQzMl90IG1fQ2F0ZWdvcnlIYXNoOyAgIC8vIDB4MEMNCgkJc3RkOjppbnQzMl90IG1fUHJpY2U7ICAgICAgICAgICAvLyAweDEwDQoJCXN0ZDo6aW50MzJfdCBtX01lbWJlcnNoaXBQcmljZTsgLy8gMHgxNA0KCQlzdGQ6OmludDMyX3QgbV9TdGF0VmFsdWU7ICAgICAgIC8vIDB4MTgNCgkJc3RkOjp1aW50MzJfdCBtX1Vua25vd247ICAgICAgICAvLyAweDFDDQoJfTsNCglzdGF0aWNfYXNzZXJ0KHNpemVvZihuZXRDYXRhbG9nQmFzZUl0ZW0pID09IDB4MjApOw0KfQ==
+#pragma once
+
+namespace rage
+{
+	struct netCatalogBaseItem
+	{
+		void* m_Vft;                    // 0x00
+		std::uint32_t m_Hash;           // 0x08
+		std::uint32_t m_CategoryHash;   // 0x0C
+		std::int32_t m_Price;           // 0x10
+		std::int32_t m_MembershipPrice; // 0x14
+		std::int32_t m_StatValue;       // 0x18
+		std::uint32_t m_Unknown;        // 0x1C
+	};
+	static_assert(sizeof(netCatalogBaseItem) == 0x20);
+}

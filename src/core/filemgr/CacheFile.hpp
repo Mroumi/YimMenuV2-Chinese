@@ -1,1 +1,39 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiRmlsZS5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJdXNpbmcgY2FjaGVEYXRhID0gc3RkOjp1bmlxdWVfcHRyPHVpbnQ4X3RbXT47DQoNCgljbGFzcyBDYWNoZUhlYWRlciBmaW5hbA0KCXsNCglwdWJsaWM6DQoJCXN0ZDo6dWludDMyX3QgbV9DYWNoZVZlcnNpb247DQoJCXN0ZDo6dWludDMyX3QgbV9GaWxlVmVyc2lvbjsNCgkJc3RkOjp1aW50NjRfdCBtX0RhdGFTaXplOw0KCX07DQoNCgljbGFzcyBDYWNoZUZpbGUgZmluYWwNCgl7DQoJCUZpbGUgbV9DYWNoZUZpbGU7DQoJCXN0ZDo6dWludDMyX3QgbV9DYWNoZVZlcnNpb247DQoJCUNhY2hlSGVhZGVyIG1fQ2FjaGVIZWFkZXI7DQoJCWNhY2hlRGF0YSBtX0RhdGE7DQoNCglwdWJsaWM6DQoJCUNhY2hlRmlsZSgpID0gZGVsZXRlOw0KCQlDYWNoZUZpbGUoRmlsZSBjYWNoZUZpbGUpOw0KCQlDYWNoZUZpbGUoRmlsZSBjYWNoZUZpbGUsIHN0ZDo6dWludDMyX3QgY2FjaGVWZXJzaW9uKTsNCg0KCQl2b2lkIEZyZWUoKTsNCgkJYm9vbCBMb2FkKCk7DQoJCWJvb2wgV3JpdGUoKSBjb25zdDsNCgkJc3RkOjp1aW50OF90KiBEYXRhKCkgY29uc3Q7DQoJCXN0ZDo6dWludDY0X3QgRGF0YVNpemUoKSBjb25zdDsNCg0KCQlib29sIFVwVG9EYXRlKHN0ZDo6dWludDMyX3QgZmlsZVZlcnNpb24pIGNvbnN0Ow0KCQl2b2lkIFNldERhdGEoY2FjaGVEYXRhJiYgZGF0YSwgc3RkOjp1aW50NjRfdCBkYXRhU2l6ZSk7DQoJCXZvaWQgU2V0SGVhZGVyVmVyc2lvbihzdGQ6OnVpbnQzMl90IGZpbGVWZXJzaW9uKTsNCgkJdm9pZCBTZXRDYWNoZVZlcnNpb24oc3RkOjp1aW50MzJfdCBjYWNoZVZlcnNpb24pOw0KCX07DQp9
+#pragma once
+#include "File.hpp"
+
+namespace YimMenu
+{
+	using cacheData = std::unique_ptr<uint8_t[]>;
+
+	class CacheHeader final
+	{
+	public:
+		std::uint32_t m_CacheVersion;
+		std::uint32_t m_FileVersion;
+		std::uint64_t m_DataSize;
+	};
+
+	class CacheFile final
+	{
+		File m_CacheFile;
+		std::uint32_t m_CacheVersion;
+		CacheHeader m_CacheHeader;
+		cacheData m_Data;
+
+	public:
+		CacheFile() = delete;
+		CacheFile(File cacheFile);
+		CacheFile(File cacheFile, std::uint32_t cacheVersion);
+
+		void Free();
+		bool Load();
+		bool Write() const;
+		std::uint8_t* Data() const;
+		std::uint64_t DataSize() const;
+
+		bool UpToDate(std::uint32_t fileVersion) const;
+		void SetData(cacheData&& data, std::uint64_t dataSize);
+		void SetHeaderVersion(std::uint32_t fileVersion);
+		void SetCacheVersion(std::uint32_t cacheVersion);
+	};
+}

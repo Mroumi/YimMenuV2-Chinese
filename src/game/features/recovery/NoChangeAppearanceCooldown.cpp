@@ -1,1 +1,27 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1R1bmFibGVzLmhwcCIKCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgTm9DaGFuZ2VBcHBlYXJhbmNlQ29vbGRvd24gOiBwdWJsaWMgQm9vbENvbW1hbmQKCXsKCQl1c2luZyBCb29sQ29tbWFuZDo6Qm9vbENvbW1hbmQ7CgoJCVR1bmFibGUgbV9DaGFyYWN0ZXJBcHBlYXJhbmNlQ29vbGRvd257IkNIQVJBQ1RFUl9BUFBFQVJBTkNFX0NPT0xET1dOIl9KfTsKCgkJdmlydHVhbCB2b2lkIE9uRW5hYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCWlmIChtX0NoYXJhY3RlckFwcGVhcmFuY2VDb29sZG93bi5Jc1JlYWR5KCkpCgkJCQltX0NoYXJhY3RlckFwcGVhcmFuY2VDb29sZG93bi5TZXQoMCk7CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25EaXNhYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCWlmIChtX0NoYXJhY3RlckFwcGVhcmFuY2VDb29sZG93bi5Jc1JlYWR5KCkpCgkJCQltX0NoYXJhY3RlckFwcGVhcmFuY2VDb29sZG93bi5TZXQoMjg4MDAwMCk7CgkJfQoJfTsKCglzdGF0aWMgTm9DaGFuZ2VBcHBlYXJhbmNlQ29vbGRvd24gX05vQ2hhbmdlQXBwZWFyYW5jZUNvb2xkb3dueyJub2NoYW5nZWFwcGVhcmFuY2Vjb29sZG93biIsICLnp7vpmaTmlLnlpJbop4LlhrfljbQiLCAi56e76Zmk5pu05pS55aSW6KeC55qE5Ya35Y205pe26Ze0In07Cn0=
+﻿#include "core/commands/BoolCommand.hpp"
+#include "game/backend/Tunables.hpp"
+
+
+namespace YimMenu::Features
+{
+	class NoChangeAppearanceCooldown : public BoolCommand
+	{
+		using BoolCommand::BoolCommand;
+
+		Tunable m_CharacterAppearanceCooldown{"CHARACTER_APPEARANCE_COOLDOWN"_J};
+
+		virtual void OnEnable() override
+		{
+			if (m_CharacterAppearanceCooldown.IsReady())
+				m_CharacterAppearanceCooldown.Set(0);
+		}
+
+		virtual void OnDisable() override
+		{
+			if (m_CharacterAppearanceCooldown.IsReady())
+				m_CharacterAppearanceCooldown.Set(2880000);
+		}
+	};
+
+	static NoChangeAppearanceCooldown _NoChangeAppearanceCooldown{"nochangeappearancecooldown", "移除改外观冷却", "移除更改外观的冷却时间"};
+}

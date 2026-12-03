@@ -1,1 +1,19 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiRW50aXR5LmhwcCINCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvdHlwZXMuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCWNsYXNzIFJheUNhc3QNCgl7DQoJcHVibGljOg0KCQlSYXlDYXN0KEVudGl0eSogZW50aXR5LCBWZWN0b3IzKiBjb29yZHMpOw0KCQlSYXlDYXN0KEVudGl0eSogZW50aXR5KTsNCgkJUmF5Q2FzdChWZWN0b3IzKiBjb29yZHMpOw0KCQlib29sIENhc3QoKTsNCg0KCXByaXZhdGU6DQoJCUVudGl0eSogbV9FbnRpdHk7DQoJCVZlY3RvcjMqIG1fQ29vcmRzOw0KCX07DQp9
+#pragma once
+#include "Entity.hpp"
+#include "types/script/types.hpp"
+
+namespace YimMenu
+{
+	class RayCast
+	{
+	public:
+		RayCast(Entity* entity, Vector3* coords);
+		RayCast(Entity* entity);
+		RayCast(Vector3* coords);
+		bool Cast();
+
+	private:
+		Entity* m_Entity;
+		Vector3* m_Coords;
+	};
+}

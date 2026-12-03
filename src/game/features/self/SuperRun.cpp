@@ -1,1 +1,43 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0Zsb2F0Q29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CglzdGF0aWMgRmxvYXRDb21tYW5kIF9TdXBlclJ1bk1vdmVSYXRlT3ZlcnJpZGV7Im1vdmVyYXRlb3ZlcnJpZGUiLCAi56e75Yqo6YCf546H6KaG55uWIiwgIuWfuuehgOWllOi3kS/lhrLliLrpgJ/luqbnmoTlgI3njociLCAwLjBmLCAxMC4wZiwgMi4wZn07CglzdGF0aWMgRmxvYXRDb21tYW5kIF9TdXBlclJ1blJ1blNwcmludE11bHRpcGxpZXJ7InJ1bnNwcmludHN3aW1tdWx0aXBsaWVyIiwgIui3kS/lhrLliLov5ri45rOz5YCN546HIiwgIui3kS/lhrLliLov5ri45rOz6YCf5bqm5o+Q5Y2H55qE5YCN546H77yM55u05Yiw6L6+5Yiw5pyA5aSn6YCf5bqmIiwgMS4wZiwgMS40OWYsIDEuMGZ9OwoKCWNsYXNzIFN1cGVyUnVuIDogcHVibGljIExvb3BlZENvbW1hbmQKCXsKCQl1c2luZyBMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25EaXNhYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCWlmIChhdXRvIHBsYXllciA9IFNlbGY6OkdldFBsYXllcigpKQoJCQl7CgkJCQlhdXRvIHBsYXllcklkID0gcGxheWVyLkdldElkKCk7CgkJCQlQTEFZRVI6OlNFVF9TV0lNX01VTFRJUExJRVJfRk9SX1BMQVlFUihwbGF5ZXJJZCwgMS4wZik7CgkJCQlQTEFZRVI6OlNFVF9SVU5fU1BSSU5UX01VTFRJUExJRVJfRk9SX1BMQVlFUihwbGF5ZXJJZCwgMS4wZik7CgkJCX0KCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkVuYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlpZiAoYXV0byBwbGF5ZXIgPSBTZWxmOjpHZXRQbGF5ZXIoKSkKCQkJewoJCQkJYXV0byBwbGF5ZXJJZCA9IHBsYXllci5HZXRJZCgpOwoJCQkJUExBWUVSOjpTRVRfU1dJTV9NVUxUSVBMSUVSX0ZPUl9QTEFZRVIocGxheWVySWQsIF9TdXBlclJ1blJ1blNwcmludE11bHRpcGxpZXIuR2V0U3RhdGUoKSk7CgkJCQlQTEFZRVI6OlNFVF9SVU5fU1BSSU5UX01VTFRJUExJRVJfRk9SX1BMQVlFUihwbGF5ZXJJZCwgX1N1cGVyUnVuUnVuU3ByaW50TXVsdGlwbGllci5HZXRTdGF0ZSgpKTsKCQkJfQoJCX0KCgkJdmlydHVhbCB2b2lkIE9uVGljaygpIG92ZXJyaWRlCgkJewoJCQlpZiAoYXV0byBwZWQgPSBTZWxmOjpHZXRQZWQoKSkKCQkJCVBFRDo6U0VUX1BFRF9NT1ZFX1JBVEVfT1ZFUlJJREUocGVkLkdldEhhbmRsZSgpLCBfU3VwZXJSdW5Nb3ZlUmF0ZU92ZXJyaWRlLkdldFN0YXRlKCkpOwoJCX0KCX07CgoJc3RhdGljIFN1cGVyUnVuIF9TdXBlcnJ1bnsic3VwZXJydW4iLCAi6LaF57qn5aWU6LeRIiwgIuavlOW5s+aXtui3keW+l+abtOW/qyJ9Owp9
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "core/commands/FloatCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Features
+{
+	static FloatCommand _SuperRunMoveRateOverride{"moverateoverride", "移动速率覆盖", "基础奔跑/冲刺速度的倍率", 0.0f, 10.0f, 2.0f};
+	static FloatCommand _SuperRunRunSprintMultiplier{"runsprintswimmultiplier", "跑/冲刺/游泳倍率", "跑/冲刺/游泳速度提升的倍率，直到达到最大速度", 1.0f, 1.49f, 1.0f};
+
+	class SuperRun : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnDisable() override
+		{
+			if (auto player = Self::GetPlayer())
+			{
+				auto playerId = player.GetId();
+				PLAYER::SET_SWIM_MULTIPLIER_FOR_PLAYER(playerId, 1.0f);
+				PLAYER::SET_RUN_SPRINT_MULTIPLIER_FOR_PLAYER(playerId, 1.0f);
+			}
+		}
+
+		virtual void OnEnable() override
+		{
+			if (auto player = Self::GetPlayer())
+			{
+				auto playerId = player.GetId();
+				PLAYER::SET_SWIM_MULTIPLIER_FOR_PLAYER(playerId, _SuperRunRunSprintMultiplier.GetState());
+				PLAYER::SET_RUN_SPRINT_MULTIPLIER_FOR_PLAYER(playerId, _SuperRunRunSprintMultiplier.GetState());
+			}
+		}
+
+		virtual void OnTick() override
+		{
+			if (auto ped = Self::GetPed())
+				PED::SET_PED_MOVE_RATE_OVERRIDE(ped.GetHandle(), _SuperRunMoveRateOverride.GetState());
+		}
+	};
+
+	static SuperRun _Superrun{"superrun", "超级奔跑", "比平时跑得更快"};
+}

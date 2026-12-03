@@ -1,1 +1,278 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2NyaXB0UGF0Y2hlcy5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBQbGF5QWxsTWlzc2lvbnNTb2xvIDogcHVibGljIExvb3BlZENvbW1hbmQKCXsKCQl1c2luZyBMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kOwoKCQlTY3JpcHRQYXRjaCBtX0NhbkxhdW5jaEpvYlBhdGNoe307CgkJU2NyaXB0UGF0Y2ggbV9NaXNzaW9uUmVxdWVzdFBhdGNoMXt9OyAvLyBUT0RPOiBkbyB3ZSBuZWVkIHRoZXNlIHBhdGNoZXM/CgkJU2NyaXB0UGF0Y2ggbV9NaXNzaW9uUmVxdWVzdFBhdGNoMnt9OwoJCVNjcmlwdFBhdGNoIG1fTWlzc2lvblJlcXVlc3RQYXRjaDN7fTsKCQlTY3JpcHRQYXRjaCBtX01pc3Npb25SZXF1ZXN0UGF0Y2g0e307CgkJU2NyaXB0UGF0Y2ggbV9QbGF5ZXJDb3VudFdhdGNoZG9nUGF0Y2gxe307CgkJU2NyaXB0UGF0Y2ggbV9QbGF5ZXJDb3VudFdhdGNoZG9nUGF0Y2gye307CgkJU2NyaXB0UGF0Y2ggbV9IZWlzdFRlYW1zUGF0Y2gxe307CgkJU2NyaXB0UGF0Y2ggbV9IZWlzdFRlYW1zUGF0Y2gye307CgkJU2NyaXB0UGF0Y2ggbV9TaG91bGRGYWlsTWlzc2lvblBhdGNoMXt9OyAvLyBnb2QgSSBoYXRlIHRoaXMgZnVuY3Rpb24KCQlzdGQ6OnZlY3RvcjxTY3JpcHRQYXRjaD4gbV9TaG91bGRGYWlsTWlzc2lvblBhdGNoZXN7fTsKCQlTY3JpcHRQYXRjaCBtX1Nob3VsZEZhaWxNaXNzaW9uUGF0Y2gye307CgkJU2NyaXB0UGF0Y2ggbV9TaG91bGRGYWlsTWlzc2lvblBhdGNoM3t9OwoJCVNjcmlwdFBhdGNoIG1fTm90RW5vdWdoVGVhbXNQYXRjaHt9OwoJCVNjcmlwdFBhdGNoIG1fSXNUZWFtVmFsaWRQYXRjaHt9OyAvLyBUT0RPOiBwcm9iYWJseSBoYXMgbWFueSB1bmludGVuZGVkIHNpZGUgZWZmZWN0cwoJCVNjcmlwdFBhdGNoIG1fRW5zdXJlTWlzc2lvblBhc3NlZFBhdGNoe307CgkJU2NyaXB0UGF0Y2ggbV9Qcm9jZXNzUGhvbmVIYWNraW5nUGF0Y2h7fTsKCQlTY3JpcHRQYXRjaCBtX1F1aWNrUmVzdGFydFBhdGNoMXt9OwoJCVNjcmlwdFBhdGNoIG1fUXVpY2tSZXN0YXJ0UGF0Y2gye307CgkJU2NyaXB0UGF0Y2ggbV9DYXNpbm9Cb2FyZFBhdGNoe307CgoJCXZpcnR1YWwgdm9pZCBPbkVuYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlpZiAoIW1fQ2FuTGF1bmNoSm9iUGF0Y2gpCgkJCXsKCQkJCW1fQ2FuTGF1bmNoSm9iUGF0Y2ggPSBTY3JpcHRQYXRjaGVzOjpBZGRQYXRjaCgiZm1tY19sYXVuY2hlciJfSiwgU2NyaXB0UG9pbnRlcigiQ2FuTGF1bmNoSm9iUGF0Y2giLCAiMkQgMDUgMEMgMDAgMDAgNzEiKS5BZGQoNSksIHsweDcyLCAweDJFLCAweDA1LCAweDAxfSk7IC8vIHRoZSBtYWluIHBhdGNoIHRoYXQgYnlwYXNzZXMgdGhlIG5vdCBlbm91Z2ggcGxheWVycyBhbGVydAoJCQl9CgkJCW1fQ2FuTGF1bmNoSm9iUGF0Y2gtPkVuYWJsZSgpOwoKCQkJLy8gdGhlc2UgcGF0Y2hlcyBhbGxvdyB0aGUgbWlzc2lvbiByZXF1ZXN0IHN5c3RlbSB0byBsYXVuY2ggZm1fbWlzc2lvbl9jb250cm9sbGVyIHdpdGggaW5zdWZmaWNlbnQgcGxheWVycwoJCQlpZiAoIW1fTWlzc2lvblJlcXVlc3RQYXRjaDEpCgkJCXsKCQkJCW1fTWlzc2lvblJlcXVlc3RQYXRjaDEgPSBTY3JpcHRQYXRjaGVzOjpBZGRQYXRjaCgiZnJlZW1vZGUiX0osIFNjcmlwdFBvaW50ZXIoIk1pc3Npb25SZXF1ZXN0UGF0Y2gxIiwgIjM4IDAwIDcyIDVEID8gPyA/IDM4IDAwIDVEID8gPyA/IDJFIDAyIDAwIDM4IDAwIDM4IDAxIiksIHN0ZDo6dmVjdG9yPHN0ZDo6dWludDhfdD4oMTQsIDB4MCkpOwoJCQl9CgkJCW1fTWlzc2lvblJlcXVlc3RQYXRjaDEtPkVuYWJsZSgpOwoKCQkJaWYgKCFtX01pc3Npb25SZXF1ZXN0UGF0Y2gyKQoJCQl7CgkJCQltX01pc3Npb25SZXF1ZXN0UGF0Y2gyID0gU2NyaXB0UGF0Y2hlczo6QWRkUGF0Y2goImZyZWVtb2RlIl9KLCBTY3JpcHRQb2ludGVyKCJNaXNzaW9uUmVxdWVzdFBhdGNoMiIsICIyNSA/IDM3IDA3IDMzIDM3IDA3IDVEID8gPyA/IDM5IDExIikuQWRkKDIwKSwgezB4NzJ9KTsKCQkJfQoJCQltX01pc3Npb25SZXF1ZXN0UGF0Y2gyLT5FbmFibGUoKTsKCgkJCWlmICghbV9NaXNzaW9uUmVxdWVzdFBhdGNoMykKCQkJewoJCQkJbV9NaXNzaW9uUmVxdWVzdFBhdGNoMyA9IFNjcmlwdFBhdGNoZXM6OkFkZFBhdGNoKCJmcmVlbW9kZSJfSiwgU2NyaXB0UG9pbnRlcigiTWlzc2lvblJlcXVlc3RQYXRjaDMiLCAiMkQgMDMgMUEgMDAgMDAgMzggMDAgNUQgPyA/ID8gMzkgMDUiKS5BZGQoNSksIHsweDcyLCAweDJFLCAweDAzLCAweDAxfSk7CgkJCX0KCQkJbV9NaXNzaW9uUmVxdWVzdFBhdGNoMy0+RW5hYmxlKCk7CgoJCQlpZiAoIW1fTWlzc2lvblJlcXVlc3RQYXRjaDQpCgkJCXsKCQkJCW1fTWlzc2lvblJlcXVlc3RQYXRjaDQgPSBTY3JpcHRQYXRjaGVzOjpBZGRQYXRjaCgiZnJlZW1vZGUiX0osIFNjcmlwdFBvaW50ZXIoIk1pc3Npb25SZXF1ZXN0UGF0Y2g0IiwgIjVEID8gPyA/IDM5IDA2IDM4IDAxIDVEID8gPyA/IDI1IiksIHsweDcyLCAweDJFLCAweDA0LCAweDAxfSk7CgkJCX0KCQkJbV9NaXNzaW9uUmVxdWVzdFBhdGNoNC0+RW5hYmxlKCk7CgoJCQlpZiAoIW1fUGxheWVyQ291bnRXYXRjaGRvZ1BhdGNoMSkKCQkJewoJCQkJbV9QbGF5ZXJDb3VudFdhdGNoZG9nUGF0Y2gxID0gU2NyaXB0UGF0Y2hlczo6QWRkUGF0Y2goImZtbWNfbGF1bmNoZXIiX0osIFNjcmlwdFBvaW50ZXIoIlBsYXllckNvdW50V2F0Y2hkb2dQYXRjaDEiLCAiMkQgMDIgMDkgMDAgMDAgMjUgQTQiKS5BZGQoNSksIHsweDcxLCAweDJFLCAweDAyLCAweDAxfSk7IC8vIGluc3RhbnQga2ljayBpZiB0aGlzIGNoZWNrIGZhaWxzCgkJCX0KCQkJbV9QbGF5ZXJDb3VudFdhdGNoZG9nUGF0Y2gxLT5FbmFibGUoKTsKCgkJCWlmICghbV9QbGF5ZXJDb3VudFdhdGNoZG9nUGF0Y2gyKQoJCQl7CgkJCQltX1BsYXllckNvdW50V2F0Y2hkb2dQYXRjaDIgPSBTY3JpcHRQYXRjaGVzOjpBZGRQYXRjaCgiZm1tY19sYXVuY2hlciJfSiwgU2NyaXB0UG9pbnRlcigiUGxheWVyQ291bnRXYXRjaGRvZ1BhdGNoMiIsICIyRCAwNCAwQiAwMCAwMCAyQyA/ID8gPyA3MSA1RCIpLkFkZCg1KSwgezB4NzEsIDB4MkUsIDB4MDQsIDB4MDF9KTsKCQkJfQoJCQltX1BsYXllckNvdW50V2F0Y2hkb2dQYXRjaDItPkVuYWJsZSgpOwoKCQkJaWYgKCFtX0hlaXN0VGVhbXNQYXRjaDEpCgkJCXsKCQkJCW1fSGVpc3RUZWFtc1BhdGNoMSA9IFNjcmlwdFBhdGNoZXM6OkFkZFBhdGNoKCJmbW1jX2xhdW5jaGVyIl9KLCBTY3JpcHRQb2ludGVyKCJIZWlzdFRlYW1zUGF0Y2gxIiwgIjQ3ID8gPyA1QiA3QiAwMCAzOCAwNCIpLCB7MHgyQiwgMHgyQiwgMHgwMCwgMHg1NX0pOyAvLyBUT0RPOiBkb2Vzbid0IHdvcmsgZm9yIGRvb21zZGF5IGhlaXN0CgkJCX0KCQkJbV9IZWlzdFRlYW1zUGF0Y2gxLT5FbmFibGUoKTsKCgkJCWlmICghbV9IZWlzdFRlYW1zUGF0Y2gyKQoJCQl7CgkJCQltX0hlaXN0VGVhbXNQYXRjaDIgPSBTY3JpcHRQYXRjaGVzOjpBZGRQYXRjaCgiZm1tY19sYXVuY2hlciJfSiwgU2NyaXB0UG9pbnRlcigiSGVpc3RUZWFtc1BhdGNoMiIsICIyRCAwMSAwNSAwMCAwMCAyNSA1RCIpLkFkZCg1KSwgezB4NzIsIDB4MkUsIDB4MDEsIDB4MDF9KTsKCQkJfQoJCQltX0hlaXN0VGVhbXNQYXRjaDItPkVuYWJsZSgpOwoKCQkJaWYgKCFtX1Nob3VsZEZhaWxNaXNzaW9uUGF0Y2gxKQoJCQl7CgkJCQltX1Nob3VsZEZhaWxNaXNzaW9uUGF0Y2gxID0gU2NyaXB0UGF0Y2hlczo6QWRkUGF0Y2goImZtX21pc3Npb25fY29udHJvbGxlciJfSiwgU2NyaXB0UG9pbnRlcigiU2hvdWxkRmFpbE1pc3Npb25QYXRjaDEiLCAiNTAgPyA/IDc4IDgyIDA2IDFGIDU2ID8gPyAzOCAwMiIpLCB7MHgwMCwgMHgwMCwgMHgwMCwgMHg3MiwgMHgwMH0pOwoJCQl9CgkJCW1fU2hvdWxkRmFpbE1pc3Npb25QYXRjaDEtPkVuYWJsZSgpOwoKCQkJaWYgKG1fU2hvdWxkRmFpbE1pc3Npb25QYXRjaGVzLmVtcHR5KCkpCgkJCXsKCQkJCS8vIFRPRE86IHRoaXMgaXMgYSB2ZXJ5IGJhZCBpZGVhIHRoYXQgY2FuIGJyZWFrIGFueXRpbWUKCQkJCS8vIGZvciBzb21lIHJlYXNvbiwgUm9ja3N0YXIgdGhvdWdodCBpdCdzIGEgZ29vZCBpZGVhIHRvIGNvcHktcGFzdGUgdGhlIHNhbWUgZmFpbHVyZSBjaGVjayBpbiBmb3VyIGRpZmZlcmVudCBicmFuY2hlcywgImp1c3QgaW4gY2FzZSIKCQkJCWZvciAoaW50IGkgPSAwOyBpIDwgNDsgaSsrKQoJCQkJewoJCQkJCXN0ZDo6c3RyaW5nIHB0ck5hbWUgPSAiU2hvdWxkRmFpbE1pc3Npb25QYXRjaGVzIiArIHN0ZDo6dG9fc3RyaW5nKGkpOwoJCQkJCW1fU2hvdWxkRmFpbE1pc3Npb25QYXRjaGVzLnB1c2hfYmFjayhTY3JpcHRQYXRjaGVzOjpBZGRQYXRjaCgiZm1fbWlzc2lvbl9jb250cm9sbGVyIl9KLCBTY3JpcHRQb2ludGVyKHB0ck5hbWUsICIzOCAwMiA1RCA/ID8gPyA3MSAwOSAyQSA1NiAwNyAwMCA3MSA1RCA/ID8gPyAwNiAxRiA1NiIpLCB7MHg3MSwgMHgwMCwgMHgwMCwgMHgwMCwgMHgwMCwgMHgwMH0pKTsKCQkJCX0KCQkJfQoKCQkJZm9yIChhdXRvJiBwYXRjaCA6IG1fU2hvdWxkRmFpbE1pc3Npb25QYXRjaGVzKQoJCQkJcGF0Y2gtPkVuYWJsZSgpOwoKCQkJaWYgKCFtX1Nob3VsZEZhaWxNaXNzaW9uUGF0Y2gyKQoJCQl7CgkJCQltX1Nob3VsZEZhaWxNaXNzaW9uUGF0Y2gyID0gU2NyaXB0UGF0Y2hlczo6QWRkUGF0Y2goImZtX21pc3Npb25fY29udHJvbGxlciJfSiwgU2NyaXB0UG9pbnRlcigiU2hvdWxkRmFpbE1pc3Npb25QYXRjaDIiLCAiNTYgMDcgMDAgMzggMDIgNUQgPyA/ID8gMjAgNTYgQkMgMDEiKSwgezB4MkIsIDB4MDAsIDB4MDAsIDB4MDAsIDB4MDAsIDB4MDAsIDB4MDAsIDB4MDAsIDB4MkIsIDB4NzF9KTsgLy8gc29tZSBoZWlzdCBjaGVjaywgbW9yZSBvciBsZXNzIHNhbWUgYXMgYWJvdmUKCQkJfQoJCQltX1Nob3VsZEZhaWxNaXNzaW9uUGF0Y2gyLT5FbmFibGUoKTsKCgkJCWlmICghbV9TaG91bGRGYWlsTWlzc2lvblBhdGNoMykKCQkJewoJCQkJbV9TaG91bGRGYWlsTWlzc2lvblBhdGNoMyA9IFNjcmlwdFBhdGNoZXM6OkFkZFBhdGNoKCJmbV9taXNzaW9uX2NvbnRyb2xsZXIiX0osIFNjcmlwdFBvaW50ZXIoIlNob3VsZEZhaWxNaXNzaW9uUGF0Y2gzIiwgIjUwID8gPyA3OCA4MiAwNiAxRiA1NiA/ID8gNzEiKSwgezB4MDAsIDB4MDAsIDB4MDAsIDB4MDAsIDB4NzJ9KTsKCQkJfQoJCQltX1Nob3VsZEZhaWxNaXNzaW9uUGF0Y2gzLT5FbmFibGUoKTsKCgkJCWlmICghbV9Ob3RFbm91Z2hUZWFtc1BhdGNoKQoJCQl7CgkJCQltX05vdEVub3VnaFRlYW1zUGF0Y2ggPSBTY3JpcHRQYXRjaGVzOjpBZGRQYXRjaCgiZm1fbWlzc2lvbl9jb250cm9sbGVyIl9KLCBTY3JpcHRQb2ludGVyKCJOb3RFbm91Z2hUZWFtc1BhdGNoIiwgIjJEIDAwIDAyIDAwIDAwIDYxID8gPyA/IDQ3ID8gPyA3MiA1NyAwNCAwMCA3MiAyRSAwMCAwMSA0RiIpLkFkZCg1KSwgezB4NzEsIDB4MkUsIDB4MDAsIDB4MDF9KTsKCQkJfQoJCQltX05vdEVub3VnaFRlYW1zUGF0Y2gtPkVuYWJsZSgpOwoKCQkJaWYgKCFtX0lzVGVhbVZhbGlkUGF0Y2gpCgkJCXsKCQkJCW1fSXNUZWFtVmFsaWRQYXRjaCA9IFNjcmlwdFBhdGNoZXM6OkFkZFBhdGNoKCJmbV9taXNzaW9uX2NvbnRyb2xsZXIiX0osIFNjcmlwdFBvaW50ZXIoIklzVGVhbVZhbGlkUGF0Y2giLCAiMkQgMDEgMDMgMDAgMDAgMzggMDAgNzEgNTcgMUQgMDAiKS5BZGQoNSksIHsweDcyLCAweDJFLCAweDAxLCAweDAxfSk7CgkJCX0KCQkJbV9Jc1RlYW1WYWxpZFBhdGNoLT5FbmFibGUoKTsKCgkJCWlmICghbV9FbnN1cmVNaXNzaW9uUGFzc2VkUGF0Y2gpCgkJCXsKCQkJCW1fRW5zdXJlTWlzc2lvblBhc3NlZFBhdGNoID0gU2NyaXB0UGF0Y2hlczo6QWRkUGF0Y2goImZtX21pc3Npb25fY29udHJvbGxlciJfSiwgU2NyaXB0UG9pbnRlcigiRW5zdXJlTWlzc2lvblBhc3NlZFBhdGNoIiwgIjU1IEM4IEZGIDYxIikuQWRkKDMpLCB7MHgyRSwgMHgwMCwgMHgwMH0pOyAvLyB0aGUgZ2FtZSBkb2VzIG9uZSBmaW5hbCBjaGVjayB0byBlbnN1cmUgYWxsIHBsYXllcnMgZXhpc3QgYmVmb3JlIHRoZSBtaXNzaW9uIGlzIHBhc3NlZAoJCQl9CgkJCW1fRW5zdXJlTWlzc2lvblBhc3NlZFBhdGNoLT5FbmFibGUoKTsKCgkJCWlmICghbV9Qcm9jZXNzUGhvbmVIYWNraW5nUGF0Y2gpCgkJCXsKCQkJCW1fUHJvY2Vzc1Bob25lSGFja2luZ1BhdGNoID0gU2NyaXB0UGF0Y2hlczo6QWRkUGF0Y2goImZtX21pc3Npb25fY29udHJvbGxlciJfSiwgU2NyaXB0UG9pbnRlcigiUHJvY2Vzc1Bob25lSGFja2luZ1BhdGNoIiwgIjU4IDEzIDAwIDM4IDAwIDRGID8gPyA0OCIpLCB7MHgyQiwgMHgwMCwgMHgwMH0pOwoJCQl9CgoJCQlpZiAoIW1fUXVpY2tSZXN0YXJ0UGF0Y2gxKQoJCQl7CgkJCQltX1F1aWNrUmVzdGFydFBhdGNoMSA9IFNjcmlwdFBhdGNoZXM6OkFkZFBhdGNoKCJmbV9taXNzaW9uX2NvbnRyb2xsZXIiX0osIFNjcmlwdFBvaW50ZXIoIlF1aWNrUmVzdGFydFBhdGNoMSIsICIyRCAwMCAwNyAwMCAwMCA2MiA/ID8gPyA1NiAwNCAwMCIpLkFkZCg1KSwgezB4NzIsIDB4MkUsIDB4MDAsIDB4MDF9KTsKCQkJfQoJCQltX1F1aWNrUmVzdGFydFBhdGNoMS0+RW5hYmxlKCk7CgoJCQlpZiAoIW1fUXVpY2tSZXN0YXJ0UGF0Y2gyKQoJCQl7CgkJCQltX1F1aWNrUmVzdGFydFBhdGNoMiA9IFNjcmlwdFBhdGNoZXM6OkFkZFBhdGNoKCJmbV9taXNzaW9uX2NvbnRyb2xsZXIiX0osIFNjcmlwdFBvaW50ZXIoIlF1aWNrUmVzdGFydFBhdGNoMiIsICI1QSA0NyAwMCA1RCA/ID8gPyA1RCA/ID8gPyA3NSIpLCB7MHgyQiwgMHgwMCwgMHgwMH0pOwoJCQl9CgkJCW1fUXVpY2tSZXN0YXJ0UGF0Y2gyLT5FbmFibGUoKTsKCgkJCWlmICghbV9DYXNpbm9Cb2FyZFBhdGNoKQoJCQl7CgkJCQltX0Nhc2lub0JvYXJkUGF0Y2ggPSBTY3JpcHRQYXRjaGVzOjpBZGRQYXRjaCgiZm1tY19sYXVuY2hlciJfSiwgU2NyaXB0UG9pbnRlcigiY2FzaW5vc29sbyIsICIyRCAwMSAwMyAwMCAwMCA1RCA/ID8gPyAyQSAwNiA1NiAwNSAwMCA1RCA/ID8gPyAyMCAyQSAwNiA1NiAwNSAwMCA1RCIpLkFkZCg1KSwgezB4NzEsIDB4MkUsIDB4MDEsIDB4MDF9KTsKCQkJfQoJCQltX0Nhc2lub0JvYXJkUGF0Y2gtPkVuYWJsZSgpOwoJCQkvLyBCeSB0aGlzIHBhdGNoLCB5b3UgY2FuIHVzZSB0aGUgZmluYWxlIGJvYXJkIG9mIGNhc2lubyBoZWlzdCwgYW5kIGNhbiBjaGFuZ2Ugb3V0Zml0cyBvciB0ZWFtcyBpbiBtaXNzaW9ucyBsaWtlIExvd3JpZGVycwoJCX0KCgkJdmlydHVhbCB2b2lkIE9uVGljaygpIG92ZXJyaWRlCgkJewoJCQlpZiAobV9Qcm9jZXNzUGhvbmVIYWNraW5nUGF0Y2gpCgkJCXsKCQkJCS8vIHRoZSBwYXRjaCB0cmFuc2ZlcnMgdGhlIGhhY2tpbmcgbWluaWdhbWUgZnJvbSB0aGUgcGFzc2VuZ2VyIHRvIHRoZSBkcml2ZXIsIHNvIHdlIG9ubHkgd2FudCBpdCBhcHBsaWVkIHdoZW4gd2UncmUgcGxheWluZyBzb2xvCgkJCQlpZiAoU0NSSVBUOjpHRVRfTlVNQkVSX09GX1RIUkVBRFNfUlVOTklOR19USEVfU0NSSVBUX1dJVEhfVEhJU19IQVNIKCJmbV9taXNzaW9uX2NvbnRyb2xsZXIiX0opICYmIE5FVFdPUks6Ok5FVFdPUktfR0VUX1RPVEFMX05VTV9QTEFZRVJTKCkgPT0gMSkKCQkJCQltX1Byb2Nlc3NQaG9uZUhhY2tpbmdQYXRjaC0+RW5hYmxlKCk7CgkJCQllbHNlCgkJCQkJbV9Qcm9jZXNzUGhvbmVIYWNraW5nUGF0Y2gtPkRpc2FibGUoKTsKCQkJfQoJCX0KCgkJdmlydHVhbCB2b2lkIE9uRGlzYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlpZiAobV9DYW5MYXVuY2hKb2JQYXRjaCkKCQkJewoJCQkJbV9DYW5MYXVuY2hKb2JQYXRjaC0+RGlzYWJsZSgpOwoJCQl9CgoJCQlpZiAobV9NaXNzaW9uUmVxdWVzdFBhdGNoMSkKCQkJewoJCQkJbV9NaXNzaW9uUmVxdWVzdFBhdGNoMS0+RGlzYWJsZSgpOwoJCQl9CgoJCQlpZiAobV9NaXNzaW9uUmVxdWVzdFBhdGNoMikKCQkJewoJCQkJbV9NaXNzaW9uUmVxdWVzdFBhdGNoMi0+RGlzYWJsZSgpOwoJCQl9CgoJCQlpZiAobV9NaXNzaW9uUmVxdWVzdFBhdGNoMykKCQkJewoJCQkJbV9NaXNzaW9uUmVxdWVzdFBhdGNoMy0+RGlzYWJsZSgpOwoJCQl9CgoJCQlpZiAobV9NaXNzaW9uUmVxdWVzdFBhdGNoNCkKCQkJewoJCQkJbV9NaXNzaW9uUmVxdWVzdFBhdGNoNC0+RGlzYWJsZSgpOwoJCQl9CgoJCQlpZiAobV9QbGF5ZXJDb3VudFdhdGNoZG9nUGF0Y2gyKQoJCQl7CgkJCQltX1BsYXllckNvdW50V2F0Y2hkb2dQYXRjaDItPkRpc2FibGUoKTsKCQkJfQoKCQkJaWYgKG1fUGxheWVyQ291bnRXYXRjaGRvZ1BhdGNoMikKCQkJewoJCQkJbV9QbGF5ZXJDb3VudFdhdGNoZG9nUGF0Y2gyLT5EaXNhYmxlKCk7CgkJCX0KCgkJCWlmIChtX0hlaXN0VGVhbXNQYXRjaDEpCgkJCXsKCQkJCW1fSGVpc3RUZWFtc1BhdGNoMS0+RGlzYWJsZSgpOwoJCQl9CgoJCQlpZiAobV9IZWlzdFRlYW1zUGF0Y2gyKQoJCQl7CgkJCQltX0hlaXN0VGVhbXNQYXRjaDItPkRpc2FibGUoKTsKCQkJfQoKCQkJaWYgKG1fU2hvdWxkRmFpbE1pc3Npb25QYXRjaDEpCgkJCXsKCQkJCW1fU2hvdWxkRmFpbE1pc3Npb25QYXRjaDEtPkRpc2FibGUoKTsKCQkJfQoKCQkJZm9yIChhdXRvJiBwYXRjaCA6IG1fU2hvdWxkRmFpbE1pc3Npb25QYXRjaGVzKQoJCQkJcGF0Y2gtPkRpc2FibGUoKTsKCgkJCWlmIChtX1Nob3VsZEZhaWxNaXNzaW9uUGF0Y2gyKQoJCQl7CgkJCQltX1Nob3VsZEZhaWxNaXNzaW9uUGF0Y2gyLT5EaXNhYmxlKCk7CgkJCX0KCgkJCWlmIChtX1Nob3VsZEZhaWxNaXNzaW9uUGF0Y2gzKQoJCQl7CgkJCQltX1Nob3VsZEZhaWxNaXNzaW9uUGF0Y2gzLT5EaXNhYmxlKCk7CgkJCX0KCgkJCWlmIChtX05vdEVub3VnaFRlYW1zUGF0Y2gpCgkJCXsKCQkJCW1fTm90RW5vdWdoVGVhbXNQYXRjaC0+RGlzYWJsZSgpOwoJCQl9CgoJCQlpZiAobV9Jc1RlYW1WYWxpZFBhdGNoKQoJCQl7CgkJCQltX0lzVGVhbVZhbGlkUGF0Y2gtPkRpc2FibGUoKTsKCQkJfQoKCQkJaWYgKG1fRW5zdXJlTWlzc2lvblBhc3NlZFBhdGNoKQoJCQl7CgkJCQltX0Vuc3VyZU1pc3Npb25QYXNzZWRQYXRjaC0+RGlzYWJsZSgpOwoJCQl9CgoJCQlpZiAobV9Qcm9jZXNzUGhvbmVIYWNraW5nUGF0Y2gpCgkJCXsKCQkJCW1fUHJvY2Vzc1Bob25lSGFja2luZ1BhdGNoLT5EaXNhYmxlKCk7CgkJCX0KCgkJCWlmIChtX1F1aWNrUmVzdGFydFBhdGNoMSkKCQkJewoJCQkJbV9RdWlja1Jlc3RhcnRQYXRjaDEtPkRpc2FibGUoKTsKCQkJfQoKCQkJaWYgKG1fUXVpY2tSZXN0YXJ0UGF0Y2gyKQoJCQl7CgkJCQltX1F1aWNrUmVzdGFydFBhdGNoMi0+RGlzYWJsZSgpOwoJCQl9CgkJCWlmIChtX0Nhc2lub0JvYXJkUGF0Y2gpCgkJCXsKCQkJCW1fQ2FzaW5vQm9hcmRQYXRjaC0+RGlzYWJsZSgpOwoJCQl9CgkJfQoJfTsKCglzdGF0aWMgUGxheUFsbE1pc3Npb25zU29sbyBfUGxheUFsbE1pc3Npb25zU29sb3sicGxheWFsbG1pc3Npb25zc29sbyIsICLljZXkurrmuLjnjqnmiYDmnInku7vliqEiLCAi5YWB6K645L2g5Y2V5Lq65ri4546p5Lu75oSP5Lu75Yqh44CC5rOo5oSP6YOo5YiG5Lu75Yqh5Zyo5Lq65pWw5LiN6Laz5pe25Y+v6IO95Ye66ZSZIn07Cn0K
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/ScriptPatches.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Features
+{
+	class PlayAllMissionsSolo : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		ScriptPatch m_CanLaunchJobPatch{};
+		ScriptPatch m_MissionRequestPatch1{}; // TODO: do we need these patches?
+		ScriptPatch m_MissionRequestPatch2{};
+		ScriptPatch m_MissionRequestPatch3{};
+		ScriptPatch m_MissionRequestPatch4{};
+		ScriptPatch m_PlayerCountWatchdogPatch1{};
+		ScriptPatch m_PlayerCountWatchdogPatch2{};
+		ScriptPatch m_HeistTeamsPatch1{};
+		ScriptPatch m_HeistTeamsPatch2{};
+		ScriptPatch m_ShouldFailMissionPatch1{}; // god I hate this function
+		std::vector<ScriptPatch> m_ShouldFailMissionPatches{};
+		ScriptPatch m_ShouldFailMissionPatch2{};
+		ScriptPatch m_ShouldFailMissionPatch3{};
+		ScriptPatch m_NotEnoughTeamsPatch{};
+		ScriptPatch m_IsTeamValidPatch{}; // TODO: probably has many unintended side effects
+		ScriptPatch m_EnsureMissionPassedPatch{};
+		ScriptPatch m_ProcessPhoneHackingPatch{};
+		ScriptPatch m_QuickRestartPatch1{};
+		ScriptPatch m_QuickRestartPatch2{};
+		ScriptPatch m_CasinoBoardPatch{};
+
+		virtual void OnEnable() override
+		{
+			if (!m_CanLaunchJobPatch)
+			{
+				m_CanLaunchJobPatch = ScriptPatches::AddPatch("fmmc_launcher"_J, ScriptPointer("CanLaunchJobPatch", "2D 05 0C 00 00 71").Add(5), {0x72, 0x2E, 0x05, 0x01}); // the main patch that bypasses the not enough players alert
+			}
+			m_CanLaunchJobPatch->Enable();
+
+			// these patches allow the mission request system to launch fm_mission_controller with insufficent players
+			if (!m_MissionRequestPatch1)
+			{
+				m_MissionRequestPatch1 = ScriptPatches::AddPatch("freemode"_J, ScriptPointer("MissionRequestPatch1", "38 00 72 5D ? ? ? 38 00 5D ? ? ? 2E 02 00 38 00 38 01"), std::vector<std::uint8_t>(14, 0x0));
+			}
+			m_MissionRequestPatch1->Enable();
+
+			if (!m_MissionRequestPatch2)
+			{
+				m_MissionRequestPatch2 = ScriptPatches::AddPatch("freemode"_J, ScriptPointer("MissionRequestPatch2", "25 ? 37 07 33 37 07 5D ? ? ? 39 11").Add(20), {0x72});
+			}
+			m_MissionRequestPatch2->Enable();
+
+			if (!m_MissionRequestPatch3)
+			{
+				m_MissionRequestPatch3 = ScriptPatches::AddPatch("freemode"_J, ScriptPointer("MissionRequestPatch3", "2D 03 1A 00 00 38 00 5D ? ? ? 39 05").Add(5), {0x72, 0x2E, 0x03, 0x01});
+			}
+			m_MissionRequestPatch3->Enable();
+
+			if (!m_MissionRequestPatch4)
+			{
+				m_MissionRequestPatch4 = ScriptPatches::AddPatch("freemode"_J, ScriptPointer("MissionRequestPatch4", "5D ? ? ? 39 06 38 01 5D ? ? ? 25"), {0x72, 0x2E, 0x04, 0x01});
+			}
+			m_MissionRequestPatch4->Enable();
+
+			if (!m_PlayerCountWatchdogPatch1)
+			{
+				m_PlayerCountWatchdogPatch1 = ScriptPatches::AddPatch("fmmc_launcher"_J, ScriptPointer("PlayerCountWatchdogPatch1", "2D 02 09 00 00 25 A4").Add(5), {0x71, 0x2E, 0x02, 0x01}); // instant kick if this check fails
+			}
+			m_PlayerCountWatchdogPatch1->Enable();
+
+			if (!m_PlayerCountWatchdogPatch2)
+			{
+				m_PlayerCountWatchdogPatch2 = ScriptPatches::AddPatch("fmmc_launcher"_J, ScriptPointer("PlayerCountWatchdogPatch2", "2D 04 0B 00 00 2C ? ? ? 71 5D").Add(5), {0x71, 0x2E, 0x04, 0x01});
+			}
+			m_PlayerCountWatchdogPatch2->Enable();
+
+			if (!m_HeistTeamsPatch1)
+			{
+				m_HeistTeamsPatch1 = ScriptPatches::AddPatch("fmmc_launcher"_J, ScriptPointer("HeistTeamsPatch1", "47 ? ? 5B 7B 00 38 04"), {0x2B, 0x2B, 0x00, 0x55}); // TODO: doesn't work for doomsday heist
+			}
+			m_HeistTeamsPatch1->Enable();
+
+			if (!m_HeistTeamsPatch2)
+			{
+				m_HeistTeamsPatch2 = ScriptPatches::AddPatch("fmmc_launcher"_J, ScriptPointer("HeistTeamsPatch2", "2D 01 05 00 00 25 5D").Add(5), {0x72, 0x2E, 0x01, 0x01});
+			}
+			m_HeistTeamsPatch2->Enable();
+
+			if (!m_ShouldFailMissionPatch1)
+			{
+				m_ShouldFailMissionPatch1 = ScriptPatches::AddPatch("fm_mission_controller"_J, ScriptPointer("ShouldFailMissionPatch1", "50 ? ? 78 82 06 1F 56 ? ? 38 02"), {0x00, 0x00, 0x00, 0x72, 0x00});
+			}
+			m_ShouldFailMissionPatch1->Enable();
+
+			if (m_ShouldFailMissionPatches.empty())
+			{
+				// TODO: this is a very bad idea that can break anytime
+				// for some reason, Rockstar thought it's a good idea to copy-paste the same failure check in four different branches, "just in case"
+				for (int i = 0; i < 4; i++)
+				{
+					std::string ptrName = "ShouldFailMissionPatches" + std::to_string(i);
+					m_ShouldFailMissionPatches.push_back(ScriptPatches::AddPatch("fm_mission_controller"_J, ScriptPointer(ptrName, "38 02 5D ? ? ? 71 09 2A 56 07 00 71 5D ? ? ? 06 1F 56"), {0x71, 0x00, 0x00, 0x00, 0x00, 0x00}));
+				}
+			}
+
+			for (auto& patch : m_ShouldFailMissionPatches)
+				patch->Enable();
+
+			if (!m_ShouldFailMissionPatch2)
+			{
+				m_ShouldFailMissionPatch2 = ScriptPatches::AddPatch("fm_mission_controller"_J, ScriptPointer("ShouldFailMissionPatch2", "56 07 00 38 02 5D ? ? ? 20 56 BC 01"), {0x2B, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x2B, 0x71}); // some heist check, more or less same as above
+			}
+			m_ShouldFailMissionPatch2->Enable();
+
+			if (!m_ShouldFailMissionPatch3)
+			{
+				m_ShouldFailMissionPatch3 = ScriptPatches::AddPatch("fm_mission_controller"_J, ScriptPointer("ShouldFailMissionPatch3", "50 ? ? 78 82 06 1F 56 ? ? 71"), {0x00, 0x00, 0x00, 0x00, 0x72});
+			}
+			m_ShouldFailMissionPatch3->Enable();
+
+			if (!m_NotEnoughTeamsPatch)
+			{
+				m_NotEnoughTeamsPatch = ScriptPatches::AddPatch("fm_mission_controller"_J, ScriptPointer("NotEnoughTeamsPatch", "2D 00 02 00 00 61 ? ? ? 47 ? ? 72 57 04 00 72 2E 00 01 4F").Add(5), {0x71, 0x2E, 0x00, 0x01});
+			}
+			m_NotEnoughTeamsPatch->Enable();
+
+			if (!m_IsTeamValidPatch)
+			{
+				m_IsTeamValidPatch = ScriptPatches::AddPatch("fm_mission_controller"_J, ScriptPointer("IsTeamValidPatch", "2D 01 03 00 00 38 00 71 57 1D 00").Add(5), {0x72, 0x2E, 0x01, 0x01});
+			}
+			m_IsTeamValidPatch->Enable();
+
+			if (!m_EnsureMissionPassedPatch)
+			{
+				m_EnsureMissionPassedPatch = ScriptPatches::AddPatch("fm_mission_controller"_J, ScriptPointer("EnsureMissionPassedPatch", "55 C8 FF 61").Add(3), {0x2E, 0x00, 0x00}); // the game does one final check to ensure all players exist before the mission is passed
+			}
+			m_EnsureMissionPassedPatch->Enable();
+
+			if (!m_ProcessPhoneHackingPatch)
+			{
+				m_ProcessPhoneHackingPatch = ScriptPatches::AddPatch("fm_mission_controller"_J, ScriptPointer("ProcessPhoneHackingPatch", "58 13 00 38 00 4F ? ? 48"), {0x2B, 0x00, 0x00});
+			}
+
+			if (!m_QuickRestartPatch1)
+			{
+				m_QuickRestartPatch1 = ScriptPatches::AddPatch("fm_mission_controller"_J, ScriptPointer("QuickRestartPatch1", "2D 00 07 00 00 62 ? ? ? 56 04 00").Add(5), {0x72, 0x2E, 0x00, 0x01});
+			}
+			m_QuickRestartPatch1->Enable();
+
+			if (!m_QuickRestartPatch2)
+			{
+				m_QuickRestartPatch2 = ScriptPatches::AddPatch("fm_mission_controller"_J, ScriptPointer("QuickRestartPatch2", "5A 47 00 5D ? ? ? 5D ? ? ? 75"), {0x2B, 0x00, 0x00});
+			}
+			m_QuickRestartPatch2->Enable();
+
+			if (!m_CasinoBoardPatch)
+			{
+				m_CasinoBoardPatch = ScriptPatches::AddPatch("fmmc_launcher"_J, ScriptPointer("casinosolo", "2D 01 03 00 00 5D ? ? ? 2A 06 56 05 00 5D ? ? ? 20 2A 06 56 05 00 5D").Add(5), {0x71, 0x2E, 0x01, 0x01});
+			}
+			m_CasinoBoardPatch->Enable();
+			// By this patch, you can use the finale board of casino heist, and can change outfits or teams in missions like Lowriders
+		}
+
+		virtual void OnTick() override
+		{
+			if (m_ProcessPhoneHackingPatch)
+			{
+				// the patch transfers the hacking minigame from the passenger to the driver, so we only want it applied when we're playing solo
+				if (SCRIPT::GET_NUMBER_OF_THREADS_RUNNING_THE_SCRIPT_WITH_THIS_HASH("fm_mission_controller"_J) && NETWORK::NETWORK_GET_TOTAL_NUM_PLAYERS() == 1)
+					m_ProcessPhoneHackingPatch->Enable();
+				else
+					m_ProcessPhoneHackingPatch->Disable();
+			}
+		}
+
+		virtual void OnDisable() override
+		{
+			if (m_CanLaunchJobPatch)
+			{
+				m_CanLaunchJobPatch->Disable();
+			}
+
+			if (m_MissionRequestPatch1)
+			{
+				m_MissionRequestPatch1->Disable();
+			}
+
+			if (m_MissionRequestPatch2)
+			{
+				m_MissionRequestPatch2->Disable();
+			}
+
+			if (m_MissionRequestPatch3)
+			{
+				m_MissionRequestPatch3->Disable();
+			}
+
+			if (m_MissionRequestPatch4)
+			{
+				m_MissionRequestPatch4->Disable();
+			}
+
+			if (m_PlayerCountWatchdogPatch2)
+			{
+				m_PlayerCountWatchdogPatch2->Disable();
+			}
+
+			if (m_PlayerCountWatchdogPatch2)
+			{
+				m_PlayerCountWatchdogPatch2->Disable();
+			}
+
+			if (m_HeistTeamsPatch1)
+			{
+				m_HeistTeamsPatch1->Disable();
+			}
+
+			if (m_HeistTeamsPatch2)
+			{
+				m_HeistTeamsPatch2->Disable();
+			}
+
+			if (m_ShouldFailMissionPatch1)
+			{
+				m_ShouldFailMissionPatch1->Disable();
+			}
+
+			for (auto& patch : m_ShouldFailMissionPatches)
+				patch->Disable();
+
+			if (m_ShouldFailMissionPatch2)
+			{
+				m_ShouldFailMissionPatch2->Disable();
+			}
+
+			if (m_ShouldFailMissionPatch3)
+			{
+				m_ShouldFailMissionPatch3->Disable();
+			}
+
+			if (m_NotEnoughTeamsPatch)
+			{
+				m_NotEnoughTeamsPatch->Disable();
+			}
+
+			if (m_IsTeamValidPatch)
+			{
+				m_IsTeamValidPatch->Disable();
+			}
+
+			if (m_EnsureMissionPassedPatch)
+			{
+				m_EnsureMissionPassedPatch->Disable();
+			}
+
+			if (m_ProcessPhoneHackingPatch)
+			{
+				m_ProcessPhoneHackingPatch->Disable();
+			}
+
+			if (m_QuickRestartPatch1)
+			{
+				m_QuickRestartPatch1->Disable();
+			}
+
+			if (m_QuickRestartPatch2)
+			{
+				m_QuickRestartPatch2->Disable();
+			}
+			if (m_CasinoBoardPatch)
+			{
+				m_CasinoBoardPatch->Disable();
+			}
+		}
+	};
+
+	static PlayAllMissionsSolo _PlayAllMissionsSolo{"playallmissionssolo", "单人游玩所有任务", "允许你单人游玩任意任务。注意部分任务在人数不足时可能出错"};
+}

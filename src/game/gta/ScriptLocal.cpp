@@ -1,1 +1,14 @@
-I2luY2x1ZGUgIlNjcmlwdExvY2FsLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgl2b2lkKiBTY3JpcHRMb2NhbDo6R2V0KCkgY29uc3QNCgl7DQoJCXJldHVybiByZWludGVycHJldF9jYXN0PHVpbnRwdHJfdCo+KCh1aW50cHRyX3QpbV9TdGFja1B0ciArIChtX0luZGV4ICogc2l6ZW9mKHVpbnRwdHJfdCkpKTsNCgl9DQoNCglib29sIFNjcmlwdExvY2FsOjpDYW5BY2Nlc3MoKSBjb25zdA0KCXsNCgkJcmV0dXJuIG1fU3RhY2tQdHIgIT0gbnVsbHB0cjsNCgl9DQp9
+#include "ScriptLocal.hpp"
+
+namespace YimMenu
+{
+	void* ScriptLocal::Get() const
+	{
+		return reinterpret_cast<uintptr_t*>((uintptr_t)m_StackPtr + (m_Index * sizeof(uintptr_t)));
+	}
+
+	bool ScriptLocal::CanAccess() const
+	{
+		return m_StackPtr != nullptr;
+	}
+}

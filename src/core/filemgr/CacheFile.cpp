@@ -1,1 +1,92 @@
-I2luY2x1ZGUgIkNhY2hlRmlsZS5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJQ2FjaGVGaWxlOjpDYWNoZUZpbGUoRmlsZSBjYWNoZUZpbGUpIDoNCgkgICAgbV9DYWNoZUZpbGUoY2FjaGVGaWxlKSwNCgkgICAgbV9EYXRhKG51bGxwdHIpLA0KCSAgICBtX0NhY2hlVmVyc2lvbigwKSwNCgkgICAgbV9DYWNoZUhlYWRlcigpDQoJew0KCX0NCg0KCUNhY2hlRmlsZTo6Q2FjaGVGaWxlKEZpbGUgY2FjaGVGaWxlLCBzdGQ6OnVpbnQzMl90IGNhY2hlVmVyc2lvbikgOg0KCSAgICBtX0NhY2hlRmlsZShjYWNoZUZpbGUpLA0KCSAgICBtX0RhdGEobnVsbHB0ciksDQoJICAgIG1fQ2FjaGVWZXJzaW9uKGNhY2hlVmVyc2lvbiksDQoJICAgIG1fQ2FjaGVIZWFkZXIoKQ0KCXsNCgl9DQoNCgl2b2lkIENhY2hlRmlsZTo6RnJlZSgpDQoJew0KCQltX0RhdGEucmVzZXQoKTsNCgl9DQoNCglib29sIENhY2hlRmlsZTo6TG9hZCgpDQoJew0KCQlpZiAoIW1fQ2FjaGVGaWxlLkV4aXN0cygpKQ0KCQkJcmV0dXJuIGZhbHNlOw0KCQlpZiAobV9EYXRhKQ0KCQkJcmV0dXJuIHRydWU7DQoNCgkJYXV0byBmaWxlID0gc3RkOjppZnN0cmVhbShtX0NhY2hlRmlsZS5QYXRoKCksIHN0ZDo6aW9zOjpiaW5hcnkpOw0KDQoJCWZpbGUucmVhZChyZWludGVycHJldF9jYXN0PGNoYXIqPigmbV9DYWNoZUhlYWRlciksIHNpemVvZihtX0NhY2hlSGVhZGVyKSk7DQoNCgkJbV9EYXRhID0gc3RkOjptYWtlX3VuaXF1ZTx1aW50OF90W10+KG1fQ2FjaGVIZWFkZXIubV9EYXRhU2l6ZSk7DQoJCWZpbGUucmVhZChyZWludGVycHJldF9jYXN0PGNoYXIqPihtX0RhdGEuZ2V0KCkpLCBtX0NhY2hlSGVhZGVyLm1fRGF0YVNpemUpOw0KDQoJCWZpbGUuY2xvc2UoKTsNCgkJcmV0dXJuIHRydWU7DQoJfQ0KDQoJYm9vbCBDYWNoZUZpbGU6OldyaXRlKCkgY29uc3QNCgl7DQoJCWlmICghbV9EYXRhKQ0KCQkJcmV0dXJuIGZhbHNlOw0KDQoJCWF1dG8gZmlsZSA9IHN0ZDo6b2ZzdHJlYW0obV9DYWNoZUZpbGUuUGF0aCgpLCBzdGQ6Omlvczo6YmluYXJ5KTsNCg0KCQlmaWxlLndyaXRlKHJlaW50ZXJwcmV0X2Nhc3Q8Y29uc3QgY2hhcio+KCZtX0NhY2hlSGVhZGVyKSwgc2l6ZW9mKG1fQ2FjaGVIZWFkZXIpKTsNCgkJZmlsZS53cml0ZShyZWludGVycHJldF9jYXN0PGNvbnN0IGNoYXIqPihtX0RhdGEuZ2V0KCkpLCBtX0NhY2hlSGVhZGVyLm1fRGF0YVNpemUpOw0KCQlmaWxlLmNsb3NlKCk7DQoNCgkJcmV0dXJuIHRydWU7DQoJfQ0KDQoJc3RkOjp1aW50OF90KiBDYWNoZUZpbGU6OkRhdGEoKSBjb25zdA0KCXsNCgkJcmV0dXJuIG1fRGF0YS5nZXQoKTsNCgl9DQoNCglzdGQ6OnVpbnQ2NF90IENhY2hlRmlsZTo6RGF0YVNpemUoKSBjb25zdA0KCXsNCgkJcmV0dXJuIG1fQ2FjaGVIZWFkZXIubV9EYXRhU2l6ZTsNCgl9DQoNCglib29sIENhY2hlRmlsZTo6VXBUb0RhdGUoc3RkOjp1aW50MzJfdCBmaWxlVmVyc2lvbikgY29uc3QNCgl7DQoJCWlmICghbV9EYXRhKQ0KCQkJcmV0dXJuIGZhbHNlOw0KDQoJCXJldHVybiBtX0NhY2hlVmVyc2lvbiA9PSBtX0NhY2hlSGVhZGVyLm1fQ2FjaGVWZXJzaW9uICYmIGZpbGVWZXJzaW9uID09IG1fQ2FjaGVIZWFkZXIubV9GaWxlVmVyc2lvbjsNCgl9DQoNCgl2b2lkIENhY2hlRmlsZTo6U2V0RGF0YShjYWNoZURhdGEmJiBkYXRhLCBzdGQ6OnVpbnQ2NF90IGRhdGFTaXplKQ0KCXsNCgkJbV9EYXRhLnN3YXAoZGF0YSk7DQoJCW1fQ2FjaGVIZWFkZXIubV9EYXRhU2l6ZSA9IGRhdGFTaXplOw0KCX0NCg0KCXZvaWQgQ2FjaGVGaWxlOjpTZXRIZWFkZXJWZXJzaW9uKHN0ZDo6dWludDMyX3QgZmlsZVZlcnNpb24pDQoJew0KCQltX0NhY2hlSGVhZGVyLm1fQ2FjaGVWZXJzaW9uID0gbV9DYWNoZVZlcnNpb247DQoJCW1fQ2FjaGVIZWFkZXIubV9GaWxlVmVyc2lvbiA9IGZpbGVWZXJzaW9uOw0KCX0NCg0KCXZvaWQgQ2FjaGVGaWxlOjpTZXRDYWNoZVZlcnNpb24oc3RkOjp1aW50MzJfdCBjYWNoZVZlcnNpb24pDQoJew0KCQltX0NhY2hlVmVyc2lvbiA9IGNhY2hlVmVyc2lvbjsNCgl9DQp9
+#include "CacheFile.hpp"
+
+namespace YimMenu
+{
+	CacheFile::CacheFile(File cacheFile) :
+	    m_CacheFile(cacheFile),
+	    m_Data(nullptr),
+	    m_CacheVersion(0),
+	    m_CacheHeader()
+	{
+	}
+
+	CacheFile::CacheFile(File cacheFile, std::uint32_t cacheVersion) :
+	    m_CacheFile(cacheFile),
+	    m_Data(nullptr),
+	    m_CacheVersion(cacheVersion),
+	    m_CacheHeader()
+	{
+	}
+
+	void CacheFile::Free()
+	{
+		m_Data.reset();
+	}
+
+	bool CacheFile::Load()
+	{
+		if (!m_CacheFile.Exists())
+			return false;
+		if (m_Data)
+			return true;
+
+		auto file = std::ifstream(m_CacheFile.Path(), std::ios::binary);
+
+		file.read(reinterpret_cast<char*>(&m_CacheHeader), sizeof(m_CacheHeader));
+
+		m_Data = std::make_unique<uint8_t[]>(m_CacheHeader.m_DataSize);
+		file.read(reinterpret_cast<char*>(m_Data.get()), m_CacheHeader.m_DataSize);
+
+		file.close();
+		return true;
+	}
+
+	bool CacheFile::Write() const
+	{
+		if (!m_Data)
+			return false;
+
+		auto file = std::ofstream(m_CacheFile.Path(), std::ios::binary);
+
+		file.write(reinterpret_cast<const char*>(&m_CacheHeader), sizeof(m_CacheHeader));
+		file.write(reinterpret_cast<const char*>(m_Data.get()), m_CacheHeader.m_DataSize);
+		file.close();
+
+		return true;
+	}
+
+	std::uint8_t* CacheFile::Data() const
+	{
+		return m_Data.get();
+	}
+
+	std::uint64_t CacheFile::DataSize() const
+	{
+		return m_CacheHeader.m_DataSize;
+	}
+
+	bool CacheFile::UpToDate(std::uint32_t fileVersion) const
+	{
+		if (!m_Data)
+			return false;
+
+		return m_CacheVersion == m_CacheHeader.m_CacheVersion && fileVersion == m_CacheHeader.m_FileVersion;
+	}
+
+	void CacheFile::SetData(cacheData&& data, std::uint64_t dataSize)
+	{
+		m_Data.swap(data);
+		m_CacheHeader.m_DataSize = dataSize;
+	}
+
+	void CacheFile::SetHeaderVersion(std::uint32_t fileVersion)
+	{
+		m_CacheHeader.m_CacheVersion = m_CacheVersion;
+		m_CacheHeader.m_FileVersion = fileVersion;
+	}
+
+	void CacheFile::SetCacheVersion(std::uint32_t cacheVersion)
+	{
+		m_CacheVersion = cacheVersion;
+	}
+}

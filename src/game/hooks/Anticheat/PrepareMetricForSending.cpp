@@ -1,1 +1,10 @@
-I2luY2x1ZGUgImNvcmUvaG9va2luZy9EZXRvdXJIb29rLmhwcCINCiNpbmNsdWRlICJnYW1lL2hvb2tzL0hvb2tzLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okhvb2tzDQp7DQoJYm9vbCBBbnRpY2hlYXQ6OlByZXBhcmVNZXRyaWNGb3JTZW5kaW5nKHJhZ2U6Okpzb25TZXJpYWxpemVyKiBzZXIsIGJvb2wqIGZhaWxlZCwgY2hhciogYTMsIHVpbnQ2NF90IHRpbWUsIHJhZ2U6OnJsTWV0cmljKiBtZXRyaWMpDQoJew0KCQlyZXR1cm4gZmFsc2U7IC8vIGRvbid0IHNlbmQgYW55IHRlbGVtZXRyeQ0KCX0NCn0=
+#include "core/hooking/DetourHook.hpp"
+#include "game/hooks/Hooks.hpp"
+
+namespace YimMenu::Hooks
+{
+	bool Anticheat::PrepareMetricForSending(rage::JsonSerializer* ser, bool* failed, char* a3, uint64_t time, rage::rlMetric* metric)
+	{
+		return false; // don't send any telemetry
+	}
+}

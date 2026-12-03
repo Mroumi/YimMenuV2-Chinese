@@ -1,1 +1,40 @@
-QGVjaG8gb2ZmCnNldGxvY2FsCmNkIC9kICIlfmRwMCIKCmVjaG8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KZWNobyAgWWltTWVudVYyIChDaGluZXNlKSAtIEJ1aWxkIFNjcmlwdAplY2hvICBSZXF1aXJlczogVmlzdWFsIFN0dWRpbyAyMDIyIHdpdGgKZWNobyAgIkRlc2t0b3AgZGV2ZWxvcG1lbnQgd2l0aCBDKysiIHdvcmtsb2FkCmVjaG8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KZWNoby4KCndoZXJlIGNtYWtlID5udWwgMj5udWwKaWYgZXJyb3JsZXZlbCAxICgKICAgIGVjaG8gW0VSUk9SXSBjbWFrZSBub3QgZm91bmQuIEluc3RhbGwgQ01ha2Ugb3IgdXNlIHRoZQogICAgZWNobyAgICAgICAgICJ4NjQgTmF0aXZlIFRvb2xzIENvbW1hbmQgUHJvbXB0IGZvciBWUyAyMDIyIi4KICAgIGdvdG8gOmVycm9yCikKCmVjaG8gWzEvMl0gQ29uZmlndXJpbmcgQ01ha2UgKHg2NCwgTVNWQywgUmVsV2l0aERlYkluZm8pLi4uCmNtYWtlIC1CIGJ1aWxkIC1HICJWaXN1YWwgU3R1ZGlvIDE3IDIwMjIiIC1BIHg2NCAtRENNQUtFX0JVSUxEX1RZUEU9UmVsV2l0aERlYkluZm8KaWYgZXJyb3JsZXZlbCAxIGdvdG8gOmVycm9yCgplY2hvLgplY2hvIFsyLzJdIEJ1aWxkaW5nLi4uCmNtYWtlIC0tYnVpbGQgYnVpbGQgLS1jb25maWcgUmVsV2l0aERlYkluZm8KaWYgZXJyb3JsZXZlbCAxIGdvdG8gOmVycm9yCgplY2hvLgplY2hvID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CmVjaG8gIEJVSUxEIFNVQ0NFRURFRAplY2hvICBETEwgbG9jYXRlZCBhdDogYnVpbGRcUmVsV2l0aERlYkluZm9cWWltTWVudVYyLmRsbAplY2hvID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CmdvdG8gOmVvZgoKOmVycm9yCmVjaG8uCmVjaG8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KZWNobyAgQlVJTEQgRkFJTEVEIC0gc2VlIGVycm9ycyBhYm92ZQplY2hvID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CmV4aXQgL2IgMQo=
+@echo off
+setlocal
+cd /d "%~dp0"
+
+echo ============================================
+echo  YimMenuV2 (Chinese) - Build Script
+echo  Requires: Visual Studio 2022 with
+echo  "Desktop development with C++" workload
+echo ============================================
+echo.
+
+where cmake >nul 2>nul
+if errorlevel 1 (
+    echo [ERROR] cmake not found. Install CMake or use the
+    echo         "x64 Native Tools Command Prompt for VS 2022".
+    goto :error
+)
+
+echo [1/2] Configuring CMake (x64, MSVC, RelWithDebInfo)...
+cmake -B build -G "Visual Studio 17 2022" -A x64 -DCMAKE_BUILD_TYPE=RelWithDebInfo
+if errorlevel 1 goto :error
+
+echo.
+echo [2/2] Building...
+cmake --build build --config RelWithDebInfo
+if errorlevel 1 goto :error
+
+echo.
+echo ============================================
+echo  BUILD SUCCEEDED
+echo  DLL located at: build\RelWithDebInfo\YimMenuV2.dll
+echo ============================================
+goto :eof
+
+:error
+echo.
+echo ============================================
+echo  BUILD FAILED - see errors above
+echo ============================================
+exit /b 1

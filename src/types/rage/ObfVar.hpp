@@ -1,1 +1,50 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlIDxjdGltZT4NCg0KbmFtZXNwYWNlIHJhZ2UNCnsNCgl0ZW1wbGF0ZTx0eXBlbmFtZSBUPg0KCWNsYXNzIE9iZlZhcg0KCXsNCglwcml2YXRlOg0KCQlUIG1fdW5rMTsNCgkJVCBtX3VuazI7DQoJCVQgbV91bmszOw0KCQlUIG1fdW5rNDsNCg0KCXB1YmxpYzoNCgkJVCBnZXREYXRhKCkNCgkJew0KCQkJYXV0byB2MTA1ID0gbV91bms0Ow0KCQkJYXV0byB2MjggPSBtX3VuazEgJiB2MTA1Ow0KCQkJYXV0byB2OTQgPSBtX3VuazIgJiB+djEwNTsNCgkJCXJldHVybiB2MjggfCB2OTQ7DQoJCX0NCg0KCQlvcGVyYXRvciBUKCkNCgkJew0KCQkJcmV0dXJuIGdldERhdGEoKTsNCgkJfQ0KDQoJCXZvaWQgc2V0RGF0YShUIHZhbCkNCgkJew0KCQkJYXV0byBzZWVkID0gdGltZShudWxscHRyKTsNCgkJCW1fdW5rMyA9IHNlZWQ7DQoJCQlzZWVkID0gdGltZShudWxscHRyKTsNCgkJCW1fdW5rNCA9IHNlZWQ7DQoNCgkJCWF1dG8gdjQ4ID0gdmFsICYgfnNlZWQ7DQoJCQltX3VuazEgPSBzZWVkICYgdmFsOw0KCQkJbV91bmsyID0gdjQ4Ow0KCQl9DQoNCgkJdm9pZCBvcGVyYXRvcj0oVCB2YWwpDQoJCXsNCgkJCXNldERhdGEodmFsKTsNCgkJfQ0KCX07DQoNCgl1c2luZyBPYmYxNiA9IE9iZlZhcjx1bnNpZ25lZCBzaG9ydD47DQoJdXNpbmcgT2JmMzIgPSBPYmZWYXI8dW5zaWduZWQgaW50PjsNCn0=
+#pragma once
+#include <cstdint>
+#include <ctime>
+
+namespace rage
+{
+	template<typename T>
+	class ObfVar
+	{
+	private:
+		T m_unk1;
+		T m_unk2;
+		T m_unk3;
+		T m_unk4;
+
+	public:
+		T getData()
+		{
+			auto v105 = m_unk4;
+			auto v28 = m_unk1 & v105;
+			auto v94 = m_unk2 & ~v105;
+			return v28 | v94;
+		}
+
+		operator T()
+		{
+			return getData();
+		}
+
+		void setData(T val)
+		{
+			auto seed = time(nullptr);
+			m_unk3 = seed;
+			seed = time(nullptr);
+			m_unk4 = seed;
+
+			auto v48 = val & ~seed;
+			m_unk1 = seed & val;
+			m_unk2 = v48;
+		}
+
+		void operator=(T val)
+		{
+			setData(val);
+		}
+	};
+
+	using Obf16 = ObfVar<unsigned short>;
+	using Obf32 = ObfVar<unsigned int>;
+}

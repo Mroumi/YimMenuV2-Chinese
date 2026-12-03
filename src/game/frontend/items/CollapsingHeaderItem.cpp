@@ -1,1 +1,21 @@
-I2luY2x1ZGUgIkl0ZW1zLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglDb2xsYXBzaW5nSGVhZGVySXRlbTo6Q29sbGFwc2luZ0hlYWRlckl0ZW0oY29uc3Qgc3RkOjpzdHJpbmcmIG5hbWUpIDoNCgkgICAgbV9OYW1lKG5hbWUpDQoJew0KCX0NCg0KCXZvaWQgQ29sbGFwc2luZ0hlYWRlckl0ZW06OkRyYXcoKQ0KCXsNCgkJaWYgKEltR3VpOjpDb2xsYXBzaW5nSGVhZGVyKG1fTmFtZS5jX3N0cigpKSkNCgkJew0KCQkJZm9yIChhdXRvJiBpdGVtIDogbV9JdGVtcykNCgkJCXsNCgkJCQlpZiAoaXRlbS0+Q2FuRHJhdygpKQ0KCQkJCQlpdGVtLT5EcmF3KCk7DQoJCQl9DQoJCX0NCgl9DQp9
+#include "Items.hpp"
+
+namespace YimMenu
+{
+	CollapsingHeaderItem::CollapsingHeaderItem(const std::string& name) :
+	    m_Name(name)
+	{
+	}
+
+	void CollapsingHeaderItem::Draw()
+	{
+		if (ImGui::CollapsingHeader(m_Name.c_str()))
+		{
+			for (auto& item : m_Items)
+			{
+				if (item->CanDraw())
+					item->Draw();
+			}
+		}
+	}
+}

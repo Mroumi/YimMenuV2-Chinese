@@ -1,1 +1,68 @@
-77u/I2luY2x1ZGUgIkRyYXdIb3RrZXkuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnUKewoJdm9pZCBEcmF3SG90a2V5KENvbW1hbmRMaW5rKiBsaW5rLCBzdGQ6OnN0cmluZ192aWV3IGxhYmVsKQoJewoJCUltR3VpOjpQdXNoSUQobGluayk7CgoJCUltR3VpOjpCdXR0b24obGFiZWwuZGF0YSgpKTsKCgkJYm9vbCBhY3RpdmUgPSBJbUd1aTo6SXNJdGVtQWN0aXZlKCk7CgoJCWlmIChhY3RpdmUpCgkJewoJCQlIb3RrZXlTeXN0ZW06OlNldEJlaW5nTW9kaWZlZCh0cnVlKTsKCQkJZ19Ib3RrZXlTeXN0ZW0uQ3JlYXRlSG90a2V5KGxpbmstPm1fQ2hhaW4pOwoJCX0KCgkJSW1HdWk6OlNhbWVMaW5lKDI1MCk7CgkJSW1HdWk6OkJlZ2luR3JvdXAoKTsKCgkJaWYgKGxpbmstPm1fQ2hhaW4uZW1wdHkoKSkKCQl7CgkJCWlmIChhY3RpdmUpCgkJCQlJbUd1aTo6VGV4dCgi5oyJ5LiL5Lu75oSP6ZSuLi4uIik7CgkJCWVsc2UKCQkJCUltR3VpOjpUZXh0KCLmnKrorr7nva7lv6vmjbfplK4iKTsKCQl9CgkJZWxzZQoJCXsKCQkJSW1HdWk6OlB1c2hJdGVtV2lkdGgoMzUpOwoJCQlpbnQgaSA9IDA7CgkJCWZvciAoYXV0byBrZXkgOiBsaW5rLT5tX0NoYWluKQoJCQl7CgkJCQljaGFyIGtleV9sYWJlbFszMl07CgkJCQlzdHJjcHkoa2V5X2xhYmVsLCBnX0hvdGtleVN5c3RlbS5HZXRIb3RrZXlMYWJlbChrZXkpLmRhdGEoKSk7CgoJCQkJSW1HdWk6OlB1c2hJRChpKTsKCQkJCUltR3VpOjpJbnB1dFRleHQoIiMja2V5bGFiZWwiLCBrZXlfbGFiZWwsIDMyLCBJbUd1aUlucHV0VGV4dEZsYWdzX1JlYWRPbmx5KTsKCQkJCWlmIChJbUd1aTo6SXNJdGVtQ2xpY2tlZCgpKQoJCQkJewoJCQkJCXN0ZDo6ZXJhc2VfaWYobGluay0+bV9DaGFpbiwgW2tleV0oaW50IGopIHsKCQkJCQkJcmV0dXJuIGogPT0ga2V5OwoJCQkJCX0pOwoJCQkJCWdfSG90a2V5U3lzdGVtLk1hcmtTdGF0ZURpcnR5KCk7CgkJCQl9CgkJCQlJbUd1aTo6UG9wSUQoKTsKCgkJCQlpKys7CgkJCQlJbUd1aTo6U2FtZUxpbmUoKTsKCQkJfQoJCQlJbUd1aTo6UG9wSXRlbVdpZHRoKCk7CgoJCQlJbUd1aTo6U2FtZUxpbmUoKTsKCQkJaWYgKEltR3VpOjpCdXR0b24oIua4hemZpCIpKQoJCQl7CgkJCQlsaW5rLT5tX0NoYWluLmNsZWFyKCk7CgkJCQlnX0hvdGtleVN5c3RlbS5NYXJrU3RhdGVEaXJ0eSgpOwoJCQl9CgkJfQoKCQlJbUd1aTo6RW5kR3JvdXAoKTsKCgkJSW1HdWk6OlNwYWNpbmcoKTsKCgkJSW1HdWk6OlBvcElEKCk7Cgl9Cn0=
+﻿#include "DrawHotkey.hpp"
+
+namespace YimMenu
+{
+	void DrawHotkey(CommandLink* link, std::string_view label)
+	{
+		ImGui::PushID(link);
+
+		ImGui::Button(label.data());
+
+		bool active = ImGui::IsItemActive();
+
+		if (active)
+		{
+			HotkeySystem::SetBeingModifed(true);
+			g_HotkeySystem.CreateHotkey(link->m_Chain);
+		}
+
+		ImGui::SameLine(250);
+		ImGui::BeginGroup();
+
+		if (link->m_Chain.empty())
+		{
+			if (active)
+				ImGui::Text("按下任意键...");
+			else
+				ImGui::Text("未设置快捷键");
+		}
+		else
+		{
+			ImGui::PushItemWidth(35);
+			int i = 0;
+			for (auto key : link->m_Chain)
+			{
+				char key_label[32];
+				strcpy(key_label, g_HotkeySystem.GetHotkeyLabel(key).data());
+
+				ImGui::PushID(i);
+				ImGui::InputText("##keylabel", key_label, 32, ImGuiInputTextFlags_ReadOnly);
+				if (ImGui::IsItemClicked())
+				{
+					std::erase_if(link->m_Chain, [key](int j) {
+						return j == key;
+					});
+					g_HotkeySystem.MarkStateDirty();
+				}
+				ImGui::PopID();
+
+				i++;
+				ImGui::SameLine();
+			}
+			ImGui::PopItemWidth();
+
+			ImGui::SameLine();
+			if (ImGui::Button("清除"))
+			{
+				link->m_Chain.clear();
+				g_HotkeySystem.MarkStateDirty();
+			}
+		}
+
+		ImGui::EndGroup();
+
+		ImGui::Spacing();
+
+		ImGui::PopID();
+	}
+}

@@ -1,1 +1,14 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAic2NyVGhyZWFkLmhwcCINCg0KY2xhc3MgQ0dhbWVTY3JpcHRIYW5kbGVyOw0KY2xhc3MgQ0dhbWVTY3JpcHRIYW5kbGVyTmV0Q29tcG9uZW50Ow0KDQpjbGFzcyBHdGFUaHJlYWQgOiBwdWJsaWMgcmFnZTo6c2NyVGhyZWFkDQp7DQpwdWJsaWM6DQoJQ0dhbWVTY3JpcHRIYW5kbGVyKiBtX1NjcmlwdEhhbmRsZXI7ICAgICAgICAgICAgLy8gMHgxOTgNCglDR2FtZVNjcmlwdEhhbmRsZXJOZXRDb21wb25lbnQqIG1fTmV0Q29tcG9uZW50OyAvLyAweDFBMA0KCXN0ZDo6dWludDMyX3QgbV9TY3JpcHRIYXNoMjsgICAgICAgICAgICAgICAgICAgIC8vIDB4MUE4DQp9Ow0KLy8gc3RhdGljX2Fzc2VydChzaXplb2YoR3RhVGhyZWFkKSA9PSAweDFFMCk7IC8vIFRPRE8=
+#pragma once
+#include "scrThread.hpp"
+
+class CGameScriptHandler;
+class CGameScriptHandlerNetComponent;
+
+class GtaThread : public rage::scrThread
+{
+public:
+	CGameScriptHandler* m_ScriptHandler;            // 0x198
+	CGameScriptHandlerNetComponent* m_NetComponent; // 0x1A0
+	std::uint32_t m_ScriptHash2;                    // 0x1A8
+};
+// static_assert(sizeof(GtaThread) == 0x1E0); // TODO

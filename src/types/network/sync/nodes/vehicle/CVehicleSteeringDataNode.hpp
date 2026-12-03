@@ -1,1 +1,11 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3N5bmMvQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlLmhwcCINCg0KY2xhc3MgQ1ZlaGljbGVTdGVlcmluZ0RhdGFOb2RlIDogQ1N5bmNEYXRhTm9kZUZyZXF1ZW50DQp7DQpwdWJsaWM6DQoJZmxvYXQgbV9TdGVlcmluZ0hhbmRsZTsgLy8gMHhDMA0KCWNoYXIgcGFkWzRdOyAgICAgICAgICAgIC8vIDB4QzQNCn07IC8vU2l6ZTogMHgwMEM4DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDVmVoaWNsZVN0ZWVyaW5nRGF0YU5vZGUpID09IDB4QzgpOw0K
+#pragma once
+#include <cstdint>
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CVehicleSteeringDataNode : CSyncDataNodeFrequent
+{
+public:
+	float m_SteeringHandle; // 0xC0
+	char pad[4];            // 0xC4
+}; //Size: 0x00C8
+static_assert(sizeof(CVehicleSteeringDataNode) == 0xC8);

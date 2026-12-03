@@ -1,1 +1,50 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGRlZj4NCiNpbmNsdWRlIDx0eXBlX3RyYWl0cz4NCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgljbGFzcyBTY3JpcHRHbG9iYWwNCgl7DQoJcHJpdmF0ZToNCgkJc3RkOjpzaXplX3QgbV9JbmRleDsNCg0KCXB1YmxpYzoNCgkJY29uc3RleHByIFNjcmlwdEdsb2JhbChzdGQ6OnNpemVfdCBpZHgpIDoNCgkJICAgIG1fSW5kZXgoaWR4KQ0KCQl7DQoJCX0NCg0KCQljb25zdGV4cHIgU2NyaXB0R2xvYmFsIEF0KHN0ZDo6cHRyZGlmZl90IG9mZnNldCkgY29uc3QNCgkJew0KCQkJcmV0dXJuIG1fSW5kZXggKyBvZmZzZXQ7DQoJCX0NCg0KCQljb25zdGV4cHIgU2NyaXB0R2xvYmFsIEF0KHN0ZDo6cHRyZGlmZl90IG9mZnNldCwgc3RkOjpzaXplX3Qgc2l6ZSkgY29uc3QNCgkJew0KCQkJcmV0dXJuIG1fSW5kZXggKyAxICsgb2Zmc2V0ICogc2l6ZTsNCgkJfQ0KDQoJCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJCWlubGluZSBzdGQ6OmVuYWJsZV9pZl90PHN0ZDo6aXNfcG9pbnRlcl92PFQ+LCBUPiBBcygpIGNvbnN0DQoJCXsNCgkJCXJldHVybiBzdGF0aWNfY2FzdDxUPihHZXQoKSk7DQoJCX0NCg0KCQl0ZW1wbGF0ZTx0eXBlbmFtZSBUPg0KCQlpbmxpbmUgc3RkOjplbmFibGVfaWZfdDxzdGQ6OmlzX2x2YWx1ZV9yZWZlcmVuY2VfdjxUPiwgVD4gQXMoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gKnN0YXRpY19jYXN0PHN0ZDo6YWRkX3BvaW50ZXJfdDxzdGQ6OnJlbW92ZV9yZWZlcmVuY2VfdDxUPj4+KEdldCgpKTsNCgkJfQ0KDQoJCWNvbnN0ZXhwciBib29sIG9wZXJhdG9yPT0oY29uc3QgU2NyaXB0R2xvYmFsJiBvdGhlcikNCgkJew0KCQkJcmV0dXJuIG1fSW5kZXggPT0gb3RoZXIubV9JbmRleDsNCgkJfQ0KDQoJCWJvb2wgQ2FuQWNjZXNzKCkgY29uc3Q7DQoNCglwcml2YXRlOg0KCQl2b2lkKiBHZXQoKSBjb25zdDsNCgl9Ow0KfQ==
+#pragma once
+#include <cstddef>
+#include <type_traits>
+
+namespace YimMenu
+{
+	class ScriptGlobal
+	{
+	private:
+		std::size_t m_Index;
+
+	public:
+		constexpr ScriptGlobal(std::size_t idx) :
+		    m_Index(idx)
+		{
+		}
+
+		constexpr ScriptGlobal At(std::ptrdiff_t offset) const
+		{
+			return m_Index + offset;
+		}
+
+		constexpr ScriptGlobal At(std::ptrdiff_t offset, std::size_t size) const
+		{
+			return m_Index + 1 + offset * size;
+		}
+
+		template<typename T>
+		inline std::enable_if_t<std::is_pointer_v<T>, T> As() const
+		{
+			return static_cast<T>(Get());
+		}
+
+		template<typename T>
+		inline std::enable_if_t<std::is_lvalue_reference_v<T>, T> As() const
+		{
+			return *static_cast<std::add_pointer_t<std::remove_reference_t<T>>>(Get());
+		}
+
+		constexpr bool operator==(const ScriptGlobal& other)
+		{
+			return m_Index == other.m_Index;
+		}
+
+		bool CanAccess() const;
+
+	private:
+		void* Get() const;
+	};
+}

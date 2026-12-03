@@ -1,1 +1,4 @@
-I3ByYWdtYSBvbmNlDQoNCmV4dGVybiBjb25zdCBjaGFyKiBnX0x1YU5hdGl2ZURlZnNbXTsNCmV4dGVybiBpbnQgZ19OdW1MdWFOYXRpdmVEZWZzOw==
+#pragma once
+
+extern const char* g_LuaNativeDefs[];
+extern int g_NumLuaNativeDefs;

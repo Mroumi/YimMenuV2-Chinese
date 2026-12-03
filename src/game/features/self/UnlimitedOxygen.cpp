@@ -1,1 +1,22 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgVW5saW1pdGVkT3h5Z2VuIDogTG9vcGVkQ29tbWFuZAoJewoJCXVzaW5nIExvb3BlZENvbW1hbmQ6Okxvb3BlZENvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPblRpY2soKSBvdmVycmlkZQoJCXsKCQkJU2VsZjo6R2V0UGVkKCkuU2V0TWF4VGltZVVuZGVyd2F0ZXIoSU5UX01BWCk7CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25EaXNhYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCVNlbGY6OkdldFBlZCgpLlNldE1heFRpbWVVbmRlcndhdGVyKC0xLjBmKTsgLy8gZGVmYXVsdCB2YWx1ZQoJCX0KCX07CgoJc3RhdGljIFVubGltaXRlZE94eWdlbiBfVW5saW1pdGVkT3h5Z2VueyJ1bmxpbWl0ZWRveHlnZW4iLCAi5peg6ZmQ5rCn5rCUIiwgIuWFgeiuuOS9oOW+heWcqOawtOS4i+iAjOS4jeS8muWkseWOu+awp+awlOOAgiJ9Owp9
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu::Features
+{
+	class UnlimitedOxygen : LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			Self::GetPed().SetMaxTimeUnderwater(INT_MAX);
+		}
+
+		virtual void OnDisable() override
+		{
+			Self::GetPed().SetMaxTimeUnderwater(-1.0f); // default value
+		}
+	};
+
+	static UnlimitedOxygen _UnlimitedOxygen{"unlimitedoxygen", "无限氧气", "允许你待在水下而不会失去氧气。"};
+}

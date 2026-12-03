@@ -1,1 +1,95 @@
-I2luY2x1ZGUgIlNjcmlwdFBvaW50ZXJzLmhwcCINCiNpbmNsdWRlICJjb3JlL2ZpbGVtZ3IvRmlsZU1nci5ocHAiDQojaW5jbHVkZSAiY29yZS9tZW1vcnkvTW9kdWxlTWdyLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglTY3JpcHRQb2ludGVyczo6U2NyaXB0UG9pbnRlcnMoKSA6DQoJICAgIG1fQ2FjaGVGaWxlKEZpbGVNZ3I6OkdldFByb2plY3RGaWxlKCIuL3Njcl9wb2ludGVycy5iaW4iKSwgMikNCgl7DQoJfQ0KDQoJdm9pZCBTY3JpcHRQb2ludGVyczo6SW5pdEltcGwoKQ0KCXsNCgkJbV9DYWNoZUZpbGUuTG9hZCgpOw0KCQlpZiAobV9DYWNoZUZpbGUuVXBUb0RhdGUoTW9kdWxlTWdyLkdldCgiR1RBNV9FbmhhbmNlZC5leGUiX0opLT5HZXROdEhlYWRlcigpLT5GaWxlSGVhZGVyLlRpbWVEYXRlU3RhbXApKQ0KCQl7DQoJCQlMb2FkKCk7DQoJCX0NCgl9DQoNCgl2b2lkIFNjcmlwdFBvaW50ZXJzOjpDYWNoZVBvaW50ZXJJbXBsKGpvYWF0X3Qgc2NyaXB0SGFzaCwgam9hYXRfdCBuYW1lSGFzaCwgc3RkOjp1aW50MzJfdCBhZGRyZXNzKQ0KCXsNCgkJaWYgKGF1dG8gaXQgPSBtX1NjcmlwdFBvaW50ZXJzLmZpbmQoc2NyaXB0SGFzaCk7IGl0ICE9IG1fU2NyaXB0UG9pbnRlcnMuZW5kKCkpDQoJCQlpdC0+c2Vjb25kLmVtcGxhY2UobmFtZUhhc2gsIGFkZHJlc3MpOw0KCQllbHNlDQoJCXsNCgkJCW1fU2NyaXB0UG9pbnRlcnMuZW1wbGFjZShzY3JpcHRIYXNoLCBzdGQ6OnVub3JkZXJlZF9tYXA8am9hYXRfdCwgc3RkOjp1aW50MzJfdD4oe3tuYW1lSGFzaCwgYWRkcmVzc319KSk7DQoJCX0NCgkJU2F2ZSgpOw0KCX0NCg0KCXN0ZDo6dWludDMyX3QgU2NyaXB0UG9pbnRlcnM6OkdldFBvaW50ZXJJbXBsKGpvYWF0X3Qgc2NyaXB0SGFzaCwgam9hYXRfdCBuYW1lSGFzaCkNCgl7DQoJCWlmIChhdXRvIGl0ID0gbV9TY3JpcHRQb2ludGVycy5maW5kKHNjcmlwdEhhc2gpOyBpdCAhPSBtX1NjcmlwdFBvaW50ZXJzLmVuZCgpKQ0KCQl7DQoJCQlpZiAoYXV0byBpdDIgPSBpdC0+c2Vjb25kLmZpbmQobmFtZUhhc2gpOyBpdDIgIT0gaXQtPnNlY29uZC5lbmQoKSkNCgkJCXsNCgkJCQlyZXR1cm4gaXQyLT5zZWNvbmQ7DQoJCQl9DQoJCX0NCg0KCQlyZXR1cm4gMDsNCgl9DQoNCgl2b2lkIFNjcmlwdFBvaW50ZXJzOjpTYXZlKCkNCgl7DQoJCXN0ZDo6dmVjdG9yPHNjclBvaW50ZXJTYXZlU3RydWN0PiBzYXZlZFBvaW50ZXJzOw0KDQoJCWZvciAoYXV0byYgW3NjcmlwdCwgcHRyc10gOiBtX1NjcmlwdFBvaW50ZXJzKQ0KCQl7DQoJCQlmb3IgKGF1dG8mIFtoYXNoLCB2YWxdIDogcHRycykNCgkJCXsNCgkJCQlzY3JQb2ludGVyU2F2ZVN0cnVjdCBzYXZlU3RydWN0Ow0KCQkJCXNhdmVTdHJ1Y3QubV9OYW1lSGFzaCA9IGhhc2g7DQoJCQkJc2F2ZVN0cnVjdC5tX0FkZHJlc3MgPSB2YWw7DQoJCQkJc2F2ZVN0cnVjdC5tX1NjcmlwdEhhc2ggPSBzY3JpcHQ7DQoJCQkJc2F2ZWRQb2ludGVycy5wdXNoX2JhY2soc2F2ZVN0cnVjdCk7DQoJCQl9DQoJCX0NCg0KCQlhdXRvIGRhdGFTaXplID0gc2l6ZW9mKHN0ZDo6dWludDMyX3QpICsgc2l6ZW9mKHNjclBvaW50ZXJTYXZlU3RydWN0KSAqIHNhdmVkUG9pbnRlcnMuc2l6ZSgpOw0KCQlhdXRvIGRhdGEgPSBzdGQ6Om1ha2VfdW5pcXVlPHVpbnQ4X3RbXT4oZGF0YVNpemUpOw0KCQlhdXRvIGRhdGFQdHIgPSBkYXRhLmdldCgpOw0KDQoJCSooc3RkOjp1aW50MzJfdCopZGF0YVB0ciA9IHNhdmVkUG9pbnRlcnMuc2l6ZSgpOw0KCQlkYXRhUHRyICs9IHNpemVvZihzdGQ6OnVpbnQzMl90KTsNCgkJbWVtY3B5KGRhdGFQdHIsIHNhdmVkUG9pbnRlcnMuZGF0YSgpLCBzaXplb2Yoc2NyUG9pbnRlclNhdmVTdHJ1Y3QpICogc2F2ZWRQb2ludGVycy5zaXplKCkpOw0KDQoJCW1fQ2FjaGVGaWxlLlNldEhlYWRlclZlcnNpb24oTW9kdWxlTWdyLkdldCgiR1RBNV9FbmhhbmNlZC5leGUiX0opLT5HZXROdEhlYWRlcigpLT5GaWxlSGVhZGVyLlRpbWVEYXRlU3RhbXApOw0KCQltX0NhY2hlRmlsZS5TZXREYXRhKHN0ZDo6bW92ZShkYXRhKSwgZGF0YVNpemUpOw0KCQltX0NhY2hlRmlsZS5Xcml0ZSgpOw0KCX0NCg0KCXZvaWQgU2NyaXB0UG9pbnRlcnM6OkxvYWQoKQ0KCXsNCgkJYXV0byBkYXRhID0gbV9DYWNoZUZpbGUuRGF0YSgpOw0KDQoJCWF1dG8gbnVtUG9pbnRlcnMgPSAqKHN0ZDo6dWludDMyX3QqKWRhdGE7DQoJCWRhdGEgKz0gc2l6ZW9mKHN0ZDo6dWludDMyX3QpOw0KDQoJCWZvciAoaW50IGkgPSAwOyBpIDwgbnVtUG9pbnRlcnM7IGkrKykNCgkJew0KCQkJYXV0byBzYXZlU3RydWN0ID0gKHNjclBvaW50ZXJTYXZlU3RydWN0KilkYXRhOw0KCQkJaWYgKGF1dG8gaXQgPSBtX1NjcmlwdFBvaW50ZXJzLmZpbmQoc2F2ZVN0cnVjdC0+bV9TY3JpcHRIYXNoKTsgaXQgIT0gbV9TY3JpcHRQb2ludGVycy5lbmQoKSkNCgkJCQlpdC0+c2Vjb25kLmVtcGxhY2Uoc2F2ZVN0cnVjdC0+bV9OYW1lSGFzaCwgc2F2ZVN0cnVjdC0+bV9BZGRyZXNzKTsNCgkJCWVsc2UNCgkJCXsNCgkJCQltX1NjcmlwdFBvaW50ZXJzLmVtcGxhY2Uoc2F2ZVN0cnVjdC0+bV9TY3JpcHRIYXNoLCBzdGQ6OnVub3JkZXJlZF9tYXA8am9hYXRfdCwgc3RkOjp1aW50MzJfdD4oe3tzYXZlU3RydWN0LT5tX05hbWVIYXNoLCBzYXZlU3RydWN0LT5tX0FkZHJlc3N9fSkpOw0KCQkJfQ0KCQkJZGF0YSArPSBzaXplb2Yoc2NyUG9pbnRlclNhdmVTdHJ1Y3QpOw0KCQl9DQoNCgkJTE9HKElORk8pIDw8ICJMb2FkZWQgIiA8PCBtX1NjcmlwdFBvaW50ZXJzLnNpemUoKSA8PCAiIHNjcmlwdCBwb2ludGVycyBmcm9tIGNhY2hlLiI7DQoJfQ0KfQ==
+#include "ScriptPointers.hpp"
+#include "core/filemgr/FileMgr.hpp"
+#include "core/memory/ModuleMgr.hpp"
+
+namespace YimMenu
+{
+	ScriptPointers::ScriptPointers() :
+	    m_CacheFile(FileMgr::GetProjectFile("./scr_pointers.bin"), 2)
+	{
+	}
+
+	void ScriptPointers::InitImpl()
+	{
+		m_CacheFile.Load();
+		if (m_CacheFile.UpToDate(ModuleMgr.Get("GTA5_Enhanced.exe"_J)->GetNtHeader()->FileHeader.TimeDateStamp))
+		{
+			Load();
+		}
+	}
+
+	void ScriptPointers::CachePointerImpl(joaat_t scriptHash, joaat_t nameHash, std::uint32_t address)
+	{
+		if (auto it = m_ScriptPointers.find(scriptHash); it != m_ScriptPointers.end())
+			it->second.emplace(nameHash, address);
+		else
+		{
+			m_ScriptPointers.emplace(scriptHash, std::unordered_map<joaat_t, std::uint32_t>({{nameHash, address}}));
+		}
+		Save();
+	}
+
+	std::uint32_t ScriptPointers::GetPointerImpl(joaat_t scriptHash, joaat_t nameHash)
+	{
+		if (auto it = m_ScriptPointers.find(scriptHash); it != m_ScriptPointers.end())
+		{
+			if (auto it2 = it->second.find(nameHash); it2 != it->second.end())
+			{
+				return it2->second;
+			}
+		}
+
+		return 0;
+	}
+
+	void ScriptPointers::Save()
+	{
+		std::vector<scrPointerSaveStruct> savedPointers;
+
+		for (auto& [script, ptrs] : m_ScriptPointers)
+		{
+			for (auto& [hash, val] : ptrs)
+			{
+				scrPointerSaveStruct saveStruct;
+				saveStruct.m_NameHash = hash;
+				saveStruct.m_Address = val;
+				saveStruct.m_ScriptHash = script;
+				savedPointers.push_back(saveStruct);
+			}
+		}
+
+		auto dataSize = sizeof(std::uint32_t) + sizeof(scrPointerSaveStruct) * savedPointers.size();
+		auto data = std::make_unique<uint8_t[]>(dataSize);
+		auto dataPtr = data.get();
+
+		*(std::uint32_t*)dataPtr = savedPointers.size();
+		dataPtr += sizeof(std::uint32_t);
+		memcpy(dataPtr, savedPointers.data(), sizeof(scrPointerSaveStruct) * savedPointers.size());
+
+		m_CacheFile.SetHeaderVersion(ModuleMgr.Get("GTA5_Enhanced.exe"_J)->GetNtHeader()->FileHeader.TimeDateStamp);
+		m_CacheFile.SetData(std::move(data), dataSize);
+		m_CacheFile.Write();
+	}
+
+	void ScriptPointers::Load()
+	{
+		auto data = m_CacheFile.Data();
+
+		auto numPointers = *(std::uint32_t*)data;
+		data += sizeof(std::uint32_t);
+
+		for (int i = 0; i < numPointers; i++)
+		{
+			auto saveStruct = (scrPointerSaveStruct*)data;
+			if (auto it = m_ScriptPointers.find(saveStruct->m_ScriptHash); it != m_ScriptPointers.end())
+				it->second.emplace(saveStruct->m_NameHash, saveStruct->m_Address);
+			else
+			{
+				m_ScriptPointers.emplace(saveStruct->m_ScriptHash, std::unordered_map<joaat_t, std::uint32_t>({{saveStruct->m_NameHash, saveStruct->m_Address}}));
+			}
+			data += sizeof(scrPointerSaveStruct);
+		}
+
+		LOG(INFO) << "Loaded " << m_ScriptPointers.size() << " script pointers from cache.";
+	}
+}

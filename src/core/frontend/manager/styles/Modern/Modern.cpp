@@ -1,1 +1,152 @@
-I2luY2x1ZGUgImdhbWUvcG9pbnRlcnMvUG9pbnRlcnMuaHBwIg0KI2luY2x1ZGUgImdhbWUvZnJvbnRlbmQvTWVudS5ocHAiDQojaW5jbHVkZSAiY29yZS9mcm9udGVuZC9tYW5hZ2VyL1VJTWFuYWdlci5ocHAiDQojaW5jbHVkZSAiZ2FtZS9mcm9udGVuZC9zdWJtZW51cy9TZXR0aW5ncy9HVUlTZXR0aW5ncy5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJdm9pZCBSZW5kZXJNb2Rlcm5UaGVtZSgpDQoJew0KCQlZaW1NZW51OjpTeW5jQ29sb3JDb21tYW5kc1RvU3R5bGUoKTsNCg0KCQlJbUd1aUlPJiBpbyA9IEltR3VpOjpHZXRJTygpOw0KCQlJbURyYXdMaXN0KiBkcmF3TGlzdCA9IEltR3VpOjpHZXRCYWNrZ3JvdW5kRHJhd0xpc3QoKTsNCg0KCQlmbG9hdCBidWJibGVTcGFjaW5nID0gNzUuMGY7DQoJCWZsb2F0IGJ1YmJsZVNpemUgPSA1NS4wZjsNCgkJZmxvYXQgYmdTaXplID0gNzAuMGY7DQoJCWZsb2F0IHJvdW5kaW5nID0gOC4wZjsNCg0KCQlzdGF0aWMgSW1WZWMyIGJhc2VQb3NPZmZzZXQgPSBJbVZlYzIoMCwgMCk7DQoJCXN0YXRpYyBib29sIGRyYWdnaW5nID0gZmFsc2U7DQoJCXN0YXRpYyBJbVZlYzIgZHJhZ1N0YXJ0ID0gSW1WZWMyKDAsIDApOw0KDQoJCUltVmVjMiBkZWZhdWx0QmFzZVBvcygoKllpbU1lbnU6OlBvaW50ZXJzLlNjcmVlblJlc1ggLyAyLjBmKSAtIChidWJibGVTcGFjaW5nICogWWltTWVudTo6VUlNYW5hZ2VyOjpHZXRTdWJtZW51cygpLnNpemUoKSAvIDIuMGYpLCA4MC4wZik7DQoJCUltVmVjMiBiYXNlUG9zID0gZGVmYXVsdEJhc2VQb3MgKyBiYXNlUG9zT2Zmc2V0Ow0KDQoJCUltR3VpOjpTZXROZXh0V2luZG93UG9zKEltVmVjMigwLCAwKSk7DQoJCUltR3VpOjpTZXROZXh0V2luZG93U2l6ZShpby5EaXNwbGF5U2l6ZSk7DQoJCUltR3VpOjpCZWdpbigiIyNCdWJibGVJbnB1dFdpbmRvdyIsIG51bGxwdHIsIEltR3VpV2luZG93RmxhZ3NfTm9UaXRsZUJhciB8IEltR3VpV2luZG93RmxhZ3NfTm9SZXNpemUgfCBJbUd1aVdpbmRvd0ZsYWdzX05vU2Nyb2xsYmFyIHwgSW1HdWlXaW5kb3dGbGFnc19Ob0JhY2tncm91bmQgfCBJbUd1aVdpbmRvd0ZsYWdzX05vQnJpbmdUb0Zyb250T25Gb2N1cyk7DQoNCgkJY29uc3QgYXV0byYgc3VibWVudXMgPSBZaW1NZW51OjpVSU1hbmFnZXI6OkdldFN1Ym1lbnVzKCk7DQoJCWF1dG8gYWN0aXZlU3VibWVudSA9IFlpbU1lbnU6OlVJTWFuYWdlcjo6R2V0QWN0aXZlU3VibWVudSgpOw0KDQoJCWZvciAoc2l6ZV90IGkgPSAwOyBpIDwgc3VibWVudXMuc2l6ZSgpOyArK2kpDQoJCXsNCgkJCWF1dG8mIHN1Ym1lbnUgPSBzdWJtZW51c1tpXTsNCgkJCUltVmVjMiBidWJibGVQb3MoYmFzZVBvcy54ICsgaSAqIGJ1YmJsZVNwYWNpbmcsIGJhc2VQb3MueSArIDIpOw0KCQkJSW1WZWMyIGNlbnRlcihidWJibGVQb3MueCArIGJ1YmJsZVNpemUgLyAyLjBmLCBidWJibGVQb3MueSArIGJ1YmJsZVNpemUgLyAyLjBmKTsNCg0KCQkJSW1HdWk6OlNldEN1cnNvclNjcmVlblBvcyhidWJibGVQb3MpOw0KCQkJSW1HdWk6OlB1c2hJRChzdGF0aWNfY2FzdDxpbnQ+KGkpKTsNCg0KCQkJSW1HdWk6OkludmlzaWJsZUJ1dHRvbigiIyNCdWJibGUiLCBJbVZlYzIoYnViYmxlU2l6ZSwgYnViYmxlU2l6ZSkpOw0KCQkJYm9vbCBob3ZlcmVkID0gSW1HdWk6OklzSXRlbUhvdmVyZWQoKTsNCgkJCWJvb2wgY2xpY2tlZCA9IEltR3VpOjpJc0l0ZW1DbGlja2VkKCk7DQoNCgkJCWlmIChjbGlja2VkKQ0KCQkJew0KCQkJCWlmIChzdWJtZW51ID09IGFjdGl2ZVN1Ym1lbnUpDQoJCQkJCVlpbU1lbnU6OlVJTWFuYWdlcjo6U2V0U2hvd0NvbnRlbnRXaW5kb3coIVlpbU1lbnU6OlVJTWFuYWdlcjo6U2hvd2luZ0NvbnRlbnRXaW5kb3coKSk7DQoJCQkJZWxzZQ0KCQkJCXsNCgkJCQkJWWltTWVudTo6VUlNYW5hZ2VyOjpTZXRBY3RpdmVTdWJtZW51KHN1Ym1lbnUpOw0KCQkJCQlZaW1NZW51OjpVSU1hbmFnZXI6OlNldFNob3dDb250ZW50V2luZG93KHRydWUpOw0KCQkJCX0NCgkJCX0NCg0KCQkJLy8gQ29sb3JzDQoJCQlJbVUzMiBidXR0b25Db2xvciA9IEltR3VpOjpHZXRDb2xvclUzMihJbUd1aUNvbF9CdXR0b24pOw0KCQkJSW1VMzIgaG92ZXJDb2xvciA9IEltR3VpOjpHZXRDb2xvclUzMihJbUd1aUNvbF9CdXR0b25Ib3ZlcmVkKTsNCgkJCUltVTMyIGFjdGl2ZUNvbG9yID0gSW1HdWk6OkdldENvbG9yVTMyKEltR3VpQ29sX0J1dHRvbkFjdGl2ZSk7DQoJCQlJbVUzMiBib3JkZXJDb2xvciA9IEltR3VpOjpHZXRDb2xvclUzMihJbUd1aUNvbF9Cb3JkZXIpOw0KCQkJSW1VMzIgaWNvbkNvbG9yID0gSW1HdWk6OkdldENvbG9yVTMyKEltR3VpQ29sX1RleHQpOw0KDQoJCQlJbVUzMiBmaWxsQ29sb3IgPSAoc3VibWVudSA9PSBhY3RpdmVTdWJtZW51KSA/IGFjdGl2ZUNvbG9yIDogKGhvdmVyZWQgPyBob3ZlckNvbG9yIDogYnV0dG9uQ29sb3IpOw0KDQoJCQkvLyBCdWJibGUgYmFja2dyb3VuZCBhbmQgYm9yZGVyDQoJCQlkcmF3TGlzdC0+QWRkUmVjdEZpbGxlZChidWJibGVQb3MsIGJ1YmJsZVBvcyArIEltVmVjMihidWJibGVTaXplLCBidWJibGVTaXplKSwgZmlsbENvbG9yLCByb3VuZGluZyk7DQoJCQlkcmF3TGlzdC0+QWRkUmVjdChidWJibGVQb3MsIGJ1YmJsZVBvcyArIEltVmVjMihidWJibGVTaXplLCBidWJibGVTaXplKSwgYm9yZGVyQ29sb3IsIHJvdW5kaW5nKTsNCg0KCQkJLy8gSWNvbiAodGV4dCBjb2xvciBvbmx5KQ0KCQkJSW1HdWk6OlB1c2hGb250KFlpbU1lbnU6Ok1lbnU6OkZvbnQ6OmdfQXdlc29tZUZvbnQpOw0KCQkJSW1WZWMyIGljb25TaXplID0gSW1HdWk6OkNhbGNUZXh0U2l6ZShzdWJtZW51LT5tX0ljb24uY19zdHIoKSk7DQoJCQlJbVZlYzIgaWNvblBvcyhjZW50ZXIueCAtIGljb25TaXplLnggLyAyLCBjZW50ZXIueSAtIGljb25TaXplLnkgLyAyKTsNCgkJCWRyYXdMaXN0LT5BZGRUZXh0KFlpbU1lbnU6Ok1lbnU6OkZvbnQ6OmdfQXdlc29tZUZvbnQsIDAuMGYsIGljb25Qb3MsIGljb25Db2xvciwgc3VibWVudS0+bV9JY29uLmNfc3RyKCkpOw0KCQkJSW1HdWk6OlBvcEZvbnQoKTsNCg0KCQkJLy8gTGFiZWwNCgkJCUltVmVjMiBsYWJlbFNpemUgPSBJbUd1aTo6Q2FsY1RleHRTaXplKHN1Ym1lbnUtPm1fTmFtZS5jX3N0cigpKTsNCgkJCUltVmVjMiBsYWJlbFBvcyhjZW50ZXIueCAtIGxhYmVsU2l6ZS54IC8gMiwgYnViYmxlUG9zLnkgKyBidWJibGVTaXplICsgMTUuMGYpOw0KCQkJSW1WZWMyIGJnTWluID0gbGFiZWxQb3MgLSBJbVZlYzIoNiwgMik7DQoJCQlJbVZlYzIgYmdNYXggPSBsYWJlbFBvcyArIGxhYmVsU2l6ZSArIEltVmVjMig2LCAyKTsNCgkJCWRyYXdMaXN0LT5BZGRSZWN0RmlsbGVkKGJnTWluLCBiZ01heCwgSW1HdWk6OkdldENvbG9yVTMyKEltR3VpQ29sX0NoaWxkQmcpKTsNCgkJCWRyYXdMaXN0LT5BZGRSZWN0KGJnTWluLCBiZ01heCwgYm9yZGVyQ29sb3IsIDQuMGYpOw0KCQkJZHJhd0xpc3QtPkFkZFRleHQobGFiZWxQb3MsIGljb25Db2xvciwgc3VibWVudS0+bV9OYW1lLmNfc3RyKCkpOw0KDQoJCQlJbUd1aTo6UG9wSUQoKTsNCgkJfQ0KDQoJCS8vIERyYWcgem9uZQ0KCQlJbVZlYzIgZHJhZ1pvbmVNaW4gPSBJbVZlYzIoYmFzZVBvcy54LCBiYXNlUG9zLnkgLSAyMCk7DQoJCUltVmVjMiBkcmFnWm9uZU1heCA9IEltVmVjMihiYXNlUG9zLnggKyBidWJibGVTcGFjaW5nICogc3VibWVudXMuc2l6ZSgpLCBiYXNlUG9zLnkgKyBidWJibGVTaXplKTsNCgkJSW1HdWk6OlNldEN1cnNvclNjcmVlblBvcyhkcmFnWm9uZU1pbik7DQoJCUltR3VpOjpJbnZpc2libGVCdXR0b24oIiMjQnViYmxlRHJhZ1pvbmUiLCBkcmFnWm9uZU1heCAtIGRyYWdab25lTWluKTsNCg0KCQlpZiAoSW1HdWk6OklzSXRlbUFjdGl2ZSgpKQ0KCQl7DQoJCQlpZiAoIWRyYWdnaW5nKQ0KCQkJew0KCQkJCWRyYWdnaW5nID0gdHJ1ZTsNCgkJCQlkcmFnU3RhcnQgPSBpby5Nb3VzZVBvczsNCgkJCX0NCgkJCWVsc2UNCgkJCXsNCgkJCQlJbVZlYzIgZGVsdGEgPSBpby5Nb3VzZVBvcyAtIGRyYWdTdGFydDsNCgkJCQliYXNlUG9zT2Zmc2V0ICs9IGRlbHRhOw0KCQkJCWRyYWdTdGFydCA9IGlvLk1vdXNlUG9zOw0KCQkJfQ0KCQl9DQoJCWVsc2UNCgkJew0KCQkJZHJhZ2dpbmcgPSBmYWxzZTsNCgkJfQ0KDQoJCUltR3VpOjpFbmQoKTsgLy8gIyNCdWJibGVJbnB1dFdpbmRvdw0KDQoJCS8vIENvbnRlbnQgd2luZG93DQoJCWlmIChZaW1NZW51OjpVSU1hbmFnZXI6OlNob3dpbmdDb250ZW50V2luZG93KCkgJiYgYWN0aXZlU3VibWVudSkNCgkJew0KCQkJZmxvYXQgd2luZG93V2lkdGggPSAqWWltTWVudTo6UG9pbnRlcnMuU2NyZWVuUmVzWCAvIDIuNWY7DQoJCQlmbG9hdCBjZW50ZXJYID0gKCpZaW1NZW51OjpQb2ludGVycy5TY3JlZW5SZXNYIC0gd2luZG93V2lkdGgpIC8gMi4wZjsNCgkJCWZsb2F0IGNlbnRlclkgPSAqWWltTWVudTo6UG9pbnRlcnMuU2NyZWVuUmVzWSAvIDUuMGY7DQoJCQlJbVZlYzIgd2luZG93U2l6ZSh3aW5kb3dXaWR0aCwgKllpbU1lbnU6OlBvaW50ZXJzLlNjcmVlblJlc1kgLyAyLjVmKTsNCg0KCQkJSW1HdWk6OlNldE5leHRXaW5kb3dTaXplKHdpbmRvd1NpemUsIEltR3VpQ29uZF9GaXJzdFVzZUV2ZXIpOw0KCQkJSW1HdWk6OlNldE5leHRXaW5kb3dQb3MoSW1WZWMyKGNlbnRlclgsIGNlbnRlclkpLCBJbUd1aUNvbmRfRmlyc3RVc2VFdmVyKTsNCg0KCQkJSW1HdWlXaW5kb3dGbGFncyBmbGFncyA9IEltR3VpV2luZG93RmxhZ3NfTm9UaXRsZUJhciB8IEltR3VpV2luZG93RmxhZ3NfTm9Db2xsYXBzZTsNCg0KCQkJaWYgKEltR3VpOjpCZWdpbigiIyNDYXRlZ29yaWVzJkNvbnRlbnQiLCBudWxscHRyLCBmbGFncykpDQoJCQl7DQoJCQkJaWYgKEltR3VpOjpCZWdpbkNoaWxkKCIjI2NhdGVnb3J5U2VsZWN0b3JzIiwgSW1WZWMyKDAsIDYwKSwgdHJ1ZSkpDQoJCQkJCWFjdGl2ZVN1Ym1lbnUtPkRyYXdDYXRlZ29yeVNlbGVjdG9ycygpOw0KCQkJCUltR3VpOjpFbmRDaGlsZCgpOw0KDQoJCQkJaWYgKEltR3VpOjpCZWdpbkNoaWxkKCIjI29wdGlvbnMiLCBJbVZlYzIoMCwgMCksIHRydWUpKQ0KCQkJCXsNCgkJCQkJSW1Gb250KiBvcHRpb25zRm9udCA9IFlpbU1lbnU6OlVJTWFuYWdlcjo6R2V0T3B0aW9uc0ZvbnQoKTsNCgkJCQkJaWYgKG9wdGlvbnNGb250KQ0KCQkJCQkJSW1HdWk6OlB1c2hGb250KG9wdGlvbnNGb250KTsNCg0KCQkJCQlhY3RpdmVTdWJtZW51LT5EcmF3KCk7DQoNCgkJCQkJaWYgKG9wdGlvbnNGb250KQ0KCQkJCQkJSW1HdWk6OlBvcEZvbnQoKTsNCgkJCQl9DQoJCQkJSW1HdWk6OkVuZENoaWxkKCk7DQoJCQl9DQoJCQlJbUd1aTo6RW5kKCk7DQoJCX0NCgl9DQp9DQo=
+#include "game/pointers/Pointers.hpp"
+#include "game/frontend/Menu.hpp"
+#include "core/frontend/manager/UIManager.hpp"
+#include "game/frontend/submenus/Settings/GUISettings.hpp"
+
+namespace YimMenu
+{
+	void RenderModernTheme()
+	{
+		YimMenu::SyncColorCommandsToStyle();
+
+		ImGuiIO& io = ImGui::GetIO();
+		ImDrawList* drawList = ImGui::GetBackgroundDrawList();
+
+		float bubbleSpacing = 75.0f;
+		float bubbleSize = 55.0f;
+		float bgSize = 70.0f;
+		float rounding = 8.0f;
+
+		static ImVec2 basePosOffset = ImVec2(0, 0);
+		static bool dragging = false;
+		static ImVec2 dragStart = ImVec2(0, 0);
+
+		ImVec2 defaultBasePos((*YimMenu::Pointers.ScreenResX / 2.0f) - (bubbleSpacing * YimMenu::UIManager::GetSubmenus().size() / 2.0f), 80.0f);
+		ImVec2 basePos = defaultBasePos + basePosOffset;
+
+		ImGui::SetNextWindowPos(ImVec2(0, 0));
+		ImGui::SetNextWindowSize(io.DisplaySize);
+		ImGui::Begin("##BubbleInputWindow", nullptr, ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_NoResize | ImGuiWindowFlags_NoScrollbar | ImGuiWindowFlags_NoBackground | ImGuiWindowFlags_NoBringToFrontOnFocus);
+
+		const auto& submenus = YimMenu::UIManager::GetSubmenus();
+		auto activeSubmenu = YimMenu::UIManager::GetActiveSubmenu();
+
+		for (size_t i = 0; i < submenus.size(); ++i)
+		{
+			auto& submenu = submenus[i];
+			ImVec2 bubblePos(basePos.x + i * bubbleSpacing, basePos.y + 2);
+			ImVec2 center(bubblePos.x + bubbleSize / 2.0f, bubblePos.y + bubbleSize / 2.0f);
+
+			ImGui::SetCursorScreenPos(bubblePos);
+			ImGui::PushID(static_cast<int>(i));
+
+			ImGui::InvisibleButton("##Bubble", ImVec2(bubbleSize, bubbleSize));
+			bool hovered = ImGui::IsItemHovered();
+			bool clicked = ImGui::IsItemClicked();
+
+			if (clicked)
+			{
+				if (submenu == activeSubmenu)
+					YimMenu::UIManager::SetShowContentWindow(!YimMenu::UIManager::ShowingContentWindow());
+				else
+				{
+					YimMenu::UIManager::SetActiveSubmenu(submenu);
+					YimMenu::UIManager::SetShowContentWindow(true);
+				}
+			}
+
+			// Colors
+			ImU32 buttonColor = ImGui::GetColorU32(ImGuiCol_Button);
+			ImU32 hoverColor = ImGui::GetColorU32(ImGuiCol_ButtonHovered);
+			ImU32 activeColor = ImGui::GetColorU32(ImGuiCol_ButtonActive);
+			ImU32 borderColor = ImGui::GetColorU32(ImGuiCol_Border);
+			ImU32 iconColor = ImGui::GetColorU32(ImGuiCol_Text);
+
+			ImU32 fillColor = (submenu == activeSubmenu) ? activeColor : (hovered ? hoverColor : buttonColor);
+
+			// Bubble background and border
+			drawList->AddRectFilled(bubblePos, bubblePos + ImVec2(bubbleSize, bubbleSize), fillColor, rounding);
+			drawList->AddRect(bubblePos, bubblePos + ImVec2(bubbleSize, bubbleSize), borderColor, rounding);
+
+			// Icon (text color only)
+			ImGui::PushFont(YimMenu::Menu::Font::g_AwesomeFont);
+			ImVec2 iconSize = ImGui::CalcTextSize(submenu->m_Icon.c_str());
+			ImVec2 iconPos(center.x - iconSize.x / 2, center.y - iconSize.y / 2);
+			drawList->AddText(YimMenu::Menu::Font::g_AwesomeFont, 0.0f, iconPos, iconColor, submenu->m_Icon.c_str());
+			ImGui::PopFont();
+
+			// Label
+			ImVec2 labelSize = ImGui::CalcTextSize(submenu->m_Name.c_str());
+			ImVec2 labelPos(center.x - labelSize.x / 2, bubblePos.y + bubbleSize + 15.0f);
+			ImVec2 bgMin = labelPos - ImVec2(6, 2);
+			ImVec2 bgMax = labelPos + labelSize + ImVec2(6, 2);
+			drawList->AddRectFilled(bgMin, bgMax, ImGui::GetColorU32(ImGuiCol_ChildBg));
+			drawList->AddRect(bgMin, bgMax, borderColor, 4.0f);
+			drawList->AddText(labelPos, iconColor, submenu->m_Name.c_str());
+
+			ImGui::PopID();
+		}
+
+		// Drag zone
+		ImVec2 dragZoneMin = ImVec2(basePos.x, basePos.y - 20);
+		ImVec2 dragZoneMax = ImVec2(basePos.x + bubbleSpacing * submenus.size(), basePos.y + bubbleSize);
+		ImGui::SetCursorScreenPos(dragZoneMin);
+		ImGui::InvisibleButton("##BubbleDragZone", dragZoneMax - dragZoneMin);
+
+		if (ImGui::IsItemActive())
+		{
+			if (!dragging)
+			{
+				dragging = true;
+				dragStart = io.MousePos;
+			}
+			else
+			{
+				ImVec2 delta = io.MousePos - dragStart;
+				basePosOffset += delta;
+				dragStart = io.MousePos;
+			}
+		}
+		else
+		{
+			dragging = false;
+		}
+
+		ImGui::End(); // ##BubbleInputWindow
+
+		// Content window
+		if (YimMenu::UIManager::ShowingContentWindow() && activeSubmenu)
+		{
+			float windowWidth = *YimMenu::Pointers.ScreenResX / 2.5f;
+			float centerX = (*YimMenu::Pointers.ScreenResX - windowWidth) / 2.0f;
+			float centerY = *YimMenu::Pointers.ScreenResY / 5.0f;
+			ImVec2 windowSize(windowWidth, *YimMenu::Pointers.ScreenResY / 2.5f);
+
+			ImGui::SetNextWindowSize(windowSize, ImGuiCond_FirstUseEver);
+			ImGui::SetNextWindowPos(ImVec2(centerX, centerY), ImGuiCond_FirstUseEver);
+
+			ImGuiWindowFlags flags = ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_NoCollapse;
+
+			if (ImGui::Begin("##Categories&Content", nullptr, flags))
+			{
+				if (ImGui::BeginChild("##categorySelectors", ImVec2(0, 60), true))
+					activeSubmenu->DrawCategorySelectors();
+				ImGui::EndChild();
+
+				if (ImGui::BeginChild("##options", ImVec2(0, 0), true))
+				{
+					ImFont* optionsFont = YimMenu::UIManager::GetOptionsFont();
+					if (optionsFont)
+						ImGui::PushFont(optionsFont);
+
+					activeSubmenu->Draw();
+
+					if (optionsFont)
+						ImGui::PopFont();
+				}
+				ImGui::EndChild();
+			}
+			ImGui::End();
+		}
+	}
+}

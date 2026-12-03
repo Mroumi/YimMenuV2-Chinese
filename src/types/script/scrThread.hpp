@@ -1,1 +1,57 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3Mgc2NyVGhyZWFkDQoJew0KCXB1YmxpYzoNCgkJZW51bSBjbGFzcyBTdGF0ZQ0KCQl7DQoJCQlJRExFLA0KCQkJUlVOTklORywNCgkJCUtJTExFRCwNCgkJCVBBVVNFRCwNCgkJCVVOSzQNCgkJfTsNCg0KCQljbGFzcyBDb250ZXh0DQoJCXsNCgkJcHVibGljOg0KCQkJc3RkOjp1aW50MzJfdCBtX1RocmVhZElkOyAgICAgICAvLyAweDAwDQoJCQlzdGQ6OnVpbnQ2NF90IG1fU2NyaXB0SGFzaDsgICAgIC8vIDB4MDggVE9ETzogaXMgdGhpcyBzdGlsbCB0aGUgc2NyaXB0IGhhc2ggaW4gZW5oYW5jZWQ/IHdoeSBpcyBpdCBhbiA4LWJ5dGUgdmFsdWUgbm93Pw0KCQkJU3RhdGUgbV9TdGF0ZTsgICAgICAgICAgICAgICAgICAvLyAweDEwDQoJCQlzdGQ6OnVpbnQzMl90IG1fUHJvZ3JhbUNvdW50ZXI7IC8vIDB4MTQNCgkJCXN0ZDo6dWludDMyX3QgbV9GcmFtZVBvaW50ZXI7ICAgLy8gMHgxOA0KCQkJc3RkOjp1aW50MzJfdCBtX1N0YWNrUG9pbnRlcjsgICAvLyAweDFDDQoJCQlmbG9hdCBtX1RpbWVyQTsgICAgICAgICAgICAgICAgIC8vIDB4MjANCgkJCWZsb2F0IG1fVGltZXJCOyAgICAgICAgICAgICAgICAgLy8gMHgyNA0KCQkJZmxvYXQgbV9XYWl0VGltZXI7ICAgICAgICAgICAgICAvLyAweDI4DQoJCQljaGFyIG1fcGFkZGluZzFbMHgyQ107ICAgICAgICAgIC8vIDB4MkMNCgkJCXN0ZDo6dWludDMyX3QgbV9TdGFja1NpemU7ICAgICAgLy8gMHg1OA0KCQkJY2hhciBtX1BhZFsweDU0XTsgICAgICAgICAgICAgICAvLyAweDJDIGRvbid0IHJlYWxseSBuZWVkIHRoaXMgZmllbGRzIGFmdGVyIHRoaXMNCgkJfTsNCgkJc3RhdGljX2Fzc2VydChzaXplb2YoQ29udGV4dCkgPT0gMHhCMCk7DQoNCg0KCQl2aXJ0dWFsIH5zY3JUaHJlYWQoKSA9IGRlZmF1bHQ7DQoJCXZpcnR1YWwgdm9pZCBSZXNldChzdGQ6OnVpbnQ2NF90IHNjcmlwdF9oYXNoLCB2b2lkKiBhcmdzLCBzdGQ6OnVpbnQzMl90IGFyZ19jb3VudCkgPSAwOw0KCQl2aXJ0dWFsIFN0YXRlIFJ1bkltcGwoKSA9IDA7DQoJCXZpcnR1YWwgU3RhdGUgUnVuKCkgPSAwOw0KCQl2aXJ0dWFsIHZvaWQgS2lsbCgpID0gMDsNCgkJdmlydHVhbCB2b2lkIEdldEluZm8odm9pZCogaW5mbykgPSAwOyAvLyBuZXcgaW4gRW5oYW5jZWQsIG1vcmUgcmVzZWFyY2ggbmVlZGVkDQoJCSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gSSdtIG5vdCBzdXJlIHdoYXQncyBnb2luZyBvbiB3aXRoIHRoaXMgZnVuYywgYmVzdCB0byBub3QgdG91Y2ggaXQNCg0KCQlDb250ZXh0IG1fQ29udGV4dDsgICAgICAgICAgICAgLy8gMHgwOA0KCQl2b2lkKiBtX1N0YWNrOyAgICAgICAgICAgICAgICAgLy8gMHhCOA0KCQljaGFyIG1fUGFkWzB4NF07ICAgICAgICAgICAgICAgLy8gMHhDMA0KCQlzdGQ6OnVpbnQzMl90IG1fUGFyYW1ldGVyU2l6ZTsgLy8gMHhDNA0KCQlzdGQ6OnVpbnQzMl90IG1fUGFyYW1ldGVyTG9jOyAgLy8gMHhDOA0KCQljaGFyIG1fUGFkMlsweDRdOyAgICAgICAgICAgICAgLy8gMHhDQw0KCQljaGFyIG1fRXJyb3JNZXNzYWdlWzEyOF07ICAgICAgLy8gMHhEMCBmaW5hbGx5IHdvcmtzIG5vdyAoc2l6ZSAxMjQsIDQgcGFkZGluZykNCgkJc3RkOjp1aW50MzJfdCBtX1NjcmlwdEhhc2g7ICAgIC8vIDB4MTUwDQoJCWNoYXIgbV9TY3JpcHROYW1lWzY0XTsgICAgICAgICAvLyAweDE1NA0KDQoJCXN0YXRpYyByYWdlOjpzY3JUaHJlYWQqIEdldFJ1bm5pbmdUaHJlYWQoKTsNCgl9Ow0KCXN0YXRpY19hc3NlcnQoc2l6ZW9mKHNjclRocmVhZCkgPT0gMHgxOTgpOw0KfQ==
+#pragma once
+
+namespace rage
+{
+	class scrThread
+	{
+	public:
+		enum class State
+		{
+			IDLE,
+			RUNNING,
+			KILLED,
+			PAUSED,
+			UNK4
+		};
+
+		class Context
+		{
+		public:
+			std::uint32_t m_ThreadId;       // 0x00
+			std::uint64_t m_ScriptHash;     // 0x08 TODO: is this still the script hash in enhanced? why is it an 8-byte value now?
+			State m_State;                  // 0x10
+			std::uint32_t m_ProgramCounter; // 0x14
+			std::uint32_t m_FramePointer;   // 0x18
+			std::uint32_t m_StackPointer;   // 0x1C
+			float m_TimerA;                 // 0x20
+			float m_TimerB;                 // 0x24
+			float m_WaitTimer;              // 0x28
+			char m_padding1[0x2C];          // 0x2C
+			std::uint32_t m_StackSize;      // 0x58
+			char m_Pad[0x54];               // 0x2C don't really need this fields after this
+		};
+		static_assert(sizeof(Context) == 0xB0);
+
+
+		virtual ~scrThread() = default;
+		virtual void Reset(std::uint64_t script_hash, void* args, std::uint32_t arg_count) = 0;
+		virtual State RunImpl() = 0;
+		virtual State Run() = 0;
+		virtual void Kill() = 0;
+		virtual void GetInfo(void* info) = 0; // new in Enhanced, more research needed
+		                                      // I'm not sure what's going on with this func, best to not touch it
+
+		Context m_Context;             // 0x08
+		void* m_Stack;                 // 0xB8
+		char m_Pad[0x4];               // 0xC0
+		std::uint32_t m_ParameterSize; // 0xC4
+		std::uint32_t m_ParameterLoc;  // 0xC8
+		char m_Pad2[0x4];              // 0xCC
+		char m_ErrorMessage[128];      // 0xD0 finally works now (size 124, 4 padding)
+		std::uint32_t m_ScriptHash;    // 0x150
+		char m_ScriptName[64];         // 0x154
+
+		static rage::scrThread* GetRunningThread();
+	};
+	static_assert(sizeof(scrThread) == 0x198);
+}

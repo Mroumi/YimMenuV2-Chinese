@@ -1,1 +1,40 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS9zZXR0aW5ncy9JU3RhdGVTZXJpYWxpemVyLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgkvLyBUT0RPOiB0aGlzIHNob3VsZCBiZSBjYWxsZWQgc29tZXRoaW5nIGVsc2UNCglzdHJ1Y3QgQ29tbWFuZExpbmsNCgl7DQoJcHVibGljOg0KCQlzdGQ6OnZlY3RvcjxpbnQ+IG1fQ2hhaW57fTsNCg0KCQlDb21tYW5kTGluaygpIHt9Ow0KCX07DQoNCgljbGFzcyBIb3RrZXlTeXN0ZW0gOg0KCSAgICBwdWJsaWMgSVN0YXRlU2VyaWFsaXplcg0KCXsNCgkJc3RkOjpjaHJvbm86OnN5c3RlbV9jbG9jazo6dGltZV9wb2ludCBtX0xhc3RIb3RrZXlUcmlnZ2VyVGltZTsNCgkJYm9vbCBtX0JlaW5nTW9kaWZpZWQgPSBmYWxzZTsNCg0KCXB1YmxpYzoNCgkJSG90a2V5U3lzdGVtKCk7DQoNCgkJc3RkOjptYXA8dWludDMyX3QsIENvbW1hbmRMaW5rPiBtX0NvbW1hbmRIb3RrZXlzOw0KCQl2b2lkIFJlZ2lzdGVyQ29tbWFuZHMoKTsNCgkJYm9vbCBMaXN0ZW5BbmRBcHBseShpbnQmIEhvdGtleSwgc3RkOjp2ZWN0b3I8aW50PiBibGFja2xpc3QgPSB7MH0pOw0KCQlzdGQ6OnN0cmluZyBHZXRIb3RrZXlMYWJlbChpbnQgaG90a2V5X21vZGlmaWVycyk7DQoJCXZvaWQgQ3JlYXRlSG90a2V5KHN0ZDo6dmVjdG9yPGludD4mIEhvdGtleSk7DQoNCgkJdm9pZCBSdW5TY3JpcHRJbXBsKCk7DQoJCXN0YXRpYyB2b2lkIFJ1blNjcmlwdCgpOw0KDQoJCXZpcnR1YWwgdm9pZCBTYXZlU3RhdGVJbXBsKG5sb2htYW5uOjpqc29uJiBzdGF0ZSkgb3ZlcnJpZGU7DQoJCXZpcnR1YWwgdm9pZCBMb2FkU3RhdGVJbXBsKG5sb2htYW5uOjpqc29uJiBzdGF0ZSkgb3ZlcnJpZGU7DQoNCgkJc3RhdGljIHZvaWQgU2V0QmVpbmdNb2RpZmVkKGJvb2wgYmVpbmdfbW9kaWZpZWQpOw0KCX07DQoNCglpbmxpbmUgSG90a2V5U3lzdGVtIGdfSG90a2V5U3lzdGVtOw0KfQ==
+#pragma once
+#include "core/settings/IStateSerializer.hpp"
+
+namespace YimMenu
+{
+	// TODO: this should be called something else
+	struct CommandLink
+	{
+	public:
+		std::vector<int> m_Chain{};
+
+		CommandLink() {};
+	};
+
+	class HotkeySystem :
+	    public IStateSerializer
+	{
+		std::chrono::system_clock::time_point m_LastHotkeyTriggerTime;
+		bool m_BeingModified = false;
+
+	public:
+		HotkeySystem();
+
+		std::map<uint32_t, CommandLink> m_CommandHotkeys;
+		void RegisterCommands();
+		bool ListenAndApply(int& Hotkey, std::vector<int> blacklist = {0});
+		std::string GetHotkeyLabel(int hotkey_modifiers);
+		void CreateHotkey(std::vector<int>& Hotkey);
+
+		void RunScriptImpl();
+		static void RunScript();
+
+		virtual void SaveStateImpl(nlohmann::json& state) override;
+		virtual void LoadStateImpl(nlohmann::json& state) override;
+
+		static void SetBeingModifed(bool being_modified);
+	};
+
+	inline HotkeySystem g_HotkeySystem;
+}

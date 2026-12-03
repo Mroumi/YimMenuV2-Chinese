@@ -1,1 +1,50 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiRW50aXR5LmhwcCINCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvdHlwZXMuaHBwIg0KI2luY2x1ZGUgImNvcmUvdXRpbC9Kb2FhdC5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgVmVoaWNsZSA6IHB1YmxpYyBFbnRpdHkNCgl7DQoJcHVibGljOg0KCQl1c2luZyBFbnRpdHk6OkVudGl0eTsNCg0KCQlzdGF0aWMgVmVoaWNsZSBDcmVhdGUoc3RkOjp1aW50MzJfdCBtb2RlbCwgcmFnZTo6ZnZlY3RvcjMgY29vcmRzLCBmbG9hdCBoZWFkaW5nID0gMC4wZiwgYm9vbCBzZXRPbkdyb3VuZFByb3Blcmx5ID0gdHJ1ZSk7DQoNCgkJLy8gaGVhbHRoDQoJCXZvaWQgRml4KCk7DQoNCgkJLy8gZ2VhcnMNCgkJaW50IEdldEdlYXIoKTsNCgkJZmxvYXQgR2V0UmV2UmF0aW8oKTsNCg0KCQkvLyBtb3Rpb24NCgkJZmxvYXQgR2V0TWF4U3BlZWQoKTsNCgkJdm9pZCBCcmluZ1RvSGFsdChmbG9hdCBkaXN0YW5jZSA9IDEuMGYsIGludCBkdXJhdGlvbiA9IDEpOw0KDQoJCS8vIG1vZHMNCgkJdm9pZCBVcGdyYWRlKCk7DQoJCXN0ZDo6c3RyaW5nIEdldFBsYXRlVGV4dCgpOw0KCQl2b2lkIFNldFBsYXRlVGV4dChzdGQ6OnN0cmluZ192aWV3IHRleHQpOw0KCQlzdGQ6Om1hcDxpbnQsIGludDMyX3Q+IEdldE93bmVkTW9kcygpOw0KDQoJCS8vIHNlYXRzDQoJCWJvb2wgSXNTZWF0RnJlZShpbnQgc2VhdCk7DQoNCgkJLy8gcm9ja2V0IGJvb3N0DQoJCWJvb2wgU3VwcG9ydHNCb29zdCgpOw0KCQlib29sIElzQm9vc3RBY3RpdmUoKTsNCgkJdm9pZCBTZXRCb29zdENoYXJnZShpbnQgcGVyY2VudGFnZSA9IDEwMCk7DQoNCgkJLy8gc3RhbmNlDQoJCXZvaWQgTG93ZXJTdGFuY2UoYm9vbCBsb3dlcik7DQoNCgkJLy8gcG9zaXRpb24NCgkJYm9vbCBTZXRPbkdyb3VuZFByb3Blcmx5KCk7DQoJCXN0YXRpYyBWZWN0b3IzIEdldFNwYXduTG9jUmVsVG9QZWQoaW50IHBlZCwgam9hYXRfdCBoYXNoKTsNCg0KCQkvLyBkZXNjcmlwdGlvbg0KCQlzdGQ6OnN0cmluZyBHZXRGdWxsTmFtZSgpOw0KCX07DQp9
+#pragma once
+#include "Entity.hpp"
+#include "types/script/types.hpp"
+#include "core/util/Joaat.hpp"
+
+namespace YimMenu
+{
+	class Vehicle : public Entity
+	{
+	public:
+		using Entity::Entity;
+
+		static Vehicle Create(std::uint32_t model, rage::fvector3 coords, float heading = 0.0f, bool setOnGroundProperly = true);
+
+		// health
+		void Fix();
+
+		// gears
+		int GetGear();
+		float GetRevRatio();
+
+		// motion
+		float GetMaxSpeed();
+		void BringToHalt(float distance = 1.0f, int duration = 1);
+
+		// mods
+		void Upgrade();
+		std::string GetPlateText();
+		void SetPlateText(std::string_view text);
+		std::map<int, int32_t> GetOwnedMods();
+
+		// seats
+		bool IsSeatFree(int seat);
+
+		// rocket boost
+		bool SupportsBoost();
+		bool IsBoostActive();
+		void SetBoostCharge(int percentage = 100);
+
+		// stance
+		void LowerStance(bool lower);
+
+		// position
+		bool SetOnGroundProperly();
+		static Vector3 GetSpawnLocRelToPed(int ped, joaat_t hash);
+
+		// description
+		std::string GetFullName();
+	};
+}

@@ -1,1 +1,66 @@
-I2luY2x1ZGUgIk1vZHVsZU1nci5ocHAiDQoNCiNpbmNsdWRlICJjb3JlL3V0aWwvSm9hYXQuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCU1vZHVsZSogTW9kdWxlTWdyOjpHZXQoY29uc3Qgc3RkOjpzdHJpbmdfdmlldyBuYW1lKQ0KCXsNCgkJcmV0dXJuIEdldChKb2FhdChuYW1lKSk7DQoJfQ0KDQoJTW9kdWxlKiBNb2R1bGVNZ3I6OkdldChqb2FhdF90IGhhc2gpDQoJew0KCQlpZiAoY29uc3QgYXV0byYgaXQgPSBtX0NhY2hlZE1vZHVsZXMuZmluZChoYXNoKTsgaXQgIT0gbV9DYWNoZWRNb2R1bGVzLmVuZCgpKQ0KCQl7DQoJCQlyZXR1cm4gaXQtPnNlY29uZC5nZXQoKTsNCgkJfQ0KCQlyZXR1cm4gbnVsbHB0cjsNCgl9DQoNCglib29sIE1vZHVsZU1ncjo6TG9hZE1vZHVsZXMoKQ0KCXsNCgkJbV9DYWNoZWRNb2R1bGVzLmNsZWFyKCk7DQoNCgkJbV9NYW51YWxNYXBwZWQgPSB0cnVlOw0KDQoJCWNvbnN0IGF1dG8gcGViID0gcmVpbnRlcnByZXRfY2FzdDxQUEVCPihOdEN1cnJlbnRUZWIoKS0+UHJvY2Vzc0Vudmlyb25tZW50QmxvY2spOw0KCQlpZiAoIXBlYikNCgkJCXJldHVybiBmYWxzZTsNCg0KCQljb25zdCBhdXRvIGxkckRhdGEgPSBwZWItPkxkcjsNCgkJaWYgKCFsZHJEYXRhKQ0KCQkJcmV0dXJuIGZhbHNlOw0KDQoJCWNvbnN0IGF1dG8gbW9kdWxlTGlzdCA9ICZsZHJEYXRhLT5Jbk1lbW9yeU9yZGVyTW9kdWxlTGlzdDsNCgkJYXV0byBtb2R1bGVFbnRyeSA9IG1vZHVsZUxpc3QtPkZsaW5rOw0KCQlmb3IgKDsgbW9kdWxlTGlzdCAhPSBtb2R1bGVFbnRyeTsgbW9kdWxlRW50cnkgPSBtb2R1bGVFbnRyeS0+RmxpbmspDQoJCXsNCgkJCWNvbnN0IGF1dG8gdGFibGVFbnRyeSA9IENPTlRBSU5JTkdfUkVDT1JEKG1vZHVsZUVudHJ5LCBMRFJfREFUQV9UQUJMRV9FTlRSWSwgSW5NZW1vcnlPcmRlckxpbmtzKTsNCgkJCWlmICghdGFibGVFbnRyeSkNCgkJCQljb250aW51ZTsNCg0KCQkJaWYgKHRhYmxlRW50cnktPkZ1bGxEbGxOYW1lLkJ1ZmZlcikNCgkJCXsNCgkJCQlhdXRvIG1vZHVsZSA9IHN0ZDo6bWFrZV91bmlxdWU8TW9kdWxlPih0YWJsZUVudHJ5KTsNCg0KCQkJCWlmIChtb2R1bGUtPkJhc2UoKSA9PSByZWludGVycHJldF9jYXN0PHVpbnQ2NF90PihnX0RsbEluc3RhbmNlKSkNCgkJCQkJbV9NYW51YWxNYXBwZWQgPSBmYWxzZTsNCg0KCQkJCW1fQ2FjaGVkTW9kdWxlcy5pbnNlcnQoe0pvYWF0KG1vZHVsZS0+TmFtZSgpKSwgc3RkOjptb3ZlKG1vZHVsZSl9KTsNCgkJCX0NCgkJfQ0KDQoJCXJldHVybiB0cnVlOw0KCX0NCg0KCXN0ZDo6dW5vcmRlcmVkX211bHRpbWFwPHN0ZDo6dWludDMyX3QsIHN0ZDo6dW5pcXVlX3B0cjxNb2R1bGU+PiYgTW9kdWxlTWdyOjpHZXRNb2R1bGVzKCkNCgl7DQoJCXJldHVybiBtX0NhY2hlZE1vZHVsZXM7DQoJfQ0KDQoJYm9vbCBNb2R1bGVNZ3I6OklzTWFudWFsTWFwcGVkKCkNCgl7DQoJCXJldHVybiBtX01hbnVhbE1hcHBlZDsNCgl9DQp9
+#include "ModuleMgr.hpp"
+
+#include "core/util/Joaat.hpp"
+
+namespace YimMenu
+{
+	Module* ModuleMgr::Get(const std::string_view name)
+	{
+		return Get(Joaat(name));
+	}
+
+	Module* ModuleMgr::Get(joaat_t hash)
+	{
+		if (const auto& it = m_CachedModules.find(hash); it != m_CachedModules.end())
+		{
+			return it->second.get();
+		}
+		return nullptr;
+	}
+
+	bool ModuleMgr::LoadModules()
+	{
+		m_CachedModules.clear();
+
+		m_ManualMapped = true;
+
+		const auto peb = reinterpret_cast<PPEB>(NtCurrentTeb()->ProcessEnvironmentBlock);
+		if (!peb)
+			return false;
+
+		const auto ldrData = peb->Ldr;
+		if (!ldrData)
+			return false;
+
+		const auto moduleList = &ldrData->InMemoryOrderModuleList;
+		auto moduleEntry = moduleList->Flink;
+		for (; moduleList != moduleEntry; moduleEntry = moduleEntry->Flink)
+		{
+			const auto tableEntry = CONTAINING_RECORD(moduleEntry, LDR_DATA_TABLE_ENTRY, InMemoryOrderLinks);
+			if (!tableEntry)
+				continue;
+
+			if (tableEntry->FullDllName.Buffer)
+			{
+				auto module = std::make_unique<Module>(tableEntry);
+
+				if (module->Base() == reinterpret_cast<uint64_t>(g_DllInstance))
+					m_ManualMapped = false;
+
+				m_CachedModules.insert({Joaat(module->Name()), std::move(module)});
+			}
+		}
+
+		return true;
+	}
+
+	std::unordered_multimap<std::uint32_t, std::unique_ptr<Module>>& ModuleMgr::GetModules()
+	{
+		return m_CachedModules;
+	}
+
+	bool ModuleMgr::IsManualMapped()
+	{
+		return m_ManualMapped;
+	}
+}

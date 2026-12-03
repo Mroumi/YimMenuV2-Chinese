@@ -1,1 +1,124 @@
-I2luY2x1ZGUgIlNldHRpbmdzLmhwcCINCg0KI2luY2x1ZGUgIklTdGF0ZVNlcmlhbGl6ZXIuaHBwIg0KI2luY2x1ZGUgIlNldHRpbmdzLmhwcCINCg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCVNldHRpbmdzOjpTZXR0aW5ncygpIDoNCgkgICAgbV9TZXR0aW5nc0ZpbGUoKSwNCgkgICAgbV9TdGF0ZVNlcmlhbGl6ZXJzKCksDQoJICAgIG1fSW5pdGlhbExvYWREb25lKGZhbHNlKQ0KCXsNCgl9DQoNCgl2b2lkIFNldHRpbmdzOjpJbml0aWFsaXplSW1wbChGaWxlIHNldHRpbmdzRmlsZSkNCgl7DQoJCW1fU2V0dGluZ3NGaWxlID0gc2V0dGluZ3NGaWxlOw0KDQoJCWlmICghc2V0dGluZ3NGaWxlLkV4aXN0cygpKQ0KCQl7DQoJCQlSZXNldCgpOw0KCQkJcmV0dXJuOw0KCQl9DQoNCgkJc3RkOjppZnN0cmVhbSBmaWxlKG1fU2V0dGluZ3NGaWxlKTsNCg0KCQl0cnkNCgkJew0KCQkJZmlsZSA+PiBtX0pzb247DQoJCQlmaWxlLmNsb3NlKCk7DQoJCX0NCgkJY2F0Y2ggKHN0ZDo6ZXhjZXB0aW9uJikNCgkJew0KCQkJTE9HKFdBUk5JTkcpIDw8ICJEZXRlY3RlZCBjb3JydXB0IHNldHRpbmdzLCByZXNldHRpbmcgc2V0dGluZ3MuLi4iOw0KCQkJUmVzZXQoKTsNCgkJCXJldHVybjsNCgkJfQ0KDQoJCWZvciAoYXV0byYgc2VyaWFsaXplciA6IG1fU3RhdGVTZXJpYWxpemVycykNCgkJCUxvYWRDb21wb25lbnRJbXBsKHNlcmlhbGl6ZXIpOw0KDQoJCUxPRyhWRVJCT1NFKSA8PCAiQWxsIHNldHRpbmdzIGxvYWRlZCI7DQoJCW1fSW5pdGlhbExvYWREb25lID0gdHJ1ZTsNCgl9DQoNCgl2b2lkIFNldHRpbmdzOjpUaWNrSW1wbCgpDQoJew0KCQlzdGQ6OmxvY2tfZ3VhcmQgbG9jayhtX011dGV4KTsNCgkJd2hpbGUgKCFtX0xhdGVMb2FkZXJzLmVtcHR5KCkpDQoJCXsNCgkJCWlmIChhdXRvIGNvbXBvbmVudCA9IHN0ZDo6bW92ZShtX0xhdGVMb2FkZXJzLmZyb250KCkpKQ0KCQkJew0KCQkJCUxvYWRDb21wb25lbnQoY29tcG9uZW50KTsNCgkJCX0NCg0KCQkJbV9MYXRlTG9hZGVycy5wb3AoKTsNCgkJfQ0KDQoJCWlmIChtX0luaXRpYWxMb2FkRG9uZSAmJiBTaG91bGRTYXZlKCkpDQoJCXsNCgkJCWZvciAoYXV0byYgc2VyaWFsaXplciA6IG1fU3RhdGVTZXJpYWxpemVycykNCgkJCQlpZiAoc2VyaWFsaXplci0+SXNTdGF0ZURpcnR5KCkpDQoJCQkJCVNhdmVDb21wb25lbnRJbXBsKHNlcmlhbGl6ZXIpOw0KDQoJCQlzdGQ6Om9mc3RyZWFtIGZpbGUobV9TZXR0aW5nc0ZpbGUsIHN0ZDo6aW9zOjpvdXQgfCBzdGQ6Omlvczo6dHJ1bmMpOw0KCQkJZmlsZSA8PCBtX0pzb24uZHVtcCg0KTsNCgkJCWZpbGUuY2xvc2UoKTsNCgkJfQ0KCX0NCg0KCXZvaWQgU2V0dGluZ3M6OkFkZENvbXBvbmVudEltcGwoSVN0YXRlU2VyaWFsaXplciogc2VyaWFsaXplcikNCgl7DQoJCXN0ZDo6bG9ja19ndWFyZCBsb2NrKG1fTXV0ZXgpOw0KCQltX1N0YXRlU2VyaWFsaXplcnMucHVzaF9iYWNrKHNlcmlhbGl6ZXIpOw0KCQlpZiAobV9Jbml0aWFsTG9hZERvbmUpDQoJCQltX0xhdGVMb2FkZXJzLnB1c2goc2VyaWFsaXplcik7DQoJfQ0KDQoJdm9pZCBTZXR0aW5nczo6TG9hZENvbXBvbmVudEltcGwoSVN0YXRlU2VyaWFsaXplciogc2VyaWFsaXplcikNCgl7DQoJCWlmICghbV9Kc29uLmNvbnRhaW5zKHNlcmlhbGl6ZXItPkdldFNlcmlhbGl6ZXJDb21wb25lbnROYW1lKCkpIHx8ICFtX0pzb25bc2VyaWFsaXplci0+R2V0U2VyaWFsaXplckNvbXBvbmVudE5hbWUoKV0uaXNfb2JqZWN0KCkpDQoJCQltX0pzb25bc2VyaWFsaXplci0+R2V0U2VyaWFsaXplckNvbXBvbmVudE5hbWUoKV0gPSBubG9obWFubjo6anNvbjo6b2JqZWN0KCk7DQoNCgkJdHJ5DQoJCXsNCgkJCXNlcmlhbGl6ZXItPkxvYWRTdGF0ZShtX0pzb25bc2VyaWFsaXplci0+R2V0U2VyaWFsaXplckNvbXBvbmVudE5hbWUoKV0pOw0KCQl9DQoJCWNhdGNoIChjb25zdCBzdGQ6OmV4Y2VwdGlvbiYgZSkNCgkJew0KCQkJTE9HRihGQVRBTCwgIkZhaWxlZCB0byBsb2FkIGNvbXBvbmVudCB7fToge30iLCBzZXJpYWxpemVyLT5HZXRTZXJpYWxpemVyQ29tcG9uZW50TmFtZSgpLCBlLndoYXQoKSk7DQoJCX0NCgl9DQoNCgl2b2lkIFNldHRpbmdzOjpTYXZlQ29tcG9uZW50SW1wbChJU3RhdGVTZXJpYWxpemVyKiBzZXJpYWxpemVyKQ0KCXsNCgkJdHJ5DQoJCXsNCgkJCXNlcmlhbGl6ZXItPlNhdmVTdGF0ZShtX0pzb25bc2VyaWFsaXplci0+R2V0U2VyaWFsaXplckNvbXBvbmVudE5hbWUoKV0pOw0KCQl9DQoJCWNhdGNoIChjb25zdCBzdGQ6OmV4Y2VwdGlvbiYgZSkNCgkJew0KCQkJTE9HRihGQVRBTCwgIkZhaWxlZCB0byBzYXZlIGNvbXBvbmVudCB7fToge30iLCBzZXJpYWxpemVyLT5HZXRTZXJpYWxpemVyQ29tcG9uZW50TmFtZSgpLCBlLndoYXQoKSk7DQoJCX0NCgl9DQoNCgl2b2lkIFNldHRpbmdzOjpSZXNldCgpDQoJew0KCQlzdGQ6Om9mc3RyZWFtIGZpbGUobV9TZXR0aW5nc0ZpbGUsIHN0ZDo6aW9zOjpvdXQgfCBzdGQ6Omlvczo6dHJ1bmMpOw0KCQlmaWxlIDw8ICJ7fSIgPDwgc3RkOjplbmRsOw0KCQlmaWxlLmNsb3NlKCk7DQoJCW1fSnNvbi5jbGVhcigpOw0KCQltX0luaXRpYWxMb2FkRG9uZSA9IHRydWU7DQoJfQ0KDQoJYm9vbCBTZXR0aW5nczo6U2hvdWxkU2F2ZSgpDQoJew0KCQlmb3IgKGF1dG8mIHNlcmlhbGl6ZXIgOiBtX1N0YXRlU2VyaWFsaXplcnMpDQoJCQlpZiAoc2VyaWFsaXplci0+SXNTdGF0ZURpcnR5KCkpDQoJCQkJcmV0dXJuIHRydWU7DQoNCgkJcmV0dXJuIGZhbHNlOw0KCX0NCn0=
+#include "Settings.hpp"
+
+#include "IStateSerializer.hpp"
+#include "Settings.hpp"
+
+
+namespace YimMenu
+{
+	Settings::Settings() :
+	    m_SettingsFile(),
+	    m_StateSerializers(),
+	    m_InitialLoadDone(false)
+	{
+	}
+
+	void Settings::InitializeImpl(File settingsFile)
+	{
+		m_SettingsFile = settingsFile;
+
+		if (!settingsFile.Exists())
+		{
+			Reset();
+			return;
+		}
+
+		std::ifstream file(m_SettingsFile);
+
+		try
+		{
+			file >> m_Json;
+			file.close();
+		}
+		catch (std::exception&)
+		{
+			LOG(WARNING) << "Detected corrupt settings, resetting settings...";
+			Reset();
+			return;
+		}
+
+		for (auto& serializer : m_StateSerializers)
+			LoadComponentImpl(serializer);
+
+		LOG(VERBOSE) << "All settings loaded";
+		m_InitialLoadDone = true;
+	}
+
+	void Settings::TickImpl()
+	{
+		std::lock_guard lock(m_Mutex);
+		while (!m_LateLoaders.empty())
+		{
+			if (auto component = std::move(m_LateLoaders.front()))
+			{
+				LoadComponent(component);
+			}
+
+			m_LateLoaders.pop();
+		}
+
+		if (m_InitialLoadDone && ShouldSave())
+		{
+			for (auto& serializer : m_StateSerializers)
+				if (serializer->IsStateDirty())
+					SaveComponentImpl(serializer);
+
+			std::ofstream file(m_SettingsFile, std::ios::out | std::ios::trunc);
+			file << m_Json.dump(4);
+			file.close();
+		}
+	}
+
+	void Settings::AddComponentImpl(IStateSerializer* serializer)
+	{
+		std::lock_guard lock(m_Mutex);
+		m_StateSerializers.push_back(serializer);
+		if (m_InitialLoadDone)
+			m_LateLoaders.push(serializer);
+	}
+
+	void Settings::LoadComponentImpl(IStateSerializer* serializer)
+	{
+		if (!m_Json.contains(serializer->GetSerializerComponentName()) || !m_Json[serializer->GetSerializerComponentName()].is_object())
+			m_Json[serializer->GetSerializerComponentName()] = nlohmann::json::object();
+
+		try
+		{
+			serializer->LoadState(m_Json[serializer->GetSerializerComponentName()]);
+		}
+		catch (const std::exception& e)
+		{
+			LOGF(FATAL, "Failed to load component {}: {}", serializer->GetSerializerComponentName(), e.what());
+		}
+	}
+
+	void Settings::SaveComponentImpl(IStateSerializer* serializer)
+	{
+		try
+		{
+			serializer->SaveState(m_Json[serializer->GetSerializerComponentName()]);
+		}
+		catch (const std::exception& e)
+		{
+			LOGF(FATAL, "Failed to save component {}: {}", serializer->GetSerializerComponentName(), e.what());
+		}
+	}
+
+	void Settings::Reset()
+	{
+		std::ofstream file(m_SettingsFile, std::ios::out | std::ios::trunc);
+		file << "{}" << std::endl;
+		file.close();
+		m_Json.clear();
+		m_InitialLoadDone = true;
+	}
+
+	bool Settings::ShouldSave()
+	{
+		for (auto& serializer : m_StateSerializers)
+			if (serializer->IsStateDirty())
+				return true;
+
+		return false;
+	}
+}

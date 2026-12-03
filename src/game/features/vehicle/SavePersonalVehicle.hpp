@@ -1,1 +1,35 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3Mgc2NyVGhyZWFkOw0KfQ0KDQpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMNCnsNCgljbGFzcyBTYXZlUGVyc29uYWxWZWhpY2xlDQoJew0KCQlzdGF0aWMgU2F2ZVBlcnNvbmFsVmVoaWNsZSYgR2V0SW5zdGFuY2UoKQ0KCQl7DQoJCQlzdGF0aWMgU2F2ZVBlcnNvbmFsVmVoaWNsZSBpbnN0YW5jZTsNCgkJCXJldHVybiBpbnN0YW5jZTsNCgkJfQ0KDQoJCXZvaWQgUnVuU2NyaXB0SW1wbCgpOw0KDQoJCWJvb2wgbV9TaG91bGRSdW5TY3JpcHQgPSBmYWxzZTsNCgkJYm9vbCBtX1N0YXJ0ZWRCeVVzID0gZmFsc2U7DQoJCXJhZ2U6OnNjclRocmVhZCogbV9UaHJlYWQgPSBudWxscHRyOw0KDQoJcHVibGljOg0KCQlzdGF0aWMgdm9pZCBSdW5TY3JpcHQoKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLlJ1blNjcmlwdEltcGwoKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIFNldFNob3VsZFJ1blNjcmlwdChib29sIHJ1bikNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5tX1Nob3VsZFJ1blNjcmlwdCA9IHJ1bjsNCgkJfQ0KCX07DQp9
+#pragma once
+
+namespace rage
+{
+	class scrThread;
+}
+
+namespace YimMenu::Features
+{
+	class SavePersonalVehicle
+	{
+		static SavePersonalVehicle& GetInstance()
+		{
+			static SavePersonalVehicle instance;
+			return instance;
+		}
+
+		void RunScriptImpl();
+
+		bool m_ShouldRunScript = false;
+		bool m_StartedByUs = false;
+		rage::scrThread* m_Thread = nullptr;
+
+	public:
+		static void RunScript()
+		{
+			GetInstance().RunScriptImpl();
+		}
+
+		static void SetShouldRunScript(bool run)
+		{
+			GetInstance().m_ShouldRunScript = run;
+		}
+	};
+}

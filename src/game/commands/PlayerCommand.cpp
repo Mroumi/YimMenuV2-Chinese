@@ -1,1 +1,53 @@
-I2luY2x1ZGUgIlBsYXllckNvbW1hbmQuaHBwIg0KDQojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1BsYXllcnMuaHBwIg0KI2luY2x1ZGUgImdhbWUvYmFja2VuZC9TZWxmLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglQbGF5ZXJBbGxDb21tYW5kOjpQbGF5ZXJBbGxDb21tYW5kKHN0ZDo6c3RyaW5nIG5hbWUsIHN0ZDo6c3RyaW5nIGxhYmVsLCBzdGQ6OnN0cmluZyBkZXNjcmlwdGlvbiwgaW50IG51bV9hcmdzLCBQbGF5ZXJDb21tYW5kKiBwYXJlbnQpIDoNCgkgICAgQ29tbWFuZChuYW1lICsgImFsbCIsIGxhYmVsLCBkZXNjcmlwdGlvbiwgbnVtX2FyZ3MpLA0KCSAgICBtX1BsYXllckNvbW1hbmQocGFyZW50KQ0KCXsNCgl9DQoNCgl2b2lkIFBsYXllckFsbENvbW1hbmQ6Ok9uQ2FsbCgpDQoJew0KCQlzdGQ6OnZlY3RvcjxQbGF5ZXI+IHZhbGlkUGxheWVyczsNCgkJdmFsaWRQbGF5ZXJzLnJlc2VydmUoUGxheWVyczo6R2V0UGxheWVycygpLnNpemUoKSAtIDEpOw0KCQlmb3IgKGF1dG8mIHAgOiBQbGF5ZXJzOjpHZXRQbGF5ZXJzKCkpDQoJCXsNCgkJCWlmIChwLnNlY29uZC5Jc1ZhbGlkKCkgJiYgKCFTZWxmOjpHZXRQbGF5ZXIoKS5Jc1ZhbGlkKCkgfHwgcC5zZWNvbmQuR2V0SWQoKSAhPSBTZWxmOjpHZXRQbGF5ZXIoKS5HZXRJZCgpKSkNCgkJCQl2YWxpZFBsYXllcnMucHVzaF9iYWNrKHAuc2Vjb25kKTsNCgkJfQ0KCQltX1BsYXllckNvbW1hbmQtPkNhbGwodmFsaWRQbGF5ZXJzKTsNCgl9DQoNCgl2b2lkIFBsYXllckNvbW1hbmQ6Ok9uQ2FsbChjb25zdCBzdGQ6OnZlY3RvcjxQbGF5ZXI+JiBwbGF5ZXJzKQ0KCXsNCgkJZm9yIChhdXRvJiBwIDogcGxheWVycykNCgkJCUNhbGwocCk7DQoJfQ0KDQoJUGxheWVyQ29tbWFuZDo6UGxheWVyQ29tbWFuZChzdGQ6OnN0cmluZyBuYW1lLCBzdGQ6OnN0cmluZyBsYWJlbCwgc3RkOjpzdHJpbmcgZGVzY3JpcHRpb24sIGludCBudW1fYXJncywgYm9vbCBhbGxfdmVyc2lvbikgOg0KCSAgICBDb21tYW5kOjpDb21tYW5kKG5hbWUsIGxhYmVsLCBkZXNjcmlwdGlvbiwgbnVtX2FyZ3MgKyAxKQ0KCXsNCgkJaWYgKGFsbF92ZXJzaW9uKQ0KCQkJbV9BbGxDb21tYW5kID0gc3RkOjptYWtlX3VuaXF1ZTxQbGF5ZXJBbGxDb21tYW5kPihuYW1lLCBsYWJlbCwgZGVzY3JpcHRpb24sIG51bV9hcmdzLCB0aGlzKTsNCgl9DQoNCgl2b2lkIFBsYXllckNvbW1hbmQ6Ok9uQ2FsbCgpDQoJew0KCQlMT0coV0FSTklORykgPDwgR2V0TmFtZSgpIDw8ICIgcmVxdWlyZXMgYSBwbGF5ZXIgYXJndW1lbnQiOw0KCX0NCg0KCXZvaWQgUGxheWVyQ29tbWFuZDo6Q2FsbChQbGF5ZXIgdGFyZ2V0KQ0KCXsNCgkJT25DYWxsKHRhcmdldCk7DQoJfQ0KDQoJdm9pZCBQbGF5ZXJDb21tYW5kOjpDYWxsKGNvbnN0IHN0ZDo6dmVjdG9yPFBsYXllcj4mIHRhcmdldHMpDQoJew0KCQlPbkNhbGwodGFyZ2V0cyk7DQoJfQ0KfQ==
+#include "PlayerCommand.hpp"
+
+#include "game/backend/Players.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu
+{
+	PlayerAllCommand::PlayerAllCommand(std::string name, std::string label, std::string description, int num_args, PlayerCommand* parent) :
+	    Command(name + "all", label, description, num_args),
+	    m_PlayerCommand(parent)
+	{
+	}
+
+	void PlayerAllCommand::OnCall()
+	{
+		std::vector<Player> validPlayers;
+		validPlayers.reserve(Players::GetPlayers().size() - 1);
+		for (auto& p : Players::GetPlayers())
+		{
+			if (p.second.IsValid() && (!Self::GetPlayer().IsValid() || p.second.GetId() != Self::GetPlayer().GetId()))
+				validPlayers.push_back(p.second);
+		}
+		m_PlayerCommand->Call(validPlayers);
+	}
+
+	void PlayerCommand::OnCall(const std::vector<Player>& players)
+	{
+		for (auto& p : players)
+			Call(p);
+	}
+
+	PlayerCommand::PlayerCommand(std::string name, std::string label, std::string description, int num_args, bool all_version) :
+	    Command::Command(name, label, description, num_args + 1)
+	{
+		if (all_version)
+			m_AllCommand = std::make_unique<PlayerAllCommand>(name, label, description, num_args, this);
+	}
+
+	void PlayerCommand::OnCall()
+	{
+		LOG(WARNING) << GetName() << " requires a player argument";
+	}
+
+	void PlayerCommand::Call(Player target)
+	{
+		OnCall(target);
+	}
+
+	void PlayerCommand::Call(const std::vector<Player>& targets)
+	{
+		OnCall(targets);
+	}
+}

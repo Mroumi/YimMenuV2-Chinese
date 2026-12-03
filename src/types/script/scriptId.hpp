@@ -1,1 +1,13 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAic2NyaXB0SWRCYXNlLmhwcCINCg0KbmFtZXNwYWNlIHJhZ2UNCnsNCgljbGFzcyBzY3JpcHRJZCA6IHB1YmxpYyBzY3JpcHRJZEJhc2UNCgl7DQoJcHVibGljOg0KCQlzdGQ6OnVpbnQzMl90IG1fSGFzaDsgLy8gMHgwOA0KCQljaGFyIG1fTmFtZVszMl07ICAgICAgLy8gMHgwQw0KCX07DQoJc3RhdGljX2Fzc2VydChzaXplb2Yoc2NyaXB0SWQpID09IDB4MzApOw0KfQ==
+#pragma once
+#include "scriptIdBase.hpp"
+
+namespace rage
+{
+	class scriptId : public scriptIdBase
+	{
+	public:
+		std::uint32_t m_Hash; // 0x08
+		char m_Name[32];      // 0x0C
+	};
+	static_assert(sizeof(scriptId) == 0x30);
+}

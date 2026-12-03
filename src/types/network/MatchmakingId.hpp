@@ -1,1 +1,11 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlIDxjc3RkZGVmPg0KDQpjbGFzcyBNYXRjaG1ha2luZ0lkDQp7DQpwdWJsaWM6DQoJY2hhciBtX2RhdGExWzB4MjZdOw0KCXN0ZDo6dWludDY0X3QgbV9kYXRhMjsNCglzdGQ6OnVpbnQ2NF90IG1fZGF0YTM7DQp9Ow==
+#pragma once
+#include <cstdint>
+#include <cstddef>
+
+class MatchmakingId
+{
+public:
+	char m_data1[0x26];
+	std::uint64_t m_data2;
+	std::uint64_t m_data3;
+};

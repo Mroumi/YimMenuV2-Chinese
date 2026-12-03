@@ -1,1 +1,82 @@
-bmFtZTogQ0kNCg0Kb246IFsgcHVzaCwgcHVsbF9yZXF1ZXN0IF0NCg0Kam9iczoNCiAgbmF0aXZlLWNvbXBpbGF0aW9uOg0KICAgIHJ1bnMtb246IHdpbmRvd3MtMjAyMg0KICAgIG5hbWU6IE5hdGl2ZSBDb21waWxhdGlvbg0KICAgIHN0ZXBzOg0KICAgICAgLSB1c2VzOiBhY3Rpb25zL2NoZWNrb3V0QHY0DQoNCiAgICAgIC0gbmFtZTogQ2hlY2sgQ01ha2UgdmVyc2lvbg0KICAgICAgICBydW46IGNtYWtlIC0tdmVyc2lvbg0KDQogICAgICAtIG5hbWU6IFNldHVwIE1TVkMgZW52aXJvbm1lbnQNCiAgICAgICAgdXNlczogaWxhbW15L21zdmMtZGV2LWNtZEB2MQ0KICAgICAgICB3aXRoOg0KICAgICAgICAgIGFyY2g6IGFtZDY0DQoNCiAgICAgIC0gbmFtZTogR2VuZXJhdGUgQ01ha2UgcHJvamVjdA0KICAgICAgICBydW46IGNtYWtlIC1EQ01BS0VfQ19DT01QSUxFUj1jbGFuZyAtRENNQUtFX0NYWF9DT01QSUxFUj1jbGFuZysrIC1EQ01BS0VfQlVJTERfVFlQRT1SZWxXaXRoRGViSW5mbyAtUyAuIC1CIGJ1aWxkIC1HIE5pbmphDQoNCiAgICAgIC0gbmFtZTogQnVpbGQgNjRiaXQgUmVsV2l0aERlYkluZm8gRExMDQogICAgICAgIHJ1bjogY21ha2UgLS1idWlsZCAuL2J1aWxkIC0tY29uZmlnIFJlbFdpdGhEZWJJbmZvIC0tdGFyZ2V0IFlpbU1lbnVWMiAtLQ0KDQogICAgICAtIG5hbWU6IENoZWNrIGlmIERMTCBnb3QgYnVpbHQNCiAgICAgICAgcnVuOiBpZiAoLU5vdCAoVGVzdC1QYXRoIC1wYXRoICJidWlsZC9ZaW1NZW51VjIuZGxsIikpIHt0aHJvdyAxfQ0KDQogICAgICAtIG5hbWU6IFJlbmFtZSBETEwgdG8gWWltTWVudVYyLWRldi17R0lUSFVCX1NIQX0uZGxsDQogICAgICAgIHJ1bjogfA0KICAgICAgICAgIGRlbCBZaW1NZW51VjItZGV2LSouZGxsDQogICAgICAgICAgZGVsIFlpbU1lbnVWMi1kZXYtKi5wZGINCiAgICAgICAgICByZW4gWWltTWVudVYyLmRsbCBZaW1NZW51VjItZGV2LSR7e2dpdGh1Yi5zaGF9fS5kbGwNCiAgICAgICAgICByZW4gWWltTWVudVYyLnBkYiBZaW1NZW51VjItZGV2LSR7e2dpdGh1Yi5zaGF9fS5wZGINCiAgICAgICAgd29ya2luZy1kaXJlY3Rvcnk6IGJ1aWxkLw0KDQogICAgICAtIG5hbWU6IFVwbG9hZCBBcnRpZmFjdA0KICAgICAgICB1c2VzOiBhY3Rpb25zL3VwbG9hZC1hcnRpZmFjdEB2NA0KICAgICAgICB3aXRoOg0KICAgICAgICAgIG5hbWU6IFJlbFdpdGhEZWJJbmZvLU5hdGl2ZS1DbGFuZw0KICAgICAgICAgIHBhdGg6IHwNCiAgICAgICAgICAgIGJ1aWxkL1lpbU1lbnVWMi1kZXYtKi5kbGwNCiAgICAgICAgICAgIGJ1aWxkL1lpbU1lbnVWMi1kZXYtKi5wZGINCg0KICBjcm9zcy1jb21waWxhdGlvbjoNCiAgICBydW5zLW9uOiB1YnVudHUtMjQuMDQNCiAgICBuYW1lOiBDcm9zcy1jb21waWxhdGlvbg0KICAgIHN0ZXBzOg0KICAgICAgLSB1c2VzOiBhY3Rpb25zL2NoZWNrb3V0QHY0DQoNCiAgICAgIC0gbmFtZTogU2V0dXAgQ01ha2UgYW5kIGJ1aWxkIHRvb2xzDQogICAgICAgIHJ1bjogfA0KICAgICAgICAgIHN1ZG8gYXB0IHVwZGF0ZQ0KICAgICAgICAgIHN1ZG8gYXB0IGluc3RhbGwgLXkgY21ha2UgbmluamEtYnVpbGQNCg0KICAgICAgLSBuYW1lOiBTZXR1cCBaaWcNCiAgICAgICAgdXNlczogbWx1Z2cvc2V0dXAtemlnQHYyDQogICAgICAgIHdpdGg6DQogICAgICAgICAgdmVyc2lvbjogMC4xNy4wDQoNCiAgICAgIC0gbmFtZTogR2VuZXJhdGUgQ01ha2UgcHJvamVjdA0KICAgICAgICBydW46IGNtYWtlIC1EVVNFX0NST1NTQ09NUElMRVI9WmlnIC1EQ01BS0VfQlVJTERfVFlQRT1SZWxXaXRoRGViSW5mbyAtUyAuIC1CIGJ1aWxkIC1HIE5pbmphDQoNCiAgICAgIC0gbmFtZTogQnVpbGQgNjRiaXQgUmVsV2l0aERlYkluZm8gRExMDQogICAgICAgIHJ1bjogY21ha2UgLS1idWlsZCAuL2J1aWxkIC0tY29uZmlnIFJlbFdpdGhEZWJJbmZvIC0tdGFyZ2V0IFlpbU1lbnVWMiAtLQ0KDQogICAgICAtIG5hbWU6IENoZWNrIGlmIERMTCBnb3QgYnVpbHQNCiAgICAgICAgcnVuOiBpZiBbICEgLWYgYnVpbGQvbGliWWltTWVudVYyLmRsbCBdOyB0aGVuIGV4aXQgMTsgZmkNCg0KICAgICAgLSBuYW1lOiBSZW5hbWUgRExMIHRvIGxpYllpbU1lbnVWMi1kZXYte0dJVEhVQl9TSEF9LmRsbA0KICAgICAgICBydW46IHwNCiAgICAgICAgICBtdiBsaWJZaW1NZW51VjIuZGxsIGxpYllpbU1lbnVWMi1kZXYtJHt7Z2l0aHViLnNoYX19LmRsbA0KICAgICAgICAgIG12IGxpYllpbU1lbnVWMi5wZGIgbGliWWltTWVudVYyLWRldi0ke3tnaXRodWIuc2hhfX0ucGRiDQogICAgICAgIHdvcmtpbmctZGlyZWN0b3J5OiBidWlsZC8NCg0KICAgICAgLSBuYW1lOiBVcGxvYWQgQXJ0aWZhY3QNCiAgICAgICAgdXNlczogYWN0aW9ucy91cGxvYWQtYXJ0aWZhY3RAdjQNCiAgICAgICAgd2l0aDoNCiAgICAgICAgICBuYW1lOiBSZWxXaXRoRGViSW5mby1Dcm9zcw0KICAgICAgICAgIHBhdGg6IHwNCiAgICAgICAgICAgIGJ1aWxkL2xpYllpbU1lbnVWMi1kZXYtKi5kbGwNCiAgICAgICAgICAgIGJ1aWxkL2xpYllpbU1lbnVWMi1kZXYtKi5wZGINCg==
+name: CI
+
+on: [ push, pull_request ]
+
+jobs:
+  native-compilation:
+    runs-on: windows-2022
+    name: Native Compilation
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check CMake version
+        run: cmake --version
+
+      - name: Setup MSVC environment
+        uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: amd64
+
+      - name: Generate CMake project
+        run: cmake -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_BUILD_TYPE=RelWithDebInfo -S . -B build -G Ninja
+
+      - name: Build 64bit RelWithDebInfo DLL
+        run: cmake --build ./build --config RelWithDebInfo --target YimMenuV2 --
+
+      - name: Check if DLL got built
+        run: if (-Not (Test-Path -path "build/YimMenuV2.dll")) {throw 1}
+
+      - name: Rename DLL to YimMenuV2-dev-{GITHUB_SHA}.dll
+        run: |
+          del YimMenuV2-dev-*.dll
+          del YimMenuV2-dev-*.pdb
+          ren YimMenuV2.dll YimMenuV2-dev-${{github.sha}}.dll
+          ren YimMenuV2.pdb YimMenuV2-dev-${{github.sha}}.pdb
+        working-directory: build/
+
+      - name: Upload Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: RelWithDebInfo-Native-Clang
+          path: |
+            build/YimMenuV2-dev-*.dll
+            build/YimMenuV2-dev-*.pdb
+
+  cross-compilation:
+    runs-on: ubuntu-24.04
+    name: Cross-compilation
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup CMake and build tools
+        run: |
+          sudo apt update
+          sudo apt install -y cmake ninja-build
+
+      - name: Setup Zig
+        uses: mlugg/setup-zig@v2
+        with:
+          version: 0.17.0
+
+      - name: Generate CMake project
+        run: cmake -DUSE_CROSSCOMPILER=Zig -DCMAKE_BUILD_TYPE=RelWithDebInfo -S . -B build -G Ninja
+
+      - name: Build 64bit RelWithDebInfo DLL
+        run: cmake --build ./build --config RelWithDebInfo --target YimMenuV2 --
+
+      - name: Check if DLL got built
+        run: if [ ! -f build/libYimMenuV2.dll ]; then exit 1; fi
+
+      - name: Rename DLL to libYimMenuV2-dev-{GITHUB_SHA}.dll
+        run: |
+          mv libYimMenuV2.dll libYimMenuV2-dev-${{github.sha}}.dll
+          mv libYimMenuV2.pdb libYimMenuV2-dev-${{github.sha}}.pdb
+        working-directory: build/
+
+      - name: Upload Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: RelWithDebInfo-Cross
+          path: |
+            build/libYimMenuV2-dev-*.dll
+            build/libYimMenuV2-dev-*.pdb

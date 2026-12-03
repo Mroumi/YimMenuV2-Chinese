@@ -1,1 +1,99 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiUGxheWVyRGF0YS5ocHAiDQojaW5jbHVkZSAiZ2FtZS9ndGEvUGxheWVyLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgljbGFzcyBQbGF5ZXJzDQoJew0KCQlzdGQ6OnVub3JkZXJlZF9tYXA8dWludDhfdCwgUGxheWVyPiBtX1BsYXllcnN7fTsNCgkJc3RkOjp1bm9yZGVyZWRfbWFwPHVpbnQ4X3QsIFBsYXllckRhdGE+IG1fUGxheWVyRGF0YXN7fTsNCgkJUGxheWVyIG1fU2VsZWN0ZWRQbGF5ZXJ7fTsNCg0KCXB1YmxpYzoNCgkJc3RhdGljIHZvaWQgSW5pdCgpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuSW5pdEltcGwoKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIFNodXRkb3duKCkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5TaHV0ZG93bkltcGwoKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIE9uUGxheWVySm9pbihDTmV0R2FtZVBsYXllciogcGxheWVyKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLk9uUGxheWVySm9pbkltcGwocGxheWVyKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIE9uUGxheWVyTGVhdmUoQ05ldEdhbWVQbGF5ZXIqIHBsYXllcikNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5PblBsYXllckxlYXZlSW1wbChwbGF5ZXIpOw0KCQl9DQoNCgkJc3RhdGljIFBsYXllciBHZXRTZWxlY3RlZCgpDQoJCXsNCgkJCXJldHVybiBHZXRJbnN0YW5jZSgpLm1fU2VsZWN0ZWRQbGF5ZXI7DQoJCX0NCg0KCQlzdGF0aWMgdm9pZCBTZXRTZWxlY3RlZChQbGF5ZXIgcGxheWVyKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLm1fU2VsZWN0ZWRQbGF5ZXIgPSBwbGF5ZXI7DQoJCX0NCg0KCQlzdGF0aWMgc3RkOjp1bm9yZGVyZWRfbWFwPHVpbnQ4X3QsIFBsYXllcj4mIEdldFBsYXllcnMoKQ0KCQl7DQoJCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5tX1BsYXllcnM7DQoJCX0NCg0KCQlzdGF0aWMgUGxheWVyIEdldEJ5UklEKHVpbnQ2NF90IHJpZCkNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkuR2V0QnlSSURJbXBsKHJpZCk7DQoJCX0NCg0KCQlzdGF0aWMgUGxheWVyIEdldEJ5SG9zdFRva2VuKHVpbnQ2NF90IHRva2VuKQ0KCQl7DQoJCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5HZXRCeUhvc3RUb2tlbkltcGwodG9rZW4pOw0KCQl9DQoNCgkJc3RhdGljIFBsYXllciBHZXRCeU1lc3NhZ2VJZChpbnQgaWQpDQoJCXsNCgkJCXJldHVybiBHZXRJbnN0YW5jZSgpLkdldEJ5TWVzc2FnZUlkSW1wbChpZCk7DQoJCX0NCg0KCQlzdGF0aWMgUGxheWVyRGF0YSYgR2V0UGxheWVyRGF0YSh1aW50OF90IGlkeCkNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkubV9QbGF5ZXJEYXRhc1tpZHhdOw0KCQl9DQoNCgkJc3RhdGljIFBsYXllciBHZXRSYW5kb20oKQ0KCQl7DQoJCQlhdXRvJiBwbGF5ZXJzID0gR2V0UGxheWVycygpOw0KDQoJCQlpZiAocGxheWVycy5lbXB0eSgpKQ0KCQkJew0KCQkJCXJldHVybiBQbGF5ZXIoKTsNCgkJCX0NCg0KCQkJdWludDhfdCByYW5kb20gPSBzdGF0aWNfY2FzdDx1aW50OF90PihyYW5kKCkgJSBwbGF5ZXJzLnNpemUoKSk7DQoJCQlhdXRvIGl0ID0gc3RkOjpuZXh0KHBsYXllcnMuYmVnaW4oKSwgcmFuZG9tKTsNCgkJCXJldHVybiBpdC0+c2Vjb25kOw0KCQl9DQoNCglwcml2YXRlOg0KCQlzdGF0aWMgUGxheWVycyYgR2V0SW5zdGFuY2UoKQ0KCQl7DQoJCQlzdGF0aWMgUGxheWVycyBJbnN0YW5jZTsNCgkJCXJldHVybiBJbnN0YW5jZTsNCgkJfQ0KDQoJCXZvaWQgSW5pdEltcGwoKTsNCgkJdm9pZCBTaHV0ZG93bkltcGwoKTsNCg0KCQl2b2lkIE9uUGxheWVySm9pbkltcGwoQ05ldEdhbWVQbGF5ZXIqIHBsYXllcik7DQoJCXZvaWQgT25QbGF5ZXJMZWF2ZUltcGwoQ05ldEdhbWVQbGF5ZXIqIHBsYXllcik7DQoJCVBsYXllciBHZXRCeVJJREltcGwodWludDY0X3QgcmlkKTsNCgkJUGxheWVyIEdldEJ5SG9zdFRva2VuSW1wbCh1aW50NjRfdCB0b2tlbik7DQoJCVBsYXllciBHZXRCeU1lc3NhZ2VJZEltcGwoaW50IGlkKTsNCgl9Ow0KfQ==
+#pragma once
+#include "PlayerData.hpp"
+#include "game/gta/Player.hpp"
+
+namespace YimMenu
+{
+	class Players
+	{
+		std::unordered_map<uint8_t, Player> m_Players{};
+		std::unordered_map<uint8_t, PlayerData> m_PlayerDatas{};
+		Player m_SelectedPlayer{};
+
+	public:
+		static void Init()
+		{
+			GetInstance().InitImpl();
+		}
+
+		static void Shutdown()
+		{
+			GetInstance().ShutdownImpl();
+		}
+
+		static void OnPlayerJoin(CNetGamePlayer* player)
+		{
+			GetInstance().OnPlayerJoinImpl(player);
+		}
+
+		static void OnPlayerLeave(CNetGamePlayer* player)
+		{
+			GetInstance().OnPlayerLeaveImpl(player);
+		}
+
+		static Player GetSelected()
+		{
+			return GetInstance().m_SelectedPlayer;
+		}
+
+		static void SetSelected(Player player)
+		{
+			GetInstance().m_SelectedPlayer = player;
+		}
+
+		static std::unordered_map<uint8_t, Player>& GetPlayers()
+		{
+			return GetInstance().m_Players;
+		}
+
+		static Player GetByRID(uint64_t rid)
+		{
+			return GetInstance().GetByRIDImpl(rid);
+		}
+
+		static Player GetByHostToken(uint64_t token)
+		{
+			return GetInstance().GetByHostTokenImpl(token);
+		}
+
+		static Player GetByMessageId(int id)
+		{
+			return GetInstance().GetByMessageIdImpl(id);
+		}
+
+		static PlayerData& GetPlayerData(uint8_t idx)
+		{
+			return GetInstance().m_PlayerDatas[idx];
+		}
+
+		static Player GetRandom()
+		{
+			auto& players = GetPlayers();
+
+			if (players.empty())
+			{
+				return Player();
+			}
+
+			uint8_t random = static_cast<uint8_t>(rand() % players.size());
+			auto it = std::next(players.begin(), random);
+			return it->second;
+		}
+
+	private:
+		static Players& GetInstance()
+		{
+			static Players Instance;
+			return Instance;
+		}
+
+		void InitImpl();
+		void ShutdownImpl();
+
+		void OnPlayerJoinImpl(CNetGamePlayer* player);
+		void OnPlayerLeaveImpl(CNetGamePlayer* player);
+		Player GetByRIDImpl(uint64_t rid);
+		Player GetByHostTokenImpl(uint64_t token);
+		Player GetByMessageIdImpl(int id);
+	};
+}

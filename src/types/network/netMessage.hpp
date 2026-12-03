@@ -1,1 +1,123 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3MgbmV0TWVzc2FnZQ0KCXsNCglwdWJsaWM6DQoJCWVudW0gY2xhc3MgVHlwZQ0KCQl7DQoJCQlJbnZhbGlkID0gMHhGRkZGRiwNCgkJCVNlc3Npb25BY2NlcHRDaGF0ID0gMHg2MiwNCgkJCVN0YXJ0TWF0Y2hDbWQgPSAweDJELA0KCQkJU2V0SW52aXRhYmxlQ21kID0gMHgxRiwNCgkJCVNlc3Npb25NZW1iZXJJZHMgPSAweDIzLA0KCQkJUmVxdWVzdEdhbWVySW5mbyA9IDB4NTQsDQoJCQlSZW1vdmVHYW1lcnNGcm9tU2Vzc2lvbkNtZCA9IDB4NTMsDQoJCQlOb3RNaWdyYXRpbmcgPSAweDM1LA0KCQkJTWlncmF0ZUhvc3RSZXNwb25zZSA9IDB4MTIsDQoJCQlNaWdyYXRlSG9zdFJlcXVlc3QgPSAweDY2LA0KCQkJSm9pblJlc3BvbnNlID0gMHgyQSwNCgkJCUpvaW5SZXF1ZXN0ID0gMHg0MSwNCgkJCUhvc3RMZWZ0V2hpbHN0Sm9pbmluZ0NtZCA9IDB4NTgsDQoJCQlDb25maWdSZXNwb25zZSA9IDB4NUYsDQoJCQlDb25maWdSZXF1ZXN0ID0gMHg0OCwNCgkJCUNoYW5nZVNlc3Npb25BdHRyaWJ1dGVzQ21kID0gMHg1QSwNCgkJCUFkZEdhbWVyVG9TZXNzaW9uQ21kID0gMHg2NCwgLy8gdGhpcyBpcyB3aGVyZSBzZW5kIG5ldCBpbmZvIHRvIGxvYmJ5IGlzIGNhbGxlZCwgYW1vbmcgb3RoZXIgdGhpbmdzDQoJCQlSZWFzc2lnblJlc3BvbnNlID0gMHgxMCwNCgkJCVJlYXNzaWduTmVnb3RpYXRlID0gMHgwMSwNCgkJCVJlYXNzaWduQ29uZmlybSA9IDB4MjYsDQoJCQlQbGF5ZXJEYXRhID0gMHgxOCwNCgkJCVBhY2tlZFJlbGlhYmxlcyA9IDB4MzAsDQoJCQlQYWNrZWRDbG9uZVN5bmNBQ0tzID0gMHgzQiwNCgkJCU5vblBoeXNpY2FsRGF0YSA9IDB4MTYsDQoJCQlOZXRBcnJheU1nclVwZGF0ZUFjayA9IDB4NUQsDQoJCQlOZXRBcnJheU1nclVwZGF0ZSA9IDB4NjAsDQoJCQlOZXRBcnJheU1nclNwbGl0VXBkYXRlQWNrID0gMHgyNSwNCgkJCVNjcmlwdFZlcmlmeUhvc3RBY2sgPSAweDBCLA0KCQkJU2NyaXB0VmVyaWZ5SG9zdCA9IDB4M0UsDQoJCQlTY3JpcHROZXdIb3N0ID0gMHgwRSwNCgkJCVNjcmlwdE1pZ3JhdGVIb3N0RmFpbEFjayA9IDB4MUEsDQoJCQlTY3JpcHRNaWdyYXRlSG9zdCA9IDB4MzMsDQoJCQlTY3JpcHRMZWF2ZUFjayA9IDB4NDAsDQoJCQlTY3JpcHRMZWF2ZSA9IDB4MTcsDQoJCQlTY3JpcHRKb2luSG9zdEFjayA9IDB4NEQsDQoJCQlTY3JpcHRKb2luQWNrID0gMHg0MywNCgkJCVNjcmlwdEpvaW4gPSAweDVDLA0KCQkJU2NyaXB0SG9zdFJlcXVlc3QgPSAweDY3LA0KCQkJU2NyaXB0SGFuZHNoYWtlQWNrID0gMHg1QiwNCgkJCVNjcmlwdEhhbmRzaGFrZSA9IDB4NTcsDQoJCQlTY3JpcHRCb3RMZWF2ZSA9IDB4MkIsICAgICAgICAvLyB1bnVzZWQ/DQoJCQlTY3JpcHRCb3RKb2luQWNrID0gMHg2MywgICAgICAvLyB1bnVzZWQ/DQoJCQlTY3JpcHRCb3RKb2luID0gMHgxQywgICAgICAgICAvLyB1bnVzZWQ/DQoJCQlTY3JpcHRCb3RIYW5kc2hha2VBY2sgPSAweDMxLCAvLyB1bnVzZWQ/DQoJCQlTY3JpcHRCb3RIYW5kc2hha2UgPSAweDRCLCAgICAvLyB1bnVzZWQ/DQoJCQlQYXJ0eUxlYXZlR2FtZSA9IDB4M0QsDQoJCQlQYXJ0eUVudGVyR2FtZSA9IDB4MUUsDQoJCQlDbG9uZVN5bmMgPSAweDRFLCAgICAgICAgICAvLyBha2EgY2xvbmVfY3JlYXRlLCBjbG9uZV9zeW5jIGV0Yy4NCgkJCUFjdGl2YXRlTmV0d29ya0JvdCA9IDB4NjUsIC8vIHVudXNlZD8NCgkJCVJlcXVlc3RPYmplY3RJZHMgPSAweDI5LA0KCQkJSW5mb3JtT2JqZWN0SWRzID0gMHgwOSwNCgkJCVRleHRNZXNzYWdlID0gMHgyNCwgLy8gdGhpcyBvbmUgaXMgZm9yIGNoYXQNCgkJCVBsYXllcklzVHlwaW5nID0gMHg2MSwNCgkJCVBhY2tlZEV2ZW50cyA9IDB4NEYsIC8vIGFrYSByZWNlaXZlZF9ldmVudA0KCQkJUGFja2VkRXZlbnRSZWxpYWJsZXNzID0gMHgyMCwNCgkJCVJlcXVlc3RLaWNrRnJvbUhvc3QgPSAweDBELA0KCQkJVHJhbnNpdGlvblRvR2FtZVN0YXJ0ID0gMHg1MCwNCgkJCVRyYW5zaXRpb25Ub0dhbWVOb3RpZnkgPSAweDAyLA0KCQkJVHJhbnNpdGlvblRvQWN0aXZpdHlTdGFydCA9IDB4MDYsDQoJCQlUcmFuc2l0aW9uVG9BY3Rpdml0eUZpbmlzaCA9IDB4MzYsDQoJCQlUcmFuc2l0aW9uUGFyYW1ldGVycyA9IDB4M0MsDQoJCQlUcmFuc2l0aW9uUGFyYW1ldGVyU3RyaW5nID0gMHgzNywNCgkJCVRyYW5zaXRpb25MYXVuY2hOb3RpZnkgPSAweDFCLA0KCQkJVHJhbnNpdGlvbkxhdW5jaCA9IDB4MTksDQoJCQlUcmFuc2l0aW9uR2FtZXJJbnN0cnVjdGlvbiA9IDB4MTQsDQoJCQlUZXh0TWVzc2FnZTIgPSAweDBBLCAvLyB0aGlzIG9uZSBpcyBmb3IgcGhvbmUgbWVzc2FnZQ0KCQkJU2Vzc2lvbkVzdGFibGlzaGVkUmVxdWVzdCA9IDB4NTIsDQoJCQlTZXNzaW9uRXN0YWJsaXNoZWQgPSAweDA3LA0KCQkJUmVxdWVzdFRyYW5zaXRpb25QYXJhbWV0ZXJzID0gMHg0MiwNCgkJCVJhZGlvU3RhdGlvblN5bmNSZXF1ZXN0ID0gMHg0NywNCgkJCVJhZGlvU3RhdGlvblN5bmMgPSAweDQ2LA0KCQkJUGxheWVyQ2FyZFN5bmMgPSAweDNBLA0KCQkJUGxheWVyQ2FyZFJlcXVlc3QgPSAweDZBLA0KCQkJTG9zdENvbm5lY3Rpb25Ub0hvc3QgPSAweDgxLA0KCQkJS2lja1BsYXllciA9IDB4MzQsIC8vIGhvc3Qga2ljaw0KCQkJRGVidWdTdGFsbCA9IDB4N0UsIC8vIHVudXNlZD8NCgkJCUNoZWNrUXVldWVkSm9pblJlcXVlc3RSZXBseSA9IDB4NTksDQoJCQlDaGVja1F1ZXVlZEpvaW5SZXF1ZXN0ID0gMHg1MSwNCgkJCUJsYWNrbGlzdCA9IDB4MEMsDQoJCQlSb2FtaW5nUmVxdWVzdEJ1YmJsZVJlcXVpcmVkUmVzcG9uc2UgPSAweDgzLA0KCQkJUm9hbWluZ1JlcXVlc3RCdWJibGVSZXF1aXJlZENoZWNrID0gMHg4MiwNCgkJCVJvYW1pbmdSZXF1ZXN0QnViYmxlID0gMHgyRSwNCgkJCVJvYW1pbmdKb2luQnViYmxlID0gMHg0QywNCgkJCVJvYW1pbmdKb2luQnViYmxlQWNrID0gMHgzRiwNCgkJCVJvYW1pbmdJbml0aWFsQnViYmxlID0gMHgzMiwNCgkJCVZvaWNlU3RhdHVzID0gMHgwMywNCgkJCVRleHRDaGF0U3RhdHVzID0gMHgwMCwNCgkJCUpvaW5SZXNwb25zZTIgPSAweDA4LA0KCQkJSm9pblJlcXVlc3QyID0gMHg2OCwNCgkJCU5ldFRpbWVTeW5jID0gMHgzOCwgICAgICAgICAgICAgLy8gY3RvciA0MCA1MyA0OCA4MyBFQyAyMCBCQSA/ID8gPyA/IDRDIDhEIDBEID8gPyA/ID8gNDggOEIgRDkgNDQgOEQgNDIgMzcNCgkJCU5ldENvbXBsYWludCA9IDB4NTUsICAgICAgICAgICAgLy8gY3RvciA0MCA1MyA0OCA4MyBFQyAyMCBCQSA/ID8gPyA/IDRDIDhEIDBEID8gPyA/ID8gNDggOEIgRDkgNDQgOEQgNDIgNTQNCgkJCU5ldExhZ1BpbmcgPSAweDI3LCAgICAgICAgICAgICAgLy8gdW51c2VkPyBjdG9yIDQwIDUzIDQ4IDgzIEVDIDIwIEJBID8gPyA/ID8gNEMgOEQgMEQgPyA/ID8gPyA0OCA4QiBEOSA0NCA4RCA0MiAyNg0KCQkJU2VhcmNoUmVzcG9uc2UgPSAweDZCLCAgICAgICAgICAvLyB1bnVzZWQ/IGN0b3IgNDAgNTMgNDggODMgRUMgMjAgQkEgPyA/ID8gPyA0QyA4RCAwRCA/ID8gPyA/IDQ4IDhCIEQ5IDQ0IDhEIDQyIDZBDQoJCQlTZWFyY2hSZXF1ZXN0ID0gMHgwNSwgICAgICAgICAgIC8vIHVudXNlZD8NCgkJCVFvc1Byb2JlUmVzcG9uc2UgPSAweDJDLCAgICAgICAgLy8gY3RvciA0MCA1MyA0OCA4MyBFQyAyMCBCQSA/ID8gPyA/IDRDIDhEIDBEID8gPyA/ID8gNDggOEIgRDkgNDQgOEQgNDIgMkINCgkJCVFvc1Byb2JlUmVxdWVzdCA9IDB4MUQsICAgICAgICAgLy8gY3RvciA0MCA1MyA0OCA4MyBFQyAyMCBCQSA/ID8gPyA/IDRDIDhEIDBEID8gPyA/ID8gNDggOEIgRDkgNDQgOEQgNDIgMUMNCgkJCUN4blJlbGF5QWRkcmVzc0NoYW5nZWQgPSAweDQ5LCAgLy8gY3RvciA0MCA1MyA0OCA4MyBFQyAyMCBCQSA/ID8gPyA/IDRDIDhEIDBEID8gPyA/ID8gNDggOEIgRDkgNDQgOEQgNDIgNDgNCgkJCUN4blJlcXVlc3RSZW1vdGVUaW1lb3V0ID0gMHgyRiwgLy8gY3RvciA0MCA1MyA0OCA4MyBFQyAyMCBCQSA/ID8gPyA/IDRDIDhEIDBEID8gPyA/ID8gNDggOEIgRDkgNDQgOEQgNDIgMkUNCgkJCVNlc3Npb25EZXRhaWxSZXF1ZXN0ID0gMHgyMiwgICAgLy8gY3RvciA0MCA1MyA0OCA4MyBFQyAyMCBCQSA/ID8gPyA/IDRDIDhEIDBEID8gPyA/ID8gNDggOEIgRDkgNDQgOEQgNDIgMjENCgkJCVNlc3Npb25EZXRhaWxSZXNwb25zZSA9IDB4MTMsICAgLy8gY3RvciA0MCA1MyA0OCA4MyBFQyAyMCBCQSA/ID8gPyA/IDRDIDhEIDBEID8gPyA/ID8gNDggOEIgRDkgNDQgOEQgNDIgMTINCgkJCUtleUV4Y2hhbmdlT2ZmZXIgPSAweDBGLCAgICAgICAgLy8gY3RvciA0MCA1MyA0OCA4MyBFQyAyMCBCQSA/ID8gPyA/IDRDIDhEIDBEID8gPyA/ID8gNDggOEIgRDkgNDQgOEQgNDIgMEUgKGxhc3QgcmVzdWx0KQ0KCQkJS2V5RXhjaGFuZ2VBbnN3ZXIgPSAweDQ0LCAgICAgICAvLyBjdG9yIDQwIDUzIDQ4IDgzIEVDIDIwIEJBID8gPyA/ID8gNEMgOEQgMEQgPyA/ID8gPyA0OCA4QiBEOSA0NCA4RCA0MiA0Mw0KCQkJXzB4ODcgPSAweDg3LA0KCQkJXzB4ODggPSAweDg4LA0KCQkJXzB4ODAgPSAweDgwLA0KCQkJXzB4MjggPSAweDI4LA0KCQkJXzB4MTEgPSAweDExLA0KCQkJXzB4NDUgPSAweDQ1LA0KCQkJXzB4ODkgPSAweDg5LA0KCQkJXzB4ODYgPSAweDg2LA0KCQkJQmF0dGxFeWVDbWQgPSAweDhGLA0KCQl9Ow0KCX07DQp9
+#pragma once
+
+namespace rage
+{
+	class netMessage
+	{
+	public:
+		enum class Type
+		{
+			Invalid = 0xFFFFF,
+			SessionAcceptChat = 0x62,
+			StartMatchCmd = 0x2D,
+			SetInvitableCmd = 0x1F,
+			SessionMemberIds = 0x23,
+			RequestGamerInfo = 0x54,
+			RemoveGamersFromSessionCmd = 0x53,
+			NotMigrating = 0x35,
+			MigrateHostResponse = 0x12,
+			MigrateHostRequest = 0x66,
+			JoinResponse = 0x2A,
+			JoinRequest = 0x41,
+			HostLeftWhilstJoiningCmd = 0x58,
+			ConfigResponse = 0x5F,
+			ConfigRequest = 0x48,
+			ChangeSessionAttributesCmd = 0x5A,
+			AddGamerToSessionCmd = 0x64, // this is where send net info to lobby is called, among other things
+			ReassignResponse = 0x10,
+			ReassignNegotiate = 0x01,
+			ReassignConfirm = 0x26,
+			PlayerData = 0x18,
+			PackedReliables = 0x30,
+			PackedCloneSyncACKs = 0x3B,
+			NonPhysicalData = 0x16,
+			NetArrayMgrUpdateAck = 0x5D,
+			NetArrayMgrUpdate = 0x60,
+			NetArrayMgrSplitUpdateAck = 0x25,
+			ScriptVerifyHostAck = 0x0B,
+			ScriptVerifyHost = 0x3E,
+			ScriptNewHost = 0x0E,
+			ScriptMigrateHostFailAck = 0x1A,
+			ScriptMigrateHost = 0x33,
+			ScriptLeaveAck = 0x40,
+			ScriptLeave = 0x17,
+			ScriptJoinHostAck = 0x4D,
+			ScriptJoinAck = 0x43,
+			ScriptJoin = 0x5C,
+			ScriptHostRequest = 0x67,
+			ScriptHandshakeAck = 0x5B,
+			ScriptHandshake = 0x57,
+			ScriptBotLeave = 0x2B,        // unused?
+			ScriptBotJoinAck = 0x63,      // unused?
+			ScriptBotJoin = 0x1C,         // unused?
+			ScriptBotHandshakeAck = 0x31, // unused?
+			ScriptBotHandshake = 0x4B,    // unused?
+			PartyLeaveGame = 0x3D,
+			PartyEnterGame = 0x1E,
+			CloneSync = 0x4E,          // aka clone_create, clone_sync etc.
+			ActivateNetworkBot = 0x65, // unused?
+			RequestObjectIds = 0x29,
+			InformObjectIds = 0x09,
+			TextMessage = 0x24, // this one is for chat
+			PlayerIsTyping = 0x61,
+			PackedEvents = 0x4F, // aka received_event
+			PackedEventReliabless = 0x20,
+			RequestKickFromHost = 0x0D,
+			TransitionToGameStart = 0x50,
+			TransitionToGameNotify = 0x02,
+			TransitionToActivityStart = 0x06,
+			TransitionToActivityFinish = 0x36,
+			TransitionParameters = 0x3C,
+			TransitionParameterString = 0x37,
+			TransitionLaunchNotify = 0x1B,
+			TransitionLaunch = 0x19,
+			TransitionGamerInstruction = 0x14,
+			TextMessage2 = 0x0A, // this one is for phone message
+			SessionEstablishedRequest = 0x52,
+			SessionEstablished = 0x07,
+			RequestTransitionParameters = 0x42,
+			RadioStationSyncRequest = 0x47,
+			RadioStationSync = 0x46,
+			PlayerCardSync = 0x3A,
+			PlayerCardRequest = 0x6A,
+			LostConnectionToHost = 0x81,
+			KickPlayer = 0x34, // host kick
+			DebugStall = 0x7E, // unused?
+			CheckQueuedJoinRequestReply = 0x59,
+			CheckQueuedJoinRequest = 0x51,
+			Blacklist = 0x0C,
+			RoamingRequestBubbleRequiredResponse = 0x83,
+			RoamingRequestBubbleRequiredCheck = 0x82,
+			RoamingRequestBubble = 0x2E,
+			RoamingJoinBubble = 0x4C,
+			RoamingJoinBubbleAck = 0x3F,
+			RoamingInitialBubble = 0x32,
+			VoiceStatus = 0x03,
+			TextChatStatus = 0x00,
+			JoinResponse2 = 0x08,
+			JoinRequest2 = 0x68,
+			NetTimeSync = 0x38,             // ctor 40 53 48 83 EC 20 BA ? ? ? ? 4C 8D 0D ? ? ? ? 48 8B D9 44 8D 42 37
+			NetComplaint = 0x55,            // ctor 40 53 48 83 EC 20 BA ? ? ? ? 4C 8D 0D ? ? ? ? 48 8B D9 44 8D 42 54
+			NetLagPing = 0x27,              // unused? ctor 40 53 48 83 EC 20 BA ? ? ? ? 4C 8D 0D ? ? ? ? 48 8B D9 44 8D 42 26
+			SearchResponse = 0x6B,          // unused? ctor 40 53 48 83 EC 20 BA ? ? ? ? 4C 8D 0D ? ? ? ? 48 8B D9 44 8D 42 6A
+			SearchRequest = 0x05,           // unused?
+			QosProbeResponse = 0x2C,        // ctor 40 53 48 83 EC 20 BA ? ? ? ? 4C 8D 0D ? ? ? ? 48 8B D9 44 8D 42 2B
+			QosProbeRequest = 0x1D,         // ctor 40 53 48 83 EC 20 BA ? ? ? ? 4C 8D 0D ? ? ? ? 48 8B D9 44 8D 42 1C
+			CxnRelayAddressChanged = 0x49,  // ctor 40 53 48 83 EC 20 BA ? ? ? ? 4C 8D 0D ? ? ? ? 48 8B D9 44 8D 42 48
+			CxnRequestRemoteTimeout = 0x2F, // ctor 40 53 48 83 EC 20 BA ? ? ? ? 4C 8D 0D ? ? ? ? 48 8B D9 44 8D 42 2E
+			SessionDetailRequest = 0x22,    // ctor 40 53 48 83 EC 20 BA ? ? ? ? 4C 8D 0D ? ? ? ? 48 8B D9 44 8D 42 21
+			SessionDetailResponse = 0x13,   // ctor 40 53 48 83 EC 20 BA ? ? ? ? 4C 8D 0D ? ? ? ? 48 8B D9 44 8D 42 12
+			KeyExchangeOffer = 0x0F,        // ctor 40 53 48 83 EC 20 BA ? ? ? ? 4C 8D 0D ? ? ? ? 48 8B D9 44 8D 42 0E (last result)
+			KeyExchangeAnswer = 0x44,       // ctor 40 53 48 83 EC 20 BA ? ? ? ? 4C 8D 0D ? ? ? ? 48 8B D9 44 8D 42 43
+			_0x87 = 0x87,
+			_0x88 = 0x88,
+			_0x80 = 0x80,
+			_0x28 = 0x28,
+			_0x11 = 0x11,
+			_0x45 = 0x45,
+			_0x89 = 0x89,
+			_0x86 = 0x86,
+			BattlEyeCmd = 0x8F,
+		};
+	};
+}

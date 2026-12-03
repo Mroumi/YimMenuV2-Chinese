@@ -1,1 +1,34 @@
-I2luY2x1ZGUgImdhbWUvaG9va3MvSG9va3MuaHBwIg0KI2luY2x1ZGUgImNvcmUvdXRpbC9Kb2FhdC5ocHAiDQojaW5jbHVkZSAidHlwZXMvcmFnZS9nYW1lU2tlbGV0b24uaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudTo6SG9va3MNCnsNCgl2b2lkIEFudGljaGVhdDo6R2FtZVNrZWxldG9uVXBkYXRlKHJhZ2U6OmdhbWVTa2VsZXRvbiogc2tlbGV0b24sIGludCB0eXBlKQ0KCXsNCgkJZm9yIChhdXRvIG1vZGUgPSBza2VsZXRvbi0+bV9VcGRhdGVNb2RlczsgbW9kZTsgbW9kZSA9IG1vZGUtPm1fTmV4dCkNCgkJew0KCQkJaWYgKG1vZGUtPm1fVHlwZSAhPSB0eXBlKQ0KCQkJCWNvbnRpbnVlOw0KDQoJCQlmb3IgKGF1dG8gZ3JvdXAgPSBtb2RlLT5tX0hlYWQ7IGdyb3VwOyBncm91cCA9IGdyb3VwLT5tX05leHQpDQoJCQl7DQoJCQkJaWYgKGdyb3VwLT5tX0hhc2ggIT0gIkNvbW1vbiBNYWluIl9KKQ0KCQkJCXsNCgkJCQkJZ3JvdXAtPlJ1bigpOw0KCQkJCQljb250aW51ZTsNCgkJCQl9DQoNCgkJCQlmb3IgKGF1dG8gaXRlbSA9IHN0YXRpY19jYXN0PHJhZ2U6OmdhbWVTa2VsZXRvblVwZGF0ZUdyb3VwKj4oZ3JvdXApLT5tX0hlYWQ7IGl0ZW07IGl0ZW0gPSBpdGVtLT5tX05leHQpDQoJCQkJew0KCQkJCQlpZiAoaXRlbS0+bV9IYXNoICE9IDB4QTBGMzlGQjYgJiYgaXRlbS0+bV9IYXNoICE9ICJUYW1wZXJBY3Rpb25zIl9KKQ0KCQkJCQl7DQoJCQkJCQlpdGVtLT5SdW4oKTsNCgkJCQkJfQ0KCQkJCX0NCgkJCX0NCg0KCQkJYnJlYWs7DQoJCX0NCgl9DQp9
+#include "game/hooks/Hooks.hpp"
+#include "core/util/Joaat.hpp"
+#include "types/rage/gameSkeleton.hpp"
+
+namespace YimMenu::Hooks
+{
+	void Anticheat::GameSkeletonUpdate(rage::gameSkeleton* skeleton, int type)
+	{
+		for (auto mode = skeleton->m_UpdateModes; mode; mode = mode->m_Next)
+		{
+			if (mode->m_Type != type)
+				continue;
+
+			for (auto group = mode->m_Head; group; group = group->m_Next)
+			{
+				if (group->m_Hash != "Common Main"_J)
+				{
+					group->Run();
+					continue;
+				}
+
+				for (auto item = static_cast<rage::gameSkeletonUpdateGroup*>(group)->m_Head; item; item = item->m_Next)
+				{
+					if (item->m_Hash != 0xA0F39FB6 && item->m_Hash != "TamperActions"_J)
+					{
+						item->Run();
+					}
+				}
+			}
+
+			break;
+		}
+	}
+}

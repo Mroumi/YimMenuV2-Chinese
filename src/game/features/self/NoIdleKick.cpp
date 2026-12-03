@@ -1,1 +1,43 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvVHVuYWJsZXMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCWNsYXNzIE5vSWRsZUtpY2sgOiBwdWJsaWMgTG9vcGVkQ29tbWFuZAoJewoJCXVzaW5nIExvb3BlZENvbW1hbmQ6Okxvb3BlZENvbW1hbmQ7CgoJCXN0ZDo6YXJyYXk8VHVuYWJsZSwgOD4gbV9UdW5hYmxlcyA9IHN0ZDo6dG9fYXJyYXkoewoJCSAgICBUdW5hYmxlKCJJRExFS0lDS19XQVJOSU5HMSJfSiksCgkJICAgIFR1bmFibGUoIklETEVLSUNLX1dBUk5JTkcyIl9KKSwKCQkgICAgVHVuYWJsZSgiSURMRUtJQ0tfV0FSTklORzMiX0opLAoJCSAgICBUdW5hYmxlKCJJRExFS0lDS19LSUNLIl9KKSwKCQkgICAgVHVuYWJsZSgiQ29uc3RyYWluZWRLaWNrX1dhcm5pbmcxIl9KKSwKCQkgICAgVHVuYWJsZSgiQ29uc3RyYWluZWRLaWNrX1dhcm5pbmcyIl9KKSwKCQkgICAgVHVuYWJsZSgiQ29uc3RyYWluZWRLaWNrX1dhcm5pbmczIl9KKSwKCQkgICAgVHVuYWJsZSgiQ29uc3RyYWluZWRLaWNrX0tpY2siX0opLAoJCX0pOwoKCQlzdGF0aWMgY29uc3RleHByIGF1dG8gbV9EZWZhdWx0VmFsdWVzID0gc3RkOjp0b19hcnJheSh7MTIwMDAwLCAzMDAwMDAsIDYwMDAwMCwgOTAwMDAwLCAzMDAwMCwgNjAwMDAsIDkwMDAwLCAxMjAwMDB9KTsKCgkJdmlydHVhbCB2b2lkIE9uVGljaygpIG92ZXJyaWRlCgkJewoJCQlmb3IgKGF1dG8mIHR1bmFibGUgOiBtX1R1bmFibGVzKQoJCQl7CgkJCQlpZiAodHVuYWJsZS5Jc1JlYWR5KCkpCgkJCQkJdHVuYWJsZS5TZXQoSU5UX01BWCk7CgkJCX0KCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkRpc2FibGUoKSBvdmVycmlkZQoJCXsKCQkJZm9yIChpbnQgaSA9IDA7IGkgPCBtX0RlZmF1bHRWYWx1ZXMuc2l6ZSgpOyBpKyspCgkJCXsKCQkJCWlmIChtX1R1bmFibGVzW2ldLklzUmVhZHkoKSkKCQkJCQltX1R1bmFibGVzW2ldLlNldChtX0RlZmF1bHRWYWx1ZXNbaV0pOwoJCQl9CgkJfQoJfTsKCglzdGF0aWMgTm9JZGxlS2ljayBfTm9JZGxlS2lja3sibm9pZGxla2ljayIsICLpmLLmjILmnLrouKLlh7oiLCAi6Ziy5q2i5L2g5Zug5oyC5py66ICM6KKr6Lii5Ye644CCIn07Cn0=
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Tunables.hpp"
+
+namespace YimMenu::Features
+{
+	class NoIdleKick : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		std::array<Tunable, 8> m_Tunables = std::to_array({
+		    Tunable("IDLEKICK_WARNING1"_J),
+		    Tunable("IDLEKICK_WARNING2"_J),
+		    Tunable("IDLEKICK_WARNING3"_J),
+		    Tunable("IDLEKICK_KICK"_J),
+		    Tunable("ConstrainedKick_Warning1"_J),
+		    Tunable("ConstrainedKick_Warning2"_J),
+		    Tunable("ConstrainedKick_Warning3"_J),
+		    Tunable("ConstrainedKick_Kick"_J),
+		});
+
+		static constexpr auto m_DefaultValues = std::to_array({120000, 300000, 600000, 900000, 30000, 60000, 90000, 120000});
+
+		virtual void OnTick() override
+		{
+			for (auto& tunable : m_Tunables)
+			{
+				if (tunable.IsReady())
+					tunable.Set(INT_MAX);
+			}
+		}
+
+		virtual void OnDisable() override
+		{
+			for (int i = 0; i < m_DefaultValues.size(); i++)
+			{
+				if (m_Tunables[i].IsReady())
+					m_Tunables[i].Set(m_DefaultValues[i]);
+			}
+		}
+	};
+
+	static NoIdleKick _NoIdleKick{"noidlekick", "防挂机踢出", "防止你因挂机而被踢出。"};
+}

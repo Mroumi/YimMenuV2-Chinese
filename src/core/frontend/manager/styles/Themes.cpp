@@ -1,1 +1,104 @@
-I2luY2x1ZGUgIlRoZW1lcy5ocHAiDQojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9Db2xvckNvbW1hbmQuaHBwIg0KI2luY2x1ZGUgImdhbWUvZnJvbnRlbmQvc3VibWVudXMvU2V0dGluZ3MvR1VJU2V0dGluZ3MuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCXZvaWQgRGVmYXVsdFN0eWxlKCkNCgl7DQoJCUltR3VpU3R5bGUmIHN0eWxlID0gSW1HdWk6OkdldFN0eWxlKCk7DQoJCS8vIFRleHQNCgkJc3R5bGUuQ29sb3JzW0ltR3VpQ29sX1RleHRdID0gSW1WZWM0KDAuOTBmLCAwLjkwZiwgMC45MGYsIDEuMDBmKTsNCgkJc3R5bGUuQ29sb3JzW0ltR3VpQ29sX1RleHREaXNhYmxlZF0gPSBJbVZlYzQoMC41MGYsIDAuNTBmLCAwLjUwZiwgMS4wMGYpOw0KDQoJCS8vIEJhY2tncm91bmRzDQoJCXN0eWxlLkNvbG9yc1tJbUd1aUNvbF9XaW5kb3dCZ10gPSBJbVZlYzQoMC4wOGYsIDAuMDhmLCAwLjA5ZiwgMS4wMGYpOw0KCQlzdHlsZS5Db2xvcnNbSW1HdWlDb2xfQ2hpbGRCZ10gPSBJbVZlYzQoMC4xMGYsIDAuMTBmLCAwLjEyZiwgMS4wMGYpOw0KCQlzdHlsZS5Db2xvcnNbSW1HdWlDb2xfUG9wdXBCZ10gPSBJbVZlYzQoMC4wN2YsIDAuMDdmLCAwLjA5ZiwgMC45NWYpOw0KDQoJCS8vIEJvcmRlcnMNCgkJc3R5bGUuQ29sb3JzW0ltR3VpQ29sX0JvcmRlcl0gPSBJbVZlYzQoMC4yOGYsIDAuMjhmLCAwLjI4ZiwgMC4yNWYpOw0KCQlzdHlsZS5Db2xvcnNbSW1HdWlDb2xfQm9yZGVyU2hhZG93XSA9IEltVmVjNCgwLjAwZiwgMC4wMGYsIDAuMDBmLCAwLjAwZik7DQoNCgkJLy8gRnJhbWVzDQoJCXN0eWxlLkNvbG9yc1tJbUd1aUNvbF9GcmFtZUJnXSA9IEltVmVjNCgwLjE1ZiwgMC4xNWYsIDAuMTdmLCAxLjAwZik7DQoJCXN0eWxlLkNvbG9yc1tJbUd1aUNvbF9GcmFtZUJnSG92ZXJlZF0gPSBJbVZlYzQoMC4zNWYsIDAuNTlmLCAwLjM1ZiwgMC43NWYpOw0KCQlzdHlsZS5Db2xvcnNbSW1HdWlDb2xfRnJhbWVCZ0FjdGl2ZV0gPSBJbVZlYzQoMC40N2YsIDAuNzVmLCAwLjQ3ZiwgMC44NWYpOw0KDQoJCS8vIFRpdGxlIGJhcnMNCgkJc3R5bGUuQ29sb3JzW0ltR3VpQ29sX1RpdGxlQmddID0gSW1WZWM0KDAuMDZmLCAwLjA2ZiwgMC4wN2YsIDEuMDBmKTsNCgkJc3R5bGUuQ29sb3JzW0ltR3VpQ29sX1RpdGxlQmdBY3RpdmVdID0gSW1WZWM0KDAuMDlmLCAwLjA5ZiwgMC4xMWYsIDEuMDBmKTsNCgkJc3R5bGUuQ29sb3JzW0ltR3VpQ29sX1RpdGxlQmdDb2xsYXBzZWRdID0gSW1WZWM0KDAuMDRmLCAwLjA0ZiwgMC4wNWYsIDEuMDBmKTsNCg0KCQkvLyBNZW51cy90YWJzDQoJCXN0eWxlLkNvbG9yc1tJbUd1aUNvbF9NZW51QmFyQmddID0gSW1WZWM0KDAuMTBmLCAwLjEwZiwgMC4xMmYsIDEuMDBmKTsNCgkJc3R5bGUuQ29sb3JzW0ltR3VpQ29sX1RhYl0gPSBJbVZlYzQoMC4zMGYsIDAuNTVmLCAwLjMwZiwgMC44NWYpOw0KCQlzdHlsZS5Db2xvcnNbSW1HdWlDb2xfVGFiSG92ZXJlZF0gPSBJbVZlYzQoMC40MGYsIDAuNjVmLCAwLjQwZiwgMC44NWYpOw0KCQlzdHlsZS5Db2xvcnNbSW1HdWlDb2xfVGFiQWN0aXZlXSA9IEltVmVjNCgwLjQ3ZiwgMC43NWYsIDAuNDdmLCAxLjAwZik7DQoJCXN0eWxlLkNvbG9yc1tJbUd1aUNvbF9UYWJVbmZvY3VzZWRdID0gSW1WZWM0KDAuMjVmLCAwLjQwZiwgMC4yNWYsIDAuNzBmKTsNCgkJc3R5bGUuQ29sb3JzW0ltR3VpQ29sX1RhYlVuZm9jdXNlZEFjdGl2ZV0gPSBJbVZlYzQoMC4zMGYsIDAuNTVmLCAwLjMwZiwgMC44NWYpOw0KDQoJCS8vIFNjcm9sbGJhcg0KCQlzdHlsZS5Db2xvcnNbSW1HdWlDb2xfU2Nyb2xsYmFyQmddID0gSW1WZWM0KDAuMDVmLCAwLjA1ZiwgMC4wNWYsIDAuODBmKTsNCgkJc3R5bGUuQ29sb3JzW0ltR3VpQ29sX1Njcm9sbGJhckdyYWJdID0gSW1WZWM0KDAuMzBmLCAwLjMwZiwgMC4zMGYsIDEuMDBmKTsNCgkJc3R5bGUuQ29sb3JzW0ltR3VpQ29sX1Njcm9sbGJhckdyYWJIb3ZlcmVkXSA9IEltVmVjNCgwLjQwZiwgMC40MGYsIDAuNDBmLCAxLjAwZik7DQoJCXN0eWxlLkNvbG9yc1tJbUd1aUNvbF9TY3JvbGxiYXJHcmFiQWN0aXZlXSA9IEltVmVjNCgwLjUwZiwgMC41MGYsIDAuNTBmLCAxLjAwZik7DQoNCgkJLy8gQ2hlY2ttYXJrcywgc2xpZGVycw0KCQlzdHlsZS5Db2xvcnNbSW1HdWlDb2xfQ2hlY2tNYXJrXSA9IEltVmVjNCgwLjM2ZiwgMC44NWYsIDAuNTZmLCAxLjAwZik7DQoJCXN0eWxlLkNvbG9yc1tJbUd1aUNvbF9TbGlkZXJHcmFiXSA9IEltVmVjNCgwLjM1ZiwgMC41OWYsIDAuMzVmLCAxLjAwZik7DQoJCXN0eWxlLkNvbG9yc1tJbUd1aUNvbF9TbGlkZXJHcmFiQWN0aXZlXSA9IEltVmVjNCgwLjQ3ZiwgMC43NWYsIDAuNDdmLCAxLjAwZik7DQoNCgkJLy8gQnV0dG9ucw0KCQlzdHlsZS5Db2xvcnNbSW1HdWlDb2xfQnV0dG9uXSA9IEltVmVjNCgwLjM1ZiwgMC41OWYsIDAuMzVmLCAxLjAwZik7DQoJCXN0eWxlLkNvbG9yc1tJbUd1aUNvbF9CdXR0b25Ib3ZlcmVkXSA9IEltVmVjNCgwLjQwZiwgMC42NWYsIDAuNDBmLCAxLjAwZik7DQoJCXN0eWxlLkNvbG9yc1tJbUd1aUNvbF9CdXR0b25BY3RpdmVdID0gSW1WZWM0KDAuNDdmLCAwLjc1ZiwgMC40N2YsIDEuMDBmKTsNCg0KCQkvLyBIZWFkZXJzDQoJCXN0eWxlLkNvbG9yc1tJbUd1aUNvbF9IZWFkZXJdID0gSW1WZWM0KDAuMzBmLCAwLjUwZiwgMC4zMGYsIDEuMDBmKTsNCgkJc3R5bGUuQ29sb3JzW0ltR3VpQ29sX0hlYWRlckhvdmVyZWRdID0gSW1WZWM0KDAuNDBmLCAwLjY1ZiwgMC40MGYsIDEuMDBmKTsNCgkJc3R5bGUuQ29sb3JzW0ltR3VpQ29sX0hlYWRlckFjdGl2ZV0gPSBJbVZlYzQoMC40N2YsIDAuNzVmLCAwLjQ3ZiwgMS4wMGYpOw0KDQoJCS8vIFNlcGFyYXRvcnMNCgkJc3R5bGUuQ29sb3JzW0ltR3VpQ29sX1NlcGFyYXRvcl0gPSBJbVZlYzQoMC4yOGYsIDAuMjhmLCAwLjI4ZiwgMC41MGYpOw0KCQlzdHlsZS5Db2xvcnNbSW1HdWlDb2xfU2VwYXJhdG9ySG92ZXJlZF0gPSBJbVZlYzQoMC40NWYsIDAuODBmLCAwLjQ1ZiwgMC43OGYpOw0KCQlzdHlsZS5Db2xvcnNbSW1HdWlDb2xfU2VwYXJhdG9yQWN0aXZlXSA9IEltVmVjNCgwLjU1ZiwgMC45MGYsIDAuNTVmLCAxLjAwZik7DQoNCgkJLy8gUmVzaXplIGdyaXBzDQoJCXN0eWxlLkNvbG9yc1tJbUd1aUNvbF9SZXNpemVHcmlwXSA9IEltVmVjNCgwLjUwZiwgMC41MGYsIDAuNTBmLCAwLjMwZik7DQoJCXN0eWxlLkNvbG9yc1tJbUd1aUNvbF9SZXNpemVHcmlwSG92ZXJlZF0gPSBJbVZlYzQoMC42MGYsIDAuODVmLCAwLjYwZiwgMC42MGYpOw0KCQlzdHlsZS5Db2xvcnNbSW1HdWlDb2xfUmVzaXplR3JpcEFjdGl2ZV0gPSBJbVZlYzQoMC43MGYsIDAuOTVmLCAwLjcwZiwgMC45MGYpOw0KDQoJCS8vIFBsb3RzDQoJCXN0eWxlLkNvbG9yc1tJbUd1aUNvbF9QbG90TGluZXNdID0gSW1WZWM0KDAuODBmLCAwLjgwZiwgMC4wMGYsIDAuMDBmKTsNCgkJc3R5bGUuQ29sb3JzW0ltR3VpQ29sX1Bsb3RMaW5lc0hvdmVyZWRdID0gSW1WZWM0KDEuMDBmLCAwLjg1ZiwgMC4wMGYsIDEuMDBmKTsNCgkJc3R5bGUuQ29sb3JzW0ltR3VpQ29sX1Bsb3RIaXN0b2dyYW1dID0gSW1WZWM0KDAuMzVmLCAwLjU5ZiwgMC4zNWYsIDEuMDBmKTsNCgkJc3R5bGUuQ29sb3JzW0ltR3VpQ29sX1Bsb3RIaXN0b2dyYW1Ib3ZlcmVkXSA9IEltVmVjNCgwLjQ3ZiwgMC43NWYsIDAuNDdmLCAxLjAwZik7DQoNCgkJLy8gRHJhZyAmIGRyb3ANCgkJc3R5bGUuQ29sb3JzW0ltR3VpQ29sX0RyYWdEcm9wVGFyZ2V0XSA9IEltVmVjNCgxLjAwZiwgMS4wMGYsIDAuMDBmLCAwLjkwZik7DQoNCgkJLy8gTmF2aWdhdGlvbiBoaWdobGlnaHRpbmcNCgkJc3R5bGUuQ29sb3JzW0ltR3VpQ29sX05hdkhpZ2hsaWdodF0gPSBJbVZlYzQoMC40MGYsIDAuOTBmLCAwLjQwZiwgMS4wMGYpOw0KCQlzdHlsZS5Db2xvcnNbSW1HdWlDb2xfTmF2V2luZG93aW5nSGlnaGxpZ2h0XSA9IEltVmVjNCgxLjAwZiwgMS4wMGYsIDEuMDBmLCAwLjcwZik7DQoJCXN0eWxlLkNvbG9yc1tJbUd1aUNvbF9OYXZXaW5kb3dpbmdEaW1CZ10gPSBJbVZlYzQoMC4yMGYsIDAuMjBmLCAwLjIwZiwgMC4yMGYpOw0KDQoJCS8vIE1vZGFsL2JhY2tncm91bmQgZGltbWluZw0KCQlzdHlsZS5Db2xvcnNbSW1HdWlDb2xfTW9kYWxXaW5kb3dEaW1CZ10gPSBJbVZlYzQoMC4xMGYsIDAuMTBmLCAwLjEwZiwgMC4zNWYpOw0KDQoJCS8vIFJvdW5kaW5nDQoJCXN0eWxlLkdyYWJSb3VuZGluZyA9IHN0eWxlLkZyYW1lUm91bmRpbmcgPSBzdHlsZS5DaGlsZFJvdW5kaW5nID0gc3R5bGUuV2luZG93Um91bmRpbmcgPSA4LjBmOw0KCX0NCg0KCXZvaWQgU2V0dXBTdHlsZSgpDQoJew0KCQkvLyBBcHBseSBkZWZhdWx0IHN0eWxlIGZpcnN0DQoJCURlZmF1bHRTdHlsZSgpOw0KDQoJCS8vIEluaXRpYWxpemUgdGhlIGNvbG9yL3JvdW5kaW5nIGNvbW1hbmRzIGFuZCBsb2FkIHNhdmVkIHNldHRpbmdzDQoJCUluaXRpYWxpemVDb2xvckNvbW1hbmRzKCk7IC8vIFRoaXMgd2lsbCBjYWxsIExvYWRTZXR0aW5ncyBpbnRlcm5hbGx5DQoNCgkJLy8gQXBwbHkgbG9hZGVkIGNvbG9ycy9yb3VuZGluZyB0byBJbUd1aQ0KCQlBcHBseVRoZW1lVG9JbUd1aSgpOw0KCX0NCn0NCg==
+#include "Themes.hpp"
+#include "core/commands/ColorCommand.hpp"
+#include "game/frontend/submenus/Settings/GUISettings.hpp"
+
+namespace YimMenu
+{
+	void DefaultStyle()
+	{
+		ImGuiStyle& style = ImGui::GetStyle();
+		// Text
+		style.Colors[ImGuiCol_Text] = ImVec4(0.90f, 0.90f, 0.90f, 1.00f);
+		style.Colors[ImGuiCol_TextDisabled] = ImVec4(0.50f, 0.50f, 0.50f, 1.00f);
+
+		// Backgrounds
+		style.Colors[ImGuiCol_WindowBg] = ImVec4(0.08f, 0.08f, 0.09f, 1.00f);
+		style.Colors[ImGuiCol_ChildBg] = ImVec4(0.10f, 0.10f, 0.12f, 1.00f);
+		style.Colors[ImGuiCol_PopupBg] = ImVec4(0.07f, 0.07f, 0.09f, 0.95f);
+
+		// Borders
+		style.Colors[ImGuiCol_Border] = ImVec4(0.28f, 0.28f, 0.28f, 0.25f);
+		style.Colors[ImGuiCol_BorderShadow] = ImVec4(0.00f, 0.00f, 0.00f, 0.00f);
+
+		// Frames
+		style.Colors[ImGuiCol_FrameBg] = ImVec4(0.15f, 0.15f, 0.17f, 1.00f);
+		style.Colors[ImGuiCol_FrameBgHovered] = ImVec4(0.35f, 0.59f, 0.35f, 0.75f);
+		style.Colors[ImGuiCol_FrameBgActive] = ImVec4(0.47f, 0.75f, 0.47f, 0.85f);
+
+		// Title bars
+		style.Colors[ImGuiCol_TitleBg] = ImVec4(0.06f, 0.06f, 0.07f, 1.00f);
+		style.Colors[ImGuiCol_TitleBgActive] = ImVec4(0.09f, 0.09f, 0.11f, 1.00f);
+		style.Colors[ImGuiCol_TitleBgCollapsed] = ImVec4(0.04f, 0.04f, 0.05f, 1.00f);
+
+		// Menus/tabs
+		style.Colors[ImGuiCol_MenuBarBg] = ImVec4(0.10f, 0.10f, 0.12f, 1.00f);
+		style.Colors[ImGuiCol_Tab] = ImVec4(0.30f, 0.55f, 0.30f, 0.85f);
+		style.Colors[ImGuiCol_TabHovered] = ImVec4(0.40f, 0.65f, 0.40f, 0.85f);
+		style.Colors[ImGuiCol_TabActive] = ImVec4(0.47f, 0.75f, 0.47f, 1.00f);
+		style.Colors[ImGuiCol_TabUnfocused] = ImVec4(0.25f, 0.40f, 0.25f, 0.70f);
+		style.Colors[ImGuiCol_TabUnfocusedActive] = ImVec4(0.30f, 0.55f, 0.30f, 0.85f);
+
+		// Scrollbar
+		style.Colors[ImGuiCol_ScrollbarBg] = ImVec4(0.05f, 0.05f, 0.05f, 0.80f);
+		style.Colors[ImGuiCol_ScrollbarGrab] = ImVec4(0.30f, 0.30f, 0.30f, 1.00f);
+		style.Colors[ImGuiCol_ScrollbarGrabHovered] = ImVec4(0.40f, 0.40f, 0.40f, 1.00f);
+		style.Colors[ImGuiCol_ScrollbarGrabActive] = ImVec4(0.50f, 0.50f, 0.50f, 1.00f);
+
+		// Checkmarks, sliders
+		style.Colors[ImGuiCol_CheckMark] = ImVec4(0.36f, 0.85f, 0.56f, 1.00f);
+		style.Colors[ImGuiCol_SliderGrab] = ImVec4(0.35f, 0.59f, 0.35f, 1.00f);
+		style.Colors[ImGuiCol_SliderGrabActive] = ImVec4(0.47f, 0.75f, 0.47f, 1.00f);
+
+		// Buttons
+		style.Colors[ImGuiCol_Button] = ImVec4(0.35f, 0.59f, 0.35f, 1.00f);
+		style.Colors[ImGuiCol_ButtonHovered] = ImVec4(0.40f, 0.65f, 0.40f, 1.00f);
+		style.Colors[ImGuiCol_ButtonActive] = ImVec4(0.47f, 0.75f, 0.47f, 1.00f);
+
+		// Headers
+		style.Colors[ImGuiCol_Header] = ImVec4(0.30f, 0.50f, 0.30f, 1.00f);
+		style.Colors[ImGuiCol_HeaderHovered] = ImVec4(0.40f, 0.65f, 0.40f, 1.00f);
+		style.Colors[ImGuiCol_HeaderActive] = ImVec4(0.47f, 0.75f, 0.47f, 1.00f);
+
+		// Separators
+		style.Colors[ImGuiCol_Separator] = ImVec4(0.28f, 0.28f, 0.28f, 0.50f);
+		style.Colors[ImGuiCol_SeparatorHovered] = ImVec4(0.45f, 0.80f, 0.45f, 0.78f);
+		style.Colors[ImGuiCol_SeparatorActive] = ImVec4(0.55f, 0.90f, 0.55f, 1.00f);
+
+		// Resize grips
+		style.Colors[ImGuiCol_ResizeGrip] = ImVec4(0.50f, 0.50f, 0.50f, 0.30f);
+		style.Colors[ImGuiCol_ResizeGripHovered] = ImVec4(0.60f, 0.85f, 0.60f, 0.60f);
+		style.Colors[ImGuiCol_ResizeGripActive] = ImVec4(0.70f, 0.95f, 0.70f, 0.90f);
+
+		// Plots
+		style.Colors[ImGuiCol_PlotLines] = ImVec4(0.80f, 0.80f, 0.00f, 0.00f);
+		style.Colors[ImGuiCol_PlotLinesHovered] = ImVec4(1.00f, 0.85f, 0.00f, 1.00f);
+		style.Colors[ImGuiCol_PlotHistogram] = ImVec4(0.35f, 0.59f, 0.35f, 1.00f);
+		style.Colors[ImGuiCol_PlotHistogramHovered] = ImVec4(0.47f, 0.75f, 0.47f, 1.00f);
+
+		// Drag & drop
+		style.Colors[ImGuiCol_DragDropTarget] = ImVec4(1.00f, 1.00f, 0.00f, 0.90f);
+
+		// Navigation highlighting
+		style.Colors[ImGuiCol_NavHighlight] = ImVec4(0.40f, 0.90f, 0.40f, 1.00f);
+		style.Colors[ImGuiCol_NavWindowingHighlight] = ImVec4(1.00f, 1.00f, 1.00f, 0.70f);
+		style.Colors[ImGuiCol_NavWindowingDimBg] = ImVec4(0.20f, 0.20f, 0.20f, 0.20f);
+
+		// Modal/background dimming
+		style.Colors[ImGuiCol_ModalWindowDimBg] = ImVec4(0.10f, 0.10f, 0.10f, 0.35f);
+
+		// Rounding
+		style.GrabRounding = style.FrameRounding = style.ChildRounding = style.WindowRounding = 8.0f;
+	}
+
+	void SetupStyle()
+	{
+		// Apply default style first
+		DefaultStyle();
+
+		// Initialize the color/rounding commands and load saved settings
+		InitializeColorCommands(); // This will call LoadSettings internally
+
+		// Apply loaded colors/rounding to ImGui
+		ApplyThemeToImGui();
+	}
+}

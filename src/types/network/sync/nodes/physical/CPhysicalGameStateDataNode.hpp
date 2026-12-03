@@ -1,1 +1,17 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3N5bmMvQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlLmhwcCINCg0KY2xhc3MgQ1BoeXNpY2FsR2FtZVN0YXRlRGF0YU5vZGUgOiBDU3luY0RhdGFOb2RlSW5mcmVxdWVudA0Kew0KcHVibGljOg0KCWJvb2wgbV9Jc1Zpc2libGU7IC8vIDB4QzANCglib29sIG1fZmxhZzI7ICAgICAvLyAweEMxDQoJYm9vbCBtX2ZsYWczOyAgICAgLy8gMHhDMg0KCWJvb2wgbV9mbGFnNDsgICAgIC8vIDB4QzMNCgljaGFyIG1fcGFkOyAgICAgICAvLyAweEM0DQoJdWludDMyX3QgbV92YWwxOyAgLy8gMHhDOA0KCWludDE2X3QgbV91bmsyMDQ7IC8vIDB4Q0MNCglib29sIG1fdW5rNTsgICAgICAvLyAweENFDQp9OyAvLyAweDAwQ0MNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKENQaHlzaWNhbEdhbWVTdGF0ZURhdGFOb2RlKSA9PSAweEQwKTs=
+#pragma once
+#include <cstdint>
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CPhysicalGameStateDataNode : CSyncDataNodeInfrequent
+{
+public:
+	bool m_IsVisible; // 0xC0
+	bool m_flag2;     // 0xC1
+	bool m_flag3;     // 0xC2
+	bool m_flag4;     // 0xC3
+	char m_pad;       // 0xC4
+	uint32_t m_val1;  // 0xC8
+	int16_t m_unk204; // 0xCC
+	bool m_unk5;      // 0xCE
+}; // 0x00CC
+static_assert(sizeof(CPhysicalGameStateDataNode) == 0xD0);

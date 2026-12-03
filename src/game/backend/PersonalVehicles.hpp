@@ -1,1 +1,93 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS91dGlsL0pvYWF0LmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9WZWhpY2xlLmhwcCINCg0KI2luY2x1ZGUgPHNldD4NCg0Kc3RydWN0IE1QU1ZfRW50cnk7DQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgUGVyc29uYWxWZWhpY2xlcw0KCXsNCglwdWJsaWM6DQoJCWNsYXNzIFBlcnNvbmFsVmVoaWNsZQ0KCQl7DQoJCQlpbnQgbV9JZDsNCgkJCU1QU1ZfRW50cnkqIG1fRGF0YTsNCgkJCWpvYWF0X3QgbV9Nb2RlbDsNCgkJCXN0ZDo6c3RyaW5nIG1fUGxhdGU7DQoJCQlzdGQ6OnN0cmluZyBtX05hbWU7DQoJCQlzdGQ6OnN0cmluZyBtX0dhcmFnZTsNCg0KCQlwdWJsaWM6DQoJCQlQZXJzb25hbFZlaGljbGUoaW50IGlkLCBNUFNWX0VudHJ5KiBkYXRhKTsNCg0KCQkJaW50IEdldElkKCkgY29uc3Q7DQoJCQlNUFNWX0VudHJ5KiBHZXREYXRhKCk7DQoJCQlqb2FhdF90IEdldE1vZGVsKCkgY29uc3Q7DQoJCQlzdGQ6OnN0cmluZyBHZXRQbGF0ZSgpOw0KCQkJc3RkOjpzdHJpbmcgR2V0TmFtZSgpOw0KCQkJc3RkOjpzdHJpbmcgR2V0R2FyYWdlKCk7DQoJCQl2b2lkIFNldEdhcmFnZSgpOw0KDQoJCQlib29sIERlc3Bhd24oKTsNCgkJCWJvb2wgUmVwYWlyKCk7DQoJCQlib29sIFJlcXVlc3QoYm9vbCBicmluZyA9IGZhbHNlKTsNCgkJCVZlaGljbGUgQ2xvbmUocmFnZTo6ZnZlY3RvcjMgY29vcmRzLCBmbG9hdCBoZWFkaW5nKTsNCgkJfTsNCg0KCQlzdGF0aWMgc3RkOjp1bmlxdWVfcHRyPFBlcnNvbmFsVmVoaWNsZT4gR2V0Q3VycmVudCgpDQoJCXsNCgkJCXJldHVybiBHZXRJbnN0YW5jZSgpLkdldEN1cnJlbnRJbXBsKCk7DQoJCX0NCg0KCQlzdGF0aWMgVmVoaWNsZSBHZXRDdXJyZW50SGFuZGxlKCkNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkuR2V0Q3VycmVudEhhbmRsZUltcGwoKTsNCgkJfQ0KDQoJCXN0YXRpYyBzdGQ6Om1hcDxzdGQ6OnN0cmluZywgc3RkOjp1bmlxdWVfcHRyPFBlcnNvbmFsVmVoaWNsZT4+JiBHZXRQZXJzb25hbFZlaGljbGVzKCkNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkubV9QZXJzb25hbFZlaGljbGVzOw0KCQl9DQoNCgkJc3RhdGljIHN0ZDo6c2V0PHN0ZDo6c3RyaW5nPiYgR2V0R2FyYWdlcygpDQoJCXsNCgkJCXJldHVybiBHZXRJbnN0YW5jZSgpLm1fR2FyYWdlczsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIFVwZGF0ZSgpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuVXBkYXRlSW1wbCgpOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgUmVnaXN0ZXJHYXJhZ2VzKCkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5SZWdpc3RlckdhcmFnZXNJbXBsKCk7DQoJCX0NCg0KCQlzdGF0aWMgdm9pZCBSZWdpc3RlclZlaGljbGVzKCkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5SZWdpc3RlclZlaGljbGVzSW1wbCgpOw0KCQl9DQoNCglwcml2YXRlOg0KCQlzdGF0aWMgUGVyc29uYWxWZWhpY2xlcyYgR2V0SW5zdGFuY2UoKQ0KCQl7DQoJCQlzdGF0aWMgUGVyc29uYWxWZWhpY2xlcyBpbnN0YW5jZTsNCgkJCXJldHVybiBpbnN0YW5jZTsNCgkJfQ0KDQoJCXN0ZDo6dW5pcXVlX3B0cjxQZXJzb25hbFZlaGljbGU+IEdldEN1cnJlbnRJbXBsKCk7DQoJCVZlaGljbGUgR2V0Q3VycmVudEhhbmRsZUltcGwoKTsNCgkJdm9pZCBVcGRhdGVJbXBsKCk7DQoJCXZvaWQgUmVnaXN0ZXJWZWhpY2xlc0ltcGwoKTsNCgkJdm9pZCBSZWdpc3RlckdhcmFnZXNJbXBsKCk7DQoNCgkJc3RkOjptYXA8c3RkOjpzdHJpbmcsIHN0ZDo6dW5pcXVlX3B0cjxQZXJzb25hbFZlaGljbGU+PiBtX1BlcnNvbmFsVmVoaWNsZXM7DQoJCXN0ZDo6bWFwPGludCwgc3RkOjpzdHJpbmc+IG1fUFZMb29rdXA7DQoJCXN0ZDo6c2V0PHN0ZDo6c3RyaW5nPiBtX0dhcmFnZXM7DQoJCXN0ZDo6Y2hyb25vOjp0aW1lX3BvaW50PHN0ZDo6Y2hyb25vOjpzdGVhZHlfY2xvY2s+IG1fTGFzdFVwZGF0ZTsNCgl9Ow0KfQ==
+#pragma once
+#include "core/util/Joaat.hpp"
+#include "game/gta/Vehicle.hpp"
+
+#include <set>
+
+struct MPSV_Entry;
+
+namespace YimMenu
+{
+	class PersonalVehicles
+	{
+	public:
+		class PersonalVehicle
+		{
+			int m_Id;
+			MPSV_Entry* m_Data;
+			joaat_t m_Model;
+			std::string m_Plate;
+			std::string m_Name;
+			std::string m_Garage;
+
+		public:
+			PersonalVehicle(int id, MPSV_Entry* data);
+
+			int GetId() const;
+			MPSV_Entry* GetData();
+			joaat_t GetModel() const;
+			std::string GetPlate();
+			std::string GetName();
+			std::string GetGarage();
+			void SetGarage();
+
+			bool Despawn();
+			bool Repair();
+			bool Request(bool bring = false);
+			Vehicle Clone(rage::fvector3 coords, float heading);
+		};
+
+		static std::unique_ptr<PersonalVehicle> GetCurrent()
+		{
+			return GetInstance().GetCurrentImpl();
+		}
+
+		static Vehicle GetCurrentHandle()
+		{
+			return GetInstance().GetCurrentHandleImpl();
+		}
+
+		static std::map<std::string, std::unique_ptr<PersonalVehicle>>& GetPersonalVehicles()
+		{
+			return GetInstance().m_PersonalVehicles;
+		}
+
+		static std::set<std::string>& GetGarages()
+		{
+			return GetInstance().m_Garages;
+		}
+
+		static void Update()
+		{
+			GetInstance().UpdateImpl();
+		}
+
+		static void RegisterGarages()
+		{
+			GetInstance().RegisterGaragesImpl();
+		}
+
+		static void RegisterVehicles()
+		{
+			GetInstance().RegisterVehiclesImpl();
+		}
+
+	private:
+		static PersonalVehicles& GetInstance()
+		{
+			static PersonalVehicles instance;
+			return instance;
+		}
+
+		std::unique_ptr<PersonalVehicle> GetCurrentImpl();
+		Vehicle GetCurrentHandleImpl();
+		void UpdateImpl();
+		void RegisterVehiclesImpl();
+		void RegisterGaragesImpl();
+
+		std::map<std::string, std::unique_ptr<PersonalVehicle>> m_PersonalVehicles;
+		std::map<int, std::string> m_PVLookup;
+		std::set<std::string> m_Garages;
+		std::chrono::time_point<std::chrono::steady_clock> m_LastUpdate;
+	};
+}

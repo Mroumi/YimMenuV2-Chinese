@@ -1,1 +1,11 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS9mcm9udGVuZC9tYW5hZ2VyL1VJTWFuYWdlci5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51OjpTdWJtZW51cw0Kew0KCWNsYXNzIFJlY292ZXJ5IDogcHVibGljIFN1Ym1lbnUNCgl7DQoJcHVibGljOg0KCQlSZWNvdmVyeSgpOw0KCX07DQp9
+#pragma once
+#include "core/frontend/manager/UIManager.hpp"
+
+namespace YimMenu::Submenus
+{
+	class Recovery : public Submenu
+	{
+	public:
+		Recovery();
+	};
+}

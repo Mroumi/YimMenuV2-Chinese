@@ -1,1 +1,334 @@
-I2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YUxpYnJhcnkuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVNjcmlwdC5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhVXRpbHMuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0xhdGVudEZ1bmN0aW9uLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9FbnRpdHkuaHBwIg0KI2luY2x1ZGUgIkVudGl0eS5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51OjpMdWENCnsNCgkvLyBUT0RPOiB3ZSBuZWVkIHRvIGF1dG9tYXRlIHRoaXMNCgljbGFzcyBFbnRpdHkgOiBMdWFMaWJyYXJ5DQoJew0KCXB1YmxpYzoNCgkJdXNpbmcgTHVhTGlicmFyeTo6THVhTGlicmFyeTsNCg0KCQlzdGF0aWMgaW50IE5ldyhsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlDcmVhdGVPYmplY3Q8WWltTWVudTo6RW50aXR5PihzdGF0ZSwgbHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDEpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRIYW5kbGUobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hpbnRlZ2VyKHN0YXRlLCBHZXRPYmplY3Q8WWltTWVudTo6RW50aXR5PihzdGF0ZSwgMSkuR2V0SGFuZGxlKCkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IElzVmFsaWQobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hib29sZWFuKHN0YXRlLCBHZXRPYmplY3Q8WWltTWVudTo6RW50aXR5PihzdGF0ZSwgMSkuSXNWYWxpZCgpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBJc1BlZChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIEdldE9iamVjdDxZaW1NZW51OjpFbnRpdHk+KHN0YXRlLCAxKS5Jc1BlZCgpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBJc1ZlaGljbGUobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hib29sZWFuKHN0YXRlLCBHZXRPYmplY3Q8WWltTWVudTo6RW50aXR5PihzdGF0ZSwgMSkuSXNWZWhpY2xlKCkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IElzT2JqZWN0KGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWx1YV9wdXNoYm9vbGVhbihzdGF0ZSwgR2V0T2JqZWN0PFlpbU1lbnU6OkVudGl0eT4oc3RhdGUsIDEpLklzT2JqZWN0KCkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IElzUGxheWVyKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWx1YV9wdXNoYm9vbGVhbihzdGF0ZSwgR2V0T2JqZWN0PFlpbU1lbnU6OkVudGl0eT4oc3RhdGUsIDEpLklzUGxheWVyKCkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IElzTWlzc2lvbkVudGl0eShsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIEdldE9iamVjdDxZaW1NZW51OjpFbnRpdHk+KHN0YXRlLCAxKS5Jc01pc3Npb25FbnRpdHkoKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgR2V0TW9kZWwobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hpbnRlZ2VyKHN0YXRlLCAoaW50KUdldE9iamVjdDxZaW1NZW51OjpFbnRpdHk+KHN0YXRlLCAxKS5HZXRNb2RlbCgpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRQb3NpdGlvbihsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlDb3B5T2JqZWN0PHJhZ2U6OmZ2ZWN0b3IzPihzdGF0ZSwgR2V0T2JqZWN0PFlpbU1lbnU6OkVudGl0eT4oc3RhdGUsIDEpLkdldFBvc2l0aW9uKCkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IEdldFJvdGF0aW9uKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUNvcHlPYmplY3Q8cmFnZTo6ZnZlY3RvcjM+KHN0YXRlLCBHZXRPYmplY3Q8WWltTWVudTo6RW50aXR5PihzdGF0ZSwgMSkuR2V0Um90YXRpb24obHVhX2dldHRvcChzdGF0ZSkgPj0gMiA/IGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAyKSA6IDIpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRWZWxvY2l0eShsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlDb3B5T2JqZWN0PHJhZ2U6OmZ2ZWN0b3IzPihzdGF0ZSwgR2V0T2JqZWN0PFlpbU1lbnU6OkVudGl0eT4oc3RhdGUsIDEpLkdldFZlbG9jaXR5KCkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFNldFBvc2l0aW9uKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUdldE9iamVjdDxZaW1NZW51OjpFbnRpdHk+KHN0YXRlLCAxKS5TZXRQb3NpdGlvbihHZXRPYmplY3Q8cmFnZTo6ZnZlY3RvcjM+KHN0YXRlLCAyKSk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU2V0Um90YXRpb24obHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJR2V0T2JqZWN0PFlpbU1lbnU6OkVudGl0eT4oc3RhdGUsIDEpLlNldFJvdGF0aW9uKEdldE9iamVjdDxyYWdlOjpmdmVjdG9yMz4oc3RhdGUsIDIpLCBsdWFfZ2V0dG9wKHN0YXRlKSA+PSAzID8gbHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDMpIDogMik7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU2V0VmVsb2NpdHkobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJR2V0T2JqZWN0PFlpbU1lbnU6OkVudGl0eT4oc3RhdGUsIDEpLlNldFZlbG9jaXR5KEdldE9iamVjdDxyYWdlOjpmdmVjdG9yMz4oc3RhdGUsIDIpKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRIZWFkaW5nKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWx1YV9wdXNobnVtYmVyKHN0YXRlLCBHZXRPYmplY3Q8WWltTWVudTo6RW50aXR5PihzdGF0ZSwgMSkuR2V0SGVhZGluZygpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBTZXRIZWFkaW5nKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUdldE9iamVjdDxZaW1NZW51OjpFbnRpdHk+KHN0YXRlLCAxKS5TZXRIZWFkaW5nKGx1YUxfY2hlY2tudW1iZXIoc3RhdGUsIDIpKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRTcGVlZChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaG51bWJlcihzdGF0ZSwgR2V0T2JqZWN0PFlpbU1lbnU6OkVudGl0eT4oc3RhdGUsIDEpLkdldFNwZWVkKCkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFNldENvbGxpc2lvbihsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlHZXRPYmplY3Q8WWltTWVudTo6RW50aXR5PihzdGF0ZSwgMSkuU2V0Q29sbGlzaW9uKGx1YV90b2Jvb2xlYW4oc3RhdGUsIDIpKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBTZXRGcm96ZW4obHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJR2V0T2JqZWN0PFlpbU1lbnU6OkVudGl0eT4oc3RhdGUsIDEpLlNldEZyb3plbihsdWFfdG9ib29sZWFuKHN0YXRlLCAyKSk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgRGVsZXRlKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUdldE9iamVjdDxZaW1NZW51OjpFbnRpdHk+KHN0YXRlLCAxKS5EZWxldGUoKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJLy8gRGVsZXRlTmV0d29yaw0KDQoJCXN0YXRpYyBpbnQgSXNOZXR3b3JrZWQobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hib29sZWFuKHN0YXRlLCBHZXRPYmplY3Q8WWltTWVudTo6RW50aXR5PihzdGF0ZSwgMSkuSXNOZXR3b3JrZWQoKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgSXNSZW1vdGUobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hib29sZWFuKHN0YXRlLCBHZXRPYmplY3Q8WWltTWVudTo6RW50aXR5PihzdGF0ZSwgMSkuSXNSZW1vdGUoKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgSGFzQ29udHJvbChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIEdldE9iamVjdDxZaW1NZW51OjpFbnRpdHk+KHN0YXRlLCAxKS5IYXNDb250cm9sKCkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQkvLyBHZXROZXR3b3JrT2JqZWN0DQoJCS8vIEdldE93bmVyDQoNCgkJc3RhdGljIGludCBHZXROZXR3b3JrT2JqZWN0SWQobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hpbnRlZ2VyKHN0YXRlLCBHZXRPYmplY3Q8WWltTWVudTo6RW50aXR5PihzdGF0ZSwgMSkuR2V0TmV0d29ya09iamVjdElkKCkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFByZXZlbnRNaWdyYXRpb24obHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJR2V0T2JqZWN0PFlpbU1lbnU6OkVudGl0eT4oc3RhdGUsIDEpLlByZXZlbnRNaWdyYXRpb24oKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBGb3JjZUNvbnRyb2wobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJR2V0T2JqZWN0PFlpbU1lbnU6OkVudGl0eT4oc3RhdGUsIDEpLkZvcmNlQ29udHJvbCgpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFJlcXVlc3RDb250cm9sKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUdldE9iamVjdDxZaW1NZW51OjpFbnRpdHk+KHN0YXRlLCAxKS5SZXF1ZXN0Q29udHJvbChsdWFfZ2V0dG9wKHN0YXRlKSA+PSAyID8gbHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDIpIDogMTAwKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJLy8gRm9yY2VTeW5jDQoNCgkJc3RhdGljIGludCBJc0ludmluY2libGUobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hib29sZWFuKHN0YXRlLCBHZXRPYmplY3Q8WWltTWVudTo6RW50aXR5PihzdGF0ZSwgMSkuSXNJbnZpbmNpYmxlKCkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFNldEludmluY2libGUobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJR2V0T2JqZWN0PFlpbU1lbnU6OkVudGl0eT4oc3RhdGUsIDEpLlNldEludmluY2libGUobHVhX3RvYm9vbGVhbihzdGF0ZSwgMikpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IElzRGVhZChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIEdldE9iamVjdDxZaW1NZW51OjpFbnRpdHk+KHN0YXRlLCAxKS5Jc0RlYWQoKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgS2lsbChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlHZXRPYmplY3Q8WWltTWVudTo6RW50aXR5PihzdGF0ZSwgMSkuS2lsbCgpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IEdldEhlYWx0aChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaGludGVnZXIoc3RhdGUsIEdldE9iamVjdDxZaW1NZW51OjpFbnRpdHk+KHN0YXRlLCAxKS5HZXRIZWFsdGgoKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU2V0SGVhbHRoKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUdldE9iamVjdDxZaW1NZW51OjpFbnRpdHk+KHN0YXRlLCAxKS5TZXRIZWFsdGgobHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDIpKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRNYXhIZWFsdGgobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hpbnRlZ2VyKHN0YXRlLCBHZXRPYmplY3Q8WWltTWVudTo6RW50aXR5PihzdGF0ZSwgMSkuR2V0TWF4SGVhbHRoKCkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IElzVmlzaWJsZShsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIEdldE9iamVjdDxZaW1NZW51OjpFbnRpdHk+KHN0YXRlLCAxKS5Jc1Zpc2libGUoKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU2V0VmlzaWJsZShsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlHZXRPYmplY3Q8WWltTWVudTo6RW50aXR5PihzdGF0ZSwgMSkuU2V0VmlzaWJsZShDaGVja0Jvb2xlYW5TYWZlKHN0YXRlLCAyKSk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgR2V0QWxwaGEobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hpbnRlZ2VyKHN0YXRlLCBHZXRPYmplY3Q8WWltTWVudTo6RW50aXR5PihzdGF0ZSwgMSkuR2V0QWxwaGEoKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU2V0QWxwaGEobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJR2V0T2JqZWN0PFlpbU1lbnU6OkVudGl0eT4oc3RhdGUsIDEpLlNldEFscGhhKGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAyKSk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgUmVzZXRBbHBoYShsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlHZXRPYmplY3Q8WWltTWVudTo6RW50aXR5PihzdGF0ZSwgMSkuUmVzZXRBbHBoYSgpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IEhhc0ludGVyaW9yKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWx1YV9wdXNoYm9vbGVhbihzdGF0ZSwgR2V0T2JqZWN0PFlpbU1lbnU6OkVudGl0eT4oc3RhdGUsIDEpLkhhc0ludGVyaW9yKCkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQkvLyBFeHBsb2RlDQoNCgkJdmlydHVhbCB2b2lkIFJlZ2lzdGVyKGx1YV9TdGF0ZSogc3RhdGUpIG92ZXJyaWRlDQoJCXsNCgkJCWx1YUxfbmV3bWV0YXRhYmxlKHN0YXRlLCAiRW50aXR5Iik7DQoJCQl7DQoJCQkJbHVhX25ld3RhYmxlKHN0YXRlKTsNCgkJCQl7DQoJCQkJCVJlZ2lzdGVyRW50aXR5TWV0aG9kcyhzdGF0ZSk7DQoJCQkJfQ0KCQkJCWx1YV9zZXRmaWVsZChzdGF0ZSwgLTIsICJfX2luZGV4Iik7IC8vIHByb3RvdHlwZQ0KCQkJfQ0KCQkJTWV0YXRhYmxlPFlpbU1lbnU6OkVudGl0eT46OlJlZ2lzdGVyKHN0YXRlKTsNCg0KCQkJbHVhX25ld3RhYmxlKHN0YXRlKTsNCgkJCVNldENvbnN0cnVjdG9yPE5ldz4oc3RhdGUpOw0KCQkJbHVhX3NldGdsb2JhbChzdGF0ZSwgIkVudGl0eSIpOw0KCQl9DQoJfTsNCg0KCXZvaWQgUmVnaXN0ZXJFbnRpdHlNZXRob2RzKGx1YV9TdGF0ZSogc3RhdGUpDQoJew0KCQlTZXRGdW5jdGlvbihzdGF0ZSwgRW50aXR5OjpHZXRIYW5kbGUsICJnZXRfaGFuZGxlIik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbnRpdHk6OklzVmFsaWQsICJpc192YWxpZCIpOw0KCQlTZXRGdW5jdGlvbihzdGF0ZSwgRW50aXR5OjpJc1BlZCwgImlzX3BlZCIpOw0KCQlTZXRGdW5jdGlvbihzdGF0ZSwgRW50aXR5OjpJc1ZlaGljbGUsICJpc192ZWhpY2xlIik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbnRpdHk6OklzT2JqZWN0LCAiaXNfb2JqZWN0Iik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbnRpdHk6OklzUGxheWVyLCAiaXNfcGxheWVyIik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbnRpdHk6OklzTWlzc2lvbkVudGl0eSwgImlzX21pc3Npb25fZW50aXR5Iik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbnRpdHk6OkdldE1vZGVsLCAiZ2V0X21vZGVsIik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbnRpdHk6OkdldFBvc2l0aW9uLCAiZ2V0X3Bvc2l0aW9uIik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbnRpdHk6OkdldFJvdGF0aW9uLCAiZ2V0X3JvdGF0aW9uIik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbnRpdHk6OkdldFZlbG9jaXR5LCAiZ2V0X3ZlbG9jaXR5Iik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbnRpdHk6OlNldFBvc2l0aW9uLCAic2V0X3Bvc2l0aW9uIik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbnRpdHk6OlNldFJvdGF0aW9uLCAic2V0X3JvdGF0aW9uIik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbnRpdHk6OlNldFZlbG9jaXR5LCAic2V0X3ZlbG9jaXR5Iik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbnRpdHk6OkdldEhlYWRpbmcsICJnZXRfaGVhZGluZyIpOw0KCQlTZXRGdW5jdGlvbihzdGF0ZSwgRW50aXR5OjpTZXRIZWFkaW5nLCAic2V0X2hlYWRpbmciKTsNCgkJU2V0RnVuY3Rpb24oc3RhdGUsIEVudGl0eTo6R2V0U3BlZWQsICJnZXRfc3BlZWQiKTsNCgkJU2V0RnVuY3Rpb24oc3RhdGUsIEVudGl0eTo6U2V0Q29sbGlzaW9uLCAic2V0X2NvbGxpc2lvbiIpOw0KCQlTZXRGdW5jdGlvbihzdGF0ZSwgRW50aXR5OjpTZXRGcm96ZW4sICJzZXRfZnJvemVuIik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbnRpdHk6OkRlbGV0ZSwgImRlbGV0ZSIpOw0KCQlTZXRGdW5jdGlvbihzdGF0ZSwgRW50aXR5OjpJc05ldHdvcmtlZCwgImlzX25ldHdvcmtlZCIpOw0KCQlTZXRGdW5jdGlvbihzdGF0ZSwgRW50aXR5OjpJc1JlbW90ZSwgImlzX3JlbW90ZSIpOw0KCQlTZXRGdW5jdGlvbihzdGF0ZSwgRW50aXR5OjpIYXNDb250cm9sLCAiaGFzX2NvbnRyb2wiKTsNCgkJU2V0RnVuY3Rpb24oc3RhdGUsIEVudGl0eTo6R2V0TmV0d29ya09iamVjdElkLCAiZ2V0X25ldHdvcmtfb2JqZWN0X2lkIik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbnRpdHk6OlByZXZlbnRNaWdyYXRpb24sICJwcmV2ZW50X21pZ3JhdGlvbiIpOw0KCQlTZXRGdW5jdGlvbihzdGF0ZSwgRW50aXR5OjpGb3JjZUNvbnRyb2wsICJmb3JjZV9jb250cm9sIik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBMYXRlbnRGdW5jdGlvbjxFbnRpdHk6OlJlcXVlc3RDb250cm9sPiwgInJlcXVlc3RfY29udHJvbCIpOw0KCQlTZXRGdW5jdGlvbihzdGF0ZSwgRW50aXR5OjpJc0ludmluY2libGUsICJpc19pbnZpbmNpYmxlIik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbnRpdHk6OlNldEludmluY2libGUsICJzZXRfaW52aW5jaWJsZSIpOw0KCQlTZXRGdW5jdGlvbihzdGF0ZSwgRW50aXR5OjpJc0RlYWQsICJpc19kZWFkIik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbnRpdHk6OktpbGwsICJraWxsIik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbnRpdHk6OkdldEhlYWx0aCwgImdldF9oZWFsdGgiKTsNCgkJU2V0RnVuY3Rpb24oc3RhdGUsIEVudGl0eTo6U2V0SGVhbHRoLCAic2V0X2hlYWx0aCIpOw0KCQlTZXRGdW5jdGlvbihzdGF0ZSwgRW50aXR5OjpHZXRNYXhIZWFsdGgsICJnZXRfbWF4X2hlYWx0aCIpOw0KCQlTZXRGdW5jdGlvbihzdGF0ZSwgRW50aXR5OjpJc1Zpc2libGUsICJpc192aXNpYmxlIik7DQoJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbnRpdHk6OlNldFZpc2libGUsICJzZXRfdmlzaWJsZSIpOw0KCQlTZXRGdW5jdGlvbihzdGF0ZSwgRW50aXR5OjpHZXRBbHBoYSwgImdldF9hbHBoYSIpOw0KCQlTZXRGdW5jdGlvbihzdGF0ZSwgRW50aXR5OjpTZXRBbHBoYSwgInNldF9hbHBoYSIpOw0KCQlTZXRGdW5jdGlvbihzdGF0ZSwgRW50aXR5OjpSZXNldEFscGhhLCAicmVzZXRfYWxwaGEiKTsNCgkJU2V0RnVuY3Rpb24oc3RhdGUsIEVudGl0eTo6SGFzSW50ZXJpb3IsICJoYXNfaW50ZXJpb3IiKTsNCgl9DQoNCglFbnRpdHkgX0VudGl0eTsNCn0=
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "core/scripting/LatentFunction.hpp"
+#include "game/gta/Entity.hpp"
+#include "Entity.hpp"
+
+namespace YimMenu::Lua
+{
+	// TODO: we need to automate this
+	class Entity : LuaLibrary
+	{
+	public:
+		using LuaLibrary::LuaLibrary;
+
+		static int New(lua_State* state)
+		{
+			CreateObject<YimMenu::Entity>(state, luaL_checkinteger(state, 1));
+			return 1;
+		}
+
+		static int GetHandle(lua_State* state)
+		{
+			lua_pushinteger(state, GetObject<YimMenu::Entity>(state, 1).GetHandle());
+			return 1;
+		}
+
+		static int IsValid(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Entity>(state, 1).IsValid());
+			return 1;
+		}
+
+		static int IsPed(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Entity>(state, 1).IsPed());
+			return 1;
+		}
+
+		static int IsVehicle(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Entity>(state, 1).IsVehicle());
+			return 1;
+		}
+
+		static int IsObject(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Entity>(state, 1).IsObject());
+			return 1;
+		}
+
+		static int IsPlayer(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Entity>(state, 1).IsPlayer());
+			return 1;
+		}
+
+		static int IsMissionEntity(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Entity>(state, 1).IsMissionEntity());
+			return 1;
+		}
+
+		static int GetModel(lua_State* state)
+		{
+			lua_pushinteger(state, (int)GetObject<YimMenu::Entity>(state, 1).GetModel());
+			return 1;
+		}
+
+		static int GetPosition(lua_State* state)
+		{
+			CopyObject<rage::fvector3>(state, GetObject<YimMenu::Entity>(state, 1).GetPosition());
+			return 1;
+		}
+
+		static int GetRotation(lua_State* state)
+		{
+			CopyObject<rage::fvector3>(state, GetObject<YimMenu::Entity>(state, 1).GetRotation(lua_gettop(state) >= 2 ? luaL_checkinteger(state, 2) : 2));
+			return 1;
+		}
+
+		static int GetVelocity(lua_State* state)
+		{
+			CopyObject<rage::fvector3>(state, GetObject<YimMenu::Entity>(state, 1).GetVelocity());
+			return 1;
+		}
+
+		static int SetPosition(lua_State* state)
+		{
+			GetObject<YimMenu::Entity>(state, 1).SetPosition(GetObject<rage::fvector3>(state, 2));
+			return 0;
+		}
+
+		static int SetRotation(lua_State* state)
+		{
+			GetObject<YimMenu::Entity>(state, 1).SetRotation(GetObject<rage::fvector3>(state, 2), lua_gettop(state) >= 3 ? luaL_checkinteger(state, 3) : 2);
+			return 0;
+		}
+
+		static int SetVelocity(lua_State* state)
+		{
+			GetObject<YimMenu::Entity>(state, 1).SetVelocity(GetObject<rage::fvector3>(state, 2));
+			return 0;
+		}
+
+		static int GetHeading(lua_State* state)
+		{
+			lua_pushnumber(state, GetObject<YimMenu::Entity>(state, 1).GetHeading());
+			return 1;
+		}
+
+		static int SetHeading(lua_State* state)
+		{
+			GetObject<YimMenu::Entity>(state, 1).SetHeading(luaL_checknumber(state, 2));
+			return 0;
+		}
+
+		static int GetSpeed(lua_State* state)
+		{
+			lua_pushnumber(state, GetObject<YimMenu::Entity>(state, 1).GetSpeed());
+			return 1;
+		}
+
+		static int SetCollision(lua_State* state)
+		{
+			GetObject<YimMenu::Entity>(state, 1).SetCollision(lua_toboolean(state, 2));
+			return 0;
+		}
+
+		static int SetFrozen(lua_State* state)
+		{
+			GetObject<YimMenu::Entity>(state, 1).SetFrozen(lua_toboolean(state, 2));
+			return 0;
+		}
+
+		static int Delete(lua_State* state)
+		{
+			GetObject<YimMenu::Entity>(state, 1).Delete();
+			return 0;
+		}
+
+		// DeleteNetwork
+
+		static int IsNetworked(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Entity>(state, 1).IsNetworked());
+			return 1;
+		}
+
+		static int IsRemote(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Entity>(state, 1).IsRemote());
+			return 1;
+		}
+
+		static int HasControl(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Entity>(state, 1).HasControl());
+			return 1;
+		}
+
+		// GetNetworkObject
+		// GetOwner
+
+		static int GetNetworkObjectId(lua_State* state)
+		{
+			lua_pushinteger(state, GetObject<YimMenu::Entity>(state, 1).GetNetworkObjectId());
+			return 1;
+		}
+
+		static int PreventMigration(lua_State* state)
+		{
+			GetObject<YimMenu::Entity>(state, 1).PreventMigration();
+			return 0;
+		}
+
+		static int ForceControl(lua_State* state)
+		{
+			GetObject<YimMenu::Entity>(state, 1).ForceControl();
+			return 0;
+		}
+
+		static int RequestControl(lua_State* state)
+		{
+			GetObject<YimMenu::Entity>(state, 1).RequestControl(lua_gettop(state) >= 2 ? luaL_checkinteger(state, 2) : 100);
+			return 0;
+		}
+
+		// ForceSync
+
+		static int IsInvincible(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Entity>(state, 1).IsInvincible());
+			return 1;
+		}
+
+		static int SetInvincible(lua_State* state)
+		{
+			GetObject<YimMenu::Entity>(state, 1).SetInvincible(lua_toboolean(state, 2));
+			return 0;
+		}
+
+		static int IsDead(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Entity>(state, 1).IsDead());
+			return 1;
+		}
+
+		static int Kill(lua_State* state)
+		{
+			GetObject<YimMenu::Entity>(state, 1).Kill();
+			return 0;
+		}
+
+		static int GetHealth(lua_State* state)
+		{
+			lua_pushinteger(state, GetObject<YimMenu::Entity>(state, 1).GetHealth());
+			return 1;
+		}
+
+		static int SetHealth(lua_State* state)
+		{
+			GetObject<YimMenu::Entity>(state, 1).SetHealth(luaL_checkinteger(state, 2));
+			return 0;
+		}
+
+		static int GetMaxHealth(lua_State* state)
+		{
+			lua_pushinteger(state, GetObject<YimMenu::Entity>(state, 1).GetMaxHealth());
+			return 1;
+		}
+
+		static int IsVisible(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Entity>(state, 1).IsVisible());
+			return 1;
+		}
+
+		static int SetVisible(lua_State* state)
+		{
+			GetObject<YimMenu::Entity>(state, 1).SetVisible(CheckBooleanSafe(state, 2));
+			return 0;
+		}
+
+		static int GetAlpha(lua_State* state)
+		{
+			lua_pushinteger(state, GetObject<YimMenu::Entity>(state, 1).GetAlpha());
+			return 1;
+		}
+
+		static int SetAlpha(lua_State* state)
+		{
+			GetObject<YimMenu::Entity>(state, 1).SetAlpha(luaL_checkinteger(state, 2));
+			return 0;
+		}
+
+		static int ResetAlpha(lua_State* state)
+		{
+			GetObject<YimMenu::Entity>(state, 1).ResetAlpha();
+			return 0;
+		}
+
+		static int HasInterior(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Entity>(state, 1).HasInterior());
+			return 1;
+		}
+
+		// Explode
+
+		virtual void Register(lua_State* state) override
+		{
+			luaL_newmetatable(state, "Entity");
+			{
+				lua_newtable(state);
+				{
+					RegisterEntityMethods(state);
+				}
+				lua_setfield(state, -2, "__index"); // prototype
+			}
+			Metatable<YimMenu::Entity>::Register(state);
+
+			lua_newtable(state);
+			SetConstructor<New>(state);
+			lua_setglobal(state, "Entity");
+		}
+	};
+
+	void RegisterEntityMethods(lua_State* state)
+	{
+		SetFunction(state, Entity::GetHandle, "get_handle");
+		SetFunction(state, Entity::IsValid, "is_valid");
+		SetFunction(state, Entity::IsPed, "is_ped");
+		SetFunction(state, Entity::IsVehicle, "is_vehicle");
+		SetFunction(state, Entity::IsObject, "is_object");
+		SetFunction(state, Entity::IsPlayer, "is_player");
+		SetFunction(state, Entity::IsMissionEntity, "is_mission_entity");
+		SetFunction(state, Entity::GetModel, "get_model");
+		SetFunction(state, Entity::GetPosition, "get_position");
+		SetFunction(state, Entity::GetRotation, "get_rotation");
+		SetFunction(state, Entity::GetVelocity, "get_velocity");
+		SetFunction(state, Entity::SetPosition, "set_position");
+		SetFunction(state, Entity::SetRotation, "set_rotation");
+		SetFunction(state, Entity::SetVelocity, "set_velocity");
+		SetFunction(state, Entity::GetHeading, "get_heading");
+		SetFunction(state, Entity::SetHeading, "set_heading");
+		SetFunction(state, Entity::GetSpeed, "get_speed");
+		SetFunction(state, Entity::SetCollision, "set_collision");
+		SetFunction(state, Entity::SetFrozen, "set_frozen");
+		SetFunction(state, Entity::Delete, "delete");
+		SetFunction(state, Entity::IsNetworked, "is_networked");
+		SetFunction(state, Entity::IsRemote, "is_remote");
+		SetFunction(state, Entity::HasControl, "has_control");
+		SetFunction(state, Entity::GetNetworkObjectId, "get_network_object_id");
+		SetFunction(state, Entity::PreventMigration, "prevent_migration");
+		SetFunction(state, Entity::ForceControl, "force_control");
+		SetFunction(state, LatentFunction<Entity::RequestControl>, "request_control");
+		SetFunction(state, Entity::IsInvincible, "is_invincible");
+		SetFunction(state, Entity::SetInvincible, "set_invincible");
+		SetFunction(state, Entity::IsDead, "is_dead");
+		SetFunction(state, Entity::Kill, "kill");
+		SetFunction(state, Entity::GetHealth, "get_health");
+		SetFunction(state, Entity::SetHealth, "set_health");
+		SetFunction(state, Entity::GetMaxHealth, "get_max_health");
+		SetFunction(state, Entity::IsVisible, "is_visible");
+		SetFunction(state, Entity::SetVisible, "set_visible");
+		SetFunction(state, Entity::GetAlpha, "get_alpha");
+		SetFunction(state, Entity::SetAlpha, "set_alpha");
+		SetFunction(state, Entity::ResetAlpha, "reset_alpha");
+		SetFunction(state, Entity::HasInterior, "has_interior");
+	}
+
+	Entity _Entity;
+}

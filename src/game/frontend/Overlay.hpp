@@ -1,1 +1,10 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgT3ZlcmxheQ0KCXsNCglwdWJsaWM6DQoJCXN0YXRpYyB2b2lkIERyYXcoKTsNCgl9Ow0KfQ==
+#pragma once
+
+namespace YimMenu
+{
+	class Overlay
+	{
+	public:
+		static void Draw();
+	};
+}

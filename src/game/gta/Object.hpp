@@ -1,1 +1,15 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiRW50aXR5LmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgljbGFzcyBPYmplY3QgOiBwdWJsaWMgRW50aXR5DQoJew0KCXB1YmxpYzoNCgkJdXNpbmcgRW50aXR5OjpFbnRpdHk7DQoNCgkJc3RhdGljIE9iamVjdCBDcmVhdGUodWludDMyX3QgbW9kZWwsIHJhZ2U6OmZ2ZWN0b3IzIGNvb3Jkcyk7DQoJCWJvb2wgSXNDYW1lcmEoKTsNCgkJYm9vbCBJc1NpZ25hbEphbW1lcigpOw0KCX07DQp9
+#pragma once
+#include "Entity.hpp"
+
+namespace YimMenu
+{
+	class Object : public Entity
+	{
+	public:
+		using Entity::Entity;
+
+		static Object Create(uint32_t model, rage::fvector3 coords);
+		bool IsCamera();
+		bool IsSignalJammer();
+	};
+}

@@ -1,1 +1,165 @@
-I2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YUxpYnJhcnkuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVNjcmlwdC5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhVXRpbHMuaHBwIg0KI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdEZ1bmN0aW9uLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRQb2ludGVyLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okx1YQ0Kew0KCWNsYXNzIFNjcmlwdEZ1bmN0aW9uQmluZGluZyA6IEx1YUxpYnJhcnkNCgl7DQoJCXVzaW5nIEx1YUxpYnJhcnk6Okx1YUxpYnJhcnk7DQoNCgkJc3RhdGljIGludCBOZXcobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJYXV0byBzY3JpcHQgPSBHZXRIYXNoQXJndW1lbnQoc3RhdGUsIDEpOw0KCQkJYXV0byYgcHRyICAgPSBHZXRPYmplY3Q8U2NyaXB0UG9pbnRlcj4oc3RhdGUsIDIpOw0KCQkJQ3JlYXRlT2JqZWN0PFNjcmlwdEZ1bmN0aW9uPihzdGF0ZSwgc2NyaXB0LCBwdHIpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IEdDKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8mIHNlbGYgPSBHZXRPYmplY3Q8U2NyaXB0RnVuY3Rpb24+KHN0YXRlLCAxKTsNCgkJCXNlbGYuflNjcmlwdEZ1bmN0aW9uKCk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgR2V0SW50ZWdlcihsdWFfU3RhdGUqIHN0YXRlLCBpbnQgaWR4KQ0KCQl7DQoJCQlpZiAobHVhX3R5cGUoc3RhdGUsIGlkeCkgPT0gTFVBX1RCT09MRUFOKQ0KCQkJCXJldHVybiBzdGF0aWNfY2FzdDxpbnQ+KGx1YV90b2Jvb2xlYW4oc3RhdGUsIGlkeCkpOw0KCQkJcmV0dXJuIHN0YXRpY19jYXN0PGludD4obHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIGlkeCkpOw0KCQl9DQoNCgkJc3RhdGljIHN0ZDo6dWludDMyX3QgR2V0Qm9vbChsdWFfU3RhdGUqIHN0YXRlLCBpbnQgaWR4KQ0KCQl7DQoJCQlhdXRvIHQgPSBsdWFfdHlwZShzdGF0ZSwgaWR4KTsNCgkJCWlmICh0ID09IExVQV9UQk9PTEVBTikNCgkJCQlyZXR1cm4gbHVhX3RvYm9vbGVhbihzdGF0ZSwgaWR4KSA/IDF1IDogMHU7DQoJCQlpZiAodCA9PSBMVUFfVE5VTUJFUikNCgkJCQlyZXR1cm4gbHVhX3RvaW50ZWdlcihzdGF0ZSwgaWR4KSA/IDF1IDogMHU7DQoJCQlsdWFMX2FyZ2Vycm9yKHN0YXRlLCBpZHgsICJleHBlY3RlZCBib29sZWFuIG9yIG51bWJlciIpOw0KCQkJcmV0dXJuIDB1Ow0KCQl9DQoNCgkJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCgkJc3RhdGljIHN0ZDo6dWludDY0X3QgUGFja1Nsb3QoVCB2YWx1ZSkNCgkJew0KCQkJc3RkOjp1aW50NjRfdCBzbG90ID0gMDsNCgkJCXN0ZDo6bWVtY3B5KCZzbG90LCAmdmFsdWUsIHNpemVvZih2YWx1ZSkpOw0KCQkJcmV0dXJuIHNsb3Q7DQoJCX0NCg0KCQkvLyBwYXJhbXMgZm9sbG93cyB0aGUgSW52b2tlciBjb252ZW50aW9uOg0KCQlzdGF0aWMgaW50IENhbGwobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJYXV0byYgc2VsZiAgICA9IEdldE9iamVjdDxTY3JpcHRGdW5jdGlvbj4oc3RhdGUsIDEpOw0KCQkJYXV0byAgcGFyYW1zICA9IENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMik7DQoNCgkJCXN0ZDo6dmVjdG9yPHN0ZDo6dWludDY0X3Q+IGFyZ3M7DQoJCQljaGFyIHJldHVybl90eXBlID0gJ24nOw0KDQoJCQlpbnQgbHVhX2FyZyA9IDM7DQoJCQlmb3IgKGNvbnN0IGNoYXIqIHAgPSBwYXJhbXM7ICpwOyArK3ApDQoJCQl7DQoJCQkJaWYgKCpwID09ICc9JykNCgkJCQl7DQoJCQkJCXJldHVybl90eXBlID0gKihwICsgMSk7DQoJCQkJCWJyZWFrOw0KCQkJCX0NCg0KCQkJCXN0ZDo6dWludDY0X3Qgc2xvdCA9IDA7DQoJCQkJc3dpdGNoICgqcCkNCgkJCQl7DQoJCQkJY2FzZSAnaSc6DQoJCQkJCXNsb3QgPSBQYWNrU2xvdDxzdGQ6OmludDMyX3Q+KEdldEludGVnZXIoc3RhdGUsIGx1YV9hcmcrKykpOw0KCQkJCQlicmVhazsNCgkJCQljYXNlICdmJzoNCgkJCQkJc2xvdCA9IFBhY2tTbG90PGZsb2F0PihzdGF0aWNfY2FzdDxmbG9hdD4obHVhTF9jaGVja251bWJlcihzdGF0ZSwgbHVhX2FyZysrKSkpOw0KCQkJCQlicmVhazsNCgkJCQljYXNlICdoJzoNCgkJCQkJc2xvdCA9IFBhY2tTbG90PHN0ZDo6dWludDMyX3Q+KEdldEhhc2hBcmd1bWVudChzdGF0ZSwgbHVhX2FyZysrKSk7DQoJCQkJCWJyZWFrOw0KCQkJCWNhc2UgJ2InOg0KCQkJCQlzbG90ID0gUGFja1Nsb3Q8c3RkOjp1aW50MzJfdD4oR2V0Qm9vbChzdGF0ZSwgbHVhX2FyZysrKSk7DQoJCQkJCWJyZWFrOw0KCQkJCWNhc2UgJ3MnOg0KCQkJCQlzbG90ID0gUGFja1Nsb3Q8Y29uc3QgY2hhcio+KGx1YV9pc25vbmVvcm5pbChzdGF0ZSwgbHVhX2FyZykgPyBudWxscHRyIDogQ2hlY2tTdHJpbmdTYWZlKHN0YXRlLCBsdWFfYXJnKSk7DQoJCQkJCSsrbHVhX2FyZzsNCgkJCQkJYnJlYWs7DQoJCQkJZGVmYXVsdDoNCgkJCQkJbHVhTF9lcnJvcihzdGF0ZSwgInVua25vd24gU2NyaXB0RnVuY3Rpb24gcGFyYW0gdHlwZSAnJWMnIiwgKnApOw0KCQkJCQlyZXR1cm4gMDsNCgkJCQl9DQoJCQkJYXJncy5wdXNoX2JhY2soc2xvdCk7DQoJCQl9DQoNCgkJCXN3aXRjaCAocmV0dXJuX3R5cGUpDQoJCQl7DQoJCQljYXNlICduJzoNCgkJCQlzZWxmLkludm9rZShhcmdzKTsNCgkJCQlyZXR1cm4gMDsNCgkJCWNhc2UgJ2knOg0KCQkJew0KCQkJCXN0ZDo6aW50MzJfdCByZXQgPSAwOw0KCQkJCXNlbGYuSW52b2tlKGFyZ3MsICZyZXQsIHNpemVvZihyZXQpKTsNCgkJCQlsdWFfcHVzaGludGVnZXIoc3RhdGUsIHJldCk7DQoJCQkJcmV0dXJuIDE7DQoJCQl9DQoJCQljYXNlICdoJzoNCgkJCXsNCgkJCQlzdGQ6OnVpbnQzMl90IHJldCA9IDA7DQoJCQkJc2VsZi5JbnZva2UoYXJncywgJnJldCwgc2l6ZW9mKHJldCkpOw0KCQkJCWx1YV9wdXNoaW50ZWdlcihzdGF0ZSwgcmV0KTsNCgkJCQlyZXR1cm4gMTsNCgkJCX0NCgkJCWNhc2UgJ2YnOg0KCQkJew0KCQkJCWZsb2F0IHJldCA9IDAuMGY7DQoJCQkJc2VsZi5JbnZva2UoYXJncywgJnJldCwgc2l6ZW9mKHJldCkpOw0KCQkJCWx1YV9wdXNobnVtYmVyKHN0YXRlLCByZXQpOw0KCQkJCXJldHVybiAxOw0KCQkJfQ0KCQkJY2FzZSAnYic6DQoJCQl7DQoJCQkJc3RkOjp1aW50MzJfdCByZXQgPSAwOw0KCQkJCXNlbGYuSW52b2tlKGFyZ3MsICZyZXQsIHNpemVvZihyZXQpKTsNCgkJCQlsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIHJldCAhPSAwKTsNCgkJCQlyZXR1cm4gMTsNCgkJCX0NCgkJCWNhc2UgJ3MnOg0KCQkJew0KCQkJCWNvbnN0IGNoYXIqIHJldCA9IG51bGxwdHI7DQoJCQkJc2VsZi5JbnZva2UoYXJncywgJnJldCwgc2l6ZW9mKHJldCkpOw0KCQkJCWx1YV9wdXNoc3RyaW5nKHN0YXRlLCByZXQpOw0KCQkJCXJldHVybiAxOw0KCQkJfQ0KCQkJZGVmYXVsdDoNCgkJCQlsdWFMX2Vycm9yKHN0YXRlLCAidW5rbm93biBTY3JpcHRGdW5jdGlvbiByZXR1cm4gdHlwZSAnJWMnIiwgcmV0dXJuX3R5cGUpOw0KCQkJCXJldHVybiAwOw0KCQkJfQ0KCQl9DQoNCgkJdmlydHVhbCB2b2lkIFJlZ2lzdGVyKGx1YV9TdGF0ZSogc3RhdGUpIG92ZXJyaWRlDQoJCXsNCgkJCWx1YUxfbmV3bWV0YXRhYmxlKHN0YXRlLCAiU2NyaXB0RnVuY3Rpb24iKTsNCgkJCXsNCgkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgR0MsICJfX2djIik7DQoNCgkJCQlsdWFfbmV3dGFibGUoc3RhdGUpOw0KCQkJCXsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIENhbGwsICJjYWxsIik7DQoJCQkJfQ0KCQkJCWx1YV9zZXRmaWVsZChzdGF0ZSwgLTIsICJfX2luZGV4Iik7DQoJCQl9DQoJCQlNZXRhdGFibGU8U2NyaXB0RnVuY3Rpb24+OjpSZWdpc3RlcihzdGF0ZSk7DQoNCgkJCWx1YV9uZXd0YWJsZShzdGF0ZSk7DQoJCQlTZXRDb25zdHJ1Y3RvcjxOZXc+KHN0YXRlKTsNCgkJCWx1YV9zZXRnbG9iYWwoc3RhdGUsICJTY3JpcHRGdW5jdGlvbiIpOw0KCQl9DQoJfTsNCg0KCVNjcmlwdEZ1bmN0aW9uQmluZGluZyBfU2NyaXB0RnVuY3Rpb25CaW5kaW5nOw0KfQ0K
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "game/gta/ScriptFunction.hpp"
+#include "game/gta/ScriptPointer.hpp"
+
+namespace YimMenu::Lua
+{
+	class ScriptFunctionBinding : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+
+		static int New(lua_State* state)
+		{
+			auto script = GetHashArgument(state, 1);
+			auto& ptr   = GetObject<ScriptPointer>(state, 2);
+			CreateObject<ScriptFunction>(state, script, ptr);
+			return 1;
+		}
+
+		static int GC(lua_State* state)
+		{
+			auto& self = GetObject<ScriptFunction>(state, 1);
+			self.~ScriptFunction();
+			return 0;
+		}
+
+		static int GetInteger(lua_State* state, int idx)
+		{
+			if (lua_type(state, idx) == LUA_TBOOLEAN)
+				return static_cast<int>(lua_toboolean(state, idx));
+			return static_cast<int>(luaL_checkinteger(state, idx));
+		}
+
+		static std::uint32_t GetBool(lua_State* state, int idx)
+		{
+			auto t = lua_type(state, idx);
+			if (t == LUA_TBOOLEAN)
+				return lua_toboolean(state, idx) ? 1u : 0u;
+			if (t == LUA_TNUMBER)
+				return lua_tointeger(state, idx) ? 1u : 0u;
+			luaL_argerror(state, idx, "expected boolean or number");
+			return 0u;
+		}
+
+		template<typename T>
+		static std::uint64_t PackSlot(T value)
+		{
+			std::uint64_t slot = 0;
+			std::memcpy(&slot, &value, sizeof(value));
+			return slot;
+		}
+
+		// params follows the Invoker convention:
+		static int Call(lua_State* state)
+		{
+			auto& self    = GetObject<ScriptFunction>(state, 1);
+			auto  params  = CheckStringSafe(state, 2);
+
+			std::vector<std::uint64_t> args;
+			char return_type = 'n';
+
+			int lua_arg = 3;
+			for (const char* p = params; *p; ++p)
+			{
+				if (*p == '=')
+				{
+					return_type = *(p + 1);
+					break;
+				}
+
+				std::uint64_t slot = 0;
+				switch (*p)
+				{
+				case 'i':
+					slot = PackSlot<std::int32_t>(GetInteger(state, lua_arg++));
+					break;
+				case 'f':
+					slot = PackSlot<float>(static_cast<float>(luaL_checknumber(state, lua_arg++)));
+					break;
+				case 'h':
+					slot = PackSlot<std::uint32_t>(GetHashArgument(state, lua_arg++));
+					break;
+				case 'b':
+					slot = PackSlot<std::uint32_t>(GetBool(state, lua_arg++));
+					break;
+				case 's':
+					slot = PackSlot<const char*>(lua_isnoneornil(state, lua_arg) ? nullptr : CheckStringSafe(state, lua_arg));
+					++lua_arg;
+					break;
+				default:
+					luaL_error(state, "unknown ScriptFunction param type '%c'", *p);
+					return 0;
+				}
+				args.push_back(slot);
+			}
+
+			switch (return_type)
+			{
+			case 'n':
+				self.Invoke(args);
+				return 0;
+			case 'i':
+			{
+				std::int32_t ret = 0;
+				self.Invoke(args, &ret, sizeof(ret));
+				lua_pushinteger(state, ret);
+				return 1;
+			}
+			case 'h':
+			{
+				std::uint32_t ret = 0;
+				self.Invoke(args, &ret, sizeof(ret));
+				lua_pushinteger(state, ret);
+				return 1;
+			}
+			case 'f':
+			{
+				float ret = 0.0f;
+				self.Invoke(args, &ret, sizeof(ret));
+				lua_pushnumber(state, ret);
+				return 1;
+			}
+			case 'b':
+			{
+				std::uint32_t ret = 0;
+				self.Invoke(args, &ret, sizeof(ret));
+				lua_pushboolean(state, ret != 0);
+				return 1;
+			}
+			case 's':
+			{
+				const char* ret = nullptr;
+				self.Invoke(args, &ret, sizeof(ret));
+				lua_pushstring(state, ret);
+				return 1;
+			}
+			default:
+				luaL_error(state, "unknown ScriptFunction return type '%c'", return_type);
+				return 0;
+			}
+		}
+
+		virtual void Register(lua_State* state) override
+		{
+			luaL_newmetatable(state, "ScriptFunction");
+			{
+				SetFunction(state, GC, "__gc");
+
+				lua_newtable(state);
+				{
+					SetFunction(state, Call, "call");
+				}
+				lua_setfield(state, -2, "__index");
+			}
+			Metatable<ScriptFunction>::Register(state);
+
+			lua_newtable(state);
+			SetConstructor<New>(state);
+			lua_setglobal(state, "ScriptFunction");
+		}
+	};
+
+	ScriptFunctionBinding _ScriptFunctionBinding;
+}

@@ -1,1 +1,381 @@
-I2luY2x1ZGUgIkN1c3RvbVdlYXBvbi5ocHAiDQojaW5jbHVkZSAiY29yZS9iYWNrZW5kL0ZpYmVyUG9vbC5ocHAiDQojaW5jbHVkZSAiY29yZS9iYWNrZW5kL1NjcmlwdE1nci5ocHAiDQojaW5jbHVkZSAiY29yZS9mcm9udGVuZC9Ob3RpZmljYXRpb25zLmhwcCINCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiDQojaW5jbHVkZSAiZ2FtZS9ndGEvT2JqZWN0LmhwcCINCiNpbmNsdWRlICJ0eXBlcy9lbnRpdHkvRGVjYWxUeXBlcy5ocHAiDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L1RpbWVyLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9SYXlDYXN0LmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzDQp7DQoJdm9pZCBDdXN0b21XZWFwb246Ok9uVGljaygpDQoJew0KCQlib29sIGlzQ3VzdG9tV2VhcG9uQWN0aW9uQWxsb3dlZCA9ICFfQ3VzdG9tV2VhcG9uRW5hYmxlZE9uV2VhcG9uT3V0LkdldFN0YXRlKCkgfHwgV0VBUE9OOjpJU19QRURfQVJNRUQoU2VsZjo6R2V0UGVkKCkuR2V0SGFuZGxlKCksIDQgfCAyKTsNCg0KCQlpZiAoIWlzQ3VzdG9tV2VhcG9uQWN0aW9uQWxsb3dlZCkNCgkJCXJldHVybjsNCg0KCQlDdXN0b21XZWFwb25zIHNlbGVjdGVkV2VhcG9uVHlwZSA9IHN0YXRpY19jYXN0PEN1c3RvbVdlYXBvbnM+KF9DdXN0b21XZWFwb25UeXBlLkdldFN0YXRlKCkpOw0KDQoJCWZvciAoY29uc3QgYXV0byYgY29udHJvbCA6IGF0dGFja0NvbnRyb2xzKQ0KCQkJUEFEOjpESVNBQkxFX0NPTlRST0xfQUNUSU9OKDAsIHN0YXRpY19jYXN0PGludD4oY29udHJvbCksIHRydWUpOw0KDQoJCUVudGl0eSBtX0VudGl0eXtudWxscHRyfTsNCgkJDQoJCXN3aXRjaCAoc2VsZWN0ZWRXZWFwb25UeXBlKQ0KCQl7DQoJCWNhc2UgQ3VzdG9tV2VhcG9uczo6Q0FHRV9HVU46DQoJCXsNCgkJCWlmIChQQUQ6OklTX0RJU0FCTEVEX0NPTlRST0xfUFJFU1NFRCgwLCAoaW50KUNvbnRyb2xsZXJJbnB1dHM6OklOUFVUX0FJTSkpDQoJCQl7DQoJCQkJaWYgKFBBRDo6SVNfRElTQUJMRURfQ09OVFJPTF9KVVNUX1JFTEVBU0VEKDAsIChpbnQpQ29udHJvbGxlcklucHV0czo6SU5QVVRfQVRUQUNLKSkNCgkJCQl7DQoJCQkJCUZpYmVyUG9vbDo6UHVzaChbPV0oKSBtdXRhYmxlIHsNCgkJCQkJCWlmIChSYXlDYXN0KCZtX0VudGl0eSkuQ2FzdCgpKQ0KCQkJCQkJew0KCQkJCQkJCWlmIChtX0VudGl0eS5Jc1BlZCgpKQ0KCQkJCQkJCXsNCgkJCQkJCQkJYXV0byBsb2NhdGlvbiA9IG1fRW50aXR5LkdldFBvc2l0aW9uKCk7DQoJCQkJCQkJCWxvY2F0aW9uLnogLT0gMS4wZjsNCg0KCQkJCQkJCQlPYmplY3Q6OkNyZWF0ZSgicHJvcF9nb2xkX2NvbnRfMDEiX0osIGxvY2F0aW9uKTsNCgkJCQkJCQl9DQoJCQkJCQkJZWxzZQ0KCQkJCQkJCXsNCgkJCQkJCQkJTm90aWZpY2F0aW9uczo6U2hvdygiQ3VzdG9tIFdlYXBvbiIsICJFbnRpdHkgaXMgbm90IGEgcGVkLiIsIE5vdGlmaWNhdGlvblR5cGU6Oldhcm5pbmcpOw0KCQkJCQkJCX0NCgkJCQkJCX0NCgkJCQkJfSk7DQoJCQkJfQ0KCQkJfQ0KCQkJYnJlYWs7DQoJCX0NCgkJY2FzZSBDdXN0b21XZWFwb25zOjpERUxFVEVfR1VOOg0KCQl7DQoJCQlpZiAoUEFEOjpJU19ESVNBQkxFRF9DT05UUk9MX1BSRVNTRUQoMCwgKGludClDb250cm9sbGVySW5wdXRzOjpJTlBVVF9BSU0pKQ0KCQkJew0KCQkJCWlmIChQQUQ6OklTX0RJU0FCTEVEX0NPTlRST0xfSlVTVF9SRUxFQVNFRCgwLCAoaW50KUNvbnRyb2xsZXJJbnB1dHM6OklOUFVUX0FUVEFDSykpDQoJCQkJew0KCQkJCQlpZiAoUmF5Q2FzdCgmbV9FbnRpdHkpLkNhc3QoKSkNCgkJCQkJew0KCQkJCQkJaWYgKG1fRW50aXR5LklzUGVkKCkgJiYgbV9FbnRpdHkuSXNQbGF5ZXIoKSkNCgkJCQkJCQlOb3RpZmljYXRpb25zOjpTaG93KCJDdXN0b20gV2VhcG9uIiwgIlBsYXllciBlbnRpdHkgY2Fubm90IGJlIGRlbGV0ZWQuIiwgTm90aWZpY2F0aW9uVHlwZTo6V2FybmluZyk7DQoJCQkJCQllbHNlDQoJCQkJCQl7DQoJCQkJCQkJYXV0byBsb2NhdGlvbiA9IG1fRW50aXR5LkdldFBvc2l0aW9uKCk7DQoJCQkJCQkJYXV0byBkaXN0YW5jZSA9IFNlbGY6OkdldFBlZCgpLkdldFBvc2l0aW9uKCkuR2V0RGlzdGFuY2UobG9jYXRpb24pOw0KDQoJCQkJCQkJaWYgKGRpc3RhbmNlID4gNTAwKQ0KCQkJCQkJCQlOb3RpZmljYXRpb25zOjpTaG93KCJDdXN0b20gV2VhcG9uIiwgIkVudGl0eSBpcyB0b28gZmFyLiIsIE5vdGlmaWNhdGlvblR5cGU6Oldhcm5pbmcpOw0KCQkJCQkJCWVsc2UNCgkJCQkJCQkJbV9FbnRpdHkuRGVsZXRlKCk7DQoJCQkJCQl9DQoJCQkJCX0NCgkJCQl9DQoJCQl9DQoJCQlicmVhazsNCgkJfQ0KCQljYXNlIEN1c3RvbVdlYXBvbnM6OkdSQVZJVFlfR1VOOg0KCQl7DQoJCQlzdGF0aWMgc3RkOjp2ZWN0b3I8RW50aXR5PiBlbnRpdGllczsNCgkJCXN0YXRpYyBWZWN0b3IzIGxvY2F0aW9uOw0KCQkJc3RhdGljIFZlY3RvcjMgZW50aXR5UG9zOw0KCQkJc3RhdGljIGZsb2F0IGRpc3RhbmNlOw0KCQkJc3RhdGljIGNvbnN0ZXhwciBkb3VibGUgbXVsdGlwbGllciA9IDMuMDsNCgkJCXN0YXRpYyBjb25zdCBpbnQgc2Nyb2xsID0gMDsNCg0KCQkJYXV0byBBcHBseVZlbG9jaXR5ID0gW10oRW50aXR5IGVudGl0eSkgew0KCQkJCWlmIChlbnRpdHkuSXNWYWxpZCgpKQ0KCQkJCXsNCgkJCQkJaWYgKFBBRDo6SVNfRElTQUJMRURfQ09OVFJPTF9QUkVTU0VEKDAsIChpbnQpQ29udHJvbGxlcklucHV0czo6SU5QVVRfV0VBUE9OX1dIRUVMX05FWFQpKQ0KCQkJCQkJZGlzdGFuY2UgLT0gNTsNCgkJCQkJaWYgKFBBRDo6SVNfRElTQUJMRURfQ09OVFJPTF9QUkVTU0VEKDAsIChpbnQpQ29udHJvbGxlcklucHV0czo6SU5QVVRfV0VBUE9OX1dIRUVMX1BSRVYpKQ0KCQkJCQkJZGlzdGFuY2UgKz0gNTsNCg0KCQkJCQlpZiAoIWVudGl0eS5SZXF1ZXN0Q29udHJvbCgwKSkNCgkJCQkJCXJldHVybjsNCg0KCQkJCQllbnRpdHkuU2V0Q29sbGlzaW9uKGZhbHNlKTsNCg0KCQkJCQllbnRpdHlQb3MgPSBlbnRpdHkuR2V0UG9zaXRpb24oKTsNCg0KCQkJCQlWZWN0b3IzIHJvdCA9IENBTUVSQTo6R0VUX0dBTUVQTEFZX0NBTV9ST1QoMik7DQoJCQkJCWZsb2F0IHBpdGNoID0gTWF0aDo6RGVnVG9SYWQocm90LngpOyAvLyB2ZXJ0aWNhbA0KCQkJCQkvLyBmbG9hdCByb2xsID0gcm90Lnk7DQoJCQkJCWZsb2F0IHlhdyA9IE1hdGg6OkRlZ1RvUmFkKHJvdC56ICsgOTApOyAvLyBob3Jpem9udGFsDQoNCgkJCQkJVmVjdG9yMyB2ZWxvY2l0eTsNCg0KCQkJCQl2ZWxvY2l0eS54ID0gbG9jYXRpb24ueCArIChkaXN0YW5jZSAqIGNvcyhwaXRjaCkgKiBjb3MoeWF3KSkgLSBlbnRpdHlQb3MueDsNCgkJCQkJdmVsb2NpdHkueSA9IGxvY2F0aW9uLnkgKyAoZGlzdGFuY2UgKiBzaW4oeWF3KSAqIGNvcyhwaXRjaCkpIC0gZW50aXR5UG9zLnk7DQoJCQkJCXZlbG9jaXR5LnogPSBsb2NhdGlvbi56ICsgKGRpc3RhbmNlICogc2luKHBpdGNoKSkgLSBlbnRpdHlQb3MuejsNCg0KCQkJCQl2ZWxvY2l0eS54ICo9IChmbG9hdCltdWx0aXBsaWVyOw0KCQkJCQl2ZWxvY2l0eS55ICo9IChmbG9hdCltdWx0aXBsaWVyOw0KCQkJCQl2ZWxvY2l0eS56ICo9IChmbG9hdCltdWx0aXBsaWVyOw0KDQoJCQkJCWVudGl0eS5TZXRWZWxvY2l0eSh2ZWxvY2l0eSk7DQoJCQkJCWVudGl0eS5TZXRBbHBoYSgxMDUpOw0KCQkJCX0NCgkJCX07DQoNCgkJCUZpYmVyUG9vbDo6UHVzaChbPV0oKSBtdXRhYmxlIHsNCgkJCQlpZiAoUEFEOjpJU19ESVNBQkxFRF9DT05UUk9MX1BSRVNTRUQoMCwgKGludClDb250cm9sbGVySW5wdXRzOjpJTlBVVF9BSU0pKQ0KCQkJCXsNCgkJCQkJbG9jYXRpb24gPSBTZWxmOjpHZXRQZWQoKS5HZXRQb3NpdGlvbigpOw0KDQoJCQkJCWlmIChQQUQ6OklTX0RJU0FCTEVEX0NPTlRST0xfSlVTVF9QUkVTU0VEKDAsIChpbnQpQ29udHJvbGxlcklucHV0czo6SU5QVVRfQVRUQUNLKSkNCgkJCQkJew0KCQkJCQkJaWYgKFJheUNhc3QoJm1fRW50aXR5KS5DYXN0KCkpDQoJCQkJCQl7DQoJCQkJCQkJYXV0byBlbnRpdHlIYW5kbGUgPSBtX0VudGl0eS5HZXRIYW5kbGUoKTsNCg0KCQkJCQkJCWlmIChtX0VudGl0eS5Jc1BlZCgpICYmIG1fRW50aXR5LklzUGxheWVyKCkpDQoJCQkJCQkJew0KCQkJCQkJCQlOb3RpZmljYXRpb25zOjpTaG93KCJDdXN0b20gV2VhcG9uIiwgIkdyYXZpdHkgZ3VuIGNhbm5vdCBiZSBhcHBsaWVkIG9uIHBsYXllciBlbnRpdHkuIiwgTm90aWZpY2F0aW9uVHlwZTo6V2FybmluZyk7DQoJCQkJCQkJfQ0KCQkJCQkJCWVsc2UNCgkJCQkJCQl7DQoJCQkJCQkJCWNvbnN0IGF1dG8gdGVtcERpc3RhbmNlID0gbV9FbnRpdHkuR2V0UG9zaXRpb24oKS5HZXREaXN0YW5jZShsb2NhdGlvbik7DQoNCgkJCQkJCQkJaWYgKGVudGl0aWVzLnNpemUoKSA9PSAwKQ0KCQkJCQkJCQl7DQoJCQkJCQkJCQlkaXN0YW5jZSA9IHRlbXBEaXN0YW5jZTsNCgkJCQkJCQkJfQ0KDQoJCQkJCQkJCWlmICh0ZW1wRGlzdGFuY2UgPiA1MDApDQoJCQkJCQkJCXsNCgkJCQkJCQkJCU5vdGlmaWNhdGlvbnM6OlNob3coIkN1c3RvbSBXZWFwb24iLCAiRW50aXR5IGlzIHRvbyBmYXIuIiwgTm90aWZpY2F0aW9uVHlwZTo6V2FybmluZyk7DQoJCQkJCQkJCX0NCgkJCQkJCQkJZWxzZQ0KCQkJCQkJCQl7DQoJCQkJCQkJCQlpZiAobV9FbnRpdHkuUmVxdWVzdENvbnRyb2woMCkgJiYgbV9FbnRpdHkuSXNQZWQoKSAmJiAhUEVEOjpJU19QRURfUkFHRE9MTChlbnRpdHlIYW5kbGUpKQ0KCQkJCQkJCQkJew0KCQkJCQkJCQkJCVRBU0s6OlNFVF9ISUdIX0ZBTExfVEFTSyhlbnRpdHlIYW5kbGUsIDAsIDAsIDApOw0KCQkJCQkJCQkJfQ0KDQoJCQkJCQkJCQllbnRpdGllcy5wdXNoX2JhY2sobV9FbnRpdHkpOw0KCQkJCQkJCQl9DQoJCQkJCQkJfQ0KCQkJCQkJfQ0KCQkJCQl9DQoNCgkJCQkJaWYgKGVudGl0aWVzLnNpemUoKSA+IDApDQoJCQkJCXsNCgkJCQkJCWZvciAoY29uc3QgYXV0byYgZW50aXR5IDogZW50aXRpZXMpDQoJCQkJCQl7DQoJCQkJCQkJQXBwbHlWZWxvY2l0eShlbnRpdHkpOw0KCQkJCQkJfQ0KCQkJCQl9DQoJCQkJfQ0KCQkJCWVsc2UgaWYgKGVudGl0aWVzLnNpemUoKSA+IDApDQoJCQkJew0KCQkJCQlmb3IgKEVudGl0eSYgZW50aXR5IDogZW50aXRpZXMpDQoJCQkJCXsNCgkJCQkJCWlmIChlbnRpdHkuUmVxdWVzdENvbnRyb2woMCkpDQoJCQkJCQl7DQoJCQkJCQkJaWYgKF9HcmF2aXR5R3VuTGF1bmNoT25SZWxlYXNlLkdldFN0YXRlKCkpDQoJCQkJCQkJew0KCQkJCQkJCQlkaXN0YW5jZSArPSAxMDA7DQoJCQkJCQkJCUFwcGx5VmVsb2NpdHkoZW50aXR5KTsNCgkJCQkJCQl9DQoNCgkJCQkJCQllbnRpdHkuU2V0Q29sbGlzaW9uKHRydWUpOw0KCQkJCQkJCWVudGl0eS5SZXNldEFscGhhKCk7DQoJCQkJCQl9DQoJCQkJCX0NCg0KCQkJCQllbnRpdGllcy5jbGVhcigpOw0KCQkJCX0NCgkJCX0pOw0KCQkJYnJlYWs7DQoJCX0NCgkJY2FzZSBDdXN0b21XZWFwb25zOjpTVEVBTF9WRUhJQ0xFX0dVTjoNCgkJew0KCQkJaWYgKFBBRDo6SVNfRElTQUJMRURfQ09OVFJPTF9QUkVTU0VEKDAsIChpbnQpQ29udHJvbGxlcklucHV0czo6SU5QVVRfQUlNKSkNCgkJCXsNCgkJCQlpZiAoUEFEOjpJU19ESVNBQkxFRF9DT05UUk9MX0pVU1RfUkVMRUFTRUQoMCwgKGludClDb250cm9sbGVySW5wdXRzOjpJTlBVVF9BVFRBQ0spKQ0KCQkJCXsNCgkJCQkJaWYgKFJheUNhc3QoJm1fRW50aXR5KS5DYXN0KCkpDQoJCQkJCXsNCgkJCQkJCWF1dG8gZW50aXR5SGFuZGxlID0gbV9FbnRpdHkuR2V0SGFuZGxlKCk7DQoNCgkJCQkJCWlmIChtX0VudGl0eS5Jc1ZlaGljbGUoKSkNCgkJCQkJCXsNCgkJCQkJCQlmb3IgKHNpemVfdCBpID0gMDsgaSA8IDggJiYgIW1fRW50aXR5LkFzPFZlaGljbGU+KCkuSXNTZWF0RnJlZSgtMSk7IGkrKykNCgkJCQkJCQl7DQoJCQkJCQkJCWNvbnN0IGF1dG8gcGVkID0gVkVISUNMRTo6R0VUX1BFRF9JTl9WRUhJQ0xFX1NFQVQoZW50aXR5SGFuZGxlLCAtMSwgMCk7DQoNCgkJCQkJCQkJaWYgKFBFRDo6SVNfUEVEX0FfUExBWUVSKHBlZCkpDQoJCQkJCQkJCQlyZXR1cm4NCg0KCQkJCQkJCQlUQVNLOjpDTEVBUl9QRURfVEFTS1NfSU1NRURJQVRFTFkocGVkKTsNCgkJCQkJCQl9DQoNCgkJCQkJCQlTZWxmOjpHZXRQZWQoKS5TZXRJblZlaGljbGUobV9FbnRpdHkuQXM8VmVoaWNsZT4oKSwgLTEpOw0KCQkJCQkJfQ0KCQkJCQkJZWxzZQ0KCQkJCQkJew0KCQkJCQkJCU5vdGlmaWNhdGlvbnM6OlNob3coIkN1c3RvbSBXZWFwb24iLCAiSW52YWxpZCB2ZWhpY2xlLiIsIE5vdGlmaWNhdGlvblR5cGU6Oldhcm5pbmcpOw0KCQkJCQkJfQ0KCQkJCQl9DQoJCQkJfQ0KCQkJfQ0KCQkJYnJlYWs7DQoJCX0NCgkJY2FzZSBDdXN0b21XZWFwb25zOjpSRVBBSVJfR1VOOg0KCQl7DQoJCQlpZiAoUEFEOjpJU19ESVNBQkxFRF9DT05UUk9MX1BSRVNTRUQoMCwgKGludClDb250cm9sbGVySW5wdXRzOjpJTlBVVF9BSU0pKQ0KCQkJew0KCQkJCWlmIChQQUQ6OklTX0RJU0FCTEVEX0NPTlRST0xfSlVTVF9SRUxFQVNFRCgwLCAoaW50KUNvbnRyb2xsZXJJbnB1dHM6OklOUFVUX0FUVEFDSykpDQoJCQkJew0KCQkJCQlpZiAoUmF5Q2FzdCgmbV9FbnRpdHkpLkNhc3QoKSkNCgkJCQkJew0KCQkJCQkJaWYgKG1fRW50aXR5LklzVmVoaWNsZSgpKQ0KCQkJCQkJew0KCQkJCQkJCW1fRW50aXR5LkFzPFZlaGljbGU+KCkuRml4KCk7DQoJCQkJCQl9DQoJCQkJCQllbHNlDQoJCQkJCQl7DQoJCQkJCQkJTm90aWZpY2F0aW9uczo6U2hvdygiQ3VzdG9tIFdlYXBvbiIsICJJbnZhbGlkIHZlaGljbGUuIiwgTm90aWZpY2F0aW9uVHlwZTo6V2FybmluZyk7DQoJCQkJCQl9DQoJCQkJCX0NCgkJCQl9DQoJCQl9DQoJCQlicmVhazsNCgkJfQ0KCQljYXNlIEN1c3RvbVdlYXBvbnM6OlZFSElDTEVfR1VOOg0KCQl7DQoJCQlzdGF0aWMgVElNRVIgdmVoaWNsZUd1blRpbWVyOw0KDQoJCQlpZiAoUEFEOjpJU19ESVNBQkxFRF9DT05UUk9MX1BSRVNTRUQoMCwgKGludClDb250cm9sbGVySW5wdXRzOjpJTlBVVF9BSU0pKQ0KCQkJew0KCQkJCWlmIChQQUQ6OklTX0RJU0FCTEVEX0NPTlRST0xfUFJFU1NFRCgwLCAoaW50KUNvbnRyb2xsZXJJbnB1dHM6OklOUFVUX0FUVEFDSykgJiYgdmVoaWNsZUd1blRpbWVyLkhhc1RpbWVQYXNzZWQoMTAwLCB0cnVlKSkNCgkJCQl7DQoJCQkJCWlmICghX1ZlaGljbGVHdW5Nb2RlbC5HZXRTdHJpbmcoKS5sZW5ndGgoKSkNCgkJCQkJew0KCQkJCQkJTm90aWZpY2F0aW9uczo6U2hvdygiQ3VzdG9tIFdlYXBvbiIsICJObyB2ZWhpY2xlIG1vZGVsIG5hbWUgcHJvdmlkZWQuIiwgTm90aWZpY2F0aW9uVHlwZTo6RXJyb3IpOw0KCQkJCQkJcmV0dXJuOw0KCQkJCQl9DQoNCgkJCQkJYXV0byBtb2RlbEhhc2ggPSBKb2FhdChfVmVoaWNsZUd1bk1vZGVsLkdldFN0cmluZygpKTsNCgkJCQkJaWYgKCFTVFJFQU1JTkc6OklTX01PREVMX0lOX0NESU1BR0UobW9kZWxIYXNoKSkNCgkJCQkJew0KCQkJCQkJTm90aWZpY2F0aW9uczo6U2hvdygiQ3VzdG9tIFdlYXBvbiIsICJJbnZhbGlkIHZlaGljbGUgbW9kZWwgbmFtZSBwcm92aWRlZC4iLCBOb3RpZmljYXRpb25UeXBlOjpFcnJvcik7DQoJCQkJCX0NCgkJCQkJZWxzZQ0KCQkJCQl7DQoJCQkJCQlWZWN0b3IzIGxvY2F0aW9uID0gQ0FNRVJBOjpHRVRfR0FNRVBMQVlfQ0FNX0NPT1JEKCk7DQoNCgkJCQkJCUZpYmVyUG9vbDo6UHVzaChbbG9jYXRpb24sIG1vZGVsSGFzaF0oKSB7DQoJCQkJCQkJY29uc3RleHByIGludCByb3RhdGlvbl9vcmRlciA9IDI7DQoJCQkJCQkJYXV0byByb3QgPSBDQU1FUkE6OkdFVF9HQU1FUExBWV9DQU1fUk9UKHJvdGF0aW9uX29yZGVyKTsNCg0KCQkJCQkJCWZsb2F0IHBpdGNoID0gTWF0aDo6RGVnVG9SYWQocm90LngpOyAvLyB2ZXJ0aWNhbA0KCQkJCQkJCS8vZmxvYXQgcm9sbCA9IHJvdC55Ow0KCQkJCQkJCWZsb2F0IHlhdyA9IE1hdGg6OkRlZ1RvUmFkKHJvdC56KTsgLy8gaG9yaXpvbnRhbA0KDQoJCQkJCQkJVmVjdG9yMyBmb3J3YXJkey1zaW4oeWF3KSAqIGNvcyhwaXRjaCksIGNvcyh5YXcpICogY29zKHBpdGNoKSwgc2luKHBpdGNoKX07DQoJCQkJCQkJVmVjdG9yMyBzcGF3bkxvYyA9IGxvY2F0aW9uOw0KDQoJCQkJCQkJc3Bhd25Mb2MueCArPSBmb3J3YXJkLnggKiAxMC5mOw0KCQkJCQkJCXNwYXduTG9jLnkgKz0gZm9yd2FyZC55ICogMTAuZjsNCgkJCQkJCQlzcGF3bkxvYy56ICs9IGZvcndhcmQueiAqIDEwLmY7DQoNCgkJCQkJCQlhdXRvIHZlaCA9IFZlaGljbGU6OkNyZWF0ZShtb2RlbEhhc2gsIHNwYXduTG9jLCBTZWxmOjpHZXRQZWQoKS5HZXRIZWFkaW5nKCksIGZhbHNlKTsNCg0KCQkJCQkJCVZlY3RvcjMgdmVsb2NpdHl7Zm9yd2FyZC54ICogMTUwLmYsIGZvcndhcmQueSAqIDE1MC5mLCBmb3J3YXJkLnogKiAxNTAuZn07DQoNCgkJCQkJCQl2ZWguU2V0Um90YXRpb24ocm90LCByb3RhdGlvbl9vcmRlcik7DQoJCQkJCQkJdmVoLlNldFZlbG9jaXR5KHZlbG9jaXR5KTsNCg0KCQkJCQkJCWF1dG8gdmVoSGFuZGxlID0gdmVoLkdldEhhbmRsZSgpOw0KCQkJCQkJCUVOVElUWTo6U0VUX1ZFSElDTEVfQVNfTk9fTE9OR0VSX05FRURFRCgmdmVoSGFuZGxlKTsNCgkJCQkJCX0pOw0KCQkJCQl9DQoNCgkJCQkJdmVoaWNsZUd1blRpbWVyLlJlc2V0KHRydWUpOw0KCQkJCX0NCgkJCX0NCgkJCWJyZWFrOw0KCQl9DQoJCWNhc2UgQ3VzdG9tV2VhcG9uczo6VEVMRVBPUlRfR1VOOg0KCQl7DQoJCQlpZiAoUEFEOjpJU19ESVNBQkxFRF9DT05UUk9MX1BSRVNTRUQoMCwgKGludClDb250cm9sbGVySW5wdXRzOjpJTlBVVF9BSU0pKQ0KCQkJew0KCQkJCWlmIChQQUQ6OklTX0RJU0FCTEVEX0NPTlRST0xfSlVTVF9SRUxFQVNFRCgwLCAoaW50KUNvbnRyb2xsZXJJbnB1dHM6OklOUFVUX0FUVEFDSykpDQoJCQkJew0KCQkJCQlWZWN0b3IzIGNvb3JkczsNCg0KCQkJCQlpZiAoUmF5Q2FzdCgmbV9FbnRpdHksICZjb29yZHMpLkNhc3QoKSkNCgkJCQkJew0KCQkJCQkJaWYgKG1fRW50aXR5LklzVmVoaWNsZSgpKQ0KCQkJCQkJew0KCQkJCQkJCVNlbGY6OkdldFBlZCgpLlNldEluVmVoaWNsZShtX0VudGl0eS5BczxWZWhpY2xlPigpLCAtMik7DQoJCQkJCQl9DQoJCQkJCQllbHNlDQoJCQkJCQl7DQoJCQkJCQkJaWYgKFNlbGY6OkdldFZlaGljbGUoKSkNCgkJCQkJCQkJVEFTSzo6Q0xFQVJfUEVEX1RBU0tTX0lNTUVESUFURUxZKFNlbGY6OkdldFBlZCgpLkdldEhhbmRsZSgpKTsNCg0KCQkJCQkJCVNlbGY6OkdldFBlZCgpLlRlbGVwb3J0VG8oY29vcmRzKTsNCgkJCQkJCX0NCgkJCQkJfQ0KCQkJCX0NCgkJCX0NCgkJCWJyZWFrOw0KCQl9DQoJCWNhc2UgQ3VzdG9tV2VhcG9uczo6UEFJTlRfR1VOOg0KCQl7DQoJCQlzdGF0aWMgQ29sb3IgcGFpbnRHdW5Db2xvcjsNCgkJCUNvbG9yIGNvbG9yOw0KDQoJCQlpZiAoX1BhaW50R3VuUmFpbmJvd0NvbG9yRW5hYmxlZC5HZXRTdGF0ZSgpKQ0KCQkJew0KCQkJCVJhaW5ib3dDb2xvcihwYWludEd1bkNvbG9yLCBfUGFpbnRHdW5SYWluYm93Q29sb3JTcGVlZC5HZXRTdGF0ZSgpLCBzdGF0aWNfY2FzdDxSYWluYm93Q29sb3JTdHlsZT4oX1BhaW50R3VuUmFpbmJvd0NvbG9yU3R5bGUuR2V0U3RhdGUoKSkpOw0KCQkJCWNvbG9yID0gQ29sb3IocGFpbnRHdW5Db2xvci5yIC8gMjU1LmYsIHBhaW50R3VuQ29sb3IuZyAvIDI1NS5mLCBwYWludEd1bkNvbG9yLmIgLyAyNTUuZiwgcGFpbnRHdW5Db2xvci5hIC8gMjU1LmYpOw0KCQkJfQ0KCQkJZWxzZQ0KCQkJew0KCQkJCWNvbG9yID0gQ29sb3IoX1BhaW50R3VuQ29sb3IuR2V0U3RhdGUoKSk7DQoJCQl9DQoNCgkJCWlmIChQQUQ6OklTX0RJU0FCTEVEX0NPTlRST0xfUFJFU1NFRCgwLCAoaW50KUNvbnRyb2xsZXJJbnB1dHM6OklOUFVUX0FJTSkpDQoJCQl7DQoJCQkJaWYgKFBBRDo6SVNfRElTQUJMRURfQ09OVFJPTF9QUkVTU0VEKDAsIChpbnQpQ29udHJvbGxlcklucHV0czo6SU5QVVRfQVRUQUNLKSkNCgkJCQl7DQoJCQkJCVZlY3RvcjMgY29vcmRzOw0KDQoJCQkJCWlmIChSYXlDYXN0KCZjb29yZHMpLkNhc3QoKSkNCgkJCQkJew0KCQkJCQkJR1JBUEhJQ1M6OkFERF9ERUNBTCgoaW50KURlY2FsVHlwZXM6OnNwbGF0dGVyc19wYWludCwNCgkJCQkJCQljb29yZHMueCwNCgkJCQkJCQljb29yZHMueSwNCgkJCQkJCQljb29yZHMueiwNCgkJCQkJCQkwLCAgLy90cnVlDQoJCQkJCQkJMCwgIC8vdHJ1ZQ0KCQkJCQkJCS0xLCAvL3RydWUNCgkJCQkJCQkwLA0KCQkJCQkJCTEuZiwNCgkJCQkJCQkwLmYsICAvLyBhbHdheXMgMA0KCQkJCQkJCTAuNWYsIC8vc2l6ZSB4DQoJCQkJCQkJMC40ZiwgLy9zaXplIHkNCgkJCQkJCQljb2xvci5yLA0KCQkJCQkJCWNvbG9yLmcsDQoJCQkJCQkJY29sb3IuYiwNCgkJCQkJCQljb2xvci5hLA0KCQkJCQkJCS0xLA0KCQkJCQkJCXRydWUsDQoJCQkJCQkJZmFsc2UsDQoJCQkJCQkJZmFsc2UpOw0KCQkJCQl9DQoJCQkJfQ0KCQkJfQ0KCQkJYnJlYWs7DQoJCX0NCgkJZGVmYXVsdDogYnJlYWs7DQoJCX0NCgl9DQp9
+#include "CustomWeapon.hpp"
+#include "core/backend/FiberPool.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "core/frontend/Notifications.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Object.hpp"
+#include "types/entity/DecalTypes.hpp"
+#include "types/script/Timer.hpp"
+#include "game/gta/RayCast.hpp"
+
+namespace YimMenu::Features
+{
+	void CustomWeapon::OnTick()
+	{
+		bool isCustomWeaponActionAllowed = !_CustomWeaponEnabledOnWeaponOut.GetState() || WEAPON::IS_PED_ARMED(Self::GetPed().GetHandle(), 4 | 2);
+
+		if (!isCustomWeaponActionAllowed)
+			return;
+
+		CustomWeapons selectedWeaponType = static_cast<CustomWeapons>(_CustomWeaponType.GetState());
+
+		for (const auto& control : attackControls)
+			PAD::DISABLE_CONTROL_ACTION(0, static_cast<int>(control), true);
+
+		Entity m_Entity{nullptr};
+		
+		switch (selectedWeaponType)
+		{
+		case CustomWeapons::CAGE_GUN:
+		{
+			if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_AIM))
+			{
+				if (PAD::IS_DISABLED_CONTROL_JUST_RELEASED(0, (int)ControllerInputs::INPUT_ATTACK))
+				{
+					FiberPool::Push([=]() mutable {
+						if (RayCast(&m_Entity).Cast())
+						{
+							if (m_Entity.IsPed())
+							{
+								auto location = m_Entity.GetPosition();
+								location.z -= 1.0f;
+
+								Object::Create("prop_gold_cont_01"_J, location);
+							}
+							else
+							{
+								Notifications::Show("Custom Weapon", "Entity is not a ped.", NotificationType::Warning);
+							}
+						}
+					});
+				}
+			}
+			break;
+		}
+		case CustomWeapons::DELETE_GUN:
+		{
+			if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_AIM))
+			{
+				if (PAD::IS_DISABLED_CONTROL_JUST_RELEASED(0, (int)ControllerInputs::INPUT_ATTACK))
+				{
+					if (RayCast(&m_Entity).Cast())
+					{
+						if (m_Entity.IsPed() && m_Entity.IsPlayer())
+							Notifications::Show("Custom Weapon", "Player entity cannot be deleted.", NotificationType::Warning);
+						else
+						{
+							auto location = m_Entity.GetPosition();
+							auto distance = Self::GetPed().GetPosition().GetDistance(location);
+
+							if (distance > 500)
+								Notifications::Show("Custom Weapon", "Entity is too far.", NotificationType::Warning);
+							else
+								m_Entity.Delete();
+						}
+					}
+				}
+			}
+			break;
+		}
+		case CustomWeapons::GRAVITY_GUN:
+		{
+			static std::vector<Entity> entities;
+			static Vector3 location;
+			static Vector3 entityPos;
+			static float distance;
+			static constexpr double multiplier = 3.0;
+			static const int scroll = 0;
+
+			auto ApplyVelocity = [](Entity entity) {
+				if (entity.IsValid())
+				{
+					if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_WEAPON_WHEEL_NEXT))
+						distance -= 5;
+					if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_WEAPON_WHEEL_PREV))
+						distance += 5;
+
+					if (!entity.RequestControl(0))
+						return;
+
+					entity.SetCollision(false);
+
+					entityPos = entity.GetPosition();
+
+					Vector3 rot = CAMERA::GET_GAMEPLAY_CAM_ROT(2);
+					float pitch = Math::DegToRad(rot.x); // vertical
+					// float roll = rot.y;
+					float yaw = Math::DegToRad(rot.z + 90); // horizontal
+
+					Vector3 velocity;
+
+					velocity.x = location.x + (distance * cos(pitch) * cos(yaw)) - entityPos.x;
+					velocity.y = location.y + (distance * sin(yaw) * cos(pitch)) - entityPos.y;
+					velocity.z = location.z + (distance * sin(pitch)) - entityPos.z;
+
+					velocity.x *= (float)multiplier;
+					velocity.y *= (float)multiplier;
+					velocity.z *= (float)multiplier;
+
+					entity.SetVelocity(velocity);
+					entity.SetAlpha(105);
+				}
+			};
+
+			FiberPool::Push([=]() mutable {
+				if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_AIM))
+				{
+					location = Self::GetPed().GetPosition();
+
+					if (PAD::IS_DISABLED_CONTROL_JUST_PRESSED(0, (int)ControllerInputs::INPUT_ATTACK))
+					{
+						if (RayCast(&m_Entity).Cast())
+						{
+							auto entityHandle = m_Entity.GetHandle();
+
+							if (m_Entity.IsPed() && m_Entity.IsPlayer())
+							{
+								Notifications::Show("Custom Weapon", "Gravity gun cannot be applied on player entity.", NotificationType::Warning);
+							}
+							else
+							{
+								const auto tempDistance = m_Entity.GetPosition().GetDistance(location);
+
+								if (entities.size() == 0)
+								{
+									distance = tempDistance;
+								}
+
+								if (tempDistance > 500)
+								{
+									Notifications::Show("Custom Weapon", "Entity is too far.", NotificationType::Warning);
+								}
+								else
+								{
+									if (m_Entity.RequestControl(0) && m_Entity.IsPed() && !PED::IS_PED_RAGDOLL(entityHandle))
+									{
+										TASK::SET_HIGH_FALL_TASK(entityHandle, 0, 0, 0);
+									}
+
+									entities.push_back(m_Entity);
+								}
+							}
+						}
+					}
+
+					if (entities.size() > 0)
+					{
+						for (const auto& entity : entities)
+						{
+							ApplyVelocity(entity);
+						}
+					}
+				}
+				else if (entities.size() > 0)
+				{
+					for (Entity& entity : entities)
+					{
+						if (entity.RequestControl(0))
+						{
+							if (_GravityGunLaunchOnRelease.GetState())
+							{
+								distance += 100;
+								ApplyVelocity(entity);
+							}
+
+							entity.SetCollision(true);
+							entity.ResetAlpha();
+						}
+					}
+
+					entities.clear();
+				}
+			});
+			break;
+		}
+		case CustomWeapons::STEAL_VEHICLE_GUN:
+		{
+			if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_AIM))
+			{
+				if (PAD::IS_DISABLED_CONTROL_JUST_RELEASED(0, (int)ControllerInputs::INPUT_ATTACK))
+				{
+					if (RayCast(&m_Entity).Cast())
+					{
+						auto entityHandle = m_Entity.GetHandle();
+
+						if (m_Entity.IsVehicle())
+						{
+							for (size_t i = 0; i < 8 && !m_Entity.As<Vehicle>().IsSeatFree(-1); i++)
+							{
+								const auto ped = VEHICLE::GET_PED_IN_VEHICLE_SEAT(entityHandle, -1, 0);
+
+								if (PED::IS_PED_A_PLAYER(ped))
+									return
+
+								TASK::CLEAR_PED_TASKS_IMMEDIATELY(ped);
+							}
+
+							Self::GetPed().SetInVehicle(m_Entity.As<Vehicle>(), -1);
+						}
+						else
+						{
+							Notifications::Show("Custom Weapon", "Invalid vehicle.", NotificationType::Warning);
+						}
+					}
+				}
+			}
+			break;
+		}
+		case CustomWeapons::REPAIR_GUN:
+		{
+			if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_AIM))
+			{
+				if (PAD::IS_DISABLED_CONTROL_JUST_RELEASED(0, (int)ControllerInputs::INPUT_ATTACK))
+				{
+					if (RayCast(&m_Entity).Cast())
+					{
+						if (m_Entity.IsVehicle())
+						{
+							m_Entity.As<Vehicle>().Fix();
+						}
+						else
+						{
+							Notifications::Show("Custom Weapon", "Invalid vehicle.", NotificationType::Warning);
+						}
+					}
+				}
+			}
+			break;
+		}
+		case CustomWeapons::VEHICLE_GUN:
+		{
+			static TIMER vehicleGunTimer;
+
+			if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_AIM))
+			{
+				if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_ATTACK) && vehicleGunTimer.HasTimePassed(100, true))
+				{
+					if (!_VehicleGunModel.GetString().length())
+					{
+						Notifications::Show("Custom Weapon", "No vehicle model name provided.", NotificationType::Error);
+						return;
+					}
+
+					auto modelHash = Joaat(_VehicleGunModel.GetString());
+					if (!STREAMING::IS_MODEL_IN_CDIMAGE(modelHash))
+					{
+						Notifications::Show("Custom Weapon", "Invalid vehicle model name provided.", NotificationType::Error);
+					}
+					else
+					{
+						Vector3 location = CAMERA::GET_GAMEPLAY_CAM_COORD();
+
+						FiberPool::Push([location, modelHash]() {
+							constexpr int rotation_order = 2;
+							auto rot = CAMERA::GET_GAMEPLAY_CAM_ROT(rotation_order);
+
+							float pitch = Math::DegToRad(rot.x); // vertical
+							//float roll = rot.y;
+							float yaw = Math::DegToRad(rot.z); // horizontal
+
+							Vector3 forward{-sin(yaw) * cos(pitch), cos(yaw) * cos(pitch), sin(pitch)};
+							Vector3 spawnLoc = location;
+
+							spawnLoc.x += forward.x * 10.f;
+							spawnLoc.y += forward.y * 10.f;
+							spawnLoc.z += forward.z * 10.f;
+
+							auto veh = Vehicle::Create(modelHash, spawnLoc, Self::GetPed().GetHeading(), false);
+
+							Vector3 velocity{forward.x * 150.f, forward.y * 150.f, forward.z * 150.f};
+
+							veh.SetRotation(rot, rotation_order);
+							veh.SetVelocity(velocity);
+
+							auto vehHandle = veh.GetHandle();
+							ENTITY::SET_VEHICLE_AS_NO_LONGER_NEEDED(&vehHandle);
+						});
+					}
+
+					vehicleGunTimer.Reset(true);
+				}
+			}
+			break;
+		}
+		case CustomWeapons::TELEPORT_GUN:
+		{
+			if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_AIM))
+			{
+				if (PAD::IS_DISABLED_CONTROL_JUST_RELEASED(0, (int)ControllerInputs::INPUT_ATTACK))
+				{
+					Vector3 coords;
+
+					if (RayCast(&m_Entity, &coords).Cast())
+					{
+						if (m_Entity.IsVehicle())
+						{
+							Self::GetPed().SetInVehicle(m_Entity.As<Vehicle>(), -2);
+						}
+						else
+						{
+							if (Self::GetVehicle())
+								TASK::CLEAR_PED_TASKS_IMMEDIATELY(Self::GetPed().GetHandle());
+
+							Self::GetPed().TeleportTo(coords);
+						}
+					}
+				}
+			}
+			break;
+		}
+		case CustomWeapons::PAINT_GUN:
+		{
+			static Color paintGunColor;
+			Color color;
+
+			if (_PaintGunRainbowColorEnabled.GetState())
+			{
+				RainbowColor(paintGunColor, _PaintGunRainbowColorSpeed.GetState(), static_cast<RainbowColorStyle>(_PaintGunRainbowColorStyle.GetState()));
+				color = Color(paintGunColor.r / 255.f, paintGunColor.g / 255.f, paintGunColor.b / 255.f, paintGunColor.a / 255.f);
+			}
+			else
+			{
+				color = Color(_PaintGunColor.GetState());
+			}
+
+			if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_AIM))
+			{
+				if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_ATTACK))
+				{
+					Vector3 coords;
+
+					if (RayCast(&coords).Cast())
+					{
+						GRAPHICS::ADD_DECAL((int)DecalTypes::splatters_paint,
+							coords.x,
+							coords.y,
+							coords.z,
+							0,  //true
+							0,  //true
+							-1, //true
+							0,
+							1.f,
+							0.f,  // always 0
+							0.5f, //size x
+							0.4f, //size y
+							color.r,
+							color.g,
+							color.b,
+							color.a,
+							-1,
+							true,
+							false,
+							false);
+					}
+				}
+			}
+			break;
+		}
+		default: break;
+		}
+	}
+}

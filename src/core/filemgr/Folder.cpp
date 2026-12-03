@@ -1,1 +1,20 @@
-I2luY2x1ZGUgIkZvbGRlci5ocHAiDQojaW5jbHVkZSAiRmlsZU1nci5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJRm9sZGVyOjpGb2xkZXIoY29uc3Qgc3RkOjpmaWxlc3lzdGVtOjpwYXRoJiBwYXRoKSA6DQoJICAgIEJhc2VPYmoocGF0aCkNCgl7DQoJfQ0KDQoJRmlsZSBGb2xkZXI6OkdldEZpbGUoc3RkOjpmaWxlc3lzdGVtOjpwYXRoIGZpbGVfcGF0aCkgY29uc3QNCgl7DQoJCWlmIChmaWxlX3BhdGguaXNfYWJzb2x1dGUoKSkNCgkJCXRocm93IHN0ZDo6aW52YWxpZF9hcmd1bWVudCgiZm9sZGVyI2dldF9maWxlIHJlcXVpcmVzIGEgcmVsYXRpdmUgcGF0aC4iKTsNCgkJaWYgKGZpbGVfcGF0aC5zdHJpbmcoKS5jb250YWlucygiLi4iKSkNCgkJCXRocm93IHN0ZDo6aW52YWxpZF9hcmd1bWVudCgiUmVsYXRpdmUgcGF0aCB0cmF2ZXJzYWwgaXMgbm90IGFsbG93ZWQsIHJlZnJhaW4gZnJvbSB1c2luZyBcIi4uXCIgaW4gZmlsZSBwYXRocy4iKTsNCg0KCQlyZXR1cm4gRmlsZShtX1BhdGggLyBmaWxlX3BhdGgpOw0KCX0NCn0=
+#include "Folder.hpp"
+#include "FileMgr.hpp"
+
+namespace YimMenu
+{
+	Folder::Folder(const std::filesystem::path& path) :
+	    BaseObj(path)
+	{
+	}
+
+	File Folder::GetFile(std::filesystem::path file_path) const
+	{
+		if (file_path.is_absolute())
+			throw std::invalid_argument("folder#get_file requires a relative path.");
+		if (file_path.string().contains(".."))
+			throw std::invalid_argument("Relative path traversal is not allowed, refrain from using \"..\" in file paths.");
+
+		return File(m_Path / file_path);
+	}
+}

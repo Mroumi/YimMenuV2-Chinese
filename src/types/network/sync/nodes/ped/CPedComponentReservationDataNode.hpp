@@ -1,1 +1,11 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3N5bmMvQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlLmhwcCINCg0KY2xhc3MgQ1BlZENvbXBvbmVudFJlc2VydmF0aW9uRGF0YU5vZGUgOiBDU3luY0RhdGFOb2RlSW5mcmVxdWVudA0Kew0KcHVibGljOg0KCXVpbnQzMl90IG1fTnVtUGVkc1VzaW5nQ29tcG9uZW50OyAgLy8weDAwQzANCgl1aW50MTZfdCBtX1BlZHNVc2luZ0NvbXBvbmVudFszMl07IC8vMHgwMEM0DQp9OyAvL1NpemU6IDB4MDBDOA0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ1BlZENvbXBvbmVudFJlc2VydmF0aW9uRGF0YU5vZGUpID09IDB4MTA4KTsNCg==
+#pragma once
+#include <cstdint>
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CPedComponentReservationDataNode : CSyncDataNodeInfrequent
+{
+public:
+	uint32_t m_NumPedsUsingComponent;  //0x00C0
+	uint16_t m_PedsUsingComponent[32]; //0x00C4
+}; //Size: 0x00C8
+static_assert(sizeof(CPedComponentReservationDataNode) == 0x108);

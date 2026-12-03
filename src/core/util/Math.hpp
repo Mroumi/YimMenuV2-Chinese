@@ -1,1 +1,21 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvcmFnZS92ZWN0b3IuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudTo6TWF0aA0Kew0KCWlubGluZSBmbG9hdCBEZWdUb1JhZChmbG9hdCBkZWcpDQoJew0KCQlkb3VibGUgcmFkaWFuID0gKDMuMTQxNTkyNjUzNTkgLyAxODApICogZGVnOw0KCQlyZXR1cm4gc3RhdGljX2Nhc3Q8ZmxvYXQ+KHJhZGlhbik7DQoJfQ0KDQoJaW5saW5lIHJhZ2U6OmZ2ZWN0b3IzIFJvdGF0aW9uVG9EaXJlY3Rpb24ocmFnZTo6ZnZlY3RvcjMgcm90YXRpb24pDQoJew0KCQlmbG9hdCB4ID0gRGVnVG9SYWQocm90YXRpb24ueCk7DQoJCWZsb2F0IHogPSBEZWdUb1JhZChyb3RhdGlvbi56KTsNCg0KCQlmbG9hdCBudW0gPSBhYnMoY29zKHgpKTsNCg0KCQlyZXR1cm4gcmFnZTo6ZnZlY3RvcjN7c3RhdGljX2Nhc3Q8ZmxvYXQ+KC1zaW4oeikgKiBudW0pLCBzdGF0aWNfY2FzdDxmbG9hdD4oY29zKHopICogbnVtKSwgc3RhdGljX2Nhc3Q8ZmxvYXQ+KHNpbih4KSl9Ow0KCX0NCn0=
+#pragma once
+#include "types/rage/vector.hpp"
+
+namespace YimMenu::Math
+{
+	inline float DegToRad(float deg)
+	{
+		double radian = (3.14159265359 / 180) * deg;
+		return static_cast<float>(radian);
+	}
+
+	inline rage::fvector3 RotationToDirection(rage::fvector3 rotation)
+	{
+		float x = DegToRad(rotation.x);
+		float z = DegToRad(rotation.z);
+
+		float num = abs(cos(x));
+
+		return rage::fvector3{static_cast<float>(-sin(z) * num), static_cast<float>(cos(z) * num), static_cast<float>(sin(x))};
+	}
+}

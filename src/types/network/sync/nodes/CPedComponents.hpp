@@ -1,1 +1,44 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCg0KY2xhc3MgQ1BlZENvbXBvbmVudHMNCnsNCnB1YmxpYzoNCgl1aW50MzJfdCBtX0NvbXBvbmVudEJpdHNldDsgLy8weDANCgljaGFyIHBhZF8weDRbNF07ICAgICAgICAgICAgLy8weDQNCgl1aW50MzJfdCB1bmtfMHg4WzEyXTsgICAgICAgLy8weDgNCgl1aW50MzJfdCBtX0RyYXdhYmxlc1sxMl07ICAgLy8weDM4DQoJdWludDMyX3QgbV9UZXh0dXJlc1sxMl07ICAgIC8vMHg2OA0KCXVpbnQzMl90IG1fUGFsZXR0ZXNbMTJdOyAgICAvLzB4OTgNCg0KCWlubGluZSB1aW50MzJfdCBHZXREcmF3YWJsZShpbnQgaW5kZXgpIGNvbnN0DQoJew0KCQlpZiAobV9Db21wb25lbnRCaXRzZXQgJiAoMSA8PCBpbmRleCkpDQoJCXsNCgkJCXJldHVybiBtX0RyYXdhYmxlc1tpbmRleF07DQoJCX0NCg0KCQlyZXR1cm4gMDsNCgl9DQoNCglpbmxpbmUgdWludDMyX3QgR2V0VGV4dHVyZShpbnQgaW5kZXgpIGNvbnN0DQoJew0KCQlpZiAobV9Db21wb25lbnRCaXRzZXQgJiAoMSA8PCBpbmRleCkpDQoJCXsNCgkJCXJldHVybiBtX1RleHR1cmVzW2luZGV4XTsNCgkJfQ0KDQoJCXJldHVybiAwOw0KCX0NCg0KCWlubGluZSB1aW50MzJfdCBHZXRQYWxldHRlKGludCBpbmRleCkgY29uc3QNCgl7DQoJCWlmIChtX0NvbXBvbmVudEJpdHNldCAmICgxIDw8IGluZGV4KSkNCgkJew0KCQkJcmV0dXJuIG1fUGFsZXR0ZXNbaW5kZXhdOw0KCQl9DQoNCgkJcmV0dXJuIDA7DQoJfQ0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKENQZWRDb21wb25lbnRzKSA9PSAweEM4KTs=
+#pragma once
+#include <cstdint>
+
+class CPedComponents
+{
+public:
+	uint32_t m_ComponentBitset; //0x0
+	char pad_0x4[4];            //0x4
+	uint32_t unk_0x8[12];       //0x8
+	uint32_t m_Drawables[12];   //0x38
+	uint32_t m_Textures[12];    //0x68
+	uint32_t m_Palettes[12];    //0x98
+
+	inline uint32_t GetDrawable(int index) const
+	{
+		if (m_ComponentBitset & (1 << index))
+		{
+			return m_Drawables[index];
+		}
+
+		return 0;
+	}
+
+	inline uint32_t GetTexture(int index) const
+	{
+		if (m_ComponentBitset & (1 << index))
+		{
+			return m_Textures[index];
+		}
+
+		return 0;
+	}
+
+	inline uint32_t GetPalette(int index) const
+	{
+		if (m_ComponentBitset & (1 << index))
+		{
+			return m_Palettes[index];
+		}
+
+		return 0;
+	}
+};
+static_assert(sizeof(CPedComponents) == 0xC8);

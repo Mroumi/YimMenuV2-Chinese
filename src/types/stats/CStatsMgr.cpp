@@ -1,1 +1,17 @@
-I2luY2x1ZGUgIkNTdGF0c01nci5ocHAiDQoNCnNTdGF0RGF0YSogQ1N0YXRzTWdyOjpHZXRTdGF0KHN0ZDo6dWludDMyX3Qgc3RhdCkNCnsNCglhdXRvIHJlcyA9IGJzZWFyY2goJnN0YXQsIG1fU3RhdHMuYmVnaW4oKSwgbV9TdGF0cy5zaXplKCksIHNpemVvZihzU3RhdE1hcCksIFtdKGNvbnN0IHZvaWQqIGExLCBjb25zdCB2b2lkKiBhMikgew0KCQlhdXRvIHYyID0gKihzdGQ6OnVpbnQzMl90KilhMSA8ICooc3RkOjp1aW50MzJfdCopYTI7DQoJCWF1dG8gdjMgPSAqKHN0ZDo6dWludDMyX3QqKWExICE9ICooc3RkOjp1aW50MzJfdCopYTI7DQoJCWlmICghdjIpDQoJCQlyZXR1cm4gKGludCl2MzsNCgkJcmV0dXJuIC0xOw0KCX0pOw0KDQoJaWYgKHJlcykNCgkJcmV0dXJuIHJlaW50ZXJwcmV0X2Nhc3Q8c1N0YXRNYXAqPihyZXMpLT5tX0RhdGE7DQoNCglyZXR1cm4gbnVsbHB0cjsNCn0NCg==
+#include "CStatsMgr.hpp"
+
+sStatData* CStatsMgr::GetStat(std::uint32_t stat)
+{
+	auto res = bsearch(&stat, m_Stats.begin(), m_Stats.size(), sizeof(sStatMap), [](const void* a1, const void* a2) {
+		auto v2 = *(std::uint32_t*)a1 < *(std::uint32_t*)a2;
+		auto v3 = *(std::uint32_t*)a1 != *(std::uint32_t*)a2;
+		if (!v2)
+			return (int)v3;
+		return -1;
+	});
+
+	if (res)
+		return reinterpret_cast<sStatMap*>(res)->m_Data;
+
+	return nullptr;
+}

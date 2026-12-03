@@ -1,1 +1,253 @@
-I2luY2x1ZGUgImNvcmUvbWVtb3J5L0J5dGVQYXRjaGVzLmhwcCINCiNpbmNsdWRlICJjb3JlL21lbW9yeS9Qb2ludGVyQ2FsY3VsYXRvci5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhTGlicmFyeS5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhU2NyaXB0LmhwcCINCiNpbmNsdWRlICJjb3JlL3NjcmlwdGluZy9MdWFVdGlscy5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51OjpMdWENCnsNCglzdHJ1Y3QgTHVhUGF0Y2gNCgl7DQoJCUJ5dGVQYXRjaCBwYXRjaDsNCgl9Ow0KDQoJY2xhc3MgUG9pbnRlckJpbmRpbmcgOiBMdWFMaWJyYXJ5DQoJew0KCQl1c2luZyBMdWFMaWJyYXJ5OjpMdWFMaWJyYXJ5Ow0KDQoJCXN0YXRpYyBQb2ludGVyQ2FsY3VsYXRvciYgU2VsZihsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlyZXR1cm4gR2V0T2JqZWN0PFBvaW50ZXJDYWxjdWxhdG9yPihzdGF0ZSwgMSk7DQoJCX0NCg0KCQlzdGF0aWMgdm9pZCBHdWFyZE51bGwobHVhX1N0YXRlKiBzdGF0ZSwgY29uc3QgUG9pbnRlckNhbGN1bGF0b3ImIHBjKQ0KCQl7DQoJCQlpZiAoIXBjKQ0KCQkJCWx1YUxfZXJyb3Ioc3RhdGUsICJhdHRlbXB0IHRvIGFjY2VzcyBhIG51bGwgcG9pbnRlciIpOw0KCQl9DQoNCgkJc3RhdGljIGludCBOZXcobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJaW50IGlkeCAgID0gbHVhX2lzdGFibGUoc3RhdGUsIDEpID8gMiA6IDE7DQoJCQlhdXRvIGFkZHIgPSBzdGF0aWNfY2FzdDxzdGQ6OnVpbnRwdHJfdD4obHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIGlkeCkpOw0KCQkJUHVzaE9iamVjdDxQb2ludGVyQ2FsY3VsYXRvcj4oc3RhdGUsIFBvaW50ZXJDYWxjdWxhdG9yKGFkZHIpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRBZGRyZXNzKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWx1YV9wdXNoaW50ZWdlcihzdGF0ZSwgc3RhdGljX2Nhc3Q8bHVhX0ludGVnZXI+KFNlbGYoc3RhdGUpLkFzPHN0ZDo6dWludHB0cl90PigpKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU2V0QWRkcmVzcyhsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlhdXRvJiBwYyAgPSBTZWxmKHN0YXRlKTsNCgkJCWF1dG8gYWRkciA9IHN0YXRpY19jYXN0PHN0ZDo6dWludHB0cl90PihsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgMikpOw0KCQkJcGMuflBvaW50ZXJDYWxjdWxhdG9yKCk7DQoJCQluZXcgKCZwYykgUG9pbnRlckNhbGN1bGF0b3IoYWRkcik7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgSXNOdWxsKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWx1YV9wdXNoYm9vbGVhbihzdGF0ZSwgIXN0YXRpY19jYXN0PGJvb2w+KFNlbGYoc3RhdGUpKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgSXNWYWxpZChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIHN0YXRpY19jYXN0PGJvb2w+KFNlbGYoc3RhdGUpKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgQWRkKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8mIHBjICAgPSBTZWxmKHN0YXRlKTsNCgkJCWF1dG8gb2Zmc2V0ID0gc3RhdGljX2Nhc3Q8c3RkOjpwdHJkaWZmX3Q+KGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAyKSk7DQoJCQlQdXNoT2JqZWN0PFBvaW50ZXJDYWxjdWxhdG9yPihzdGF0ZSwgcGMuQWRkKG9mZnNldCkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFN1YihsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlhdXRvJiBwYyAgID0gU2VsZihzdGF0ZSk7DQoJCQlhdXRvIG9mZnNldCA9IHN0YXRpY19jYXN0PHN0ZDo6cHRyZGlmZl90PihsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgMikpOw0KCQkJUHVzaE9iamVjdDxQb2ludGVyQ2FsY3VsYXRvcj4oc3RhdGUsIHBjLlN1YihvZmZzZXQpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBSaXAobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJYXV0byYgcGMgICA9IFNlbGYoc3RhdGUpOw0KCQkJR3VhcmROdWxsKHN0YXRlLCBwYyk7DQoJCQlhdXRvIG9mZnNldCA9IHN0YXRpY19jYXN0PHN0ZDo6cHRyZGlmZl90PihsdWFMX29wdGludGVnZXIoc3RhdGUsIDIsIDApKTsNCgkJCVB1c2hPYmplY3Q8UG9pbnRlckNhbGN1bGF0b3I+KHN0YXRlLCBwYy5SaXAoKS5BZGQob2Zmc2V0KSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgRGVyZWYobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJYXV0byYgcGMgPSBTZWxmKHN0YXRlKTsNCgkJCUd1YXJkTnVsbChzdGF0ZSwgcGMpOw0KCQkJUHVzaE9iamVjdDxQb2ludGVyQ2FsY3VsYXRvcj4oc3RhdGUsIFBvaW50ZXJDYWxjdWxhdG9yKHBjLkFzPHN0ZDo6dWludHB0cl90Jj4oKSkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQl0ZW1wbGF0ZTx0eXBlbmFtZSBUPg0KCQlzdGF0aWMgaW50IEdldEludChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlhdXRvJiBwYyA9IFNlbGYoc3RhdGUpOw0KCQkJR3VhcmROdWxsKHN0YXRlLCBwYyk7DQoJCQlsdWFfcHVzaGludGVnZXIoc3RhdGUsIHN0YXRpY19jYXN0PGx1YV9JbnRlZ2VyPihwYy5BczxUJj4oKSkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQl0ZW1wbGF0ZTx0eXBlbmFtZSBUPg0KCQlzdGF0aWMgaW50IFNldEludChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlhdXRvJiBwYyA9IFNlbGYoc3RhdGUpOw0KCQkJR3VhcmROdWxsKHN0YXRlLCBwYyk7DQoJCQlwYy5BczxUJj4oKSA9IHN0YXRpY19jYXN0PFQ+KGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAyKSk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgR2V0RmxvYXQobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJYXV0byYgcGMgPSBTZWxmKHN0YXRlKTsNCgkJCUd1YXJkTnVsbChzdGF0ZSwgcGMpOw0KCQkJbHVhX3B1c2hudW1iZXIoc3RhdGUsIHBjLkFzPGZsb2F0Jj4oKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU2V0RmxvYXQobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJYXV0byYgcGMgPSBTZWxmKHN0YXRlKTsNCgkJCUd1YXJkTnVsbChzdGF0ZSwgcGMpOw0KCQkJcGMuQXM8ZmxvYXQmPigpID0gc3RhdGljX2Nhc3Q8ZmxvYXQ+KGx1YUxfY2hlY2tudW1iZXIoc3RhdGUsIDIpKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRTdHJpbmcobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJYXV0byYgcGMgPSBTZWxmKHN0YXRlKTsNCgkJCUd1YXJkTnVsbChzdGF0ZSwgcGMpOw0KCQkJbHVhX3B1c2hzdHJpbmcoc3RhdGUsIHBjLkFzPGNoYXIqPigpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBTZXRTdHJpbmcobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJYXV0byYgcGMgPSBTZWxmKHN0YXRlKTsNCgkJCUd1YXJkTnVsbChzdGF0ZSwgcGMpOw0KCQkJc3RkOjpzaXplX3QgbGVuID0gMDsNCgkJCWF1dG8gc3JjID0gQ2hlY2tTdHJpbmdTYWZlKHN0YXRlLCAyLCAmbGVuKTsNCgkJCXN0ZDo6bWVtY3B5KHBjLkFzPGNoYXIqPigpLCBzcmMsIGxlbiArIDEpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQl0ZW1wbGF0ZTx0eXBlbmFtZSBUPg0KCQlzdGF0aWMgaW50IFBhdGNoKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8mIHBjID0gU2VsZihzdGF0ZSk7DQoJCQlHdWFyZE51bGwoc3RhdGUsIHBjKTsNCgkJCVQgdmFsdWUgICA9IHN0YXRpY19jYXN0PFQ+KGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAyKSk7DQoJCQlhdXRvIHBhdGNoID0gQnl0ZVBhdGNoZXM6OkFkZChwYy5BczxUKj4oKSwgdmFsdWUpOw0KCQkJUHVzaE9iamVjdDxMdWFQYXRjaD4oc3RhdGUsIEx1YVBhdGNoe3N0ZDo6bW92ZShwYXRjaCl9KTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBHQyhsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlTZWxmKHN0YXRlKS5+UG9pbnRlckNhbGN1bGF0b3IoKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBQYXRjaEFwcGx5KGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUdldE9iamVjdDxMdWFQYXRjaD4oc3RhdGUsIDEpLnBhdGNoLT5BcHBseSgpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFBhdGNoUmVzdG9yZShsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlHZXRPYmplY3Q8THVhUGF0Y2g+KHN0YXRlLCAxKS5wYXRjaC0+UmVzdG9yZSgpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFBhdGNoR0MobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJR2V0T2JqZWN0PEx1YVBhdGNoPihzdGF0ZSwgMSkufkx1YVBhdGNoKCk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXZvaWQgUmVnaXN0ZXJQYXRjaFR5cGUobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhTF9uZXdtZXRhdGFibGUoc3RhdGUsICJsdWFfcGF0Y2giKTsNCgkJCXsNCgkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgUGF0Y2hHQywgIl9fZ2MiKTsNCg0KCQkJCWx1YV9uZXd0YWJsZShzdGF0ZSk7DQoJCQkJew0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgUGF0Y2hBcHBseSwgImFwcGx5Iik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBQYXRjaFJlc3RvcmUsICJyZXN0b3JlIik7DQoJCQkJfQ0KCQkJCWx1YV9zZXRmaWVsZChzdGF0ZSwgLTIsICJfX2luZGV4Iik7DQoJCQl9DQoJCQlNZXRhdGFibGU8THVhUGF0Y2g+OjpSZWdpc3RlcihzdGF0ZSk7DQoJCX0NCg0KCQl2aXJ0dWFsIHZvaWQgUmVnaXN0ZXIobHVhX1N0YXRlKiBzdGF0ZSkgb3ZlcnJpZGUNCgkJew0KCQkJUmVnaXN0ZXJQYXRjaFR5cGUoc3RhdGUpOw0KDQoJCQlsdWFMX25ld21ldGF0YWJsZShzdGF0ZSwgInBvaW50ZXIiKTsNCgkJCXsNCgkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgR0MsICJfX2djIik7DQoNCgkJCQlsdWFfbmV3dGFibGUoc3RhdGUpOw0KCQkJCXsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEFkZCwgImFkZCIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgU3ViLCAic3ViIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBSaXAsICJyaXAiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIERlcmVmLCAiZGVyZWYiKTsNCg0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgR2V0SW50PHN0ZDo6dWludDhfdD4sICJnZXRfYnl0ZSIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgR2V0SW50PHN0ZDo6dWludDE2X3Q+LCAiZ2V0X3dvcmQiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEdldEludDxzdGQ6OmludDMyX3Q+LCAiZ2V0X2ludCIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgR2V0SW50PHN0ZDo6dWludDMyX3Q+LCAiZ2V0X2R3b3JkIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBHZXRGbG9hdCwgImdldF9mbG9hdCIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgR2V0SW50PHN0ZDo6dWludDY0X3Q+LCAiZ2V0X3F3b3JkIik7DQoNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFNldEludDxzdGQ6OnVpbnQ4X3Q+LCAic2V0X2J5dGUiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFNldEludDxzdGQ6OnVpbnQxNl90PiwgInNldF93b3JkIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBTZXRJbnQ8c3RkOjppbnQzMl90PiwgInNldF9pbnQiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFNldEludDxzdGQ6OnVpbnQzMl90PiwgInNldF9kd29yZCIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgU2V0RmxvYXQsICJzZXRfZmxvYXQiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFNldEludDxzdGQ6OnVpbnQ2NF90PiwgInNldF9xd29yZCIpOw0KDQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBHZXRTdHJpbmcsICJnZXRfc3RyaW5nIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBTZXRTdHJpbmcsICJzZXRfc3RyaW5nIik7DQoNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFBhdGNoPHN0ZDo6dWludDhfdD4sICJwYXRjaF9ieXRlIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBQYXRjaDxzdGQ6OnVpbnQxNl90PiwgInBhdGNoX3dvcmQiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFBhdGNoPHN0ZDo6dWludDMyX3Q+LCAicGF0Y2hfZHdvcmQiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFBhdGNoPHN0ZDo6dWludDY0X3Q+LCAicGF0Y2hfcXdvcmQiKTsNCg0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgSXNOdWxsLCAiaXNfbnVsbCIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgSXNWYWxpZCwgImlzX3ZhbGlkIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBHZXRBZGRyZXNzLCAiZ2V0X2FkZHJlc3MiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFNldEFkZHJlc3MsICJzZXRfYWRkcmVzcyIpOw0KCQkJCX0NCgkJCQlsdWFfc2V0ZmllbGQoc3RhdGUsIC0yLCAiX19pbmRleCIpOw0KCQkJfQ0KCQkJTWV0YXRhYmxlPFBvaW50ZXJDYWxjdWxhdG9yPjo6UmVnaXN0ZXIoc3RhdGUpOw0KDQoJCQlsdWFfbmV3dGFibGUoc3RhdGUpOw0KCQkJU2V0Q29uc3RydWN0b3I8TmV3PihzdGF0ZSk7DQoJCQlsdWFfc2V0Z2xvYmFsKHN0YXRlLCAicG9pbnRlciIpOw0KCQl9DQoJfTsNCg0KCVBvaW50ZXJCaW5kaW5nIF9Qb2ludGVyQmluZGluZzsNCn0NCg==
+#include "core/memory/BytePatches.hpp"
+#include "core/memory/PointerCalculator.hpp"
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+
+namespace YimMenu::Lua
+{
+	struct LuaPatch
+	{
+		BytePatch patch;
+	};
+
+	class PointerBinding : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+
+		static PointerCalculator& Self(lua_State* state)
+		{
+			return GetObject<PointerCalculator>(state, 1);
+		}
+
+		static void GuardNull(lua_State* state, const PointerCalculator& pc)
+		{
+			if (!pc)
+				luaL_error(state, "attempt to access a null pointer");
+		}
+
+		static int New(lua_State* state)
+		{
+			int idx   = lua_istable(state, 1) ? 2 : 1;
+			auto addr = static_cast<std::uintptr_t>(luaL_checkinteger(state, idx));
+			PushObject<PointerCalculator>(state, PointerCalculator(addr));
+			return 1;
+		}
+
+		static int GetAddress(lua_State* state)
+		{
+			lua_pushinteger(state, static_cast<lua_Integer>(Self(state).As<std::uintptr_t>()));
+			return 1;
+		}
+
+		static int SetAddress(lua_State* state)
+		{
+			auto& pc  = Self(state);
+			auto addr = static_cast<std::uintptr_t>(luaL_checkinteger(state, 2));
+			pc.~PointerCalculator();
+			new (&pc) PointerCalculator(addr);
+			return 0;
+		}
+
+		static int IsNull(lua_State* state)
+		{
+			lua_pushboolean(state, !static_cast<bool>(Self(state)));
+			return 1;
+		}
+
+		static int IsValid(lua_State* state)
+		{
+			lua_pushboolean(state, static_cast<bool>(Self(state)));
+			return 1;
+		}
+
+		static int Add(lua_State* state)
+		{
+			auto& pc   = Self(state);
+			auto offset = static_cast<std::ptrdiff_t>(luaL_checkinteger(state, 2));
+			PushObject<PointerCalculator>(state, pc.Add(offset));
+			return 1;
+		}
+
+		static int Sub(lua_State* state)
+		{
+			auto& pc   = Self(state);
+			auto offset = static_cast<std::ptrdiff_t>(luaL_checkinteger(state, 2));
+			PushObject<PointerCalculator>(state, pc.Sub(offset));
+			return 1;
+		}
+
+		static int Rip(lua_State* state)
+		{
+			auto& pc   = Self(state);
+			GuardNull(state, pc);
+			auto offset = static_cast<std::ptrdiff_t>(luaL_optinteger(state, 2, 0));
+			PushObject<PointerCalculator>(state, pc.Rip().Add(offset));
+			return 1;
+		}
+
+		static int Deref(lua_State* state)
+		{
+			auto& pc = Self(state);
+			GuardNull(state, pc);
+			PushObject<PointerCalculator>(state, PointerCalculator(pc.As<std::uintptr_t&>()));
+			return 1;
+		}
+
+		template<typename T>
+		static int GetInt(lua_State* state)
+		{
+			auto& pc = Self(state);
+			GuardNull(state, pc);
+			lua_pushinteger(state, static_cast<lua_Integer>(pc.As<T&>()));
+			return 1;
+		}
+
+		template<typename T>
+		static int SetInt(lua_State* state)
+		{
+			auto& pc = Self(state);
+			GuardNull(state, pc);
+			pc.As<T&>() = static_cast<T>(luaL_checkinteger(state, 2));
+			return 0;
+		}
+
+		static int GetFloat(lua_State* state)
+		{
+			auto& pc = Self(state);
+			GuardNull(state, pc);
+			lua_pushnumber(state, pc.As<float&>());
+			return 1;
+		}
+
+		static int SetFloat(lua_State* state)
+		{
+			auto& pc = Self(state);
+			GuardNull(state, pc);
+			pc.As<float&>() = static_cast<float>(luaL_checknumber(state, 2));
+			return 0;
+		}
+
+		static int GetString(lua_State* state)
+		{
+			auto& pc = Self(state);
+			GuardNull(state, pc);
+			lua_pushstring(state, pc.As<char*>());
+			return 1;
+		}
+
+		static int SetString(lua_State* state)
+		{
+			auto& pc = Self(state);
+			GuardNull(state, pc);
+			std::size_t len = 0;
+			auto src = CheckStringSafe(state, 2, &len);
+			std::memcpy(pc.As<char*>(), src, len + 1);
+			return 0;
+		}
+
+		template<typename T>
+		static int Patch(lua_State* state)
+		{
+			auto& pc = Self(state);
+			GuardNull(state, pc);
+			T value   = static_cast<T>(luaL_checkinteger(state, 2));
+			auto patch = BytePatches::Add(pc.As<T*>(), value);
+			PushObject<LuaPatch>(state, LuaPatch{std::move(patch)});
+			return 1;
+		}
+
+		static int GC(lua_State* state)
+		{
+			Self(state).~PointerCalculator();
+			return 0;
+		}
+
+		static int PatchApply(lua_State* state)
+		{
+			GetObject<LuaPatch>(state, 1).patch->Apply();
+			return 0;
+		}
+
+		static int PatchRestore(lua_State* state)
+		{
+			GetObject<LuaPatch>(state, 1).patch->Restore();
+			return 0;
+		}
+
+		static int PatchGC(lua_State* state)
+		{
+			GetObject<LuaPatch>(state, 1).~LuaPatch();
+			return 0;
+		}
+
+		void RegisterPatchType(lua_State* state)
+		{
+			luaL_newmetatable(state, "lua_patch");
+			{
+				SetFunction(state, PatchGC, "__gc");
+
+				lua_newtable(state);
+				{
+					SetFunction(state, PatchApply, "apply");
+					SetFunction(state, PatchRestore, "restore");
+				}
+				lua_setfield(state, -2, "__index");
+			}
+			Metatable<LuaPatch>::Register(state);
+		}
+
+		virtual void Register(lua_State* state) override
+		{
+			RegisterPatchType(state);
+
+			luaL_newmetatable(state, "pointer");
+			{
+				SetFunction(state, GC, "__gc");
+
+				lua_newtable(state);
+				{
+					SetFunction(state, Add, "add");
+					SetFunction(state, Sub, "sub");
+					SetFunction(state, Rip, "rip");
+					SetFunction(state, Deref, "deref");
+
+					SetFunction(state, GetInt<std::uint8_t>, "get_byte");
+					SetFunction(state, GetInt<std::uint16_t>, "get_word");
+					SetFunction(state, GetInt<std::int32_t>, "get_int");
+					SetFunction(state, GetInt<std::uint32_t>, "get_dword");
+					SetFunction(state, GetFloat, "get_float");
+					SetFunction(state, GetInt<std::uint64_t>, "get_qword");
+
+					SetFunction(state, SetInt<std::uint8_t>, "set_byte");
+					SetFunction(state, SetInt<std::uint16_t>, "set_word");
+					SetFunction(state, SetInt<std::int32_t>, "set_int");
+					SetFunction(state, SetInt<std::uint32_t>, "set_dword");
+					SetFunction(state, SetFloat, "set_float");
+					SetFunction(state, SetInt<std::uint64_t>, "set_qword");
+
+					SetFunction(state, GetString, "get_string");
+					SetFunction(state, SetString, "set_string");
+
+					SetFunction(state, Patch<std::uint8_t>, "patch_byte");
+					SetFunction(state, Patch<std::uint16_t>, "patch_word");
+					SetFunction(state, Patch<std::uint32_t>, "patch_dword");
+					SetFunction(state, Patch<std::uint64_t>, "patch_qword");
+
+					SetFunction(state, IsNull, "is_null");
+					SetFunction(state, IsValid, "is_valid");
+					SetFunction(state, GetAddress, "get_address");
+					SetFunction(state, SetAddress, "set_address");
+				}
+				lua_setfield(state, -2, "__index");
+			}
+			Metatable<PointerCalculator>::Register(state);
+
+			lua_newtable(state);
+			SetConstructor<New>(state);
+			lua_setglobal(state, "pointer");
+		}
+	};
+
+	PointerBinding _PointerBinding;
+}

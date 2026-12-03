@@ -1,1 +1,364 @@
-77u/I2luY2x1ZGUgIlNhdmVkUGxheWVycy5ocHAiCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvU2NyaXB0TWdyLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9Db21tYW5kLmhwcCIKI2luY2x1ZGUgImNvcmUvZmlsZW1nci9GaWxlTWdyLmhwcCIKI2luY2x1ZGUgImNvcmUvZnJvbnRlbmQvTm90aWZpY2F0aW9ucy5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvUGxheWVyRGF0YS5ocHAiCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCIKI2luY2x1ZGUgInR5cGVzL3NvY2lhbGNsdWIvcmxRdWVyeVByZXNlbmNlQXR0cmlidXRlc0NvbnRleHQuaHBwIgojaW5jbHVkZSAidHlwZXMvc29jaWFsY2x1Yi9ybFNjR2FtZXJIYW5kbGUuaHBwIgojaW5jbHVkZSAidHlwZXMvc29jaWFsY2x1Yi9ybFNjVGFza1N0YXR1cy5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJc3RhdGljIEJvb2xDb21tYW5kIF9BdXRvVXBkYXRlRW5hYmxlZHsicGxheWVyZGJhdXRvdXBkYXRlIiwgIueOqeWutuaVsOaNruW6k+iHquWKqOabtOaWsCIsICLmr48gMyDliIbpkp/oh6rliqjmm7TmlrDooqvov73ouKrnjqnlrrbnmoTnirbmgIHjgILov5nmmK/ov73ouKrpgJrnn6XmraPluLjlt6XkvZznmoTliY3mj5AiLCB0cnVlfTsKCXN0YXRpYyBCb29sQ29tbWFuZCBfUGxheWVyVHJhY2tpbmd7InBsYXllcmRibm90aWZ5IiwgIui/vei4qumAmuefpSIsICLlvZPkvaDov73ouKrnmoTnjqnlrrbnirbmgIHlj5jljJbml7bpgJrnn6XkvaAiLCB0cnVlfTsKCXN0YXRpYyBCb29sQ29tbWFuZCBfTm90aWZ5V2hlbkpvaW5hYmxleyJwbGF5ZXJkYm5vdGlmeXdoZW5qb2luYWJsZSIsICLlj6/liqDlhaXml7bpgJrnn6UiLCAi5b2T6KKr6L+96Liq546p5a625Y+v5Yqg5YWl5pe26YCa55+l5L2gIiwgdHJ1ZX07CglzdGF0aWMgQm9vbENvbW1hbmQgX05vdGlmeVdoZW5VbmpvaW5hYmxleyJwbGF5ZXJkYm5vdGlmeXdoZW51bmpvaW5hYmxlIiwgIuS4jeWPr+WKoOWFpeaXtumAmuefpSIsICLlvZPooqvov73ouKrnjqnlrrbkuI3lj6/liqDlhaXml7bpgJrnn6XkvaAiLCB0cnVlfTsKCXN0YXRpYyBCb29sQ29tbWFuZCBfTm90aWZ5V2hlbk9ubGluZXsicGxheWVyZGJub3RpZnl3aGVub25saW5lIiwgIuS4iue6v+aXtumAmuefpSIsICLlvZPooqvov73ouKrnjqnlrrbkuIrnur/ml7bpgJrnn6XkvaAiLCB0cnVlfTsKCXN0YXRpYyBCb29sQ29tbWFuZCBfTm90aWZ5V2hlbk9mZmxpbmV7InBsYXllcmRibm90aWZ5d2hlbm9mZmxpbmUiLCAi56a757q/5pe26YCa55+lIiwgIuW9k+iiq+i/vei4queOqeWutuemu+e6v+aXtumAmuefpeS9oCIsIHRydWV9OwoJc3RhdGljIEJvb2xDb21tYW5kIF9Ob3RpZnlPblNlc3Npb25UeXBlQ2hhbmdleyJwbGF5ZXJkYm5vdGlmeW9uc2VzY2hhbmdlIiwgIuaImOWxgOexu+Wei+WPmOWMlumAmuefpSIsICLlvZPooqvov73ouKrnjqnlrrbnmoTmiJjlsYDnsbvlnovlj5jljJbml7bpgJrnn6XkvaAifTsKCXN0YXRpYyBCb29sQ29tbWFuZCBfTm90aWZ5T25NaXNzaW9uQ2hhbmdleyJwbGF5ZXJkYm5vdGlmeW9ubWlzY2hhbmdlIiwgIuS7u+WKoeWPmOWMlumAmuefpSIsICLlvZPooqvov73ouKrnjqnlrrbliqDlhaXmiJbnprvlvIDku7vliqHml7bpgJrnn6XkvaAifTsKCXN0YXRpYyBCb29sQ29tbWFuZCBfTm90aWZ5T25UcmFuc2l0aW9uQ2hhbmdleyJwbGF5ZXJkYm5vdGlmeW9uam9ibG9iYnkiLCAi5Lu75Yqh5aSn5Y6F5Y+Y5YyW6YCa55+lIiwgIuW9k+iiq+i/vei4queOqeWutuWKoOWFpeaIluemu+W8gOS7u+WKoeWkp+WOheaXtumAmuefpeS9oCJ9OwoKCWNsYXNzIFVwZGF0ZVNhdmVkUGxheWVyc05vdyA6IHB1YmxpYyBDb21tYW5kCgl7CgkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJewoJCQlTYXZlZFBsYXllcnM6OkZldGNoUGxheWVySW5mbygpOwoJCX0KCX07CgoJVXBkYXRlU2F2ZWRQbGF5ZXJzTm93IF9VcGRhdGVTYXZlZFBsYXllcnNOb3d7InBsYXllcmRidXBkYXRlbm93IiwgIueri+WNs+abtOaWsOW3suS/neWtmOeOqeWutiIsICLlvLrliLbmm7TmlrDmiYDmnInlt7Lkv53lrZjnmoTnjqnlrrYifTsKfQoKbmFtZXNwYWNlIFlpbU1lbnUKewoJc3RhdGljIGJvb2wgSXNJbkpvaW5hYmxlU2Vzc2lvbihGZXRjaGVkUGxheWVyRGF0YTo6R2FtZVN0YXRlIHN0YXRlKQoJewoJCXJldHVybiBzdGF0ZSA9PSBGZXRjaGVkUGxheWVyRGF0YTo6R2FtZVN0YXRlOjpQVUJMSUM7Cgl9CgoJc3RhdGljIGJvb2wgSXNWYWxpZFNlc3Npb25UeXBlKEZldGNoZWRQbGF5ZXJEYXRhOjpHYW1lU3RhdGUgc3RhdGUpCgl7CgkJcmV0dXJuIHN0YXRlID4gRmV0Y2hlZFBsYXllckRhdGE6OkdhbWVTdGF0ZTo6SU5WQUxJRCAmJiBzdGF0ZSA8IEZldGNoZWRQbGF5ZXJEYXRhOjpHYW1lU3RhdGU6Ok1BWDsKCX0KCglTYXZlZFBsYXllcnM6OlNhdmVkUGxheWVycygpIDoKCSAgICBtX1BsYXllcnNGaWxlKEZpbGVNZ3I6OkdldFByb2plY3RGaWxlKCIuL3NhdmVkX3BsYXllcnMuanNvbiIpLlBhdGgoKSkKCXsKCQlMb2FkSW1wbCgpOwoJfQoKCVNhdmVkUGxheWVyczo6flNhdmVkUGxheWVycygpCgl7Cgl9CgoJdm9pZCBTYXZlZFBsYXllcnM6OlVwZGF0ZUZldGNoZWREYXRhKFNhdmVkUGxheWVyRGF0YSYgc2F2ZWRfZGF0YSwgY29uc3QgRmV0Y2hlZFBsYXllckRhdGEmIGZldGNoZWRfZGF0YSkKCXsKCQlpZiAoIXNhdmVkX2RhdGEubV9GZXRjaGVkRGF0YSB8fCAhRmVhdHVyZXM6Ol9QbGF5ZXJUcmFja2luZy5HZXRTdGF0ZSgpIHx8ICFzYXZlZF9kYXRhLm1fVHJhY2tQbGF5ZXIpCgkJewoJCQlzYXZlZF9kYXRhLm1fRmV0Y2hlZERhdGEgPSBmZXRjaGVkX2RhdGE7CgkJCXJldHVybjsKCQl9CgoJCWlmIChzYXZlZF9kYXRhLm1fRmV0Y2hlZERhdGEtPm1fR2FtZVN0YXRlICE9IEZldGNoZWRQbGF5ZXJEYXRhOjpHYW1lU3RhdGU6OklOVkFMSUQgJiYgZmV0Y2hlZF9kYXRhLm1fR2FtZVN0YXRlID09IEZldGNoZWRQbGF5ZXJEYXRhOjpHYW1lU3RhdGU6OklOVkFMSUQgJiYgRmVhdHVyZXM6Ol9Ob3RpZnlXaGVuT2ZmbGluZS5HZXRTdGF0ZSgpKQoJCXsKCQkJTm90aWZpY2F0aW9uczo6U2hvdygiUGxheWVyIFRyYWNrZXIiLCBzdGQ6OmZvcm1hdCgie30gaXMgbm8gbG9uZ2VyIG9ubGluZSIsIHNhdmVkX2RhdGEubV9OYW1lKSk7CgkJfQoJCWVsc2UgaWYgKCFJc0luSm9pbmFibGVTZXNzaW9uKHNhdmVkX2RhdGEubV9GZXRjaGVkRGF0YS0+bV9HYW1lU3RhdGUpICYmIElzSW5Kb2luYWJsZVNlc3Npb24oZmV0Y2hlZF9kYXRhLm1fR2FtZVN0YXRlKSAmJiBGZWF0dXJlczo6X05vdGlmeVdoZW5Kb2luYWJsZS5HZXRTdGF0ZSgpKQoJCXsKCQkJTm90aWZpY2F0aW9uczo6U2hvdygiUGxheWVyIFRyYWNrZXIiLCBzdGQ6OmZvcm1hdCgie30gaXMgbm93IGluIGEgam9pbmFibGUgc2Vzc2lvbiIsIHNhdmVkX2RhdGEubV9OYW1lKSk7CgkJfQoJCWVsc2UgaWYgKHNhdmVkX2RhdGEubV9GZXRjaGVkRGF0YS0+bV9HYW1lU3RhdGUgPT0gRmV0Y2hlZFBsYXllckRhdGE6OkdhbWVTdGF0ZTo6SU5WQUxJRCAmJiBzYXZlZF9kYXRhLm1fRmV0Y2hlZERhdGEtPm1fR2FtZVN0YXRlICE9IEZldGNoZWRQbGF5ZXJEYXRhOjpHYW1lU3RhdGU6OklOVkFMSUQgJiYgRmVhdHVyZXM6Ol9Ob3RpZnlXaGVuT25saW5lLkdldFN0YXRlKCkpCgkJewoJCQlOb3RpZmljYXRpb25zOjpTaG93KCJQbGF5ZXIgVHJhY2tlciIsIHN0ZDo6Zm9ybWF0KCJ7fSBpcyBub3cgb25saW5lIiwgc2F2ZWRfZGF0YS5tX05hbWUpKTsKCQl9CgkJZWxzZSBpZiAoSXNJbkpvaW5hYmxlU2Vzc2lvbihzYXZlZF9kYXRhLm1fRmV0Y2hlZERhdGEtPm1fR2FtZVN0YXRlKSAmJiAhSXNJbkpvaW5hYmxlU2Vzc2lvbihmZXRjaGVkX2RhdGEubV9HYW1lU3RhdGUpICYmIEZlYXR1cmVzOjpfTm90aWZ5V2hlblVuam9pbmFibGUuR2V0U3RhdGUoKSkKCQl7CgkJCU5vdGlmaWNhdGlvbnM6OlNob3coIlBsYXllciBUcmFja2VyIiwgc3RkOjpmb3JtYXQoInt9IGlzIG5vIGxvbmdlciBpbiBhIGpvaW5hYmxlIHNlc3Npb24iLCBzYXZlZF9kYXRhLm1fTmFtZSkpOwoJCX0KCgkJaWYgKElzVmFsaWRTZXNzaW9uVHlwZShzYXZlZF9kYXRhLm1fRmV0Y2hlZERhdGEtPm1fR2FtZVN0YXRlKSAmJiBJc1ZhbGlkU2Vzc2lvblR5cGUoZmV0Y2hlZF9kYXRhLm1fR2FtZVN0YXRlKQoJCSAgICAmJiBzYXZlZF9kYXRhLm1fRmV0Y2hlZERhdGEtPm1fR2FtZVN0YXRlICE9IGZldGNoZWRfZGF0YS5tX0dhbWVTdGF0ZSAmJiBGZWF0dXJlczo6X05vdGlmeU9uU2Vzc2lvblR5cGVDaGFuZ2UuR2V0U3RhdGUoKSkKCQl7CgkJCU5vdGlmaWNhdGlvbnM6OlNob3coIlBsYXllciBUcmFja2VyIiwgc3RkOjpmb3JtYXQoInt9IGlzIG5vdyBpbiBhIHt9IHNlc3Npb24iLCBzYXZlZF9kYXRhLm1fTmFtZSwgRmV0Y2hlZFBsYXllckRhdGE6OkdhbWVTdGF0ZVRvU3RyaW5nKGZldGNoZWRfZGF0YS5tX0dhbWVTdGF0ZSkpKTsKCQl9CgoJCWlmIChGZWF0dXJlczo6X05vdGlmeU9uTWlzc2lvbkNoYW5nZS5HZXRTdGF0ZSgpKQoJCXsKCQkJaWYgKHNhdmVkX2RhdGEubV9GZXRjaGVkRGF0YS0+bV9NaXNzaW9uVHlwZSAhPSBGZXRjaGVkUGxheWVyRGF0YTo6TWlzc2lvblR5cGU6Ok5PTkUgJiYgZmV0Y2hlZF9kYXRhLm1fTWlzc2lvblR5cGUgPT0gRmV0Y2hlZFBsYXllckRhdGE6Ok1pc3Npb25UeXBlOjpOT05FKQoJCQl7CgkJCQlOb3RpZmljYXRpb25zOjpTaG93KCJQbGF5ZXIgVHJhY2tlciIsIHN0ZDo6Zm9ybWF0KCJ7fSBpcyBubyBsb25nZXIgaW4gYSB7fSIsIHNhdmVkX2RhdGEubV9OYW1lLCBGZXRjaGVkUGxheWVyRGF0YTo6TWlzc2lvblR5cGVUb1N0cmluZyhzYXZlZF9kYXRhLm1fRmV0Y2hlZERhdGEtPm1fTWlzc2lvblR5cGUpKSk7CgkJCX0KCQkJZWxzZSBpZiAoZmV0Y2hlZF9kYXRhLm1fTWlzc2lvblR5cGUgIT0gRmV0Y2hlZFBsYXllckRhdGE6Ok1pc3Npb25UeXBlOjpOT05FICYmIGZldGNoZWRfZGF0YS5tX01pc3Npb25UeXBlICE9IHNhdmVkX2RhdGEubV9GZXRjaGVkRGF0YS0+bV9NaXNzaW9uVHlwZSkKCQkJewoJCQkJTm90aWZpY2F0aW9uczo6U2hvdygiUGxheWVyIFRyYWNrZXIiLCBzdGQ6OmZvcm1hdCgie30gaXMgbm93IGluIGEge30iLCBzYXZlZF9kYXRhLm1fTmFtZSwgRmV0Y2hlZFBsYXllckRhdGE6Ok1pc3Npb25UeXBlVG9TdHJpbmcoZmV0Y2hlZF9kYXRhLm1fTWlzc2lvblR5cGUpKSk7CgkJCX0KCQl9CgoJCWlmIChGZWF0dXJlczo6X05vdGlmeU9uVHJhbnNpdGlvbkNoYW5nZS5HZXRTdGF0ZSgpKQoJCXsKCQkJaWYgKHNhdmVkX2RhdGEubV9GZXRjaGVkRGF0YS0+bV9JblRyYW5zaXRpb24gJiYgIWZldGNoZWRfZGF0YS5tX0luVHJhbnNpdGlvbikKCQkJewoJCQkJaWYgKGZldGNoZWRfZGF0YS5tX0hvc3RPZlRyYW5zaXRpb24pCgkJCQl7CgkJCQkJTm90aWZpY2F0aW9uczo6U2hvdygiUGxheWVyIFRyYWNrZXIiLCBzdGQ6OmZvcm1hdCgie30gaGFzIGhvc3RlZCBhIGpvYiBsb2JieSIsIHNhdmVkX2RhdGEubV9OYW1lKSk7CgkJCQl9CgkJCQllbHNlCgkJCQl7CgkJCQkJTm90aWZpY2F0aW9uczo6U2hvdygiUGxheWVyIFRyYWNrZXIiLCBzdGQ6OmZvcm1hdCgie30gaGFzIGpvaW5lZCBhIGpvYiBsb2JieSIsIHNhdmVkX2RhdGEubV9OYW1lKSk7CgkJCQl9CgkJCX0KCQkJZWxzZSBpZiAoKCFzYXZlZF9kYXRhLm1fRmV0Y2hlZERhdGEtPm1fSW5UcmFuc2l0aW9uICYmIGZldGNoZWRfZGF0YS5tX0luVHJhbnNpdGlvbikKCQkJICAgICYmICghRmVhdHVyZXM6Ol9Ob3RpZnlPbk1pc3Npb25DaGFuZ2UuR2V0U3RhdGUoKSB8fCAoZmV0Y2hlZF9kYXRhLm1fTWlzc2lvblR5cGUgPT0gc2F2ZWRfZGF0YS5tX0ZldGNoZWREYXRhLT5tX01pc3Npb25UeXBlKSkpCgkJCXsKCQkJCU5vdGlmaWNhdGlvbnM6OlNob3coIlBsYXllciBUcmFja2VyIiwgc3RkOjpmb3JtYXQoInt9IGlzIG5vIGxvbmdlciBpbiBhIGpvYiBsb2JieSIsIHNhdmVkX2RhdGEubV9OYW1lKSk7CgkJCX0KCQl9CgoJCS8vIFRPRE86IHNlc3Npb24gaG9zdCB0cmFja2luZwoKCQlzYXZlZF9kYXRhLm1fRmV0Y2hlZERhdGEgPSBmZXRjaGVkX2RhdGE7Cgl9CgoJdm9pZCBTYXZlZFBsYXllcnM6OlJ1blNjcmlwdEltcGwoKQoJewoJCXdoaWxlIChnX1J1bm5pbmcpCgkJewoJCQlpZiAoRmVhdHVyZXM6Ol9BdXRvVXBkYXRlRW5hYmxlZC5HZXRTdGF0ZSgpICYmIHN0ZDo6Y2hyb25vOjpzeXN0ZW1fY2xvY2s6Om5vdygpIC0gbV9MYXN0UGxheWVySW5mb0ZldGNoID4gQVVUT19SRUZSRVNIX1RJTUUgJiYgUG9pbnRlcnMuR2V0UHJlc2VuY2VBdHRyaWJ1dGVzKQoJCQl7CgkJCQlGZXRjaFBsYXllckluZm8odHJ1ZSk7CgkJCQltX0xhc3RQbGF5ZXJJbmZvRmV0Y2ggPSBzdGQ6OmNocm9ubzo6c3lzdGVtX2Nsb2NrOjpub3coKTsKCQkJfQoJCQlTY3JpcHRNZ3I6OllpZWxkKCk7CgkJfQoJfQoKCXZvaWQgU2F2ZWRQbGF5ZXJzOjpGZXRjaFBsYXllckluZm9JbXBsKGJvb2wgdHJhY2tlZF9vbmx5KQoJewoJCWlmIChtX0ZldGNoaW5nUGxheWVySW5mbykKCQkJcmV0dXJuOwoKCQlpZiAoIVBvaW50ZXJzLkdldFByZXNlbmNlQXR0cmlidXRlcykKCQl7CgkJCUxPRyhXQVJOSU5HKSA8PCAiU29jaWFsY2x1Yi5kbGwgbm90IGxvYWRlZCwgY2Fubm90IGZldGNoIHBsYXllciBpbmZvIjsKCQkJcmV0dXJuOwoJCX0KCgkJbV9GZXRjaGluZ1BsYXllckluZm8gPSB0cnVlOwoKCQlzdGQ6OnZlY3RvcjxzdGQ6OnZlY3RvcjxyYWdlOjpybFNjR2FtZXJIYW5kbGU+PiBwbGF5ZXJfYnVja2V0czsKCQlpbnQgY3VycmVudF9idWNrZXRfaWR4ID0gMDsKCgkJaWYgKCF0cmFja2VkX29ubHkpCgkJCXBsYXllcl9idWNrZXRzLnJlc2VydmUoMSArIChjdXJyZW50X2J1Y2tldF9pZHggLyBQTEFZRVJTX1BFUl9CVUNLRVQpKTsKCgkJZm9yIChhdXRvJiBwbGF5ZXIgOiBtX1NhdmVkUGxheWVycykKCQl7CgkJCWlmICghdHJhY2tlZF9vbmx5IHx8IHBsYXllci5zZWNvbmQubV9UcmFja1BsYXllcikKCQkJewoJCQkJaWYgKHBsYXllcl9idWNrZXRzLnNpemUoKSA8PSBjdXJyZW50X2J1Y2tldF9pZHggLyBQTEFZRVJTX1BFUl9CVUNLRVQpCgkJCQl7CgkJCQkJc3RkOjp2ZWN0b3I8cmFnZTo6cmxTY0dhbWVySGFuZGxlPiBuZXdfYnVja2V0OwoJCQkJCW5ld19idWNrZXQucmVzZXJ2ZShQTEFZRVJTX1BFUl9CVUNLRVQpOwoJCQkJCXBsYXllcl9idWNrZXRzLnB1c2hfYmFjayhzdGQ6Om1vdmUobmV3X2J1Y2tldCkpOwoJCQkJfQoKCQkJCXBsYXllcl9idWNrZXRzW2N1cnJlbnRfYnVja2V0X2lkeCAvIFBMQVlFUlNfUEVSX0JVQ0tFVF0ucHVzaF9iYWNrKHJhZ2U6OnJsU2NHYW1lckhhbmRsZShwbGF5ZXIuZmlyc3QpKTsKCQkJCWN1cnJlbnRfYnVja2V0X2lkeCsrOwoJCQl9CgkJfQoKCQkvLyBzZXR1cCBiYXNlIGNvbnRleHQgZmlyc3QKCQlzdGF0aWMgc3RkOjphcnJheSBiYXNlX2NvbnRleHRzID0gewoJCSAgICByYWdlOjpybFF1ZXJ5UHJlc2VuY2VBdHRyaWJ1dGVzQ29udGV4dCgiZ3N0eXBlIiwgcmFnZTo6cmxRdWVyeVByZXNlbmNlQXR0cmlidXRlc0NvbnRleHQ6OlR5cGU6OklOVCwgLTEpLCAgICAgICAgICAgLy8gMAoJCSAgICByYWdlOjpybFF1ZXJ5UHJlc2VuY2VBdHRyaWJ1dGVzQ29udGV4dCgiZ3NpbmZvIiwgcmFnZTo6cmxRdWVyeVByZXNlbmNlQXR0cmlidXRlc0NvbnRleHQ6OlR5cGU6OlNUUklORywgIiIpLCAgICAgICAgLy8gMQoJCSAgICByYWdlOjpybFF1ZXJ5UHJlc2VuY2VBdHRyaWJ1dGVzQ29udGV4dCgic2N0diIsIHJhZ2U6OnJsUXVlcnlQcmVzZW5jZUF0dHJpYnV0ZXNDb250ZXh0OjpUeXBlOjpJTlQsIDB1bGwpLCAgICAgICAgICAgLy8gMgoJCSAgICByYWdlOjpybFF1ZXJ5UHJlc2VuY2VBdHRyaWJ1dGVzQ29udGV4dCgiZ3Nob3N0IiwgcmFnZTo6cmxRdWVyeVByZXNlbmNlQXR0cmlidXRlc0NvbnRleHQ6OlR5cGU6OklOVCwgMHVsbCksICAgICAgICAgLy8gMwoJCSAgICByYWdlOjpybFF1ZXJ5UHJlc2VuY2VBdHRyaWJ1dGVzQ29udGV4dCgidHJpbmZvIiwgcmFnZTo6cmxRdWVyeVByZXNlbmNlQXR0cmlidXRlc0NvbnRleHQ6OlR5cGU6OlNUUklORywgIiIpLCAgICAgICAgLy8gNAoJCSAgICByYWdlOjpybFF1ZXJ5UHJlc2VuY2VBdHRyaWJ1dGVzQ29udGV4dCgidHJob3N0IiwgcmFnZTo6cmxRdWVyeVByZXNlbmNlQXR0cmlidXRlc0NvbnRleHQ6OlR5cGU6OklOVCwgMHVsbCksICAgICAgICAgLy8gNQoJCSAgICByYWdlOjpybFF1ZXJ5UHJlc2VuY2VBdHRyaWJ1dGVzQ29udGV4dCgibXBfbWlzX3N0ciIsIHJhZ2U6OnJsUXVlcnlQcmVzZW5jZUF0dHJpYnV0ZXNDb250ZXh0OjpUeXBlOjpTVFJJTkcsICIiKSwgICAgLy8gNgoJCSAgICByYWdlOjpybFF1ZXJ5UHJlc2VuY2VBdHRyaWJ1dGVzQ29udGV4dCgibXBfbWlzX2lkIiwgcmFnZTo6cmxRdWVyeVByZXNlbmNlQXR0cmlidXRlc0NvbnRleHQ6OlR5cGU6OlNUUklORywgIiIpLCAgICAgLy8gNwoJCSAgICByYWdlOjpybFF1ZXJ5UHJlc2VuY2VBdHRyaWJ1dGVzQ29udGV4dCgibXBfY3Vycl9nYW1lbW9kZSIsIHJhZ2U6OnJsUXVlcnlQcmVzZW5jZUF0dHJpYnV0ZXNDb250ZXh0OjpUeXBlOjpJTlQsIC0xKSwgLy8gOAoJCX07CgoJCWZvciAoYXV0byYgYnVja2V0IDogcGxheWVyX2J1Y2tldHMpCgkJewoJCQlyYWdlOjpybFF1ZXJ5UHJlc2VuY2VBdHRyaWJ1dGVzQ29udGV4dCBjb250ZXh0c1tQTEFZRVJTX1BFUl9CVUNLRVRdW2Jhc2VfY29udGV4dHMuc2l6ZSgpXTsKCQkJcmFnZTo6cmxRdWVyeVByZXNlbmNlQXR0cmlidXRlc0NvbnRleHQqIGNvbnRleHRfcHRyc1tQTEFZRVJTX1BFUl9CVUNLRVRdOwoKCQkJZm9yIChpbnQgaSA9IDA7IGkgPCBidWNrZXQuc2l6ZSgpOyBpKyspCgkJCXsKCQkJCW1lbWNweShjb250ZXh0c1tpXSwgYmFzZV9jb250ZXh0cy5kYXRhKCksIHNpemVvZihjb250ZXh0c1tpXSkpOwoJCQkJY29udGV4dF9wdHJzW2ldID0gY29udGV4dHNbaV07CgkJCX0KCgkJCXJhZ2U6OnJsU2NUYXNrU3RhdHVzIHN0YXR1c3t9OwoKCQkJaWYgKFBvaW50ZXJzLkdldFByZXNlbmNlQXR0cmlidXRlcygwLCBidWNrZXQuZGF0YSgpLCBidWNrZXQuc2l6ZSgpLCBjb250ZXh0X3B0cnMsIGJhc2VfY29udGV4dHMuc2l6ZSgpLCAmc3RhdHVzKSkKCQkJewoJCQkJd2hpbGUgKHN0YXR1cy5tX1N0YXR1cyA9PSAxKQoJCQkJCVNjcmlwdE1ncjo6WWllbGQoKTsKCgkJCQlpZiAoc3RhdHVzLm1fU3RhdHVzID09IDMpCgkJCQl7CgkJCQkJZm9yIChpbnQgaSA9IDA7IGkgPCBidWNrZXQuc2l6ZSgpOyBpKyspCgkJCQkJewoJCQkJCQlhdXRvIHBsYXllciA9IEdldFBsYXllckRhdGEoYnVja2V0W2ldLm1fUm9ja3N0YXJJZCk7CgoJCQkJCQlpZiAoIXBsYXllcikKCQkJCQkJCWNvbnRpbnVlOwoKCQkJCQkJYXV0byYgY29udGV4dCA9IGNvbnRleHRzW2ldOwoKCQkJCQkJRmV0Y2hlZFBsYXllckRhdGEgZGF0YTsKCQkJCQkJZGF0YS5tX0dhbWVTdGF0ZSA9IHN0YXRpY19jYXN0PEZldGNoZWRQbGF5ZXJEYXRhOjpHYW1lU3RhdGU+KGNvbnRleHRbMF0ubV9WYWx1ZS5tX0ludFZhbHVlKTsKCQkJCQkJZGF0YS5tX1NwZWN0YXRpbmcgPSBjb250ZXh0WzJdLm1fVmFsdWUubV9JbnRWYWx1ZTsKCQkJCQkJZGF0YS5tX0hvc3RPZlNlc3Npb24gPSBjb250ZXh0WzNdLm1fVmFsdWUubV9JbnRWYWx1ZTsKCQkJCQkJZGF0YS5tX0hvc3RPZlRyYW5zaXRpb24gPSBjb250ZXh0WzVdLm1fVmFsdWUubV9JbnRWYWx1ZTsKCQkJCQkJZGF0YS5tX01pc3Npb25UeXBlID0gc3RhdGljX2Nhc3Q8RmV0Y2hlZFBsYXllckRhdGE6Ok1pc3Npb25UeXBlPihjb250ZXh0WzhdLm1fVmFsdWUubV9JbnRWYWx1ZSk7CgkJCQkJCWRhdGEubV9NaXNzaW9uSWQgPSBjb250ZXh0WzZdLm1fVmFsdWUubV9TdHJpbmdWYWx1ZTsKCgkJCQkJCWlmIChhdXRvIG1pc3Npb25fbmFtZSA9IGNvbnRleHRbNl0ubV9WYWx1ZS5tX1N0cmluZ1ZhbHVlOyBtaXNzaW9uX25hbWUgJiYgbWlzc2lvbl9uYW1lWzBdKQoJCQkJCQkJZGF0YS5tX01pc3Npb25OYW1lID0gbWlzc2lvbl9uYW1lOwoJCQkJCQllbHNlIGlmIChwbGF5ZXItPm1fRmV0Y2hlZERhdGEgJiYgcGxheWVyLT5tX0ZldGNoZWREYXRhLT5tX01pc3Npb25OYW1lICYmIHBsYXllci0+bV9GZXRjaGVkRGF0YS0+bV9NaXNzaW9uSWQgPT0gZGF0YS5tX01pc3Npb25JZCkKCQkJCQkJCWRhdGEubV9NaXNzaW9uTmFtZSA9IHBsYXllci0+bV9GZXRjaGVkRGF0YS0+bV9NaXNzaW9uTmFtZTsKCgkJCQkJCWlmIChhdXRvIHNlc3Npb25faW5mbyA9IGNvbnRleHRbMV0ubV9WYWx1ZS5tX1N0cmluZ1ZhbHVlOyAhc2Vzc2lvbl9pbmZvIHx8ICFzZXNzaW9uX2luZm9bMF0pCgkJCQkJCQlkYXRhLm1fR2FtZVN0YXRlID0gRmV0Y2hlZFBsYXllckRhdGE6OkdhbWVTdGF0ZTo6SU5WQUxJRDsKCgkJCQkJCWlmIChhdXRvIHRyYW5zaXRpb25faW5mbyA9IGNvbnRleHRbNF0ubV9WYWx1ZS5tX1N0cmluZ1ZhbHVlOyB0cmFuc2l0aW9uX2luZm8gJiYgdHJhbnNpdGlvbl9pbmZvWzBdKQoJCQkJCQkJZGF0YS5tX0luVHJhbnNpdGlvbiA9IHRydWU7CgoJCQkJCQlVcGRhdGVGZXRjaGVkRGF0YSgqcGxheWVyLCBkYXRhKTsKCQkJCQl9CgkJCQl9CgkJCX0KCQkJZWxzZQoJCQl7CgkJCQkvLyBmYWlsZWQsIGRvIHNvbWV0aGluZyBoZXJlPwoJCQkJTE9HKFdBUk5JTkcpIDw8ICJGYWlsZWQgdG8gc3RhcnQgZ2V0IHByZXNlbmNlIGF0dHJpYnV0ZXMgdGFzayI7CgkJCX0KCgkJCW1fRmV0Y2hpbmdQbGF5ZXJJbmZvID0gZmFsc2U7CgkJfQoJfQoKCVNhdmVkUGxheWVyRGF0YSogU2F2ZWRQbGF5ZXJzOjpHZXRQbGF5ZXJEYXRhSW1wbChzdGQ6OnVpbnQ2NF90IGlkKQoJewoJCWlmIChhdXRvIGl0ID0gbV9TYXZlZFBsYXllcnMuZmluZChpZCk7IGl0ICE9IG1fU2F2ZWRQbGF5ZXJzLmVuZCgpKQoJCQlyZXR1cm4gJml0LT5zZWNvbmQ7CgoJCXJldHVybiBudWxscHRyOwoJfQoKCVNhdmVkUGxheWVyRGF0YSogU2F2ZWRQbGF5ZXJzOjpHZXRQbGF5ZXJEYXRhSW1wbChQbGF5ZXIgcGxheWVyLCBib29sIGNyZWF0ZSkKCXsKCQlpZiAoYXV0byBkYXRhID0gR2V0UGxheWVyRGF0YUltcGwocGxheWVyLkdldFJJRCgpKSkKCQkJcmV0dXJuIGRhdGE7CgoJCWlmICghY3JlYXRlKQoJCQlyZXR1cm4gbnVsbHB0cjsKCgkJU2F2ZWRQbGF5ZXJEYXRhIGRhdGE7CgkJZGF0YS5tX05hbWUgPSBwbGF5ZXIuR2V0TmFtZSgpOwoKCQlhdXRvIHJlcyA9ICZtX1NhdmVkUGxheWVycy5lbXBsYWNlKHBsYXllci5HZXRSSUQoKSwgZGF0YSkuZmlyc3QtPnNlY29uZDsKCgkJU2F2ZSgpOwoKCQlyZXR1cm4gcmVzOwoJfQoKCXZvaWQgU2F2ZWRQbGF5ZXJzOjpBZGRQbGF5ZXJEYXRhSW1wbChzdGQ6OnVpbnQ2NF90IGlkLCBzdGQ6OnN0cmluZ192aWV3IHVzZXJuYW1lKQoJewoJCWlmIChhdXRvIGRhdGEgPSBHZXRQbGF5ZXJEYXRhSW1wbChpZCkpCgkJCXJldHVybjsKCgkJU2F2ZWRQbGF5ZXJEYXRhIGRhdGE7CgkJZGF0YS5tX05hbWUgPSB1c2VybmFtZTsKCgkJbV9TYXZlZFBsYXllcnMuZW1wbGFjZShpZCwgZGF0YSk7CgoJCVNhdmUoKTsKCX0KCgl2b2lkIFNhdmVkUGxheWVyczo6VXBkYXRlUm9ja3N0YXJJZEltcGwoc3RkOjp1aW50NjRfdCBpZCwgc3RkOjp1aW50NjRfdCBuZXdfaWQpCgl7CgkJaWYgKGF1dG8gcGxheWVyID0gR2V0UGxheWVyRGF0YUltcGwoaWQpKQoJCXsKCQkJbV9TYXZlZFBsYXllcnMuZW1wbGFjZShuZXdfaWQsICpwbGF5ZXIpOwoJCQltX1NhdmVkUGxheWVycy5lcmFzZShpZCk7CgkJfQoKCQlTYXZlKCk7Cgl9CgoJdm9pZCBTYXZlZFBsYXllcnM6OlJlbW92ZVBsYXllckRhdGFJbXBsKHN0ZDo6dWludDY0X3QgaWQpCgl7CgkJbV9TYXZlZFBsYXllcnMuZXJhc2UoaWQpOwoJfQoKCXZvaWQgU2F2ZWRQbGF5ZXJzOjpMb2FkSW1wbCgpCgl7CgkJaWYgKHN0ZDo6ZmlsZXN5c3RlbTo6ZXhpc3RzKG1fUGxheWVyc0ZpbGUpKQoJCXsKCQkJdHJ5CgkJCXsKCQkJCXN0ZDo6aWZzdHJlYW0gZmlsZShtX1BsYXllcnNGaWxlKTsKCgkJCQlubG9obWFubjo6anNvbiBqc29uOwoJCQkJZmlsZSA+PiBqc29uOwoJCQkJZmlsZS5jbG9zZSgpOwoKCQkJCWZvciAoYXV0byYgW2tleSwgdmFsXSA6IGpzb24uaXRlbXMoKSkKCQkJCXsKCQkJCQlhdXRvIHJpZCA9IHN0ZDo6c3RvbGwoa2V5KTsKCQkJCQlTYXZlZFBsYXllckRhdGEgZGF0YSA9IHZhbDsKCgkJCQkJbV9TYXZlZFBsYXllcnMuZW1wbGFjZShyaWQsIGRhdGEpOwoJCQkJfQoJCQl9CgkJCWNhdGNoIChjb25zdCBzdGQ6OmV4Y2VwdGlvbiYgZSkKCQkJewoJCQkJTE9HRihXQVJOSU5HLCAiRmFpbGVkIHRvIGxvYWQgc2F2ZWQgcGxheWVyczoge30iLCBlLndoYXQoKSk7CgkJCX0KCQl9Cgl9CgoJdm9pZCBTYXZlZFBsYXllcnM6OlNhdmVJbXBsKCkKCXsKCQl0cnkKCQl7CgkJCW5sb2htYW5uOjpqc29uIGpzb247CgoJCQlmb3IgKGF1dG8mIFtyaWQsIGRhdGFdIDogbV9TYXZlZFBsYXllcnMpCgkJCQlqc29uW3N0ZDo6dG9fc3RyaW5nKHJpZCldID0gZGF0YTsKCgkJCXN0ZDo6b2ZzdHJlYW0gZmlsZShtX1BsYXllcnNGaWxlLCBzdGQ6Omlvczo6dHJ1bmMpOwoJCQlmaWxlIDw8IGpzb24uZHVtcCg0KTsKCQkJZmlsZS5jbG9zZSgpOwoJCX0KCQljYXRjaCAoY29uc3Qgc3RkOjpleGNlcHRpb24mIGUpCgkJewoJCQlMT0dGKFdBUk5JTkcsICJGYWlsZWQgdG8gc2F2ZSBzYXZlZCBwbGF5ZXJzOiB7fSIsIGUud2hhdCgpKTsKCQl9Cgl9CgoJdm9pZCBTYXZlZFBsYXllcnM6Ok9uUGxheWVySm9pbkltcGwoUGxheWVyIHBsYXllcikKCXsKCQlpZiAoYXV0byBkYXRhID0gR2V0UGxheWVyRGF0YShwbGF5ZXIuR2V0UklEKCkpKQoJCXsKCQkJcGxheWVyLkdldERhdGEoKS5tX0lzTW9kZGVyID0gZGF0YS0+bV9Jc01vZGRlcjsKCQkJaWYgKGRhdGEtPm1fTmFtZSAhPSBwbGF5ZXIuR2V0TmFtZSgpKQoJCQl7CgkJCQlkYXRhLT5tX05hbWUgPSBwbGF5ZXIuR2V0TmFtZSgpOwoJCQkJU2F2ZSgpOyAvLyBzaG91bGQgd2UgcXVldWUgYSBzYXZlIGluc3RlYWQ/CgkJCX0KCQl9Cgl9Cn0=
+﻿#include "SavedPlayers.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "core/commands/BoolCommand.hpp"
+#include "core/commands/Command.hpp"
+#include "core/filemgr/FileMgr.hpp"
+#include "core/frontend/Notifications.hpp"
+#include "game/backend/PlayerData.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/socialclub/rlQueryPresenceAttributesContext.hpp"
+#include "types/socialclub/rlScGamerHandle.hpp"
+#include "types/socialclub/rlScTaskStatus.hpp"
+
+namespace YimMenu::Features
+{
+	static BoolCommand _AutoUpdateEnabled{"playerdbautoupdate", "玩家数据库自动更新", "每 3 分钟自动更新被追踪玩家的状态。这是追踪通知正常工作的前提", true};
+	static BoolCommand _PlayerTracking{"playerdbnotify", "追踪通知", "当你追踪的玩家状态变化时通知你", true};
+	static BoolCommand _NotifyWhenJoinable{"playerdbnotifywhenjoinable", "可加入时通知", "当被追踪玩家可加入时通知你", true};
+	static BoolCommand _NotifyWhenUnjoinable{"playerdbnotifywhenunjoinable", "不可加入时通知", "当被追踪玩家不可加入时通知你", true};
+	static BoolCommand _NotifyWhenOnline{"playerdbnotifywhenonline", "上线时通知", "当被追踪玩家上线时通知你", true};
+	static BoolCommand _NotifyWhenOffline{"playerdbnotifywhenoffline", "离线时通知", "当被追踪玩家离线时通知你", true};
+	static BoolCommand _NotifyOnSessionTypeChange{"playerdbnotifyonseschange", "战局类型变化通知", "当被追踪玩家的战局类型变化时通知你"};
+	static BoolCommand _NotifyOnMissionChange{"playerdbnotifyonmischange", "任务变化通知", "当被追踪玩家加入或离开任务时通知你"};
+	static BoolCommand _NotifyOnTransitionChange{"playerdbnotifyonjoblobby", "任务大厅变化通知", "当被追踪玩家加入或离开任务大厅时通知你"};
+
+	class UpdateSavedPlayersNow : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			SavedPlayers::FetchPlayerInfo();
+		}
+	};
+
+	UpdateSavedPlayersNow _UpdateSavedPlayersNow{"playerdbupdatenow", "立即更新已保存玩家", "强制更新所有已保存的玩家"};
+}
+
+namespace YimMenu
+{
+	static bool IsInJoinableSession(FetchedPlayerData::GameState state)
+	{
+		return state == FetchedPlayerData::GameState::PUBLIC;
+	}
+
+	static bool IsValidSessionType(FetchedPlayerData::GameState state)
+	{
+		return state > FetchedPlayerData::GameState::INVALID && state < FetchedPlayerData::GameState::MAX;
+	}
+
+	SavedPlayers::SavedPlayers() :
+	    m_PlayersFile(FileMgr::GetProjectFile("./saved_players.json").Path())
+	{
+		LoadImpl();
+	}
+
+	SavedPlayers::~SavedPlayers()
+	{
+	}
+
+	void SavedPlayers::UpdateFetchedData(SavedPlayerData& saved_data, const FetchedPlayerData& fetched_data)
+	{
+		if (!saved_data.m_FetchedData || !Features::_PlayerTracking.GetState() || !saved_data.m_TrackPlayer)
+		{
+			saved_data.m_FetchedData = fetched_data;
+			return;
+		}
+
+		if (saved_data.m_FetchedData->m_GameState != FetchedPlayerData::GameState::INVALID && fetched_data.m_GameState == FetchedPlayerData::GameState::INVALID && Features::_NotifyWhenOffline.GetState())
+		{
+			Notifications::Show("Player Tracker", std::format("{} is no longer online", saved_data.m_Name));
+		}
+		else if (!IsInJoinableSession(saved_data.m_FetchedData->m_GameState) && IsInJoinableSession(fetched_data.m_GameState) && Features::_NotifyWhenJoinable.GetState())
+		{
+			Notifications::Show("Player Tracker", std::format("{} is now in a joinable session", saved_data.m_Name));
+		}
+		else if (saved_data.m_FetchedData->m_GameState == FetchedPlayerData::GameState::INVALID && saved_data.m_FetchedData->m_GameState != FetchedPlayerData::GameState::INVALID && Features::_NotifyWhenOnline.GetState())
+		{
+			Notifications::Show("Player Tracker", std::format("{} is now online", saved_data.m_Name));
+		}
+		else if (IsInJoinableSession(saved_data.m_FetchedData->m_GameState) && !IsInJoinableSession(fetched_data.m_GameState) && Features::_NotifyWhenUnjoinable.GetState())
+		{
+			Notifications::Show("Player Tracker", std::format("{} is no longer in a joinable session", saved_data.m_Name));
+		}
+
+		if (IsValidSessionType(saved_data.m_FetchedData->m_GameState) && IsValidSessionType(fetched_data.m_GameState)
+		    && saved_data.m_FetchedData->m_GameState != fetched_data.m_GameState && Features::_NotifyOnSessionTypeChange.GetState())
+		{
+			Notifications::Show("Player Tracker", std::format("{} is now in a {} session", saved_data.m_Name, FetchedPlayerData::GameStateToString(fetched_data.m_GameState)));
+		}
+
+		if (Features::_NotifyOnMissionChange.GetState())
+		{
+			if (saved_data.m_FetchedData->m_MissionType != FetchedPlayerData::MissionType::NONE && fetched_data.m_MissionType == FetchedPlayerData::MissionType::NONE)
+			{
+				Notifications::Show("Player Tracker", std::format("{} is no longer in a {}", saved_data.m_Name, FetchedPlayerData::MissionTypeToString(saved_data.m_FetchedData->m_MissionType)));
+			}
+			else if (fetched_data.m_MissionType != FetchedPlayerData::MissionType::NONE && fetched_data.m_MissionType != saved_data.m_FetchedData->m_MissionType)
+			{
+				Notifications::Show("Player Tracker", std::format("{} is now in a {}", saved_data.m_Name, FetchedPlayerData::MissionTypeToString(fetched_data.m_MissionType)));
+			}
+		}
+
+		if (Features::_NotifyOnTransitionChange.GetState())
+		{
+			if (saved_data.m_FetchedData->m_InTransition && !fetched_data.m_InTransition)
+			{
+				if (fetched_data.m_HostOfTransition)
+				{
+					Notifications::Show("Player Tracker", std::format("{} has hosted a job lobby", saved_data.m_Name));
+				}
+				else
+				{
+					Notifications::Show("Player Tracker", std::format("{} has joined a job lobby", saved_data.m_Name));
+				}
+			}
+			else if ((!saved_data.m_FetchedData->m_InTransition && fetched_data.m_InTransition)
+			    && (!Features::_NotifyOnMissionChange.GetState() || (fetched_data.m_MissionType == saved_data.m_FetchedData->m_MissionType)))
+			{
+				Notifications::Show("Player Tracker", std::format("{} is no longer in a job lobby", saved_data.m_Name));
+			}
+		}
+
+		// TODO: session host tracking
+
+		saved_data.m_FetchedData = fetched_data;
+	}
+
+	void SavedPlayers::RunScriptImpl()
+	{
+		while (g_Running)
+		{
+			if (Features::_AutoUpdateEnabled.GetState() && std::chrono::system_clock::now() - m_LastPlayerInfoFetch > AUTO_REFRESH_TIME && Pointers.GetPresenceAttributes)
+			{
+				FetchPlayerInfo(true);
+				m_LastPlayerInfoFetch = std::chrono::system_clock::now();
+			}
+			ScriptMgr::Yield();
+		}
+	}
+
+	void SavedPlayers::FetchPlayerInfoImpl(bool tracked_only)
+	{
+		if (m_FetchingPlayerInfo)
+			return;
+
+		if (!Pointers.GetPresenceAttributes)
+		{
+			LOG(WARNING) << "Socialclub.dll not loaded, cannot fetch player info";
+			return;
+		}
+
+		m_FetchingPlayerInfo = true;
+
+		std::vector<std::vector<rage::rlScGamerHandle>> player_buckets;
+		int current_bucket_idx = 0;
+
+		if (!tracked_only)
+			player_buckets.reserve(1 + (current_bucket_idx / PLAYERS_PER_BUCKET));
+
+		for (auto& player : m_SavedPlayers)
+		{
+			if (!tracked_only || player.second.m_TrackPlayer)
+			{
+				if (player_buckets.size() <= current_bucket_idx / PLAYERS_PER_BUCKET)
+				{
+					std::vector<rage::rlScGamerHandle> new_bucket;
+					new_bucket.reserve(PLAYERS_PER_BUCKET);
+					player_buckets.push_back(std::move(new_bucket));
+				}
+
+				player_buckets[current_bucket_idx / PLAYERS_PER_BUCKET].push_back(rage::rlScGamerHandle(player.first));
+				current_bucket_idx++;
+			}
+		}
+
+		// setup base context first
+		static std::array base_contexts = {
+		    rage::rlQueryPresenceAttributesContext("gstype", rage::rlQueryPresenceAttributesContext::Type::INT, -1),           // 0
+		    rage::rlQueryPresenceAttributesContext("gsinfo", rage::rlQueryPresenceAttributesContext::Type::STRING, ""),        // 1
+		    rage::rlQueryPresenceAttributesContext("sctv", rage::rlQueryPresenceAttributesContext::Type::INT, 0ull),           // 2
+		    rage::rlQueryPresenceAttributesContext("gshost", rage::rlQueryPresenceAttributesContext::Type::INT, 0ull),         // 3
+		    rage::rlQueryPresenceAttributesContext("trinfo", rage::rlQueryPresenceAttributesContext::Type::STRING, ""),        // 4
+		    rage::rlQueryPresenceAttributesContext("trhost", rage::rlQueryPresenceAttributesContext::Type::INT, 0ull),         // 5
+		    rage::rlQueryPresenceAttributesContext("mp_mis_str", rage::rlQueryPresenceAttributesContext::Type::STRING, ""),    // 6
+		    rage::rlQueryPresenceAttributesContext("mp_mis_id", rage::rlQueryPresenceAttributesContext::Type::STRING, ""),     // 7
+		    rage::rlQueryPresenceAttributesContext("mp_curr_gamemode", rage::rlQueryPresenceAttributesContext::Type::INT, -1), // 8
+		};
+
+		for (auto& bucket : player_buckets)
+		{
+			rage::rlQueryPresenceAttributesContext contexts[PLAYERS_PER_BUCKET][base_contexts.size()];
+			rage::rlQueryPresenceAttributesContext* context_ptrs[PLAYERS_PER_BUCKET];
+
+			for (int i = 0; i < bucket.size(); i++)
+			{
+				memcpy(contexts[i], base_contexts.data(), sizeof(contexts[i]));
+				context_ptrs[i] = contexts[i];
+			}
+
+			rage::rlScTaskStatus status{};
+
+			if (Pointers.GetPresenceAttributes(0, bucket.data(), bucket.size(), context_ptrs, base_contexts.size(), &status))
+			{
+				while (status.m_Status == 1)
+					ScriptMgr::Yield();
+
+				if (status.m_Status == 3)
+				{
+					for (int i = 0; i < bucket.size(); i++)
+					{
+						auto player = GetPlayerData(bucket[i].m_RockstarId);
+
+						if (!player)
+							continue;
+
+						auto& context = contexts[i];
+
+						FetchedPlayerData data;
+						data.m_GameState = static_cast<FetchedPlayerData::GameState>(context[0].m_Value.m_IntValue);
+						data.m_Spectating = context[2].m_Value.m_IntValue;
+						data.m_HostOfSession = context[3].m_Value.m_IntValue;
+						data.m_HostOfTransition = context[5].m_Value.m_IntValue;
+						data.m_MissionType = static_cast<FetchedPlayerData::MissionType>(context[8].m_Value.m_IntValue);
+						data.m_MissionId = context[6].m_Value.m_StringValue;
+
+						if (auto mission_name = context[6].m_Value.m_StringValue; mission_name && mission_name[0])
+							data.m_MissionName = mission_name;
+						else if (player->m_FetchedData && player->m_FetchedData->m_MissionName && player->m_FetchedData->m_MissionId == data.m_MissionId)
+							data.m_MissionName = player->m_FetchedData->m_MissionName;
+
+						if (auto session_info = context[1].m_Value.m_StringValue; !session_info || !session_info[0])
+							data.m_GameState = FetchedPlayerData::GameState::INVALID;
+
+						if (auto transition_info = context[4].m_Value.m_StringValue; transition_info && transition_info[0])
+							data.m_InTransition = true;
+
+						UpdateFetchedData(*player, data);
+					}
+				}
+			}
+			else
+			{
+				// failed, do something here?
+				LOG(WARNING) << "Failed to start get presence attributes task";
+			}
+
+			m_FetchingPlayerInfo = false;
+		}
+	}
+
+	SavedPlayerData* SavedPlayers::GetPlayerDataImpl(std::uint64_t id)
+	{
+		if (auto it = m_SavedPlayers.find(id); it != m_SavedPlayers.end())
+			return &it->second;
+
+		return nullptr;
+	}
+
+	SavedPlayerData* SavedPlayers::GetPlayerDataImpl(Player player, bool create)
+	{
+		if (auto data = GetPlayerDataImpl(player.GetRID()))
+			return data;
+
+		if (!create)
+			return nullptr;
+
+		SavedPlayerData data;
+		data.m_Name = player.GetName();
+
+		auto res = &m_SavedPlayers.emplace(player.GetRID(), data).first->second;
+
+		Save();
+
+		return res;
+	}
+
+	void SavedPlayers::AddPlayerDataImpl(std::uint64_t id, std::string_view username)
+	{
+		if (auto data = GetPlayerDataImpl(id))
+			return;
+
+		SavedPlayerData data;
+		data.m_Name = username;
+
+		m_SavedPlayers.emplace(id, data);
+
+		Save();
+	}
+
+	void SavedPlayers::UpdateRockstarIdImpl(std::uint64_t id, std::uint64_t new_id)
+	{
+		if (auto player = GetPlayerDataImpl(id))
+		{
+			m_SavedPlayers.emplace(new_id, *player);
+			m_SavedPlayers.erase(id);
+		}
+
+		Save();
+	}
+
+	void SavedPlayers::RemovePlayerDataImpl(std::uint64_t id)
+	{
+		m_SavedPlayers.erase(id);
+	}
+
+	void SavedPlayers::LoadImpl()
+	{
+		if (std::filesystem::exists(m_PlayersFile))
+		{
+			try
+			{
+				std::ifstream file(m_PlayersFile);
+
+				nlohmann::json json;
+				file >> json;
+				file.close();
+
+				for (auto& [key, val] : json.items())
+				{
+					auto rid = std::stoll(key);
+					SavedPlayerData data = val;
+
+					m_SavedPlayers.emplace(rid, data);
+				}
+			}
+			catch (const std::exception& e)
+			{
+				LOGF(WARNING, "Failed to load saved players: {}", e.what());
+			}
+		}
+	}
+
+	void SavedPlayers::SaveImpl()
+	{
+		try
+		{
+			nlohmann::json json;
+
+			for (auto& [rid, data] : m_SavedPlayers)
+				json[std::to_string(rid)] = data;
+
+			std::ofstream file(m_PlayersFile, std::ios::trunc);
+			file << json.dump(4);
+			file.close();
+		}
+		catch (const std::exception& e)
+		{
+			LOGF(WARNING, "Failed to save saved players: {}", e.what());
+		}
+	}
+
+	void SavedPlayers::OnPlayerJoinImpl(Player player)
+	{
+		if (auto data = GetPlayerData(player.GetRID()))
+		{
+			player.GetData().m_IsModder = data->m_IsModder;
+			if (data->m_Name != player.GetName())
+			{
+				data->m_Name = player.GetName();
+				Save(); // should we queue a save instead?
+			}
+		}
+	}
+}

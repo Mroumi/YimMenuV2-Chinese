@@ -1,1 +1,30 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgVmVoaWNsZUdvZG1vZGUgOiBwdWJsaWMgTG9vcGVkQ29tbWFuZAoJewoJCXVzaW5nIExvb3BlZENvbW1hbmQ6Okxvb3BlZENvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPblRpY2soKSBvdmVycmlkZQoJCXsKCQkJYXV0byB2ZWggPSBTZWxmOjpHZXRWZWhpY2xlKCk7CgkJCWlmICh2ZWgpCgkJCXsKCQkJCXZlaC5TZXRJbnZpbmNpYmxlKHRydWUpOwoJCQl9CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25EaXNhYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCWF1dG8gdmVoID0gU2VsZjo6R2V0VmVoaWNsZSgpOwoJCQlpZiAodmVoKQoJCQl7CgkJCQl2ZWguU2V0SW52aW5jaWJsZShmYWxzZSk7CgkJCX0KCQl9Cgl9OwoKCXN0YXRpYyBWZWhpY2xlR29kbW9kZSBfVmVoaWNsZUdvZG1vZGV7InZlaGljbGVnb2Rtb2RlIiwgIui9veWFt+aXoOaVjCIsICLlhY3nlqvlvZPliY3ovb3lhbflj5fliLDnmoTmiYDmnInkvKTlrrMifTsKfQ==
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu::Features
+{
+	class VehicleGodmode : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			auto veh = Self::GetVehicle();
+			if (veh)
+			{
+				veh.SetInvincible(true);
+			}
+		}
+
+		virtual void OnDisable() override
+		{
+			auto veh = Self::GetVehicle();
+			if (veh)
+			{
+				veh.SetInvincible(false);
+			}
+		}
+	};
+
+	static VehicleGodmode _VehicleGodmode{"vehiclegodmode", "载具无敌", "免疫当前载具受到的所有伤害"};
+}

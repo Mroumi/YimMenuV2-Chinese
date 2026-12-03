@@ -1,1 +1,29 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAic2NyVGhyZWFkLmhwcCINCiNpbmNsdWRlICJzY3JpcHRJZC5ocHAiDQoNCiNpbmNsdWRlIDxjc3RkaW50Pg0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCWNsYXNzIHNjcmlwdEhhbmRsZXJPYmplY3Q7DQoJY2xhc3Mgc2NyaXB0SGFuZGxlcg0KCXsNCglwdWJsaWM6DQoJCXZpcnR1YWwgfnNjcmlwdEhhbmRsZXIoKSA9IGRlZmF1bHQ7IC8vICAwICgweDAwKQ0KDQoJCXZpcnR1YWwgYm9vbCBfMHgwOCgpID0gMDsgLy8gIDEgKDB4MDgpDQoNCgkJdmlydHVhbCB2b2lkIF8weDEwKCkgPSAwOyAvLyAgMiAoMHgxMCkNCg0KCQl2aXJ0dWFsIHZvaWQgQ2xlYW51cE9iamVjdHMoKSA9IDA7IC8vICAzICgweDE4KQ0KDQoJCXZpcnR1YWwgc2NyaXB0SWQqIF8weDIwKCkgPSAwOyAvLyAgNCAoMHgyMCkNCg0KCQl2aXJ0dWFsIHNjcmlwdElkKiBHZXRJZCgpID0gMDsgLy8gIDUgKDB4MjgpDQoNCgkJLy8gVE9ETyBtb3JlIGZpZWxkcw0KCXB1YmxpYzoNCgkJLy8gVE9ETw0KCX07DQp9
+#pragma once
+#include "scrThread.hpp"
+#include "scriptId.hpp"
+
+#include <cstdint>
+
+namespace rage
+{
+	class scriptHandlerObject;
+	class scriptHandler
+	{
+	public:
+		virtual ~scriptHandler() = default; //  0 (0x00)
+
+		virtual bool _0x08() = 0; //  1 (0x08)
+
+		virtual void _0x10() = 0; //  2 (0x10)
+
+		virtual void CleanupObjects() = 0; //  3 (0x18)
+
+		virtual scriptId* _0x20() = 0; //  4 (0x20)
+
+		virtual scriptId* GetId() = 0; //  5 (0x28)
+
+		// TODO more fields
+	public:
+		// TODO
+	};
+}

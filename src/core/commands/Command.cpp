@@ -1,1 +1,26 @@
-I2luY2x1ZGUgImNvcmUvdXRpbC9Kb2FhdC5ocHAiDQojaW5jbHVkZSAiQ29tbWFuZC5ocHAiDQojaW5jbHVkZSAiQ29tbWFuZHMuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCUNvbW1hbmQ6OkNvbW1hbmQoc3RkOjpzdHJpbmcgbmFtZSwgc3RkOjpzdHJpbmcgbGFiZWwsIHN0ZDo6c3RyaW5nIGRlc2NyaXB0aW9uLCBpbnQgbnVtX2FyZ3MpIDoNCgkgICAgbV9OYW1lKG5hbWUpLA0KCSAgICBtX0xhYmVsKGxhYmVsKSwNCgkgICAgbV9EZXNjcmlwdGlvbihkZXNjcmlwdGlvbiksDQoJICAgIG1fTnVtQXJncyhudW1fYXJncyksDQoJICAgIG1fSGFzaChKb2FhdChuYW1lKSkNCgl7DQoJCUNvbW1hbmRzOjpBZGRDb21tYW5kKHRoaXMpOw0KCX0NCg0KCXZvaWQgQ29tbWFuZDo6Q2FsbCgpDQoJew0KCQlPbkNhbGwoKTsNCgl9DQoNCgl2b2lkIENvbW1hbmQ6Ok1hcmtEaXJ0eSgpDQoJew0KCQlDb21tYW5kczo6TWFya0RpcnR5KCk7DQoJfQ0KfQ==
+#include "core/util/Joaat.hpp"
+#include "Command.hpp"
+#include "Commands.hpp"
+
+namespace YimMenu
+{
+	Command::Command(std::string name, std::string label, std::string description, int num_args) :
+	    m_Name(name),
+	    m_Label(label),
+	    m_Description(description),
+	    m_NumArgs(num_args),
+	    m_Hash(Joaat(name))
+	{
+		Commands::AddCommand(this);
+	}
+
+	void Command::Call()
+	{
+		OnCall();
+	}
+
+	void Command::MarkDirty()
+	{
+		Commands::MarkDirty();
+	}
+}

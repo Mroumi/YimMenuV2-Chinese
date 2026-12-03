@@ -1,1 +1,363 @@
-I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiDQojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9Db21tYW5kcy5ocHAiDQojaW5jbHVkZSAiY29yZS91dGlsL0pvYWF0LmhwcCINCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiDQojaW5jbHVkZSAiZ2FtZS9ndGEvTmF0aXZlcy5ocHAiDQojaW5jbHVkZSAiZ2FtZS9ob29rcy9Ib29rcy5ocHAiDQojaW5jbHVkZSAiZ2FtZS9wb2ludGVycy9Qb2ludGVycy5ocHAiDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9DTmV0R2FtZVBsYXllci5ocHAiDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9uZXRHYW1lRXZlbnQuaHBwIg0KI2luY2x1ZGUgInR5cGVzL3JhZ2UvZGF0Qml0QnVmZmVyLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvZ2xvYmFscy9HbG9iYWxQbGF5ZXJCRC5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51OjpIb29rcw0Kew0KCXN0YXRpYyB2b2lkIFNlbmRFdmVudEFjayhyYWdlOjpuZXRFdmVudE1nciogZXZlbnRfbWdyLCBDTmV0R2FtZVBsYXllciogc291cmNlX3BsYXllciwgQ05ldEdhbWVQbGF5ZXIqIHRhcmdldF9wbGF5ZXIsIHVpbnQzMl90IGV2ZW50X2luZGV4LCB1aW50MzJfdCBldmVudF9oYW5kbGVkX2JpdHMpDQoJew0KCQlpZiAoc291cmNlX3BsYXllci0+bV9QbGF5ZXJJbmRleCAhPSAyNTUgJiYgIVBvaW50ZXJzLkV2ZW50QWNrKDB4Nzc4TEwgKiBzb3VyY2VfcGxheWVyLT5tX1BsYXllckluZGV4ICsgKGludHB0cl90KWV2ZW50X21nciArIDB4MkM0MDgsIHRhcmdldF9wbGF5ZXIsIGV2ZW50X2luZGV4LCBldmVudF9oYW5kbGVkX2JpdHMpKQ0KCQl7DQoJCQlQb2ludGVycy5TZW5kRXZlbnRBY2soZXZlbnRfbWdyLCBzb3VyY2VfcGxheWVyKTsNCgkJCVBvaW50ZXJzLkV2ZW50QWNrKChpbnRwdHJfdClldmVudF9tZ3IgKyAweDJDNDA4ICsgMHg3NzhMTCAqIHNvdXJjZV9wbGF5ZXItPm1fUGxheWVySW5kZXgsIHRhcmdldF9wbGF5ZXIsIGV2ZW50X2luZGV4LCBldmVudF9oYW5kbGVkX2JpdHMpOw0KCQl9DQoNCgkJKnJlaW50ZXJwcmV0X2Nhc3Q8c3RkOjp1aW50MzJfdCo+KDB4MTE4TEwgKiBldmVudF9pbmRleCArICh1aW50NjRfdClldmVudF9tZ3IgKyA0ICogc291cmNlX3BsYXllci0+bV9QbGF5ZXJJbmRleCArIDB4NDU4KSA9IGV2ZW50X2hhbmRsZWRfYml0czsNCgl9DQoNCgkvLyBSZXR1cm5zIHRydWUgaWYgYmFkIGV2ZW50DQoJc3RhdGljIGJvb2wgU2NhbkV4cGxvc2lvbkV2ZW50KENFeHBsb3Npb25FdmVudCYgZXZlbnQsIFBsYXllciBwbGF5ZXIpDQoJew0KCQlpZiAoKihpbnQxNl90KikmZXZlbnQubV9JbnRlcmlvckluZGV4IDwgLTEpDQoJCXsNCgkJCUxPRyhJTkZPKSA8PCAiYmxvY2tlZCBpbnZhbGlkIGludGVyaW9yIGNyYXNoIGZyb20gIiA8PCBwbGF5ZXIuR2V0TmFtZSgpOw0KCQkJcmV0dXJuIHRydWU7DQoJCX0NCg0KCQlpZiAoZXZlbnQubV9Jc0ludmlzaWJsZSkNCgkJew0KCQkJZmxvYXQgZGlzdCA9IGV2ZW50Lm1fUG9zaXRpb24uR2V0RGlzdGFuY2UoU2VsZjo6R2V0UGVkKCkuR2V0UG9zaXRpb24oKSk7DQoJCQlpZiAoZXZlbnQubV9DYW1lcmFTaGFrZSA+IDAuMGYgJiYgZGlzdCA8PSAzMC4wZikNCgkJCXsNCgkJCQkvLyBDYW1lcmEgc2hha2UNCgkJCQlMT0dGKFdBUk5JTkcsICJCbG9ja2VkIEVYUExPU0lPTl9FVkVOVCBmcm9tIHt9IHNpbmNlIG1fQ2FtZXJhU2hha2UgPiAwLjBmIiwgcGxheWVyLkdldE5hbWUoKSk7DQoJCQkJcmV0dXJuIHRydWU7DQoJCQl9DQoNCgkJCWlmIChldmVudC5tX0RhbWFnZVNjYWxlID4gMC4wZiAmJiBkaXN0IDw9IDEwLjBmKQ0KCQkJew0KCQkJCS8vIFJhZ2RvbGwNCgkJCQlMT0dGKFdBUk5JTkcsICJCbG9ja2VkIEVYUExPU0lPTl9FVkVOVCBmcm9tIHt9IHNpbmNlIG1fRGFtYWdlU2NhbGUgPiAwLjBmIiwgcGxheWVyLkdldE5hbWUoKSk7DQoJCQkJcmV0dXJuIHRydWU7DQoJCQl9DQoJCX0NCg0KCQkvLyBtb3JlPw0KDQoJCXJldHVybiBmYWxzZTsNCgl9DQoNCglzdGF0aWMgYm9vbCBTY2FuUGxheVNvdW5kRXZlbnQoQ1BsYXlTb3VuZEV2ZW50JiBldmVudCwgUGxheWVyIHBsYXllcikNCgl7DQoJCXN0YXRpYyBjb25zdGV4cHIgc3RkOjphcnJheSBibG9ja2VkX3JlZl9oYXNoZXMgPSB7IkFyZW5hX1ZlaGljbGVfTW9kX1Nob3BfU291bmRzIl9KLCAiQ0VMRUJSQVRJT05fU09VTkRTRVQiX0osICJETENfQVdfQXJlbmFfT2ZmaWNlX1BsYW5uaW5nX1dhbGxfU291bmRzIl9KLCAiRExDX0FXX0FyZW5hX1NwaW5fV2hlZWxfR2FtZV9Gcm9udGVuZF9Tb3VuZHMiX0osICJETENfQmlrZXJfU1lHX1NvdW5kcyJfSiwgIkRMQ19CVExfU0VDVVJJVFlfVkFOU19SQURBUl9QSU5HX1NPVU5EUyJfSiwgIkRMQ19CVExfVGFyZ2V0X1B1cnN1aXRfU291bmRzIl9KLCAiRExDX0dSX0J1bmtlcl9Eb29yX1NvdW5kcyJfSiwgIkRMQ19HUl9DUzJfU291bmRzIl9KLCAiRExDX0lPX1dhcmVob3VzZV9Nb2RfR2FyYWdlX1NvdW5kcyJfSiwgIkRMQ19NUFNVTTJfSFNXX1VwX1NvdW5kcyJfSiwgIkRMQ19zdW0yMF9CdXNpbmVzc19CYXR0bGVfQUNfU291bmRzIl9KLCAiRExDX1RHX1J1bm5pbmdfQmFja19Tb3VuZHMiX0osICJkbGNfdndfdGFibGVfZ2FtZXNfZnJvbnRlbmRfc291bmRzIl9KLCAiZGxjX3htX2ZhY2lsaXR5X2VudHJ5X2V4aXRfc291bmRzIl9KLCAiRnJvbnRlbmQiX0osICJHVEFPX0Jvc3NfR29vbnNfRk1fU291bmRzZXQiX0osICJHVEFPX0V4ZWNfU2VjdXJvU2Vydl9Db21wdXRlcl9Tb3VuZHMiX0osICJHVEFPX0V4ZWNfU2VjdXJvU2Vydl9XYXJlaG91c2VfUENfU291bmRzIl9KLCAiR1RBT19TY3JpcHRfRG9vcnNfRmFkZWRfU2NyZWVuX1NvdW5kcyJfSiwgIkdUQU9fU01HX0hhbmdhcl9Db21wdXRlcl9Tb3VuZHMiX0osICJIVURfQU1NT19TSE9QX1NPVU5EU0VUIl9KLCAiSFVEX0ZST05URU5EX0NVU1RPTV9TT1VORFNFVCJfSiwgIkhVRF9GUk9OVEVORF9ERUZBVUxUX1NPVU5EU0VUIl9KLCAiSFVEX0ZST05URU5EX01QX1NPVU5EU0VUIl9KLCAiSFVEX0ZST05URU5EX01QX0NPTExFQ1RBQkxFX1NPVU5EUyJfSiwgIkhVRF9GUk9OVEVORF9UQVRUT09fU0hPUF9TT1VORFNFVCJfSiwgIkhVRF9GUk9OVEVORF9DTE9USEVTU0hPUF9TT1VORFNFVCJfSiwgIkhVRF9GUk9OVEVORF9TVEFOREFSRF9QSUNLVVBTX05QQ19TT1VORFNFVCJfSiwgIkhVRF9GUk9OVEVORF9WRUhJQ0xFX1BJQ0tVUFNfTlBDX1NPVU5EU0VUIl9KLCAiSFVEX0ZST05URU5EX1dFQVBPTlNfUElDS1VQU19OUENfU09VTkRTRVQiX0osICJIVURfRlJFRU1PREVfU09VTkRTRVQiX0osICJIVURfTUlOSV9HQU1FX1NPVU5EU0VUIl9KLCAiSFVEX0FXQVJEUyJfSiwgIkpBMTZfU3VwZXJfTW9kX0dhcmFnZV9Tb3VuZHMiX0osICJMb3cyX1N1cGVyX01vZF9HYXJhZ2VfU291bmRzIl9KLCAiTWlzc2lvbkZhaWxlZFNvdW5kcyJfSiwgIk1QX0NDVFZfU09VTkRTRVQiX0osICJNUF9MT0JCWV9TT1VORFMiX0osICJNUF9NSVNTSU9OX0NPVU5URE9XTl9TT1VORFNFVCJfSiwgIlBob25lX1NvdW5kU2V0X0RlZmF1bHQiX0osICJQaG9uZV9Tb3VuZFNldF9HbGFzc2VzX0NhbSJfSiwgIlBob25lX1NvdW5kU2V0X1Byb2xvZ3VlIl9KLCAiUGhvbmVfU291bmRTZXRfRnJhbmtsaW4iX0osICJQaG9uZV9Tb3VuZFNldF9NaWNoYWVsIl9KLCAiUGhvbmVfU291bmRTZXRfVHJldm9yIl9KLCAiUExBWUVSX1NXSVRDSF9DVVNUT01fU09VTkRTRVQiX0osICJSRVNQQVdOX09OTElORV9TT1VORFNFVCJfSiwgIlRBVFRPT0lTVF9TT1VORFMiX0osICJXYXN0ZWRTb3VuZHMiX0osICJXRUJfTkFWSUdBVElPTl9TT1VORFNfUEhPTkUiX0p9Ow0KCQlzdGF0aWMgY29uc3RleHByIHN0ZDo6YXJyYXkgYmxvY2tlZF9zb3VuZF9oYXNoZXMgPSB7IlJlbW90ZV9SaW5nIl9KLCAiQ09QX0hFTElfQ0FNX1pPT00iX0osICJPYmplY3RfRHJvcHBlZF9SZW1vdGUiX0p9Ow0KCQlzdGF0aWMgY29uc3RleHByIHN0ZDo6YXJyYXkgYmxvY2tlZF9zY3JpcHRfaGFzaGVzID0geyJtYWluX3BlcnNpc3RlbnQiX0osICJzaG9wX2NvbnRyb2xsZXIiX0p9Ow0KDQoJCWlmIChzdGQ6OnJhbmdlczo6Y29udGFpbnMoYmxvY2tlZF9yZWZfaGFzaGVzLCBldmVudC5tX1JlZkhhc2gpDQoJCSAgICB8fCBzdGQ6OnJhbmdlczo6Y29udGFpbnMoYmxvY2tlZF9zb3VuZF9oYXNoZXMsIGV2ZW50Lm1fU291bmRIYXNoKQ0KCQkgICAgfHwgc3RkOjpyYW5nZXM6OmNvbnRhaW5zKGJsb2NrZWRfc2NyaXB0X2hhc2hlcywgZXZlbnQubV9TY3JpcHRJZC5tX0hhc2gpKQ0KCQkJcmV0dXJuIHRydWU7DQoNCgkJc3dpdGNoIChldmVudC5tX1NvdW5kSGFzaCkNCgkJew0KCQljYXNlICJETENfWE1fRXhwbG9zaW9uc19PcmJpdGFsX0Nhbm5vbiJfSjoNCgkJew0KCQkJaWYgKGV2ZW50Lm1fSXNFbnRpdHkpDQoJCQkJcmV0dXJuIHRydWU7DQoNCgkJCWlmIChldmVudC5tX1NjcmlwdElkLm1fSGFzaCAhPSAiYW1fbXBfZGVmdW5jdF9iYXNlIl9KICYmIGV2ZW50Lm1fU2NyaXB0SWQubV9IYXNoICE9ICJhbV9tcF9vcmJpdGFsX2Nhbm5vbiJfSg0KCQkJICAgICYmIGV2ZW50Lm1fU2NyaXB0SWQubV9IYXNoICE9ICJmbV9taXNzaW9uX2NvbnRyb2xsZXJfMjAyMCJfSiAmJiBldmVudC5tX1NjcmlwdElkLm1fSGFzaCAhPSAiZm1fbWlzc2lvbl9jb250cm9sbGVyIl9KKQ0KCQkJCXJldHVybiB0cnVlOw0KDQoJCQlpZiAoIUdsb2JhbFBsYXllckJEOjpHZXQoKS0+RW50cmllc1twbGF5ZXIuR2V0SWQoKV0uT3JiaXRhbEJpdHNldC5Jc1NldChlT3JiaXRhbEJpdHNldDo6a09yYml0YWxDYW5ub25BY3RpdmUpKQ0KCQkJCXJldHVybiB0cnVlOw0KDQoJCQlicmVhazsNCgkJfQ0KCQl9DQoNCgkJc3dpdGNoIChldmVudC5tX1JlZkhhc2gpDQoJCXsNCgkJY2FzZSAiR1RBT19CaWtlcl9Nb2Rlc19Tb3VuZHNldCJfSjoNCgkJY2FzZSAiRExDX0Jpa2VyX1NlbGxfUG9zdG1hbl9Tb3VuZHMiX0o6DQoJCXsNCgkJCWlmIChldmVudC5tX0lzRW50aXR5KQ0KCQkJCXJldHVybiB0cnVlOw0KDQoJCQlpZiAoZXZlbnQubV9TY3JpcHRJZC5tX0hhc2ggIT0gImdiX2Jpa2VyX2NvbnRyYWJhbmRfc2VsbCJfSikNCgkJCQlyZXR1cm4gdHJ1ZTsNCg0KCQkJYnJlYWs7DQoJCX0NCgkJY2FzZSAiRExDX0FXX0dlbmVyYWxfU291bmRzIl9KOg0KCQl7DQoJCQlpZiAoZXZlbnQubV9Tb3VuZEhhc2ggIT0gIkFpcmhvcm5fQmxhc3RfTG9uZyJfSikNCgkJCQlyZXR1cm4gdHJ1ZTsNCg0KCQkJaWYgKGV2ZW50Lm1fU2NyaXB0SWQubV9IYXNoICE9ICJnYl9jYXNpbm9faGVpc3QiX0opDQoJCQkJcmV0dXJuIHRydWU7DQoNCgkJCWJyZWFrOw0KCQl9DQoJCWNhc2UgIkdUQU9fRk1fRXZlbnRzX1NvdW5kc2V0Il9KOg0KCQl7DQoJCQlpZiAoIWV2ZW50Lm1fSXNFbnRpdHkpDQoJCQkJcmV0dXJuIHRydWU7DQoNCgkJCWlmIChldmVudC5tX1NvdW5kSGFzaCAhPSAiRXhwbG9zaW9uX0NvdW50ZG93biJfSikNCgkJCQlyZXR1cm4gdHJ1ZTsNCg0KCQkJYnJlYWs7DQoJCX0NCgkJfQ0KDQoJCXJldHVybiBmYWxzZTsNCgl9DQoNCglib29sIFNob3VsZEFsbG93TmV0RXZlbnQoUGxheWVyIHBsYXllciwgdWludDE2X3QgZXZlbnRfaWQsIHJhZ2U6OmRhdEJpdEJ1ZmZlciYgYnVmZmVyKQ0KCXsNCgkJc3dpdGNoIChzdGF0aWNfY2FzdDxyYWdlOjpuZXRHYW1lRXZlbnQ6OlR5cGU+KGV2ZW50X2lkKSkNCgkJew0KCQljYXNlIHJhZ2U6Om5ldEdhbWVFdmVudDo6VHlwZTo6UkVRVUVTVF9DT05UUk9MX0VWRU5UOg0KCQl7DQoJCQkvLyBUT0RPDQoJCQlicmVhazsNCgkJfQ0KCQljYXNlIHJhZ2U6Om5ldEdhbWVFdmVudDo6VHlwZTo6V0VBUE9OX0RBTUFHRV9FVkVOVDoNCgkJew0KCQkJQ1dlYXBvbkRhbWFnZUV2ZW50IGV2ZW50Ow0KCQkJZXZlbnQuRGVzZXJpYWxpemUoYnVmZmVyKTsNCg0KCQkJaWYgKGV2ZW50Lm1fV2VhcG9uVHlwZSA9PSAiV0VBUE9OX1RSQU5RVUlMSVpFUiJfSikNCgkJCXsNCgkJCQlMT0dGKFdBUk5JTkcsICJCbG9ja2VkIFdFQVBPTl9EQU1BR0VfRVZFTlQgZnJvbSB7fSB3aXRoIG1fV2VhcG9uVHlwZSA9PSBXRUFQT05fVFJBTlFVSUxJWkVSIiwgcGxheWVyLkdldE5hbWUoKSk7DQoJCQkJcmV0dXJuIGZhbHNlOw0KCQkJfQ0KDQoJCQlicmVhazsNCgkJfQ0KCQljYXNlIHJhZ2U6Om5ldEdhbWVFdmVudDo6VHlwZTo6RVhQTE9TSU9OX0VWRU5UOg0KCQl7DQoJCQlDRXhwbG9zaW9uRXZlbnQgZXZlbnQ7DQoJCQlldmVudC5EZXNlcmlhbGl6ZShidWZmZXIpOw0KDQoJCQlpZiAoU2NhbkV4cGxvc2lvbkV2ZW50KGV2ZW50LCBwbGF5ZXIpKQ0KCQkJew0KCQkJCXJldHVybiBmYWxzZTsNCgkJCX0NCg0KCQkJYnJlYWs7DQoJCX0NCgkJY2FzZSByYWdlOjpuZXRHYW1lRXZlbnQ6OlR5cGU6OkNIQU5HRV9SQURJT19TVEFUSU9OX0VWRU5UOg0KCQl7DQoJCQl1aW50MTZfdCB2ZWhfaWQgPSBidWZmZXIuUmVhZDx1aW50MTZfdD4oMTMpOw0KDQoJCQlWZWhpY2xlIHNlbGZfdmVoID0gU2VsZjo6R2V0VmVoaWNsZSgpOw0KCQkJVmVoaWNsZSBzZW5kZXJfdmVoID0gcGxheWVyLkdldFBlZCgpLkdldFZlaGljbGUoKTsNCg0KCQkJaWYgKHNlbGZfdmVoICYmIHNlbGZfdmVoLkdldE5ldHdvcmtPYmplY3RJZCgpID09IHZlaF9pZCAmJiBzZW5kZXJfdmVoICYmIHNlbmRlcl92ZWguR2V0TmV0d29ya09iamVjdElkKCkgIT0gdmVoX2lkKQ0KCQkJew0KCQkJCS8vIFZlaGljbGUgdGFrZW92ZXINCgkJCQlMT0dGKFdBUk5JTkcsICJCbG9ja2VkIENIQU5HRV9SQURJT19TVEFUSU9OX0VWRU5UIG9uIG91ciBsb2NhbCB2ZWhpY2xlIGZyb20ge30iLCBwbGF5ZXIuR2V0TmFtZSgpKTsNCgkJCQlyZXR1cm4gZmFsc2U7DQoJCQl9DQoNCgkJCWJyZWFrOw0KCQl9DQoJCWNhc2UgcmFnZTo6bmV0R2FtZUV2ZW50OjpUeXBlOjpET09SX0JSRUFLX0VWRU5UOg0KCQl7DQoJCQkvLyBuZXZlciB1c2VkIGZvciBsZWdpdGltYXRlIHJlYXNvbnMNCgkJCUxPR0YoV0FSTklORywgIkJsb2NrZWQgRE9PUl9CUkVBS19FVkVOVCBmcm9tIHt9IiwgcGxheWVyLkdldE5hbWUoKSk7DQoJCQlyZXR1cm4gZmFsc2U7DQoJCX0NCgkJY2FzZSByYWdlOjpuZXRHYW1lRXZlbnQ6OlR5cGU6OlNDUklQVEVEX0dBTUVfRVZFTlQ6DQoJCXsNCgkJCUNTY3JpcHRlZEdhbWVFdmVudCBldmVudDsNCg0KCQkJaWYgKCFldmVudC5EZXNlcmlhbGl6ZShidWZmZXIpKQ0KCQkJCXJldHVybiBmYWxzZTsNCg0KCQkJaWYgKCFOZXR3b3JrOjpIYW5kbGVTY3JpcHRlZEdhbWVFdmVudChwbGF5ZXIsIGV2ZW50KSkNCgkJCQlyZXR1cm4gZmFsc2U7DQoNCgkJCWJyZWFrOw0KCQl9DQoJCWNhc2UgcmFnZTo6bmV0R2FtZUV2ZW50OjpUeXBlOjpTQ1JJUFRfV09STERfU1RBVEVfRVZFTlQ6DQoJCXsNCgkJCWF1dG8gdHlwZSA9IGJ1ZmZlci5SZWFkPENTY3JpcHRXb3JsZFN0YXRlRXZlbnQ6OlR5cGU+KDQpOw0KCQkJYnVmZmVyLlJlYWQ8Ym9vbD4oMSk7DQoJCQlDR2FtZVNjcmlwdElkIGlkOw0KCQkJaWQuRGVzZXJpYWxpemUoYnVmZmVyKTsNCg0KCQkJaWYgKHR5cGUgPT0gQ1NjcmlwdFdvcmxkU3RhdGVFdmVudDo6VHlwZTo6UG9wR3JvdXBPdmVycmlkZSkNCgkJCXsNCgkJCQlpbnQgcG9wX3NjaGVkdWxlID0gYnVmZmVyLlJlYWQ8aW50Pig4KTsNCgkJCQlpbnQgcG9wX2dyb3VwID0gYnVmZmVyLlJlYWQ8aW50PigzMik7DQoJCQkJaW50IHBlcmNlbnRhZ2UgPSBidWZmZXIuUmVhZDxpbnQ+KDcpOw0KDQoJCQkJaWYgKHBvcF9ncm91cCA9PSAwICYmIChwZXJjZW50YWdlID09IDAgfHwgcGVyY2VudGFnZSA9PSAxMDMpKQ0KCQkJCXsNCgkJCQkJLy8gcG9wIGdyb3VwIG92ZXJyaWRlIGNyYXNoDQoJCQkJCUxPR0YoV0FSTklORywgIkJsb2NrZWQgU0NSSVBUX1dPUkxEX1NUQVRFX0VWRU5UIG9mIHR5cGUgUG9wR3JvdXBPdmVycmlkZSB3aXRoIGludmFsaWQgcGFyYW1zIGZyb20ge30iLCBwbGF5ZXIuR2V0TmFtZSgpKTsNCgkJCQkJcmV0dXJuIGZhbHNlOw0KCQkJCX0NCgkJCX0NCgkJCWVsc2UgaWYgKHR5cGUgPT0gQ1NjcmlwdFdvcmxkU3RhdGVFdmVudDo6VHlwZTo6UG9wTXVsdGlwbGllckFyZWEgJiYgIU5FVFdPUks6Ok5FVFdPUktfSVNfQUNUSVZJVFlfU0VTU0lPTigpKQ0KCQkJew0KCQkJCS8vIFN0b3AgdHJhZmZpYw0KCQkJCUxPR0YoV0FSTklORywgIkJsb2NrZWQgU0NSSVBUX1dPUkxEX1NUQVRFX0VWRU5UIG9mIHR5cGUgUG9wTXVsdGlwbGllckFyZWEgZnJvbSB7fSIsIHBsYXllci5HZXROYW1lKCkpOw0KCQkJCXJldHVybiBmYWxzZTsNCgkJCX0NCg0KCQkJYnJlYWs7DQoJCX0NCgkJY2FzZSByYWdlOjpuZXRHYW1lRXZlbnQ6OlR5cGU6OlNDUklQVF9FTlRJVFlfU1RBVEVfQ0hBTkdFX0VWRU5UOg0KCQl7DQoJCQl1aW50MTZfdCBlbnRpdHkgPSBidWZmZXIuUmVhZDx1aW50MTZfdD4oMTMpOw0KCQkJYXV0byB0eXBlID0gYnVmZmVyLlJlYWQ8Q1NjcmlwdEVudGl0eVN0YXRlQ2hhbmdlRXZlbnQ6OlR5cGU+KDQpOw0KCQkJdWludDMyX3QgdW5rID0gYnVmZmVyLlJlYWQ8dWludDMyX3Q+KDMyKTsNCg0KCQkJaWYgKHR5cGUgPT0gQ1NjcmlwdEVudGl0eVN0YXRlQ2hhbmdlRXZlbnQ6OlR5cGU6OlNldHRpbmdPZlRhc2tWZWhpY2xlVGVtcEFjdGlvbikNCgkJCXsNCgkJCQl1aW50MTZfdCB2ZWhfaWQgPSBidWZmZXIuUmVhZDx1aW50MTZfdD4oMTMpOw0KCQkJCXVpbnQzMl90IGFjdGlvbiA9IGJ1ZmZlci5SZWFkPHVpbnQzMl90Pig4KTsNCg0KCQkJCWlmIChhY3Rpb24gPj0gMTUgJiYgYWN0aW9uIDw9IDE4KQ0KCQkJCXsNCgkJCQkJLy8gdmVoaWNsZSB0ZW1wIGFjdGlvbiBjcmFzaA0KCQkJCQlMT0dGKFdBUk5JTkcsICJCbG9ja2VkIFNDUklQVF9FTlRJVFlfU1RBVEVfQ0hBTkdFX0VWRU5UIG9mIHR5cGUgU2V0dGluZ09mVGFza1ZlaGljbGVUZW1wQWN0aW9uIHdpdGggaW52YWxpZCBwYXJhbXMgZnJvbSB7fSIsIHBsYXllci5HZXROYW1lKCkpOw0KCQkJCQlyZXR1cm4gZmFsc2U7DQoJCQkJfQ0KDQoJCQkJaWYgKFNlbGY6OkdldFBlZCgpLkdldE5ldHdvcmtPYmplY3RJZCgpID09IGVudGl0eSkNCgkJCQl7DQoJCQkJCS8vIFBlZCB0YWtlb3Zlcg0KCQkJCQlMT0dGKFdBUk5JTkcsICJCbG9ja2VkIFNDUklQVF9FTlRJVFlfU1RBVEVfQ0hBTkdFX0VWRU5UIG9mIHR5cGUgU2V0dGluZ09mVGFza1ZlaGljbGVUZW1wQWN0aW9uIG9uIG91ciBsb2NhbCBwZWQgZnJvbSB7fSIsIHBsYXllci5HZXROYW1lKCkpOw0KCQkJCQlyZXR1cm4gZmFsc2U7DQoJCQkJfQ0KDQoJCQkJVmVoaWNsZSBzZWxmX3ZlaCA9IFNlbGY6OkdldFZlaGljbGUoKTsNCgkJCQlpZiAoc2VsZl92ZWggJiYgc2VsZl92ZWguR2V0TmV0d29ya09iamVjdElkKCkgPT0gdmVoX2lkKQ0KCQkJCXsNCgkJCQkJLy8gVmVoaWNsZSB0YWtlb3Zlcg0KCQkJCQlMT0dGKFdBUk5JTkcsICJCbG9ja2VkIFNDUklQVF9FTlRJVFlfU1RBVEVfQ0hBTkdFX0VWRU5UIG9mIHR5cGUgU2V0dGluZ09mVGFza1ZlaGljbGVUZW1wQWN0aW9uIG9uIG91ciBsb2NhbCB2ZWhpY2xlIGZyb20ge30iLCBwbGF5ZXIuR2V0TmFtZSgpKTsNCgkJCQkJcmV0dXJuIGZhbHNlOw0KCQkJCX0NCgkJCX0NCgkJCWVsc2UgaWYgKHR5cGUgPT0gQ1NjcmlwdEVudGl0eVN0YXRlQ2hhbmdlRXZlbnQ6OlR5cGU6OlNldFZlaGljbGVMb2NrU3RhdGUpDQoJCQl7DQoJCQkJVmVoaWNsZSBzZWxmX3ZlaCA9IFNlbGY6OkdldFZlaGljbGUoKTsNCgkJCQlpZiAoc2VsZl92ZWggJiYgc2VsZl92ZWguR2V0TmV0d29ya09iamVjdElkKCkgPT0gZW50aXR5KQ0KCQkJCXsNCgkJCQkJTE9HRihXQVJOSU5HLCAiQmxvY2tlZCBTQ1JJUFRfRU5USVRZX1NUQVRFX0NIQU5HRV9FVkVOVCBvZiB0eXBlIFNldFZlaGljbGVMb2NrU3RhdGUgZnJvbSB7fSBvbiBvdXIgbG9jYWwgdmVoaWNsZSIsIHBsYXllci5HZXROYW1lKCkpOw0KCQkJCQlyZXR1cm4gZmFsc2U7DQoJCQkJfQ0KCQkJfQ0KCQkJZWxzZSBpZiAodHlwZSA9PSBDU2NyaXB0RW50aXR5U3RhdGVDaGFuZ2VFdmVudDo6VHlwZTo6U2V0VmVoaWNsZUV4Y2x1c2l2ZURyaXZlcikNCgkJCXsNCgkJCQlWZWhpY2xlIHNlbGZfdmVoID0gU2VsZjo6R2V0VmVoaWNsZSgpOw0KCQkJCWlmIChzZWxmX3ZlaCAmJiBzZWxmX3ZlaC5HZXROZXR3b3JrT2JqZWN0SWQoKSA9PSBlbnRpdHkpDQoJCQkJew0KCQkJCQkvLyBWZWhpY2xlIGtpY2sNCgkJCQkJTE9HRihXQVJOSU5HLCAiQmxvY2tlZCBTQ1JJUFRfRU5USVRZX1NUQVRFX0NIQU5HRV9FVkVOVCBvZiB0eXBlIFNldFZlaGljbGVFeGNsdXNpdmVEcml2ZXIgZnJvbSB7fSBvbiBvdXIgbG9jYWwgdmVoaWNsZSIsIHBsYXllci5HZXROYW1lKCkpOw0KCQkJCQlyZXR1cm4gZmFsc2U7DQoJCQkJfQ0KCQkJfQ0KCQkJZWxzZSBpZiAodHlwZSA9PSBDU2NyaXB0RW50aXR5U3RhdGVDaGFuZ2VFdmVudDo6VHlwZTo6U2V0UGVkRmFjaWFsSWRsZUFuaW1PdmVycmlkZSkNCgkJCXsNCgkJCQlpZiAoU2VsZjo6R2V0UGVkKCkuR2V0TmV0d29ya09iamVjdElkKCkgPT0gZW50aXR5KQ0KCQkJCXsNCgkJCQkJTE9HRihXQVJOSU5HLCAiQmxvY2tlZCBTQ1JJUFRfRU5USVRZX1NUQVRFX0NIQU5HRV9FVkVOVCBvZiB0eXBlIFNldFBlZEZhY2lhbElkbGVBbmltT3ZlcnJpZGUgZnJvbSB7fSBvbiBvdXIgbG9jYWwgcGxheWVyIiwgcGxheWVyLkdldE5hbWUoKSk7DQoJCQkJCXJldHVybiBmYWxzZTsNCgkJCQl9DQoJCQl9DQoJCQllbHNlIGlmICh0eXBlID4gQ1NjcmlwdEVudGl0eVN0YXRlQ2hhbmdlRXZlbnQ6OlR5cGU6OlNldFZlaGljbGVFeGNsdXNpdmVEcml2ZXIpDQoJCQl7DQoJCQkJLy8gaW52YWxpZCBzY3JpcHQgZW50aXR5IGNoYW5nZSB0eXBlIGNyYXNoDQoJCQkJcmV0dXJuIGZhbHNlOw0KCQkJfQ0KDQoJCQlicmVhazsNCgkJfQ0KCQljYXNlIHJhZ2U6Om5ldEdhbWVFdmVudDo6VHlwZTo6TkVUV09SS19QTEFZX1NPVU5EX0VWRU5UOg0KCQl7DQoJCQlDUGxheVNvdW5kRXZlbnQgZXZlbnQ7DQoJCQlldmVudC5EZXNlcmlhbGl6ZShidWZmZXIpOw0KDQoJCQlpZiAoU2NhblBsYXlTb3VuZEV2ZW50KGV2ZW50LCBwbGF5ZXIpKQ0KCQkJew0KCQkJCUxPR0YoV0FSTklORywgIkJsb2NrZWQgTkVUV09SS19QTEFZX1NPVU5EX0VWRU5UIGZyb20ge30gd2l0aCBJc0VudGl0eToge30sIFJlZkhhc2g6IHs6WH0sIFNvdW5kSGFzaDogezpYfSwgU291bmRJZDoge30sIFNjcmlwdEhhc2g6IHs6WH0iLCBwbGF5ZXIuR2V0TmFtZSgpLCBldmVudC5tX0lzRW50aXR5LCBldmVudC5tX1JlZkhhc2gsIGV2ZW50Lm1fU291bmRIYXNoLCBldmVudC5tX1NvdW5kSWQsIGV2ZW50Lm1fU2NyaXB0SWQubV9IYXNoKTsNCgkJCQlyZXR1cm4gZmFsc2U7DQoJCQl9DQoNCgkJCWJyZWFrOw0KCQl9DQoJCWNhc2UgcmFnZTo6bmV0R2FtZUV2ZW50OjpUeXBlOjpSRVBPUlRfTVlTRUxGX0VWRU5UOg0KCQl7DQoJCQlDVXBkYXRlRnhuRXZlbnQgZXZlbnQ7DQoJCQlldmVudC5EZXNlcmlhbGl6ZShidWZmZXIpOw0KDQoJCQlpZiAoZXZlbnQubV8weDMwICE9IDYpIC8vIGZhbHNlIHBvc2l0aXZlcyB3aGVuIHRlbGVtZXRyeSBlbmRwb2ludCBpcyB1bnJlYWNoYWJsZQ0KCQkJew0KCQkJCS8vIFRyaWdnZXJlZCBhbnRpIGNoZWF0DQoJCQl9DQoNCgkJCXN0YXRpYyBhdXRvIGNoZWF0ZXJQb29sID0gQ29tbWFuZHM6OkdldENvbW1hbmQ8TG9vcGVkQ29tbWFuZD4oImNoZWF0ZXJwb29sIl9KKTsNCg0KCQkJaWYgKGNoZWF0ZXJQb29sLT5HZXRTdGF0ZSgpKQ0KCQkJew0KCQkJCUxPR0YoV0FSTklORywgIkJsb2NrZWQgUkVQT1JUX01ZU0VMRl9FVkVOVCBmcm9tIHt9IHdpdGggdHlwZSB7fSBzaW5jZSB3ZSdyZSBpbiBhIGNoZWF0ZXItb25seSBzZXNzaW9uIiwgcGxheWVyLkdldE5hbWUoKSwgZXZlbnQubV8weDMwKTsNCgkJCQlyZXR1cm4gZmFsc2U7DQoJCQl9DQoNCgkJCWJyZWFrOw0KCQl9DQoJCWNhc2UgcmFnZTo6bmV0R2FtZUV2ZW50OjpUeXBlOjpBQ1RJVkFURV9WRUhJQ0xFX1NQRUNJQUxfQUJJTElUWV9FVkVOVDoNCgkJew0KCQkJQ0FjdGl2YXRlVmVoaWNsZVNwZWNpYWxBYmlsaXR5RXZlbnQgZXZlbnQ7DQoJCQlldmVudC5EZXNlcmlhbGl6ZShidWZmZXIpOw0KDQoJCQlpZiAoU2VsZjo6R2V0UGVkKCkuR2V0VmVoaWNsZU9iamVjdElkKCkgPT0gZXZlbnQubV9WZWhpY2xlSWQgJiYgIVNlbGY6OkdldFZlaGljbGUoKS5Jc1JlbW90ZSgpKQ0KCQkJew0KCQkJCS8vIFZlaGljbGUgdGFrZW92ZXINCgkJCQlMT0dGKFdBUk5JTkcsICJCbG9ja2VkIEFDVElWQVRFX1ZFSElDTEVfU1BFQ0lBTF9BQklMSVRZX0VWRU5UIG9uIG91ciBsb2NhbCB2ZWhpY2xlIGZyb20ge30iLCBwbGF5ZXIuR2V0TmFtZSgpKTsNCgkJCQlyZXR1cm4gZmFsc2U7DQoJCQl9DQoNCgkJCWJyZWFrOw0KCQl9DQoJCWNhc2UgcmFnZTo6bmV0R2FtZUV2ZW50OjpUeXBlOjpSQUdET0xMX1JFUVVFU1RfRVZFTlQ6DQoJCXsNCgkJCUNSYWdkb2xsUmVxdWVzdEV2ZW50IGV2ZW50Ow0KCQkJZXZlbnQuRGVzZXJpYWxpemUoYnVmZmVyKTsNCg0KCQkJaWYgKFNlbGY6OkdldFBlZCgpLkdldE5ldHdvcmtPYmplY3RJZCgpID09IGV2ZW50Lm1fUGVkVG9SYWdkb2xsKQ0KCQkJew0KCQkJCS8vIGlzIHNvbWV0aW1lcyB1c2VkIGxlZ2l0LCBiZXdhcmUNCgkJCQlMT0dGKFdBUk5JTkcsICJCbG9ja2VkIFJBR0RPTExfUkVRVUVTVF9FVkVOVCBvbiBvdXIgbG9jYWwgcGVkIGZyb20ge30iLCBwbGF5ZXIuR2V0TmFtZSgpKTsNCgkJCQlyZXR1cm4gZmFsc2U7DQoJCQl9DQoNCgkJCWJyZWFrOw0KCQl9DQoJCWRlZmF1bHQ6DQoJCQlicmVhazsNCgkJfQ0KDQoJCXJldHVybiB0cnVlOw0KCX0NCg0KCXZvaWQgTmV0d29yazo6UmVjZWl2ZU5ldEdhbWVFdmVudChQbGF5ZXIgcGxheWVyLCB1aW50MTZfdCBldmVudF9pZCwgdWludDMyX3QgZXZlbnRfaW5kZXgsIHVpbnQzMl90IGV2ZW50X2hhbmRsZWRfYml0cywgcmFnZTo6ZGF0Qml0QnVmZmVyJiBidWZmZXIpDQoJew0KCQlpZiAoIVNob3VsZEFsbG93TmV0RXZlbnQocGxheWVyLCBldmVudF9pZCwgYnVmZmVyKSkNCgkJCVNlbmRFdmVudEFjaygqUG9pbnRlcnMuTmV0RXZlbnRNZ3IsIHBsYXllci5HZXRIYW5kbGUoKSwgU2VsZjo6R2V0UGxheWVyKCkuR2V0SGFuZGxlKCksIGV2ZW50X2luZGV4LCBldmVudF9oYW5kbGVkX2JpdHMpOw0KCX0NCn0=
+#include "core/commands/LoopedCommand.hpp"
+#include "core/commands/Commands.hpp"
+#include "core/util/Joaat.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/hooks/Hooks.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/network/CNetGamePlayer.hpp"
+#include "types/network/netGameEvent.hpp"
+#include "types/rage/datBitBuffer.hpp"
+#include "types/script/globals/GlobalPlayerBD.hpp"
+
+namespace YimMenu::Hooks
+{
+	static void SendEventAck(rage::netEventMgr* event_mgr, CNetGamePlayer* source_player, CNetGamePlayer* target_player, uint32_t event_index, uint32_t event_handled_bits)
+	{
+		if (source_player->m_PlayerIndex != 255 && !Pointers.EventAck(0x778LL * source_player->m_PlayerIndex + (intptr_t)event_mgr + 0x2C408, target_player, event_index, event_handled_bits))
+		{
+			Pointers.SendEventAck(event_mgr, source_player);
+			Pointers.EventAck((intptr_t)event_mgr + 0x2C408 + 0x778LL * source_player->m_PlayerIndex, target_player, event_index, event_handled_bits);
+		}
+
+		*reinterpret_cast<std::uint32_t*>(0x118LL * event_index + (uint64_t)event_mgr + 4 * source_player->m_PlayerIndex + 0x458) = event_handled_bits;
+	}
+
+	// Returns true if bad event
+	static bool ScanExplosionEvent(CExplosionEvent& event, Player player)
+	{
+		if (*(int16_t*)&event.m_InteriorIndex < -1)
+		{
+			LOG(INFO) << "blocked invalid interior crash from " << player.GetName();
+			return true;
+		}
+
+		if (event.m_IsInvisible)
+		{
+			float dist = event.m_Position.GetDistance(Self::GetPed().GetPosition());
+			if (event.m_CameraShake > 0.0f && dist <= 30.0f)
+			{
+				// Camera shake
+				LOGF(WARNING, "Blocked EXPLOSION_EVENT from {} since m_CameraShake > 0.0f", player.GetName());
+				return true;
+			}
+
+			if (event.m_DamageScale > 0.0f && dist <= 10.0f)
+			{
+				// Ragdoll
+				LOGF(WARNING, "Blocked EXPLOSION_EVENT from {} since m_DamageScale > 0.0f", player.GetName());
+				return true;
+			}
+		}
+
+		// more?
+
+		return false;
+	}
+
+	static bool ScanPlaySoundEvent(CPlaySoundEvent& event, Player player)
+	{
+		static constexpr std::array blocked_ref_hashes = {"Arena_Vehicle_Mod_Shop_Sounds"_J, "CELEBRATION_SOUNDSET"_J, "DLC_AW_Arena_Office_Planning_Wall_Sounds"_J, "DLC_AW_Arena_Spin_Wheel_Game_Frontend_Sounds"_J, "DLC_Biker_SYG_Sounds"_J, "DLC_BTL_SECURITY_VANS_RADAR_PING_SOUNDS"_J, "DLC_BTL_Target_Pursuit_Sounds"_J, "DLC_GR_Bunker_Door_Sounds"_J, "DLC_GR_CS2_Sounds"_J, "DLC_IO_Warehouse_Mod_Garage_Sounds"_J, "DLC_MPSUM2_HSW_Up_Sounds"_J, "DLC_sum20_Business_Battle_AC_Sounds"_J, "DLC_TG_Running_Back_Sounds"_J, "dlc_vw_table_games_frontend_sounds"_J, "dlc_xm_facility_entry_exit_sounds"_J, "Frontend"_J, "GTAO_Boss_Goons_FM_Soundset"_J, "GTAO_Exec_SecuroServ_Computer_Sounds"_J, "GTAO_Exec_SecuroServ_Warehouse_PC_Sounds"_J, "GTAO_Script_Doors_Faded_Screen_Sounds"_J, "GTAO_SMG_Hangar_Computer_Sounds"_J, "HUD_AMMO_SHOP_SOUNDSET"_J, "HUD_FRONTEND_CUSTOM_SOUNDSET"_J, "HUD_FRONTEND_DEFAULT_SOUNDSET"_J, "HUD_FRONTEND_MP_SOUNDSET"_J, "HUD_FRONTEND_MP_COLLECTABLE_SOUNDS"_J, "HUD_FRONTEND_TATTOO_SHOP_SOUNDSET"_J, "HUD_FRONTEND_CLOTHESSHOP_SOUNDSET"_J, "HUD_FRONTEND_STANDARD_PICKUPS_NPC_SOUNDSET"_J, "HUD_FRONTEND_VEHICLE_PICKUPS_NPC_SOUNDSET"_J, "HUD_FRONTEND_WEAPONS_PICKUPS_NPC_SOUNDSET"_J, "HUD_FREEMODE_SOUNDSET"_J, "HUD_MINI_GAME_SOUNDSET"_J, "HUD_AWARDS"_J, "JA16_Super_Mod_Garage_Sounds"_J, "Low2_Super_Mod_Garage_Sounds"_J, "MissionFailedSounds"_J, "MP_CCTV_SOUNDSET"_J, "MP_LOBBY_SOUNDS"_J, "MP_MISSION_COUNTDOWN_SOUNDSET"_J, "Phone_SoundSet_Default"_J, "Phone_SoundSet_Glasses_Cam"_J, "Phone_SoundSet_Prologue"_J, "Phone_SoundSet_Franklin"_J, "Phone_SoundSet_Michael"_J, "Phone_SoundSet_Trevor"_J, "PLAYER_SWITCH_CUSTOM_SOUNDSET"_J, "RESPAWN_ONLINE_SOUNDSET"_J, "TATTOOIST_SOUNDS"_J, "WastedSounds"_J, "WEB_NAVIGATION_SOUNDS_PHONE"_J};
+		static constexpr std::array blocked_sound_hashes = {"Remote_Ring"_J, "COP_HELI_CAM_ZOOM"_J, "Object_Dropped_Remote"_J};
+		static constexpr std::array blocked_script_hashes = {"main_persistent"_J, "shop_controller"_J};
+
+		if (std::ranges::contains(blocked_ref_hashes, event.m_RefHash)
+		    || std::ranges::contains(blocked_sound_hashes, event.m_SoundHash)
+		    || std::ranges::contains(blocked_script_hashes, event.m_ScriptId.m_Hash))
+			return true;
+
+		switch (event.m_SoundHash)
+		{
+		case "DLC_XM_Explosions_Orbital_Cannon"_J:
+		{
+			if (event.m_IsEntity)
+				return true;
+
+			if (event.m_ScriptId.m_Hash != "am_mp_defunct_base"_J && event.m_ScriptId.m_Hash != "am_mp_orbital_cannon"_J
+			    && event.m_ScriptId.m_Hash != "fm_mission_controller_2020"_J && event.m_ScriptId.m_Hash != "fm_mission_controller"_J)
+				return true;
+
+			if (!GlobalPlayerBD::Get()->Entries[player.GetId()].OrbitalBitset.IsSet(eOrbitalBitset::kOrbitalCannonActive))
+				return true;
+
+			break;
+		}
+		}
+
+		switch (event.m_RefHash)
+		{
+		case "GTAO_Biker_Modes_Soundset"_J:
+		case "DLC_Biker_Sell_Postman_Sounds"_J:
+		{
+			if (event.m_IsEntity)
+				return true;
+
+			if (event.m_ScriptId.m_Hash != "gb_biker_contraband_sell"_J)
+				return true;
+
+			break;
+		}
+		case "DLC_AW_General_Sounds"_J:
+		{
+			if (event.m_SoundHash != "Airhorn_Blast_Long"_J)
+				return true;
+
+			if (event.m_ScriptId.m_Hash != "gb_casino_heist"_J)
+				return true;
+
+			break;
+		}
+		case "GTAO_FM_Events_Soundset"_J:
+		{
+			if (!event.m_IsEntity)
+				return true;
+
+			if (event.m_SoundHash != "Explosion_Countdown"_J)
+				return true;
+
+			break;
+		}
+		}
+
+		return false;
+	}
+
+	bool ShouldAllowNetEvent(Player player, uint16_t event_id, rage::datBitBuffer& buffer)
+	{
+		switch (static_cast<rage::netGameEvent::Type>(event_id))
+		{
+		case rage::netGameEvent::Type::REQUEST_CONTROL_EVENT:
+		{
+			// TODO
+			break;
+		}
+		case rage::netGameEvent::Type::WEAPON_DAMAGE_EVENT:
+		{
+			CWeaponDamageEvent event;
+			event.Deserialize(buffer);
+
+			if (event.m_WeaponType == "WEAPON_TRANQUILIZER"_J)
+			{
+				LOGF(WARNING, "Blocked WEAPON_DAMAGE_EVENT from {} with m_WeaponType == WEAPON_TRANQUILIZER", player.GetName());
+				return false;
+			}
+
+			break;
+		}
+		case rage::netGameEvent::Type::EXPLOSION_EVENT:
+		{
+			CExplosionEvent event;
+			event.Deserialize(buffer);
+
+			if (ScanExplosionEvent(event, player))
+			{
+				return false;
+			}
+
+			break;
+		}
+		case rage::netGameEvent::Type::CHANGE_RADIO_STATION_EVENT:
+		{
+			uint16_t veh_id = buffer.Read<uint16_t>(13);
+
+			Vehicle self_veh = Self::GetVehicle();
+			Vehicle sender_veh = player.GetPed().GetVehicle();
+
+			if (self_veh && self_veh.GetNetworkObjectId() == veh_id && sender_veh && sender_veh.GetNetworkObjectId() != veh_id)
+			{
+				// Vehicle takeover
+				LOGF(WARNING, "Blocked CHANGE_RADIO_STATION_EVENT on our local vehicle from {}", player.GetName());
+				return false;
+			}
+
+			break;
+		}
+		case rage::netGameEvent::Type::DOOR_BREAK_EVENT:
+		{
+			// never used for legitimate reasons
+			LOGF(WARNING, "Blocked DOOR_BREAK_EVENT from {}", player.GetName());
+			return false;
+		}
+		case rage::netGameEvent::Type::SCRIPTED_GAME_EVENT:
+		{
+			CScriptedGameEvent event;
+
+			if (!event.Deserialize(buffer))
+				return false;
+
+			if (!Network::HandleScriptedGameEvent(player, event))
+				return false;
+
+			break;
+		}
+		case rage::netGameEvent::Type::SCRIPT_WORLD_STATE_EVENT:
+		{
+			auto type = buffer.Read<CScriptWorldStateEvent::Type>(4);
+			buffer.Read<bool>(1);
+			CGameScriptId id;
+			id.Deserialize(buffer);
+
+			if (type == CScriptWorldStateEvent::Type::PopGroupOverride)
+			{
+				int pop_schedule = buffer.Read<int>(8);
+				int pop_group = buffer.Read<int>(32);
+				int percentage = buffer.Read<int>(7);
+
+				if (pop_group == 0 && (percentage == 0 || percentage == 103))
+				{
+					// pop group override crash
+					LOGF(WARNING, "Blocked SCRIPT_WORLD_STATE_EVENT of type PopGroupOverride with invalid params from {}", player.GetName());
+					return false;
+				}
+			}
+			else if (type == CScriptWorldStateEvent::Type::PopMultiplierArea && !NETWORK::NETWORK_IS_ACTIVITY_SESSION())
+			{
+				// Stop traffic
+				LOGF(WARNING, "Blocked SCRIPT_WORLD_STATE_EVENT of type PopMultiplierArea from {}", player.GetName());
+				return false;
+			}
+
+			break;
+		}
+		case rage::netGameEvent::Type::SCRIPT_ENTITY_STATE_CHANGE_EVENT:
+		{
+			uint16_t entity = buffer.Read<uint16_t>(13);
+			auto type = buffer.Read<CScriptEntityStateChangeEvent::Type>(4);
+			uint32_t unk = buffer.Read<uint32_t>(32);
+
+			if (type == CScriptEntityStateChangeEvent::Type::SettingOfTaskVehicleTempAction)
+			{
+				uint16_t veh_id = buffer.Read<uint16_t>(13);
+				uint32_t action = buffer.Read<uint32_t>(8);
+
+				if (action >= 15 && action <= 18)
+				{
+					// vehicle temp action crash
+					LOGF(WARNING, "Blocked SCRIPT_ENTITY_STATE_CHANGE_EVENT of type SettingOfTaskVehicleTempAction with invalid params from {}", player.GetName());
+					return false;
+				}
+
+				if (Self::GetPed().GetNetworkObjectId() == entity)
+				{
+					// Ped takeover
+					LOGF(WARNING, "Blocked SCRIPT_ENTITY_STATE_CHANGE_EVENT of type SettingOfTaskVehicleTempAction on our local ped from {}", player.GetName());
+					return false;
+				}
+
+				Vehicle self_veh = Self::GetVehicle();
+				if (self_veh && self_veh.GetNetworkObjectId() == veh_id)
+				{
+					// Vehicle takeover
+					LOGF(WARNING, "Blocked SCRIPT_ENTITY_STATE_CHANGE_EVENT of type SettingOfTaskVehicleTempAction on our local vehicle from {}", player.GetName());
+					return false;
+				}
+			}
+			else if (type == CScriptEntityStateChangeEvent::Type::SetVehicleLockState)
+			{
+				Vehicle self_veh = Self::GetVehicle();
+				if (self_veh && self_veh.GetNetworkObjectId() == entity)
+				{
+					LOGF(WARNING, "Blocked SCRIPT_ENTITY_STATE_CHANGE_EVENT of type SetVehicleLockState from {} on our local vehicle", player.GetName());
+					return false;
+				}
+			}
+			else if (type == CScriptEntityStateChangeEvent::Type::SetVehicleExclusiveDriver)
+			{
+				Vehicle self_veh = Self::GetVehicle();
+				if (self_veh && self_veh.GetNetworkObjectId() == entity)
+				{
+					// Vehicle kick
+					LOGF(WARNING, "Blocked SCRIPT_ENTITY_STATE_CHANGE_EVENT of type SetVehicleExclusiveDriver from {} on our local vehicle", player.GetName());
+					return false;
+				}
+			}
+			else if (type == CScriptEntityStateChangeEvent::Type::SetPedFacialIdleAnimOverride)
+			{
+				if (Self::GetPed().GetNetworkObjectId() == entity)
+				{
+					LOGF(WARNING, "Blocked SCRIPT_ENTITY_STATE_CHANGE_EVENT of type SetPedFacialIdleAnimOverride from {} on our local player", player.GetName());
+					return false;
+				}
+			}
+			else if (type > CScriptEntityStateChangeEvent::Type::SetVehicleExclusiveDriver)
+			{
+				// invalid script entity change type crash
+				return false;
+			}
+
+			break;
+		}
+		case rage::netGameEvent::Type::NETWORK_PLAY_SOUND_EVENT:
+		{
+			CPlaySoundEvent event;
+			event.Deserialize(buffer);
+
+			if (ScanPlaySoundEvent(event, player))
+			{
+				LOGF(WARNING, "Blocked NETWORK_PLAY_SOUND_EVENT from {} with IsEntity: {}, RefHash: {:X}, SoundHash: {:X}, SoundId: {}, ScriptHash: {:X}", player.GetName(), event.m_IsEntity, event.m_RefHash, event.m_SoundHash, event.m_SoundId, event.m_ScriptId.m_Hash);
+				return false;
+			}
+
+			break;
+		}
+		case rage::netGameEvent::Type::REPORT_MYSELF_EVENT:
+		{
+			CUpdateFxnEvent event;
+			event.Deserialize(buffer);
+
+			if (event.m_0x30 != 6) // false positives when telemetry endpoint is unreachable
+			{
+				// Triggered anti cheat
+			}
+
+			static auto cheaterPool = Commands::GetCommand<LoopedCommand>("cheaterpool"_J);
+
+			if (cheaterPool->GetState())
+			{
+				LOGF(WARNING, "Blocked REPORT_MYSELF_EVENT from {} with type {} since we're in a cheater-only session", player.GetName(), event.m_0x30);
+				return false;
+			}
+
+			break;
+		}
+		case rage::netGameEvent::Type::ACTIVATE_VEHICLE_SPECIAL_ABILITY_EVENT:
+		{
+			CActivateVehicleSpecialAbilityEvent event;
+			event.Deserialize(buffer);
+
+			if (Self::GetPed().GetVehicleObjectId() == event.m_VehicleId && !Self::GetVehicle().IsRemote())
+			{
+				// Vehicle takeover
+				LOGF(WARNING, "Blocked ACTIVATE_VEHICLE_SPECIAL_ABILITY_EVENT on our local vehicle from {}", player.GetName());
+				return false;
+			}
+
+			break;
+		}
+		case rage::netGameEvent::Type::RAGDOLL_REQUEST_EVENT:
+		{
+			CRagdollRequestEvent event;
+			event.Deserialize(buffer);
+
+			if (Self::GetPed().GetNetworkObjectId() == event.m_PedToRagdoll)
+			{
+				// is sometimes used legit, beware
+				LOGF(WARNING, "Blocked RAGDOLL_REQUEST_EVENT on our local ped from {}", player.GetName());
+				return false;
+			}
+
+			break;
+		}
+		default:
+			break;
+		}
+
+		return true;
+	}
+
+	void Network::ReceiveNetGameEvent(Player player, uint16_t event_id, uint32_t event_index, uint32_t event_handled_bits, rage::datBitBuffer& buffer)
+	{
+		if (!ShouldAllowNetEvent(player, event_id, buffer))
+			SendEventAck(*Pointers.NetEventMgr, player.GetHandle(), Self::GetPlayer().GetHandle(), event_index, event_handled_bits);
+	}
+}

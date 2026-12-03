@@ -1,1 +1,44 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0ludENvbW1hbmQuaHBwIgojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9Mb29wZWRDb21tYW5kLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL05hdGl2ZXMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCXN0YXRpYyBJbnRDb21tYW5kIF9OZXR3b3JrVGltZUhvdXJ7Im5ldHdvcmt0aW1laG91ciIsICLlsI/ml7YiLCAi6K6+572u5bCP5pe277yIMC0yM++8iSIsIDAsIDIzLCAxMn07CglzdGF0aWMgSW50Q29tbWFuZCBfTmV0d29ya1RpbWVNaW51dGV7Im5ldHdvcmt0aW1lbWludXRlIiwgIuWIhumSnyIsICLorr7nva7liIbpkp/vvIgwLTU577yJIiwgMCwgNTksIDB9OwoJc3RhdGljIEludENvbW1hbmQgX05ldHdvcmtUaW1lU2Vjb25keyJuZXR3b3JrdGltZXNlY29uZCIsICLnp5IiLCAi6K6+572u56eS77yIMC01Oe+8iSIsIDAsIDU5LCAwfTsKCgoJY2xhc3MgU2V0TmV0d29ya1RpbWUgOiBwdWJsaWMgQ29tbWFuZAoJewoJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCXsKCQkJTkVUV09SSzo6TkVUV09SS19PVkVSUklERV9DTE9DS19USU1FKF9OZXR3b3JrVGltZUhvdXIuR2V0U3RhdGUoKSwKCQkJICAgIF9OZXR3b3JrVGltZU1pbnV0ZS5HZXRTdGF0ZSgpLAoJCQkgICAgX05ldHdvcmtUaW1lU2Vjb25kLkdldFN0YXRlKCkpOwoJCX0KCX07CgoJY2xhc3MgRnJlZXplTmV0d29ya1RpbWUgOiBwdWJsaWMgTG9vcGVkQ29tbWFuZAoJewoJCXVzaW5nIExvb3BlZENvbW1hbmQ6Okxvb3BlZENvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPblRpY2soKSBvdmVycmlkZQoJCXsKCQkJTkVUV09SSzo6TkVUV09SS19PVkVSUklERV9DTE9DS19USU1FKF9OZXR3b3JrVGltZUhvdXIuR2V0U3RhdGUoKSwKCQkJICAgIF9OZXR3b3JrVGltZU1pbnV0ZS5HZXRTdGF0ZSgpLAoJCQkgICAgX05ldHdvcmtUaW1lU2Vjb25kLkdldFN0YXRlKCkpOwoJCX0KCgkJdmlydHVhbCB2b2lkIE9uRGlzYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlORVRXT1JLOjpORVRXT1JLX0NMRUFSX0NMT0NLX1RJTUVfT1ZFUlJJREUoKTsKCQl9Cgl9OwoKCXN0YXRpYyBTZXROZXR3b3JrVGltZSBfU2V0VGltZXsic2V0bmV0d29ya3RpbWUiLCAi6K6+572u5pe26Ze0IiwgIuiuvue9ruW9k+WJjeWcqOe6v+aXtumXtCJ9OwoJc3RhdGljIEZyZWV6ZU5ldHdvcmtUaW1lIF9GcmVlemVUaW1leyJmcmVlemVuZXR3b3JrdGltZSIsICLlhrvnu5Pml7bpl7QiLCAi5bCG5Zyo57q/5pe26ZKf5Ya757uT5Zyo5omA6YCJ5pe26Ze0In07Cn0K
+﻿#include "core/commands/Command.hpp"
+#include "core/commands/IntCommand.hpp"
+#include "core/commands/LoopedCommand.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Features
+{
+	static IntCommand _NetworkTimeHour{"networktimehour", "小时", "设置小时（0-23）", 0, 23, 12};
+	static IntCommand _NetworkTimeMinute{"networktimeminute", "分钟", "设置分钟（0-59）", 0, 59, 0};
+	static IntCommand _NetworkTimeSecond{"networktimesecond", "秒", "设置秒（0-59）", 0, 59, 0};
+
+
+	class SetNetworkTime : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			NETWORK::NETWORK_OVERRIDE_CLOCK_TIME(_NetworkTimeHour.GetState(),
+			    _NetworkTimeMinute.GetState(),
+			    _NetworkTimeSecond.GetState());
+		}
+	};
+
+	class FreezeNetworkTime : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			NETWORK::NETWORK_OVERRIDE_CLOCK_TIME(_NetworkTimeHour.GetState(),
+			    _NetworkTimeMinute.GetState(),
+			    _NetworkTimeSecond.GetState());
+		}
+
+		virtual void OnDisable() override
+		{
+			NETWORK::NETWORK_CLEAR_CLOCK_TIME_OVERRIDE();
+		}
+	};
+
+	static SetNetworkTime _SetTime{"setnetworktime", "设置时间", "设置当前在线时间"};
+	static FreezeNetworkTime _FreezeTime{"freezenetworktime", "冻结时间", "将在线时钟冻结在所选时间"};
+}

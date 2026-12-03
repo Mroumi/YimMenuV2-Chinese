@@ -1,1 +1,158 @@
-I2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YUxpYnJhcnkuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVNjcmlwdC5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhVXRpbHMuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0xhdGVudEZ1bmN0aW9uLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9WZWhpY2xlLmhwcCINCiNpbmNsdWRlICJFbnRpdHkuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudTo6THVhDQp7DQoJLy8gVE9ETzogd2UgbmVlZCB0byBhdXRvbWF0ZSB0aGlzDQoJY2xhc3MgVmVoaWNsZSA6IEx1YUxpYnJhcnkNCgl7DQoJcHVibGljOg0KCQl1c2luZyBMdWFMaWJyYXJ5OjpMdWFMaWJyYXJ5Ow0KDQoJCXN0YXRpYyBpbnQgTmV3KGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUNyZWF0ZU9iamVjdDxZaW1NZW51OjpWZWhpY2xlPihzdGF0ZSwgbHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDEpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBDcmVhdGUobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJQ29weU9iamVjdDxZaW1NZW51OjpWZWhpY2xlPihzdGF0ZSwgWWltTWVudTo6VmVoaWNsZTo6Q3JlYXRlKEdldEhhc2hBcmd1bWVudChzdGF0ZSwgMSksIEdldE9iamVjdDxyYWdlOjpmdmVjdG9yMz4oc3RhdGUsIDIpLCBsdWFfZ2V0dG9wKHN0YXRlKSA+PSAzID8gbHVhTF9jaGVja251bWJlcihzdGF0ZSwgMykgOiAwLjBmKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgRml4KGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUdldE9iamVjdDxZaW1NZW51OjpWZWhpY2xlPihzdGF0ZSwgMSkuRml4KCk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgR2V0R2VhcihsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaGludGVnZXIoc3RhdGUsIEdldE9iamVjdDxZaW1NZW51OjpWZWhpY2xlPihzdGF0ZSwgMSkuR2V0R2VhcigpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRSZXZSYXRpbyhsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaG51bWJlcihzdGF0ZSwgR2V0T2JqZWN0PFlpbU1lbnU6OlZlaGljbGU+KHN0YXRlLCAxKS5HZXRSZXZSYXRpbygpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRTcGVlZChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaG51bWJlcihzdGF0ZSwgR2V0T2JqZWN0PFlpbU1lbnU6OlZlaGljbGU+KHN0YXRlLCAxKS5HZXRTcGVlZCgpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBVcGdyYWRlKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUdldE9iamVjdDxZaW1NZW51OjpWZWhpY2xlPihzdGF0ZSwgMSkuVXBncmFkZSgpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IEdldFBsYXRlVGV4dChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlhdXRvIHRleHQgPSBHZXRPYmplY3Q8WWltTWVudTo6VmVoaWNsZT4oc3RhdGUsIDEpLkdldFBsYXRlVGV4dCgpOw0KCQkJbHVhX3B1c2hsc3RyaW5nKHN0YXRlLCB0ZXh0LmNfc3RyKCksIHRleHQuc2l6ZSgpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBTZXRQbGF0ZVRleHQobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJR2V0T2JqZWN0PFlpbU1lbnU6OlZlaGljbGU+KHN0YXRlLCAxKS5TZXRQbGF0ZVRleHQoQ2hlY2tTdHJpbmdTYWZlKHN0YXRlLCAyKSk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCS8vIEdldE93bmVkTW9kcw0KDQoJCXN0YXRpYyBpbnQgSXNTZWF0RnJlZShsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIEdldE9iamVjdDxZaW1NZW51OjpWZWhpY2xlPihzdGF0ZSwgMSkuSXNTZWF0RnJlZShsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgMikpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBTdXBwb3J0c0Jvb3N0KGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWx1YV9wdXNoYm9vbGVhbihzdGF0ZSwgR2V0T2JqZWN0PFlpbU1lbnU6OlZlaGljbGU+KHN0YXRlLCAxKS5TdXBwb3J0c0Jvb3N0KCkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IElzQm9vc3RBY3RpdmUobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hib29sZWFuKHN0YXRlLCBHZXRPYmplY3Q8WWltTWVudTo6VmVoaWNsZT4oc3RhdGUsIDEpLklzQm9vc3RBY3RpdmUoKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU2V0Qm9vc3RDaGFyZ2UobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJR2V0T2JqZWN0PFlpbU1lbnU6OlZlaGljbGU+KHN0YXRlLCAxKS5TZXRCb29zdENoYXJnZShsdWFfZ2V0dG9wKHN0YXRlKSA+PSAyID8gbHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDIpIDogMTAwKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBMb3dlclN0YW5jZShsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlHZXRPYmplY3Q8WWltTWVudTo6VmVoaWNsZT4oc3RhdGUsIDEpLkxvd2VyU3RhbmNlKENoZWNrQm9vbGVhblNhZmUoc3RhdGUsIDIpKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBCcmluZ1RvSGFsdChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlHZXRPYmplY3Q8WWltTWVudTo6VmVoaWNsZT4oc3RhdGUsIDEpLkJyaW5nVG9IYWx0KGx1YUxfY2hlY2tudW1iZXIoc3RhdGUsIDIpLCBsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgMykpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFNldE9uR3JvdW5kUHJvcGVybHkobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hib29sZWFuKHN0YXRlLCBHZXRPYmplY3Q8WWltTWVudTo6VmVoaWNsZT4oc3RhdGUsIDEpLlNldE9uR3JvdW5kUHJvcGVybHkoKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgR2V0RnVsbE5hbWUobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJYXV0byBuYW1lID0gR2V0T2JqZWN0PFlpbU1lbnU6OlZlaGljbGU+KHN0YXRlLCAxKS5HZXRGdWxsTmFtZSgpOw0KCQkJbHVhX3B1c2hsc3RyaW5nKHN0YXRlLCBuYW1lLmNfc3RyKCksIG5hbWUuc2l6ZSgpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJdmlydHVhbCB2b2lkIFJlZ2lzdGVyKGx1YV9TdGF0ZSogc3RhdGUpIG92ZXJyaWRlDQoJCXsNCgkJCWx1YUxfbmV3bWV0YXRhYmxlKHN0YXRlLCAiVmVoaWNsZSIpOw0KCQkJew0KCQkJCWx1YV9uZXd0YWJsZShzdGF0ZSk7DQoJCQkJew0KCQkJCQlSZWdpc3RlckVudGl0eU1ldGhvZHMoc3RhdGUpOyAvLyByZS1yZWdpc3RlcmluZyB0aGUgZW50aXR5IG1ldGhvZHMgdW5kZXIgdGhlIHZlaGljbGUgdGFibGUgaXMgbW9yZSBlZmZpY2llbnQgdGhhbiBzdWJjbGFzc2luZw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgRml4LCAiZml4Iik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBHZXRHZWFyLCAiZ2V0X2dlYXIiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEdldFJldlJhdGlvLCAiZ2V0X3Jldl9yYXRpbyIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgR2V0U3BlZWQsICJnZXRfc3BlZWQiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFVwZ3JhZGUsICJ1cGdyYWRlIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBHZXRQbGF0ZVRleHQsICJnZXRfcGxhdGVfdGV4dCIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgU2V0UGxhdGVUZXh0LCAic2V0X3BsYXRlX3RleHQiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIElzU2VhdEZyZWUsICJpc19zZWF0X2ZyZWUiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFN1cHBvcnRzQm9vc3QsICJzdXBwb3J0c19ib29zdCIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgSXNCb29zdEFjdGl2ZSwgImlzX2Jvb3N0X2FjdGl2ZSIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgU2V0Qm9vc3RDaGFyZ2UsICJzZXRfYm9vc3RfY2hhcmdlIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBMb3dlclN0YW5jZSwgImxvd2VyX3N0YW5jZSIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgQnJpbmdUb0hhbHQsICJicmluZ190b19oYWx0Iik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBTZXRPbkdyb3VuZFByb3Blcmx5LCAic2V0X29uX2dyb3VuZF9wcm9wZXJseSIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgR2V0RnVsbE5hbWUsICJnZXRfZnVsbF9uYW1lIik7DQoJCQkJfQ0KCQkJCWx1YV9zZXRmaWVsZChzdGF0ZSwgLTIsICJfX2luZGV4Iik7IC8vIHByb3RvdHlwZQ0KCQkJfQ0KCQkJTWV0YXRhYmxlPFlpbU1lbnU6OlZlaGljbGU+OjpSZWdpc3RlcihzdGF0ZSk7DQoJCQlNZXRhdGFibGU8WWltTWVudTo6RW50aXR5Pjo6QWRkU3ViY2xhc3M8WWltTWVudTo6VmVoaWNsZT4oKTsNCg0KCQkJbHVhX25ld3RhYmxlKHN0YXRlKTsNCgkJCVNldENvbnN0cnVjdG9yPE5ldz4oc3RhdGUpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIExhdGVudEZ1bmN0aW9uPENyZWF0ZT4sICJjcmVhdGUiKTsNCgkJCWx1YV9zZXRnbG9iYWwoc3RhdGUsICJWZWhpY2xlIik7DQoJCX0NCgl9Ow0KDQoJVmVoaWNsZSBfVmVoaWNsZTsNCn0NCg==
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "core/scripting/LatentFunction.hpp"
+#include "game/gta/Vehicle.hpp"
+#include "Entity.hpp"
+
+namespace YimMenu::Lua
+{
+	// TODO: we need to automate this
+	class Vehicle : LuaLibrary
+	{
+	public:
+		using LuaLibrary::LuaLibrary;
+
+		static int New(lua_State* state)
+		{
+			CreateObject<YimMenu::Vehicle>(state, luaL_checkinteger(state, 1));
+			return 1;
+		}
+
+		static int Create(lua_State* state)
+		{
+			CopyObject<YimMenu::Vehicle>(state, YimMenu::Vehicle::Create(GetHashArgument(state, 1), GetObject<rage::fvector3>(state, 2), lua_gettop(state) >= 3 ? luaL_checknumber(state, 3) : 0.0f));
+			return 1;
+		}
+
+		static int Fix(lua_State* state)
+		{
+			GetObject<YimMenu::Vehicle>(state, 1).Fix();
+			return 0;
+		}
+
+		static int GetGear(lua_State* state)
+		{
+			lua_pushinteger(state, GetObject<YimMenu::Vehicle>(state, 1).GetGear());
+			return 1;
+		}
+
+		static int GetRevRatio(lua_State* state)
+		{
+			lua_pushnumber(state, GetObject<YimMenu::Vehicle>(state, 1).GetRevRatio());
+			return 1;
+		}
+
+		static int GetSpeed(lua_State* state)
+		{
+			lua_pushnumber(state, GetObject<YimMenu::Vehicle>(state, 1).GetSpeed());
+			return 1;
+		}
+
+		static int Upgrade(lua_State* state)
+		{
+			GetObject<YimMenu::Vehicle>(state, 1).Upgrade();
+			return 0;
+		}
+
+		static int GetPlateText(lua_State* state)
+		{
+			auto text = GetObject<YimMenu::Vehicle>(state, 1).GetPlateText();
+			lua_pushlstring(state, text.c_str(), text.size());
+			return 1;
+		}
+
+		static int SetPlateText(lua_State* state)
+		{
+			GetObject<YimMenu::Vehicle>(state, 1).SetPlateText(CheckStringSafe(state, 2));
+			return 0;
+		}
+
+		// GetOwnedMods
+
+		static int IsSeatFree(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Vehicle>(state, 1).IsSeatFree(luaL_checkinteger(state, 2)));
+			return 1;
+		}
+
+		static int SupportsBoost(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Vehicle>(state, 1).SupportsBoost());
+			return 1;
+		}
+
+		static int IsBoostActive(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Vehicle>(state, 1).IsBoostActive());
+			return 1;
+		}
+
+		static int SetBoostCharge(lua_State* state)
+		{
+			GetObject<YimMenu::Vehicle>(state, 1).SetBoostCharge(lua_gettop(state) >= 2 ? luaL_checkinteger(state, 2) : 100);
+			return 0;
+		}
+
+		static int LowerStance(lua_State* state)
+		{
+			GetObject<YimMenu::Vehicle>(state, 1).LowerStance(CheckBooleanSafe(state, 2));
+			return 0;
+		}
+
+		static int BringToHalt(lua_State* state)
+		{
+			GetObject<YimMenu::Vehicle>(state, 1).BringToHalt(luaL_checknumber(state, 2), luaL_checkinteger(state, 3));
+			return 0;
+		}
+
+		static int SetOnGroundProperly(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Vehicle>(state, 1).SetOnGroundProperly());
+			return 1;
+		}
+
+		static int GetFullName(lua_State* state)
+		{
+			auto name = GetObject<YimMenu::Vehicle>(state, 1).GetFullName();
+			lua_pushlstring(state, name.c_str(), name.size());
+			return 1;
+		}
+
+		virtual void Register(lua_State* state) override
+		{
+			luaL_newmetatable(state, "Vehicle");
+			{
+				lua_newtable(state);
+				{
+					RegisterEntityMethods(state); // re-registering the entity methods under the vehicle table is more efficient than subclassing
+					SetFunction(state, Fix, "fix");
+					SetFunction(state, GetGear, "get_gear");
+					SetFunction(state, GetRevRatio, "get_rev_ratio");
+					SetFunction(state, GetSpeed, "get_speed");
+					SetFunction(state, Upgrade, "upgrade");
+					SetFunction(state, GetPlateText, "get_plate_text");
+					SetFunction(state, SetPlateText, "set_plate_text");
+					SetFunction(state, IsSeatFree, "is_seat_free");
+					SetFunction(state, SupportsBoost, "supports_boost");
+					SetFunction(state, IsBoostActive, "is_boost_active");
+					SetFunction(state, SetBoostCharge, "set_boost_charge");
+					SetFunction(state, LowerStance, "lower_stance");
+					SetFunction(state, BringToHalt, "bring_to_halt");
+					SetFunction(state, SetOnGroundProperly, "set_on_ground_properly");
+					SetFunction(state, GetFullName, "get_full_name");
+				}
+				lua_setfield(state, -2, "__index"); // prototype
+			}
+			Metatable<YimMenu::Vehicle>::Register(state);
+			Metatable<YimMenu::Entity>::AddSubclass<YimMenu::Vehicle>();
+
+			lua_newtable(state);
+			SetConstructor<New>(state);
+			SetFunction(state, LatentFunction<Create>, "create");
+			lua_setglobal(state, "Vehicle");
+		}
+	};
+
+	Vehicle _Vehicle;
+}

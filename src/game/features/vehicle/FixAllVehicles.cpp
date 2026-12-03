@@ -1,1 +1,33 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2Zyb250ZW5kL05vdGlmaWNhdGlvbnMuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1BlcnNvbmFsVmVoaWNsZXMuaHBwIgojaW5jbHVkZSAiZ2FtZS9wb2ludGVycy9Qb2ludGVycy5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgRml4QWxsVmVoaWNsZXMgOiBwdWJsaWMgQ29tbWFuZAoJewoJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCXsKCQkJaWYgKCEqUG9pbnRlcnMuSXNTZXNzaW9uU3RhcnRlZCkKCQkJCXJldHVybjsKCgkJCWludCBjb3VudCA9IDA7CgkJCWZvciAoY29uc3QgYXV0byYgaXQgOiBQZXJzb25hbFZlaGljbGVzOjpHZXRQZXJzb25hbFZlaGljbGVzKCkpCgkJCXsKCQkJCWNvbnN0IGF1dG8mIHBlcnNvbmFsVmVoID0gaXQuc2Vjb25kOwoJCQkJaWYgKHBlcnNvbmFsVmVoLT5SZXBhaXIoKSkKCQkJCQljb3VudCsrOwoJCQl9CgoJCQlpZiAoY291bnQgPiAwKQoJCQkJTm90aWZpY2F0aW9uczo6U2hvdygiRml4IEFsbCBWZWhpY2xlcyIsIHN0ZDo6Zm9ybWF0KCJ7fSB2ZWhpY2xlcyBmaXhlZC4iLCBjb3VudCksIE5vdGlmaWNhdGlvblR5cGU6OlN1Y2Nlc3MpOwoJCQllbHNlCgkJCQlOb3RpZmljYXRpb25zOjpTaG93KCJGaXggQWxsIFZlaGljbGVzIiwgIk5vIHZlaGljbGVzIHRvIGZpeC4iKTsKCQl9Cgl9OwoKCXN0YXRpYyBGaXhBbGxWZWhpY2xlcyBfRml4QWxsVmVoaWNsZXN7ImZpeGFsbHZlaGljbGVzIiwgIuS/ruWkjeaJgOaciei9veWFtyIsICLkv67lpI3miYDmnInooqvmkafmr4HnmoTkuKrkurrovb3lhbfjgIIifTsKfQ==
+﻿#include "core/commands/Command.hpp"
+#include "core/frontend/Notifications.hpp"
+#include "game/backend/PersonalVehicles.hpp"
+#include "game/pointers/Pointers.hpp"
+
+namespace YimMenu::Features
+{
+	class FixAllVehicles : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			if (!*Pointers.IsSessionStarted)
+				return;
+
+			int count = 0;
+			for (const auto& it : PersonalVehicles::GetPersonalVehicles())
+			{
+				const auto& personalVeh = it.second;
+				if (personalVeh->Repair())
+					count++;
+			}
+
+			if (count > 0)
+				Notifications::Show("Fix All Vehicles", std::format("{} vehicles fixed.", count), NotificationType::Success);
+			else
+				Notifications::Show("Fix All Vehicles", "No vehicles to fix.");
+		}
+	};
+
+	static FixAllVehicles _FixAllVehicles{"fixallvehicles", "修复所有载具", "修复所有被摧毁的个人载具。"};
+}

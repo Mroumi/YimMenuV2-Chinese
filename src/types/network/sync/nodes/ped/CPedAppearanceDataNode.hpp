@@ -1,1 +1,33 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiLi4vQ1BlZENvbXBvbmVudHMuaHBwIg0KI2luY2x1ZGUgInR5cGVzL25ldHdvcmsvc3luYy9DUHJvamVjdEJhc2VTeW5jRGF0YU5vZGUuaHBwIg0KDQpjbGFzcyBDUGVkQXBwZWFyYW5jZURhdGFOb2RlIDogQ1N5bmNEYXRhTm9kZUluZnJlcXVlbnQNCnsNCnByaXZhdGU6DQoJdWludDMyX3QgdW5rXzB4QzBbNl07IC8vMHhDMA0KCXVpbnQzMl90IHVua18weEQ4WzZdOyAvLzB4RDgNCnB1YmxpYzoNCgljbGFzcyBDUGVkQ29tcG9uZW50cyBtX0NvbXBvbmVudHM7IC8vMHhGMA0KcHJpdmF0ZToNCgljaGFyIHBhZF8weDFCOFs4XTsgIC8vMHgxQjgNCgl1aW50MzJfdCB1bmtfMHgxQzA7IC8vMHgxQzANCgl1aW50OF90IHVua18weDFDNDsgIC8vMHgxQzQNCgl1aW50OF90IHVua18weDFDNTsgIC8vMHgxQzUNCgljaGFyIHBhZF8weDFDNlsyXTsgIC8vMHgxQzYNCgl1aW50MzJfdCB1bmtfMHgxQzg7IC8vMHgxQzgNCgl1aW50MzJfdCB1bmtfMHgxQ0M7IC8vMHgxQ0MNCgl1aW50MzJfdCB1bmtfMHgxRDA7IC8vMHgxRDANCglib29sIHVua18weDFENDsgICAgIC8vMHgxRDQNCglib29sIHVua18weDFENTsgICAgIC8vMHgxRDUNCglib29sIHVua18weDFENjsgICAgIC8vMHgxRDYNCgl1aW50OF90IHVua18weDFENzsgIC8vMHgxRDcNCgl1aW50MTZfdCB1bmtfMHgxRDg7IC8vMHgxRDgNCgl1aW50MTZfdCB1bmtfMHgxREE7IC8vMHgxREENCgl1aW50MTZfdCB1bmtfMHgxREM7IC8vMHgxREMNCglib29sIHVua18weDFERTsgICAgIC8vMHgxREUNCglib29sIHVua18weDFERjsgICAgIC8vMHgxREYNCglib29sIHVua18weDFFMDsgICAgIC8vMHgxRTANCgl1aW50OF90IHVua18weDFFMTsgIC8vMHgxRTENCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDUGVkQXBwZWFyYW5jZURhdGFOb2RlKSA9PSAweDFFOCk7
+#pragma once
+#include "../CPedComponents.hpp"
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CPedAppearanceDataNode : CSyncDataNodeInfrequent
+{
+private:
+	uint32_t unk_0xC0[6]; //0xC0
+	uint32_t unk_0xD8[6]; //0xD8
+public:
+	class CPedComponents m_Components; //0xF0
+private:
+	char pad_0x1B8[8];  //0x1B8
+	uint32_t unk_0x1C0; //0x1C0
+	uint8_t unk_0x1C4;  //0x1C4
+	uint8_t unk_0x1C5;  //0x1C5
+	char pad_0x1C6[2];  //0x1C6
+	uint32_t unk_0x1C8; //0x1C8
+	uint32_t unk_0x1CC; //0x1CC
+	uint32_t unk_0x1D0; //0x1D0
+	bool unk_0x1D4;     //0x1D4
+	bool unk_0x1D5;     //0x1D5
+	bool unk_0x1D6;     //0x1D6
+	uint8_t unk_0x1D7;  //0x1D7
+	uint16_t unk_0x1D8; //0x1D8
+	uint16_t unk_0x1DA; //0x1DA
+	uint16_t unk_0x1DC; //0x1DC
+	bool unk_0x1DE;     //0x1DE
+	bool unk_0x1DF;     //0x1DF
+	bool unk_0x1E0;     //0x1E0
+	uint8_t unk_0x1E1;  //0x1E1
+};
+static_assert(sizeof(CPedAppearanceDataNode) == 0x1E8);

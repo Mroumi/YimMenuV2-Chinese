@@ -1,1 +1,51 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvU2NyaXB0TWdyLmhwcCIKI2luY2x1ZGUgImNvcmUvZnJvbnRlbmQvTm90aWZpY2F0aW9ucy5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdExvY2FsLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdEdsb2JhbC5ocHAiCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCIKI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9UaW1lci5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgQ2FsbE1lY2hhbmljIDogcHVibGljIENvbW1hbmQKCXsKCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQl7CgkJCWlmICghKlBvaW50ZXJzLklzU2Vzc2lvblN0YXJ0ZWQgfHwgU2NyaXB0czo6SXNTY3JpcHRBY3RpdmUoIkFNX0NPTlRBQ1RfUkVRVUVTVFMiX0opKQoJCQl7CgkJCQlOb3RpZmljYXRpb25zOjpTaG93KCJNZWNoYW5pYyIsICJOb3Qgc2FmZSB0byBjYWxsIHRoZSBtZWNoYW5pYyBhdCB0aGUgbW9tZW50LiIsIE5vdGlmaWNhdGlvblR5cGU6OkVycm9yKTsKCQkJCXJldHVybjsKCQkJfQoKCQkJaWYgKGF1dG8gZnJlZW1vZGUgPSBTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkKCJmcmVlbW9kZSJfSikpCgkJCXsKCQkJCWF1dG8gZGF0YSA9IFNjcmlwdExvY2FsKGZyZWVtb2RlLCA4ODU0KTsKCQkJCSpkYXRhLkF0KDMpLkFzPGludCo+KCkgPSAyMzU7CgkJCQkqZGF0YS5BdCgzKS5BdCgxNikuQXM8aW50Kj4oKSA9IFNlbGY6OkdldFBsYXllcigpLkdldElkKCk7CgkJCQkqZGF0YS5BdCgzKS5BdCgxKS5BczxpbnQqPigpID0gODk7CgkJCQkqZGF0YS5BdCgyKS5BczxpbnQqPigpID0gIkFNX0NPTlRBQ1RfUkVRVUVTVFMiX0o7CgoJCQkJYXV0byBhcmdzID0gZGF0YS5BdCgzKS5Bczx2b2lkKj4oKTsKCQkJCWlmIChhdXRvIGlkID0gU2NyaXB0czo6U3RhcnRTY3JpcHQoIkFNX0NPTlRBQ1RfUkVRVUVTVFMiX0osIGVTdGFja1NpemVzOjpTQ1JJUFRfWE1MLCBhcmdzLCAyMSkpCgkJCQl7CgkJCQkJaWYgKGF1dG8gdGhyZWFkID0gU2NyaXB0czo6RmluZFNjcmlwdFRocmVhZEJ5SUQoaWQpKQoJCQkJCXsKCQkJCQkJKlNjcmlwdExvY2FsKHRocmVhZCwgNTM1KS5BczxpbnQqPigpID0gMTsKCQkJCQkJU2NyaXB0R2xvYmFsKDI2ODYxMjQpLkF0KDQzNzMpLkF0KDI2MCkuQXQoNywgMikuQXM8VElNRVIqPigpLT5EZXN0cm95KCk7CgkJCQkJfQoJCQkJfQoJCQkJZWxzZQoJCQkJewoJCQkJCU5vdGlmaWNhdGlvbnM6OlNob3coIk1lY2hhbmljIiwgIkZhaWxlZCB0byBjYWxsIHRoZSBtZWNoYW5pYy4iLCBOb3RpZmljYXRpb25UeXBlOjpFcnJvcik7CgkJCQl9CgkJCX0KCQl9Cgl9OwoKCXN0YXRpYyBDYWxsTWVjaGFuaWMgX0NhbGxNZWNoYW5pY3siY2FsbG1lY2hhbmljIiwgIuWRvOWPq+acuuS/ruW3pSIsICLlhYHorrjkvaDor7fmsYLkuKrkurrovb3lhbfjgIIifTsKfQ==
+﻿#include "core/commands/Command.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "core/frontend/Notifications.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Scripts.hpp"
+#include "game/gta/ScriptLocal.hpp"
+#include "game/gta/ScriptGlobal.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/script/Timer.hpp"
+
+namespace YimMenu::Features
+{
+	class CallMechanic : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			if (!*Pointers.IsSessionStarted || Scripts::IsScriptActive("AM_CONTACT_REQUESTS"_J))
+			{
+				Notifications::Show("Mechanic", "Not safe to call the mechanic at the moment.", NotificationType::Error);
+				return;
+			}
+
+			if (auto freemode = Scripts::FindScriptThread("freemode"_J))
+			{
+				auto data = ScriptLocal(freemode, 8854);
+				*data.At(3).As<int*>() = 235;
+				*data.At(3).At(16).As<int*>() = Self::GetPlayer().GetId();
+				*data.At(3).At(1).As<int*>() = 89;
+				*data.At(2).As<int*>() = "AM_CONTACT_REQUESTS"_J;
+
+				auto args = data.At(3).As<void*>();
+				if (auto id = Scripts::StartScript("AM_CONTACT_REQUESTS"_J, eStackSizes::SCRIPT_XML, args, 21))
+				{
+					if (auto thread = Scripts::FindScriptThreadByID(id))
+					{
+						*ScriptLocal(thread, 535).As<int*>() = 1;
+						ScriptGlobal(2686124).At(4373).At(260).At(7, 2).As<TIMER*>()->Destroy();
+					}
+				}
+				else
+				{
+					Notifications::Show("Mechanic", "Failed to call the mechanic.", NotificationType::Error);
+				}
+			}
+		}
+	};
+
+	static CallMechanic _CallMechanic{"callmechanic", "呼叫机修工", "允许你请求个人载具。"};
+}

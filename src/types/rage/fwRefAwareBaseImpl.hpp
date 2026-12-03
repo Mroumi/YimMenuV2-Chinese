@@ -1,1 +1,11 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCgljbGFzcyBmd1JlZkF3YXJlQmFzZUltcGwgOiBwdWJsaWMgVA0KCXsNCglwcml2YXRlOg0KCQl2b2lkKiBtX1JlZjsgLy8gMHgwOA0KCX07DQp9
+#pragma once
+
+namespace rage
+{
+	template<typename T>
+	class fwRefAwareBaseImpl : public T
+	{
+	private:
+		void* m_Ref; // 0x08
+	};
+}

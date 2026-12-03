@@ -1,1 +1,22 @@
-I2luY2x1ZGUgIlBhY2tldC5ocHAiDQoNCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL0NOZXR3b3JrUGxheWVyTWdyLmhwcCINCg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCVBhY2tldDo6UGFja2V0KCkgOg0KCSAgICBtX0J1ZmZlcihtX0RhdGEsIHNpemVvZihtX0RhdGEpKQ0KCXsNCgl9DQoNCgl2b2lkIFBhY2tldDo6U2VuZCh1aW50MzJfdCBtc2dfaWQsIGJvb2wgcmVsaWFibGUpDQoJew0KCQlpbnQgZmxhZ3MgPSAwOw0KCQlpZiAocmVsaWFibGUpDQoJCQlmbGFncyB8PSAxOw0KDQoJCVBvaW50ZXJzLlF1ZXVlUGFja2V0KCgqUG9pbnRlcnMuTmV0d29ya1BsYXllck1nciktPm1fTmV0Q29ubmVjdGlvbk1nciwgbXNnX2lkLCBtX0RhdGEsIChtX0J1ZmZlci5tX0N1ckJpdCArIDcpID4+IDMsIGZsYWdzLCBudWxscHRyKTsNCgl9DQp9
+#include "Packet.hpp"
+
+#include "game/pointers/Pointers.hpp"
+#include "types/network/CNetworkPlayerMgr.hpp"
+
+
+namespace YimMenu
+{
+	Packet::Packet() :
+	    m_Buffer(m_Data, sizeof(m_Data))
+	{
+	}
+
+	void Packet::Send(uint32_t msg_id, bool reliable)
+	{
+		int flags = 0;
+		if (reliable)
+			flags |= 1;
+
+		Pointers.QueuePacket((*Pointers.NetworkPlayerMgr)->m_NetConnectionMgr, msg_id, m_Data, (m_Buffer.m_CurBit + 7) >> 3, flags, nullptr);
+	}
+}

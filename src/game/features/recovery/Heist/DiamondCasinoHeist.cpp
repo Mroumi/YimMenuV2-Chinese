@@ -1,1 +1,380 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0ludENvbW1hbmQuaHBwIgojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9MaXN0Q29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9TdGF0cy5ocHAiCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvRmliZXJQb29sLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdEdsb2JhbC5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRMb2NhbC5ocHAiCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvU2NyaXB0TWdyLmhwcCIKI2luY2x1ZGUgImdhbWUvYmFja2VuZC9UdW5hYmxlcy5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJbmFtZXNwYWNlIERpYW1vbmRDYXNpbm9IZWlzdAoJewoJCXN0YXRpYyBJbnRDb21tYW5kIF9EaWFtb25kQ2FzaW5vSGVpc3RDdXQxeyJkaWFtb25kY2FzaW5vaGVpc3RjdXQxIiwgIueOqeWutiAxIiwgIueOqeWutiAxIOWIhuaIkCIsIHN0ZDo6bnVsbG9wdCwgc3RkOjpudWxsb3B0LCAwfTsKCQlzdGF0aWMgSW50Q29tbWFuZCBfRGlhbW9uZENhc2lub0hlaXN0Q3V0MnsiZGlhbW9uZGNhc2lub2hlaXN0Y3V0MiIsICLnjqnlrrYgMiIsICLnjqnlrrYgMiDliIbmiJAiLCBzdGQ6Om51bGxvcHQsIHN0ZDo6bnVsbG9wdCwgMH07CgkJc3RhdGljIEludENvbW1hbmQgX0RpYW1vbmRDYXNpbm9IZWlzdEN1dDN7ImRpYW1vbmRjYXNpbm9oZWlzdGN1dDMiLCAi546p5a62IDMiLCAi546p5a62IDMg5YiG5oiQIiwgc3RkOjpudWxsb3B0LCBzdGQ6Om51bGxvcHQsIDB9OwoJCXN0YXRpYyBJbnRDb21tYW5kIF9EaWFtb25kQ2FzaW5vSGVpc3RDdXQ0eyJkaWFtb25kY2FzaW5vaGVpc3RjdXQ0IiwgIueOqeWutiA0IiwgIueOqeWutiA0IOWIhuaIkCIsIHN0ZDo6bnVsbG9wdCwgc3RkOjpudWxsb3B0LCAwfTsKCgkJY2xhc3MgU2V0Q3V0cyA6IHB1YmxpYyBDb21tYW5kCgkJewoJCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJCXsKCQkJCWF1dG8gYmFzZSA9IFNjcmlwdEdsb2JhbCgxOTczNzYyKS5BdCgxNDk3KS5BdCg3MzYpLkF0KDkyKTsKCgkJCQkqYmFzZS5BdCgwLCAxKS5BczxpbnQqPigpID0gX0RpYW1vbmRDYXNpbm9IZWlzdEN1dDEuR2V0U3RhdGUoKTsKCQkJCSpiYXNlLkF0KDEsIDEpLkFzPGludCo+KCkgPSBfRGlhbW9uZENhc2lub0hlaXN0Q3V0Mi5HZXRTdGF0ZSgpOwoJCQkJKmJhc2UuQXQoMiwgMSkuQXM8aW50Kj4oKSA9IF9EaWFtb25kQ2FzaW5vSGVpc3RDdXQzLkdldFN0YXRlKCk7CgkJCQkqYmFzZS5BdCgzLCAxKS5BczxpbnQqPigpID0gX0RpYW1vbmRDYXNpbm9IZWlzdEN1dDQuR2V0U3RhdGUoKTsKCQkJfQoJCX07CgoJCWNsYXNzIEZvcmNlUmVhZHkgOiBwdWJsaWMgQ29tbWFuZAoJCXsKCQkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCQl7CgkJCQlhdXRvIGJhc2UgPSBTY3JpcHRHbG9iYWwoMTk3ODEyNSk7CgoJCQkJZm9yIChpbnQgaSA9IDA7IGkgPD0gMzsgaSsrKQoJCQkJewoJCQkJCSpiYXNlLkF0KGksIDY4KS5BdCg3KS5BdChpLCAxKS5BczxpbnQqPigpID0gMTsKCQkJCX0KCQkJfQoJCX07CgoJCXN0YXRpYyBzdGQ6OnZlY3RvcjxzdGQ6OnBhaXI8aW50LCBjb25zdCBjaGFyKj4+IGRpYW1vbmRDYXNpbm9IZWlzdERpZmZpY3VsdHkgPSB7CgkJCXswLCAi5pmu6YCaIn0sCgkJCXsxLCAi5Zuw6Zq+In0KCQl9OwoJCXN0YXRpYyBMaXN0Q29tbWFuZCBfRGlhbW9uZENhc2lub0hlaXN0RGlmZmljdWx0eXsiZGlhbW9uZGNhc2lub2hlaXN0ZGlmZmljdWx0eSIsICLpmr7luqYiLCAi5oqi5Yqr6Zq+5bqmIiwgZGlhbW9uZENhc2lub0hlaXN0RGlmZmljdWx0eSwgMH07CgoJCXN0YXRpYyBzdGQ6OnZlY3RvcjxzdGQ6OnBhaXI8aW50LCBjb25zdCBjaGFyKj4+IGRpYW1vbmRDYXNpbm9IZWlzdFByaW1hcnlUYXJnZXQgPSB7CgkJCXszLCAi6ZK755+zIn0sCgkJCXsxLCAi6buE6YeRIn0sCgkJCXsyLCAi6Im65pyv5ZOBIn0sCgkJCXswLCAi546w6YeRIn0KCQl9OwoJCXN0YXRpYyBMaXN0Q29tbWFuZCBfRGlhbW9uZENhc2lub0hlaXN0UHJpbWFyeVRhcmdldHsiZGlhbW9uZGNhc2lub2hlaXN0cHJpbWFyeXRhcmdldCIsICLkuLvopoHnm67moIciLCAi5Li76KaB55uu5qCHIiwgZGlhbW9uZENhc2lub0hlaXN0UHJpbWFyeVRhcmdldCwgM307CgoJCXN0YXRpYyBMaXN0Q29tbWFuZCogX0RpYW1vbmRDYXNpbm9IZWlzdEd1bm1hblB0ciA9IG51bGxwdHI7CgkJc3RhdGljIExpc3RDb21tYW5kKiBfRGlhbW9uZENhc2lub0hlaXN0QXBwcm9hY2hQdHIgPSBudWxscHRyOwoKCQlzdGF0aWMgc3RkOjp2ZWN0b3I8c3RkOjp2ZWN0b3I8c3RkOjp2ZWN0b3I8c3RkOjpwYWlyPGludCwgY29uc3QgY2hhcio+Pj4+IGRpYW1vbmRDYXNpbm9IZWlzdFdlYXBvbiA9IHsKCQkJewoJCQkJe3swLCAiTUsgSUkgU2hvdGd1biBMb2Fkb3V0In0sIHsxLCAiTUsgSUkgUmlmbGUgTG9hZG91dCJ9fSwKCQkJCXt7MCwgIk1LIElJIFNNRyBMb2Fkb3V0In0sIHsxLCAiTUsgSUkgUmlmbGUgTG9hZG91dCJ9fSwKCQkJCXt7MCwgIk1LIElJIFNob3RndW4gTG9hZG91dCJ9LCB7MSwgIk1LIElJIFJpZmxlIExvYWRvdXQifX0KCQkJfSwKCQkJewoJCQkJe3swLCAiUmlmbGUgTG9hZG91dCJ9LCB7MSwgIlNob3RndW4gTG9hZG91dCJ9fSwKCQkJCXt7MCwgIlJpZmxlIExvYWRvdXQifSwgezEsICJTaG90Z3VuIExvYWRvdXQifX0sCgkJCQl7ezAsICJSaWZsZSBMb2Fkb3V0In0sIHsxLCAiU2hvdGd1biBMb2Fkb3V0In19CgkJCX0sCgkJCXsKCQkJCXt7MCwgIkNvbWJhdCBQRFcgTG9hZG91dCJ9LCB7MSwgIlJpZmxlIExvYWRvdXQifX0sCgkJCQl7ezAsICJTaG90Z3VuIExvYWRvdXQifSwgezEsICJSaWZsZSBMb2Fkb3V0In19LAoJCQkJe3swLCAiU2hvdGd1biBMb2Fkb3V0In0sIHsxLCAiQ29tYmF0IE1HIExvYWRvdXQifX0KCQkJfSwKCQkJewoJCQkJe3swLCAiU01HIExvYWRvdXQifSwgezEsICJTaG90Z3VuIExvYWRvdXQifX0sCgkJCQl7ezAsICJNYWNoaW5lIFBpc3RvbCBMb2Fkb3V0In0sIHsxLCAiU2hvdGd1biBMb2Fkb3V0In19LAoJCQkJe3swLCAiU01HIExvYWRvdXQifSwgezEsICJTaG90Z3VuIExvYWRvdXQifX0KCQkJfSwKCQkJewoJCQkJe3swLCAiTWljcm8gU01HIExvYWRvdXQifSwgezEsICJNYWNoaW5lIFBpc3RvbCBMb2Fkb3V0In19LAoJCQkJe3swLCAiTWljcm8gU01HIExvYWRvdXQifSwgezEsICJTaG90Z3VuIExvYWRvdXQifX0sCgkJCQl7ezAsICJTaG90Z3VuIExvYWRvdXQifSwgezEsICJSZXZvbHZlciBMb2Fkb3V0In19fSwKCQkJewoJCQkJe3swLCAiICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJ9LCB7MSwgIiJ9fSwKCQkJCXt7MCwgIiJ9LCB7MSwgIiJ9fSwKCQkJCXt7MCwgIiJ9LCB7MSwgIiJ9fQoJCQl9CgkJfTsKCQlzdGF0aWMgTGlzdENvbW1hbmQgX0RpYW1vbmRDYXNpbm9IZWlzdFdlYXBvbnsiZGlhbW9uZGNhc2lub2hlaXN0d2VhcG9uIiwgIuatpuWZqCIsICLmrablmagiLCBkaWFtb25kQ2FzaW5vSGVpc3RXZWFwb25bNV1bMF0sIDB9OwoKCQlzdGF0aWMgc3RkOjp2ZWN0b3I8c3RkOjpwYWlyPGludCwgY29uc3QgY2hhcio+PiBkaWFtb25kQ2FzaW5vSGVpc3RHdW5tYW4gPSB7CgkJCXswLCAiQ2hlc3RlciBNY0NveSJ9LAoJCQl7MSwgIkd1c3Rhdm8gTW90YSJ9LAoJCQl7MiwgIlBhdHJpY2sgTWNSZWFyeSJ9LAoJCQl7MywgIkNoYXJsaWUgUmVlZCJ9LAoJCQl7NCwgIkthcmwgQWJvbGFqaSJ9LAoJCQl7NSwgIlJlbW92ZSBHdW5tYW4ifQoJCX07CgoJCWNsYXNzIEd1bm1hbiA6IHB1YmxpYyBMaXN0Q29tbWFuZAoJCXsKCQkJdXNpbmcgTGlzdENvbW1hbmQ6Okxpc3RDb21tYW5kOwoKCQkJdmlydHVhbCB2b2lkIE9uQ2hhbmdlKCkgb3ZlcnJpZGUKCQkJewoJCQkJX0RpYW1vbmRDYXNpbm9IZWlzdFdlYXBvbi5TZXRMaXN0KGRpYW1vbmRDYXNpbm9IZWlzdFdlYXBvblt0aGlzLT5HZXRTdGF0ZSgpXVtfRGlhbW9uZENhc2lub0hlaXN0QXBwcm9hY2hQdHItPkdldFN0YXRlKCldKTsKCQkJCV9EaWFtb25kQ2FzaW5vSGVpc3RXZWFwb24uU2V0U3RhdGUoMCk7CgkJCX0KCQl9OwoJCXN0YXRpYyBHdW5tYW4gX0RpYW1vbmRDYXNpbm9IZWlzdEd1bm1hbnsiZGlhbW9uZGNhc2lub2hlaXN0Z3VubWFuIiwgIuaequaJiyIsICLmnqrmiYsiLCBkaWFtb25kQ2FzaW5vSGVpc3RHdW5tYW4sIDV9OwoKCQlzdGF0aWMgc3RkOjp2ZWN0b3I8c3RkOjpwYWlyPGludCwgY29uc3QgY2hhcio+PiBkaWFtb25kQ2FzaW5vSGVpc3RBcHByb2FjaCA9IHsKCQkJezAsICLmvZzooYwifSwKCQkJezEsICLlpKfpqpflsYAifSwKCQkJezIsICLmv4Dov5sifQoJCX07CgoJCWNsYXNzIEFwcHJvYWNoIDogcHVibGljIExpc3RDb21tYW5kCgkJewoJCQl1c2luZyBMaXN0Q29tbWFuZDo6TGlzdENvbW1hbmQ7CgoJCQl2aXJ0dWFsIHZvaWQgT25DaGFuZ2UoKSBvdmVycmlkZQoJCQl7CgkJCQlfRGlhbW9uZENhc2lub0hlaXN0V2VhcG9uLlNldExpc3QoZGlhbW9uZENhc2lub0hlaXN0V2VhcG9uW19EaWFtb25kQ2FzaW5vSGVpc3RHdW5tYW5QdHItPkdldFN0YXRlKCldW3RoaXMtPkdldFN0YXRlKCldKTsKCQkJCV9EaWFtb25kQ2FzaW5vSGVpc3RXZWFwb24uU2V0U3RhdGUoMCk7CgkJCX0KCQl9OwoJCXN0YXRpYyBBcHByb2FjaCBfRGlhbW9uZENhc2lub0hlaXN0QXBwcm9hY2h7ImRpYW1vbmRjYXNpbm9oZWlzdGFwcHJvYWNoIiwgIuaWueahiCIsICLmiqLliqvmlrnmoYgiLCBkaWFtb25kQ2FzaW5vSGVpc3RBcHByb2FjaCwgMH07CgoJCXN0YXRpYyBzdHJ1Y3QgSW5pdFB0cnMKCQl7CgkJCUluaXRQdHJzKCkKCQkJewoJCQkJX0RpYW1vbmRDYXNpbm9IZWlzdEd1bm1hblB0ciA9ICZfRGlhbW9uZENhc2lub0hlaXN0R3VubWFuOwoJCQkJX0RpYW1vbmRDYXNpbm9IZWlzdEFwcHJvYWNoUHRyID0gJl9EaWFtb25kQ2FzaW5vSGVpc3RBcHByb2FjaDsKCQkJfQoJCX0gX2luaXRQdHJzOwoKCQlzdGF0aWMgc3RkOjp2ZWN0b3I8c3RkOjp2ZWN0b3I8c3RkOjpwYWlyPGludCwgY29uc3QgY2hhcio+Pj4gZGlhbW9uZENhc2lub0hlaXN0VmVoaWNsZSA9IHsKCQkJe3swLCAiWmhhYmEifSwgezEsICJWYWdyYW50In0sIHsyLCAiT3V0bGF3In0sIHszLCAiRXZlcm9uIn19LAoJCQl7ezAsICJTdWx0YW4gQ2xhc3NpYyJ9LCB7MSwgIkdhdW50bGV0IENsYXNzaWMifSwgezIsICJFbGxpZSJ9LCB7MywgIktvbW9kYSJ9fSwKCQkJe3swLCAiUmV0aW51ZSBNSyBJSSJ9LCB7MSwgIkRyaWZ0eSBZb3NlbWl0ZSJ9LCB7MiwgIlN1Z29pIn0sIHszLCAiSnVndWxhciJ9fSwKCQkJe3swLCAiTWFuY2hleiJ9LCB7MSwgIlN0cnlkZXIifSwgezIsICJEZWZpbGVyIn0sIHszLCAiTGVjdHJvIn19LAoJCQl7ezAsICJJc3NpIENsYXNzaWMifSwgezEsICJBc2JvIn0sIHsyLCAiS2Fuam8ifSwgezMsICJTZW50aW5lbCBDbGFzc2ljIn19LAoJCQl7ezAsICIgICAgICAgICAgICAgICAgICAgICAgICAgICAifSwgezEsICIifSwgezIsICIifSwgezMsICIifX0KCQl9OwoJCXN0YXRpYyBMaXN0Q29tbWFuZCBfRGlhbW9uZENhc2lub0hlaXN0VmVoaWNsZXsiZGlhbW9uZGNhc2lub2hlaXN0dmVoaWNsZSIsICLovb3lhbciLCAi6L295YW3IiwgZGlhbW9uZENhc2lub0hlaXN0VmVoaWNsZVs1XSwgMH07CgoJCXN0YXRpYyBzdGQ6OnZlY3RvcjxzdGQ6OnBhaXI8aW50LCBjb25zdCBjaGFyKj4+IGRpYW1vbmRDYXNpbm9IZWlzdERyaXZlciA9IHsKCQkJezAsICJDaGVzdGVyIE1jQ295In0sCgkJCXsxLCAiRWRkaWUgVG9oIn0sCgkJCXsyLCAiVGFsaWFuYSBNYXJ0aW5leiJ9LAoJCQl7MywgIlphY2ggTmVsc29uIn0sCgkJCXs0LCAiS2FyaW0gRGVueiJ9LAoJCQl7NSwgIlJlbW92ZSBEcml2ZXIifQoJCX07CgoJCWNsYXNzIERyaXZlciA6IHB1YmxpYyBMaXN0Q29tbWFuZAoJCXsKCQkJdXNpbmcgTGlzdENvbW1hbmQ6Okxpc3RDb21tYW5kOwoKCQkJdmlydHVhbCB2b2lkIE9uQ2hhbmdlKCkgb3ZlcnJpZGUKCQkJewoJCQkJX0RpYW1vbmRDYXNpbm9IZWlzdFZlaGljbGUuU2V0TGlzdChkaWFtb25kQ2FzaW5vSGVpc3RWZWhpY2xlW3RoaXMtPkdldFN0YXRlKCldKTsKCQkJCV9EaWFtb25kQ2FzaW5vSGVpc3RWZWhpY2xlLlNldFN0YXRlKDApOwoJCQl9CgkJfTsKCQlzdGF0aWMgRHJpdmVyIF9EaWFtb25kQ2FzaW5vSGVpc3REcml2ZXJ7ImRpYW1vbmRjYXNpbm9oZWlzdGRyaXZlciIsICLlj7jmnLoiLCAi5Y+45py6IiwgZGlhbW9uZENhc2lub0hlaXN0RHJpdmVyLCA1fTsKCgkJc3RhdGljIHN0ZDo6dmVjdG9yPHN0ZDo6cGFpcjxpbnQsIGNvbnN0IGNoYXIqPj4gZGlhbW9uZENhc2lub0hlaXN0SGFja2VyID0gewoJCQl7NCwgIkF2aSBTY2h3YXJ0em1hbiJ9LAoJCQl7NSwgIlBhaWdlIEhhcnJpcyJ9LAoJCQl7MiwgIkNocmlzdGlhbiBGZWx0eiJ9LAoJCQl7MywgIllvaGFuIEJsYWlyIn0sCgkJCXsxLCAiUmlja2llIEx1a2VucyJ9LAoJCQl7NiwgIlJlbW92ZSBIYWNrZXIifQoJCX07CgkJc3RhdGljIExpc3RDb21tYW5kIF9EaWFtb25kQ2FzaW5vSGVpc3RIYWNrZXJ7ImRpYW1vbmRjYXNpbm9oZWlzdGhhY2tlciIsICLpu5HlrqIiLCAi6buR5a6iIiwgZGlhbW9uZENhc2lub0hlaXN0SGFja2VyLCA2fTsKCgkJY2xhc3MgU2V0dXAgOiBwdWJsaWMgQ29tbWFuZAoJCXsKCQkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCQl7CgkJCQlTdGF0czo6U2V0SW50KCJNUFhfSDNfQ09NUExFVEVEUE9TSVgiLCAtMSk7CgkJCQlTdGF0czo6U2V0SW50KCJNUFhfSDNPUFRfTUFTS1MiLCA0KTsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9IM09QVF9XRUFQUyIsIF9EaWFtb25kQ2FzaW5vSGVpc3RXZWFwb24uR2V0U3RhdGUoKSk7CgkJCQlTdGF0czo6U2V0SW50KCJNUFhfSDNPUFRfVkVIUyIsIF9EaWFtb25kQ2FzaW5vSGVpc3RWZWhpY2xlLkdldFN0YXRlKCkpOwoJCQkJU3RhdHM6OlNldEludCgiTVBYX0NBU19IRUlTVF9GTE9XIiwgLTEpOwoJCQkJU3RhdHM6OlNldEludCgiTVBYX0gzX0xBU1RfQVBQUk9BQ0giLCAwKTsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9IM09QVF9BUFBST0FDSCIsIF9EaWFtb25kQ2FzaW5vSGVpc3RBcHByb2FjaC5HZXRTdGF0ZSgpICsgMSk7IC8vIDEgPSBTaWxlbnQgJiBTbmVha3ksIDIgPSBUaGUgQmlnIENvbiwgMyA9IEFnZ3Jlc3NpdmUKCgkJCQlzd2l0Y2ggKF9EaWFtb25kQ2FzaW5vSGVpc3REaWZmaWN1bHR5LkdldFN0YXRlKCkpCgkJCQl7CgkJCQljYXNlIDA6IFN0YXRzOjpTZXRJbnQoIk1QWF9IM19IQVJEX0FQUFJPQUNIIiwgMCk7IGJyZWFrOwoJCQkJY2FzZSAxOiBTdGF0czo6U2V0SW50KCJNUFhfSDNfSEFSRF9BUFBST0FDSCIsIF9EaWFtb25kQ2FzaW5vSGVpc3RBcHByb2FjaC5HZXRTdGF0ZSgpICsgMSk7IGJyZWFrOwoJCQkJZGVmYXVsdDogYnJlYWs7CgkJCQl9CgoJCQkJU3RhdHM6OlNldEludCgiTVBYX0gzT1BUX1RBUkdFVCIsIF9EaWFtb25kQ2FzaW5vSGVpc3RQcmltYXJ5VGFyZ2V0LkdldFN0YXRlKCkpOwoJCQkJU3RhdHM6OlNldEludCgiTVBYX0gzT1BUX1BPSSIsIDEwMjMpOwoJCQkJU3RhdHM6OlNldEludCgiTVBYX0gzT1BUX0FDQ0VTU1BPSU5UUyIsIDIwNDcpOwoKCQkJCXN3aXRjaCAoX0RpYW1vbmRDYXNpbm9IZWlzdEd1bm1hbi5HZXRTdGF0ZSgpKQoJCQkJewoJCQkJY2FzZSAwOiBTdGF0czo6U2V0SW50KCJNUFhfSDNPUFRfQ1JFV1dFQVAiLCA0KTsgYnJlYWs7CgkJCQljYXNlIDE6IFN0YXRzOjpTZXRJbnQoIk1QWF9IM09QVF9DUkVXV0VBUCIsIDIpOyBicmVhazsKCQkJCWNhc2UgMjogU3RhdHM6OlNldEludCgiTVBYX0gzT1BUX0NSRVdXRUFQIiwgNSk7IGJyZWFrOwoJCQkJY2FzZSAzOiBTdGF0czo6U2V0SW50KCJNUFhfSDNPUFRfQ1JFV1dFQVAiLCAzKTsgYnJlYWs7CgkJCQljYXNlIDQ6IFN0YXRzOjpTZXRJbnQoIk1QWF9IM09QVF9DUkVXV0VBUCIsIDEpOyBicmVhazsKCQkJCWNhc2UgNTogU3RhdHM6OlNldEludCgiTVBYX0gzT1BUX0NSRVdXRUFQIiwgNik7IGJyZWFrOwoJCQkJZGVmYXVsdDogYnJlYWs7CgkJCQl9CgoJCQkJc3dpdGNoIChfRGlhbW9uZENhc2lub0hlaXN0RHJpdmVyLkdldFN0YXRlKCkpCgkJCQl7CgkJCQljYXNlIDA6IFN0YXRzOjpTZXRJbnQoIk1QWF9IM09QVF9DUkVXRFJJVkVSIiwgNSk7IGJyZWFrOwoJCQkJY2FzZSAxOiBTdGF0czo6U2V0SW50KCJNUFhfSDNPUFRfQ1JFV0RSSVZFUiIsIDMpOyBicmVhazsKCQkJCWNhc2UgMjogU3RhdHM6OlNldEludCgiTVBYX0gzT1BUX0NSRVdEUklWRVIiLCAyKTsgYnJlYWs7CgkJCQljYXNlIDM6IFN0YXRzOjpTZXRJbnQoIk1QWF9IM09QVF9DUkVXRFJJVkVSIiwgNCk7IGJyZWFrOwoJCQkJY2FzZSA0OiBTdGF0czo6U2V0SW50KCJNUFhfSDNPUFRfQ1JFV0RSSVZFUiIsIDEpOyBicmVhazsKCQkJCWNhc2UgNTogU3RhdHM6OlNldEludCgiTVBYX0gzT1BUX0NSRVdEUklWRVIiLCA2KTsgYnJlYWs7CgkJCQlkZWZhdWx0OiBicmVhazsKCQkJCX0KCgkJCQlTdGF0czo6U2V0SW50KCJNUFhfSDNPUFRfQ1JFV0hBQ0tFUiIsIF9EaWFtb25kQ2FzaW5vSGVpc3RIYWNrZXIuR2V0U3RhdGUoKSk7CgkJCQlTdGF0czo6U2V0SW50KCJNUFhfSDNPUFRfRElTUlVQVFNISVAiLCAzKTsgLy8gU2VjdXJpdHkgU3RyZW5ndGg6IDEgPSBTdHJvbmcsIDIgPSBNZWRpdW0sIDMgPSBXZWFrCgkJCQlTdGF0czo6U2V0SW50KCJNUFhfSDNPUFRfQk9EWUFSTU9STFZMIiwgLTEpOwoJCQkJU3RhdHM6OlNldEludCgiTVBYX0gzT1BUX0tFWUxFVkVMUyIsIDIpOyAvLyAxID0gTGV2ZWwxIFNlY3VyaXR5IFBhc3MsIDIgPSBMZXZlbDIgU2VjdXJpdHkgUGFzcwoKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9IM09QVF9CSVRTRVQwIiwgcmFuZCgpICUgKElOVF9NQVgpKTsgLy8gUmVmcmVzaCBib2FyZAoJCQkJU3RhdHM6OlNldEludCgiTVBYX0gzT1BUX0JJVFNFVDEiLCByYW5kKCkgJSAoSU5UX01BWCkpOyAvLyBSZWZyZXNoIGJvYXJkCgoJCQkJU2NyaXB0TWdyOjpZaWVsZCg1MDBtcyk7CgoJCQkJU3RhdHM6OlNldEludCgiTVBYX0gzT1BUX0JJVFNFVDAiLCAtMSk7IC8vIFJlZnJlc2ggYm9hcmQKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9IM09QVF9CSVRTRVQxIiwgLTEpOyAvLyBSZWZyZXNoIGJvYXJkCgkJCX0KCQl9OwoKCQlzdGF0aWMgSW50Q29tbWFuZCBfRGlhbW9uZENhc2lub0hlaXN0UG90ZW50aWFsVGFrZXsiZGlhbW9uZGNhc2lub2hlaXN0cG90ZW50aWFsdGFrZSIsICLmvZzlnKjmlLbnm4oiLCAi5pu05paw5r2c5Zyo5pS255uKIiwgc3RkOjpudWxsb3B0LCBzdGQ6Om51bGxvcHQsIDB9OwoKCQljbGFzcyBTZXRQb3RlbnRpYWxUYWtlIDogcHVibGljIENvbW1hbmQKCQl7CgkJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQkJewoJCQkJaW50IHByaW1hcnlfdGFyZ2V0ID0gU3RhdHM6OkdldEludCgiTVBYX0gzT1BUX1RBUkdFVCIpOwoKCQkJCXN3aXRjaCAocHJpbWFyeV90YXJnZXQpCgkJCQl7CgkJCQljYXNlIDA6CgkJCQl7CgkJCQkJc3RhdGljIFR1bmFibGUgdHVuYWJsZXtzdGF0aWNfY2FzdDxqb2FhdF90PigtMTYzODg4NTgyMSl9OwoJCQkJCWlmICh0dW5hYmxlLklzUmVhZHkoKSkKCQkJCQkJdHVuYWJsZS5TZXQoX0RpYW1vbmRDYXNpbm9IZWlzdFBvdGVudGlhbFRha2UuR2V0U3RhdGUoKSk7CgkJCQkJYnJlYWs7CgkJCQl9IC8vICLnjrDph5EiCgkJCQljYXNlIDE6CgkJCQl7CgkJCQkJc3RhdGljIFR1bmFibGUgdHVuYWJsZXtzdGF0aWNfY2FzdDxqb2FhdF90PigtNTgyNzM0NTUzKX07CgkJCQkJaWYgKHR1bmFibGUuSXNSZWFkeSgpKQoJCQkJCQl0dW5hYmxlLlNldChfRGlhbW9uZENhc2lub0hlaXN0UG90ZW50aWFsVGFrZS5HZXRTdGF0ZSgpKTsKCQkJCQlicmVhazsKCQkJCX0gLy8gIum7hOmHkSIKCQkJCWNhc2UgMjoKCQkJCXsKCQkJCQlzdGF0aWMgVHVuYWJsZSB0dW5hYmxlezE5MzQzOTg5MTB9OwoJCQkJCWlmICh0dW5hYmxlLklzUmVhZHkoKSkKCQkJCQkJdHVuYWJsZS5TZXQoX0RpYW1vbmRDYXNpbm9IZWlzdFBvdGVudGlhbFRha2UuR2V0U3RhdGUoKSk7CgkJCQkJYnJlYWs7CgkJCQl9IC8vICLoibrmnK/lk4EiCgkJCQljYXNlIDM6CgkJCQl7CgkJCQkJc3RhdGljIFR1bmFibGUgdHVuYWJsZXsxMjc3ODg5OTI1fTsKCQkJCQlpZiAodHVuYWJsZS5Jc1JlYWR5KCkpCgkJCQkJCXR1bmFibGUuU2V0KF9EaWFtb25kQ2FzaW5vSGVpc3RQb3RlbnRpYWxUYWtlLkdldFN0YXRlKCkpOwoJCQkJCWJyZWFrOwoJCQkJfSAvLyAiRGlhbW9uZCIKCQkJCWRlZmF1bHQ6IGJyZWFrOwoJCQkJfQoJCQl9CgkJfTsKCgkJc3RhdGljIEludENvbW1hbmQgX0RpYW1vbmRDYXNpbm9IZWlzdEFjdHVhbFRha2V7ImRpYW1vbmRjYXNpbm9oZWlzdGFjdHVhbHRha2UiLCAi5a6e6ZmF5pS255uKIiwgIuabtOaWsOWunumZheaUtuebiiIsIHN0ZDo6bnVsbG9wdCwgc3RkOjpudWxsb3B0LCAwfTsKCgkJY2xhc3MgU2V0QWN0dWFsVGFrZSA6IHB1YmxpYyBDb21tYW5kCgkJewoJCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJCXsKCQkJCWlmIChhdXRvIHRocmVhZCA9IFNjcmlwdHM6OkZpbmRTY3JpcHRUaHJlYWQoImZtX21pc3Npb25fY29udHJvbGxlciJfSikpCgkJCQkJKlNjcmlwdExvY2FsKHRocmVhZCwgMjA0MTIpLkF0KDI2ODYpLkFzPGludCo+KCkgPSBfRGlhbW9uZENhc2lub0hlaXN0QWN0dWFsVGFrZS5HZXRTdGF0ZSgpOwoJCQl9CgkJfTsKCgkJY2xhc3MgU2tpcEhhY2tpbmcgOiBwdWJsaWMgQ29tbWFuZAoJCXsKCQkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCQl7CgkJCQlpZiAoYXV0byB0aHJlYWQgPSBTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkKCJmbV9taXNzaW9uX2NvbnRyb2xsZXIiX0opKQoJCQkJewoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDU1MDI4KS5BczxpbnQqPigpID0gNTsKCQkJCQkqU2NyaXB0TG9jYWwodGhyZWFkLCA1NjA5OCkuQXM8aW50Kj4oKSA9IDU7CgkJCQl9CgkJCX0KCQl9OwoKCQljbGFzcyBTa2lwRHJpbGxpbmcgOiBwdWJsaWMgQ29tbWFuZAoJCXsKCQkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCQl7CgkJCQlpZiAoYXV0byB0aHJlYWQgPSBTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkKCJmbV9taXNzaW9uX2NvbnRyb2xsZXIiX0opKQoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDEwNTY3KS5BdCg3KS5BczxpbnQqPigpID0gKlNjcmlwdExvY2FsKHRocmVhZCwgMTA1NjcpLkF0KDM3KS5BczxpbnQqPigpOwoJCQl9CgkJfTsKCgkJY2xhc3MgU29sb01hbnRyYXAgOiBwdWJsaWMgQ29tbWFuZAoJCXsKCQkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCQl7CgkJCQlpZiAoYXV0byB0aHJlYWQgPSBTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkKCJmbV9taXNzaW9uX2NvbnRyb2xsZXIiX0opKQoJCQkJewoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDMyNzg1KS5BdChTZWxmOjpHZXRQbGF5ZXIoKS5HZXRJZCgpLCAyOTQpLkF0KDE0MykuQXM8aW50Kj4oKSA9IDg7CgkJCQkJKlNjcmlwdExvY2FsKHRocmVhZCwgNjQ2NTUpLkFzPGludCo+KCkgPSA1OwoJCQkJfQoJCQl9CgkJfTsKCgkJY2xhc3MgSW5zdGFudEZpbmlzaCA6IHB1YmxpYyBDb21tYW5kCgkJewoJCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJCXsKCQkJCWlmIChhdXRvIHRocmVhZCA9IFNjcmlwdHM6OkZpbmRTY3JpcHRUaHJlYWQoImZtX21pc3Npb25fY29udHJvbGxlciJfSikpCgkJCQl7CgkJCQkJU2NyaXB0czo6Rm9yY2VTY3JpcHRIb3N0KHRocmVhZCk7CgkJCQkJU2NyaXB0TWdyOjpZaWVsZCg1MDBtcyk7CgoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDIwNDEyKS5BdCgxNzQwKS5BdCgwLCAxKS5BczxpbnQqPigpID0gODA7CgkJCQkJKlNjcmlwdExvY2FsKHRocmVhZCwgMjA0MTIpLkF0KDI2ODYpLkFzPGludCo+KCkgPSA0NDQzMjIwOwoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDIwNDEyKS5BdCgxMDYyKS5BczxpbnQqPigpID0gNTsKCQkJCQkqU2NyaXB0TG9jYWwodGhyZWFkLCAyMDQxMikuQXM8aW50Kj4oKSA9IDEyOwoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDI5MzI2KS5BdCgwLCAxKS5BczxpbnQqPigpID0gOTk5OTk7CgkJCQkJKlNjcmlwdExvY2FsKHRocmVhZCwgMzI3ODUpLkF0KDAsIDI5NCkuQXQoNjgpLkFzPGludCo+KCkgPSA5OTk5OTsKCQkJCX0KCQkJfQoJCX07CgoJCXN0YXRpYyBTZXRDdXRzIF9EaWFtb25kQ2FzaW5vSGVpc3RTZXRDdXRzeyJkaWFtb25kY2FzaW5vaGVpc3RzZXRjdXRzIiwgIuiuvue9ruWIhuaIkCIsICLorr7nva7miqLliqvliIbmiJAifTsKCQlzdGF0aWMgRm9yY2VSZWFkeSBfRGlhbW9uZENhc2lub0hlaXN0Rm9yY2VSZWFkeXsiZGlhbW9uZGNhc2lub2hlaXN0Zm9yY2VyZWFkeSIsICLlvLrliLblh4blpIciLCAi5by65Yi25omA5pyJ546p5a625YeG5aSHIn07CgkJc3RhdGljIFNldHVwIF9EaWFtb25kQ2FzaW5vSGVpc3RTZXR1cHsiZGlhbW9uZGNhc2lub2hlaXN0c2V0dXAiLCAi5YeG5aSH5Lu75YqhIiwgIuiuvue9ruWQjemSu+i1jOWcuuaKouWKq+S7u+WKoSJ9OwoJCXN0YXRpYyBTZXRQb3RlbnRpYWxUYWtlIF9EaWFtb25kQ2FzaW5vSGVpc3RTZXRQb3RlbnRpYWxUYWtleyJkaWFtb25kY2FzaW5vaGVpc3RzZXRwb3RlbnRpYWx0YWtlIiwgIuiuvue9rua9nOWcqOaUtuebiiIsICLmm7TmlrDmvZzlnKjmlLbnm4oifTsKCQlzdGF0aWMgU2V0QWN0dWFsVGFrZSBfRGlhbW9uZENhc2lub0hlaXN0U2V0QWN0dWFsVGFrZXsiZGlhbW9uZGNhc2lub2hlaXN0c2V0YWN0dWFsdGFrZSIsICLorr7nva7lrp7pmYXmlLbnm4oiLCAi5pu05paw5a6e6ZmF5pS255uKIn07CgkJc3RhdGljIFNraXBIYWNraW5nIF9EaWFtb25kQ2FzaW5vSGVpc3RTa2lwSGFja2luZ3siZGlhbW9uZGNhc2lub2hlaXN0c2tpcGhhY2tpbmciLCAi6Lez6L+H6buR5a6iIiwgIui3s+i/h+m7keWuoueOr+iKgiJ9OwoJCXN0YXRpYyBTa2lwRHJpbGxpbmcgX0RpYW1vbmRDYXNpbm9IZWlzdFNraXBEcmlsbGluZ3siZGlhbW9uZGNhc2lub2hlaXN0c2tpcGRyaWxsaW5nIiwgIui3s+i/h+mSu+WtlCIsICLot7Pov4fpkrvlrZTnjq/oioIifTsKCQlzdGF0aWMgU29sb01hbnRyYXAgX0RpYW1vbmRDYXNpbm9IZWlzdFNvbG9NYW50cmFweyJkaWFtb25kY2FzaW5vaGVpc3Rzb2xvbWFudHJhcCIsICLljZXkurrpl6jlu4oiLCAi6Lez6L+H5Yi35Y2h546v6IqCIn07CgkJc3RhdGljIEluc3RhbnRGaW5pc2ggX0RpYW1vbmRDYXNpbm9IZWlzdEluc3RhbnRGaW5pc2h7ImRpYW1vbmRjYXNpbm9oZWlzdGluc3RhbnRmaW5pc2giLCAi56uL5Y2z5a6M5oiQIiwgIueri+WNs+mAmui/h+aKouWKq+S7u+WKoSJ9OwoJfQp9
+﻿#include "core/commands/Command.hpp"
+#include "core/commands/IntCommand.hpp"
+#include "core/commands/ListCommand.hpp"
+#include "game/gta/Stats.hpp"
+#include "core/backend/FiberPool.hpp"
+#include "game/gta/ScriptGlobal.hpp"
+#include "game/gta/ScriptLocal.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "game/backend/Tunables.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu::Features
+{
+	namespace DiamondCasinoHeist
+	{
+		static IntCommand _DiamondCasinoHeistCut1{"diamondcasinoheistcut1", "玩家 1", "玩家 1 分成", std::nullopt, std::nullopt, 0};
+		static IntCommand _DiamondCasinoHeistCut2{"diamondcasinoheistcut2", "玩家 2", "玩家 2 分成", std::nullopt, std::nullopt, 0};
+		static IntCommand _DiamondCasinoHeistCut3{"diamondcasinoheistcut3", "玩家 3", "玩家 3 分成", std::nullopt, std::nullopt, 0};
+		static IntCommand _DiamondCasinoHeistCut4{"diamondcasinoheistcut4", "玩家 4", "玩家 4 分成", std::nullopt, std::nullopt, 0};
+
+		class SetCuts : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				auto base = ScriptGlobal(1973762).At(1497).At(736).At(92);
+
+				*base.At(0, 1).As<int*>() = _DiamondCasinoHeistCut1.GetState();
+				*base.At(1, 1).As<int*>() = _DiamondCasinoHeistCut2.GetState();
+				*base.At(2, 1).As<int*>() = _DiamondCasinoHeistCut3.GetState();
+				*base.At(3, 1).As<int*>() = _DiamondCasinoHeistCut4.GetState();
+			}
+		};
+
+		class ForceReady : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				auto base = ScriptGlobal(1978125);
+
+				for (int i = 0; i <= 3; i++)
+				{
+					*base.At(i, 68).At(7).At(i, 1).As<int*>() = 1;
+				}
+			}
+		};
+
+		static std::vector<std::pair<int, const char*>> diamondCasinoHeistDifficulty = {
+			{0, "普通"},
+			{1, "困难"}
+		};
+		static ListCommand _DiamondCasinoHeistDifficulty{"diamondcasinoheistdifficulty", "难度", "抢劫难度", diamondCasinoHeistDifficulty, 0};
+
+		static std::vector<std::pair<int, const char*>> diamondCasinoHeistPrimaryTarget = {
+			{3, "钻石"},
+			{1, "黄金"},
+			{2, "艺术品"},
+			{0, "现金"}
+		};
+		static ListCommand _DiamondCasinoHeistPrimaryTarget{"diamondcasinoheistprimarytarget", "主要目标", "主要目标", diamondCasinoHeistPrimaryTarget, 3};
+
+		static ListCommand* _DiamondCasinoHeistGunmanPtr = nullptr;
+		static ListCommand* _DiamondCasinoHeistApproachPtr = nullptr;
+
+		static std::vector<std::vector<std::vector<std::pair<int, const char*>>>> diamondCasinoHeistWeapon = {
+			{
+				{{0, "MK II Shotgun Loadout"}, {1, "MK II Rifle Loadout"}},
+				{{0, "MK II SMG Loadout"}, {1, "MK II Rifle Loadout"}},
+				{{0, "MK II Shotgun Loadout"}, {1, "MK II Rifle Loadout"}}
+			},
+			{
+				{{0, "Rifle Loadout"}, {1, "Shotgun Loadout"}},
+				{{0, "Rifle Loadout"}, {1, "Shotgun Loadout"}},
+				{{0, "Rifle Loadout"}, {1, "Shotgun Loadout"}}
+			},
+			{
+				{{0, "Combat PDW Loadout"}, {1, "Rifle Loadout"}},
+				{{0, "Shotgun Loadout"}, {1, "Rifle Loadout"}},
+				{{0, "Shotgun Loadout"}, {1, "Combat MG Loadout"}}
+			},
+			{
+				{{0, "SMG Loadout"}, {1, "Shotgun Loadout"}},
+				{{0, "Machine Pistol Loadout"}, {1, "Shotgun Loadout"}},
+				{{0, "SMG Loadout"}, {1, "Shotgun Loadout"}}
+			},
+			{
+				{{0, "Micro SMG Loadout"}, {1, "Machine Pistol Loadout"}},
+				{{0, "Micro SMG Loadout"}, {1, "Shotgun Loadout"}},
+				{{0, "Shotgun Loadout"}, {1, "Revolver Loadout"}}},
+			{
+				{{0, "                                        "}, {1, ""}},
+				{{0, ""}, {1, ""}},
+				{{0, ""}, {1, ""}}
+			}
+		};
+		static ListCommand _DiamondCasinoHeistWeapon{"diamondcasinoheistweapon", "武器", "武器", diamondCasinoHeistWeapon[5][0], 0};
+
+		static std::vector<std::pair<int, const char*>> diamondCasinoHeistGunman = {
+			{0, "Chester McCoy"},
+			{1, "Gustavo Mota"},
+			{2, "Patrick McReary"},
+			{3, "Charlie Reed"},
+			{4, "Karl Abolaji"},
+			{5, "Remove Gunman"}
+		};
+
+		class Gunman : public ListCommand
+		{
+			using ListCommand::ListCommand;
+
+			virtual void OnChange() override
+			{
+				_DiamondCasinoHeistWeapon.SetList(diamondCasinoHeistWeapon[this->GetState()][_DiamondCasinoHeistApproachPtr->GetState()]);
+				_DiamondCasinoHeistWeapon.SetState(0);
+			}
+		};
+		static Gunman _DiamondCasinoHeistGunman{"diamondcasinoheistgunman", "枪手", "枪手", diamondCasinoHeistGunman, 5};
+
+		static std::vector<std::pair<int, const char*>> diamondCasinoHeistApproach = {
+			{0, "潜行"},
+			{1, "大骗局"},
+			{2, "激进"}
+		};
+
+		class Approach : public ListCommand
+		{
+			using ListCommand::ListCommand;
+
+			virtual void OnChange() override
+			{
+				_DiamondCasinoHeistWeapon.SetList(diamondCasinoHeistWeapon[_DiamondCasinoHeistGunmanPtr->GetState()][this->GetState()]);
+				_DiamondCasinoHeistWeapon.SetState(0);
+			}
+		};
+		static Approach _DiamondCasinoHeistApproach{"diamondcasinoheistapproach", "方案", "抢劫方案", diamondCasinoHeistApproach, 0};
+
+		static struct InitPtrs
+		{
+			InitPtrs()
+			{
+				_DiamondCasinoHeistGunmanPtr = &_DiamondCasinoHeistGunman;
+				_DiamondCasinoHeistApproachPtr = &_DiamondCasinoHeistApproach;
+			}
+		} _initPtrs;
+
+		static std::vector<std::vector<std::pair<int, const char*>>> diamondCasinoHeistVehicle = {
+			{{0, "Zhaba"}, {1, "Vagrant"}, {2, "Outlaw"}, {3, "Everon"}},
+			{{0, "Sultan Classic"}, {1, "Gauntlet Classic"}, {2, "Ellie"}, {3, "Komoda"}},
+			{{0, "Retinue MK II"}, {1, "Drifty Yosemite"}, {2, "Sugoi"}, {3, "Jugular"}},
+			{{0, "Manchez"}, {1, "Stryder"}, {2, "Defiler"}, {3, "Lectro"}},
+			{{0, "Issi Classic"}, {1, "Asbo"}, {2, "Kanjo"}, {3, "Sentinel Classic"}},
+			{{0, "                           "}, {1, ""}, {2, ""}, {3, ""}}
+		};
+		static ListCommand _DiamondCasinoHeistVehicle{"diamondcasinoheistvehicle", "载具", "载具", diamondCasinoHeistVehicle[5], 0};
+
+		static std::vector<std::pair<int, const char*>> diamondCasinoHeistDriver = {
+			{0, "Chester McCoy"},
+			{1, "Eddie Toh"},
+			{2, "Taliana Martinez"},
+			{3, "Zach Nelson"},
+			{4, "Karim Denz"},
+			{5, "Remove Driver"}
+		};
+
+		class Driver : public ListCommand
+		{
+			using ListCommand::ListCommand;
+
+			virtual void OnChange() override
+			{
+				_DiamondCasinoHeistVehicle.SetList(diamondCasinoHeistVehicle[this->GetState()]);
+				_DiamondCasinoHeistVehicle.SetState(0);
+			}
+		};
+		static Driver _DiamondCasinoHeistDriver{"diamondcasinoheistdriver", "司机", "司机", diamondCasinoHeistDriver, 5};
+
+		static std::vector<std::pair<int, const char*>> diamondCasinoHeistHacker = {
+			{4, "Avi Schwartzman"},
+			{5, "Paige Harris"},
+			{2, "Christian Feltz"},
+			{3, "Yohan Blair"},
+			{1, "Rickie Lukens"},
+			{6, "Remove Hacker"}
+		};
+		static ListCommand _DiamondCasinoHeistHacker{"diamondcasinoheisthacker", "黑客", "黑客", diamondCasinoHeistHacker, 6};
+
+		class Setup : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				Stats::SetInt("MPX_H3_COMPLETEDPOSIX", -1);
+				Stats::SetInt("MPX_H3OPT_MASKS", 4);
+				Stats::SetInt("MPX_H3OPT_WEAPS", _DiamondCasinoHeistWeapon.GetState());
+				Stats::SetInt("MPX_H3OPT_VEHS", _DiamondCasinoHeistVehicle.GetState());
+				Stats::SetInt("MPX_CAS_HEIST_FLOW", -1);
+				Stats::SetInt("MPX_H3_LAST_APPROACH", 0);
+				Stats::SetInt("MPX_H3OPT_APPROACH", _DiamondCasinoHeistApproach.GetState() + 1); // 1 = Silent & Sneaky, 2 = The Big Con, 3 = Aggressive
+
+				switch (_DiamondCasinoHeistDifficulty.GetState())
+				{
+				case 0: Stats::SetInt("MPX_H3_HARD_APPROACH", 0); break;
+				case 1: Stats::SetInt("MPX_H3_HARD_APPROACH", _DiamondCasinoHeistApproach.GetState() + 1); break;
+				default: break;
+				}
+
+				Stats::SetInt("MPX_H3OPT_TARGET", _DiamondCasinoHeistPrimaryTarget.GetState());
+				Stats::SetInt("MPX_H3OPT_POI", 1023);
+				Stats::SetInt("MPX_H3OPT_ACCESSPOINTS", 2047);
+
+				switch (_DiamondCasinoHeistGunman.GetState())
+				{
+				case 0: Stats::SetInt("MPX_H3OPT_CREWWEAP", 4); break;
+				case 1: Stats::SetInt("MPX_H3OPT_CREWWEAP", 2); break;
+				case 2: Stats::SetInt("MPX_H3OPT_CREWWEAP", 5); break;
+				case 3: Stats::SetInt("MPX_H3OPT_CREWWEAP", 3); break;
+				case 4: Stats::SetInt("MPX_H3OPT_CREWWEAP", 1); break;
+				case 5: Stats::SetInt("MPX_H3OPT_CREWWEAP", 6); break;
+				default: break;
+				}
+
+				switch (_DiamondCasinoHeistDriver.GetState())
+				{
+				case 0: Stats::SetInt("MPX_H3OPT_CREWDRIVER", 5); break;
+				case 1: Stats::SetInt("MPX_H3OPT_CREWDRIVER", 3); break;
+				case 2: Stats::SetInt("MPX_H3OPT_CREWDRIVER", 2); break;
+				case 3: Stats::SetInt("MPX_H3OPT_CREWDRIVER", 4); break;
+				case 4: Stats::SetInt("MPX_H3OPT_CREWDRIVER", 1); break;
+				case 5: Stats::SetInt("MPX_H3OPT_CREWDRIVER", 6); break;
+				default: break;
+				}
+
+				Stats::SetInt("MPX_H3OPT_CREWHACKER", _DiamondCasinoHeistHacker.GetState());
+				Stats::SetInt("MPX_H3OPT_DISRUPTSHIP", 3); // Security Strength: 1 = Strong, 2 = Medium, 3 = Weak
+				Stats::SetInt("MPX_H3OPT_BODYARMORLVL", -1);
+				Stats::SetInt("MPX_H3OPT_KEYLEVELS", 2); // 1 = Level1 Security Pass, 2 = Level2 Security Pass
+
+				Stats::SetInt("MPX_H3OPT_BITSET0", rand() % (INT_MAX)); // Refresh board
+				Stats::SetInt("MPX_H3OPT_BITSET1", rand() % (INT_MAX)); // Refresh board
+
+				ScriptMgr::Yield(500ms);
+
+				Stats::SetInt("MPX_H3OPT_BITSET0", -1); // Refresh board
+				Stats::SetInt("MPX_H3OPT_BITSET1", -1); // Refresh board
+			}
+		};
+
+		static IntCommand _DiamondCasinoHeistPotentialTake{"diamondcasinoheistpotentialtake", "潜在收益", "更新潜在收益", std::nullopt, std::nullopt, 0};
+
+		class SetPotentialTake : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				int primary_target = Stats::GetInt("MPX_H3OPT_TARGET");
+
+				switch (primary_target)
+				{
+				case 0:
+				{
+					static Tunable tunable{static_cast<joaat_t>(-1638885821)};
+					if (tunable.IsReady())
+						tunable.Set(_DiamondCasinoHeistPotentialTake.GetState());
+					break;
+				} // "现金"
+				case 1:
+				{
+					static Tunable tunable{static_cast<joaat_t>(-582734553)};
+					if (tunable.IsReady())
+						tunable.Set(_DiamondCasinoHeistPotentialTake.GetState());
+					break;
+				} // "黄金"
+				case 2:
+				{
+					static Tunable tunable{1934398910};
+					if (tunable.IsReady())
+						tunable.Set(_DiamondCasinoHeistPotentialTake.GetState());
+					break;
+				} // "艺术品"
+				case 3:
+				{
+					static Tunable tunable{1277889925};
+					if (tunable.IsReady())
+						tunable.Set(_DiamondCasinoHeistPotentialTake.GetState());
+					break;
+				} // "Diamond"
+				default: break;
+				}
+			}
+		};
+
+		static IntCommand _DiamondCasinoHeistActualTake{"diamondcasinoheistactualtake", "实际收益", "更新实际收益", std::nullopt, std::nullopt, 0};
+
+		class SetActualTake : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller"_J))
+					*ScriptLocal(thread, 20412).At(2686).As<int*>() = _DiamondCasinoHeistActualTake.GetState();
+			}
+		};
+
+		class SkipHacking : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller"_J))
+				{
+					*ScriptLocal(thread, 55028).As<int*>() = 5;
+					*ScriptLocal(thread, 56098).As<int*>() = 5;
+				}
+			}
+		};
+
+		class SkipDrilling : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller"_J))
+					*ScriptLocal(thread, 10567).At(7).As<int*>() = *ScriptLocal(thread, 10567).At(37).As<int*>();
+			}
+		};
+
+		class SoloMantrap : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller"_J))
+				{
+					*ScriptLocal(thread, 32785).At(Self::GetPlayer().GetId(), 294).At(143).As<int*>() = 8;
+					*ScriptLocal(thread, 64655).As<int*>() = 5;
+				}
+			}
+		};
+
+		class InstantFinish : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller"_J))
+				{
+					Scripts::ForceScriptHost(thread);
+					ScriptMgr::Yield(500ms);
+
+					*ScriptLocal(thread, 20412).At(1740).At(0, 1).As<int*>() = 80;
+					*ScriptLocal(thread, 20412).At(2686).As<int*>() = 4443220;
+					*ScriptLocal(thread, 20412).At(1062).As<int*>() = 5;
+					*ScriptLocal(thread, 20412).As<int*>() = 12;
+					*ScriptLocal(thread, 29326).At(0, 1).As<int*>() = 99999;
+					*ScriptLocal(thread, 32785).At(0, 294).At(68).As<int*>() = 99999;
+				}
+			}
+		};
+
+		static SetCuts _DiamondCasinoHeistSetCuts{"diamondcasinoheistsetcuts", "设置分成", "设置抢劫分成"};
+		static ForceReady _DiamondCasinoHeistForceReady{"diamondcasinoheistforceready", "强制准备", "强制所有玩家准备"};
+		static Setup _DiamondCasinoHeistSetup{"diamondcasinoheistsetup", "准备任务", "设置名钻赌场抢劫任务"};
+		static SetPotentialTake _DiamondCasinoHeistSetPotentialTake{"diamondcasinoheistsetpotentialtake", "设置潜在收益", "更新潜在收益"};
+		static SetActualTake _DiamondCasinoHeistSetActualTake{"diamondcasinoheistsetactualtake", "设置实际收益", "更新实际收益"};
+		static SkipHacking _DiamondCasinoHeistSkipHacking{"diamondcasinoheistskiphacking", "跳过黑客", "跳过黑客环节"};
+		static SkipDrilling _DiamondCasinoHeistSkipDrilling{"diamondcasinoheistskipdrilling", "跳过钻孔", "跳过钻孔环节"};
+		static SoloMantrap _DiamondCasinoHeistSoloMantrap{"diamondcasinoheistsolomantrap", "单人门廊", "跳过刷卡环节"};
+		static InstantFinish _DiamondCasinoHeistInstantFinish{"diamondcasinoheistinstantfinish", "立即完成", "立即通过抢劫任务"};
+	}
+}

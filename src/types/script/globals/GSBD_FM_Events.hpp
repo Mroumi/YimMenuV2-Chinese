@@ -1,1 +1,13 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiLi4vdHlwZXMuaHBwIg0KDQovLyBUT0RPDQpzdHJ1Y3QgR1NCRF9GTV9FdmVudHMNCnsNCgl1aW50NjRfdCBQQURfMDAwMFs4XTsNCglTQ1JfSU5UIEFudGlSZXBsYXlWYWx1ZTE7DQoJU0NSX0lOVCBBbnRpUmVwbGF5VmFsdWUyOw0KDQoJc3RhdGljIEdTQkRfRk1fRXZlbnRzKiBHZXQoKTsNCn07DQovL3N0YXRpY19hc3NlcnQoc2l6ZW9mKEdTQkQpID09IDE0OTggKiA4KTs=
+#pragma once
+#include "../types.hpp"
+
+// TODO
+struct GSBD_FM_Events
+{
+	uint64_t PAD_0000[8];
+	SCR_INT AntiReplayValue1;
+	SCR_INT AntiReplayValue2;
+
+	static GSBD_FM_Events* Get();
+};
+//static_assert(sizeof(GSBD) == 1498 * 8);

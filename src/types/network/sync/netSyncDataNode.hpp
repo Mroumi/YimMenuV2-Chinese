@@ -1,1 +1,21 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlICJuZXRTeW5jTm9kZUJhc2UuaHBwIg0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCWNsYXNzIG5ldFN5bmNEYXRhTm9kZSA6IHB1YmxpYyBuZXRTeW5jTm9kZUJhc2UNCgl7DQoJcHVibGljOg0KCQl1aW50MzJfdCBtX0ZsYWdzNDsgLy8weDQwDQoJCXVpbnQzMl90IHBhZDM7ICAgICAvLzB4NDQNCgkJdWludDY0X3QgcGFkNDsgICAgIC8vMHg0OA0KDQoJCW5ldFN5bmNEYXRhTm9kZSogbV9QYXJlbnREYXRhOyAgLy8weDUwDQoJCXVpbnQzMl90IG1fQ2hpbGRDb3VudDsgICAgICAgICAgLy8weDU4DQoJCW5ldFN5bmNEYXRhTm9kZSogbV9DaGlsZHJlbls4XTsgLy8weDVDDQoJCXVpbnQ4X3QgbV9TeW5jRnJlcXVlbmNpZXNbOF07ICAgLy8weDlDDQoJCXZvaWQqIG1fQ29tbW9uRGF0YU9wc1ZGVDsgICAgICAgLy8weEE4IHd0Zg0KCX07DQoJc3RhdGljX2Fzc2VydChzaXplb2YobmV0U3luY0RhdGFOb2RlKSA9PSAweEIwKTsNCn0=
+#pragma once
+
+#include "netSyncNodeBase.hpp"
+
+namespace rage
+{
+	class netSyncDataNode : public netSyncNodeBase
+	{
+	public:
+		uint32_t m_Flags4; //0x40
+		uint32_t pad3;     //0x44
+		uint64_t pad4;     //0x48
+
+		netSyncDataNode* m_ParentData;  //0x50
+		uint32_t m_ChildCount;          //0x58
+		netSyncDataNode* m_Children[8]; //0x5C
+		uint8_t m_SyncFrequencies[8];   //0x9C
+		void* m_CommonDataOpsVFT;       //0xA8 wtf
+	};
+	static_assert(sizeof(netSyncDataNode) == 0xB0);
+}

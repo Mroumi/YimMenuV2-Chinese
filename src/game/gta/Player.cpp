@@ -1,1 +1,374 @@
-I2luY2x1ZGUgIlBsYXllci5ocHAiDQoNCiNpbmNsdWRlICJOYXRpdmVzLmhwcCINCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3JsR2FtZXJJbmZvLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL0NOZXRHYW1lUGxheWVyLmhwcCINCg0KI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9nbG9iYWxzL0dQQkRfRk0uaHBwIg0KI2luY2x1ZGUgImNvcmUvYmFja2VuZC9GaWJlclBvb2wuaHBwIg0KI2luY2x1ZGUgImNvcmUvYmFja2VuZC9TY3JpcHRNZ3IuaHBwIg0KI2luY2x1ZGUgImdhbWUvYmFja2VuZC9Ob2RlSG9va3MuaHBwIg0KI2luY2x1ZGUgImdhbWUvYmFja2VuZC9QbGF5ZXJzLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9WZWhpY2xlLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3N5bmMvbm9kZXMvdmVoaWNsZS9DVmVoaWNsZVByb3hpbWl0eU1pZ3JhdGlvbkRhdGFOb2RlLmhwcCINCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJUGxheWVyOjpQbGF5ZXIodWludDhfdCBpZCkNCgl7DQoJCW1fSGFuZGxlID0gUG9pbnRlcnMuR2V0TmV0UGxheWVyRnJvbVBpZChpZCk7DQoJfQ0KDQoJYm9vbCBQbGF5ZXI6OklzVmFsaWQoKSBjb25zdA0KCXsNCgkJcmV0dXJuIG1fSGFuZGxlICYmIG1fSGFuZGxlLT5Jc1BoeXNpY2FsKCkgJiYgbV9IYW5kbGUtPm1fUGxheWVySW5mbzsNCgl9DQoNCglib29sIFBsYXllcjo6SXNMb2NhbCgpIGNvbnN0DQoJew0KCQlpZiAoIUlzVmFsaWQoKSkNCgkJew0KCQkJaWYgKCEqUG9pbnRlcnMuSXNTZXNzaW9uU3RhcnRlZCkNCgkJCQlyZXR1cm4gdHJ1ZTsNCg0KCQkJcmV0dXJuIGZhbHNlOw0KCQl9DQoNCgkJcmV0dXJuIG1fSGFuZGxlLT5Jc0xvY2FsKCk7DQoJfQ0KDQoJaW50IFBsYXllcjo6R2V0SWQoKSBjb25zdA0KCXsNCgkJaWYgKCFJc1ZhbGlkKCkpDQoJCXsNCgkJCWlmICghKlBvaW50ZXJzLklzU2Vzc2lvblN0YXJ0ZWQpDQoJCQkJcmV0dXJuIDA7DQoNCgkJCXJldHVybiAyNTU7DQoJCX0NCg0KCQlyZXR1cm4gbV9IYW5kbGUtPm1fUGxheWVySW5kZXg7DQoJfQ0KDQoJY29uc3QgY2hhciogUGxheWVyOjpHZXROYW1lKCkNCgl7DQoJCWlmICghSXNWYWxpZCgpKQ0KCQl7DQoJCQlyZXR1cm4gIkludmFsaWQiOw0KCQl9DQoNCgkJcmV0dXJuIG1fSGFuZGxlLT5HZXROYW1lKCk7DQoJfQ0KDQoJQ05ldEdhbWVQbGF5ZXIqIFBsYXllcjo6R2V0SGFuZGxlKCkNCgl7DQoJCXJldHVybiBtX0hhbmRsZTsNCgl9DQoNCglyYWdlOjpybEdhbWVySW5mbyogUGxheWVyOjpHZXRHYW1lckluZm8oKQ0KCXsNCgkJaWYgKCFJc1ZhbGlkKCkpDQoJCQlyZXR1cm4gbnVsbHB0cjsNCg0KCQlyZXR1cm4gbV9IYW5kbGUtPkdldEdhbWVySW5mbygpOw0KCX0NCg0KCVBlZCBQbGF5ZXI6OkdldFBlZCgpDQoJew0KCQlpZiAoIUlzVmFsaWQoKSkNCgkJCXJldHVybiBudWxscHRyOw0KDQoJCXJldHVybiBQTEFZRVI6OkdFVF9QTEFZRVJfUEVEX1NDUklQVF9JTkRFWChtX0hhbmRsZS0+bV9QbGF5ZXJJbmRleCk7DQoJCS8vIHJldHVybiBtX0hhbmRsZS0+bV9QbGF5ZXJJbmZvLT5tX1BlZDsNCgl9DQoNCglib29sIFBsYXllcjo6SXNIb3N0KCkNCgl7DQoJCWlmIChJc1ZhbGlkKCkpDQoJCQlyZXR1cm4gbV9IYW5kbGUtPklzSG9zdCgpOw0KDQoJCXJldHVybiBmYWxzZTsNCgl9DQoNCiNpZiAwDQoJYm9vbCBQbGF5ZXI6OklzRnJpZW5kKCkNCgl7DQoJCWlmICghSXNWYWxpZCgpKQ0KCQkJcmV0dXJuIGZhbHNlOw0KDQoJCWZvciAoaW50IGkgPSAwOyBpIDwgMjUwOyBpKyspDQoJCXsNCgkJCWlmICghUG9pbnRlcnMuRnJpZW5kUmVnaXN0cnlbaV0pDQoJCQkJYnJlYWs7DQoNCgkJCWlmIChQb2ludGVycy5GcmllbmRSZWdpc3RyeVtpXS0+bV9Sb2Nrc3RhcklkID09IEdldFJJRCgpKQ0KCQkJCXJldHVybiB0cnVlOw0KCQl9DQoNCgkJcmV0dXJuIGZhbHNlOw0KCX0NCiNlbmRpZg0KDQoJdWludDMyX3QgUGxheWVyOjpHZXRNZXNzYWdlSWQoKQ0KCXsNCgkJcmV0dXJuIG1fSGFuZGxlLT5tX01lc3NhZ2VJZDsNCgl9DQoNCgl1aW50NjRfdCBQbGF5ZXI6OkdldFJJRCgpDQoJew0KCQlpZiAoIUlzVmFsaWQoKSkNCgkJCXJldHVybiAwOw0KDQoJCXJldHVybiBtX0hhbmRsZS0+R2V0R2FtZXJJbmZvKCktPm1fR2FtZXJIYW5kbGUubV9Sb2Nrc3RhcklkOw0KCX0NCg0KCW5ldFNvY2tldEFkZHJlc3MgUGxheWVyOjpHZXRFeHRlcm5hbEFkZHJlc3MoKQ0KCXsNCiNpZiAwDQoJCWlmIChhdXRvIGFkZHIgPSBHZXRDb25uZWN0UGVlckFkZHJlc3MoKSkNCgkJCXJldHVybiBhZGRyLT5tX0V4dGVybmFsQWRkcmVzczsNCiNlbmRpZg0KCQlpZiAoYXV0byBnYW1lcl9pbmZvID0gbV9IYW5kbGUtPkdldEdhbWVySW5mbygpKQ0KCQkJcmV0dXJuIGdhbWVyX2luZm8tPm1fRXh0ZXJuYWxBZGRyZXNzOw0KDQoJCXJldHVybiB7fTsNCgl9DQoNCgluZXRTb2NrZXRBZGRyZXNzIFBsYXllcjo6R2V0SW50ZXJuYWxBZGRyZXNzKCkNCgl7DQojaWYgMA0KCQlpZiAoYXV0byBhZGRyID0gR2V0Q29ubmVjdFBlZXJBZGRyZXNzKCkpDQoJCQlyZXR1cm4gYWRkci0+bV9JbnRlcm5hbEFkZHJlc3M7DQojZW5kaWYNCgkJaWYgKGF1dG8gZ2FtZXJfaW5mbyA9IG1fSGFuZGxlLT5HZXRHYW1lckluZm8oKSkNCgkJCXJldHVybiBnYW1lcl9pbmZvLT5tX0ludGVybmFsQWRkcmVzczsNCg0KCQlyZXR1cm4ge307DQoJfQ0KDQoJZmxvYXQgUGxheWVyOjpHZXRBdmVyYWdlTGF0ZW5jeSgpDQoJew0KCQlpZiAoIUlzVmFsaWQoKSkNCgkJCXJldHVybiAtMS5mOw0KDQoJCXJldHVybiBORVRXT1JLOjpORVRXT1JLX0dFVF9BVkVSQUdFX0xBVEVOQ1koR2V0SWQoKSk7DQoJfQ0KDQoJZmxvYXQgUGxheWVyOjpHZXRBdmVyYWdlUGFja2V0TG9zcygpDQoJew0KCQlpZiAoIUlzVmFsaWQoKSkNCgkJCXJldHVybiAtMS5mOw0KDQoJCXJldHVybiBORVRXT1JLOjpORVRXT1JLX0dFVF9BVkVSQUdFX1BBQ0tFVF9MT1NTKEdldElkKCkpOw0KCX0NCg0KCWludCBQbGF5ZXI6OkdldFJhbmsoKQ0KCXsNCgkJaWYgKCFJc1ZhbGlkKCkpDQoJCQlyZXR1cm4gMDsNCg0KCQlpZiAoYXV0byBmbSA9IEdQQkRfRk06OkdldCgpKQ0KCQkJcmV0dXJuIGZtLT5FbnRyaWVzW0dldElkKCldLlBsYXllclN0YXRzLlJhbms7DQoNCgkJcmV0dXJuIDA7DQoJfQ0KDQoJaW50IFBsYXllcjo6R2V0UlAoKQ0KCXsNCgkJaWYgKCFJc1ZhbGlkKCkpDQoJCQlyZXR1cm4gMDsNCg0KCQlpZiAoYXV0byBmbSA9IEdQQkRfRk06OkdldCgpKQ0KCQkJcmV0dXJuIGZtLT5FbnRyaWVzW0dldElkKCldLlBsYXllclN0YXRzLlJQOw0KDQoJCXJldHVybiAwOw0KCX0NCg0KCWludCBQbGF5ZXI6OkdldE1vbmV5KCkNCgl7DQoJCWlmICghSXNWYWxpZCgpKQ0KCQkJcmV0dXJuIDA7DQoNCgkJaWYgKGF1dG8gZm0gPSBHUEJEX0ZNOjpHZXQoKSkNCgkJCXJldHVybiBmbS0+RW50cmllc1tHZXRJZCgpXS5QbGF5ZXJTdGF0cy5Nb25leTsNCg0KCQlyZXR1cm4gMDsNCgl9DQoNCglpbnQgUGxheWVyOjpHZXRXYW50ZWRMZXZlbCgpDQoJew0KCQlyZXR1cm4gUExBWUVSOjpHRVRfUExBWUVSX1dBTlRFRF9MRVZFTChHZXRJZCgpKTsNCgl9DQoNCgl2b2lkIFBsYXllcjo6U2V0V2FudGVkTGV2ZWwoaW50IGxldmVsKQ0KCXsNCgkJUExBWUVSOjpTRVRfUExBWUVSX1dBTlRFRF9MRVZFTChHZXRJZCgpLCBsZXZlbCwgZmFsc2UpOw0KCQlQTEFZRVI6OlNFVF9QTEFZRVJfV0FOVEVEX0xFVkVMX05PVyhHZXRJZCgpLCBmYWxzZSk7DQoJfQ0KDQoJUGxheWVyRGF0YSYgUGxheWVyOjpHZXREYXRhKCkNCgl7DQoJCXN0YXRpYyBQbGF5ZXJEYXRhIGVtcHR5X2RhdGE7DQoJCWlmIChJc1ZhbGlkKCkpDQoJCQlyZXR1cm4gUGxheWVyczo6R2V0UGxheWVyRGF0YShHZXRJZCgpKTsNCgkJcmV0dXJuIGVtcHR5X2RhdGE7DQoJfQ0KDQoJYm9vbCBQbGF5ZXI6OklzTW9kZGVyKCkNCgl7DQoJCXJldHVybiBHZXREYXRhKCkubV9Jc01vZGRlcjsNCgl9DQoNCgl2b2lkIFBsYXllcjo6U2V0VmlzaWJsZUxvY2FsbHkoYm9vbCB2aXNpYmxlKQ0KCXsNCgkJaWYgKCFJc1ZhbGlkKCkpDQoJCQlyZXR1cm47DQoNCgkJaWYgKHZpc2libGUpDQoJCQlORVRXT1JLOjpTRVRfUExBWUVSX1ZJU0lCTEVfTE9DQUxMWShHZXRJZCgpLCBmYWxzZSk7DQoJCWVsc2UNCgkJCU5FVFdPUks6OlNFVF9QTEFZRVJfSU5WSVNJQkxFX0xPQ0FMTFkoR2V0SWQoKSwgZmFsc2UpOw0KCX0NCg0KCXZvaWQgUGxheWVyOjpUZWxlcG9ydFRvKGNvbnN0IHJhZ2U6OmZ2ZWN0b3IzJiBjb29yZHMpDQoJew0KCQlpZiAoYXV0byBwZWQgPSBHZXRQZWQoKSkNCgkJew0KCQkJaWYgKHBlZC5IYXNDb250cm9sKCkpDQoJCQl7DQoJCQkJcGVkLlRlbGVwb3J0VG8oY29vcmRzKTsNCgkJCQlyZXR1cm47DQoJCQl9DQoNCgkJCWlmIChhdXRvIHZlaGljbGUgPSBwZWQuR2V0VmVoaWNsZSgpKQ0KCQkJew0KCQkJCWF1dG8gaGFuZGxlID0gdmVoaWNsZS5HZXRIYW5kbGUoKTsNCgkJCQlGaWJlclBvb2w6OlB1c2goW2hhbmRsZSwgY29vcmRzXSB7DQoJCQkJCWF1dG8gbmV3X3ZlaCA9IFZlaGljbGUoaGFuZGxlKTsNCgkJCQkJaWYgKG5ld192ZWguUmVxdWVzdENvbnRyb2woKSkNCgkJCQkJCW5ld192ZWguU2V0UG9zaXRpb24oY29vcmRzKTsNCgkJCQl9KTsNCgkJCQlyZXR1cm47DQoJCQl9DQoJCX0NCg0KCQlzdHJ1Y3QgUmVtb3RlVGVsZXBvcnQNCgkJew0KCQkJcmFnZTo6dmVjdG9yMyBtX1Bvc2l0aW9uOw0KCQkJUGxheWVyIG1fUGxheWVyOw0KCQl9Ow0KDQoJCXN0YXRpYyBzdGQ6OnVub3JkZXJlZF9tYXA8c3RkOjp1aW50MTZfdCwgUmVtb3RlVGVsZXBvcnQ+IHNfUmVtb3RlVGVsZXBvcnRze307DQoJCXN0YXRpYyBzdGQ6OnNoYXJlZF9wdHI8Tm9kZUhvb2tzOjpIb29rPiBzX1ZlaGljbGVNaWdyYXRpb25Ib29rID0gTm9kZUhvb2tzOjpBZGRIb29rKA0KCQkgICAgIkNWZWhpY2xlUHJveGltaXR5TWlncmF0aW9uRGF0YU5vZGUiLA0KCQkgICAgW10ocmFnZTo6bmV0T2JqZWN0KiBvYmplY3QsIFBsYXllciB0YXJnZXQpIHsNCgkJCSAgICBpZiAoYXV0byBpdCA9IHNfUmVtb3RlVGVsZXBvcnRzLmZpbmQob2JqZWN0LT5tX09iamVjdElkKTsgaXQgIT0gc19SZW1vdGVUZWxlcG9ydHMuZW5kKCkgJiYgaXQtPnNlY29uZC5tX1BsYXllciA9PSB0YXJnZXQpDQoJCQkJICAgIHJldHVybiB0cnVlOw0KDQoJCQkgICAgcmV0dXJuIGZhbHNlOw0KCQkgICAgfSwNCgkJICAgIFtdKHJhZ2U6Om5ldE9iamVjdCogb2JqZWN0LCBQbGF5ZXIgdGFyZ2V0LCBDUHJvamVjdEJhc2VTeW5jRGF0YU5vZGUqIG5vZGUpIHsNCgkJCSAgICBhdXRvIHByb3hpbWl0eV9taWdyYXRpb24gPSByZWludGVycHJldF9jYXN0PENWZWhpY2xlUHJveGltaXR5TWlncmF0aW9uRGF0YU5vZGUqPihub2RlKTsNCgkJCSAgICBpZiAoYXV0byBpdCA9IHNfUmVtb3RlVGVsZXBvcnRzLmZpbmQob2JqZWN0LT5tX09iamVjdElkKTsgaXQgIT0gc19SZW1vdGVUZWxlcG9ydHMuZW5kKCkgJiYgaXQtPnNlY29uZC5tX1BsYXllciA9PSB0YXJnZXQpDQoJCQkgICAgew0KCQkJCSAgICBMT0coSU5GTykgPDwgIk1vZGlmaWVkIHRoaXMgbm9kZSI7DQoJCQkJICAgIHByb3hpbWl0eV9taWdyYXRpb24tPm1fSGFzT2NjdXBhbnRzWzBdID0gdHJ1ZTsNCgkJCQkgICAgcHJveGltaXR5X21pZ3JhdGlvbi0+bV9PY2N1cGFudHNbMF0gPSBpdC0+c2Vjb25kLm1fUGxheWVyLkdldFBlZCgpLkdldE5ldHdvcmtPYmplY3RJZCgpOw0KCQkJCSAgICBwcm94aW1pdHlfbWlncmF0aW9uLT5tX092ZXJyaWRlUG9zaXRpb24gPSB0cnVlOw0KCQkJCSAgICBwcm94aW1pdHlfbWlncmF0aW9uLT5tX1Bvc2l0aW9uID0gaXQtPnNlY29uZC5tX1Bvc2l0aW9uOw0KCQkJCSAgICBwcm94aW1pdHlfbWlncmF0aW9uLT5tX1ZlbG9jaXR5WCA9IDE7IC8vIHNlZW1zIHRvIGhlbHANCgkJCQkgICAgcHJveGltaXR5X21pZ3JhdGlvbi0+bV9WZWxvY2l0eVkgPSAxOw0KCQkJCSAgICBwcm94aW1pdHlfbWlncmF0aW9uLT5tX1ZlbG9jaXR5WiA9IDE7DQoJCQkgICAgfQ0KCQkgICAgfSwNCgkJICAgIHRydWUsDQoJCSAgICB0cnVlKTsNCgkJc19WZWhpY2xlTWlncmF0aW9uSG9vay0+RW5hYmxlKCk7DQoNCgkJYXV0byBwbGF5ZXJfaWQgPSB0aGlzLT5HZXRJZCgpOw0KCQlGaWJlclBvb2w6OlB1c2goW3BsYXllcl9pZCwgY29vcmRzXSB7DQoJCQlhdXRvIHBsYXllciA9IFBsYXllcihwbGF5ZXJfaWQpOw0KDQoJCQlpZiAoIXBsYXllci5Jc1ZhbGlkKCkpDQoJCQkJcmV0dXJuOw0KDQoJCQlpZiAoYXV0byBpZCA9IHBsYXllci5HZXRQZWQoKS5HZXRWZWhpY2xlT2JqZWN0SWQoKSkNCgkJCQlFbnRpdHk6OkRlbGV0ZU5ldHdvcmsoaWQpOyAvLyBkZWxldGUgc28gd2UgY2FuIHRwIHRoZW0gb24gZm9vdA0KDQoJCQlhdXRvIGNhciA9IFZlaGljbGU6OkNyZWF0ZSgicmNiYW5kaXRvIl9KLCBwbGF5ZXIuR2V0UGVkKCkuR2V0UG9zaXRpb24oKSk7DQoNCgkJCWlmICghY2FyKQ0KCQkJCXJldHVybjsNCg0KCQkJY2FyLlNldFZpc2libGUoZmFsc2UpOw0KCQkJY2FyLlNldEZyb3plbih0cnVlKTsNCgkJCWNhci5TZXRDb2xsaXNpb24oZmFsc2UpOw0KCQkJY2FyLkZvcmNlU3luYygmcGxheWVyKTsNCg0KCQkJaWYgKCFjYXIuSXNOZXR3b3JrZWQoKSkNCgkJCXsNCgkJCQlMT0coV0FSTklORykgPDwgIlBsYXllcjo6VGVsZXBvcnRUbzogc3Bhd25lZCB2ZWhpY2xlIGlzIG5vdCBuZXR3b3JrZWQuIFBsZWFzZSBzdG9wIHNwZWN0YXRpbmcgdG8gZml4IHRoaXMgaXNzdWUiOw0KCQkJCWNhci5EZWxldGUoKTsNCgkJCQlyZXR1cm47DQoJCQl9DQoNCgkJCVJlbW90ZVRlbGVwb3J0IHRwe2Nvb3JkcywgcGxheWVyfTsNCgkJCXNfUmVtb3RlVGVsZXBvcnRzLmVtcGxhY2UoY2FyLkdldE5ldHdvcmtPYmplY3RJZCgpLCB0cCk7DQoNCgkJCVNjcmlwdE1ncjo6WWllbGQoMjVtcyk7DQoNCgkJCWZvciAoaW50IGkgPSAwOyBpIDwgMzA7IGkrKykNCgkJCXsNCgkJCQlpZiAoIXBsYXllci5Jc1ZhbGlkKCkgfHwgIWNhciB8fCAhKlBvaW50ZXJzLklzU2Vzc2lvblN0YXJ0ZWQgfHwgIXBsYXllci5HZXRQZWQoKSkNCgkJCQkJYnJlYWs7DQoNCgkJCQkvLyBjaGVjayBpZiB0aGUgdGVsZXBvcnQgd29ya2VkDQoJCQkJaWYgKHBsYXllci5HZXRQZWQoKS5HZXRQb3NpdGlvbigpLkdldERpc3RhbmNlKGNvb3JkcykgPD0gNS4wZikNCgkJCQkJYnJlYWs7DQoNCgkJCQlpZiAoY2FyLkhhc0NvbnRyb2woKSkNCgkJCQkJUG9pbnRlcnMuTWlncmF0ZU9iamVjdChwbGF5ZXIuR2V0SGFuZGxlKCksIGNhci5HZXROZXR3b3JrT2JqZWN0KCksIDMpOw0KCQkJCS8vIHJlcSBjb250cm9sIGltbWVkaWF0ZWx5IGFmdGVyIHRvIGN5Y2xlDQoJCQkJY2FyLlJlcXVlc3RDb250cm9sKDApOw0KCQkJCVNjcmlwdE1ncjo6WWllbGQoMjBtcyk7DQoJCQl9DQoNCgkJCXNfUmVtb3RlVGVsZXBvcnRzLmVyYXNlKGNhci5HZXROZXR3b3JrT2JqZWN0SWQoKSk7DQoJCQlpZiAoY2FyKQ0KCQkJew0KCQkJCWNhci5EZWxldGUoKTsNCgkJCX0NCgkJfSk7DQoJfQ0KDQoJdm9pZCBQbGF5ZXI6OlNldEZhbGxEaXN0YW5jZU92ZXJyaWRlKGZsb2F0IG92ZXJyaWRlKQ0KCXsNCgkJUExBWUVSOjpTRVRfUExBWUVSX0ZBTExfRElTVEFOQ0VfVE9fVFJJR0dFUl9SQUdET0xMX09WRVJSSURFKEdldElkKCksIG92ZXJyaWRlKTsNCgl9DQoNCglpbnQgUGxheWVyOjpHZXRNYXhBcm1vdXIoKQ0KCXsNCgkJcmV0dXJuIFBMQVlFUjo6R0VUX1BMQVlFUl9NQVhfQVJNT1VSKEdldElkKCkpOyAvLyBOb3QgY2hlY2tpbmcgSXNWYWxpZCB0byBsZXQgR2V0SWQgcmV0dXJuIDAgaW4gU1ANCgl9DQoNCglpbnQgUGxheWVyOjpHZXRHcm91cCgpDQoJew0KCQlyZXR1cm4gUExBWUVSOjpHRVRfUExBWUVSX0dST1VQKEdldElkKCkpOw0KCX0NCg0KCXZvaWQgUGxheWVyOjpTZXRQZWQoUGVkIHBlZCwgYm9vbCBkZWxldGVfb2xkKQ0KCXsNCgkJYXV0byBvbGRfcGVkID0gU2VsZjo6R2V0UGVkKCk7DQoJCVBMQVlFUjo6Q0hBTkdFX1BMQVlFUl9QRUQoR2V0SWQoKSwgcGVkLkdldEhhbmRsZSgpLCB0cnVlLCB0cnVlKTsNCgkJU2VsZjo6VXBkYXRlKCk7DQoJCWlmIChkZWxldGVfb2xkKQ0KCQkJb2xkX3BlZC5EZWxldGUoKTsNCgl9DQoNCglib29sIFBsYXllcjo6b3BlcmF0b3I9PShQbGF5ZXIgb3RoZXIpDQoJew0KCQlyZXR1cm4gbV9IYW5kbGUgPT0gb3RoZXIubV9IYW5kbGU7DQoJfQ0KfQ==
+#include "Player.hpp"
+
+#include "Natives.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/network/rlGamerInfo.hpp"
+#include "types/network/CNetGamePlayer.hpp"
+
+#include "types/script/globals/GPBD_FM.hpp"
+#include "core/backend/FiberPool.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "game/backend/NodeHooks.hpp"
+#include "game/backend/Players.hpp"
+#include "game/gta/Vehicle.hpp"
+#include "types/network/sync/nodes/vehicle/CVehicleProximityMigrationDataNode.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu
+{
+	Player::Player(uint8_t id)
+	{
+		m_Handle = Pointers.GetNetPlayerFromPid(id);
+	}
+
+	bool Player::IsValid() const
+	{
+		return m_Handle && m_Handle->IsPhysical() && m_Handle->m_PlayerInfo;
+	}
+
+	bool Player::IsLocal() const
+	{
+		if (!IsValid())
+		{
+			if (!*Pointers.IsSessionStarted)
+				return true;
+
+			return false;
+		}
+
+		return m_Handle->IsLocal();
+	}
+
+	int Player::GetId() const
+	{
+		if (!IsValid())
+		{
+			if (!*Pointers.IsSessionStarted)
+				return 0;
+
+			return 255;
+		}
+
+		return m_Handle->m_PlayerIndex;
+	}
+
+	const char* Player::GetName()
+	{
+		if (!IsValid())
+		{
+			return "Invalid";
+		}
+
+		return m_Handle->GetName();
+	}
+
+	CNetGamePlayer* Player::GetHandle()
+	{
+		return m_Handle;
+	}
+
+	rage::rlGamerInfo* Player::GetGamerInfo()
+	{
+		if (!IsValid())
+			return nullptr;
+
+		return m_Handle->GetGamerInfo();
+	}
+
+	Ped Player::GetPed()
+	{
+		if (!IsValid())
+			return nullptr;
+
+		return PLAYER::GET_PLAYER_PED_SCRIPT_INDEX(m_Handle->m_PlayerIndex);
+		// return m_Handle->m_PlayerInfo->m_Ped;
+	}
+
+	bool Player::IsHost()
+	{
+		if (IsValid())
+			return m_Handle->IsHost();
+
+		return false;
+	}
+
+#if 0
+	bool Player::IsFriend()
+	{
+		if (!IsValid())
+			return false;
+
+		for (int i = 0; i < 250; i++)
+		{
+			if (!Pointers.FriendRegistry[i])
+				break;
+
+			if (Pointers.FriendRegistry[i]->m_RockstarId == GetRID())
+				return true;
+		}
+
+		return false;
+	}
+#endif
+
+	uint32_t Player::GetMessageId()
+	{
+		return m_Handle->m_MessageId;
+	}
+
+	uint64_t Player::GetRID()
+	{
+		if (!IsValid())
+			return 0;
+
+		return m_Handle->GetGamerInfo()->m_GamerHandle.m_RockstarId;
+	}
+
+	netSocketAddress Player::GetExternalAddress()
+	{
+#if 0
+		if (auto addr = GetConnectPeerAddress())
+			return addr->m_ExternalAddress;
+#endif
+		if (auto gamer_info = m_Handle->GetGamerInfo())
+			return gamer_info->m_ExternalAddress;
+
+		return {};
+	}
+
+	netSocketAddress Player::GetInternalAddress()
+	{
+#if 0
+		if (auto addr = GetConnectPeerAddress())
+			return addr->m_InternalAddress;
+#endif
+		if (auto gamer_info = m_Handle->GetGamerInfo())
+			return gamer_info->m_InternalAddress;
+
+		return {};
+	}
+
+	float Player::GetAverageLatency()
+	{
+		if (!IsValid())
+			return -1.f;
+
+		return NETWORK::NETWORK_GET_AVERAGE_LATENCY(GetId());
+	}
+
+	float Player::GetAveragePacketLoss()
+	{
+		if (!IsValid())
+			return -1.f;
+
+		return NETWORK::NETWORK_GET_AVERAGE_PACKET_LOSS(GetId());
+	}
+
+	int Player::GetRank()
+	{
+		if (!IsValid())
+			return 0;
+
+		if (auto fm = GPBD_FM::Get())
+			return fm->Entries[GetId()].PlayerStats.Rank;
+
+		return 0;
+	}
+
+	int Player::GetRP()
+	{
+		if (!IsValid())
+			return 0;
+
+		if (auto fm = GPBD_FM::Get())
+			return fm->Entries[GetId()].PlayerStats.RP;
+
+		return 0;
+	}
+
+	int Player::GetMoney()
+	{
+		if (!IsValid())
+			return 0;
+
+		if (auto fm = GPBD_FM::Get())
+			return fm->Entries[GetId()].PlayerStats.Money;
+
+		return 0;
+	}
+
+	int Player::GetWantedLevel()
+	{
+		return PLAYER::GET_PLAYER_WANTED_LEVEL(GetId());
+	}
+
+	void Player::SetWantedLevel(int level)
+	{
+		PLAYER::SET_PLAYER_WANTED_LEVEL(GetId(), level, false);
+		PLAYER::SET_PLAYER_WANTED_LEVEL_NOW(GetId(), false);
+	}
+
+	PlayerData& Player::GetData()
+	{
+		static PlayerData empty_data;
+		if (IsValid())
+			return Players::GetPlayerData(GetId());
+		return empty_data;
+	}
+
+	bool Player::IsModder()
+	{
+		return GetData().m_IsModder;
+	}
+
+	void Player::SetVisibleLocally(bool visible)
+	{
+		if (!IsValid())
+			return;
+
+		if (visible)
+			NETWORK::SET_PLAYER_VISIBLE_LOCALLY(GetId(), false);
+		else
+			NETWORK::SET_PLAYER_INVISIBLE_LOCALLY(GetId(), false);
+	}
+
+	void Player::TeleportTo(const rage::fvector3& coords)
+	{
+		if (auto ped = GetPed())
+		{
+			if (ped.HasControl())
+			{
+				ped.TeleportTo(coords);
+				return;
+			}
+
+			if (auto vehicle = ped.GetVehicle())
+			{
+				auto handle = vehicle.GetHandle();
+				FiberPool::Push([handle, coords] {
+					auto new_veh = Vehicle(handle);
+					if (new_veh.RequestControl())
+						new_veh.SetPosition(coords);
+				});
+				return;
+			}
+		}
+
+		struct RemoteTeleport
+		{
+			rage::vector3 m_Position;
+			Player m_Player;
+		};
+
+		static std::unordered_map<std::uint16_t, RemoteTeleport> s_RemoteTeleports{};
+		static std::shared_ptr<NodeHooks::Hook> s_VehicleMigrationHook = NodeHooks::AddHook(
+		    "CVehicleProximityMigrationDataNode",
+		    [](rage::netObject* object, Player target) {
+			    if (auto it = s_RemoteTeleports.find(object->m_ObjectId); it != s_RemoteTeleports.end() && it->second.m_Player == target)
+				    return true;
+
+			    return false;
+		    },
+		    [](rage::netObject* object, Player target, CProjectBaseSyncDataNode* node) {
+			    auto proximity_migration = reinterpret_cast<CVehicleProximityMigrationDataNode*>(node);
+			    if (auto it = s_RemoteTeleports.find(object->m_ObjectId); it != s_RemoteTeleports.end() && it->second.m_Player == target)
+			    {
+				    LOG(INFO) << "Modified this node";
+				    proximity_migration->m_HasOccupants[0] = true;
+				    proximity_migration->m_Occupants[0] = it->second.m_Player.GetPed().GetNetworkObjectId();
+				    proximity_migration->m_OverridePosition = true;
+				    proximity_migration->m_Position = it->second.m_Position;
+				    proximity_migration->m_VelocityX = 1; // seems to help
+				    proximity_migration->m_VelocityY = 1;
+				    proximity_migration->m_VelocityZ = 1;
+			    }
+		    },
+		    true,
+		    true);
+		s_VehicleMigrationHook->Enable();
+
+		auto player_id = this->GetId();
+		FiberPool::Push([player_id, coords] {
+			auto player = Player(player_id);
+
+			if (!player.IsValid())
+				return;
+
+			if (auto id = player.GetPed().GetVehicleObjectId())
+				Entity::DeleteNetwork(id); // delete so we can tp them on foot
+
+			auto car = Vehicle::Create("rcbandito"_J, player.GetPed().GetPosition());
+
+			if (!car)
+				return;
+
+			car.SetVisible(false);
+			car.SetFrozen(true);
+			car.SetCollision(false);
+			car.ForceSync(&player);
+
+			if (!car.IsNetworked())
+			{
+				LOG(WARNING) << "Player::TeleportTo: spawned vehicle is not networked. Please stop spectating to fix this issue";
+				car.Delete();
+				return;
+			}
+
+			RemoteTeleport tp{coords, player};
+			s_RemoteTeleports.emplace(car.GetNetworkObjectId(), tp);
+
+			ScriptMgr::Yield(25ms);
+
+			for (int i = 0; i < 30; i++)
+			{
+				if (!player.IsValid() || !car || !*Pointers.IsSessionStarted || !player.GetPed())
+					break;
+
+				// check if the teleport worked
+				if (player.GetPed().GetPosition().GetDistance(coords) <= 5.0f)
+					break;
+
+				if (car.HasControl())
+					Pointers.MigrateObject(player.GetHandle(), car.GetNetworkObject(), 3);
+				// req control immediately after to cycle
+				car.RequestControl(0);
+				ScriptMgr::Yield(20ms);
+			}
+
+			s_RemoteTeleports.erase(car.GetNetworkObjectId());
+			if (car)
+			{
+				car.Delete();
+			}
+		});
+	}
+
+	void Player::SetFallDistanceOverride(float override)
+	{
+		PLAYER::SET_PLAYER_FALL_DISTANCE_TO_TRIGGER_RAGDOLL_OVERRIDE(GetId(), override);
+	}
+
+	int Player::GetMaxArmour()
+	{
+		return PLAYER::GET_PLAYER_MAX_ARMOUR(GetId()); // Not checking IsValid to let GetId return 0 in SP
+	}
+
+	int Player::GetGroup()
+	{
+		return PLAYER::GET_PLAYER_GROUP(GetId());
+	}
+
+	void Player::SetPed(Ped ped, bool delete_old)
+	{
+		auto old_ped = Self::GetPed();
+		PLAYER::CHANGE_PLAYER_PED(GetId(), ped.GetHandle(), true, true);
+		Self::Update();
+		if (delete_old)
+			old_ped.Delete();
+	}
+
+	bool Player::operator==(Player other)
+	{
+		return m_Handle == other.m_Handle;
+	}
+}

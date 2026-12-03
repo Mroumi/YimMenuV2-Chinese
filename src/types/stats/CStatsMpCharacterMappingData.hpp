@@ -1,1 +1,35 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvcmFnZS9hdEFycmF5LmhwcCINCg0KY2xhc3MgQ1N0YXRzTXBDaGFyYWN0ZXJNYXBwaW5nRGF0YQ0Kew0KcHVibGljOg0KCWVudW0gY2xhc3MgVHlwZQ0KCXsNCgkJSW50LA0KCQlGbG9hdCwNCgkJQm9vbCwNCgkJU3RyaW5nLA0KCQlUZXh0TGFiZWwsDQoJCURhdGUsDQoJCVZlY3RvciwNCgkJVXNlcklkLA0KCQlJbnRBd2FyZCwNCgkJRmxvYXRBd2FyZCwNCgkJQm9vbEF3YXJkDQoJfTsNCg0KCXN0cnVjdCBNYXBwaW5nRGF0YQ0KCXsNCgkJY2hhciBtX1BhZFs4XTsNCgkJc3RkOjppbnQzMl90IG1fU2xvdDBIYXNoOw0KCQlzdGQ6OmludDMyX3QgbV9TbG90MUhhc2g7DQoJfTsNCg0KCWNoYXIgbV9QYWRbOF07DQoJcmFnZTo6YXRBcnJheTxNYXBwaW5nRGF0YT4gbV9EYXRhWzExXTsNCg0KCS8vIFNob3VsZCB3ZSBtb3ZlIHRoZXNlIHRvIGd0YS9TdGF0cyBpbnN0ZWFkPw0KCWludCBHZXRTdGF0Q291bnQoVHlwZSB0eXBlKTsNCglpbnQgR2V0U3RhdEhhc2goVHlwZSB0eXBlLCBpbnQgaW5kZXgsIGludCBzbG90KTsNCn07
+#pragma once
+#include "types/rage/atArray.hpp"
+
+class CStatsMpCharacterMappingData
+{
+public:
+	enum class Type
+	{
+		Int,
+		Float,
+		Bool,
+		String,
+		TextLabel,
+		Date,
+		Vector,
+		UserId,
+		IntAward,
+		FloatAward,
+		BoolAward
+	};
+
+	struct MappingData
+	{
+		char m_Pad[8];
+		std::int32_t m_Slot0Hash;
+		std::int32_t m_Slot1Hash;
+	};
+
+	char m_Pad[8];
+	rage::atArray<MappingData> m_Data[11];
+
+	// Should we move these to gta/Stats instead?
+	int GetStatCount(Type type);
+	int GetStatHash(Type type, int index, int slot);
+};

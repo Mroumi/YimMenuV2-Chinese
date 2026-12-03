@@ -1,1 +1,40 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlIDxBc3luY0xvZ2dlci9Mb2dnZXIuaHBwPg0KI2luY2x1ZGUgPE1pbkhvb2suaD4NCiNpbmNsdWRlIDx3aW5kb3dzLmg+DQojaW5jbHVkZSA8YXJyYXk+DQojaW5jbHVkZSA8YXRvbWljPg0KI2luY2x1ZGUgPGNocm9ubz4NCiNpbmNsdWRlIDxjc3RkZGVmPg0KI2luY2x1ZGUgPGZpbGVzeXN0ZW0+DQojaW5jbHVkZSA8ZnN0cmVhbT4NCiNpbmNsdWRlIDxmdW5jdGlvbmFsPg0KI2luY2x1ZGUgPGZ1dHVyZT4NCiNpbmNsdWRlIDxpbWd1aS5oPg0KI2luY2x1ZGUgPGlvc3RyZWFtPg0KI2luY2x1ZGUgPG1hcD4NCiNpbmNsdWRlIDxtZW1vcnk+DQojaW5jbHVkZSA8c3RyaW5nX3ZpZXc+DQojaW5jbHVkZSA8dGhyZWFkPg0KI2luY2x1ZGUgPHZlY3Rvcj4NCiNpbmNsdWRlIDxzdGFjaz4NCiNpbmNsdWRlIDx1bm9yZGVyZWRfc2V0Pg0KDQojaW5jbHVkZSA8bmxvaG1hbm4vanNvbi5ocHA+DQoNCnVzaW5nIG5hbWVzcGFjZSBhbDsNCiNpbmNsdWRlICJjb3JlL2xvZ2dlci9Mb2dIZWxwZXIuaHBwIg0KDQojdW5kZWYgWWllbGQNCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgl1c2luZyBuYW1lc3BhY2Ugc3RkOjpjaHJvbm9fbGl0ZXJhbHM7DQoJdXNpbmcgbmFtZXNwYWNlIHN0ZDo6c3RyaW5nX3ZpZXdfbGl0ZXJhbHM7DQoNCglleHRlcm4gc3RkOjphdG9taWM8Ym9vbD4gZ19SdW5uaW5nOw0KCWV4dGVybiBISU5TVEFOQ0UgZ19EbGxJbnN0YW5jZTsNCglleHRlcm4gSEFORExFIGdfTWFpblRocmVhZDsNCglleHRlcm4gRFdPUkQgZ19NYWluVGhyZWFkSWQ7DQp9
+#pragma once
+
+#include <AsyncLogger/Logger.hpp>
+#include <MinHook.h>
+#include <windows.h>
+#include <array>
+#include <atomic>
+#include <chrono>
+#include <cstddef>
+#include <filesystem>
+#include <fstream>
+#include <functional>
+#include <future>
+#include <imgui.h>
+#include <iostream>
+#include <map>
+#include <memory>
+#include <string_view>
+#include <thread>
+#include <vector>
+#include <stack>
+#include <unordered_set>
+
+#include <nlohmann/json.hpp>
+
+using namespace al;
+#include "core/logger/LogHelper.hpp"
+
+#undef Yield
+
+namespace YimMenu
+{
+	using namespace std::chrono_literals;
+	using namespace std::string_view_literals;
+
+	extern std::atomic<bool> g_Running;
+	extern HINSTANCE g_DllInstance;
+	extern HANDLE g_MainThread;
+	extern DWORD g_MainThreadId;
+}

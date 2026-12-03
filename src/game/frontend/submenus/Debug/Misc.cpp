@@ -1,1 +1,65 @@
-77u/I2luY2x1ZGUgIkRyYXdWYXJpYWJsZS5ocHAiCiNpbmNsdWRlICJMb2NhbHMuaHBwIgojaW5jbHVkZSAiY29yZS9maWxlbWdyL0ZpbGVNZ3IuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1NlbGYuaHBwIgojaW5jbHVkZSAiZ2FtZS9wb2ludGVycy9Qb2ludGVycy5ocHAiCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvRmliZXJQb29sLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdEZ1bmN0aW9uLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL05hdGl2ZXMuaHBwIgojaW5jbHVkZSAidHlwZXMvc2NyaXB0L2dsb2JhbHMvR2xvYmFsUGxheWVyQkQuaHBwIgojaW5jbHVkZSAidHlwZXMvc2NyaXB0L1NjcmlwdEV2ZW50LmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpTdWJtZW51cwp7CglzdGQ6OnNoYXJlZF9wdHI8Q2F0ZWdvcnk+IEJ1aWxkTWlzY01lbnUoKQoJewoJCWF1dG8gbWlzYyA9IHN0ZDo6bWFrZV91bmlxdWU8Q2F0ZWdvcnk+KCLmnYLpobkiKTsKCgkJbWlzYy0+QWRkSXRlbShzdGQ6Om1ha2VfdW5pcXVlPEltR3VpSXRlbT4oW10gewoJCQlpZiAoSW1HdWk6OkJ1dHRvbigi572R57uc5L+d6YeKIikpCgkJCXsKCQkJCUZpYmVyUG9vbDo6UHVzaChbXSB7CgkJCQkJTkVUV09SSzo6TkVUV09SS19CQUlMKDAsIDI0LCAwKTsKCQkJCX0pOwoJCQl9CgoJCQlzdGF0aWMgaW50IGludGVyaW9ySW5kZXggPSAwOwoJCQlJbUd1aTo6SW5wdXRJbnQoImludGVyaW9ySW5kZXgiLCAmaW50ZXJpb3JJbmRleCk7CgoJCQlzdGF0aWMgYm9vbCBlbnRlck93bmVySW50ZXJpb3IgPSBmYWxzZTsKCQkJSW1HdWk6OkNoZWNrYm94KCJlbnRlck93bmVySW50ZXJpb3IiLCAmZW50ZXJPd25lckludGVyaW9yKTsKCgkJCWlmIChJbUd1aTo6QnV0dG9uKCLmiafooYzkvKDpgIEiKSkKCQkJewoJCQkJRmliZXJQb29sOjpQdXNoKFtdIHsKCQkJCQlTQ1JJUFRfRVZFTlRfU0VORF9UT19JTlRFUklPUiBtZXNzYWdlOwoJCQkJCW1lc3NhZ2UuSW50ZXJpb3IgPSBpbnRlcmlvckluZGV4OwoJCQkJCW1lc3NhZ2UuRW50ZXJPd25lckludGVyaW9yID0gZW50ZXJPd25lckludGVyaW9yOwoJCQkJCW1lc3NhZ2UuR29vbnNPbmx5ID0gZmFsc2U7CgkJCQkJbWVzc2FnZS5JbnN0YW5jZUlkID0gMDsKCQkJCQltZXNzYWdlLlN1Ykluc3RhbmNlSWQgPSAtMTsKCQkJCQltZXNzYWdlLk93bmVyID0gU2VsZjo6R2V0UGxheWVyKCkuR2V0SWQoKTsKCQkJCQltZXNzYWdlLkRpc3RhbmNlID0gOTk5OTk7CgkJCQkJbWVzc2FnZS5Qb3NpdGlvbiA9IHswLCAwLCAwfTsKCgkJCQkJbWVzc2FnZS5TZXRBbGxQbGF5ZXJzKCk7CgkJCQkJbWVzc2FnZS5TZW5kKCk7CgkJCQl9KTsKCQkJfQoKCQkJc3RhdGljIGludCB0ZWFtOwoJCQlJbUd1aTo6SW5wdXRJbnQoIlRlYW0iLCAmdGVhbSk7CgkJCWlmIChJbUd1aTo6QnV0dG9uKCJmbV9taXNzaW9uX2NvbnRyb2xsZXIgRG9UZWFtU3dhcCIpKQoJCQl7CgkJCQlGaWJlclBvb2w6OlB1c2goW10gewoJCQkJCXN0YXRpYyBTY3JpcHRGdW5jdGlvbiBEb1RlYW1Td2FwKCJmbV9taXNzaW9uX2NvbnRyb2xsZXIiX0osIFNjcmlwdFBvaW50ZXIoIkRvVGVhbVN3YXAiLCAiMkQgMDIgMDQgMDAgMDAgMzggMDAgNTAiKSk7CgkJCQkJRG9UZWFtU3dhcC5DYWxsPHZvaWQ+KHRlYW0sIHRydWUpOwoJCQkJfSk7CgkJCX0KCQl9KSk7CgoJCW1pc2MtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImR1bXBkYXRhaGFzaCJfSikpOwoKCQlyZXR1cm4gbWlzYzsKCX0KfQ==
+﻿#include "DrawVariable.hpp"
+#include "Locals.hpp"
+#include "core/filemgr/FileMgr.hpp"
+#include "game/backend/Self.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "core/backend/FiberPool.hpp"
+#include "game/gta/ScriptFunction.hpp"
+#include "game/gta/Natives.hpp"
+#include "types/script/globals/GlobalPlayerBD.hpp"
+#include "types/script/ScriptEvent.hpp"
+
+namespace YimMenu::Submenus
+{
+	std::shared_ptr<Category> BuildMiscMenu()
+	{
+		auto misc = std::make_unique<Category>("杂项");
+
+		misc->AddItem(std::make_unique<ImGuiItem>([] {
+			if (ImGui::Button("网络保释"))
+			{
+				FiberPool::Push([] {
+					NETWORK::NETWORK_BAIL(0, 24, 0);
+				});
+			}
+
+			static int interiorIndex = 0;
+			ImGui::InputInt("interiorIndex", &interiorIndex);
+
+			static bool enterOwnerInterior = false;
+			ImGui::Checkbox("enterOwnerInterior", &enterOwnerInterior);
+
+			if (ImGui::Button("执行传送"))
+			{
+				FiberPool::Push([] {
+					SCRIPT_EVENT_SEND_TO_INTERIOR message;
+					message.Interior = interiorIndex;
+					message.EnterOwnerInterior = enterOwnerInterior;
+					message.GoonsOnly = false;
+					message.InstanceId = 0;
+					message.SubInstanceId = -1;
+					message.Owner = Self::GetPlayer().GetId();
+					message.Distance = 99999;
+					message.Position = {0, 0, 0};
+
+					message.SetAllPlayers();
+					message.Send();
+				});
+			}
+
+			static int team;
+			ImGui::InputInt("Team", &team);
+			if (ImGui::Button("fm_mission_controller DoTeamSwap"))
+			{
+				FiberPool::Push([] {
+					static ScriptFunction DoTeamSwap("fm_mission_controller"_J, ScriptPointer("DoTeamSwap", "2D 02 04 00 00 38 00 50"));
+					DoTeamSwap.Call<void>(team, true);
+				});
+			}
+		}));
+
+		misc->AddItem(std::make_shared<CommandItem>("dumpdatahash"_J));
+
+		return misc;
+	}
+}

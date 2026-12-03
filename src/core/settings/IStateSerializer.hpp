@@ -1,1 +1,42 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgSVN0YXRlU2VyaWFsaXplcg0KCXsNCgkJc3RkOjpzdHJpbmcgbV9TZXJDb21wb25lbnROYW1lOw0KCQlib29sIG1fSXNEaXJ0eTsNCg0KCXB1YmxpYzoNCgkJSVN0YXRlU2VyaWFsaXplcihjb25zdCBzdGQ6OnN0cmluZyYgbmFtZSk7DQoJCXZpcnR1YWwgdm9pZCBTYXZlU3RhdGVJbXBsKG5sb2htYW5uOjpqc29uJiBzdGF0ZSkgPSAwOw0KCQl2aXJ0dWFsIHZvaWQgTG9hZFN0YXRlSW1wbChubG9obWFubjo6anNvbiYgc3RhdGUpID0gMDsNCg0KCQlpbmxpbmUgdm9pZCBTYXZlU3RhdGUobmxvaG1hbm46Ompzb24mIHN0YXRlKQ0KCQl7DQoJCQlTYXZlU3RhdGVJbXBsKHN0YXRlKTsNCgkJCW1fSXNEaXJ0eSA9IGZhbHNlOw0KCQl9DQoNCgkJaW5saW5lIHZvaWQgTG9hZFN0YXRlKG5sb2htYW5uOjpqc29uJiBzdGF0ZSkNCgkJew0KCQkJTG9hZFN0YXRlSW1wbChzdGF0ZSk7DQoJCQltX0lzRGlydHkgPSBmYWxzZTsNCgkJfQ0KDQoJCWlubGluZSBib29sIElzU3RhdGVEaXJ0eSgpDQoJCXsNCgkJCXJldHVybiBtX0lzRGlydHk7DQoJCX0NCg0KCQlpbmxpbmUgdm9pZCBNYXJrU3RhdGVEaXJ0eSgpDQoJCXsNCgkJCW1fSXNEaXJ0eSA9IHRydWU7DQoJCX0NCg0KCQlpbmxpbmUgY29uc3Qgc3RkOjpzdHJpbmcmIEdldFNlcmlhbGl6ZXJDb21wb25lbnROYW1lKCkNCgkJew0KCQkJcmV0dXJuIG1fU2VyQ29tcG9uZW50TmFtZTsNCgkJfQ0KCX07DQp9
+#pragma once
+
+namespace YimMenu
+{
+	class IStateSerializer
+	{
+		std::string m_SerComponentName;
+		bool m_IsDirty;
+
+	public:
+		IStateSerializer(const std::string& name);
+		virtual void SaveStateImpl(nlohmann::json& state) = 0;
+		virtual void LoadStateImpl(nlohmann::json& state) = 0;
+
+		inline void SaveState(nlohmann::json& state)
+		{
+			SaveStateImpl(state);
+			m_IsDirty = false;
+		}
+
+		inline void LoadState(nlohmann::json& state)
+		{
+			LoadStateImpl(state);
+			m_IsDirty = false;
+		}
+
+		inline bool IsStateDirty()
+		{
+			return m_IsDirty;
+		}
+
+		inline void MarkStateDirty()
+		{
+			m_IsDirty = true;
+		}
+
+		inline const std::string& GetSerializerComponentName()
+		{
+			return m_SerComponentName;
+		}
+	};
+}

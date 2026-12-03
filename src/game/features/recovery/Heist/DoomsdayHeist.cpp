@@ -1,1 +1,152 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0ludENvbW1hbmQuaHBwIgojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9MaXN0Q29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9TdGF0cy5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRHbG9iYWwuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvU2NyaXB0TG9jYWwuaHBwIgojaW5jbHVkZSAiY29yZS9iYWNrZW5kL1NjcmlwdE1nci5ocHAiCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvZ2xvYmFscy9HUEJEX0ZNXzIuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCW5hbWVzcGFjZSBEb29tc2RheUhlaXN0Cgl7CgkJc3RhdGljIEludENvbW1hbmQgX0Rvb21zZGF5SGVpc3RDdXQxeyJkb29tc2RheWhlaXN0Y3V0MSIsICLnjqnlrrYgMSIsICLnjqnlrrYgMSDliIbmiJAiLCBzdGQ6Om51bGxvcHQsIHN0ZDo6bnVsbG9wdCwgMH07CgkJc3RhdGljIEludENvbW1hbmQgX0Rvb21zZGF5SGVpc3RDdXQyeyJkb29tc2RheWhlaXN0Y3V0MiIsICLnjqnlrrYgMiIsICLnjqnlrrYgMiDliIbmiJAiLCBzdGQ6Om51bGxvcHQsIHN0ZDo6bnVsbG9wdCwgMH07CgkJc3RhdGljIEludENvbW1hbmQgX0Rvb21zZGF5SGVpc3RDdXQzeyJkb29tc2RheWhlaXN0Y3V0MyIsICLnjqnlrrYgMyIsICLnjqnlrrYgMyDliIbmiJAiLCBzdGQ6Om51bGxvcHQsIHN0ZDo6bnVsbG9wdCwgMH07CgkJc3RhdGljIEludENvbW1hbmQgX0Rvb21zZGF5SGVpc3RDdXQ0eyJkb29tc2RheWhlaXN0Y3V0NCIsICLnjqnlrrYgNCIsICLnjqnlrrYgNCDliIbmiJAiLCBzdGQ6Om51bGxvcHQsIHN0ZDo6bnVsbG9wdCwgMH07CgoJCWNsYXNzIFNldEN1dHMgOiBwdWJsaWMgQ29tbWFuZAoJCXsKCQkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCQl7CgkJCQlhdXRvIGJhc2UgPSBTY3JpcHRHbG9iYWwoMTk2OTA3MSkuQXQoODEyKS5BdCg1MCk7CgoJCQkJKmJhc2UuQXQoMCwgMSkuQXM8aW50Kj4oKSA9IF9Eb29tc2RheUhlaXN0Q3V0MS5HZXRTdGF0ZSgpOwoJCQkJKmJhc2UuQXQoMSwgMSkuQXM8aW50Kj4oKSA9IF9Eb29tc2RheUhlaXN0Q3V0Mi5HZXRTdGF0ZSgpOwoJCQkJKmJhc2UuQXQoMiwgMSkuQXM8aW50Kj4oKSA9IF9Eb29tc2RheUhlaXN0Q3V0My5HZXRTdGF0ZSgpOwoJCQkJKmJhc2UuQXQoMywgMSkuQXM8aW50Kj4oKSA9IF9Eb29tc2RheUhlaXN0Q3V0NC5HZXRTdGF0ZSgpOwoJCQl9CgkJfTsKCgkJY2xhc3MgRm9yY2VSZWFkeSA6IHB1YmxpYyBDb21tYW5kCgkJewoJCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJCXsKCQkJCWlmIChhdXRvIGdwYmRfZm1fMiA9IEdQQkRfRk1fMjo6R2V0KCkpCgkJCQl7CgkJCQkJZ3BiZF9mbV8yLT5FbnRyaWVzWzBdLkdhbmdvcHNEYXRhLkFyZVBsYXllcnNSZWFkeVswXSA9IFRSVUU7CgkJCQkJZ3BiZF9mbV8yLT5FbnRyaWVzWzFdLkdhbmdvcHNEYXRhLkFyZVBsYXllcnNSZWFkeVsxXSA9IFRSVUU7CgkJCQkJZ3BiZF9mbV8yLT5FbnRyaWVzWzJdLkdhbmdvcHNEYXRhLkFyZVBsYXllcnNSZWFkeVsyXSA9IFRSVUU7CgkJCQkJZ3BiZF9mbV8yLT5FbnRyaWVzWzNdLkdhbmdvcHNEYXRhLkFyZVBsYXllcnNSZWFkeVszXSA9IFRSVUU7CgkJCQl9CgkJCX0KCQl9OwoKCQlzdGF0aWMgc3RkOjp2ZWN0b3I8c3RkOjpwYWlyPGludCwgY29uc3QgY2hhcio+PiBkb29tc2RheUhlaXN0Q2F0ZWdvcnkgPSB7CgkJCXswLCAi5pWw5o2u5rOE6ZyyIn0sCgkJCXsxLCAi5Y2a5qC85Li55Y2x5py6In0sCgkJCXsyLCAi5pyr5pel5bCG6IezIn0KCQl9OwoJCXN0YXRpYyBMaXN0Q29tbWFuZCBfRG9vbXNkYXlIZWlzdENhdGVnb3J5eyJkb29tc2RheWhlaXN0Y2F0ZWdvcnkiLCAi6YCJ5oup5oqi5YqrIiwgIuaKouWKq+exu+WIqyIsIGRvb21zZGF5SGVpc3RDYXRlZ29yeSwgMH07CgoJCWNsYXNzIFNldHVwIDogcHVibGljIENvbW1hbmQKCQl7CgkJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQkJewoJCQkJc3dpdGNoIChfRG9vbXNkYXlIZWlzdENhdGVnb3J5LkdldFN0YXRlKCkpCgkJCQl7CgkJCQljYXNlIDA6CgkJCQkJU3RhdHM6OlNldEludCgiTVBYX0dBTkdPUFNfRkxPV19NSVNTSU9OX1BST0ciLCA1MDMpOwoJCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9HQU5HT1BTX0hFSVNUX1NUQVRVUyIsIC0yMjkzODMpOwoJCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9HQU5HT1BTX0ZMT1dfTk9USUZJQ0FUSU9OUyIsIDE1NTcpOwoJCQkJCWJyZWFrOwoJCQkJY2FzZSAxOgoJCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9HQU5HT1BTX0ZMT1dfTUlTU0lPTl9QUk9HIiwgMjQwKTsKCQkJCQlTdGF0czo6U2V0SW50KCJNUFhfR0FOR09QU19IRUlTVF9TVEFUVVMiLCAtMjI5Mzc4KTsKCQkJCQlTdGF0czo6U2V0SW50KCJNUFhfR0FOR09QU19GTE9XX05PVElGSUNBVElPTlMiLCAxNTU3KTsKCQkJCQlicmVhazsKCQkJCWNhc2UgMjoKCQkJCQlTdGF0czo6U2V0SW50KCJNUFhfR0FOR09QU19GTE9XX01JU1NJT05fUFJPRyIsIDE2MzY4KTsKCQkJCQlTdGF0czo6U2V0SW50KCJNUFhfR0FOR09QU19IRUlTVF9TVEFUVVMiLCAtMjI5MzgwKTsKCQkJCQlTdGF0czo6U2V0SW50KCJNUFhfR0FOR09QU19GTE9XX05PVElGSUNBVElPTlMiLCAxNTU3KTsKCQkJCQlicmVhazsKCQkJCWRlZmF1bHQ6IGJyZWFrOwoJCQkJfQoKCQkJCVNjcmlwdE1ncjo6WWllbGQoNTAwbXMpOwoKCQkJCWlmIChhdXRvIHRocmVhZCA9IFNjcmlwdHM6OkZpbmRTY3JpcHRUaHJlYWQoImdiX2dhbmdfb3BzX3BsYW5uaW5nIl9KKSkKCQkJCQkqU2NyaXB0TG9jYWwodGhyZWFkLCAyMTgpLkFzPGludCo+KCkgPSA2OwoJCQl9CgkJfTsKCgkJY2xhc3MgU2tpcEhhY2tpbmcgOiBwdWJsaWMgQ29tbWFuZAoJCXsKCQkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCQl7CgkJCQlpZiAoYXV0byB0aHJlYWQgPSBTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkKCJmbV9taXNzaW9uX2NvbnRyb2xsZXIiX0opKQoJCQkJewoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDE1ODgpLkFzPGludCo+KCkgPSAyOwoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDE1NTcpLkFzPGludCo+KCkgPSAzOwoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDEzMTQpLkF0KDEzNSkuQXM8aW50Kj4oKSA9IDM7CgkJCQl9CgkJCX0KCQl9OwoKCQljbGFzcyBJbnN0YW50RmluaXNoIDogcHVibGljIENvbW1hbmQKCQl7CgkJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQkJewoJCQkJaWYgKGF1dG8gdGhyZWFkID0gU2NyaXB0czo6RmluZFNjcmlwdFRocmVhZCgiZm1fbWlzc2lvbl9jb250cm9sbGVyIl9KKSkKCQkJCXsKCQkJCQlTY3JpcHRzOjpGb3JjZVNjcmlwdEhvc3QodGhyZWFkKTsKCQkJCQlTY3JpcHRNZ3I6OllpZWxkKDUwMG1zKTsKCgkJCQkJKlNjcmlwdExvY2FsKHRocmVhZCwgMjA0MTIpLkF0KDE3MjUpLkF0KDAsIDEpLkFzPGludCo+KCkgPSA4MDsKCQkJCQkqU2NyaXB0TG9jYWwodGhyZWFkLCAyMDQxMikuQXM8aW50Kj4oKSA9IDEyOwoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDI5MzI2KS5BdCgwLCAxKS5BczxpbnQqPigpID0gOTk5OTk7CgkJCQkJKlNjcmlwdExvY2FsKHRocmVhZCwgMzI3ODUpLkF0KDAsIDI5NCkuQXQoNjgpLkFzPGludCo+KCkgPSA5OTk5OTsKCQkJCX0KCQkJCS8vIFRPRE86IGZpbmQgYSB3YXkgb2YgZ2V0dGluZyBjdXJyZW50IGhlaXN0IGluZm8gc28gdGhhdCBJbnN0YW50RmluaXNoQWN0MyBjYW4gYmUgaW1wbGVtZW50ZWQgaGVyZSBjb25kaXRpb25hbGx5LgoJCQl9CgkJfTsKCgkJY2xhc3MgSW5zdGFudEZpbmlzaEFjdDMgOiBwdWJsaWMgQ29tbWFuZAoJCXsKCQkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCQl7CgkJCQlpZiAoYXV0byB0aHJlYWQgPSBTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkKCJmbV9taXNzaW9uX2NvbnRyb2xsZXIiX0opKQoJCQkJewoJCQkJCVNjcmlwdHM6OkZvcmNlU2NyaXB0SG9zdCh0aHJlYWQpOwoJCQkJCVNjcmlwdE1ncjo6WWllbGQoNTAwbXMpOwoKCQkJCQkqU2NyaXB0TG9jYWwodGhyZWFkLCAyMDQxMikuQXM8aW50Kj4oKSA9IDEyOwoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDIwNDEyKS5BdCgxNzQwKS5BdCgwLCAxKS5BczxpbnQqPigpID0gMTUwOwoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDIwNDEyKS5BdCgxMDYyKS5BczxpbnQqPigpID0gNTsKCQkJCQkqU2NyaXB0TG9jYWwodGhyZWFkLCAyOTMyNikuQXQoMCwgMSkuQXM8aW50Kj4oKSA9IDk5OTk5OwoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDMyNzg1KS5BdCgwLCAyOTQpLkF0KDY4KS5BczxpbnQqPigpID0gOTk5OTk7CgkJCQl9CgkJCX0KCQl9OwoKCQlzdGF0aWMgU2V0Q3V0cyBfRG9vbXNkYXlIZWlzdFNldEN1dHN7ImRvb21zZGF5aGVpc3RzZXRjdXRzIiwgIuiuvue9ruWIhuaIkCIsICLorr7nva7miqLliqvliIbmiJAifTsKCQlzdGF0aWMgRm9yY2VSZWFkeSBfRG9vbXNkYXlIZWlzdEZvcmNlUmVhZHl7ImRvb21zZGF5aGVpc3Rmb3JjZXJlYWR5IiwgIuW8uuWItuWHhuWkhyIsICLlvLrliLbmiYDmnInnjqnlrrblh4blpIcifTsKCQlzdGF0aWMgU2V0dXAgX0Rvb21zZGF5SGVpc3RTZXR1cHsiZG9vbXNkYXloZWlzdHNldHVwIiwgIuWHhuWkh+S7u+WKoSIsICLorr7nva7mnKvml6XmiqLliqvku7vliqEifTsKCQlzdGF0aWMgU2tpcEhhY2tpbmcgX0Rvb21zZGF5SGVpc3RTa2lwSGFja2luZ3siZG9vbXNkYXloZWlzdHNraXBoYWNraW5nIiwgIui3s+i/h+m7keWuoiIsICLot7Pov4fpu5HlrqLnjq/oioIifTsKCQlzdGF0aWMgSW5zdGFudEZpbmlzaCBfRG9vbXNkYXlIZWlzdEluc3RhbnRGaW5pc2h7ImRvb21zZGF5aGVpc3RpbnN0YW50ZmluaXNoIiwgIueri+WNs+WujOaIkCIsICLnq4vljbPpgJrov4fmiqLliqvku7vliqEifTsKCQlzdGF0aWMgSW5zdGFudEZpbmlzaEFjdDMgX0Rvb21zZGF5SGVpc3RJbnN0YW50RmluaXNoQWN0M3siZG9vbXNkYXloZWlzdGluc3RhbnRmaW5pc2hhY3QzIiwgIueri+WNs+WujOaIkO+8iOesrOS4ieW5le+8iSIsICLnq4vljbPpgJrov4fmnKvml6XlsIboh7PnrKzkuInluZUifTsKCX0KfQ==
+﻿#include "core/commands/Command.hpp"
+#include "core/commands/IntCommand.hpp"
+#include "core/commands/ListCommand.hpp"
+#include "game/gta/Stats.hpp"
+#include "game/gta/ScriptGlobal.hpp"
+#include "game/gta/ScriptLocal.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "types/script/globals/GPBD_FM_2.hpp"
+
+namespace YimMenu::Features
+{
+	namespace DoomsdayHeist
+	{
+		static IntCommand _DoomsdayHeistCut1{"doomsdayheistcut1", "玩家 1", "玩家 1 分成", std::nullopt, std::nullopt, 0};
+		static IntCommand _DoomsdayHeistCut2{"doomsdayheistcut2", "玩家 2", "玩家 2 分成", std::nullopt, std::nullopt, 0};
+		static IntCommand _DoomsdayHeistCut3{"doomsdayheistcut3", "玩家 3", "玩家 3 分成", std::nullopt, std::nullopt, 0};
+		static IntCommand _DoomsdayHeistCut4{"doomsdayheistcut4", "玩家 4", "玩家 4 分成", std::nullopt, std::nullopt, 0};
+
+		class SetCuts : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				auto base = ScriptGlobal(1969071).At(812).At(50);
+
+				*base.At(0, 1).As<int*>() = _DoomsdayHeistCut1.GetState();
+				*base.At(1, 1).As<int*>() = _DoomsdayHeistCut2.GetState();
+				*base.At(2, 1).As<int*>() = _DoomsdayHeistCut3.GetState();
+				*base.At(3, 1).As<int*>() = _DoomsdayHeistCut4.GetState();
+			}
+		};
+
+		class ForceReady : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto gpbd_fm_2 = GPBD_FM_2::Get())
+				{
+					gpbd_fm_2->Entries[0].GangopsData.ArePlayersReady[0] = TRUE;
+					gpbd_fm_2->Entries[1].GangopsData.ArePlayersReady[1] = TRUE;
+					gpbd_fm_2->Entries[2].GangopsData.ArePlayersReady[2] = TRUE;
+					gpbd_fm_2->Entries[3].GangopsData.ArePlayersReady[3] = TRUE;
+				}
+			}
+		};
+
+		static std::vector<std::pair<int, const char*>> doomsdayHeistCategory = {
+			{0, "数据泄露"},
+			{1, "博格丹危机"},
+			{2, "末日将至"}
+		};
+		static ListCommand _DoomsdayHeistCategory{"doomsdayheistcategory", "选择抢劫", "抢劫类别", doomsdayHeistCategory, 0};
+
+		class Setup : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				switch (_DoomsdayHeistCategory.GetState())
+				{
+				case 0:
+					Stats::SetInt("MPX_GANGOPS_FLOW_MISSION_PROG", 503);
+					Stats::SetInt("MPX_GANGOPS_HEIST_STATUS", -229383);
+					Stats::SetInt("MPX_GANGOPS_FLOW_NOTIFICATIONS", 1557);
+					break;
+				case 1:
+					Stats::SetInt("MPX_GANGOPS_FLOW_MISSION_PROG", 240);
+					Stats::SetInt("MPX_GANGOPS_HEIST_STATUS", -229378);
+					Stats::SetInt("MPX_GANGOPS_FLOW_NOTIFICATIONS", 1557);
+					break;
+				case 2:
+					Stats::SetInt("MPX_GANGOPS_FLOW_MISSION_PROG", 16368);
+					Stats::SetInt("MPX_GANGOPS_HEIST_STATUS", -229380);
+					Stats::SetInt("MPX_GANGOPS_FLOW_NOTIFICATIONS", 1557);
+					break;
+				default: break;
+				}
+
+				ScriptMgr::Yield(500ms);
+
+				if (auto thread = Scripts::FindScriptThread("gb_gang_ops_planning"_J))
+					*ScriptLocal(thread, 218).As<int*>() = 6;
+			}
+		};
+
+		class SkipHacking : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller"_J))
+				{
+					*ScriptLocal(thread, 1588).As<int*>() = 2;
+					*ScriptLocal(thread, 1557).As<int*>() = 3;
+					*ScriptLocal(thread, 1314).At(135).As<int*>() = 3;
+				}
+			}
+		};
+
+		class InstantFinish : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller"_J))
+				{
+					Scripts::ForceScriptHost(thread);
+					ScriptMgr::Yield(500ms);
+
+					*ScriptLocal(thread, 20412).At(1725).At(0, 1).As<int*>() = 80;
+					*ScriptLocal(thread, 20412).As<int*>() = 12;
+					*ScriptLocal(thread, 29326).At(0, 1).As<int*>() = 99999;
+					*ScriptLocal(thread, 32785).At(0, 294).At(68).As<int*>() = 99999;
+				}
+				// TODO: find a way of getting current heist info so that InstantFinishAct3 can be implemented here conditionally.
+			}
+		};
+
+		class InstantFinishAct3 : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller"_J))
+				{
+					Scripts::ForceScriptHost(thread);
+					ScriptMgr::Yield(500ms);
+
+					*ScriptLocal(thread, 20412).As<int*>() = 12;
+					*ScriptLocal(thread, 20412).At(1740).At(0, 1).As<int*>() = 150;
+					*ScriptLocal(thread, 20412).At(1062).As<int*>() = 5;
+					*ScriptLocal(thread, 29326).At(0, 1).As<int*>() = 99999;
+					*ScriptLocal(thread, 32785).At(0, 294).At(68).As<int*>() = 99999;
+				}
+			}
+		};
+
+		static SetCuts _DoomsdayHeistSetCuts{"doomsdayheistsetcuts", "设置分成", "设置抢劫分成"};
+		static ForceReady _DoomsdayHeistForceReady{"doomsdayheistforceready", "强制准备", "强制所有玩家准备"};
+		static Setup _DoomsdayHeistSetup{"doomsdayheistsetup", "准备任务", "设置末日抢劫任务"};
+		static SkipHacking _DoomsdayHeistSkipHacking{"doomsdayheistskiphacking", "跳过黑客", "跳过黑客环节"};
+		static InstantFinish _DoomsdayHeistInstantFinish{"doomsdayheistinstantfinish", "立即完成", "立即通过抢劫任务"};
+		static InstantFinishAct3 _DoomsdayHeistInstantFinishAct3{"doomsdayheistinstantfinishact3", "立即完成（第三幕）", "立即通过末日将至第三幕"};
+	}
+}

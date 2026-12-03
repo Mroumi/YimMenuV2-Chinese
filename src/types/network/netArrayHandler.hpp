@@ -1,1 +1,15 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAibmV0QXJyYXlIYW5kbGVyQmFzZS5ocHAiDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3MgbmV0QXJyYXlIYW5kbGVyIDogcHVibGljIG5ldEFycmF5SGFuZGxlckJhc2UNCgl7DQoJcHVibGljOg0KCQluZXRTeW5jRWxlbWVudCogbV9BcnJheTsgICAgICAgICAgIC8vIDB4MTA4DQoJCW5ldFN5bmNFbGVtZW50IG1fRXh0cmFjdGVkRWxlbWVudDsgLy8gMHgxMTANCgkJdWludDhfdCBfbV9wYWQ0WzB4MjVdOyAgICAgICAgICAgICAvLyAweDEyMA0KCQljaGFyIG1fRmxhZ3M7ICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MTQ1DQoJfTsNCglzdGF0aWNfYXNzZXJ0KHNpemVvZihuZXRBcnJheUhhbmRsZXIpID09IDB4MTQ4KTsNCn0=
+#pragma once
+#include "netArrayHandlerBase.hpp"
+
+namespace rage
+{
+	class netArrayHandler : public netArrayHandlerBase
+	{
+	public:
+		netSyncElement* m_Array;           // 0x108
+		netSyncElement m_ExtractedElement; // 0x110
+		uint8_t _m_pad4[0x25];             // 0x120
+		char m_Flags;                      // 0x145
+	};
+	static_assert(sizeof(netArrayHandler) == 0x148);
+}

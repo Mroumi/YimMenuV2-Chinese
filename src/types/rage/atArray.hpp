@@ -1,1 +1,68 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlIDxpbml0aWFsaXplcl9saXN0Pg0KI2luY2x1ZGUgPG9zdHJlYW0+DQojaW5jbHVkZSA8dmVjdG9yPg0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJY2xhc3MgYXRBcnJheQ0KCXsNCglwdWJsaWM6DQoJCWF0QXJyYXkoKSA6DQoJCSAgICBtX0RhdGEobnVsbHB0ciksDQoJCSAgICBtX1NpemUoMCksDQoJCSAgICBtX0NhcGFjaXR5KDApDQoJCXsNCgkJfQ0KDQoJCVQqIGJlZ2luKCkgY29uc3QNCgkJew0KCQkJcmV0dXJuICZtX0RhdGFbMF07DQoJCX0NCg0KCQlUKiBlbmQoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gJm1fRGF0YVttX1NpemVdOw0KCQl9DQoNCgkJVCogZGF0YSgpIGNvbnN0DQoJCXsNCgkJCXJldHVybiBtX0RhdGE7DQoJCX0NCg0KCQlzdGQ6OnVpbnQxNl90IHNpemUoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gbV9TaXplOw0KCQl9DQoNCgkJc3RkOjp1aW50MTZfdCBjYXBhY2l0eSgpIGNvbnN0DQoJCXsNCgkJCXJldHVybiBtX0NhcGFjaXR5Ow0KCQl9DQoNCgkJVCYgb3BlcmF0b3JbXShzdGQ6OnVpbnQxNl90IGluZGV4KSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gbV9EYXRhW2luZGV4XTsNCgkJfQ0KDQoJCWJvb2wgY29udGFpbnMoVCBjb21wYXJhdG9yKQ0KCQl7DQoJCQlmb3IgKGF1dG8gaXRlcl92YWx1ZSA6IHRoaXMpDQoJCQl7DQoJCQkJaWYgKGl0ZXJfdmFsdWUgPT0gY29tcGFyYXRvcikNCgkJCQl7DQoJCQkJCXJldHVybiB0cnVlOw0KCQkJCX0NCgkJCX0NCgkJCXJldHVybiBmYWxzZTsNCgkJfQ0KDQoJcHVibGljOg0KCQlUKiBtX0RhdGE7DQoJCXN0ZDo6dWludDE2X3QgbV9TaXplOw0KCQlzdGQ6OnVpbnQxNl90IG1fQ2FwYWNpdHk7IC8vIGluY2x1ZGVzIGl0ZW1zIGFsbG9jYXRlZCBkdWUgdG8gcmVzZXJ2YXRpb25zIGFuZCBhbGlnbm1lbnQNCgl9Ow0KCXN0YXRpY19hc3NlcnQoc2l6ZW9mKHJhZ2U6OmF0QXJyYXk8c3RkOjp1aW50MzJfdD4pID09IDB4MTAsICJyYWdlOjphdEFycmF5IGlzIG5vdCBwcm9wZXJseSBzaXplZCIpOw0KfQ==
+#pragma once
+#include <cstdint>
+#include <initializer_list>
+#include <ostream>
+#include <vector>
+
+namespace rage
+{
+	template<typename T>
+	class atArray
+	{
+	public:
+		atArray() :
+		    m_Data(nullptr),
+		    m_Size(0),
+		    m_Capacity(0)
+		{
+		}
+
+		T* begin() const
+		{
+			return &m_Data[0];
+		}
+
+		T* end() const
+		{
+			return &m_Data[m_Size];
+		}
+
+		T* data() const
+		{
+			return m_Data;
+		}
+
+		std::uint16_t size() const
+		{
+			return m_Size;
+		}
+
+		std::uint16_t capacity() const
+		{
+			return m_Capacity;
+		}
+
+		T& operator[](std::uint16_t index) const
+		{
+			return m_Data[index];
+		}
+
+		bool contains(T comparator)
+		{
+			for (auto iter_value : this)
+			{
+				if (iter_value == comparator)
+				{
+					return true;
+				}
+			}
+			return false;
+		}
+
+	public:
+		T* m_Data;
+		std::uint16_t m_Size;
+		std::uint16_t m_Capacity; // includes items allocated due to reservations and alignment
+	};
+	static_assert(sizeof(rage::atArray<std::uint32_t>) == 0x10, "rage::atArray is not properly sized");
+}

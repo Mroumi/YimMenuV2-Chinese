@@ -1,1 +1,33 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L3R5cGVzLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvVGltZXIuaHBwIg0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCWNsYXNzIHNjclRocmVhZDsNCn0NCg0Kc3RydWN0IFN0YW5kYXJkVGltZVRyaWFsRGF0YQ0Kew0KCVNDUl9WRUMzIFN0YXJ0Q29vcmRzOyAvLyAwDQoJU0NSX1ZFQzMgRW5kQ29vcmRzOyAvLyA0DQoJU0NSX0ZMT0FUIFN0YXJ0SGVhZGluZzsgLy8gNQ0KCVNDUl9GTE9BVCBFbmRIZWFkaW5nOyAvLyA2DQoJU0NSX1ZFQzMgdlN0YXJ0RGlyZWN0aW9uOyAvLyA3DQoJU0NSX0lOVCBMb2NhdGlvbjsgLy8gMTENCglTQ1JfSU5UIEZsYWdzOyAvLyAxMg0KCVRJTUVSIFRpbWVyMTsgLy8gMTMNCglUSU1FUiBUaW1lcjI7IC8vIDE1DQoJVElNRVIgVGltZXIzOyAvLyAxNw0KCVRJTUVSIFRpbWVyNDsgLy8gMTkNCglCTElQX0lOREVYIFZlaEJsaXBJbmRleDsgLy8gMjENCglWRUhJQ0xFX0lOREVYIFZlaGljbGVJbmRleDsgLy8gMjINCglTQ1JfSU5UIFJldHVyblRvVmVoaWNsZVRpbWU7IC8vIDIzDQoJU0NSX0lOVCBQYXJUaW1lOyAvLyAyNA0KCVNDUl9JTlQgUGVyc29uYWxCZXN0OyAvLyAyNQ0KCUJMSVBfSU5ERVggVHJpYWxCbGlwSW5kZXg7IC8vIDI2DQoJdWludDY0X3QgUEFEXzAwMjdbMjNdOyAvLyAyNw0KDQoJc3RhdGljIFN0YW5kYXJkVGltZVRyaWFsRGF0YSogR2V0KHJhZ2U6OnNjclRocmVhZCogdGhyZWFkKTsNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihTdGFuZGFyZFRpbWVUcmlhbERhdGEpID09IDUwICogOCk7
+#pragma once
+#include "types/script/types.hpp"
+#include "types/script/Timer.hpp"
+
+namespace rage
+{
+	class scrThread;
+}
+
+struct StandardTimeTrialData
+{
+	SCR_VEC3 StartCoords; // 0
+	SCR_VEC3 EndCoords; // 4
+	SCR_FLOAT StartHeading; // 5
+	SCR_FLOAT EndHeading; // 6
+	SCR_VEC3 vStartDirection; // 7
+	SCR_INT Location; // 11
+	SCR_INT Flags; // 12
+	TIMER Timer1; // 13
+	TIMER Timer2; // 15
+	TIMER Timer3; // 17
+	TIMER Timer4; // 19
+	BLIP_INDEX VehBlipIndex; // 21
+	VEHICLE_INDEX VehicleIndex; // 22
+	SCR_INT ReturnToVehicleTime; // 23
+	SCR_INT ParTime; // 24
+	SCR_INT PersonalBest; // 25
+	BLIP_INDEX TrialBlipIndex; // 26
+	uint64_t PAD_0027[23]; // 27
+
+	static StandardTimeTrialData* Get(rage::scrThread* thread);
+};
+static_assert(sizeof(StandardTimeTrialData) == 50 * 8);

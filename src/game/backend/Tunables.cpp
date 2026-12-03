@@ -1,1 +1,211 @@
-I2luY2x1ZGUgIlR1bmFibGVzLmhwcCINCiNpbmNsdWRlICJjb3JlL2ZpbGVtZ3IvRmlsZU1nci5ocHAiDQojaW5jbHVkZSAiY29yZS9tZW1vcnkvTW9kdWxlTWdyLmhwcCINCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvU2NyaXB0TWdyLmhwcCINCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvTmF0aXZlSG9va3MuaHBwIg0KI2luY2x1ZGUgImdhbWUvZ3RhL2RhdGEvU3RhY2tTaXplcy5ocHAiDQojaW5jbHVkZSAiZ2FtZS9ndGEvTmF0aXZlcy5ocHAiDQojaW5jbHVkZSAiZ2FtZS9ndGEvU2NyaXB0cy5ocHAiDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L3NjclByb2dyYW0uaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCXN0cnVjdCBUVU5BQkxFU19MQVVOQ0hfREFUQQ0KCXsNCgkJU0NSX0lOVCBDb250ZXh0Ow0KCQlTQ1JfSU5UIENvbnRlbnRNb2RpZmllcjsNCgl9Ow0KCXN0YXRpY19hc3NlcnQoc2l6ZW9mKFRVTkFCTEVTX0xBVU5DSF9EQVRBKSA9PSAyICogOCk7DQoNCglzdGF0aWMgdm9pZCBUdW5hYmxlc1dhaXRIb29rKHJhZ2U6OnNjck5hdGl2ZUNhbGxDb250ZXh0KiBzcmMpDQoJew0KCQlpZiAoVHVuYWJsZXM6OkNhY2hpbmdUdW5hYmxlcygpKQ0KCQkJcmV0dXJuOw0KDQoJCUJVSUxUSU46OldBSVQoc3JjLT5HZXRBcmc8aW50PigwKSk7DQoJfQ0KDQoJc3RhdGljIHZvaWQgVHVuYWJsZXNHZXRJbnRIb29rKHJhZ2U6OnNjck5hdGl2ZUNhbGxDb250ZXh0KiBzcmMpDQoJew0KCQlpZiAoVHVuYWJsZXM6OkNhY2hpbmdUdW5hYmxlcygpKQ0KCQl7DQoJCQlUdW5hYmxlczo6QWRkSnVua1ZhbHVlKFR1bmFibGVzOjpHZXRDdXJyZW50SnVua1ZhbCgpLCBzcmMtPkdldEFyZzxIYXNoPigwKSk7DQoJCQlzcmMtPlNldFJldHVyblZhbHVlPGludD4oVHVuYWJsZXM6OkluY3JlbWVudEp1bmtWYWwoKSk7DQoJCQlyZXR1cm47DQoJCX0NCg0KCQlzcmMtPlNldFJldHVyblZhbHVlPGludD4oTkVUV09SSzo6X05FVFdPUktfR0VUX1RVTkFCTEVTX1JFR0lTVFJBVElPTl9JTlQoc3JjLT5HZXRBcmc8SGFzaD4oMCksIHNyYy0+R2V0QXJnPGludD4oMSkpKTsNCgl9DQoNCglzdGF0aWMgdm9pZCBUdW5hYmxlc0dldEJvb2xIb29rKHJhZ2U6OnNjck5hdGl2ZUNhbGxDb250ZXh0KiBzcmMpDQoJew0KCQlpZiAoVHVuYWJsZXM6OkNhY2hpbmdUdW5hYmxlcygpKQ0KCQl7DQoJCQlUdW5hYmxlczo6QWRkSnVua1ZhbHVlKFR1bmFibGVzOjpHZXRDdXJyZW50SnVua1ZhbCgpLCBzcmMtPkdldEFyZzxIYXNoPigwKSk7DQoJCQlzcmMtPlNldFJldHVyblZhbHVlPGludD4oVHVuYWJsZXM6OkluY3JlbWVudEp1bmtWYWwoKSk7DQoJCQlyZXR1cm47DQoJCX0NCg0KCQlzcmMtPlNldFJldHVyblZhbHVlPEJPT0w+KE5FVFdPUks6Ol9ORVRXT1JLX0dFVF9UVU5BQkxFU19SRUdJU1RSQVRJT05fQk9PTChzcmMtPkdldEFyZzxIYXNoPigwKSwgc3JjLT5HZXRBcmc8Qk9PTD4oMSkpKTsNCgl9DQoNCglzdGF0aWMgdm9pZCBUdW5hYmxlc0dldEZsb2F0SG9vayhyYWdlOjpzY3JOYXRpdmVDYWxsQ29udGV4dCogc3JjKQ0KCXsNCgkJaWYgKFR1bmFibGVzOjpDYWNoaW5nVHVuYWJsZXMoKSkNCgkJew0KCQkJVHVuYWJsZXM6OkFkZEp1bmtWYWx1ZShUdW5hYmxlczo6R2V0Q3VycmVudEp1bmtWYWwoKSwgc3JjLT5HZXRBcmc8SGFzaD4oMCkpOw0KCQkJc3JjLT5TZXRSZXR1cm5WYWx1ZTxpbnQ+KFR1bmFibGVzOjpJbmNyZW1lbnRKdW5rVmFsKCkpOw0KCQkJcmV0dXJuOw0KCQl9DQoNCgkJc3JjLT5TZXRSZXR1cm5WYWx1ZTxmbG9hdD4oTkVUV09SSzo6X05FVFdPUktfR0VUX1RVTkFCTEVTX1JFR0lTVFJBVElPTl9GTE9BVChzcmMtPkdldEFyZzxIYXNoPigwKSwgc3JjLT5HZXRBcmc8ZmxvYXQ+KDEpKSk7DQoJfQ0KDQoJVHVuYWJsZXM6OlR1bmFibGVzKCkgOg0KCSAgICBtX0NhY2hlRmlsZShGaWxlTWdyOjpHZXRQcm9qZWN0RmlsZSgiLi90dW5hYmxlcy5iaW4iKSkNCgl7DQoJfQ0KDQoJdm9pZCBUdW5hYmxlczo6UnVuU2NyaXB0SW1wbCgpDQoJew0KCQlOYXRpdmVIb29rczo6QWRkSG9vaygidHVuZWFibGVzX3Byb2Nlc3NpbmciX0osIE5hdGl2ZUluZGV4OjpXQUlULCAmVHVuYWJsZXNXYWl0SG9vayk7DQoJCU5hdGl2ZUhvb2tzOjpBZGRIb29rKCJ0dW5lYWJsZXNfcHJvY2Vzc2luZyJfSiwgTmF0aXZlSW5kZXg6Ol9ORVRXT1JLX0dFVF9UVU5BQkxFU19SRUdJU1RSQVRJT05fSU5ULCAmVHVuYWJsZXNHZXRJbnRIb29rKTsNCgkJTmF0aXZlSG9va3M6OkFkZEhvb2soInR1bmVhYmxlc19wcm9jZXNzaW5nIl9KLCBOYXRpdmVJbmRleDo6X05FVFdPUktfR0VUX1RVTkFCTEVTX1JFR0lTVFJBVElPTl9CT09MLCAmVHVuYWJsZXNHZXRCb29sSG9vayk7DQoJCU5hdGl2ZUhvb2tzOjpBZGRIb29rKCJ0dW5lYWJsZXNfcHJvY2Vzc2luZyJfSiwgTmF0aXZlSW5kZXg6Ol9ORVRXT1JLX0dFVF9UVU5BQkxFU19SRUdJU1RSQVRJT05fRkxPQVQsICZUdW5hYmxlc0dldEZsb2F0SG9vayk7DQoNCgkJd2hpbGUgKHRydWUpDQoJCXsNCgkJCVNjcmlwdE1ncjo6WWllbGQoKTsNCg0KCQkJbV9DYWNoZUZpbGUuTG9hZCgpOw0KDQoJCQlpZiAobV9DYWNoZUZpbGUuVXBUb0RhdGUoTW9kdWxlTWdyLkdldCgiR1RBNV9FbmhhbmNlZC5leGUiX0opLT5HZXROdEhlYWRlcigpLT5GaWxlSGVhZGVyLlRpbWVEYXRlU3RhbXApKQ0KCQkJew0KCQkJCW1fTG9hZGluZyA9IHRydWU7DQoJCQkJTG9hZCgpOw0KCQkJfQ0KDQoJCQlpZiAobV9Jbml0aWFsaXplZCB8fCBtX0xvYWRpbmcpDQoJCQkJcmV0dXJuOw0KDQoJCQlpZiAoIW1fU2NyaXB0U3RhcnRlZCAmJiBTQ1JJUFQ6OkdFVF9OVU1CRVJfT0ZfVEhSRUFEU19SVU5OSU5HX1RIRV9TQ1JJUFRfV0lUSF9USElTX0hBU0goInR1bmVhYmxlc19wcm9jZXNzaW5nIl9KKSA+IDApDQoJCQkJY29udGludWU7DQoNCgkJCWlmICghbV9TY3JpcHRTdGFydGVkKQ0KCQkJew0KCQkJCS8vIFdhaXQgZm9yIHJlcXVpcmVkIGdsb2JhbCBibG9ja3MgdG8gYmUgbG9hZGVkDQoJCQkJaWYgKFNDUklQVDo6R0VUX05VTUJFUl9PRl9USFJFQURTX1JVTk5JTkdfVEhFX1NDUklQVF9XSVRIX1RISVNfSEFTSCgic3RhcnR1cCJfSikgPiAwKQ0KCQkJCQljb250aW51ZTsNCg0KCQkJCVNDUklQVDo6UkVRVUVTVF9TQ1JJUFRfV0lUSF9OQU1FX0hBU0goInR1bmVhYmxlc19wcm9jZXNzaW5nIl9KKTsNCgkJCQlTQ1JJUFQ6OlJFUVVFU1RfU0NSSVBUX1dJVEhfTkFNRV9IQVNIKCJ0dW5hYmxlc19yZWdpc3RyYXRpb24iX0opOw0KDQoJCQkJaWYgKGF1dG8gcHJvZ3JhbSA9IFNjcmlwdHM6OkZpbmRTY3JpcHRQcm9ncmFtKCJ0dW5hYmxlc19yZWdpc3RyYXRpb24iX0opOyBwcm9ncmFtICYmIFNDUklQVDo6SEFTX1NDUklQVF9XSVRIX05BTUVfSEFTSF9MT0FERUQoInR1bmVhYmxlc19wcm9jZXNzaW5nIl9KKSAmJiBTQ1JJUFQ6OkhBU19TQ1JJUFRfV0lUSF9OQU1FX0hBU0hfTE9BREVEKCJ0dW5hYmxlc19yZWdpc3RyYXRpb24iX0opKQ0KCQkJCXsNCgkJCQkJbV9OdW1UdW5hYmxlcyA9IHByb2dyYW0tPm1fR2xvYmFsQ291bnQgLSBUVU5BQkxFX0JBU0VfQUREUkVTUzsNCg0KCQkJCQlUVU5BQkxFU19MQVVOQ0hfREFUQSBhcmdzOw0KCQkJCQlhcmdzLkNvbnRleHQgPSA2OyAgICAgICAgICAvLyBCQVNFX0dMT0JBTFMNCgkJCQkJYXJncy5Db250ZW50TW9kaWZpZXIgPSAyNzsgLy8gTVBfRk1fUkFORE9NDQoJCQkJCWlmICghQlVJTFRJTjo6U1RBUlRfTkVXX1NDUklQVF9XSVRIX05BTUVfSEFTSF9BTkRfQVJHUygidHVuZWFibGVzX3Byb2Nlc3NpbmciX0osICZhcmdzLCBTQ1JfU0laRU9GKGFyZ3MpLCBzdGF0aWNfY2FzdDxpbnQ+KGVTdGFja1NpemVzOjpERUZBVUxUKSkpDQoJCQkJCXsNCgkJCQkJCUxPRyhGQVRBTCkgPDwgIkZhaWxlZCB0byBzdGFydCB0dW5lYWJsZXNfcHJvY2Vzc2luZy4gQ2Fubm90IGNhY2hlIHR1bmFibGVzLiI7DQoJCQkJCQlyZXR1cm47DQoJCQkJCX0NCg0KCQkJCQltX1R1bmFibGVzQmFja3VwID0gc3RkOjptYWtlX3VuaXF1ZTxzdGQ6OnVpbnQ2NF90W10+KG1fTnVtVHVuYWJsZXMpOw0KCQkJCQlzdGQ6Om1lbWNweShtX1R1bmFibGVzQmFja3VwLmdldCgpLCBTY3JpcHRHbG9iYWwoVFVOQUJMRV9CQVNFX0FERFJFU1MpLkFzPHZvaWQqPigpLCBtX051bVR1bmFibGVzICogOCk7DQoNCgkJCQkJU0NSSVBUOjpTRVRfU0NSSVBUX1dJVEhfTkFNRV9IQVNIX0FTX05PX0xPTkdFUl9ORUVERUQoInR1bmVhYmxlc19wcm9jZXNzaW5nIl9KKTsNCgkJCQkJU0NSSVBUOjpTRVRfU0NSSVBUX1dJVEhfTkFNRV9IQVNIX0FTX05PX0xPTkdFUl9ORUVERUQoInR1bmFibGVzX3JlZ2lzdHJhdGlvbiJfSik7DQoJCQkJCW1fU2NyaXB0U3RhcnRlZCA9IHRydWU7DQoJCQkJfQ0KCQkJfQ0KCQkJZWxzZQ0KCQkJew0KCQkJCWlmIChTQ1JJUFQ6OkdFVF9OVU1CRVJfT0ZfVEhSRUFEU19SVU5OSU5HX1RIRV9TQ1JJUFRfV0lUSF9USElTX0hBU0goInR1bmVhYmxlc19wcm9jZXNzaW5nIl9KKSA9PSAwKQ0KCQkJCXsNCgkJCQkJZm9yIChpbnQgaSA9IDA7IGkgPCBtX051bVR1bmFibGVzOyBpKyspDQoJCQkJCXsNCgkJCQkJCWF1dG8gdmFsdWUgPSAqU2NyaXB0R2xvYmFsKFRVTkFCTEVfQkFTRV9BRERSRVNTKS5BdChpKS5BczxpbnQqPigpOw0KCQkJCQkJaWYgKGF1dG8gaXQgPSBtX0p1bmtWYWx1ZXMuZmluZCh2YWx1ZSk7IGl0ICE9IG1fSnVua1ZhbHVlcy5lbmQoKSkNCgkJCQkJCXsNCgkJCQkJCQltX1R1bmFibGVzLmVtcGxhY2UoaXQtPnNlY29uZCwgVFVOQUJMRV9CQVNFX0FERFJFU1MgKyBpKTsNCgkJCQkJCX0NCgkJCQkJfQ0KDQoJCQkJCXN0ZDo6bWVtY3B5KFNjcmlwdEdsb2JhbChUVU5BQkxFX0JBU0VfQUREUkVTUykuQXM8dm9pZCo+KCksIG1fVHVuYWJsZXNCYWNrdXAuZ2V0KCksIG1fTnVtVHVuYWJsZXMgKiA4KTsNCg0KCQkJCQlpZiAobV9UdW5hYmxlcy5zaXplKCkgPT0gMCkNCgkJCQkJew0KCQkJCQkJTE9HKEZBVEFMKSA8PCAiRmFpbGVkIHRvIGNhY2hlIHR1bmFibGVzLiI7DQoJCQkJCQlyZXR1cm47DQoJCQkJCX0NCg0KCQkJCQlMT0coSU5GTykgPDwgIlNhdmluZyAiIDw8IG1fVHVuYWJsZXMuc2l6ZSgpIDw8ICIgdHVuYWJsZXMgdG8gY2FjaGUuIjsNCgkJCQkJU2F2ZSgpOw0KDQoJCQkJCW1fU2NyaXB0U3RhcnRlZCA9IGZhbHNlOw0KCQkJCQltX1R1bmFibGVzQmFja3VwLnJlbGVhc2UoKTsNCgkJCQkJbV9KdW5rVmFsdWVzLmNsZWFyKCk7DQoJCQkJCW1fSW5pdGlhbGl6ZWQgPSB0cnVlOw0KCQkJCX0NCgkJCX0NCgkJfQ0KCX0NCg0KCXZvaWQgVHVuYWJsZXM6OlNhdmUoKQ0KCXsNCgkJYXV0byBkYXRhU2l6ZSA9IHNpemVvZihzdGQ6OnVpbnQzMl90KSArIHNpemVvZihUdW5hYmxlU2F2ZVN0cnVjdCkgKiBtX1R1bmFibGVzLnNpemUoKTsNCgkJYXV0byBkYXRhID0gc3RkOjptYWtlX3VuaXF1ZTx1aW50OF90W10+KGRhdGFTaXplKTsNCgkJYXV0byBkYXRhUHRyID0gZGF0YS5nZXQoKTsNCg0KCQkqKHN0ZDo6dWludDMyX3QqKWRhdGFQdHIgPSBtX1R1bmFibGVzLnNpemUoKTsNCgkJZGF0YVB0ciArPSBzaXplb2Yoc3RkOjp1aW50MzJfdCk7DQoNCgkJZm9yIChhdXRvJiBbaGFzaCwgdmFsXSA6IG1fVHVuYWJsZXMpDQoJCXsNCgkJCWF1dG8gc2F2ZVN0cnVjdCA9IChUdW5hYmxlU2F2ZVN0cnVjdCopZGF0YVB0cjsNCgkJCXNhdmVTdHJ1Y3QtPm1fSGFzaCA9IGhhc2g7DQoJCQlzYXZlU3RydWN0LT5tX09mZnNldCA9IHZhbDsNCgkJCWRhdGFQdHIgKz0gc2l6ZW9mKFR1bmFibGVTYXZlU3RydWN0KTsNCgkJfQ0KDQoJCW1fQ2FjaGVGaWxlLlNldEhlYWRlclZlcnNpb24oTW9kdWxlTWdyLkdldCgiR1RBNV9FbmhhbmNlZC5leGUiX0opLT5HZXROdEhlYWRlcigpLT5GaWxlSGVhZGVyLlRpbWVEYXRlU3RhbXApOw0KCQltX0NhY2hlRmlsZS5TZXREYXRhKHN0ZDo6bW92ZShkYXRhKSwgZGF0YVNpemUpOw0KCQltX0NhY2hlRmlsZS5Xcml0ZSgpOw0KCX0NCg0KCXZvaWQgVHVuYWJsZXM6OkxvYWQoKQ0KCXsNCgkJYXV0byBkYXRhID0gbV9DYWNoZUZpbGUuRGF0YSgpOw0KDQoJCWF1dG8gbnVtVHVuYWJsZXMgPSAqKHN0ZDo6dWludDMyX3QqKWRhdGE7DQoJCWRhdGEgKz0gc2l6ZW9mKHN0ZDo6dWludDMyX3QpOw0KDQoJCWZvciAoaW50IGkgPSAwOyBpIDwgbnVtVHVuYWJsZXM7IGkrKykNCgkJew0KCQkJYXV0byBzYXZlU3RydWN0ID0gKFR1bmFibGVTYXZlU3RydWN0KilkYXRhOw0KCQkJbV9UdW5hYmxlcy5lbXBsYWNlKHNhdmVTdHJ1Y3QtPm1fSGFzaCwgc2F2ZVN0cnVjdC0+bV9PZmZzZXQpOw0KCQkJZGF0YSArPSBzaXplb2YoVHVuYWJsZVNhdmVTdHJ1Y3QpOw0KCQl9DQoNCgkJbV9Jbml0aWFsaXplZCA9IHRydWU7DQoJCW1fTG9hZGluZyA9IGZhbHNlOw0KDQoJCUxPRyhJTkZPKSA8PCAiTG9hZGVkICIgPDwgbV9UdW5hYmxlcy5zaXplKCkgPDwgIiB0dW5hYmxlcyBmcm9tIGNhY2hlLiI7DQoJfQ0KDQoJYm9vbCBUdW5hYmxlOjpJc1JlYWR5KCkNCgl7DQoJCWlmIChtX0dsb2JhbCkNCgkJCXJldHVybiBtX0dsb2JhbC0+Q2FuQWNjZXNzKCk7DQoNCgkJbV9HbG9iYWwgPSBUdW5hYmxlczo6R2V0VHVuYWJsZShtX0hhc2gpOw0KDQoJCWlmIChtX0dsb2JhbCkNCgkJCXJldHVybiBtX0dsb2JhbC0+Q2FuQWNjZXNzKCk7DQoNCgkJcmV0dXJuIGZhbHNlOw0KCX0NCn0=
+#include "Tunables.hpp"
+#include "core/filemgr/FileMgr.hpp"
+#include "core/memory/ModuleMgr.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "game/backend/NativeHooks.hpp"
+#include "game/gta/data/StackSizes.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/gta/Scripts.hpp"
+#include "types/script/scrProgram.hpp"
+
+namespace YimMenu
+{
+	struct TUNABLES_LAUNCH_DATA
+	{
+		SCR_INT Context;
+		SCR_INT ContentModifier;
+	};
+	static_assert(sizeof(TUNABLES_LAUNCH_DATA) == 2 * 8);
+
+	static void TunablesWaitHook(rage::scrNativeCallContext* src)
+	{
+		if (Tunables::CachingTunables())
+			return;
+
+		BUILTIN::WAIT(src->GetArg<int>(0));
+	}
+
+	static void TunablesGetIntHook(rage::scrNativeCallContext* src)
+	{
+		if (Tunables::CachingTunables())
+		{
+			Tunables::AddJunkValue(Tunables::GetCurrentJunkVal(), src->GetArg<Hash>(0));
+			src->SetReturnValue<int>(Tunables::IncrementJunkVal());
+			return;
+		}
+
+		src->SetReturnValue<int>(NETWORK::_NETWORK_GET_TUNABLES_REGISTRATION_INT(src->GetArg<Hash>(0), src->GetArg<int>(1)));
+	}
+
+	static void TunablesGetBoolHook(rage::scrNativeCallContext* src)
+	{
+		if (Tunables::CachingTunables())
+		{
+			Tunables::AddJunkValue(Tunables::GetCurrentJunkVal(), src->GetArg<Hash>(0));
+			src->SetReturnValue<int>(Tunables::IncrementJunkVal());
+			return;
+		}
+
+		src->SetReturnValue<BOOL>(NETWORK::_NETWORK_GET_TUNABLES_REGISTRATION_BOOL(src->GetArg<Hash>(0), src->GetArg<BOOL>(1)));
+	}
+
+	static void TunablesGetFloatHook(rage::scrNativeCallContext* src)
+	{
+		if (Tunables::CachingTunables())
+		{
+			Tunables::AddJunkValue(Tunables::GetCurrentJunkVal(), src->GetArg<Hash>(0));
+			src->SetReturnValue<int>(Tunables::IncrementJunkVal());
+			return;
+		}
+
+		src->SetReturnValue<float>(NETWORK::_NETWORK_GET_TUNABLES_REGISTRATION_FLOAT(src->GetArg<Hash>(0), src->GetArg<float>(1)));
+	}
+
+	Tunables::Tunables() :
+	    m_CacheFile(FileMgr::GetProjectFile("./tunables.bin"))
+	{
+	}
+
+	void Tunables::RunScriptImpl()
+	{
+		NativeHooks::AddHook("tuneables_processing"_J, NativeIndex::WAIT, &TunablesWaitHook);
+		NativeHooks::AddHook("tuneables_processing"_J, NativeIndex::_NETWORK_GET_TUNABLES_REGISTRATION_INT, &TunablesGetIntHook);
+		NativeHooks::AddHook("tuneables_processing"_J, NativeIndex::_NETWORK_GET_TUNABLES_REGISTRATION_BOOL, &TunablesGetBoolHook);
+		NativeHooks::AddHook("tuneables_processing"_J, NativeIndex::_NETWORK_GET_TUNABLES_REGISTRATION_FLOAT, &TunablesGetFloatHook);
+
+		while (true)
+		{
+			ScriptMgr::Yield();
+
+			m_CacheFile.Load();
+
+			if (m_CacheFile.UpToDate(ModuleMgr.Get("GTA5_Enhanced.exe"_J)->GetNtHeader()->FileHeader.TimeDateStamp))
+			{
+				m_Loading = true;
+				Load();
+			}
+
+			if (m_Initialized || m_Loading)
+				return;
+
+			if (!m_ScriptStarted && SCRIPT::GET_NUMBER_OF_THREADS_RUNNING_THE_SCRIPT_WITH_THIS_HASH("tuneables_processing"_J) > 0)
+				continue;
+
+			if (!m_ScriptStarted)
+			{
+				// Wait for required global blocks to be loaded
+				if (SCRIPT::GET_NUMBER_OF_THREADS_RUNNING_THE_SCRIPT_WITH_THIS_HASH("startup"_J) > 0)
+					continue;
+
+				SCRIPT::REQUEST_SCRIPT_WITH_NAME_HASH("tuneables_processing"_J);
+				SCRIPT::REQUEST_SCRIPT_WITH_NAME_HASH("tunables_registration"_J);
+
+				if (auto program = Scripts::FindScriptProgram("tunables_registration"_J); program && SCRIPT::HAS_SCRIPT_WITH_NAME_HASH_LOADED("tuneables_processing"_J) && SCRIPT::HAS_SCRIPT_WITH_NAME_HASH_LOADED("tunables_registration"_J))
+				{
+					m_NumTunables = program->m_GlobalCount - TUNABLE_BASE_ADDRESS;
+
+					TUNABLES_LAUNCH_DATA args;
+					args.Context = 6;          // BASE_GLOBALS
+					args.ContentModifier = 27; // MP_FM_RANDOM
+					if (!BUILTIN::START_NEW_SCRIPT_WITH_NAME_HASH_AND_ARGS("tuneables_processing"_J, &args, SCR_SIZEOF(args), static_cast<int>(eStackSizes::DEFAULT)))
+					{
+						LOG(FATAL) << "Failed to start tuneables_processing. Cannot cache tunables.";
+						return;
+					}
+
+					m_TunablesBackup = std::make_unique<std::uint64_t[]>(m_NumTunables);
+					std::memcpy(m_TunablesBackup.get(), ScriptGlobal(TUNABLE_BASE_ADDRESS).As<void*>(), m_NumTunables * 8);
+
+					SCRIPT::SET_SCRIPT_WITH_NAME_HASH_AS_NO_LONGER_NEEDED("tuneables_processing"_J);
+					SCRIPT::SET_SCRIPT_WITH_NAME_HASH_AS_NO_LONGER_NEEDED("tunables_registration"_J);
+					m_ScriptStarted = true;
+				}
+			}
+			else
+			{
+				if (SCRIPT::GET_NUMBER_OF_THREADS_RUNNING_THE_SCRIPT_WITH_THIS_HASH("tuneables_processing"_J) == 0)
+				{
+					for (int i = 0; i < m_NumTunables; i++)
+					{
+						auto value = *ScriptGlobal(TUNABLE_BASE_ADDRESS).At(i).As<int*>();
+						if (auto it = m_JunkValues.find(value); it != m_JunkValues.end())
+						{
+							m_Tunables.emplace(it->second, TUNABLE_BASE_ADDRESS + i);
+						}
+					}
+
+					std::memcpy(ScriptGlobal(TUNABLE_BASE_ADDRESS).As<void*>(), m_TunablesBackup.get(), m_NumTunables * 8);
+
+					if (m_Tunables.size() == 0)
+					{
+						LOG(FATAL) << "Failed to cache tunables.";
+						return;
+					}
+
+					LOG(INFO) << "Saving " << m_Tunables.size() << " tunables to cache.";
+					Save();
+
+					m_ScriptStarted = false;
+					m_TunablesBackup.release();
+					m_JunkValues.clear();
+					m_Initialized = true;
+				}
+			}
+		}
+	}
+
+	void Tunables::Save()
+	{
+		auto dataSize = sizeof(std::uint32_t) + sizeof(TunableSaveStruct) * m_Tunables.size();
+		auto data = std::make_unique<uint8_t[]>(dataSize);
+		auto dataPtr = data.get();
+
+		*(std::uint32_t*)dataPtr = m_Tunables.size();
+		dataPtr += sizeof(std::uint32_t);
+
+		for (auto& [hash, val] : m_Tunables)
+		{
+			auto saveStruct = (TunableSaveStruct*)dataPtr;
+			saveStruct->m_Hash = hash;
+			saveStruct->m_Offset = val;
+			dataPtr += sizeof(TunableSaveStruct);
+		}
+
+		m_CacheFile.SetHeaderVersion(ModuleMgr.Get("GTA5_Enhanced.exe"_J)->GetNtHeader()->FileHeader.TimeDateStamp);
+		m_CacheFile.SetData(std::move(data), dataSize);
+		m_CacheFile.Write();
+	}
+
+	void Tunables::Load()
+	{
+		auto data = m_CacheFile.Data();
+
+		auto numTunables = *(std::uint32_t*)data;
+		data += sizeof(std::uint32_t);
+
+		for (int i = 0; i < numTunables; i++)
+		{
+			auto saveStruct = (TunableSaveStruct*)data;
+			m_Tunables.emplace(saveStruct->m_Hash, saveStruct->m_Offset);
+			data += sizeof(TunableSaveStruct);
+		}
+
+		m_Initialized = true;
+		m_Loading = false;
+
+		LOG(INFO) << "Loaded " << m_Tunables.size() << " tunables from cache.";
+	}
+
+	bool Tunable::IsReady()
+	{
+		if (m_Global)
+			return m_Global->CanAccess();
+
+		m_Global = Tunables::GetTunable(m_Hash);
+
+		if (m_Global)
+			return m_Global->CanAccess();
+
+		return false;
+	}
+}

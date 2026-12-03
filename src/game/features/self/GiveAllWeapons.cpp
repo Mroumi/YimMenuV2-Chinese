@@ -1,1 +1,19 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9kYXRhL1dlYXBvbnMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCWNsYXNzIEdpdmVBbGxXZWFwb25zIDogcHVibGljIENvbW1hbmQKCXsKCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQl7CgkJCWZvciAoYXV0byB3ZWFwb24gOiBnX1dlYXBvbkhhc2hlcykKCQkJCVNlbGY6OkdldFBlZCgpLkdpdmVXZWFwb24od2VhcG9uKTsKCQl9Cgl9OwoKCXN0YXRpYyBHaXZlQWxsV2VhcG9ucyBfR2l2ZUFsbFdlYXBvbnN7ImdpdmVhbGx3ZWFwb25zIiwgIue7meS6iOaJgOacieatpuWZqCIsICLnu5nkvaDmiYDmnInmrablmagifTsKfQ==
+﻿#include "core/commands/Command.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/data/Weapons.hpp"
+
+namespace YimMenu::Features
+{
+	class GiveAllWeapons : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			for (auto weapon : g_WeaponHashes)
+				Self::GetPed().GiveWeapon(weapon);
+		}
+	};
+
+	static GiveAllWeapons _GiveAllWeapons{"giveallweapons", "给予所有武器", "给你所有武器"};
+}

@@ -1,1 +1,25 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiQ29tbWFuZC5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgSW50Q29tbWFuZCA6IHB1YmxpYyBDb21tYW5kDQoJew0KCXByb3RlY3RlZDoNCgkJdmlydHVhbCB2b2lkIE9uQ2hhbmdlKCkge307DQoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZTsNCgkJdmlydHVhbCB2b2lkIFNhdmVTdGF0ZShubG9obWFubjo6anNvbiYgdmFsdWUpIG92ZXJyaWRlOw0KCQl2aXJ0dWFsIHZvaWQgTG9hZFN0YXRlKG5sb2htYW5uOjpqc29uJiB2YWx1ZSkgb3ZlcnJpZGU7DQoNCgkJaW50IG1fU3RhdGUgPSAwOw0KCQlzdGQ6Om9wdGlvbmFsPGludD4gbV9NaW47DQoJCXN0ZDo6b3B0aW9uYWw8aW50PiBtX01heDsNCg0KCXB1YmxpYzoNCgkJSW50Q29tbWFuZChzdGQ6OnN0cmluZyBuYW1lLCBzdGQ6OnN0cmluZyBsYWJlbCwgc3RkOjpzdHJpbmcgZGVzY3JpcHRpb24sIHN0ZDo6b3B0aW9uYWw8aW50PiBtaW4gPSBzdGQ6Om51bGxvcHQsIHN0ZDo6b3B0aW9uYWw8aW50PiBtYXggPSBzdGQ6Om51bGxvcHQsIGludCBkZWZfdmFsID0gMCk7DQoJCWludCBHZXRTdGF0ZSgpOw0KCQl2b2lkIFNldFN0YXRlKGludCBzdGF0ZSk7DQoJCXN0ZDo6b3B0aW9uYWw8aW50PiBHZXRNaW5pbXVtKCk7DQoJCXN0ZDo6b3B0aW9uYWw8aW50PiBHZXRNYXhpbXVtKCk7DQoJfTsNCn0=
+#pragma once
+#include "Command.hpp"
+
+namespace YimMenu
+{
+	class IntCommand : public Command
+	{
+	protected:
+		virtual void OnChange() {};
+		virtual void OnCall() override;
+		virtual void SaveState(nlohmann::json& value) override;
+		virtual void LoadState(nlohmann::json& value) override;
+
+		int m_State = 0;
+		std::optional<int> m_Min;
+		std::optional<int> m_Max;
+
+	public:
+		IntCommand(std::string name, std::string label, std::string description, std::optional<int> min = std::nullopt, std::optional<int> max = std::nullopt, int def_val = 0);
+		int GetState();
+		void SetState(int state);
+		std::optional<int> GetMinimum();
+		std::optional<int> GetMaximum();
+	};
+}

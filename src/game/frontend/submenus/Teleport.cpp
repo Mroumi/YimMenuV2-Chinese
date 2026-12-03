@@ -1,1 +1,217 @@
-77u/I2luY2x1ZGUgIlRlbGVwb3J0LmhwcCIKCiNpbmNsdWRlICJjb3JlL2Zyb250ZW5kL05vdGlmaWNhdGlvbnMuaHBwIgojaW5jbHVkZSAiY29yZS9iYWNrZW5kL0ZpYmVyUG9vbC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2F2ZWRMb2NhdGlvbnMuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1NlbGYuaHBwIgojaW5jbHVkZSAiZ2FtZS9mcm9udGVuZC9pdGVtcy9JdGVtcy5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6U3VibWVudXMKewoJc3RhdGljIGZsb2F0IEdldERpc3RhbmNlRnJvbUxvY2F0aW9uKGNvbnN0IFNhdmVkTG9jYXRpb24mIHQpCgl7CgkJcmV0dXJuIHJhZ2U6OmZ2ZWN0b3IzKHQueCwgdC55LCB0LnopLkdldERpc3RhbmNlKFNlbGY6OkdldFBlZCgpLkdldFBvc2l0aW9uKCkpOwoJfQoKCXZvaWQgUmVuZGVyQ3VzdG9tVGVsZXBvcnQoKQoJewoJCUltR3VpOjpCZWdpbkdyb3VwKCk7CgkJc3RhdGljIHN0ZDo6c3RyaW5nIG5ld0xvY2F0aW9uTmFtZXt9OwoJCXN0YXRpYyBzdGQ6OnN0cmluZyBjYXRlZ29yeSA9ICJEZWZhdWx0IjsKCQlzdGF0aWMgU2F2ZWRMb2NhdGlvbiBsb2NhdGlvblRvRGVsZXRlOwoKCQlpZiAoIXN0ZDo6c3RyaW5nKGxvY2F0aW9uVG9EZWxldGUubmFtZSkuZW1wdHkoKSkKCQkJSW1HdWk6Ok9wZW5Qb3B1cCgiIyNkZWxldGVsb2NhdGlvbiIpOwoKCQlpZiAoSW1HdWk6OkJlZ2luUG9wdXBNb2RhbCgiIyNkZWxldGVsb2NhdGlvbiIsIG51bGxwdHIsIEltR3VpV2luZG93RmxhZ3NfTm9UaXRsZUJhciB8IEltR3VpV2luZG93RmxhZ3NfTm9SZXNpemUgfCBJbUd1aVdpbmRvd0ZsYWdzX05vTW92ZSkpCgkJewoJCQlJbUd1aTo6VGV4dCgiQXJlIHlvdSBzdXJlIHlvdSB3YW50IHRvIGRlbGV0ZSAlcz8iLCBsb2NhdGlvblRvRGVsZXRlLm5hbWUuZGF0YSgpKTsKCgkJCUltR3VpOjpTcGFjaW5nKCk7CgoJCQlpZiAoSW1HdWk6OkJ1dHRvbigi5pivIikpCgkJCXsKCQkJCVNhdmVkTG9jYXRpb25zOjpEZWxldGVTYXZlZExvY2F0aW9uKGNhdGVnb3J5LCBsb2NhdGlvblRvRGVsZXRlLm5hbWUpOwoJCQkJbG9jYXRpb25Ub0RlbGV0ZS5uYW1lID0gIiI7CgkJCQlJbUd1aTo6Q2xvc2VDdXJyZW50UG9wdXAoKTsKCQkJfQoJCQlJbUd1aTo6U2FtZUxpbmUoKTsKCQkJaWYgKEltR3VpOjpCdXR0b24oIuWQpiIpKQoJCQl7CgkJCQlsb2NhdGlvblRvRGVsZXRlLm5hbWUgPSAiIjsKCQkJCUltR3VpOjpDbG9zZUN1cnJlbnRQb3B1cCgpOwoJCQl9CgoJCQlJbUd1aTo6RW5kUG9wdXAoKTsKCQl9CgoJCUltR3VpOjpQdXNoSXRlbVdpZHRoKDMwMCk7CgkJSW5wdXRUZXh0V2l0aEhpbnQoIkNhdGVnb3J5IiwgIkNhdGVnb3J5IiwgJmNhdGVnb3J5KS5EcmF3KCk7CgoJCUltR3VpOjpQdXNoSXRlbVdpZHRoKDIwMCk7CgkJSW5wdXRUZXh0V2l0aEhpbnQoIkxvY2F0aW9uIE5hbWUiLCAiTmV3IGxvY2F0aW9uIiwgJm5ld0xvY2F0aW9uTmFtZSkuRHJhdygpOwoJCUltR3VpOjpQb3BJdGVtV2lkdGgoKTsKCgkJaWYgKEltR3VpOjpCdXR0b24oIuS/neWtmOW9k+WJjeS9jee9riIpKSAvLyBCdXR0b24gd2lkZ2V0IHN0aWxsIGNyYXNoZXMKCQl7CgkJCUZpYmVyUG9vbDo6UHVzaChbPV0gewoJCQkJaWYgKG5ld0xvY2F0aW9uTmFtZS5lbXB0eSgpKQoJCQkJewoJCQkJCU5vdGlmaWNhdGlvbnM6OlNob3coIkN1c3RvbSBUZWxlcG9ydCIsICJQbGVhc2UgZW50ZXIgYSB2YWxpZCBuYW1lIiwgTm90aWZpY2F0aW9uVHlwZTo6V2FybmluZyk7CgkJCQl9CgkJCQllbHNlIGlmIChTYXZlZExvY2F0aW9uczo6R2V0U2F2ZWRMb2NhdGlvbkJ5TmFtZShuZXdMb2NhdGlvbk5hbWUpKQoJCQkJewoJCQkJCU5vdGlmaWNhdGlvbnM6OlNob3coIkN1c3RvbSBUZWxlcG9ydCIsIHN0ZDo6Zm9ybWF0KCJMb2NhdGlvbiB3aXRoIG5hbWUge30gYWxyZWFkeSBleGlzdHMiLCBuZXdMb2NhdGlvbk5hbWUpKTsKCQkJCX0KCQkJCWVsc2UKCQkJCXsKCQkJCQlTYXZlZExvY2F0aW9uIHRlbGVwb3J0TG9jYXRpb247CgkJCQkJRW50aXR5IHRlbGVwb3J0RW50aXR5ID0gU2VsZjo6R2V0UGVkKCk7CgkJCQkJaWYgKGF1dG8gdmVoaWNsZSA9IFNlbGY6OkdldFZlaGljbGUoKSkKCQkJCQkJdGVsZXBvcnRFbnRpdHkgPSB2ZWhpY2xlOwoKCQkJCQlhdXRvIGNvb3JkcyA9IHRlbGVwb3J0RW50aXR5LkdldFBvc2l0aW9uKCk7CgkJCQkJdGVsZXBvcnRMb2NhdGlvbi5uYW1lID0gbmV3TG9jYXRpb25OYW1lOwoJCQkJCXRlbGVwb3J0TG9jYXRpb24ueCA9IGNvb3Jkcy54OwoJCQkJCXRlbGVwb3J0TG9jYXRpb24ueSA9IGNvb3Jkcy55OwoJCQkJCXRlbGVwb3J0TG9jYXRpb24ueiA9IGNvb3Jkcy56OwoJCQkJCXRlbGVwb3J0TG9jYXRpb24ueWF3ID0gdGVsZXBvcnRFbnRpdHkuR2V0SGVhZGluZygpOwoJCQkJCXRlbGVwb3J0TG9jYXRpb24ucGl0Y2ggPSAwLjBmOyAvLyB3aHkgZG8gd2UgbmVlZCBwaXRjaCBhbmQgcm9sbCBhbnl3YXk/CgkJCQkJdGVsZXBvcnRMb2NhdGlvbi5yb2xsID0gMC4wZjsKCQkJCQlTYXZlZExvY2F0aW9uczo6U2F2ZU5ld0xvY2F0aW9uKGNhdGVnb3J5LCB0ZWxlcG9ydExvY2F0aW9uKTsKCQkJCX0KCQkJfSk7CgkJfTsKCgoJCUltR3VpOjpTZXBhcmF0b3IoKTsKCgkJSW1HdWk6OlRleHQoIkRvdWJsZSBjbGljayB0byB0ZWxlcG9ydFxuU2hpZnQgY2xpY2sgdG8gZGVsZXRlIik7CgoJCUltR3VpOjpTcGFjaW5nKCk7CgoJCXN0YXRpYyBzdGQ6OnN0cmluZyBmaWx0ZXJ7fTsKCQlJbnB1dFRleHRXaXRoSGludCgiIyNmaWx0ZXIiLCAiU2VhcmNoIiwgJmZpbHRlcikuRHJhdygpOwoKCQlJbUd1aTo6QmVnaW5Hcm91cCgpOwoJCUltR3VpOjpUZXh0KCLnsbvliKsiKTsKCQlpZiAoSW1HdWk6OkJlZ2luTGlzdEJveCgiIyNjYXRlZ29yaWVzIiwgezIwMCwgLTF9KSkKCQl7CgkJCWZvciAoYXV0byYgbCA6IFNhdmVkTG9jYXRpb25zOjpHZXRBbGxTYXZlZExvY2F0aW9ucygpIHwgc3RkOjpyYW5nZXM6OnZpZXdzOjprZXlzKQoJCQl7CgkJCQlpZiAoSW1HdWk6OlNlbGVjdGFibGUobC5kYXRhKCksIGwgPT0gY2F0ZWdvcnkpKQoJCQkJewoJCQkJCWNhdGVnb3J5ID0gbDsKCQkJCX0KCgkJCQlpZiAoY2F0ZWdvcnkuZW1wdHkoKSkKCQkJCXsKCQkJCQljYXRlZ29yeSA9IGw7CgkJCQl9CgkJCX0KCQkJSW1HdWk6OkVuZExpc3RCb3goKTsKCQl9CgkJSW1HdWk6OkVuZEdyb3VwKCk7CgkJSW1HdWk6OlNhbWVMaW5lKCk7CgkJSW1HdWk6OkJlZ2luR3JvdXAoKTsKCQlJbUd1aTo6VGV4dCgi5L2N572uIik7CgkJaWYgKEltR3VpOjpCZWdpbkxpc3RCb3goIiMjc2F2ZWRfbG9jcyIsIHsyMDAsIC0xfSkpIC8vIE5lZWQgYXV0b21hdGljIGRpbWVuc2lvbnMgaW5zdGVhZCBvZiBoYXJkIGNvZGVkCgkJewoJCQlpZiAoU2F2ZWRMb2NhdGlvbnM6OkdldEFsbFNhdmVkTG9jYXRpb25zKCkuZmluZChjYXRlZ29yeSkgIT0gU2F2ZWRMb2NhdGlvbnM6OkdldEFsbFNhdmVkTG9jYXRpb25zKCkuZW5kKCkpCgkJCXsKCQkJCXN0ZDo6dmVjdG9yPFNhdmVkTG9jYXRpb24+IGN1cnJlbnRfbGlzdHt9OwoKCQkJCWlmICghZmlsdGVyLmVtcHR5KCkpCgkJCQkJY3VycmVudF9saXN0ID0gU2F2ZWRMb2NhdGlvbnM6OlNhdmVkTG9jYXRpb25zRmlsdGVyZWRMaXN0KGZpbHRlcik7CgkJCQllbHNlCgkJCQkJY3VycmVudF9saXN0ID0gU2F2ZWRMb2NhdGlvbnM6OkdldEFsbFNhdmVkTG9jYXRpb25zKCkuYXQoY2F0ZWdvcnkpOwoKCQkJCWZvciAoY29uc3QgYXV0byYgbCA6IGN1cnJlbnRfbGlzdCkKCQkJCXsKCQkJCQlpZiAoSW1HdWk6OlNlbGVjdGFibGUobC5uYW1lLmRhdGEoKSwgZmFsc2UsIEltR3VpU2VsZWN0YWJsZUZsYWdzX0FsbG93RG91YmxlQ2xpY2spKQoJCQkJCXsKCQkJCQkJaWYgKEdldEFzeW5jS2V5U3RhdGUoVktfU0hJRlQpICYgMHg4MDAwKQoJCQkJCQl7CgkJCQkJCQlsb2NhdGlvblRvRGVsZXRlID0gbDsKCQkJCQkJfQoJCQkJCQllbHNlCgkJCQkJCXsKCQkJCQkJCWlmIChJbUd1aTo6SXNNb3VzZURvdWJsZUNsaWNrZWQoMCkpCgkJCQkJCQl7CgkJCQkJCQkJRmliZXJQb29sOjpQdXNoKFtsXSB7CgkJCQkJCQkJCXJhZ2U6OmZ2ZWN0b3IzIGxfID0ge2wueCwgbC55LCBsLnp9OwoJCQkJCQkJCQlTZWxmOjpHZXRQZWQoKS5UZWxlcG9ydFRvKGxfKTsKCQkJCQkJCQl9KTsKCQkJCQkJCX0KCQkJCQkJfQoJCQkJCX0KCgkJCQkJaWYgKEltR3VpOjpJc0l0ZW1Ib3ZlcmVkKCkpCgkJCQkJewoJCQkJCQlJbUd1aTo6QmVnaW5Ub29sdGlwKCk7CgkJCQkJCWlmIChsLm5hbWUubGVuZ3RoKCkgPiAyNykKCQkJCQkJCUltR3VpOjpUZXh0KCIlcyIsIGwubmFtZS5kYXRhKCkpOwoJCQkJCQlJbUd1aTo6VGV4dCgiRGlzdGFuY2U6ICVmIiwgR2V0RGlzdGFuY2VGcm9tTG9jYXRpb24obCkpOwoJCQkJCQlJbUd1aTo6RW5kVG9vbHRpcCgpOwoJCQkJCX0KCQkJCX0KCQkJfQoKCQkJSW1HdWk6OkVuZExpc3RCb3goKTsKCQl9CgoJCUltR3VpOjpFbmRHcm91cCgpOwoKCQlJbUd1aTo6RW5kR3JvdXAoKTsKCX0KCgl2b2lkIFJlbmRlckRpcmVjdGlvbmFsVHAoKQoJewoJCUZsb2F0Q29tbWFuZEl0ZW0oImRpcmVjdGlvbmFsdHBkaXN0YW5jZSJfSikuRHJhdygpOwoKCQlJbUd1aTo6QmVnaW5Hcm91cCgpOwoJCUNvbW1hbmRJdGVtKCJkaXJlY3Rpb25hbHRwZm9yd2FyZCJfSikuRHJhdygpOwoJCUNvbW1hbmRJdGVtKCJkaXJlY3Rpb25hbHRwYmFja3dhcmQiX0opLkRyYXcoKTsKCQlJbUd1aTo6RW5kR3JvdXAoKTsKCgkJSW1HdWk6OlNhbWVMaW5lKCk7CgoJCUltR3VpOjpCZWdpbkdyb3VwKCk7CgkJQ29tbWFuZEl0ZW0oImRpcmVjdGlvbmFsdHByaWdodCJfSikuRHJhdygpOwoJCUNvbW1hbmRJdGVtKCJkaXJlY3Rpb25hbHRwbGVmdCJfSikuRHJhdygpOwoJCUltR3VpOjpFbmRHcm91cCgpOwoKCQlJbUd1aTo6U2FtZUxpbmUoKTsKCgkJSW1HdWk6OkJlZ2luR3JvdXAoKTsKCQlDb21tYW5kSXRlbSgiZGlyZWN0aW9uYWx0cHVwIl9KKS5EcmF3KCk7CgkJQ29tbWFuZEl0ZW0oImRpcmVjdGlvbmFsdHBkb3duIl9KKS5EcmF3KCk7CgkJSW1HdWk6OkVuZEdyb3VwKCk7Cgl9CgoJVGVsZXBvcnQ6OlRlbGVwb3J0KCkgOgoJCSNkZWZpbmUgSUNPTl9GQV9URUxFUE9SVCAiXHhlZlx4OGZceDg1IgoJICAgIFN1Ym1lbnU6OlN1Ym1lbnUoIuS8oOmAgSIsIElDT05fRkFfVEVMRVBPUlQpCgl7CgkJYXV0byBtYWluID0gc3RkOjptYWtlX3NoYXJlZDxDYXRlZ29yeT4oIuS4u+iPnOWNlSIpOwoJCWF1dG8gbWlzY0dyb3VwID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuadgumhuSIpOwoKCQltaXNjR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb25kaXRpb25hbEl0ZW0+KCJhdXRvdHB0b3dheXBvaW50Il9KLCBzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigidHB0b3dheXBvaW50Il9KKSwgdHJ1ZSkpOwoJCW1pc2NHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImF1dG90cHRvd2F5cG9pbnQiX0opKTsKCQltaXNjR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oInRwdG9vYmplY3RpdmUiX0opKTsKCQltaXNjR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxJbUd1aUl0ZW0+KFtdIHsKCQkJUmVuZGVyRGlyZWN0aW9uYWxUcCgpOwoJCX0pKTsKCgkJbWFpbi0+QWRkSXRlbShtaXNjR3JvdXApOwoKCQlhdXRvIGN1c3RvbXRlbGVwb3J0ID0gc3RkOjptYWtlX3NoYXJlZDxDYXRlZ29yeT4oIuW3suS/neWtmCIpOwoJCWN1c3RvbXRlbGVwb3J0LT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8SW1HdWlJdGVtPihbXSB7CgkJCVJlbmRlckN1c3RvbVRlbGVwb3J0KCk7CgkJfSkpOwoKCgkJQWRkQ2F0ZWdvcnkoc3RkOjptb3ZlKG1haW4pKTsKCQlBZGRDYXRlZ29yeShzdGQ6Om1vdmUoY3VzdG9tdGVsZXBvcnQpKTsKCX0KfQ==
+﻿#include "Teleport.hpp"
+
+#include "core/frontend/Notifications.hpp"
+#include "core/backend/FiberPool.hpp"
+#include "game/backend/SavedLocations.hpp"
+#include "game/backend/Self.hpp"
+#include "game/frontend/items/Items.hpp"
+
+namespace YimMenu::Submenus
+{
+	static float GetDistanceFromLocation(const SavedLocation& t)
+	{
+		return rage::fvector3(t.x, t.y, t.z).GetDistance(Self::GetPed().GetPosition());
+	}
+
+	void RenderCustomTeleport()
+	{
+		ImGui::BeginGroup();
+		static std::string newLocationName{};
+		static std::string category = "Default";
+		static SavedLocation locationToDelete;
+
+		if (!std::string(locationToDelete.name).empty())
+			ImGui::OpenPopup("##deletelocation");
+
+		if (ImGui::BeginPopupModal("##deletelocation", nullptr, ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_NoResize | ImGuiWindowFlags_NoMove))
+		{
+			ImGui::Text("Are you sure you want to delete %s?", locationToDelete.name.data());
+
+			ImGui::Spacing();
+
+			if (ImGui::Button("是"))
+			{
+				SavedLocations::DeleteSavedLocation(category, locationToDelete.name);
+				locationToDelete.name = "";
+				ImGui::CloseCurrentPopup();
+			}
+			ImGui::SameLine();
+			if (ImGui::Button("否"))
+			{
+				locationToDelete.name = "";
+				ImGui::CloseCurrentPopup();
+			}
+
+			ImGui::EndPopup();
+		}
+
+		ImGui::PushItemWidth(300);
+		InputTextWithHint("Category", "Category", &category).Draw();
+
+		ImGui::PushItemWidth(200);
+		InputTextWithHint("Location Name", "New location", &newLocationName).Draw();
+		ImGui::PopItemWidth();
+
+		if (ImGui::Button("保存当前位置")) // Button widget still crashes
+		{
+			FiberPool::Push([=] {
+				if (newLocationName.empty())
+				{
+					Notifications::Show("Custom Teleport", "Please enter a valid name", NotificationType::Warning);
+				}
+				else if (SavedLocations::GetSavedLocationByName(newLocationName))
+				{
+					Notifications::Show("Custom Teleport", std::format("Location with name {} already exists", newLocationName));
+				}
+				else
+				{
+					SavedLocation teleportLocation;
+					Entity teleportEntity = Self::GetPed();
+					if (auto vehicle = Self::GetVehicle())
+						teleportEntity = vehicle;
+
+					auto coords = teleportEntity.GetPosition();
+					teleportLocation.name = newLocationName;
+					teleportLocation.x = coords.x;
+					teleportLocation.y = coords.y;
+					teleportLocation.z = coords.z;
+					teleportLocation.yaw = teleportEntity.GetHeading();
+					teleportLocation.pitch = 0.0f; // why do we need pitch and roll anyway?
+					teleportLocation.roll = 0.0f;
+					SavedLocations::SaveNewLocation(category, teleportLocation);
+				}
+			});
+		};
+
+
+		ImGui::Separator();
+
+		ImGui::Text("Double click to teleport\nShift click to delete");
+
+		ImGui::Spacing();
+
+		static std::string filter{};
+		InputTextWithHint("##filter", "Search", &filter).Draw();
+
+		ImGui::BeginGroup();
+		ImGui::Text("类别");
+		if (ImGui::BeginListBox("##categories", {200, -1}))
+		{
+			for (auto& l : SavedLocations::GetAllSavedLocations() | std::ranges::views::keys)
+			{
+				if (ImGui::Selectable(l.data(), l == category))
+				{
+					category = l;
+				}
+
+				if (category.empty())
+				{
+					category = l;
+				}
+			}
+			ImGui::EndListBox();
+		}
+		ImGui::EndGroup();
+		ImGui::SameLine();
+		ImGui::BeginGroup();
+		ImGui::Text("位置");
+		if (ImGui::BeginListBox("##saved_locs", {200, -1})) // Need automatic dimensions instead of hard coded
+		{
+			if (SavedLocations::GetAllSavedLocations().find(category) != SavedLocations::GetAllSavedLocations().end())
+			{
+				std::vector<SavedLocation> current_list{};
+
+				if (!filter.empty())
+					current_list = SavedLocations::SavedLocationsFilteredList(filter);
+				else
+					current_list = SavedLocations::GetAllSavedLocations().at(category);
+
+				for (const auto& l : current_list)
+				{
+					if (ImGui::Selectable(l.name.data(), false, ImGuiSelectableFlags_AllowDoubleClick))
+					{
+						if (GetAsyncKeyState(VK_SHIFT) & 0x8000)
+						{
+							locationToDelete = l;
+						}
+						else
+						{
+							if (ImGui::IsMouseDoubleClicked(0))
+							{
+								FiberPool::Push([l] {
+									rage::fvector3 l_ = {l.x, l.y, l.z};
+									Self::GetPed().TeleportTo(l_);
+								});
+							}
+						}
+					}
+
+					if (ImGui::IsItemHovered())
+					{
+						ImGui::BeginTooltip();
+						if (l.name.length() > 27)
+							ImGui::Text("%s", l.name.data());
+						ImGui::Text("Distance: %f", GetDistanceFromLocation(l));
+						ImGui::EndTooltip();
+					}
+				}
+			}
+
+			ImGui::EndListBox();
+		}
+
+		ImGui::EndGroup();
+
+		ImGui::EndGroup();
+	}
+
+	void RenderDirectionalTp()
+	{
+		FloatCommandItem("directionaltpdistance"_J).Draw();
+
+		ImGui::BeginGroup();
+		CommandItem("directionaltpforward"_J).Draw();
+		CommandItem("directionaltpbackward"_J).Draw();
+		ImGui::EndGroup();
+
+		ImGui::SameLine();
+
+		ImGui::BeginGroup();
+		CommandItem("directionaltpright"_J).Draw();
+		CommandItem("directionaltpleft"_J).Draw();
+		ImGui::EndGroup();
+
+		ImGui::SameLine();
+
+		ImGui::BeginGroup();
+		CommandItem("directionaltpup"_J).Draw();
+		CommandItem("directionaltpdown"_J).Draw();
+		ImGui::EndGroup();
+	}
+
+	Teleport::Teleport() :
+		#define ICON_FA_TELEPORT "\xef\x8f\x85"
+	    Submenu::Submenu("传送", ICON_FA_TELEPORT)
+	{
+		auto main = std::make_shared<Category>("主菜单");
+		auto miscGroup = std::make_shared<Group>("杂项");
+
+		miscGroup->AddItem(std::make_shared<ConditionalItem>("autotptowaypoint"_J, std::make_shared<CommandItem>("tptowaypoint"_J), true));
+		miscGroup->AddItem(std::make_shared<BoolCommandItem>("autotptowaypoint"_J));
+		miscGroup->AddItem(std::make_shared<CommandItem>("tptoobjective"_J));
+		miscGroup->AddItem(std::make_shared<ImGuiItem>([] {
+			RenderDirectionalTp();
+		}));
+
+		main->AddItem(miscGroup);
+
+		auto customteleport = std::make_shared<Category>("已保存");
+		customteleport->AddItem(std::make_shared<ImGuiItem>([] {
+			RenderCustomTeleport();
+		}));
+
+
+		AddCategory(std::move(main));
+		AddCategory(std::move(customteleport));
+	}
+}

@@ -1,1 +1,141 @@
-77u/I2luY2x1ZGUgIk5ldHdvcmsuaHBwIgojaW5jbHVkZSAiY29yZS9iYWNrZW5kL0ZpYmVyUG9vbC5ocHAiCiNpbmNsdWRlICJjb3JlL2Zyb250ZW5kL05vdGlmaWNhdGlvbnMuaHBwIgojaW5jbHVkZSAiZ2FtZS9mcm9udGVuZC9pdGVtcy9JdGVtcy5ocHAiCiNpbmNsdWRlICJnYW1lL2Zyb250ZW5kL3N1Ym1lbnVzL05ldHdvcmsvU2F2ZWRQbGF5ZXJzLmhwcCIKI2luY2x1ZGUgImdhbWUvZnJvbnRlbmQvc3VibWVudXMvTmV0d29yay9SYW5kb21FdmVudHMuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvTmV0d29yay5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6U3VibWVudXMKewoJTmV0d29yazo6TmV0d29yaygpIDoKCQkjZGVmaW5lIElDT05fRkFfUk9VVEUgIlx4ZWZceDliXHhiZiIKCSAgICBTdWJtZW51OjpTdWJtZW51KCLnvZHnu5wiLCBJQ09OX0ZBX1JPVVRFKQoJewoJCS8vIFRPRE86IHRoaXMgbmVlZHMgYSByZXdvcmsKCQlhdXRvIHNlc3Npb24gPSBzdGQ6Om1ha2Vfc2hhcmVkPENhdGVnb3J5Pigi5oiY5bGAIik7CgkJYXV0byBqb2luR3JvdXAgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi5Yqg5YWlIik7CgkJYXV0byBib3VudHlHcm91cCA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLmgqzotY8iLCAxKTsKCQlhdXRvIHRveGljR3JvdXAgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi5oG25oSPIik7CgkJYXV0byB0ZWxlcG9ydEdyb3VwID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuS8oOmAgSIpOwoJCWF1dG8gdHJvbGxHcm91cCA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLmgbbmkJ4iKTsKCQlhdXRvIG1pc2NHcm91cCA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLmnYLpobkiKTsKCQlhdXRvIGVuaGFuY2VtZW50cyA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLlop7lvLoiKTsKCgkJYXV0byBqb2luU2Vzc2lvbiA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCIiLCAxKTsKCQlqb2luU2Vzc2lvbi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPExpc3RDb21tYW5kSXRlbT4oImpvaW5zZXNzaW9udHlwZSJfSiwgIuaImOWxgOexu+WeiyIpKTsKCQlqb2luU2Vzc2lvbi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiam9pbnNlc3Npb24iX0osICLliqDlhaUjI3Nlc3Npb24iKSk7CgoJCWpvaW5Hcm91cC0+QWRkSXRlbShqb2luU2Vzc2lvbik7CgkJam9pbkdyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8SW1HdWlJdGVtPihbXSB7CgkJCXN0YXRpYyBzdGQ6OnVpbnQ2NF90IHJvY2tzdGFyX2lke307CgkJCXN0YXRpYyBjaGFyIG5hbWVfYnVmWzI0XXt9OwoKCQkJSW1HdWk6OlNldE5leHRJdGVtV2lkdGgoMTUwLjBmKTsKCQkJSW1HdWk6OklucHV0VGV4dCgiVXNlcm5hbWUiLCBuYW1lX2J1Ziwgc2l6ZW9mKG5hbWVfYnVmKSk7CgkJCUltR3VpOjpTYW1lTGluZSgpOwoJCQlpZiAoSW1HdWk6OkJ1dHRvbigiSm9pbiMjdXNlcm5hbWUiKSkKCQkJCUZpYmVyUG9vbDo6UHVzaChbXSB7CgkJCQkJYXV0byByaWQgPSBZaW1NZW51OjpOZXR3b3JrOjpSZXNvbHZlUm9ja3N0YXJJZChuYW1lX2J1Zik7CgkJCQkJaWYgKHJpZCkKCQkJCQl7CgkJCQkJCVlpbU1lbnU6Ok5ldHdvcms6OkpvaW5Sb2Nrc3RhcklkKCpyaWQpOwoJCQkJCX0KCQkJCQllbHNlCgkJCQkJewoJCQkJCQlOb3RpZmljYXRpb25zOjpTaG93KCJKb2luZXIiLCAiRmFpbGVkIHRvIGdldCBSSUQgZnJvbSB1c2VybmFtZSIsIE5vdGlmaWNhdGlvblR5cGU6OkVycm9yKTsKCQkJCQl9CgkJCQl9KTsKCgkJCUltR3VpOjpTZXROZXh0SXRlbVdpZHRoKDE1MC4wZik7CgkJCUltR3VpOjpJbnB1dFNjYWxhcigiUm9ja3N0YXIgSWQiLCBJbUd1aURhdGFUeXBlX1U2NCwgJnJvY2tzdGFyX2lkKTsKCQkJSW1HdWk6OlNhbWVMaW5lKCk7CgkJCWlmIChJbUd1aTo6QnV0dG9uKCJKb2luIyNyaWQiKSkKCQkJCUZpYmVyUG9vbDo6UHVzaChbXSB7CgkJCQkJWWltTWVudTo6TmV0d29yazo6Sm9pblJvY2tzdGFySWQocm9ja3N0YXJfaWQpOwoJCQkJfSk7CgkJfSkpOwoKCQlib3VudHlHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEludENvbW1hbmRJdGVtPigiYm91bnR5YW1vdW50Il9KLCAi5pWw6YePIikpOwoJCWJvdW50eUdyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiYW5vbnltb3VzYm91bnR5Il9KLCAi5Yy/5ZCNIikpOwoJCWJvdW50eUdyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJzZXRib3VudHlhbGwiX0osICLorr7nva7mgqzotY8iKSk7CgoJCWF1dG8gY3VzdG9tUGxheWVyVHAgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigiIiwgMSk7CgkJY3VzdG9tUGxheWVyVHAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxWZWN0b3IzQ29tbWFuZEl0ZW0+KCJwbGF5ZXJ0cGNvb3JkIl9KLCAiIikpOwoJCWN1c3RvbVBsYXllclRwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJ0cHBsYXllcnRvY29vcmRhbGwiX0osICLkvKDpgIHmiYDmnInkuroiKSk7CgkJYXV0byB0cFRvUHJvcGVydHkgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigiIiwgMSk7CgkJdHBUb1Byb3BlcnR5LT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8TGlzdENvbW1hbmRJdGVtPigic2VuZHRvcHJvcGVydHlpbmRleCJfSiwgIiMjc2VscHJvcGVydHkiKSk7CgkJdHBUb1Byb3BlcnR5LT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJzZW5kdG9wcm9wZXJ0eWFsbCJfSiwgIuWFqOmDqOmAgeWFpeaIv+S6pyIpKTsKCQlhdXRvIHRwVG9JbnRlcmlvciA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCIiLCAxKTsKCQl0cFRvSW50ZXJpb3ItPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxMaXN0Q29tbWFuZEl0ZW0+KCJzZW5kdG9pbnRlcmlvcmluZGV4Il9KLCAiIyNzZWxpbnRlcmlvciIpKTsKCQl0cFRvSW50ZXJpb3ItPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oInNlbmR0b2ludGVyaW9yYWxsIl9KLCAi5YWo6YOo6YCB5YWl5a6k5YaFIikpOwoJCXRlbGVwb3J0R3JvdXAtPkFkZEl0ZW0odHBUb1Byb3BlcnR5KTsKCQl0ZWxlcG9ydEdyb3VwLT5BZGRJdGVtKHRwVG9JbnRlcmlvcik7CgkJdGVsZXBvcnRHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiYnJpbmdhbGwiX0osICLlhajpg6jkvKDpgIHov4fmnaUiKSk7CgkJdGVsZXBvcnRHcm91cC0+QWRkSXRlbShjdXN0b21QbGF5ZXJUcCk7CgoJCXRyb2xsR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oInNlbmRzZXh0YWxsIl9KLCAi5Y+R6YCB6aqa5omw55+t5L+hIikpOwoJCXRyb2xsR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJoYXJhc3NwbGF5ZXJzIl9KKSk7CgkJdHJvbGxHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oInNwYW1raWxsZmVlZCJfSikpOwoJCXRyb2xsR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImRlbGV0ZXZlaGFsbCJfSiwgIuWIoOmZpOeOqeWutui9veWFtyIpKTsKCgkJdG94aWNHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigia2lsbGFsbCJfSiwgIuWFqOmDqOWHu+adgCIpKTsKCQl0b3hpY0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJraWxsZXhwbG9pdGFsbCJfSiwgIuWFqOmDqOawuOS5heatu+S6oSIpKTsKCQl0b3hpY0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJleHBsb2RlYWxsIl9KLCAi5YWo6YOo54iG54K4IikpOwoJCXRveGljR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImNlb2tpY2thbGwiX0osICLlhajpg6ggQ0VPIOi4ouWHuiIpKTsKCQl0b3hpY0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJoa2lja2FsbCJfSiwgIuWFqOmDqOaIv+S4u+i4ouWHuiIpKTsKCgkJbWlzY0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiZm9yY2V0aHVuZGVyIl9KKSk7CgoJCWVuaGFuY2VtZW50cy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oIm5vdGlmeW9ucGxheWVyam9pbiJfSikpOwoJCWVuaGFuY2VtZW50cy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImZhc3Rqb2luIl9KKSk7CgkJZW5oYW5jZW1lbnRzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiZGlzYWJsZWRlYXRoYmFycmllcnMiX0opKTsKCQllbmhhbmNlbWVudHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJkZXNwYXduYnlwYXNzIl9KKSk7CgkJZW5oYW5jZW1lbnRzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiYnlwYXNzY2FzaW5vZ2VvYmxvY2siX0opKTsKCQllbmhhbmNlbWVudHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJmb3JjZXNjcmlwdGhvc3QiX0opKTsKCQllbmhhbmNlbWVudHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJwYXVzZWdhbWUiX0opKTsKCQllbmhhbmNlbWVudHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJub2NhbGxzIl9KKSk7CgoJCXNlc3Npb24tPkFkZEl0ZW0oam9pbkdyb3VwKTsKCQlzZXNzaW9uLT5BZGRJdGVtKGJvdW50eUdyb3VwKTsKCQlzZXNzaW9uLT5BZGRJdGVtKHRyb2xsR3JvdXApOwoJCXNlc3Npb24tPkFkZEl0ZW0odGVsZXBvcnRHcm91cCk7CgkJc2Vzc2lvbi0+QWRkSXRlbSh0b3hpY0dyb3VwKTsKCQlzZXNzaW9uLT5BZGRJdGVtKG1pc2NHcm91cCk7CgkJc2Vzc2lvbi0+QWRkSXRlbShlbmhhbmNlbWVudHMpOwoKCQlhdXRvIHNwb29maW5nID0gc3RkOjptYWtlX3NoYXJlZDxDYXRlZ29yeT4oIuS8quijhSIpOwoJCWF1dG8gbWF0Y2htYWtpbmdHcm91cCA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLljLnphY3vvIjlrqLmiLfnq6/vvIkiKTsKCQltYXRjaG1ha2luZ0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiY2hlYXRlcnBvb2wiX0opKTsKCQlhdXRvIHNwb29mTU1SZWdpb24gPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigiIiwgMSk7CgkJc3Bvb2ZNTVJlZ2lvbi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oInNwb29mbW1yZWdpb24iX0osICLkvKroo4XlnLDljLoiKSk7CgkJc3Bvb2ZNTVJlZ2lvbi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbmRpdGlvbmFsSXRlbT4oInNwb29mbW1yZWdpb24iX0osIHN0ZDo6bWFrZV9zaGFyZWQ8TGlzdENvbW1hbmRJdGVtPigibW1yZWdpb24iX0osICIjI21tcmVnaW9uIikpKTsKCQltYXRjaG1ha2luZ0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29uZGl0aW9uYWxJdGVtPigiY2hlYXRlcnBvb2wiX0osIHNwb29mTU1SZWdpb24sIHRydWUpKTsKCQltYXRjaG1ha2luZ0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigic3Bvb2ZkYXRhaGFzaCJfSikpOwoJCXNwb29maW5nLT5BZGRJdGVtKG1hdGNobWFraW5nR3JvdXApOwoKCQlhdXRvIG1hdGNobWFraW5nU3J2R3JvdXAgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi5Yy56YWN77yI5pyN5Yqh56uv77yJIik7CgkJYXV0byBzcnZTcG9vZlJlZ2lvbiA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCIiLCAxKTsKCQlzcnZTcG9vZlJlZ2lvbi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oIm1tc3Bvb2ZyZWdpb250eXBlIl9KKSk7CgkJc3J2U3Bvb2ZSZWdpb24tPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb25kaXRpb25hbEl0ZW0+KCJtbXNwb29mcmVnaW9udHlwZSJfSiwgc3RkOjptYWtlX3NoYXJlZDxMaXN0Q29tbWFuZEl0ZW0+KCJtbXJlZ2lvbnR5cGUiX0osICIjI21tcmVnaW9udHlwZSIpKSk7CgkJYXV0byBzcnZTcG9vZkxhbmd1YWdlID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIiIsIDEpOwoJCXNydlNwb29mTGFuZ3VhZ2UtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJtbXNwb29mbGFuZ3VhZ2UiX0opKTsKCQlzcnZTcG9vZkxhbmd1YWdlLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29uZGl0aW9uYWxJdGVtPigibW1zcG9vZmxhbmd1YWdlIl9KLCBzdGQ6Om1ha2Vfc2hhcmVkPExpc3RDb21tYW5kSXRlbT4oIm1tbGFuZ3VhZ2UiX0osICIjI21tbGFuZ3VhZ2UiKSkpOwoJCWF1dG8gc3J2U3Bvb2ZQbGF5ZXJDb3VudCA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCIiLCAxKTsKCQlzcnZTcG9vZlBsYXllckNvdW50LT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigibW1zcG9vZnBsYXllcmNvdW50Il9KKSk7CgkJc3J2U3Bvb2ZQbGF5ZXJDb3VudC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbmRpdGlvbmFsSXRlbT4oIm1tc3Bvb2ZwbGF5ZXJjb3VudCJfSiwgc3RkOjptYWtlX3NoYXJlZDxJbnRDb21tYW5kSXRlbT4oIm1tcGxheWVyY291bnQiX0osICIjI21tcGxheWVyY291bnQiKSkpOwoJCWF1dG8gc3J2TXVsdGlwbGV4ID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIiIsIDEpOwoJCXNydk11bHRpcGxleC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oIm1tbXVsdGlwbGV4c2Vzc2lvbiJfSikpOwoJCXNydk11bHRpcGxleC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbmRpdGlvbmFsSXRlbT4oIm1tbXVsdGlwbGV4c2Vzc2lvbiJfSiwgc3RkOjptYWtlX3NoYXJlZDxJbnRDb21tYW5kSXRlbT4oIm1tbXVsdGlwbGV4c2Vzc2lvbmNvdW50Il9KLCAiIyNtbW11bHRpcGxleHNlc3Npb25jb3VudCIpKSk7CgkJbWF0Y2htYWtpbmdTcnZHcm91cC0+QWRkSXRlbShzdGQ6Om1vdmUoc3J2U3Bvb2ZSZWdpb24pKTsKCQltYXRjaG1ha2luZ1Nydkdyb3VwLT5BZGRJdGVtKHN0ZDo6bW92ZShzcnZTcG9vZkxhbmd1YWdlKSk7CgkJbWF0Y2htYWtpbmdTcnZHcm91cC0+QWRkSXRlbShzdGQ6Om1vdmUoc3J2U3Bvb2ZQbGF5ZXJDb3VudCkpOwoJCW1hdGNobWFraW5nU3J2R3JvdXAtPkFkZEl0ZW0oc3RkOjptb3ZlKHNydk11bHRpcGxleCkpOwoJCXNwb29maW5nLT5BZGRJdGVtKG1hdGNobWFraW5nU3J2R3JvdXApOwoKCQlBZGRDYXRlZ29yeShzdGQ6Om1vdmUoc2Vzc2lvbikpOwoJCUFkZENhdGVnb3J5KHN0ZDo6bW92ZShzcG9vZmluZykpOwoJCUFkZENhdGVnb3J5KHN0ZDo6bW92ZShCdWlsZFNhdmVkUGxheWVyc01lbnUoKSkpOwoJCUFkZENhdGVnb3J5KEJ1aWxkUmFuZG9tRXZlbnRzTWVudSgpKTsKCX0KfQ==
+﻿#include "Network.hpp"
+#include "core/backend/FiberPool.hpp"
+#include "core/frontend/Notifications.hpp"
+#include "game/frontend/items/Items.hpp"
+#include "game/frontend/submenus/Network/SavedPlayers.hpp"
+#include "game/frontend/submenus/Network/RandomEvents.hpp"
+#include "game/gta/Network.hpp"
+
+namespace YimMenu::Submenus
+{
+	Network::Network() :
+		#define ICON_FA_ROUTE "\xef\x9b\xbf"
+	    Submenu::Submenu("网络", ICON_FA_ROUTE)
+	{
+		// TODO: this needs a rework
+		auto session = std::make_shared<Category>("战局");
+		auto joinGroup = std::make_shared<Group>("加入");
+		auto bountyGroup = std::make_shared<Group>("悬赏", 1);
+		auto toxicGroup = std::make_shared<Group>("恶意");
+		auto teleportGroup = std::make_shared<Group>("传送");
+		auto trollGroup = std::make_shared<Group>("恶搞");
+		auto miscGroup = std::make_shared<Group>("杂项");
+		auto enhancements = std::make_shared<Group>("增强");
+
+		auto joinSession = std::make_shared<Group>("", 1);
+		joinSession->AddItem(std::make_shared<ListCommandItem>("joinsessiontype"_J, "战局类型"));
+		joinSession->AddItem(std::make_shared<CommandItem>("joinsession"_J, "加入##session"));
+
+		joinGroup->AddItem(joinSession);
+		joinGroup->AddItem(std::make_shared<ImGuiItem>([] {
+			static std::uint64_t rockstar_id{};
+			static char name_buf[24]{};
+
+			ImGui::SetNextItemWidth(150.0f);
+			ImGui::InputText("Username", name_buf, sizeof(name_buf));
+			ImGui::SameLine();
+			if (ImGui::Button("Join##username"))
+				FiberPool::Push([] {
+					auto rid = YimMenu::Network::ResolveRockstarId(name_buf);
+					if (rid)
+					{
+						YimMenu::Network::JoinRockstarId(*rid);
+					}
+					else
+					{
+						Notifications::Show("Joiner", "Failed to get RID from username", NotificationType::Error);
+					}
+				});
+
+			ImGui::SetNextItemWidth(150.0f);
+			ImGui::InputScalar("Rockstar Id", ImGuiDataType_U64, &rockstar_id);
+			ImGui::SameLine();
+			if (ImGui::Button("Join##rid"))
+				FiberPool::Push([] {
+					YimMenu::Network::JoinRockstarId(rockstar_id);
+				});
+		}));
+
+		bountyGroup->AddItem(std::make_shared<IntCommandItem>("bountyamount"_J, "数量"));
+		bountyGroup->AddItem(std::make_shared<BoolCommandItem>("anonymousbounty"_J, "匿名"));
+		bountyGroup->AddItem(std::make_shared<CommandItem>("setbountyall"_J, "设置悬赏"));
+
+		auto customPlayerTp = std::make_shared<Group>("", 1);
+		customPlayerTp->AddItem(std::make_shared<Vector3CommandItem>("playertpcoord"_J, ""));
+		customPlayerTp->AddItem(std::make_shared<CommandItem>("tpplayertocoordall"_J, "传送所有人"));
+		auto tpToProperty = std::make_shared<Group>("", 1);
+		tpToProperty->AddItem(std::make_shared<ListCommandItem>("sendtopropertyindex"_J, "##selproperty"));
+		tpToProperty->AddItem(std::make_shared<CommandItem>("sendtopropertyall"_J, "全部送入房产"));
+		auto tpToInterior = std::make_shared<Group>("", 1);
+		tpToInterior->AddItem(std::make_shared<ListCommandItem>("sendtointeriorindex"_J, "##selinterior"));
+		tpToInterior->AddItem(std::make_shared<CommandItem>("sendtointeriorall"_J, "全部送入室内"));
+		teleportGroup->AddItem(tpToProperty);
+		teleportGroup->AddItem(tpToInterior);
+		teleportGroup->AddItem(std::make_shared<CommandItem>("bringall"_J, "全部传送过来"));
+		teleportGroup->AddItem(customPlayerTp);
+
+		trollGroup->AddItem(std::make_shared<CommandItem>("sendsextall"_J, "发送骚扰短信"));
+		trollGroup->AddItem(std::make_shared<BoolCommandItem>("harassplayers"_J));
+		trollGroup->AddItem(std::make_shared<BoolCommandItem>("spamkillfeed"_J));
+		trollGroup->AddItem(std::make_shared<CommandItem>("deletevehall"_J, "删除玩家载具"));
+
+		toxicGroup->AddItem(std::make_shared<CommandItem>("killall"_J, "全部击杀"));
+		toxicGroup->AddItem(std::make_shared<CommandItem>("killexploitall"_J, "全部永久死亡"));
+		toxicGroup->AddItem(std::make_shared<CommandItem>("explodeall"_J, "全部爆炸"));
+		toxicGroup->AddItem(std::make_shared<CommandItem>("ceokickall"_J, "全部 CEO 踢出"));
+		toxicGroup->AddItem(std::make_shared<CommandItem>("hkickall"_J, "全部房主踢出"));
+
+		miscGroup->AddItem(std::make_shared<BoolCommandItem>("forcethunder"_J));
+
+		enhancements->AddItem(std::make_shared<BoolCommandItem>("notifyonplayerjoin"_J));
+		enhancements->AddItem(std::make_shared<BoolCommandItem>("fastjoin"_J));
+		enhancements->AddItem(std::make_shared<BoolCommandItem>("disabledeathbarriers"_J));
+		enhancements->AddItem(std::make_shared<BoolCommandItem>("despawnbypass"_J));
+		enhancements->AddItem(std::make_shared<BoolCommandItem>("bypasscasinogeoblock"_J));
+		enhancements->AddItem(std::make_shared<BoolCommandItem>("forcescripthost"_J));
+		enhancements->AddItem(std::make_shared<BoolCommandItem>("pausegame"_J));
+		enhancements->AddItem(std::make_shared<BoolCommandItem>("nocalls"_J));
+
+		session->AddItem(joinGroup);
+		session->AddItem(bountyGroup);
+		session->AddItem(trollGroup);
+		session->AddItem(teleportGroup);
+		session->AddItem(toxicGroup);
+		session->AddItem(miscGroup);
+		session->AddItem(enhancements);
+
+		auto spoofing = std::make_shared<Category>("伪装");
+		auto matchmakingGroup = std::make_shared<Group>("匹配（客户端）");
+		matchmakingGroup->AddItem(std::make_shared<BoolCommandItem>("cheaterpool"_J));
+		auto spoofMMRegion = std::make_shared<Group>("", 1);
+		spoofMMRegion->AddItem(std::make_shared<BoolCommandItem>("spoofmmregion"_J, "伪装地区"));
+		spoofMMRegion->AddItem(std::make_shared<ConditionalItem>("spoofmmregion"_J, std::make_shared<ListCommandItem>("mmregion"_J, "##mmregion")));
+		matchmakingGroup->AddItem(std::make_shared<ConditionalItem>("cheaterpool"_J, spoofMMRegion, true));
+		matchmakingGroup->AddItem(std::make_shared<BoolCommandItem>("spoofdatahash"_J));
+		spoofing->AddItem(matchmakingGroup);
+
+		auto matchmakingSrvGroup = std::make_shared<Group>("匹配（服务端）");
+		auto srvSpoofRegion = std::make_shared<Group>("", 1);
+		srvSpoofRegion->AddItem(std::make_shared<BoolCommandItem>("mmspoofregiontype"_J));
+		srvSpoofRegion->AddItem(std::make_shared<ConditionalItem>("mmspoofregiontype"_J, std::make_shared<ListCommandItem>("mmregiontype"_J, "##mmregiontype")));
+		auto srvSpoofLanguage = std::make_shared<Group>("", 1);
+		srvSpoofLanguage->AddItem(std::make_shared<BoolCommandItem>("mmspooflanguage"_J));
+		srvSpoofLanguage->AddItem(std::make_shared<ConditionalItem>("mmspooflanguage"_J, std::make_shared<ListCommandItem>("mmlanguage"_J, "##mmlanguage")));
+		auto srvSpoofPlayerCount = std::make_shared<Group>("", 1);
+		srvSpoofPlayerCount->AddItem(std::make_shared<BoolCommandItem>("mmspoofplayercount"_J));
+		srvSpoofPlayerCount->AddItem(std::make_shared<ConditionalItem>("mmspoofplayercount"_J, std::make_shared<IntCommandItem>("mmplayercount"_J, "##mmplayercount")));
+		auto srvMultiplex = std::make_shared<Group>("", 1);
+		srvMultiplex->AddItem(std::make_shared<BoolCommandItem>("mmmultiplexsession"_J));
+		srvMultiplex->AddItem(std::make_shared<ConditionalItem>("mmmultiplexsession"_J, std::make_shared<IntCommandItem>("mmmultiplexsessioncount"_J, "##mmmultiplexsessioncount")));
+		matchmakingSrvGroup->AddItem(std::move(srvSpoofRegion));
+		matchmakingSrvGroup->AddItem(std::move(srvSpoofLanguage));
+		matchmakingSrvGroup->AddItem(std::move(srvSpoofPlayerCount));
+		matchmakingSrvGroup->AddItem(std::move(srvMultiplex));
+		spoofing->AddItem(matchmakingSrvGroup);
+
+		AddCategory(std::move(session));
+		AddCategory(std::move(spoofing));
+		AddCategory(std::move(BuildSavedPlayersMenu()));
+		AddCategory(BuildRandomEventsMenu());
+	}
+}

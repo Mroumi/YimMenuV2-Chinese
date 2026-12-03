@@ -1,1 +1,59 @@
-I2luY2x1ZGUgIlBhdHRlcm5DYWNoZS5ocHAiDQoNCiNpbmNsdWRlICJjb3JlL2ZpbGVtZ3IvRmlsZU1nci5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJc3RkOjpvcHRpb25hbDxpbnQ+IFBhdHRlcm5DYWNoZTo6R2V0Q2FjaGVkT2Zmc2V0SW1wbChQYXR0ZXJuSGFzaCBoYXNoKQ0KCXsNCgkJc3RkOjpsb2NrX2d1YXJkIGxvY2sobV9NdXRleCk7DQoJCWlmIChhdXRvIGl0ID0gbV9EYXRhLmZpbmQoaGFzaC5HZXRIYXNoKCkpOyBpdCAhPSBtX0RhdGEuZW5kKCkpDQoJCQlyZXR1cm4gaXQtPnNlY29uZDsNCg0KCQlyZXR1cm4gc3RkOjpudWxsb3B0Ow0KCX0NCg0KCXZvaWQgUGF0dGVybkNhY2hlOjpVcGRhdGVDYWNoZWRPZmZzZXRJbXBsKFBhdHRlcm5IYXNoIGhhc2gsIGludCBvZmZzZXQpDQoJew0KCQlzdGQ6OmxvY2tfZ3VhcmQgbG9jayhtX011dGV4KTsNCgkJbV9EYXRhW2hhc2guR2V0SGFzaCgpXSA9IG9mZnNldDsNCgl9DQoNCgl2b2lkIFBhdHRlcm5DYWNoZTo6SW5pdEltcGwoKQ0KCXsNCgkJc3RkOjpsb2NrX2d1YXJkIGxvY2sobV9NdXRleCk7DQoNCgkJYXV0byBmaWxlID0gRmlsZU1ncjo6R2V0UHJvamVjdEZpbGUoIi4vcGF0dGVybl9jYWNoZS5iaW4iKTsNCgkJaWYgKGZpbGUuRXhpc3RzKCkpDQoJCXsNCgkJCXN0ZDo6aWZzdHJlYW0gc3RyZWFtKGZpbGUuUGF0aCgpLCBzdGQ6Omlvc19iYXNlOjpiaW5hcnkpOw0KCQkJd2hpbGUgKCFzdHJlYW0uZW9mKCkpDQoJCQl7DQoJCQkJc3RkOjp1aW50NjRfdCBoYXNoOw0KCQkJCWludCBvZmZzZXQ7DQoNCgkJCQlzdHJlYW0ucmVhZChyZWludGVycHJldF9jYXN0PGNoYXIqPigmaGFzaCksIHNpemVvZihoYXNoKSk7DQoJCQkJc3RyZWFtLnJlYWQocmVpbnRlcnByZXRfY2FzdDxjaGFyKj4oJm9mZnNldCksIHNpemVvZihvZmZzZXQpKTsNCg0KCQkJCW1fRGF0YS5lbXBsYWNlKGhhc2gsIG9mZnNldCk7DQoJCQl9DQoJCX0NCg0KCQltX0luaXRpYWxpemVkID0gdHJ1ZTsNCgl9DQoNCgl2b2lkIFBhdHRlcm5DYWNoZTo6VXBkYXRlSW1wbCgpDQoJew0KCQlzdGQ6OmxvY2tfZ3VhcmQgbG9jayhtX011dGV4KTsNCg0KCQlhdXRvIGZpbGUgPSBGaWxlTWdyOjpHZXRQcm9qZWN0RmlsZSgiLi9wYXR0ZXJuX2NhY2hlLmJpbiIpOw0KCQlzdGQ6Om9mc3RyZWFtIHN0cmVhbShmaWxlLlBhdGgoKSwgc3RkOjppb3NfYmFzZTo6YmluYXJ5KTsNCg0KCQlmb3IgKGF1dG8mIFtoLCBvZmZzZXRdIDogbV9EYXRhKQ0KCQl7DQoJCQlhdXRvIGhhc2ggPSBoOw0KCQkJc3RyZWFtLndyaXRlKHJlaW50ZXJwcmV0X2Nhc3Q8Y2hhcio+KCZoYXNoKSwgc2l6ZW9mKGhhc2gpKTsNCgkJCXN0cmVhbS53cml0ZShyZWludGVycHJldF9jYXN0PGNoYXIqPigmb2Zmc2V0KSwgc2l6ZW9mKG9mZnNldCkpOw0KCQl9DQoJfQ0KfQ==
+#include "PatternCache.hpp"
+
+#include "core/filemgr/FileMgr.hpp"
+
+namespace YimMenu
+{
+	std::optional<int> PatternCache::GetCachedOffsetImpl(PatternHash hash)
+	{
+		std::lock_guard lock(m_Mutex);
+		if (auto it = m_Data.find(hash.GetHash()); it != m_Data.end())
+			return it->second;
+
+		return std::nullopt;
+	}
+
+	void PatternCache::UpdateCachedOffsetImpl(PatternHash hash, int offset)
+	{
+		std::lock_guard lock(m_Mutex);
+		m_Data[hash.GetHash()] = offset;
+	}
+
+	void PatternCache::InitImpl()
+	{
+		std::lock_guard lock(m_Mutex);
+
+		auto file = FileMgr::GetProjectFile("./pattern_cache.bin");
+		if (file.Exists())
+		{
+			std::ifstream stream(file.Path(), std::ios_base::binary);
+			while (!stream.eof())
+			{
+				std::uint64_t hash;
+				int offset;
+
+				stream.read(reinterpret_cast<char*>(&hash), sizeof(hash));
+				stream.read(reinterpret_cast<char*>(&offset), sizeof(offset));
+
+				m_Data.emplace(hash, offset);
+			}
+		}
+
+		m_Initialized = true;
+	}
+
+	void PatternCache::UpdateImpl()
+	{
+		std::lock_guard lock(m_Mutex);
+
+		auto file = FileMgr::GetProjectFile("./pattern_cache.bin");
+		std::ofstream stream(file.Path(), std::ios_base::binary);
+
+		for (auto& [h, offset] : m_Data)
+		{
+			auto hash = h;
+			stream.write(reinterpret_cast<char*>(&hash), sizeof(hash));
+			stream.write(reinterpret_cast<char*>(&offset), sizeof(offset));
+		}
+	}
+}

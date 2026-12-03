@@ -1,1 +1,32 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1NjcmlwdFBhdGNoZXMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCWNsYXNzIERpc2FibGVEZWF0aEJhcnJpZXJzIDogcHVibGljIEJvb2xDb21tYW5kCgl7CgkJdXNpbmcgQm9vbENvbW1hbmQ6OkJvb2xDb21tYW5kOwoKCQlTY3JpcHRQYXRjaCBtX0RlYXRoQmFycmllcnNQYXRjaHt9OwoKCQl2aXJ0dWFsIHZvaWQgT25FbmFibGUoKSBvdmVycmlkZQoJCXsKCQkJaWYgKCFtX0RlYXRoQmFycmllcnNQYXRjaCkKCQkJewoJCQkJbV9EZWF0aEJhcnJpZXJzUGF0Y2ggPSBTY3JpcHRQYXRjaGVzOjpBZGRQYXRjaCgiZnJlZW1vZGUiX0osIFNjcmlwdFBvaW50ZXIoIkRlYXRoQmFycmllcnNQYXRjaCIsICIyRCAwMSAwOSAwMCAwMCA1RCA/ID8gPyA1NiA/ID8gM0EiKS5BZGQoNSksIHsweDJFLCAweDAxLCAweDAwfSk7CgkJCX0KCQkJbV9EZWF0aEJhcnJpZXJzUGF0Y2gtPkVuYWJsZSgpOwoJCX0KCgoJCXZpcnR1YWwgdm9pZCBPbkRpc2FibGUoKSBvdmVycmlkZQoJCXsKCQkJaWYgKG1fRGVhdGhCYXJyaWVyc1BhdGNoKQoJCQl7CgkJCQltX0RlYXRoQmFycmllcnNQYXRjaC0+RGlzYWJsZSgpOwoJCQl9CgkJfQoJfTsKCglzdGF0aWMgRGlzYWJsZURlYXRoQmFycmllcnMgX0Rpc2FibGVEZWF0aEJhcnJpZXJzeyJkaXNhYmxlZGVhdGhiYXJyaWVycyIsICLlhbPpl63mrbvkuqHlsY/pmpwiLCAi5YWz6Zet5Zyw5Zu+5LiL5pa555qE5q275Lqh5bGP6Zqc44CC5ZCM5pe26Ziy5q2i6KeC5oiY5LuW5Lq65pe26ZqP5py65q275LqhIiwgdHJ1ZX07Cn0=
+﻿#include "core/commands/BoolCommand.hpp"
+#include "game/backend/ScriptPatches.hpp"
+
+namespace YimMenu::Features
+{
+	class DisableDeathBarriers : public BoolCommand
+	{
+		using BoolCommand::BoolCommand;
+
+		ScriptPatch m_DeathBarriersPatch{};
+
+		virtual void OnEnable() override
+		{
+			if (!m_DeathBarriersPatch)
+			{
+				m_DeathBarriersPatch = ScriptPatches::AddPatch("freemode"_J, ScriptPointer("DeathBarriersPatch", "2D 01 09 00 00 5D ? ? ? 56 ? ? 3A").Add(5), {0x2E, 0x01, 0x00});
+			}
+			m_DeathBarriersPatch->Enable();
+		}
+
+
+		virtual void OnDisable() override
+		{
+			if (m_DeathBarriersPatch)
+			{
+				m_DeathBarriersPatch->Disable();
+			}
+		}
+	};
+
+	static DisableDeathBarriers _DisableDeathBarriers{"disabledeathbarriers", "关闭死亡屏障", "关闭地图下方的死亡屏障。同时防止观战他人时随机死亡", true};
+}

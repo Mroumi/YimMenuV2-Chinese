@@ -1,1 +1,7 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS9mcm9udGVuZC9tYW5hZ2VyL0NhdGVnb3J5LmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglzdGQ6OnNoYXJlZF9wdHI8Q2F0ZWdvcnk+IENyZWF0ZU91dGZpdHNNZW51KCk7DQp9DQo=
+#pragma once
+#include "core/frontend/manager/Category.hpp"
+
+namespace YimMenu
+{
+	std::shared_ptr<Category> CreateOutfitsMenu();
+}

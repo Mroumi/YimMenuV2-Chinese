@@ -1,1 +1,22 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvU3RhdHMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCWNsYXNzIEFsbG93R2VuZGVyQ2hhbmdlIDogcHVibGljIEJvb2xDb21tYW5kCgl7CgkJdXNpbmcgQm9vbENvbW1hbmQ6OkJvb2xDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25FbmFibGUoKSBvdmVycmlkZQoJCXsKCQkJU3RhdHM6OlNldEludCgiTVBYX0FMTE9XX0dFTkRFUl9DSEFOR0UiLCA1Mik7CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25EaXNhYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCVN0YXRzOjpTZXRJbnQoIk1QWF9BTExPV19HRU5ERVJfQ0hBTkdFIiwgMCk7CgkJfQoJfTsKCglzdGF0aWMgQWxsb3dHZW5kZXJDaGFuZ2UgX0FsbG93R2VuZGVyQ2hhbmdleyJhbGxvd2dlbmRlcmNoYW5nZSIsICLlhYHorrjmm7TmlLnmgKfliKsiLCAi5YWB6K64546p5a625pu05pS56KeS6Imy5oCn5YirIn07Cn0=
+﻿#include "core/commands/BoolCommand.hpp"
+#include "game/gta/Stats.hpp"
+
+namespace YimMenu::Features
+{
+	class AllowGenderChange : public BoolCommand
+	{
+		using BoolCommand::BoolCommand;
+
+		virtual void OnEnable() override
+		{
+			Stats::SetInt("MPX_ALLOW_GENDER_CHANGE", 52);
+		}
+
+		virtual void OnDisable() override
+		{
+			Stats::SetInt("MPX_ALLOW_GENDER_CHANGE", 0);
+		}
+	};
+
+	static AllowGenderChange _AllowGenderChange{"allowgenderchange", "允许更改性别", "允许玩家更改角色性别"};
+}

@@ -1,1 +1,120 @@
-I2luY2x1ZGUgImNvcmUvbWVtb3J5L1BhdHRlcm4uaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YUxpYnJhcnkuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVNjcmlwdC5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhVXRpbHMuaHBwIg0KI2luY2x1ZGUgImNvcmUvdXRpbC9Kb2FhdC5ocHAiDQojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1NjcmlwdFBhdGNoZXMuaHBwIg0KI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdFBvaW50ZXIuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudTo6THVhDQp7DQoJY2xhc3MgU2NyaXB0UGF0Y2hCaW5kaW5nIDogTHVhTGlicmFyeQ0KCXsNCgkJdXNpbmcgTHVhTGlicmFyeTo6THVhTGlicmFyeTsNCg0KCQlzdGF0aWMgc3RkOjp2ZWN0b3I8c3RkOjp1aW50OF90PiBSZWFkUGF0Y2hCeXRlcyhsdWFfU3RhdGUqIHN0YXRlLCBpbnQgaWR4KQ0KCQl7DQoJCQlsdWFMX2NoZWNrdHlwZShzdGF0ZSwgaWR4LCBMVUFfVFRBQkxFKTsNCg0KCQkJc3RkOjp2ZWN0b3I8c3RkOjp1aW50OF90PiBieXRlczsNCgkJCWZvciAobHVhX0ludGVnZXIgaSA9IDE7OyArK2kpDQoJCQl7DQoJCQkJbHVhX3Jhd2dldGkoc3RhdGUsIGlkeCwgaSk7DQoJCQkJaWYgKGx1YV9pc25pbChzdGF0ZSwgLTEpKQ0KCQkJCXsNCgkJCQkJbHVhX3BvcChzdGF0ZSwgMSk7DQoJCQkJCWJyZWFrOw0KCQkJCX0NCg0KCQkJCWx1YV9JbnRlZ2VyIHZhbHVlID0gbHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIC0xKTsNCgkJCQlsdWFfcG9wKHN0YXRlLCAxKTsNCg0KCQkJCWlmICh2YWx1ZSA8IDAgfHwgdmFsdWUgPiAweEZGKQ0KCQkJCQlsdWFMX2Vycm9yKHN0YXRlLCAic2NyX3BhdGNoOiBieXRlICMlZCAoJWQpIG91dCBvZiByYW5nZSBbMCwgMjU1XSIsIHN0YXRpY19jYXN0PGludD4oaSksIHN0YXRpY19jYXN0PGludD4odmFsdWUpKTsNCg0KCQkJCWJ5dGVzLnB1c2hfYmFjayhzdGF0aWNfY2FzdDxzdGQ6OnVpbnQ4X3Q+KHZhbHVlKSk7DQoJCQl9DQoNCgkJCWlmIChieXRlcy5lbXB0eSgpKQ0KCQkJCWx1YUxfYXJnZXJyb3Ioc3RhdGUsIGlkeCwgInBhdGNoIGJ5dGUgdGFibGUgaXMgZW1wdHkiKTsNCg0KCQkJcmV0dXJuIGJ5dGVzOw0KCQl9DQoNCgkJc3RhdGljIGludCBOZXcobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJaW50IGJhc2UgPSBsdWFfdHlwZShzdGF0ZSwgMSkgPT0gTFVBX1RUQUJMRSA/IDEgOiAwOw0KDQoJCQlhdXRvIHNjcmlwdCAgPSBHZXRIYXNoQXJndW1lbnQoc3RhdGUsIGJhc2UgKyAxKTsNCgkJCWF1dG8gbmFtZSAgICA9IENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgYmFzZSArIDIpOw0KCQkJYXV0byBwYXR0ZXJuID0gQ2hlY2tTdHJpbmdTYWZlKHN0YXRlLCBiYXNlICsgMyk7DQoJCQlhdXRvIG9mZnNldCAgPSBzdGF0aWNfY2FzdDxzdGQ6OmludDMyX3Q+KGx1YUxfb3B0aW50ZWdlcihzdGF0ZSwgYmFzZSArIDQsIDApKTsNCgkJCWF1dG8gYnl0ZXMgICA9IFJlYWRQYXRjaEJ5dGVzKHN0YXRlLCBiYXNlICsgNSk7DQoNCgkJCWF1dG8gcGF0Y2ggPSBTY3JpcHRQYXRjaGVzOjpBZGRQYXRjaChzY3JpcHQsIFNjcmlwdFBvaW50ZXIoc3RkOjpzdHJpbmcobmFtZSksIFNpbXBsZVBhdHRlcm4ocGF0dGVybiksIG9mZnNldCksIHN0ZDo6bW92ZShieXRlcykpOw0KCQkJcGF0Y2gtPkVuYWJsZSgpOw0KDQoJCQlQdXNoT2JqZWN0PFNjcmlwdFBhdGNoPihzdGF0ZSwgc3RkOjptb3ZlKHBhdGNoKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgRW5hYmxlKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8mIHBhdGNoID0gR2V0T2JqZWN0PFNjcmlwdFBhdGNoPihzdGF0ZSwgMSk7DQoJCQlpZiAocGF0Y2gpDQoJCQkJcGF0Y2gtPkVuYWJsZSgpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IERpc2FibGUobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJYXV0byYgcGF0Y2ggPSBHZXRPYmplY3Q8U2NyaXB0UGF0Y2g+KHN0YXRlLCAxKTsNCgkJCWlmIChwYXRjaCkNCgkJCQlwYXRjaC0+RGlzYWJsZSgpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFJlbW92ZShsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlhdXRvJiBwYXRjaCA9IEdldE9iamVjdDxTY3JpcHRQYXRjaD4oc3RhdGUsIDEpOw0KCQkJaWYgKHBhdGNoKQ0KCQkJew0KCQkJCVNjcmlwdFBhdGNoZXM6OlJlbW92ZVBhdGNoKHBhdGNoKTsNCgkJCQlwYXRjaC5yZXNldCgpOw0KCQkJfQ0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IEdDKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8mIHBhdGNoID0gR2V0T2JqZWN0PFNjcmlwdFBhdGNoPihzdGF0ZSwgMSk7DQoJCQlpZiAocGF0Y2gpDQoJCQkJU2NyaXB0UGF0Y2hlczo6UmVtb3ZlUGF0Y2gocGF0Y2gpOw0KCQkJc3RkOjpkZXN0cm95X2F0KCZwYXRjaCk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXZpcnR1YWwgdm9pZCBSZWdpc3RlcihsdWFfU3RhdGUqIHN0YXRlKSBvdmVycmlkZQ0KCQl7DQoJCQlsdWFMX25ld21ldGF0YWJsZShzdGF0ZSwgIlNjcmlwdFBhdGNoIik7DQoJCQl7DQoJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEdDLCAiX19nYyIpOw0KDQoJCQkJbHVhX25ld3RhYmxlKHN0YXRlKTsNCgkJCQl7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBFbmFibGUsICJlbmFibGUiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIERpc2FibGUsICJkaXNhYmxlIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBSZW1vdmUsICJyZW1vdmUiKTsNCgkJCQl9DQoJCQkJbHVhX3NldGZpZWxkKHN0YXRlLCAtMiwgIl9faW5kZXgiKTsNCgkJCX0NCgkJCU1ldGF0YWJsZTxTY3JpcHRQYXRjaD46OlJlZ2lzdGVyKHN0YXRlKTsNCg0KCQkJbHVhX25ld3RhYmxlKHN0YXRlKTsNCgkJCVNldENvbnN0cnVjdG9yPE5ldz4oc3RhdGUpOw0KCQkJbHVhX3NldGdsb2JhbChzdGF0ZSwgIlNjcmlwdFBhdGNoIik7DQoJCX0NCgl9Ow0KDQoJU2NyaXB0UGF0Y2hCaW5kaW5nIF9TY3JpcHRQYXRjaEJpbmRpbmc7DQp9DQo=
+#include "core/memory/Pattern.hpp"
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "core/util/Joaat.hpp"
+#include "game/backend/ScriptPatches.hpp"
+#include "game/gta/ScriptPointer.hpp"
+
+namespace YimMenu::Lua
+{
+	class ScriptPatchBinding : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+
+		static std::vector<std::uint8_t> ReadPatchBytes(lua_State* state, int idx)
+		{
+			luaL_checktype(state, idx, LUA_TTABLE);
+
+			std::vector<std::uint8_t> bytes;
+			for (lua_Integer i = 1;; ++i)
+			{
+				lua_rawgeti(state, idx, i);
+				if (lua_isnil(state, -1))
+				{
+					lua_pop(state, 1);
+					break;
+				}
+
+				lua_Integer value = luaL_checkinteger(state, -1);
+				lua_pop(state, 1);
+
+				if (value < 0 || value > 0xFF)
+					luaL_error(state, "scr_patch: byte #%d (%d) out of range [0, 255]", static_cast<int>(i), static_cast<int>(value));
+
+				bytes.push_back(static_cast<std::uint8_t>(value));
+			}
+
+			if (bytes.empty())
+				luaL_argerror(state, idx, "patch byte table is empty");
+
+			return bytes;
+		}
+
+		static int New(lua_State* state)
+		{
+			int base = lua_type(state, 1) == LUA_TTABLE ? 1 : 0;
+
+			auto script  = GetHashArgument(state, base + 1);
+			auto name    = CheckStringSafe(state, base + 2);
+			auto pattern = CheckStringSafe(state, base + 3);
+			auto offset  = static_cast<std::int32_t>(luaL_optinteger(state, base + 4, 0));
+			auto bytes   = ReadPatchBytes(state, base + 5);
+
+			auto patch = ScriptPatches::AddPatch(script, ScriptPointer(std::string(name), SimplePattern(pattern), offset), std::move(bytes));
+			patch->Enable();
+
+			PushObject<ScriptPatch>(state, std::move(patch));
+			return 1;
+		}
+
+		static int Enable(lua_State* state)
+		{
+			auto& patch = GetObject<ScriptPatch>(state, 1);
+			if (patch)
+				patch->Enable();
+			return 0;
+		}
+
+		static int Disable(lua_State* state)
+		{
+			auto& patch = GetObject<ScriptPatch>(state, 1);
+			if (patch)
+				patch->Disable();
+			return 0;
+		}
+
+		static int Remove(lua_State* state)
+		{
+			auto& patch = GetObject<ScriptPatch>(state, 1);
+			if (patch)
+			{
+				ScriptPatches::RemovePatch(patch);
+				patch.reset();
+			}
+			return 0;
+		}
+
+		static int GC(lua_State* state)
+		{
+			auto& patch = GetObject<ScriptPatch>(state, 1);
+			if (patch)
+				ScriptPatches::RemovePatch(patch);
+			std::destroy_at(&patch);
+			return 0;
+		}
+
+		virtual void Register(lua_State* state) override
+		{
+			luaL_newmetatable(state, "ScriptPatch");
+			{
+				SetFunction(state, GC, "__gc");
+
+				lua_newtable(state);
+				{
+					SetFunction(state, Enable, "enable");
+					SetFunction(state, Disable, "disable");
+					SetFunction(state, Remove, "remove");
+				}
+				lua_setfield(state, -2, "__index");
+			}
+			Metatable<ScriptPatch>::Register(state);
+
+			lua_newtable(state);
+			SetConstructor<New>(state);
+			lua_setglobal(state, "ScriptPatch");
+		}
+	};
+
+	ScriptPatchBinding _ScriptPatchBinding;
+}

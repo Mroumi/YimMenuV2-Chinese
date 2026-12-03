@@ -1,1 +1,28 @@
-I2luY2x1ZGUgIkNHYW1lU2NyaXB0SWQuaHBwIg0KI2luY2x1ZGUgInR5cGVzL3JhZ2UvZGF0Qml0QnVmZmVyLmhwcCINCg0Kdm9pZCBDR2FtZVNjcmlwdElkOjpEZXNlcmlhbGl6ZShyYWdlOjpkYXRCaXRCdWZmZXImIGJ1ZmZlcikNCnsNCgltX0hhc2ggPSBidWZmZXIuUmVhZDx1aW50MzJfdD4oMzIpOw0KCW1fVGltZXN0YW1wID0gYnVmZmVyLlJlYWQ8dWludDMyX3Q+KDMyKTsNCg0KCWJvb2wgaGFzX3Bvc2l0aW9uX2hhc2ggPSBidWZmZXIuUmVhZDxib29sPigxKTsNCglpZiAoaGFzX3Bvc2l0aW9uX2hhc2gpDQoJew0KCQltX1Bvc2l0aW9uSGFzaCA9IGJ1ZmZlci5SZWFkPHVpbnQzMl90PigzMik7DQoJfQ0KCWVsc2UNCgl7DQoJCW1fUG9zaXRpb25IYXNoID0gMDsNCgl9DQoNCglib29sIGhhc19pbnN0YW5jZV9pZCA9IGJ1ZmZlci5SZWFkPGJvb2w+KDEpOw0KCWlmIChoYXNfaW5zdGFuY2VfaWQpDQoJew0KCQltX0luc3RhbmNlSWQgPSBidWZmZXIuUmVhZDxpbnQzMl90Pig4KTsNCgl9DQoJZWxzZQ0KCXsNCgkJbV9JbnN0YW5jZUlkID0gLTE7DQoJfQ0KfQ==
+#include "CGameScriptId.hpp"
+#include "types/rage/datBitBuffer.hpp"
+
+void CGameScriptId::Deserialize(rage::datBitBuffer& buffer)
+{
+	m_Hash = buffer.Read<uint32_t>(32);
+	m_Timestamp = buffer.Read<uint32_t>(32);
+
+	bool has_position_hash = buffer.Read<bool>(1);
+	if (has_position_hash)
+	{
+		m_PositionHash = buffer.Read<uint32_t>(32);
+	}
+	else
+	{
+		m_PositionHash = 0;
+	}
+
+	bool has_instance_id = buffer.Read<bool>(1);
+	if (has_instance_id)
+	{
+		m_InstanceId = buffer.Read<int32_t>(8);
+	}
+	else
+	{
+		m_InstanceId = -1;
+	}
+}

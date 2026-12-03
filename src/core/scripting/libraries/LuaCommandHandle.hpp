@@ -1,1 +1,24 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlICJjb3JlL3V0aWwvSm9hYXQuaHBwIg0KI2luY2x1ZGUgImx1YS5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51OjpMdWENCnsNCglzdHJ1Y3QgTHVhQ29tbWFuZEhhbmRsZQ0KCXsNCgkJZW51bSBjbGFzcyBLaW5kDQoJCXsNCgkJCU9uZVNob3QsDQoJCQlCb29sLCAvLyBhbHNvIHVzZWQgZm9yIExvb3BlZENvbW1hbmQgKHNhbWUgaXRlbSwgc2FtZSB2YWx1ZSB0eXBlKQ0KCQkJSW50LA0KCQkJRmxvYXQsDQoJCQlMaXN0LA0KCQl9Ow0KDQoJCWpvYWF0X3QgaGFzaDsNCgkJS2luZCAgICBraW5kOw0KCX07DQoNCglpbnQgUHVzaENvbW1hbmRIYW5kbGUobHVhX1N0YXRlKiBzdGF0ZSwgam9hYXRfdCBoYXNoLCBMdWFDb21tYW5kSGFuZGxlOjpLaW5kIGtpbmQpOw0KfQ0K
+#pragma once
+
+#include "core/util/Joaat.hpp"
+#include "lua.hpp"
+
+namespace YimMenu::Lua
+{
+	struct LuaCommandHandle
+	{
+		enum class Kind
+		{
+			OneShot,
+			Bool, // also used for LoopedCommand (same item, same value type)
+			Int,
+			Float,
+			List,
+		};
+
+		joaat_t hash;
+		Kind    kind;
+	};
+
+	int PushCommandHandle(lua_State* state, joaat_t hash, LuaCommandHandle::Kind kind);
+}

@@ -1,1 +1,156 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCg0KbmFtZXNwYWNlIHJhZ2UNCnsNCg0KCWNsYXNzIHBnQmFzZQ0KCXsNCglwdWJsaWM6DQoJCXZpcnR1YWwgdm9pZCBTaHV0ZG93bkNsYXNzKCkgPSAwOw0KCQl2aXJ0dWFsIHZvaWQgU2V0SGFuZGxlSW5kZXgodWludDMyX3QgaW5kZXgpID0gMDsNCgkJdmlydHVhbCB2b2lkIFZhbGlkYXRlKHVpbnQzMl90IGFyZykgPSAwOw0KCQl2aXJ0dWFsIHZvaWQgSW5pdENsYXNzKGludCBhcmcpID0gMDsNCgkJdmlydHVhbCB1aW50MzJfdCBHZXRIYW5kbGVJbmRleCgpIGNvbnN0DQoJCXsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJdWludHB0cl90IExvb2t1cE1ldGFEYXRhKHVpbnQzMl90IGluZGV4KSBjb25zdA0KCQl7DQoJCQl1aW50cHRyX3QgY3VycmVudCA9IHJlaW50ZXJwcmV0X2Nhc3Q8dWludHB0cl90Pih0aGlzKTsNCg0KCQkJdWludHB0cl90IG5leHRQYWdlID0gKnJlaW50ZXJwcmV0X2Nhc3Q8dWludHB0cl90Kj4oY3VycmVudCArIDgpOw0KCQkJaWYgKG5leHRQYWdlID09IDApDQoJCQkJcmV0dXJuIDA7DQoNCgkJCXVpbnQ4X3QgcGFnZVN0YXR1cyA9ICpyZWludGVycHJldF9jYXN0PHVpbnQ4X3QqPihuZXh0UGFnZSArIDExKTsNCgkJCWlmIChwYWdlU3RhdHVzID09IDApDQoJCQkJcmV0dXJuIDA7DQoNCgkJCXVpbnRwdHJfdCogbWV0YWRhdGFTdGFydCA9IHJlaW50ZXJwcmV0X2Nhc3Q8dWludHB0cl90Kj4obmV4dFBhZ2UgKyAxNik7DQoJCQl1aW50cHRyX3QgbWV0YWRhdGFDb3VudCA9ICpyZWludGVycHJldF9jYXN0PHVpbnRwdHJfdCo+KG5leHRQYWdlICsgMjQpOw0KDQoJCQlmb3IgKHVpbnRwdHJfdCBpID0gMDsgaSA8IG1ldGFkYXRhQ291bnQ7ICsraSkNCgkJCXsNCgkJCQl1aW50cHRyX3QgY3VycmVudE1ldGEgPSAqKG1ldGFkYXRhU3RhcnQgKyBpKTsNCg0KCQkJCXVpbnQzMl90IG1ldGFJbmRleCA9ICpyZWludGVycHJldF9jYXN0PHVpbnQzMl90Kj4oY3VycmVudE1ldGEgKyA4KTsNCgkJCQlpZiAobWV0YUluZGV4ID09IGluZGV4KQ0KCQkJCXsNCgkJCQkJcmV0dXJuIGN1cnJlbnRNZXRhOw0KCQkJCX0NCgkJCX0NCg0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlib29sIEhhc1BhZ2VNYXAoKSBjb25zdA0KCQl7DQoJCQl1aW50cHRyX3QgbmV4dFBhZ2UgPSAqcmVpbnRlcnByZXRfY2FzdDx1aW50cHRyX3QqPihyZWludGVycHJldF9jYXN0PHVpbnRwdHJfdD4odGhpcykgKyA4KTsNCgkJCWlmIChuZXh0UGFnZSA9PSAwKQ0KCQkJCXJldHVybiBmYWxzZTsNCg0KCQkJdWludDhfdCBwYWdlU3RhdHVzID0gKnJlaW50ZXJwcmV0X2Nhc3Q8dWludDhfdCo+KG5leHRQYWdlICsgMTEpOw0KCQkJaWYgKHBhZ2VTdGF0dXMgPT0gMCkNCgkJCQlyZXR1cm4gZmFsc2U7DQoNCgkJCW5leHRQYWdlID0gMDsNCgkJCWJvb2wgaGFzUGFnZU1hcCA9IChuZXh0UGFnZSAhPSAwKTsNCg0KCQkJcmV0dXJuIGhhc1BhZ2VNYXA7DQoJCX0NCg0KCQlib29sIE1hcENvbnRhaW5zUG9pbnRlcih2b2lkKiBwdHIpIGNvbnN0DQoJCXsNCgkJCXVpbnRwdHJfdCBiYXNlUGFnZSA9IHJlaW50ZXJwcmV0X2Nhc3Q8dWludHB0cl90Pih0aGlzKTsNCgkJCXVpbnRwdHJfdCBuZXh0UGFnZSA9ICpyZWludGVycHJldF9jYXN0PHVpbnRwdHJfdCo+KGJhc2VQYWdlICsgOCk7DQoJCQlpZiAobmV4dFBhZ2UgPT0gMCkNCgkJCQlyZXR1cm4gZmFsc2U7DQoNCgkJCXVpbnQ4X3QgcGFnZVN0YXR1cyA9ICpyZWludGVycHJldF9jYXN0PHVpbnQ4X3QqPihuZXh0UGFnZSArIDExKTsNCgkJCWlmIChwYWdlU3RhdHVzID09IDApDQoJCQkJcmV0dXJuIGZhbHNlOw0KDQoJCQl1aW50cHRyX3QqIGRhdGEgPSByZWludGVycHJldF9jYXN0PHVpbnRwdHJfdCo+KG5leHRQYWdlICsgMTYpOw0KCQkJdWludHB0cl90IGNvdW50ID0gKnJlaW50ZXJwcmV0X2Nhc3Q8dWludHB0cl90Kj4obmV4dFBhZ2UgKyA4KTsNCg0KCQkJZm9yICh1aW50cHRyX3QgaSA9IDA7IGkgPCBjb3VudDsgKytpKQ0KCQkJew0KCQkJCXVpbnRwdHJfdCBlbGVtZW50UGFnZSA9ICooZGF0YSArIGkpOw0KCQkJCWlmIChlbGVtZW50UGFnZSA+PSByZWludGVycHJldF9jYXN0PHVpbnRwdHJfdD4ocHRyKSAmJiBlbGVtZW50UGFnZSA8IHJlaW50ZXJwcmV0X2Nhc3Q8dWludHB0cl90PihwdHIpICsgMjQpDQoJCQkJew0KCQkJCQlyZXR1cm4gdHJ1ZTsNCgkJCQl9DQoJCQl9DQoNCgkJCXJldHVybiBmYWxzZTsNCgkJfQ0KDQoJcHJpdmF0ZToNCgkJdWludDMyX3QgbV9NYXBTaXplOw0KCX07DQoNCgljbGFzcyBwZ0Jhc2VSZWZDb3VudGVkIDogcHVibGljIHBnQmFzZQ0KCXsNCglwdWJsaWM6DQoJCXZpcnR1YWwgfnBnQmFzZVJlZkNvdW50ZWQoKSA9IGRlZmF1bHQ7DQoJfTsNCg0KCWNsYXNzIHBnQmFzZU1ldGFEYXRhVHlwZQ0KCXsNCglwdWJsaWM6DQoJCXN0YXRpYyBwZ0Jhc2VNZXRhRGF0YVR5cGUqIG1fRmlyc3Q7DQoNCgkJcGdCYXNlTWV0YURhdGFUeXBlKHVpbnQzMl90IGlkLCB1aW50cHRyX3QgdmFsdWUpIDoNCgkJICAgIG1fSWQoaWQpLA0KCQkgICAgbV9WYWx1ZSh2YWx1ZSksDQoJCSAgICBtX05leHQobnVsbHB0cikNCgkJew0KCQkJaWYgKCFtX0ZpcnN0KQ0KCQkJew0KCQkJCW1fRmlyc3QgPSB0aGlzOw0KCQkJfQ0KCQl9DQoNCgkJfnBnQmFzZU1ldGFEYXRhVHlwZSgpDQoJCXsNCgkJCWlmIChtX0ZpcnN0ID09IHRoaXMpDQoJCQl7DQoJCQkJbV9GaXJzdCA9IG1fTmV4dDsNCgkJCX0NCgkJCWVsc2UNCgkJCXsNCgkJCQlwZ0Jhc2VNZXRhRGF0YVR5cGUqIGN1cnJlbnQgPSBtX0ZpcnN0Ow0KCQkJCXdoaWxlIChjdXJyZW50ICYmIGN1cnJlbnQtPm1fTmV4dCAhPSB0aGlzKQ0KCQkJCXsNCgkJCQkJY3VycmVudCA9IGN1cnJlbnQtPm1fTmV4dDsNCgkJCQl9DQoJCQkJaWYgKGN1cnJlbnQpDQoJCQkJew0KCQkJCQljdXJyZW50LT5tX05leHQgPSBtX05leHQ7DQoJCQkJfQ0KCQkJfQ0KCQl9DQoNCgkJc3RhdGljIHBnQmFzZU1ldGFEYXRhVHlwZSogTG9va3VwKHVpbnQzMl90IGlkKQ0KCQl7DQoJCQlwZ0Jhc2VNZXRhRGF0YVR5cGUqIGN1cnJlbnQgPSBtX0ZpcnN0Ow0KCQkJd2hpbGUgKGN1cnJlbnQgIT0gbnVsbHB0cikNCgkJCXsNCgkJCQlpZiAoY3VycmVudC0+bV9JZCA9PSBpZCkNCgkJCQl7DQoJCQkJCXJldHVybiBjdXJyZW50Ow0KCQkJCX0NCgkJCQljdXJyZW50ID0gY3VycmVudC0+bV9OZXh0Ow0KCQkJfQ0KCQkJcmV0dXJuIG51bGxwdHI7DQoJCX0NCg0KCXByaXZhdGU6DQoJCXVpbnQzMl90IG1fSWQ7DQoJCXVpbnRwdHJfdCBtX1ZhbHVlOw0KCQlwZ0Jhc2VNZXRhRGF0YVR5cGUqIG1fTmV4dDsNCgl9Ow0KDQp9
+#pragma once
+#include <cstdint>
+
+namespace rage
+{
+
+	class pgBase
+	{
+	public:
+		virtual void ShutdownClass() = 0;
+		virtual void SetHandleIndex(uint32_t index) = 0;
+		virtual void Validate(uint32_t arg) = 0;
+		virtual void InitClass(int arg) = 0;
+		virtual uint32_t GetHandleIndex() const
+		{
+			return 0;
+		}
+
+		uintptr_t LookupMetaData(uint32_t index) const
+		{
+			uintptr_t current = reinterpret_cast<uintptr_t>(this);
+
+			uintptr_t nextPage = *reinterpret_cast<uintptr_t*>(current + 8);
+			if (nextPage == 0)
+				return 0;
+
+			uint8_t pageStatus = *reinterpret_cast<uint8_t*>(nextPage + 11);
+			if (pageStatus == 0)
+				return 0;
+
+			uintptr_t* metadataStart = reinterpret_cast<uintptr_t*>(nextPage + 16);
+			uintptr_t metadataCount = *reinterpret_cast<uintptr_t*>(nextPage + 24);
+
+			for (uintptr_t i = 0; i < metadataCount; ++i)
+			{
+				uintptr_t currentMeta = *(metadataStart + i);
+
+				uint32_t metaIndex = *reinterpret_cast<uint32_t*>(currentMeta + 8);
+				if (metaIndex == index)
+				{
+					return currentMeta;
+				}
+			}
+
+			return 0;
+		}
+
+		bool HasPageMap() const
+		{
+			uintptr_t nextPage = *reinterpret_cast<uintptr_t*>(reinterpret_cast<uintptr_t>(this) + 8);
+			if (nextPage == 0)
+				return false;
+
+			uint8_t pageStatus = *reinterpret_cast<uint8_t*>(nextPage + 11);
+			if (pageStatus == 0)
+				return false;
+
+			nextPage = 0;
+			bool hasPageMap = (nextPage != 0);
+
+			return hasPageMap;
+		}
+
+		bool MapContainsPointer(void* ptr) const
+		{
+			uintptr_t basePage = reinterpret_cast<uintptr_t>(this);
+			uintptr_t nextPage = *reinterpret_cast<uintptr_t*>(basePage + 8);
+			if (nextPage == 0)
+				return false;
+
+			uint8_t pageStatus = *reinterpret_cast<uint8_t*>(nextPage + 11);
+			if (pageStatus == 0)
+				return false;
+
+			uintptr_t* data = reinterpret_cast<uintptr_t*>(nextPage + 16);
+			uintptr_t count = *reinterpret_cast<uintptr_t*>(nextPage + 8);
+
+			for (uintptr_t i = 0; i < count; ++i)
+			{
+				uintptr_t elementPage = *(data + i);
+				if (elementPage >= reinterpret_cast<uintptr_t>(ptr) && elementPage < reinterpret_cast<uintptr_t>(ptr) + 24)
+				{
+					return true;
+				}
+			}
+
+			return false;
+		}
+
+	private:
+		uint32_t m_MapSize;
+	};
+
+	class pgBaseRefCounted : public pgBase
+	{
+	public:
+		virtual ~pgBaseRefCounted() = default;
+	};
+
+	class pgBaseMetaDataType
+	{
+	public:
+		static pgBaseMetaDataType* m_First;
+
+		pgBaseMetaDataType(uint32_t id, uintptr_t value) :
+		    m_Id(id),
+		    m_Value(value),
+		    m_Next(nullptr)
+		{
+			if (!m_First)
+			{
+				m_First = this;
+			}
+		}
+
+		~pgBaseMetaDataType()
+		{
+			if (m_First == this)
+			{
+				m_First = m_Next;
+			}
+			else
+			{
+				pgBaseMetaDataType* current = m_First;
+				while (current && current->m_Next != this)
+				{
+					current = current->m_Next;
+				}
+				if (current)
+				{
+					current->m_Next = m_Next;
+				}
+			}
+		}
+
+		static pgBaseMetaDataType* Lookup(uint32_t id)
+		{
+			pgBaseMetaDataType* current = m_First;
+			while (current != nullptr)
+			{
+				if (current->m_Id == id)
+				{
+					return current;
+				}
+				current = current->m_Next;
+			}
+			return nullptr;
+		}
+
+	private:
+		uint32_t m_Id;
+		uintptr_t m_Value;
+		pgBaseMetaDataType* m_Next;
+	};
+
+}

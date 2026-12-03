@@ -1,1 +1,72 @@
-I2luY2x1ZGUgImdhbWUvcG9pbnRlcnMvUG9pbnRlcnMuaHBwIg0KI2luY2x1ZGUgImdhbWUvZnJvbnRlbmQvTWVudS5ocHAiDQojaW5jbHVkZSAiY29yZS9mcm9udGVuZC9tYW5hZ2VyL1VJTWFuYWdlci5ocHAiDQojaW5jbHVkZSAiZ2FtZS9mcm9udGVuZC9zdWJtZW51cy9TZXR0aW5ncy9HVUlTZXR0aW5ncy5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJdm9pZCBSZW5kZXJDbGFzc2ljVGhlbWUoKQ0KCXsNCgkJWWltTWVudTo6U3luY0NvbG9yQ29tbWFuZHNUb1N0eWxlKCk7DQoNCgkJZmxvYXQgd2luZG93V2lkdGggPSAqWWltTWVudTo6UG9pbnRlcnMuU2NyZWVuUmVzWCAvIDIuNWY7DQoJCWZsb2F0IGNlbnRlclggPSAoKllpbU1lbnU6OlBvaW50ZXJzLlNjcmVlblJlc1ggLSB3aW5kb3dXaWR0aCkgLyAyLjBmOw0KCQlmbG9hdCBjZW50ZXJZID0gKllpbU1lbnU6OlBvaW50ZXJzLlNjcmVlblJlc1kgLyA1LjBmOw0KCQlJbVZlYzIgd2luZG93U2l6ZSh3aW5kb3dXaWR0aCwgKllpbU1lbnU6OlBvaW50ZXJzLlNjcmVlblJlc1kgLyAyLjVmKTsNCg0KCQlJbUd1aTo6U2V0TmV4dFdpbmRvd1NpemUod2luZG93U2l6ZSwgSW1HdWlDb25kX0ZpcnN0VXNlRXZlcik7DQoJCUltR3VpOjpTZXROZXh0V2luZG93UG9zKEltVmVjMihjZW50ZXJYLCBjZW50ZXJZKSwgSW1HdWlDb25kX0ZpcnN0VXNlRXZlcik7DQoNCgkJSW1HdWlXaW5kb3dGbGFncyBmbGFncyA9IEltR3VpV2luZG93RmxhZ3NfTm9UaXRsZUJhciB8IEltR3VpV2luZG93RmxhZ3NfTm9TY3JvbGxiYXIgfCBJbUd1aVdpbmRvd0ZsYWdzX05vU2Nyb2xsV2l0aE1vdXNlIHwgSW1HdWlXaW5kb3dGbGFnc19Ob0NvbGxhcHNlOw0KCQlhdXRvIHBvcyA9IEltR3VpOjpHZXRDdXJzb3JQb3MoKTsNCgkJaWYoSW1HdWk6OkJlZ2luKCIjI0NsYXNzaWNJbnB1dFdpbmRvdyIsIG51bGxwdHIsIGZsYWdzKSkNCgkJew0KCQkJaWYgKEltR3VpOjpCZWdpbkNoaWxkKCIjI3N1Ym1lbnVzIiwgSW1WZWMyKDEyMCwgSW1HdWk6OkdldENvbnRlbnRSZWdpb25BdmFpbCgpLnkgLSAyMCksIHRydWUsIEltR3VpV2luZG93RmxhZ3NfTm9UaXRsZUJhcikpDQoJCQl7DQoJCQkJY29uc3QgYXV0byYgc3VibWVudXMgPSBZaW1NZW51OjpVSU1hbmFnZXI6OkdldFN1Ym1lbnVzKCk7DQoJCQkJYXV0byBhY3RpdmVTdWJtZW51ID0gWWltTWVudTo6VUlNYW5hZ2VyOjpHZXRBY3RpdmVTdWJtZW51KCk7DQoNCgkJCQlmb3IgKGF1dG8mIHN1Ym1lbnUgOiBzdWJtZW51cykNCgkJCQl7DQoJCQkJCWlmIChJbUd1aTo6U2VsZWN0YWJsZShzdWJtZW51LT5tX05hbWUuZGF0YSgpLCAoc3VibWVudSA9PSBhY3RpdmVTdWJtZW51KSkpDQoJCQkJCXsNCgkJCQkJCVlpbU1lbnU6OlVJTWFuYWdlcjo6U2V0QWN0aXZlU3VibWVudShzdWJtZW51KTsNCgkJCQkJCVlpbU1lbnU6OlVJTWFuYWdlcjo6U2V0U2hvd0NvbnRlbnRXaW5kb3codHJ1ZSk7DQoJCQkJCX0NCgkJCQl9DQoJCQl9DQoJCQlJbUd1aTo6RW5kQ2hpbGQoKTsNCg0KCQkJSW1HdWk6OlRleHQoIllpbU1lbnVWMiIpOw0KDQoJCQlwb3MueSAtPSAyODsNCgkJCUltR3VpOjpTZXRDdXJzb3JQb3MoSW1WZWMyKHBvcy54ICsgMTMwLCBwb3MueSkpOw0KDQoJCQlpZiAoSW1HdWk6OkJlZ2luQ2hpbGQoIiMjbWluaXN1Ym1lbnVzIiwgSW1WZWMyKDAsIDUwKSwgdHJ1ZSwgSW1HdWlXaW5kb3dGbGFnc19Ob1Njcm9sbGJhciB8IEltR3VpV2luZG93RmxhZ3NfTm9TY3JvbGxXaXRoTW91c2UpKQ0KCQkJew0KCQkJCWF1dG8gYWN0aXZlU3VibWVudSA9IFlpbU1lbnU6OlVJTWFuYWdlcjo6R2V0QWN0aXZlU3VibWVudSgpOw0KCQkJCWlmIChhY3RpdmVTdWJtZW51KQ0KCQkJCQlhY3RpdmVTdWJtZW51LT5EcmF3Q2F0ZWdvcnlTZWxlY3RvcnMoKTsNCgkJCX0NCgkJCUltR3VpOjpFbmRDaGlsZCgpOw0KDQoJCQlJbUd1aTo6U2V0Q3Vyc29yUG9zKEltVmVjMihwb3MueCArIDEzMCwgcG9zLnkgKyA2MCkpOw0KDQoJCQlpZiAoSW1HdWk6OkJlZ2luQ2hpbGQoIiMjb3B0aW9ucyIsIEltVmVjMigwLCAwKSwgdHJ1ZSkpDQoJCQl7DQoJCQkJYXV0byBvcHRpb25zRm9udCA9IFlpbU1lbnU6OlVJTWFuYWdlcjo6R2V0T3B0aW9uc0ZvbnQoKTsNCgkJCQlpZiAob3B0aW9uc0ZvbnQpDQoJCQkJCUltR3VpOjpQdXNoRm9udChvcHRpb25zRm9udCk7DQoNCgkJCQlhdXRvIGFjdGl2ZVN1Ym1lbnUgPSBZaW1NZW51OjpVSU1hbmFnZXI6OkdldEFjdGl2ZVN1Ym1lbnUoKTsNCgkJCQlpZiAoYWN0aXZlU3VibWVudSkNCgkJCQkJYWN0aXZlU3VibWVudS0+RHJhdygpOw0KDQoJCQkJaWYgKG9wdGlvbnNGb250KQ0KCQkJCQlJbUd1aTo6UG9wRm9udCgpOw0KCQkJfQ0KCQkJSW1HdWk6OkVuZENoaWxkKCk7DQoJCX0NCgkJSW1HdWk6OkVuZCgpOw0KCX0NCn0NCg==
+#include "game/pointers/Pointers.hpp"
+#include "game/frontend/Menu.hpp"
+#include "core/frontend/manager/UIManager.hpp"
+#include "game/frontend/submenus/Settings/GUISettings.hpp"
+
+namespace YimMenu
+{
+	void RenderClassicTheme()
+	{
+		YimMenu::SyncColorCommandsToStyle();
+
+		float windowWidth = *YimMenu::Pointers.ScreenResX / 2.5f;
+		float centerX = (*YimMenu::Pointers.ScreenResX - windowWidth) / 2.0f;
+		float centerY = *YimMenu::Pointers.ScreenResY / 5.0f;
+		ImVec2 windowSize(windowWidth, *YimMenu::Pointers.ScreenResY / 2.5f);
+
+		ImGui::SetNextWindowSize(windowSize, ImGuiCond_FirstUseEver);
+		ImGui::SetNextWindowPos(ImVec2(centerX, centerY), ImGuiCond_FirstUseEver);
+
+		ImGuiWindowFlags flags = ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_NoScrollbar | ImGuiWindowFlags_NoScrollWithMouse | ImGuiWindowFlags_NoCollapse;
+		auto pos = ImGui::GetCursorPos();
+		if(ImGui::Begin("##ClassicInputWindow", nullptr, flags))
+		{
+			if (ImGui::BeginChild("##submenus", ImVec2(120, ImGui::GetContentRegionAvail().y - 20), true, ImGuiWindowFlags_NoTitleBar))
+			{
+				const auto& submenus = YimMenu::UIManager::GetSubmenus();
+				auto activeSubmenu = YimMenu::UIManager::GetActiveSubmenu();
+
+				for (auto& submenu : submenus)
+				{
+					if (ImGui::Selectable(submenu->m_Name.data(), (submenu == activeSubmenu)))
+					{
+						YimMenu::UIManager::SetActiveSubmenu(submenu);
+						YimMenu::UIManager::SetShowContentWindow(true);
+					}
+				}
+			}
+			ImGui::EndChild();
+
+			ImGui::Text("YimMenuV2");
+
+			pos.y -= 28;
+			ImGui::SetCursorPos(ImVec2(pos.x + 130, pos.y));
+
+			if (ImGui::BeginChild("##minisubmenus", ImVec2(0, 50), true, ImGuiWindowFlags_NoScrollbar | ImGuiWindowFlags_NoScrollWithMouse))
+			{
+				auto activeSubmenu = YimMenu::UIManager::GetActiveSubmenu();
+				if (activeSubmenu)
+					activeSubmenu->DrawCategorySelectors();
+			}
+			ImGui::EndChild();
+
+			ImGui::SetCursorPos(ImVec2(pos.x + 130, pos.y + 60));
+
+			if (ImGui::BeginChild("##options", ImVec2(0, 0), true))
+			{
+				auto optionsFont = YimMenu::UIManager::GetOptionsFont();
+				if (optionsFont)
+					ImGui::PushFont(optionsFont);
+
+				auto activeSubmenu = YimMenu::UIManager::GetActiveSubmenu();
+				if (activeSubmenu)
+					activeSubmenu->Draw();
+
+				if (optionsFont)
+					ImGui::PopFont();
+			}
+			ImGui::EndChild();
+		}
+		ImGui::End();
+	}
+}

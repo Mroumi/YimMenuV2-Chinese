@@ -1,1 +1,363 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiLi4vSHVkQ29sb3IuaHBwIg0KI2luY2x1ZGUgIi4uL01QU2NyaXB0RGF0YS5ocHAiDQojaW5jbHVkZSAiLi4vVGltZXIuaHBwIg0KI2luY2x1ZGUgIi4uL3R5cGVzLmhwcCINCg0KZW51bSBjbGFzcyBlQWN0aXZpdHlUeXBlDQp7DQoJSGVpc3RQcmVwID0gMjMzLA0KCUd1bnJ1bm5pbmcgPSAxODAsDQoJU2lnaHRzZWVyID0gMTQyLA0KCUhlYWRIdW50ZXIgPSAxNjYsDQoJQnV5U3BlY2lhbENhcmdvID0gMTY3LA0KCVNlbGxTcGVjaWFsQ2FyZ28gPSAxNjgsDQoJRGVmZW5kU3BlY2lhbENhcmdvID0gMTY5LA0KCVN0ZWFsVmVoaWNsZSA9IDE3OCwNCglFeHBvcnRWZWhpY2xlID0gMTg4LA0KCUd1bnJ1bm5pbmcyID0gMjI1LA0KCUd1bnJ1bm5pbmdTZWxsID0gMjI2LA0KCUd1bnJ1bm5pbmdEZWZlbmQgPSAyMjcsDQoJQmlrZXJTZWxsID0gMTkwLA0KCUJpa2VyRGVmZW5kID0gMTkxLA0KCUJ1c2luZXNzUmVzdXBwbHkgPSAxOTIsDQoJU3Vydml2YWwgPSAzLA0KCURhcnRzID0gMTQsDQoJQXJtV3Jlc2xpbmcgPSAxNSwNCglHYW5nQXR0YWNrID0gNiwNCglQaWxvdFNjaG9vbCA9IDEyMiwNCglHb2xmID0gMTEsDQoJU2hvb3RpbmdSYW5nZSA9IDEzLA0KCVRlbm5pcyA9IDEyLA0KCUJhc2VKdW1wID0gOCwNCglEZWF0aG1hdGNoID0gMSwNCglJbXByb21wdHVEZWF0aG1hdGNoID0gNSwNCglNaXNzaW9uID0gMCwNCglSYWNlID0gMiwNCglFeGVjdXRpdmVEZWF0aG1hdGNoID0gMTQ4LA0KCU1hcmtlZEZvckRlYXRoID0gMTUxLA0KCVBpcmFjeVByZXZlbnRpb24gPSAxNTIsDQoJTW9zdFdhbnRlZCA9IDE1MywNCglBc3NldFJlY292ZXJ5ID0gMTU3LA0KCUhvc3RpbGVUYWtlb3ZlciA9IDE1OSwNCglQb2ludDJQb2ludCA9IDE2MiwNCglBbXBoaWJpb3VzQXNzYXVsdCA9IDIxNiwNCglWZWxvY2l0eSA9IDIxOSwNCglHdW5zRm9ySGlyZSA9IDE4NSwNCglCeVRoZVBvdW5kID0gMTgyLA0KCVJpcHBpbmdJdFVwID0gMTk0LA0KCVJhY2VUb1BvaW50ID0gMTg5LA0KCUhpdEFuZFJpZGUgPSAxOTMsDQoJQ3JpbWluYWxNaXNjaGllZiA9IDIwNSwNCglXZWFwb25PZkNob2ljZSA9IDE4NiwNCglGcmFnaWxlR29vZHMgPSAyMDcsDQoJVG9yY2hlZCA9IDIwOCwNCglPdXRyaWRlciA9IDIwOSwNCglXaGVlbGllUmlkZXIgPSAyMTAsDQoJUE9XID0gMTgzLA0KCUV4ZWN1dGl2ZVNlYXJjaCA9IDE5OSwNCglTdGFuZFlvdXJHcm91bmQgPSAyMDEsDQoJQXV0b0J1eW91dCA9IDE2MywNCglEdWVEaWxpZ2VuY2UgPSAxNjAsDQoJTWFya2V0TWFuaXB1bGF0aW9uID0gMTU0LA0KCUNvdXJpZXJTZXJ2aWNlID0gMTU1LA0KCVNreWRpdmUgPSAyNjcNCn07DQoNCmVudW0gY2xhc3MgZUJvc3NHb29uRmxhZ3MNCnsNCglrT25lT25PbmVETSA9IDQsDQoJa0pvaW5TdWNjZXNzID0gNywNCglrSm9pbkZhaWwgPSA4LA0KCWtTcGVjdGF0aW5nID0gMjQNCn07DQoNCmVudW0gY2xhc3MgZUdvb25JbnZpdGVUeXBlDQp7DQoJREVCVUcsDQoJTkVBUkJZLA0KCUZSSUVORFMsDQoJQ1JFVywNCglJTkRJVklEVUFMLA0KCUxPT0tJTkdfRk9SX1dPUksNCn07DQoNCmVudW0gY2xhc3MgZUJvc3NWZWhpY2xlU3RhdGUNCnsNCglOT05FLA0KCVNQQVdORUQsDQoJREVTVFJPWUVEID0gMw0KfTsNCg0KZW51bSBjbGFzcyBlTUNSb2xlDQp7DQoJUFJPU1BFQ1QgPSAtMSwNCglWSUNFX1BSRVNJREVOVCwNCglST0FEX0NBUFRBSU4sDQoJU0VSR0VBTlRfSU5fQVJNUywNCglFTkZPUkNFUg0KfTsNCg0KZW51bSBjbGFzcyBlQ2x1YmhvdXNlQWN0aXZpdHkNCnsNCglOT05FID0gLTEsDQoJREFSVFMsDQoJQVJNX1dSRVNUTElORw0KfTsNCg0Kc3RydWN0IE1DX1NUWUxFDQp7DQoJU0NSX0JPT0wgRW5hYmxlZDsNCglTQ1JfSU5UIEJvc3NPdXRmaXRUeXBlOw0KCVNDUl9JTlQgR29vbk91dGZpdFR5cGU7DQoJU0NSX0FSUkFZPHVpbnQ2NF90LCA3PiBHb29uT3V0Zml0SW5kaWNlczsgLy8gb25lIG91dGZpdCBmb3IgZWFjaCBnb29uDQoJU0NSX0FSUkFZPHVpbnQ2NF90LCA3PiBHb29uT3V0Zml0SW5kaWNlc092ZXJyaWRlOw0KCVNDUl9JTlQgUEFEXzAwMTk7DQoJU0NSX0JPT0wgSGVhZGdlYXJFbmFibGVkOw0KCVNDUl9CT09MIEVtYmxlbUVuYWJsZWQ7DQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoTUNfU1RZTEUpID09IDIyICogOCk7DQoNCnN0cnVjdCBWRUhJQ0xFX0VYUE9SVA0Kew0KCVNDUl9BUlJBWTx1aW50NjRfdCwgND4gU2VsbGluZ1ZlaGljbGVJbmRpY2VzOw0KCVNDUl9JTlQgUEFEXzAwMDU7IC8vIHRoaXMgaXMgc2V0IHRvIHplcm8gaW4gYWxsIGV4cG9ydCBzY3JpcHRzIGFuZCBuZXZlciByZWFkDQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoVkVISUNMRV9FWFBPUlQpID09IDYgKiA4KTsNCg0Kc3RydWN0IEhBTkdBUl9DQVJHTw0Kew0KCVNDUl9JTlQgUEFEXzAwMDA7IC8vIHVudXNlZD8NCglTQ1JfQVJSQVk8dWludDY0X3QsIDIwPiBEZWxpdmVyYWJsZVR5cGVzOw0KCVNDUl9JTlQgQ2FyZ29UeXBlOw0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKEhBTkdBUl9DQVJHTykgPT0gMjMgKiA4KTsNCg0Kc3RydWN0IENBU0lOT19IRUlTVF9QUkVQDQp7DQoJU0NSX0lOVCBQcmVwSW5kZXg7DQoJU0NSX0lOVCBTdXBwb3J0Q3Jld01lbWJlckluZGV4OyAvLyBvbmx5IHNldCBvbiBwcmVwcyAxIHRocm91Z2ggMw0KCVNDUl9JTlQgTG9hZG91dEluZGV4OyAgICAgICAgICAgLy8gb25seSBzZXQgb24gcHJlcCAxIGFuZCAyDQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ0FTSU5PX0hFSVNUX1BSRVApID09IDMgKiA4KTsNCg0Kc3RydWN0IExFQVZFX0lOX0hFTEkNCnsNCglTQ1JfSU5UIEZsYWdzOw0KCVBMQVlFUl9JTkRFWCBPd25lcjsNCglTQ1JfSU5UIFNlYXRJbmRleDsNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihMRUFWRV9JTl9IRUxJKSA9PSAzICogOCk7DQoNCnN0cnVjdCBCT1NTX0dPT04NCnsNCglQTEFZRVJfSU5ERVggQm9zczsgLy8gbGVhZGVyIG9mIENFTy9NQw0KCVNDUl9JTlQgVGltZUJlY2FtZUJvc3M7DQoJU0NSX0lOVCBUaW1lQmVjYW1lR29vbjsNCglTQ1JfSU5UIExhc3RQYXlUaW1lOw0KCVNDUl9CSVRTRVQ8ZUJvc3NHb29uRmxhZ3M+IEZsYWdzOw0KCVNDUl9JTlQgRmxhZ3MyOyAvLyBUT0RPDQoJU0NSX0lOVCBGbGFnczM7IC8vIFRPRE8NCglTQ1JfSU5UIEZsYWdzNDsgLy8gYWRkZWQgYjM3MTcNCglTQ1JfSU5UIFRvdGFsQm9zc0dvb25UaW1lOw0KCVNDUl9BUlJBWTx1aW50NjRfdCwgMj4gQm9zc0dvb25VVUlEOw0KCVNDUl9BUlJBWTx1aW50NjRfdCwgOD4gR29vbnM7DQoJU0NSX0lOVCBHb29uc1JlcXVlc3RpbmdKb2luOyAvLyBiaXRzZXQNCglTQ1JfSU5UIFBheUdyYWRlOw0KCVNDUl9JTlQgSW52aXRlc0J5Qm9zc2VzOyAvLyBiaXRzZXQNCglTQ1JfSU5UIFRyYW5zaXRpb25Cb3NzUGVyc2lzdGFuY2VTdGFnZTsNCglTQ1JfSU5UIEVuZEJlaW5nR29vblJlYXNvbjsNCglTQ1JfSU5UIFBBRF8wMDI1OyAvLyBUT0RPDQoJUExBWUVSX0lOREVYIEpvaW5pbmdCb3NzOw0KCWFsaWduYXMoOCkgZUdvb25JbnZpdGVUeXBlIEpvaW5lZEludml0ZVR5cGU7DQoJU0NSX0lOVCBOdW1Cb3NzRGVhdGhzU2luY2VMYXN0UGF5Ow0KCVNDUl9WRUMzIFBBRF8wMDI5OyAvLyBUT0RPDQoJYWxpZ25hcyg4KSBlQWN0aXZpdHlUeXBlIFVua0FjdGl2aXR5Ow0KCWFsaWduYXMoOCkgZUFjdGl2aXR5VHlwZSBDdXJyZW50QWN0aXZpdHk7DQoJUExBWUVSX0lOREVYIEpvdXN0VGFyZ2V0Ow0KCVBMQVlFUl9JTkRFWCBFeGVjdXRpdmVEZWF0aG1hdGNoVGFyZ2V0Ow0KCU1QX1NDUklQVF9EQVRBIEFjdGl2ZVNjcmlwdDsNCglQTEFZRVJfSU5ERVggUEFEXzAwNTc7DQoJUExBWUVSX0lOREVYIFBBRF8wMDU4Ow0KCWFsaWduYXMoOCkgZUJvc3NWZWhpY2xlU3RhdGUgQm9zc1ZlaGljbGVTdGF0ZTsNCglTQ1JfSU5UIEJvc3NWZWhpY2xlU3Bhd25TdGF0ZTsNCglQTEFZRVJfSU5ERVggUGxheWVySW5zaWRlQm9zc1ZlaGljbGU7DQoJU0NSX0hBU0ggQm9zc1ZlaGljbGVNb2RlbDsNCglUSU1FUiBMYXN0Qm9zc1ZlaGljbGVTcGF3blRpbWVyOw0KCVRJTUVSIEJvc3NWZWhpY2xlSW52aW5jaWJsZVRpbWVyOw0KCVNDUl9WRUMzIEJvc3NWZWhpY2xlU3Bhd25lZFBvc2l0aW9uOw0KCWFsaWduYXMoOCkgSHVkQ29sb3IgQm9zc1ZlaGljbGVIdWRDb2xvcjsNCglURVhUX0xBQkVMXzE1IEJvc3NWZWhpY2xlVGV4dExhYmVsOw0KCVNDUl9JTlQgQm9zc1ZlaGljbGVOZXRJZDsNCglNQ19TVFlMRSBNQ1N0eWxlOw0KCXVpbnQ2NF90IFBBRF8wMDk4WzNdOyAvLyB1bnVzZWQNCglTQ1JfSU5UIEZyaWVuZGx5RmlyZURpc2FibGVkUGxheWVyczsNCglTQ1JfSU5UIFBpcmFjeVByZXZlbnRpb25ZYWNodEluZGV4OyAvLyBub3QgdXNlZCBieSB0aGUgc2NyaXB0cw0KCVNDUl9JTlQgQm9zc0dvb25NaXNzaW9uTGF1bmNoU3RhdGU7DQoJU0NSX0lOVCBDb2xvclNsb3Q7DQoJVEVYVF9MQUJFTF82MyBNQ05hbWU7DQoJU0NSX0lOVCBMYW5ndWFnZTsgLy8gY2FuIGJlIHVzZWQgdG8gZ2V0IHRoZSBzeXN0ZW0gbGFuZ3VhZ2Ugb2YgcGxheWVyDQoJU0NSX0lOVCBTcGF3bmFibGVCb3NzVmVoaWNsZXM7DQoJU0NSX0lOVCBBdXRvQnV5b3V0RGVsaXZlcnlMb2NhdGlvbkluZGV4Ow0KCVNDUl9JTlQgQXV0b0J1eW91dERlbGl2ZXJ5TG9jYXRpb25TdWJJbmRleDsNCglTQ1JfSU5UIFBBRF8wMTI1OyAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIHVudXNlZA0KCVNDUl9BUlJBWTxTQ1JfVkVDMywgOD4gUEFEXzAxMjY7ICAgICAgICAgICAgLy8gVE9ETw0KCVNDUl9BUlJBWTxTQ1JfVkVDMywgOD4gQ29udHJhYmFuZFBvc2l0aW9uczsgLy8gcG9zaXRpb25zIG9mIGNhcmdvIHVzZWQgdG8gbm90aWZ5IHBsYXllcnMgdG8gZGVzdHJveSB0aGVtIHdoZW4gdGhleSBnZXQgbmVhcg0KCVNDUl9IQVNIIENvbnRyYWJhbmRQaWNrdXBNb2RlbDsNCglQTEFZRVJfSU5ERVggU3RlYWxpbmdDb250cmFiYW5kVmVoaWNsZVBsYXllckluZGV4Ow0KCVNDUl9JTlQgUEFEXzAxNzg7IC8vIFRPRE8NCglTQ1JfSEFTSCBDb250cmFiYW5kUGlja3VwTW9kZWwyOw0KCVNDUl9CT09MIERlc3Ryb3llZENhcmdvOw0KCVNDUl9JTlQgVklQR2FtZXBsYXlEaXNhYmxlZFRpbWVyOyAvLyBAMTgxIGFzIG9mIDEuNjcNCglTQ1JfSU5UIFNldHRpbmdVcEJ1c2luZXNzOw0KCXVpbnQ2NF90IFBBRF8wMTgzWzRdOyAvLyBUT0RPIHNvbWUgdW5rbm93biBjb250cmFiYW5kIHN0cnVjdA0KCVZFSElDTEVfRVhQT1JUIFZlaGljbGVFeHBvcnQ7DQoJdWludDY0X3QgUEFEXzAxOTNbMTJdOyAgICAgICAgICAgICAgICAgICAgICAgLy8gVE9ETw0KCVNDUl9BUlJBWTx1aW50NjRfdCwgOT4gQWN0aXZlRnJlZW1vZGVFdmVudHM7IC8vIGZvcmNlIHRodW5kZXIsIHNpemUgNyAtPiA4IGIzMjU4DQoJICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gICAgICAgICAgICAgICAgICAgICA4IC0+IDkgYjM0MDcNCgl1aW50NjRfdCBQQURfMDIxMlsyMl07ICAgICAgICAgICAgICAgICAgICAgICAvLyBJJ20gbm90IGV2ZW4gZ29pbmcgdG8gYm90aGVyIHdpdGggdGhpcyBvbmUNCglIQU5HQVJfQ0FSR08gSGFuZ2FyQ2FyZ287DQoJdWludDY0X3QgUEFEXzAyMzZbMjNdOyAvLyBub3QgZ29pbmcgdG8gYm90aGVyIHdpdGggdGhpcyBvbmUgZWl0aGVyDQoJU0NSX0FSUkFZPHVpbnQ2NF90LCAyMD4gQ2FzaW5vRGVsaXZlcmFibGVzOw0KCVNDUl9JTlQgQ2FzaW5vTGltb0Rlc3RpbmF0aW9uOw0KCVNDUl9CT09MIENhc2lub0xpbW9BY3RpdmU7DQoJU0NSX0JPT0wgQ2FzaW5vTHV4dXJ5Q2FyQWN0aXZlOw0KCVNDUl9IQVNIIENhc2lub0x1eHVyeUNhck1vZGVsOw0KCVNDUl9JTlQgUEFEXzAzMDk7IC8vIGFkZGVkIGIzNzE3DQoJQ0FTSU5PX0hFSVNUX1BSRVAgQ2FzaW5vSGVpc3RQcmVwOw0KCVNDUl9JTlQgQ2F5b1ByZXBJbmRleDsNCglTQ1JfSU5UIENvbXBhbnlTVVZEZXN0aW5hdGlvbjsNCglTQ1JfQk9PTCBDb21wYW55U1VWQWN0aXZlOw0KCVNDUl9BUlJBWTx1aW50NjRfdCwgOD4gQ29udHJhYmFuZEluZGljZXM7ICAgICAvLyB0eXBlIG9mIHNlbGxpbmcgY2FyZ28NCglTQ1JfQVJSQVk8dWludDY0X3QsIDEwPiBWZWhpY2xlRXhwb3J0SW5kaWNlczsgLy8gbm90IHN1cmUgd2hhdCB0aGlzIGlzDQoJU0NSX0lOVCBWZWhpY2xlRXhwb3J0TWlzc2lvblR5cGU7ICAgICAgICAgICAgIC8vIHZhbGlkIHJhbmdlIGlzIDIwMDAgdG8gMjAxMCwgMjAwMCA9IDAsIDIwMDEgPSAxIGV0Yw0KCVNDUl9BUlJBWTx1aW50NjRfdCwgND4gVmVoaWNsZUV4cG9ydFNlbGxpbmdJbmRpY2VzOw0KCVNDUl9CT09MIFBBRF8wMzM3OyAgICAgICAgICAgLy8gVE9ETw0KCVRFWFRfTEFCRUxfNjMgR2FuZ05hbWU7ICAgICAgLy8gQ0VPIE5hbWUNCglURVhUX0xBQkVMXzYzIENsdWJob3VzZU5hbWU7IC8vIGN1dCBjb250ZW50Pw0KCVNDUl9JTlQgU291cmNpbmdDb250cmFiYW5kVHlwZTsNCglTQ1JfSU5UIEZyYWdpbGVHb29kc01pc3Npb25UeXBlOw0KCVNDUl9JTlQgU2FsdmFnZU1pc3Npb25UeXBlOw0KCVNDUl9JTlQgRG9vbXNkYXlQcmVwSW5kZXg7DQoJU0NSX0lOVCBWZWhpY2xlRXhwb3J0SW5kZXg7IC8vIGFub3RoZXIgb25lLi4uDQoJU0NSX0lOVCBQQURfMDM3NTsgICAgICAgICAgIC8vIHVudXNlZA0KCVNDUl9JTlQgQnVua2VyU291cmNlSW5kZXg7ICAvLyBjaGVjayBnYl9ndW5ydW5uaW5nIGZ1bmNfMTU0MA0KCVNDUl9BUlJBWTx1aW50NjRfdCwgOD4gQnVua2VyQ2FyZ29JbmRpY2VzOw0KCXVpbnQ2NF90IFBBRF8wMzg2WzVdOw0KCXVpbnQ2NF90IFBBRF8wMzkxWzJdOyAgICAgLy8gdW51c2VkDQoJdWludDY0X3QgUEFEXzAzOTNbMTVdOyAgICAvLyBzbXVnZ2xlciBkYXRhDQoJU0NSX0lOVCBMYXN0Qm9zc1dvcmtUaW1lOyAvLyBzZWNvbmRzIHNpbmNlIGVwb2NoDQoJdWludDY0X3QgUEFEXzA0MDlbMTldOw0KCVNDUl9CT09MIElzTUM7DQoJYWxpZ25hcyg4KSBlTUNSb2xlIE1DUm9sZTsgLy8gYXBwbGllcyB0byBnb29ucyBvbmx5LCBib3NzIGlzIGFsd2F5cyB0aGUgTUMgcHJlc2lkZW50DQoJU0NSX0JPT0wgRm9ybWF0aW9uRmx5aW5nQXNzaXN0Ow0KCVNDUl9JTlQgUEFEXzA0MzE7IC8vIGFsd2F5cyBzZXQgdG8gemVybyBhbmQgbm90IHJlYWQNCglTQ1JfQk9PTCBNQ0Zvcm1hdGlvbkFjdGl2ZTsNCglTQ1JfQk9PTCBNQ0Zvcm1hdGlvbkhlbHBTaG93bjsNCglUSU1FUiBNQ0Zvcm1hdGlvbkhlYWx0aEJvbnVzVGltZXI7DQoJVElNRVIgTUNGb3JtYXRpb25MYXN0SGVhbHRoQm9udXNUaW1lcjsNCglUSU1FUiBNQ0Zvcm1hdGlvbkJyZWFrVGltZXI7DQoJU0NSX0lOVCBQQURfMDQ0MDsgLy8gdW51c2VkDQoJU0NSX0JPT0wgTUNGb3JtYXRpb25Bc3Npc3Q7DQoJU0NSX0JPT0wgTUNSaWRpbmdTdHlsZVJlbGF4ZWQ7DQoJU0NSX0ZMT0FUIFBBRF8wNDQzOyAgICAgIC8vIHNldCBmcm9tIGEgdHVuYWJsZQ0KCVNDUl9GTE9BVCBQQURfMDQ0NDsgICAgICAvLyBzZXQgZnJvbSBhIHR1bmFibGUNCgl1aW50NjRfdCBQQURfMDQ0NVsxNl07ICAgLy8gc29tZXdoYXQgdW51c2VkLCBhIGZldyBmaWVsZHMgYXJlIGFjY2Vzc2VkIGluIHRoZSBidXNpbmVzcyBiYXR0bGUgc2NyaXB0DQoJU0NSX0lOVCBDbG90aGluZ1ZhbHVlOyAgIC8vIHRvdGFsIHZhbHVlIG9mIGVxdWlwcGVkIGNsb3RoaW5nIHVzZWQgYnkgY3JpbWluYWwgZGFtYWdlDQoJUExBWUVSX0lOREVYIEFkdmVyc2FyeTsgIC8vIGZvciBjb21tb24gYWR2ZXJzYXJ5IGNhbGN1bGF0aW9ucz8NCglTQ1JfSEFTSCBDb250cmFiYW5kVHlwZTsgLy8gdW5rbm93biBIQVNIX0VOVU0NCglTQ1JfSU5UIEhpdEFuZFJpZGVHYW5nVHlwZTsNCglTQ1JfQk9PTCBJc01DMjsNCglTQ1JfSU5UIEJvc3NHb29uVmVyc2lvbjsNCglTQ1JfSU5UIE1DVG90YWxDb250cmlidXRpb25Qb2ludHM7DQoJU0NSX0lOVCBNQ0NvbnRyaWJ1dGlvblBvaW50czsNCglTQ1JfSU5UIEZhdm9yaXRlQmlrZVN0eWxlOyAvLyBub3QgcmVhZCBieSB0aGUgc2NyaXB0cw0KCVNDUl9JTlQgR3JlYXRlc3RGb3JtYXRpb25UaW1lSW5kZXg7DQoJU0NSX0lOVCBGb3JtYXRpb25UaW1lOw0KCVNDUl9CT09MIFJpZGluZ0Zhdm9yaXRlTW90b3JjeWNsZTsNCglTQ1JfSU5UIENvbnRyYWJhbmRTZWxsTG9jYXRpb247DQoJU0NSX0lOVCBCdXNpbmVzc0JhdHRsZVR5cGU7DQoJU0NSX0lOVCBQQURfMDQ3NTsNCglTQ1JfSU5UIE5pZ2h0Y2x1Yk1pc3Npb25JbmRleDsNCglTQ1JfSU5UIE5pZ2h0Y2x1YkRlZmVuZE1pc3Npb25JbmRleDsNCgl1aW50NjRfdCBQQURfMDQ3OFsxOF07IC8vIFRPRE8NCglTQ1JfSEFTSCBQQURfMDUwMTsgICAgIC8vIGFkZGVkIGIzNzE3DQoJU0NSX0lOVCBQQURfMDUwMjsgICAgICAvLyBhZGRlZCBiMzcxNw0KCVNDUl9CT09MIERvdWJsZUFjdGlvbkNhY2hlTG9jYXRpb25SZXZlYWxlZDsNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihCT1NTX0dPT04pID09IDUwNCAqIDgpOw0KDQpzdHJ1Y3QgTUNfU1RBVFMNCnsNCglTQ1JfSU5UIEZvcm1hdGlvblRpbWUwOw0KCVNDUl9JTlQgRm9ybWF0aW9uVGltZTE7DQoJU0NSX0lOVCBGb3JtYXRpb25UaW1lMjsNCglTQ1JfSU5UIEZvcm1hdGlvblRpbWUzOw0KCVNDUl9JTlQgTWVtYmVyc01hcmtlZEZvckRlYXRoOw0KCVNDUl9JTlQgTUNLaWxsczsNCglTQ1JfSU5UIE1DRGVhdGhzOw0KCVNDUl9JTlQgUml2YWxQcmVzaWRlbnRLaWxsczsNCglTQ1JfSU5UIFJpdmFsQ0VPQW5kVklQS2lsbHM7DQoJU0NSX0lOVCBNZWxlZUtpbGxzOw0KCVNDUl9JTlQgQ2x1YmhvdXNlQ29udHJhY3RzQ29tcGxldGU7DQoJU0NSX0lOVCBDbHViaG91c2VDb250cmFjdEVhcm5pbmdzOw0KCVNDUl9JTlQgQ2x1YndvcmtDb21wbGV0ZWQ7DQoJU0NSX0lOVCBDbHViQ2hhbGxlbmdlc0NvbXBsZXRlZDsNCglTQ1JfSU5UIE1lbWJlckNoYWxsZW5nZXNDb21wbGV0ZWQ7DQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoTUNfU1RBVFMpID09IDE1ICogOCk7DQoNCnN0cnVjdCBHQlBEX0ZNXzNfRW50cnkNCnsNCglhbGlnbmFzKDgpIGVBY3Rpdml0eVR5cGUgQ3VycmVudEFjdGl2aXR5OyAgICAgICAgIC8vIGVudW0gaXMgb3V0ZGF0ZWQNCglTQ1JfSU5UIEZsYWdzOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIFRPRE8NCglhbGlnbmFzKDgpIGVBY3Rpdml0eVR5cGUgQ3VycmVudEZyZWVtb2RlQWN0aXZpdHk7IC8vIHN1YnNldCBvZiBDdXJyZW50QWN0aXZpdHkNCglTQ1JfSU5UIFNlYXRpbmdGbGFnczsNCglTQ1JfVkVDMyBDdXJyZW50RnJlZW1vZGVBY3Rpdml0eU9iamVjdGl2ZVBvc2l0aW9uOw0KCVNDUl9JTlQgVmVoaWNsZXNOZWFyYnlBY3Rpdml0eU9iamVjdGl2ZTsgLy8gb25seSB1c2VkIGJ5IGNoYWxsZW5nZXMgYW5kIGNoZWNrcG9pbnRzDQoJU0NSX0JPT0wgUGFzc2l2ZU1vZGU7DQoJU0NSX0JPT0wgVGltZVRyaWFsQWN0aXZlOyAvLyB2ZXJpZnkNCglCT1NTX0dPT04gQm9zc0dvb247DQoJdWludDY0X3QgUEFEXzUwN1szXTsgLy8gdW51c2VkDQoJU0NSX0lOVCBTY3JpcHRFdmVudFJlcGxheVByb3RlY3Rpb25Db3VudGVyOyAvLyAidW5pcXVlSWQiDQoJVElNRVIgQ29yb25hRm9yY2VkTGF1bmNoVGltZXI7DQoJTEVBVkVfSU5fSEVMSSBMZWF2ZUluSGVsaTsNCglTQ1JfSU5UIE9mZmljZURlc2t0b3BGbGFnczsgLy8gYml0IDAgLT4gbG9naW4sIGJpdCAxIC0+IG1hcA0KCXVpbnQ2NF90IFBBRF81MTRbOF07ICAgICAgICAvLyBzb21lIElFIHN0dWZmLCBtb3N0IG9mIGl0IGlzIHVudXNlZA0KCVNDUl9JTlQgSWxsdW1pbmF0ZWRDbG90aGluZ1N0YXRlOw0KCVNDUl9JTlQgTWF0Y2hIaXN0b3J5SWQxOyAvLyB1c2VkIGZvciB0ZWxlbWV0cnkNCglTQ1JfSU5UIE1hdGNoSGlzdG9yeUlkMjsNCglhbGlnbmFzKDgpIGVDbHViaG91c2VBY3Rpdml0eSBDbHViaG91c2VBY3Rpdml0eTsNCglTQ1JfSU5UIENsdWJob3VzZUZvbnQ7DQoJU0NSX0lOVCBDbHViaG91c2VDb2xvcjsNCglTQ1JfSU5UIENsdWJob3VzZUVtYmxlbTsNCglTQ1JfQk9PTCBDbHViaG91c2VIaWRlU2lnbmFnZTsNCgl1aW50NjRfdCBQQURfMDUzM1syXTsgLy8gZmFjaWxpdHkgZXhpdA0KCXVpbnQ2NF90IFBBRF8wNTM1WzZdOyAvLyBubyBjbHVlIHdoYXQgdGhpcyBpcw0KCU1DX1NUQVRTIE1DU3RhdHM7DQoJdWludDY0X3QgUEFEXzA1NTZbMjldOw0KCVNDUl9IQVNIIEZvcmNlZFdlYXBvbjsNCglTQ1JfSU5UIEhhbmdhckNhcmdvTWlzc2lvbkxvY2F0aW9uSW5kZXg7DQoJU0NSX1ZFQzMgQXZlbmdlclBvc2l0aW9uOw0KCVNDUl9WRUMzIFRlcnJvcmJ5dGVQb3NpdGlvbjsNCglTQ1JfVkVDMyBBY2lkTGFiUG9zaXRpb247DQoJUExBWUVSX0lOREVYIERlbGl2ZXJpbmdFeHBvcnRWZWhpY2xlT3duZXI7DQoJdWludDY0X3QgUEFEXzA1OTdbMl07IC8vIFRPRE8NCglTQ1JfSU5UIEJvdW50eUFtb3VudDsgLy8gdmFsdWVzIGFib3ZlIDEwMDAwIHdpbGwgcHJldmVudCBwYXlvdXQNCglQTEFZRVJfSU5ERVggQm91bnR5UGxhY2VkQnk7DQoJU0NSX0lOVCBQQURfMDYwMTsgICAgICAgICAgICAgICAgICAgICAgIC8vIHVudXNlZCwgc2V0IHRvIC0xIGJ5IGJ1c2luZXNzX2JhdHRsZXNfc2VsbCBhbmQgbmV2ZXIgcmVhZA0KCVNDUl9JTlQgQ3VycmVudGx5VXNpbmdBcmVuYVR1cnJldEluZGV4OyAvLyB3b3JrcyBzaW1pbGFyIHRvIHRoZSB2YXJzIGZvdW5kIGluIEdsb2JhbFBsYXllckJEDQoJU0NSX0lOVCBDdXJyZW50bHlVc2luZ0FyZW5hVHVycmV0QWN0aXZhdGVkVGltZTsNCglTQ1JfSU5UIENhc2lub1N0b3J5UHJvZ3Jlc3M7DQoJU0NSX0lOVCBDYXNpbm9GbG93UHJvZ3Jlc3M7DQoJU0NSX0FSUkFZPHVpbnQ2NF90LCAxPiBEYWlseU9iamVjdGl2ZUZsYWdzOyAvLyBANjA3IGFzIG9mIDEuNjcNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihHQlBEX0ZNXzNfRW50cnkpID09IDYxNSAqIDgpOw0KDQpzdHJ1Y3QgR1BCRF9GTV8zDQp7DQoJU0NSX0FSUkFZPEdCUERfRk1fM19FbnRyeSwgMzI+IEVudHJpZXM7DQoNCglzdGF0aWMgR1BCRF9GTV8zKiBHZXQoKTsNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihHUEJEX0ZNXzMpID09IDE5NjgxICogOCk7
+#pragma once
+#include "../HudColor.hpp"
+#include "../MPScriptData.hpp"
+#include "../Timer.hpp"
+#include "../types.hpp"
+
+enum class eActivityType
+{
+	HeistPrep = 233,
+	Gunrunning = 180,
+	Sightseer = 142,
+	HeadHunter = 166,
+	BuySpecialCargo = 167,
+	SellSpecialCargo = 168,
+	DefendSpecialCargo = 169,
+	StealVehicle = 178,
+	ExportVehicle = 188,
+	Gunrunning2 = 225,
+	GunrunningSell = 226,
+	GunrunningDefend = 227,
+	BikerSell = 190,
+	BikerDefend = 191,
+	BusinessResupply = 192,
+	Survival = 3,
+	Darts = 14,
+	ArmWresling = 15,
+	GangAttack = 6,
+	PilotSchool = 122,
+	Golf = 11,
+	ShootingRange = 13,
+	Tennis = 12,
+	BaseJump = 8,
+	Deathmatch = 1,
+	ImpromptuDeathmatch = 5,
+	Mission = 0,
+	Race = 2,
+	ExecutiveDeathmatch = 148,
+	MarkedForDeath = 151,
+	PiracyPrevention = 152,
+	MostWanted = 153,
+	AssetRecovery = 157,
+	HostileTakeover = 159,
+	Point2Point = 162,
+	AmphibiousAssault = 216,
+	Velocity = 219,
+	GunsForHire = 185,
+	ByThePound = 182,
+	RippingItUp = 194,
+	RaceToPoint = 189,
+	HitAndRide = 193,
+	CriminalMischief = 205,
+	WeaponOfChoice = 186,
+	FragileGoods = 207,
+	Torched = 208,
+	Outrider = 209,
+	WheelieRider = 210,
+	POW = 183,
+	ExecutiveSearch = 199,
+	StandYourGround = 201,
+	AutoBuyout = 163,
+	DueDiligence = 160,
+	MarketManipulation = 154,
+	CourierService = 155,
+	Skydive = 267
+};
+
+enum class eBossGoonFlags
+{
+	kOneOnOneDM = 4,
+	kJoinSuccess = 7,
+	kJoinFail = 8,
+	kSpectating = 24
+};
+
+enum class eGoonInviteType
+{
+	DEBUG,
+	NEARBY,
+	FRIENDS,
+	CREW,
+	INDIVIDUAL,
+	LOOKING_FOR_WORK
+};
+
+enum class eBossVehicleState
+{
+	NONE,
+	SPAWNED,
+	DESTROYED = 3
+};
+
+enum class eMCRole
+{
+	PROSPECT = -1,
+	VICE_PRESIDENT,
+	ROAD_CAPTAIN,
+	SERGEANT_IN_ARMS,
+	ENFORCER
+};
+
+enum class eClubhouseActivity
+{
+	NONE = -1,
+	DARTS,
+	ARM_WRESTLING
+};
+
+struct MC_STYLE
+{
+	SCR_BOOL Enabled;
+	SCR_INT BossOutfitType;
+	SCR_INT GoonOutfitType;
+	SCR_ARRAY<uint64_t, 7> GoonOutfitIndices; // one outfit for each goon
+	SCR_ARRAY<uint64_t, 7> GoonOutfitIndicesOverride;
+	SCR_INT PAD_0019;
+	SCR_BOOL HeadgearEnabled;
+	SCR_BOOL EmblemEnabled;
+};
+static_assert(sizeof(MC_STYLE) == 22 * 8);
+
+struct VEHICLE_EXPORT
+{
+	SCR_ARRAY<uint64_t, 4> SellingVehicleIndices;
+	SCR_INT PAD_0005; // this is set to zero in all export scripts and never read
+};
+static_assert(sizeof(VEHICLE_EXPORT) == 6 * 8);
+
+struct HANGAR_CARGO
+{
+	SCR_INT PAD_0000; // unused?
+	SCR_ARRAY<uint64_t, 20> DeliverableTypes;
+	SCR_INT CargoType;
+};
+static_assert(sizeof(HANGAR_CARGO) == 23 * 8);
+
+struct CASINO_HEIST_PREP
+{
+	SCR_INT PrepIndex;
+	SCR_INT SupportCrewMemberIndex; // only set on preps 1 through 3
+	SCR_INT LoadoutIndex;           // only set on prep 1 and 2
+};
+static_assert(sizeof(CASINO_HEIST_PREP) == 3 * 8);
+
+struct LEAVE_IN_HELI
+{
+	SCR_INT Flags;
+	PLAYER_INDEX Owner;
+	SCR_INT SeatIndex;
+};
+static_assert(sizeof(LEAVE_IN_HELI) == 3 * 8);
+
+struct BOSS_GOON
+{
+	PLAYER_INDEX Boss; // leader of CEO/MC
+	SCR_INT TimeBecameBoss;
+	SCR_INT TimeBecameGoon;
+	SCR_INT LastPayTime;
+	SCR_BITSET<eBossGoonFlags> Flags;
+	SCR_INT Flags2; // TODO
+	SCR_INT Flags3; // TODO
+	SCR_INT Flags4; // added b3717
+	SCR_INT TotalBossGoonTime;
+	SCR_ARRAY<uint64_t, 2> BossGoonUUID;
+	SCR_ARRAY<uint64_t, 8> Goons;
+	SCR_INT GoonsRequestingJoin; // bitset
+	SCR_INT PayGrade;
+	SCR_INT InvitesByBosses; // bitset
+	SCR_INT TransitionBossPersistanceStage;
+	SCR_INT EndBeingGoonReason;
+	SCR_INT PAD_0025; // TODO
+	PLAYER_INDEX JoiningBoss;
+	alignas(8) eGoonInviteType JoinedInviteType;
+	SCR_INT NumBossDeathsSinceLastPay;
+	SCR_VEC3 PAD_0029; // TODO
+	alignas(8) eActivityType UnkActivity;
+	alignas(8) eActivityType CurrentActivity;
+	PLAYER_INDEX JoustTarget;
+	PLAYER_INDEX ExecutiveDeathmatchTarget;
+	MP_SCRIPT_DATA ActiveScript;
+	PLAYER_INDEX PAD_0057;
+	PLAYER_INDEX PAD_0058;
+	alignas(8) eBossVehicleState BossVehicleState;
+	SCR_INT BossVehicleSpawnState;
+	PLAYER_INDEX PlayerInsideBossVehicle;
+	SCR_HASH BossVehicleModel;
+	TIMER LastBossVehicleSpawnTimer;
+	TIMER BossVehicleInvincibleTimer;
+	SCR_VEC3 BossVehicleSpawnedPosition;
+	alignas(8) HudColor BossVehicleHudColor;
+	TEXT_LABEL_15 BossVehicleTextLabel;
+	SCR_INT BossVehicleNetId;
+	MC_STYLE MCStyle;
+	uint64_t PAD_0098[3]; // unused
+	SCR_INT FriendlyFireDisabledPlayers;
+	SCR_INT PiracyPreventionYachtIndex; // not used by the scripts
+	SCR_INT BossGoonMissionLaunchState;
+	SCR_INT ColorSlot;
+	TEXT_LABEL_63 MCName;
+	SCR_INT Language; // can be used to get the system language of player
+	SCR_INT SpawnableBossVehicles;
+	SCR_INT AutoBuyoutDeliveryLocationIndex;
+	SCR_INT AutoBuyoutDeliveryLocationSubIndex;
+	SCR_INT PAD_0125;                           // unused
+	SCR_ARRAY<SCR_VEC3, 8> PAD_0126;            // TODO
+	SCR_ARRAY<SCR_VEC3, 8> ContrabandPositions; // positions of cargo used to notify players to destroy them when they get near
+	SCR_HASH ContrabandPickupModel;
+	PLAYER_INDEX StealingContrabandVehiclePlayerIndex;
+	SCR_INT PAD_0178; // TODO
+	SCR_HASH ContrabandPickupModel2;
+	SCR_BOOL DestroyedCargo;
+	SCR_INT VIPGameplayDisabledTimer; // @181 as of 1.67
+	SCR_INT SettingUpBusiness;
+	uint64_t PAD_0183[4]; // TODO some unknown contraband struct
+	VEHICLE_EXPORT VehicleExport;
+	uint64_t PAD_0193[12];                       // TODO
+	SCR_ARRAY<uint64_t, 9> ActiveFreemodeEvents; // force thunder, size 7 -> 8 b3258
+	                                             //                     8 -> 9 b3407
+	uint64_t PAD_0212[22];                       // I'm not even going to bother with this one
+	HANGAR_CARGO HangarCargo;
+	uint64_t PAD_0236[23]; // not going to bother with this one either
+	SCR_ARRAY<uint64_t, 20> CasinoDeliverables;
+	SCR_INT CasinoLimoDestination;
+	SCR_BOOL CasinoLimoActive;
+	SCR_BOOL CasinoLuxuryCarActive;
+	SCR_HASH CasinoLuxuryCarModel;
+	SCR_INT PAD_0309; // added b3717
+	CASINO_HEIST_PREP CasinoHeistPrep;
+	SCR_INT CayoPrepIndex;
+	SCR_INT CompanySUVDestination;
+	SCR_BOOL CompanySUVActive;
+	SCR_ARRAY<uint64_t, 8> ContrabandIndices;     // type of selling cargo
+	SCR_ARRAY<uint64_t, 10> VehicleExportIndices; // not sure what this is
+	SCR_INT VehicleExportMissionType;             // valid range is 2000 to 2010, 2000 = 0, 2001 = 1 etc
+	SCR_ARRAY<uint64_t, 4> VehicleExportSellingIndices;
+	SCR_BOOL PAD_0337;           // TODO
+	TEXT_LABEL_63 GangName;      // CEO Name
+	TEXT_LABEL_63 ClubhouseName; // cut content?
+	SCR_INT SourcingContrabandType;
+	SCR_INT FragileGoodsMissionType;
+	SCR_INT SalvageMissionType;
+	SCR_INT DoomsdayPrepIndex;
+	SCR_INT VehicleExportIndex; // another one...
+	SCR_INT PAD_0375;           // unused
+	SCR_INT BunkerSourceIndex;  // check gb_gunrunning func_1540
+	SCR_ARRAY<uint64_t, 8> BunkerCargoIndices;
+	uint64_t PAD_0386[5];
+	uint64_t PAD_0391[2];     // unused
+	uint64_t PAD_0393[15];    // smuggler data
+	SCR_INT LastBossWorkTime; // seconds since epoch
+	uint64_t PAD_0409[19];
+	SCR_BOOL IsMC;
+	alignas(8) eMCRole MCRole; // applies to goons only, boss is always the MC president
+	SCR_BOOL FormationFlyingAssist;
+	SCR_INT PAD_0431; // always set to zero and not read
+	SCR_BOOL MCFormationActive;
+	SCR_BOOL MCFormationHelpShown;
+	TIMER MCFormationHealthBonusTimer;
+	TIMER MCFormationLastHealthBonusTimer;
+	TIMER MCFormationBreakTimer;
+	SCR_INT PAD_0440; // unused
+	SCR_BOOL MCFormationAssist;
+	SCR_BOOL MCRidingStyleRelaxed;
+	SCR_FLOAT PAD_0443;      // set from a tunable
+	SCR_FLOAT PAD_0444;      // set from a tunable
+	uint64_t PAD_0445[16];   // somewhat unused, a few fields are accessed in the business battle script
+	SCR_INT ClothingValue;   // total value of equipped clothing used by criminal damage
+	PLAYER_INDEX Adversary;  // for common adversary calculations?
+	SCR_HASH ContrabandType; // unknown HASH_ENUM
+	SCR_INT HitAndRideGangType;
+	SCR_BOOL IsMC2;
+	SCR_INT BossGoonVersion;
+	SCR_INT MCTotalContributionPoints;
+	SCR_INT MCContributionPoints;
+	SCR_INT FavoriteBikeStyle; // not read by the scripts
+	SCR_INT GreatestFormationTimeIndex;
+	SCR_INT FormationTime;
+	SCR_BOOL RidingFavoriteMotorcycle;
+	SCR_INT ContrabandSellLocation;
+	SCR_INT BusinessBattleType;
+	SCR_INT PAD_0475;
+	SCR_INT NightclubMissionIndex;
+	SCR_INT NightclubDefendMissionIndex;
+	uint64_t PAD_0478[18]; // TODO
+	SCR_HASH PAD_0501;     // added b3717
+	SCR_INT PAD_0502;      // added b3717
+	SCR_BOOL DoubleActionCacheLocationRevealed;
+};
+static_assert(sizeof(BOSS_GOON) == 504 * 8);
+
+struct MC_STATS
+{
+	SCR_INT FormationTime0;
+	SCR_INT FormationTime1;
+	SCR_INT FormationTime2;
+	SCR_INT FormationTime3;
+	SCR_INT MembersMarkedForDeath;
+	SCR_INT MCKills;
+	SCR_INT MCDeaths;
+	SCR_INT RivalPresidentKills;
+	SCR_INT RivalCEOAndVIPKills;
+	SCR_INT MeleeKills;
+	SCR_INT ClubhouseContractsComplete;
+	SCR_INT ClubhouseContractEarnings;
+	SCR_INT ClubworkCompleted;
+	SCR_INT ClubChallengesCompleted;
+	SCR_INT MemberChallengesCompleted;
+};
+static_assert(sizeof(MC_STATS) == 15 * 8);
+
+struct GBPD_FM_3_Entry
+{
+	alignas(8) eActivityType CurrentActivity;         // enum is outdated
+	SCR_INT Flags;                                    // TODO
+	alignas(8) eActivityType CurrentFreemodeActivity; // subset of CurrentActivity
+	SCR_INT SeatingFlags;
+	SCR_VEC3 CurrentFreemodeActivityObjectivePosition;
+	SCR_INT VehiclesNearbyActivityObjective; // only used by challenges and checkpoints
+	SCR_BOOL PassiveMode;
+	SCR_BOOL TimeTrialActive; // verify
+	BOSS_GOON BossGoon;
+	uint64_t PAD_507[3]; // unused
+	SCR_INT ScriptEventReplayProtectionCounter; // "uniqueId"
+	TIMER CoronaForcedLaunchTimer;
+	LEAVE_IN_HELI LeaveInHeli;
+	SCR_INT OfficeDesktopFlags; // bit 0 -> login, bit 1 -> map
+	uint64_t PAD_514[8];        // some IE stuff, most of it is unused
+	SCR_INT IlluminatedClothingState;
+	SCR_INT MatchHistoryId1; // used for telemetry
+	SCR_INT MatchHistoryId2;
+	alignas(8) eClubhouseActivity ClubhouseActivity;
+	SCR_INT ClubhouseFont;
+	SCR_INT ClubhouseColor;
+	SCR_INT ClubhouseEmblem;
+	SCR_BOOL ClubhouseHideSignage;
+	uint64_t PAD_0533[2]; // facility exit
+	uint64_t PAD_0535[6]; // no clue what this is
+	MC_STATS MCStats;
+	uint64_t PAD_0556[29];
+	SCR_HASH ForcedWeapon;
+	SCR_INT HangarCargoMissionLocationIndex;
+	SCR_VEC3 AvengerPosition;
+	SCR_VEC3 TerrorbytePosition;
+	SCR_VEC3 AcidLabPosition;
+	PLAYER_INDEX DeliveringExportVehicleOwner;
+	uint64_t PAD_0597[2]; // TODO
+	SCR_INT BountyAmount; // values above 10000 will prevent payout
+	PLAYER_INDEX BountyPlacedBy;
+	SCR_INT PAD_0601;                       // unused, set to -1 by business_battles_sell and never read
+	SCR_INT CurrentlyUsingArenaTurretIndex; // works similar to the vars found in GlobalPlayerBD
+	SCR_INT CurrentlyUsingArenaTurretActivatedTime;
+	SCR_INT CasinoStoryProgress;
+	SCR_INT CasinoFlowProgress;
+	SCR_ARRAY<uint64_t, 1> DailyObjectiveFlags; // @607 as of 1.67
+};
+static_assert(sizeof(GBPD_FM_3_Entry) == 615 * 8);
+
+struct GPBD_FM_3
+{
+	SCR_ARRAY<GBPD_FM_3_Entry, 32> Entries;
+
+	static GPBD_FM_3* Get();
+};
+static_assert(sizeof(GPBD_FM_3) == 19681 * 8);

@@ -1,1 +1,10 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQojaW5jbHVkZSAidHlwZXMvcmFnZS92ZWN0b3IuaHBwIg0KDQpjbGFzcyBDRW50aXR5T3JpZW50YXRpb25EYXRhTm9kZSA6IENTeW5jRGF0YU5vZGVGcmVxdWVudA0Kew0KcHVibGljOg0KCXJhZ2U6Om1hdHJpeDQ0IG1fRXVsZXJzOw0KfTsgLy9TaXplOiAweDAxMDANCnN0YXRpY19hc3NlcnQoc2l6ZW9mKENFbnRpdHlPcmllbnRhdGlvbkRhdGFOb2RlKSA9PSAweDEwMCk7
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+#include "types/rage/vector.hpp"
+
+class CEntityOrientationDataNode : CSyncDataNodeFrequent
+{
+public:
+	rage::matrix44 m_Eulers;
+}; //Size: 0x0100
+static_assert(sizeof(CEntityOrientationDataNode) == 0x100);

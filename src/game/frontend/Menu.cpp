@@ -1,1 +1,105 @@
-I2luY2x1ZGUgIk1lbnUuaHBwIg0KI2luY2x1ZGUgImNvcmUvZnJvbnRlbmQvbWFuYWdlci9VSU1hbmFnZXIuaHBwIg0KI2luY2x1ZGUgImNvcmUvcmVuZGVyZXIvUmVuZGVyZXIuaHBwIg0KI2luY2x1ZGUgImdhbWUvZnJvbnRlbmQvZm9udHMvRm9udHMuaHBwIg0KI2luY2x1ZGUgInN1Ym1lbnVzL1NlbGYuaHBwIg0KI2luY2x1ZGUgInN1Ym1lbnVzL1ZlaGljbGUuaHBwIg0KI2luY2x1ZGUgInN1Ym1lbnVzL1RlbGVwb3J0LmhwcCINCiNpbmNsdWRlICJzdWJtZW51cy9OZXR3b3JrLmhwcCINCiNpbmNsdWRlICJzdWJtZW51cy9QbGF5ZXJzLmhwcCINCiNpbmNsdWRlICJzdWJtZW51cy9SZWNvdmVyeS5ocHAiDQojaW5jbHVkZSAic3VibWVudXMvU2V0dGluZ3MuaHBwIg0KI2luY2x1ZGUgInN1Ym1lbnVzL0RlYnVnLmhwcCINCiNpbmNsdWRlICJzdWJtZW51cy9Xb3JsZC5ocHAiDQojaW5jbHVkZSAiT25ib2FyZGluZy5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJdm9pZCBNZW51OjpJbml0KCkNCgl7DQoJCS8vIEFyZ3VhYmx5IHRoZSBvbmx5IHBsYWNlIHRoaXMgZmlsZSBzaG91bGQgYmUgZWRpdGVkIGF0IGZvciBtb3JlIG1lbnVzDQoJCVVJTWFuYWdlcjo6QWRkU3VibWVudShzdGQ6Om1ha2Vfc2hhcmVkPFN1Ym1lbnVzOjpTZWxmPigpKTsNCgkJVUlNYW5hZ2VyOjpBZGRTdWJtZW51KHN0ZDo6bWFrZV9zaGFyZWQ8U3VibWVudXM6OlZlaGljbGU+KCkpOw0KCQlVSU1hbmFnZXI6OkFkZFN1Ym1lbnUoc3RkOjptYWtlX3NoYXJlZDxTdWJtZW51czo6VGVsZXBvcnQ+KCkpOw0KCQlVSU1hbmFnZXI6OkFkZFN1Ym1lbnUoc3RkOjptYWtlX3NoYXJlZDxTdWJtZW51czo6TmV0d29yaz4oKSk7DQoJCVVJTWFuYWdlcjo6QWRkU3VibWVudShzdGQ6Om1ha2Vfc2hhcmVkPFN1Ym1lbnVzOjpQbGF5ZXJzPigpKTsNCgkJVUlNYW5hZ2VyOjpBZGRTdWJtZW51KHN0ZDo6bWFrZV9zaGFyZWQ8U3VibWVudXM6OldvcmxkPigpKTsNCgkJVUlNYW5hZ2VyOjpBZGRTdWJtZW51KHN0ZDo6bWFrZV9zaGFyZWQ8U3VibWVudXM6OlJlY292ZXJ5PigpKTsNCgkJVUlNYW5hZ2VyOjpBZGRTdWJtZW51KHN0ZDo6bWFrZV9zaGFyZWQ8U3VibWVudXM6OlNldHRpbmdzPigpKTsNCgkJVUlNYW5hZ2VyOjpBZGRTdWJtZW51KHN0ZDo6bWFrZV9zaGFyZWQ8U3VibWVudXM6OkRlYnVnPigpKTsNCg0KCQlSZW5kZXJlcjo6QWRkUmVuZGVyZXJDYWxsYmFjaygNCgkJICAgIFsmXSB7DQoJCQkgICAgUHJvY2Vzc09uYm9hcmRpbmcoKTsNCgkJCSAgICBpZiAoIUdVSTo6SXNPcGVuKCkpDQoJCQkJICAgIHJldHVybjsNCg0KCQkJICAgIEltR3VpOjpQdXNoRm9udChNZW51OjpGb250OjpnX0RlZmF1bHRGb250KTsNCgkJCSAgICBJbUd1aTo6UHVzaFN0eWxlQ29sb3IoSW1HdWlDb2xfV2luZG93QmcsIEltVTMyKEltQ29sb3IoMTUsIDE1LCAxNSkpKTsNCg0KCQkJICAgIFVJTWFuYWdlcjo6RHJhdygpOw0KDQoJCQkgICAgSW1HdWk6OlBvcFN0eWxlQ29sb3IoKTsNCgkJCSAgICBJbUd1aTo6UG9wRm9udCgpOw0KCQkgICAgfSwNCgkJICAgIC0xKTsNCgl9DQoNCglzdGF0aWMgY29uc3QgSW1XY2hhciogR2V0R2x5cGhSYW5nZXNDeXJpbGxpY09ubHkoKQ0KCXsNCgkJc3RhdGljIGNvbnN0IEltV2NoYXIgcmFuZ2VzW10gPQ0KCQkgICAgew0KCQkgICAgICAgIDB4MDQwMCwNCgkJICAgICAgICAweDA1MkYsIC8vIEN5cmlsbGljICsgQ3lyaWxsaWMgU3VwcGxlbWVudA0KCQkgICAgICAgIDB4MkRFMCwNCgkJICAgICAgICAweDJERkYsIC8vIEN5cmlsbGljIEV4dGVuZGVkLUENCgkJICAgICAgICAweEE2NDAsDQoJCSAgICAgICAgMHhBNjlGLCAvLyBDeXJpbGxpYyBFeHRlbmRlZC1CDQoJCSAgICAgICAgMCwNCgkJICAgIH07DQoJCXJldHVybiAmcmFuZ2VzWzBdOw0KCX0NCg0KCXN0YXRpYyBJbUZvbnQqIENyZWF0ZUZvbnRXaXRoQ3lyaWxsaWNTdXBwb3J0KEltR3VpSU8mIGlvLCBmbG9hdCBzaXplKQ0KCXsNCgkJSW1Gb250Q29uZmlnIEZvbnRDZmd7fTsNCgkJRm9udENmZy5Gb250RGF0YU93bmVkQnlBdGxhcyA9IGZhbHNlOw0KDQoJCWF1dG8gZm9udCA9IGlvLkZvbnRzLT5BZGRGb250RnJvbU1lbW9yeVRURihjb25zdF9jYXN0PHN0ZDo6dWludDhfdCo+KEZvbnRzOjpNYWluRm9udCksIHNpemVvZihGb250czo6TWFpbkZvbnQpLCBzaXplLCAmRm9udENmZywgaW8uRm9udHMtPkdldEdseXBoUmFuZ2VzRGVmYXVsdCgpKTsNCg0KCQkvLyBqdXN0IHVzZSBBcmlhbCBmb3IgQ3lyaWxsaWMNCg0KCQlGb250Q2ZnLk1lcmdlTW9kZSA9IHRydWU7DQoJCWlvLkZvbnRzLT5BZGRGb250RnJvbUZpbGVUVEYoKHN0ZDo6ZmlsZXN5c3RlbTo6cGF0aChzdGQ6OmdldGVudigiU1lTVEVNUk9PVCIpKSAvICJGb250cyIgLyAiYXJpYWwudHRmIikuc3RyaW5nKCkuY19zdHIoKSwgc2l6ZSwgJkZvbnRDZmcsIEdldEdseXBoUmFuZ2VzQ3lyaWxsaWNPbmx5KCkpOw0KCQlpby5Gb250cy0+QWRkRm9udEZyb21GaWxlVFRGKChzdGQ6OmZpbGVzeXN0ZW06OnBhdGgoc3RkOjpnZXRlbnYoIlNZU1RFTVJPT1QiKSkgLyAiRm9udHMiIC8gIm1laXJ5by50dGMiKS5zdHJpbmcoKS5jX3N0cigpLCBzaXplLCAmRm9udENmZywgaW8uRm9udHMtPkdldEdseXBoUmFuZ2VzSmFwYW5lc2UoKSk7DQoJCWlvLkZvbnRzLT5BZGRGb250RnJvbUZpbGVUVEYoKHN0ZDo6ZmlsZXN5c3RlbTo6cGF0aChzdGQ6OmdldGVudigiU1lTVEVNUk9PVCIpKSAvICJGb250cyIgLyAibXN5aC50dGMiKS5zdHJpbmcoKS5jX3N0cigpLCBzaXplLCAmRm9udENmZywgaW8uRm9udHMtPkdldEdseXBoUmFuZ2VzQ2hpbmVzZVNpbXBsaWZpZWRDb21tb24oKSk7DQoJCWlvLkZvbnRzLT5BZGRGb250RnJvbUZpbGVUVEYoKHN0ZDo6ZmlsZXN5c3RlbTo6cGF0aChzdGQ6OmdldGVudigiU1lTVEVNUk9PVCIpKSAvICJGb250cyIgLyAibWFsZ3VuLnR0ZiIpLnN0cmluZygpLmNfc3RyKCksIHNpemUsICZGb250Q2ZnLCBpby5Gb250cy0+R2V0R2x5cGhSYW5nZXNLb3JlYW4oKSk7DQoNCgkJaW8uRm9udHMtPkJ1aWxkKCk7DQoNCgkJcmV0dXJuIGZvbnQ7DQoJfQ0KDQoJdm9pZCBNZW51OjpTZXR1cEZvbnRzKCkNCgl7DQoJCWF1dG8mIElPID0gSW1HdWk6OkdldElPKCk7DQoJCWF1dG8gZmlsZV9wYXRoID0gc3RkOjpmaWxlc3lzdGVtOjpwYXRoKHN0ZDo6Z2V0ZW52KCJhcHBkYXRhIikpIC8gIllpbU1lbnVWMiIgLyAiaW1ndWkuaW5pIjsNCgkJc3RhdGljIGF1dG8gcGF0aCA9IGZpbGVfcGF0aC5zdHJpbmcoKTsNCgkJSU8uSW5pRmlsZW5hbWUgPSBwYXRoLmNfc3RyKCk7DQoJCUlPLkxvZ0ZpbGVuYW1lID0gTlVMTDsNCgkJSW1Gb250Q29uZmlnIEZvbnRDZmd7fTsNCgkJRm9udENmZy5Gb250RGF0YU93bmVkQnlBdGxhcyA9IGZhbHNlOw0KDQoJCUlPLkZvbnRzLT5DbGVhcigpOw0KCQlNZW51OjpGb250OjpnX0RlZmF1bHRGb250ID0gQ3JlYXRlRm9udFdpdGhDeXJpbGxpY1N1cHBvcnQoSU8sIE1lbnU6OkZvbnQ6OmdfRGVmYXVsdEZvbnRTaXplKTsNCgkJTWVudTo6Rm9udDo6Z19PcHRpb25zRm9udCA9IENyZWF0ZUZvbnRXaXRoQ3lyaWxsaWNTdXBwb3J0KElPLCBNZW51OjpGb250OjpnX09wdGlvbnNGb250U2l6ZSk7DQoJCU1lbnU6OkZvbnQ6OmdfQ2hpbGRUaXRsZUZvbnQgPSBDcmVhdGVGb250V2l0aEN5cmlsbGljU3VwcG9ydChJTywgTWVudTo6Rm9udDo6Z19DaGlsZFRpdGxlRm9udFNpemUpOw0KCQlNZW51OjpGb250OjpnX0NoYXRGb250ID0gQ3JlYXRlRm9udFdpdGhDeXJpbGxpY1N1cHBvcnQoSU8sIE1lbnU6OkZvbnQ6OmdfQ2hhdEZvbnRTaXplKTsNCgkJTWVudTo6Rm9udDo6Z19PdmVybGF5Rm9udCA9IENyZWF0ZUZvbnRXaXRoQ3lyaWxsaWNTdXBwb3J0KElPLCBNZW51OjpGb250OjpnX092ZXJsYXlGb250U2l6ZSk7DQoJCXN0YXRpYyBjb25zdCBJbVdjaGFyIGZ1bGxfcmFuZ2VbXSA9IHsweDAwMjAsIDB4RkZGRiwgMH07DQoJCU1lbnU6OkZvbnQ6OmdfQXdlc29tZUZvbnQgPSBJTy5Gb250cy0+QWRkRm9udEZyb21NZW1vcnlUVEYoY29uc3RfY2FzdDxzdGQ6OnVpbnQ4X3QqPihGb250czo6SWNvbkZvbnQpLCBzaXplb2YoRm9udHM6Okljb25Gb250KSwgTWVudTo6Rm9udDo6Z19Bd2Vzb21lRm9udFNpemUsICZGb250Q2ZnLCBmdWxsX3JhbmdlKTsNCg0KCQlVSU1hbmFnZXI6OlNldE9wdGlvbnNGb250KE1lbnU6OkZvbnQ6OmdfT3B0aW9uc0ZvbnQpOw0KCQlSZW5kZXJlcjo6U2V0Rm9udHNVcGRhdGVkKCk7DQoJfQ0KfQ0K
+#include "Menu.hpp"
+#include "core/frontend/manager/UIManager.hpp"
+#include "core/renderer/Renderer.hpp"
+#include "game/frontend/fonts/Fonts.hpp"
+#include "submenus/Self.hpp"
+#include "submenus/Vehicle.hpp"
+#include "submenus/Teleport.hpp"
+#include "submenus/Network.hpp"
+#include "submenus/Players.hpp"
+#include "submenus/Recovery.hpp"
+#include "submenus/Settings.hpp"
+#include "submenus/Debug.hpp"
+#include "submenus/World.hpp"
+#include "Onboarding.hpp"
+
+namespace YimMenu
+{
+	void Menu::Init()
+	{
+		// Arguably the only place this file should be edited at for more menus
+		UIManager::AddSubmenu(std::make_shared<Submenus::Self>());
+		UIManager::AddSubmenu(std::make_shared<Submenus::Vehicle>());
+		UIManager::AddSubmenu(std::make_shared<Submenus::Teleport>());
+		UIManager::AddSubmenu(std::make_shared<Submenus::Network>());
+		UIManager::AddSubmenu(std::make_shared<Submenus::Players>());
+		UIManager::AddSubmenu(std::make_shared<Submenus::World>());
+		UIManager::AddSubmenu(std::make_shared<Submenus::Recovery>());
+		UIManager::AddSubmenu(std::make_shared<Submenus::Settings>());
+		UIManager::AddSubmenu(std::make_shared<Submenus::Debug>());
+
+		Renderer::AddRendererCallback(
+		    [&] {
+			    ProcessOnboarding();
+			    if (!GUI::IsOpen())
+				    return;
+
+			    ImGui::PushFont(Menu::Font::g_DefaultFont);
+			    ImGui::PushStyleColor(ImGuiCol_WindowBg, ImU32(ImColor(15, 15, 15)));
+
+			    UIManager::Draw();
+
+			    ImGui::PopStyleColor();
+			    ImGui::PopFont();
+		    },
+		    -1);
+	}
+
+	static const ImWchar* GetGlyphRangesCyrillicOnly()
+	{
+		static const ImWchar ranges[] =
+		    {
+		        0x0400,
+		        0x052F, // Cyrillic + Cyrillic Supplement
+		        0x2DE0,
+		        0x2DFF, // Cyrillic Extended-A
+		        0xA640,
+		        0xA69F, // Cyrillic Extended-B
+		        0,
+		    };
+		return &ranges[0];
+	}
+
+	static ImFont* CreateFontWithCyrillicSupport(ImGuiIO& io, float size)
+	{
+		ImFontConfig FontCfg{};
+		FontCfg.FontDataOwnedByAtlas = false;
+
+		auto font = io.Fonts->AddFontFromMemoryTTF(const_cast<std::uint8_t*>(Fonts::MainFont), sizeof(Fonts::MainFont), size, &FontCfg, io.Fonts->GetGlyphRangesDefault());
+
+		// just use Arial for Cyrillic
+
+		FontCfg.MergeMode = true;
+		io.Fonts->AddFontFromFileTTF((std::filesystem::path(std::getenv("SYSTEMROOT")) / "Fonts" / "arial.ttf").string().c_str(), size, &FontCfg, GetGlyphRangesCyrillicOnly());
+		io.Fonts->AddFontFromFileTTF((std::filesystem::path(std::getenv("SYSTEMROOT")) / "Fonts" / "meiryo.ttc").string().c_str(), size, &FontCfg, io.Fonts->GetGlyphRangesJapanese());
+		io.Fonts->AddFontFromFileTTF((std::filesystem::path(std::getenv("SYSTEMROOT")) / "Fonts" / "msyh.ttc").string().c_str(), size, &FontCfg, io.Fonts->GetGlyphRangesChineseSimplifiedCommon());
+		io.Fonts->AddFontFromFileTTF((std::filesystem::path(std::getenv("SYSTEMROOT")) / "Fonts" / "malgun.ttf").string().c_str(), size, &FontCfg, io.Fonts->GetGlyphRangesKorean());
+
+		io.Fonts->Build();
+
+		return font;
+	}
+
+	void Menu::SetupFonts()
+	{
+		auto& IO = ImGui::GetIO();
+		auto file_path = std::filesystem::path(std::getenv("appdata")) / "YimMenuV2" / "imgui.ini";
+		static auto path = file_path.string();
+		IO.IniFilename = path.c_str();
+		IO.LogFilename = NULL;
+		ImFontConfig FontCfg{};
+		FontCfg.FontDataOwnedByAtlas = false;
+
+		IO.Fonts->Clear();
+		Menu::Font::g_DefaultFont = CreateFontWithCyrillicSupport(IO, Menu::Font::g_DefaultFontSize);
+		Menu::Font::g_OptionsFont = CreateFontWithCyrillicSupport(IO, Menu::Font::g_OptionsFontSize);
+		Menu::Font::g_ChildTitleFont = CreateFontWithCyrillicSupport(IO, Menu::Font::g_ChildTitleFontSize);
+		Menu::Font::g_ChatFont = CreateFontWithCyrillicSupport(IO, Menu::Font::g_ChatFontSize);
+		Menu::Font::g_OverlayFont = CreateFontWithCyrillicSupport(IO, Menu::Font::g_OverlayFontSize);
+		static const ImWchar full_range[] = {0x0020, 0xFFFF, 0};
+		Menu::Font::g_AwesomeFont = IO.Fonts->AddFontFromMemoryTTF(const_cast<std::uint8_t*>(Fonts::IconFont), sizeof(Fonts::IconFont), Menu::Font::g_AwesomeFontSize, &FontCfg, full_range);
+
+		UIManager::SetOptionsFont(Menu::Font::g_OptionsFont);
+		Renderer::SetFontsUpdated();
+	}
+}

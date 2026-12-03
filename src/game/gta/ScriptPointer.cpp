@@ -1,1 +1,67 @@
-I2luY2x1ZGUgIlNjcmlwdFBvaW50ZXIuaHBwIg0KI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdHMuaHBwIg0KI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9zY3JQcm9ncmFtLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglzdGF0aWMgc3RkOjp1aW50MzJfdCBSZWFkVGhyZWVCeXRlKHN0ZDo6dWludDhfdCogYXJyKQ0KCXsNCgkJcmV0dXJuIGFyclswXSArIChhcnJbMV0gPDwgOCkgKyAoYXJyWzJdIDw8IDE2KTsNCgl9DQoNCglTY3JpcHRQb2ludGVyOjpTY3JpcHRQb2ludGVyKGNvbnN0IHN0ZDo6c3RyaW5nJiBuYW1lLCBjb25zdCBTaW1wbGVQYXR0ZXJuJiBwYXR0ZXJuLCBzdGQ6OmludDMyX3Qgb2Zmc2V0LCBib29sIHJpcCwgc3RkOjp1aW50MzJfdCBhZGRyZXNzKSA6DQoJICAgIG1fTmFtZShuYW1lKSwNCgkgICAgbV9QYXR0ZXJuKHBhdHRlcm4pLA0KCSAgICBtX09mZnNldChvZmZzZXQpLA0KCSAgICBtX1JpcChyaXApLA0KCSAgICBtX0FkZHJlc3MoYWRkcmVzcykNCgl7DQoJfQ0KDQoJU2NyaXB0UG9pbnRlciBTY3JpcHRQb2ludGVyOjpBZGQoc3RkOjp1aW50MzJfdCBvZmZzZXQpDQoJew0KCQlyZXR1cm4gU2NyaXB0UG9pbnRlcihtX05hbWUsIG1fUGF0dGVybiwgbV9PZmZzZXQgKyBvZmZzZXQsIG1fUmlwLCBtX0FkZHJlc3MpOw0KCX0NCg0KCVNjcmlwdFBvaW50ZXIgU2NyaXB0UG9pbnRlcjo6U3ViKHN0ZDo6dWludDMyX3Qgb2Zmc2V0KQ0KCXsNCgkJcmV0dXJuIFNjcmlwdFBvaW50ZXIobV9OYW1lLCBtX1BhdHRlcm4sIG1fT2Zmc2V0IC0gb2Zmc2V0LCBtX1JpcCwgbV9BZGRyZXNzKTsNCgl9DQoNCglTY3JpcHRQb2ludGVyIFNjcmlwdFBvaW50ZXI6OlJpcCgpDQoJew0KCQlyZXR1cm4gU2NyaXB0UG9pbnRlcihtX05hbWUsIG1fUGF0dGVybiwgbV9PZmZzZXQsIHRydWUsIG1fQWRkcmVzcyk7DQoJfQ0KDQoJU2NyaXB0UG9pbnRlciBTY3JpcHRQb2ludGVyOjpTY2FuKHJhZ2U6OnNjclByb2dyYW0qIHByb2dyYW0pDQoJew0KCQlpZiAoYXV0byBsb2NhdGlvbiA9IFNjcmlwdHM6OkdldENvZGVMb2NhdGlvbkJ5UGF0dGVybihwcm9ncmFtLCBtX1BhdHRlcm4pKQ0KCQl7DQoJCQltX0FkZHJlc3MgPSBsb2NhdGlvbi52YWx1ZSgpICsgbV9PZmZzZXQ7DQoJCQlpZiAobV9SaXApDQoJCQkJbV9BZGRyZXNzID0gUmVhZFRocmVlQnl0ZShwcm9ncmFtLT5HZXRDb2RlQWRkcmVzcyhtX0FkZHJlc3MpKTsNCg0KCQkJTE9HKElORk8pIDw8ICJGb3VuZCBwYXR0ZXJuIGZvciAiIDw8IG1fTmFtZSA8PCAiIGF0ICIgPDwgSEVYKG1fQWRkcmVzcykgPDwgIiBpbiBzY3JpcHQgIiA8PCBwcm9ncmFtLT5tX05hbWU7DQoJCQlyZXR1cm4gU2NyaXB0UG9pbnRlcihtX05hbWUsIG1fUGF0dGVybiwgbV9PZmZzZXQsIG1fUmlwLCBtX0FkZHJlc3MpOw0KCQl9DQoNCgkJTE9HKEZBVEFMKSA8PCAiRmFpbGVkIHRvIGZpbmQgcGF0dGVybiBmb3IgIiA8PCBtX05hbWU7DQoJCXJldHVybiBTY3JpcHRQb2ludGVyKG1fTmFtZSwgbV9QYXR0ZXJuLCBtX09mZnNldCwgbV9SaXAsIDApOw0KCX0NCg0KCVNjcmlwdFBvaW50ZXIgU2NyaXB0UG9pbnRlcjo6U2NhbihTY3JpcHREYXRhKiBkYXRhKQ0KCXsNCgkJaWYgKGF1dG8gbG9jYXRpb24gPSBTY3JpcHREYXRhOjpHZXRDb2RlTG9jYXRpb25CeVBhdHRlcm4oZGF0YSwgbV9QYXR0ZXJuKSkNCgkJew0KCQkJbV9BZGRyZXNzID0gbG9jYXRpb24udmFsdWUoKSArIG1fT2Zmc2V0Ow0KCQkJaWYgKG1fUmlwKQ0KCQkJCW1fQWRkcmVzcyA9IFJlYWRUaHJlZUJ5dGUoU2NyaXB0RGF0YTo6R2V0Q29kZUxvY2F0aW9uKGRhdGEsIG1fQWRkcmVzcykpOw0KDQoJCQlMT0coSU5GTykgPDwgIkZvdW5kIHBhdHRlcm4gZm9yICIgPDwgbV9OYW1lIDw8ICIgYXQgIiA8PCBIRVgobV9BZGRyZXNzKSA8PCAiIGluIHNjcmlwdCAiIDw8IGRhdGEtPkdldE5hbWUoKTsNCgkJCXJldHVybiBTY3JpcHRQb2ludGVyKG1fTmFtZSwgbV9QYXR0ZXJuLCBtX09mZnNldCwgbV9SaXAsIG1fQWRkcmVzcyk7DQoJCX0NCg0KCQlMT0coRkFUQUwpIDw8ICJGYWlsZWQgdG8gZmluZCBwYXR0ZXJuIGZvciAiIDw8IG1fTmFtZTsNCgkJcmV0dXJuIFNjcmlwdFBvaW50ZXIobV9OYW1lLCBtX1BhdHRlcm4sIG1fT2Zmc2V0LCBtX1JpcCwgMCk7DQoJfQ0KfQ==
+#include "ScriptPointer.hpp"
+#include "game/gta/Scripts.hpp"
+#include "types/script/scrProgram.hpp"
+
+namespace YimMenu
+{
+	static std::uint32_t ReadThreeByte(std::uint8_t* arr)
+	{
+		return arr[0] + (arr[1] << 8) + (arr[2] << 16);
+	}
+
+	ScriptPointer::ScriptPointer(const std::string& name, const SimplePattern& pattern, std::int32_t offset, bool rip, std::uint32_t address) :
+	    m_Name(name),
+	    m_Pattern(pattern),
+	    m_Offset(offset),
+	    m_Rip(rip),
+	    m_Address(address)
+	{
+	}
+
+	ScriptPointer ScriptPointer::Add(std::uint32_t offset)
+	{
+		return ScriptPointer(m_Name, m_Pattern, m_Offset + offset, m_Rip, m_Address);
+	}
+
+	ScriptPointer ScriptPointer::Sub(std::uint32_t offset)
+	{
+		return ScriptPointer(m_Name, m_Pattern, m_Offset - offset, m_Rip, m_Address);
+	}
+
+	ScriptPointer ScriptPointer::Rip()
+	{
+		return ScriptPointer(m_Name, m_Pattern, m_Offset, true, m_Address);
+	}
+
+	ScriptPointer ScriptPointer::Scan(rage::scrProgram* program)
+	{
+		if (auto location = Scripts::GetCodeLocationByPattern(program, m_Pattern))
+		{
+			m_Address = location.value() + m_Offset;
+			if (m_Rip)
+				m_Address = ReadThreeByte(program->GetCodeAddress(m_Address));
+
+			LOG(INFO) << "Found pattern for " << m_Name << " at " << HEX(m_Address) << " in script " << program->m_Name;
+			return ScriptPointer(m_Name, m_Pattern, m_Offset, m_Rip, m_Address);
+		}
+
+		LOG(FATAL) << "Failed to find pattern for " << m_Name;
+		return ScriptPointer(m_Name, m_Pattern, m_Offset, m_Rip, 0);
+	}
+
+	ScriptPointer ScriptPointer::Scan(ScriptData* data)
+	{
+		if (auto location = ScriptData::GetCodeLocationByPattern(data, m_Pattern))
+		{
+			m_Address = location.value() + m_Offset;
+			if (m_Rip)
+				m_Address = ReadThreeByte(ScriptData::GetCodeLocation(data, m_Address));
+
+			LOG(INFO) << "Found pattern for " << m_Name << " at " << HEX(m_Address) << " in script " << data->GetName();
+			return ScriptPointer(m_Name, m_Pattern, m_Offset, m_Rip, m_Address);
+		}
+
+		LOG(FATAL) << "Failed to find pattern for " << m_Name;
+		return ScriptPointer(m_Name, m_Pattern, m_Offset, m_Rip, 0);
+	}
+}

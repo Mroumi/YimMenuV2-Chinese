@@ -1,1 +1,20 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiLi4vdHlwZXMuaHBwIg0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCWNsYXNzIHNjclRocmVhZDsNCn0NCg0Kc3RydWN0IFZFSElDTEVfUkVXQVJEX0RBVEENCnsNCgl1aW50NjRfdCBQQURfMDAwMFszXTsNCglTQ1JfSU5UIFRyYW5zYWN0aW9uU3RhdHVzOyAvLyA0DQoJU0NSX0lOVCBHYXJhZ2U7ICAgICAgICAgICAgLy8gNQ0KCVNDUl9JTlQgR2FyYWdlT2Zmc2V0OyAgICAgIC8vIDYNCglTQ1JfSU5UIENvbnRyb2xTdGF0dXM7ICAgICAvLyA3DQoJdWludDY0X3QgUEFEXzAwMDhbNDBdOw0KDQoJc3RhdGljIFZFSElDTEVfUkVXQVJEX0RBVEEqIEdldChyYWdlOjpzY3JUaHJlYWQqIHRocmVhZCk7DQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoVkVISUNMRV9SRVdBUkRfREFUQSkgPT0gNDcgKiA4KTs=
+#pragma once
+#include "../types.hpp"
+
+namespace rage
+{
+	class scrThread;
+}
+
+struct VEHICLE_REWARD_DATA
+{
+	uint64_t PAD_0000[3];
+	SCR_INT TransactionStatus; // 4
+	SCR_INT Garage;            // 5
+	SCR_INT GarageOffset;      // 6
+	SCR_INT ControlStatus;     // 7
+	uint64_t PAD_0008[40];
+
+	static VEHICLE_REWARD_DATA* Get(rage::scrThread* thread);
+};
+static_assert(sizeof(VEHICLE_REWARD_DATA) == 47 * 8);

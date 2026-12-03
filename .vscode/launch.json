@@ -1,1 +1,14 @@
-ew0KICAgIC8vIFVzZSBJbnRlbGxpU2Vuc2UgdG8gbGVhcm4gYWJvdXQgcG9zc2libGUgYXR0cmlidXRlcy4NCiAgICAvLyBIb3ZlciB0byB2aWV3IGRlc2NyaXB0aW9ucyBvZiBleGlzdGluZyBhdHRyaWJ1dGVzLg0KICAgIC8vIEZvciBtb3JlIGluZm9ybWF0aW9uLCB2aXNpdDogaHR0cHM6Ly9nby5taWNyb3NvZnQuY29tL2Z3bGluay8/bGlua2lkPTgzMDM4Nw0KICAgICJ2ZXJzaW9uIjogIjAuMi4wIiwNCiAgICAiY29uZmlndXJhdGlvbnMiOiBbDQogICAgICAgIHsNCiAgICAgICAgICAgICJuYW1lIjogIkdUQTUuZXhlIEF0dGFjaCIsDQogICAgICAgICAgICAidHlwZSI6ICJjcHB2c2RiZyIsDQogICAgICAgICAgICAicmVxdWVzdCI6ICJhdHRhY2giLA0KICAgICAgICAgICAgInByb2Nlc3NJZCI6ICIke2NvbW1hbmQ6cGlja1Byb2Nlc3N9Ig0KICAgICAgICB9DQogICAgXQ0KfQ==
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "GTA5.exe Attach",
+            "type": "cppvsdbg",
+            "request": "attach",
+            "processId": "${command:pickProcess}"
+        }
+    ]
+}

@@ -1,1 +1,44 @@
-I2luY2x1ZGUgImNvcmUvaG9va2luZy9EZXRvdXJIb29rLmhwcCINCiNpbmNsdWRlICJnYW1lL2hvb2tzL0hvb2tzLmhwcCINCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvUGxheWVycy5ocHAiDQojaW5jbHVkZSAiZ2FtZS9wb2ludGVycy9Qb2ludGVycy5ocHAiDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9uZXRBcnJheUhhbmRsZXIuaHBwIg0KI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9nbG9iYWxzL0dTQkQuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudTo6SG9va3MNCnsNCgljbGFzcyBGcmVlbW9kZVN0YXRlS2ljaw0KCXsNCgkJYm9vbCBtX0VuYWJsZWQ7DQoJCWVGcmVlbW9kZVN0YXRlIG1fTGFzdFN0YXRlOw0KDQoJcHVibGljOg0KCQlGcmVlbW9kZVN0YXRlS2ljayhQbGF5ZXIgcGxheWVyLCB2b2lkKiBhcnJheSkgOg0KCQkJbV9FbmFibGVkKCksIG1fTGFzdFN0YXRlKCkNCgkJew0KCQkJaWYgKHBsYXllci5HZXREYXRhKCkubV9SdW5GcmVlbW9kZVN0YXRlS2ljayAmJiBhcnJheSA9PSBHU0JEOjpHZXQoKSkNCgkJCXsNCgkJCQltX0VuYWJsZWQgPSB0cnVlOw0KCQkJCW1fTGFzdFN0YXRlID0gR1NCRDo6R2V0KCktPkZyZWVtb2RlU3RhdGU7DQoJCQkJR1NCRDo6R2V0KCktPkZyZWVtb2RlU3RhdGUgPSBlRnJlZW1vZGVTdGF0ZTo6Q0xPU0lORzsNCgkJCQlQb2ludGVycy5OZXRBcnJheUNhY2hlZERhdGFQYXRjaC0+QXBwbHkoKTsNCgkJCX0NCgkJfQ0KDQoJCX5GcmVlbW9kZVN0YXRlS2ljaygpDQoJCXsNCgkJCWlmIChtX0VuYWJsZWQpDQoJCQl7DQoJCQkJR1NCRDo6R2V0KCktPkZyZWVtb2RlU3RhdGUgPSBtX0xhc3RTdGF0ZTsNCgkJCQlQb2ludGVycy5OZXRBcnJheUNhY2hlZERhdGFQYXRjaC0+UmVzdG9yZSgpOw0KCQkJfQ0KCQl9DQoJfTsNCg0KCWludCBIb29rczo6U3Bvb2Zpbmc6OldyaXRlTmV0QXJyYXlEYXRhKHJhZ2U6Om5ldEFycmF5SGFuZGxlciogX3RoaXMsIENOZXRHYW1lUGxheWVyKiB0YXJnZXQsIHJhZ2U6OmRhdEJpdEJ1ZmZlciogYml0X2J1ZmZlciwgdWludDE2X3QgY291bnRlciwgdWludDMyX3QqIGVsZW1fc3RhcnQsIGJvb2wgc2lsZW50KQ0KCXsNCgkJRnJlZW1vZGVTdGF0ZUtpY2sga2ljayh0YXJnZXQsIHN0YXRpY19jYXN0PHZvaWQqPihfdGhpcy0+bV9BcnJheSkpOw0KDQoJCXJldHVybiBCYXNlSG9vazo6R2V0PFNwb29maW5nOjpXcml0ZU5ldEFycmF5RGF0YSwgRGV0b3VySG9vazxkZWNsdHlwZSgmU3Bvb2Zpbmc6OldyaXRlTmV0QXJyYXlEYXRhKT4+KCktPk9yaWdpbmFsKCkoX3RoaXMsIHRhcmdldCwgYml0X2J1ZmZlciwgY291bnRlciwgZWxlbV9zdGFydCwgc2lsZW50KTsNCgl9DQp9
+#include "core/hooking/DetourHook.hpp"
+#include "game/hooks/Hooks.hpp"
+#include "game/backend/Players.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/network/netArrayHandler.hpp"
+#include "types/script/globals/GSBD.hpp"
+
+namespace YimMenu::Hooks
+{
+	class FreemodeStateKick
+	{
+		bool m_Enabled;
+		eFreemodeState m_LastState;
+
+	public:
+		FreemodeStateKick(Player player, void* array) :
+			m_Enabled(), m_LastState()
+		{
+			if (player.GetData().m_RunFreemodeStateKick && array == GSBD::Get())
+			{
+				m_Enabled = true;
+				m_LastState = GSBD::Get()->FreemodeState;
+				GSBD::Get()->FreemodeState = eFreemodeState::CLOSING;
+				Pointers.NetArrayCachedDataPatch->Apply();
+			}
+		}
+
+		~FreemodeStateKick()
+		{
+			if (m_Enabled)
+			{
+				GSBD::Get()->FreemodeState = m_LastState;
+				Pointers.NetArrayCachedDataPatch->Restore();
+			}
+		}
+	};
+
+	int Hooks::Spoofing::WriteNetArrayData(rage::netArrayHandler* _this, CNetGamePlayer* target, rage::datBitBuffer* bit_buffer, uint16_t counter, uint32_t* elem_start, bool silent)
+	{
+		FreemodeStateKick kick(target, static_cast<void*>(_this->m_Array));
+
+		return BaseHook::Get<Spoofing::WriteNetArrayData, DetourHook<decltype(&Spoofing::WriteNetArrayData)>>()->Original()(_this, target, bit_buffer, counter, elem_start, silent);
+	}
+}

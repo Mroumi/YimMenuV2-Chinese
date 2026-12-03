@@ -1,1 +1,22 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L3R5cGVzLmhwcCINCg0Kc3RydWN0IFdlZWtseUNoYWxsZW5nZV9FbnRyeQ0Kew0KCVNDUl9JTlQgT2JqZWN0aXZlSWQ7IC8vIDANCglTQ1JfSU5UIEN1cnJlbnRPYmplY3RpdmU7IC8vIDENCglTQ1JfSU5UIE9iamVjdGl2ZUNvdW50T3ZlcnJpZGU7IC8vIDINCglTQ1JfQk9PTCBPYmplY3RpdmVOb3RpZmllZDsgLy8gMw0KCVNDUl9CT09MIE9iamVjdGl2ZVJld2FyZGVkOyAvLyA0DQoJU0NSX0JPT0wgVU5LXzU7IC8vIDUgKGlzIHRoaXMgZXZlbiBhY3R1YWxseSB1c2VkPykNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihXZWVrbHlDaGFsbGVuZ2VfRW50cnkpID09IDYgKiA4KTsNCg0Kc3RydWN0IFdlZWtseUNoYWxsZW5nZQ0Kew0KCVNDUl9BUlJBWTxXZWVrbHlDaGFsbGVuZ2VfRW50cnksIDE+IEVudHJpZXM7IC8vIDANCglTQ1JfSU5UIERhdGVPYmplY3RpdmVTZXQ7IC8vIDcNCg0KCXN0YXRpYyBXZWVrbHlDaGFsbGVuZ2UqIEdldCgpOw0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKFdlZWtseUNoYWxsZW5nZSkgPT0gOCAqIDgpOw==
+#pragma once
+#include "types/script/types.hpp"
+
+struct WeeklyChallenge_Entry
+{
+	SCR_INT ObjectiveId; // 0
+	SCR_INT CurrentObjective; // 1
+	SCR_INT ObjectiveCountOverride; // 2
+	SCR_BOOL ObjectiveNotified; // 3
+	SCR_BOOL ObjectiveRewarded; // 4
+	SCR_BOOL UNK_5; // 5 (is this even actually used?)
+};
+static_assert(sizeof(WeeklyChallenge_Entry) == 6 * 8);
+
+struct WeeklyChallenge
+{
+	SCR_ARRAY<WeeklyChallenge_Entry, 1> Entries; // 0
+	SCR_INT DateObjectiveSet; // 7
+
+	static WeeklyChallenge* Get();
+};
+static_assert(sizeof(WeeklyChallenge) == 8 * 8);

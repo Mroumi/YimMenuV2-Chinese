@@ -1,1 +1,25 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlICJpbWd1aV90b2dnbGUuaHBwIg0KDQovLyBJbUd1aVRvZ2dsZVByZXNldHM6IEEgZmV3IGNhbm5lZCBjb25maWd1cmF0aW9ucyBmb3IgdmFyaW91cyBwcmVzZXRzIE9PVEIuDQpuYW1lc3BhY2UgSW1HdWlUb2dnbGVQcmVzZXRzDQp7DQoJLy8gVGhlIGRlZmF1bHQsIHVubW9kaWZpZWQgc3R5bGUuDQoJSW1HdWlUb2dnbGVDb25maWcgRGVmYXVsdFN0eWxlKCk7DQoNCgkvLyBBIHN0eWxlIHNpbWlsYXIgdG8gZGVmYXVsdCwgYnV0IHdpdGggcmVjdGFuZ3VsYXIga25vYiBhbmQgZnJhbWUuDQoJSW1HdWlUb2dnbGVDb25maWcgUmVjdGFuZ2xlU3R5bGUoKTsNCg0KCS8vIEEgc3R5bGUgdGhhdCB1c2VzIGEgc2hhZG93IHRvIGFwcGVhciB0byBnbG93IHdoaWxlIGl0J3Mgb24uDQoJSW1HdWlUb2dnbGVDb25maWcgR2xvd2luZ1N0eWxlKCk7DQoNCgkvLyBBIHN0eWxlIHRoYXQgZW11bGF0ZXMgd2hhdCBhIHRvZ2dsZSBvbiBpT1MgbG9va3MgbGlrZS4NCglJbUd1aVRvZ2dsZUNvbmZpZyBpT1NTdHlsZShmbG9hdCBzaXplX3NjYWxlID0gMS4wZiwgYm9vbCBsaWdodF9tb2RlID0gZmFsc2UpOw0KDQoJLy8gQSBzdHlsZSB0aGF0IGVtdWxhdGVzIHdoYXQgYSBNYXRlcmlhbCBEZXNpZ24gdG9nZ2xlIGxvb2tzIGxpa2UuDQoJSW1HdWlUb2dnbGVDb25maWcgTWF0ZXJpYWxTdHlsZShmbG9hdCBzaXplX3NjYWxlID0gMS4wZik7DQoNCgkvLyBBIHN0eWxlIHRoYXQgZW11bGF0ZXMgd2hhdCBhIHRvZ2dsZSBjbG9zZSB0byBvbmUgZnJvbSBNaW5lY3JhZnQuDQoJSW1HdWlUb2dnbGVDb25maWcgTWluZWNyYWZ0U3R5bGUoZmxvYXQgc2l6ZV9zY2FsZSA9IDEuMGYpOw0KfQ0K
+#pragma once
+
+#include "imgui_toggle.hpp"
+
+// ImGuiTogglePresets: A few canned configurations for various presets OOTB.
+namespace ImGuiTogglePresets
+{
+	// The default, unmodified style.
+	ImGuiToggleConfig DefaultStyle();
+
+	// A style similar to default, but with rectangular knob and frame.
+	ImGuiToggleConfig RectangleStyle();
+
+	// A style that uses a shadow to appear to glow while it's on.
+	ImGuiToggleConfig GlowingStyle();
+
+	// A style that emulates what a toggle on iOS looks like.
+	ImGuiToggleConfig iOSStyle(float size_scale = 1.0f, bool light_mode = false);
+
+	// A style that emulates what a Material Design toggle looks like.
+	ImGuiToggleConfig MaterialStyle(float size_scale = 1.0f);
+
+	// A style that emulates what a toggle close to one from Minecraft.
+	ImGuiToggleConfig MinecraftStyle(float size_scale = 1.0f);
+}

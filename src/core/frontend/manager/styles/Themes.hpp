@@ -1,1 +1,15 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlICJjb3JlL2Zyb250ZW5kL21hbmFnZXIvQ2F0ZWdvcnkuaHBwIg0KI2luY2x1ZGUgImdhbWUvZnJvbnRlbmQvaXRlbXMvSXRlbXMuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCS8vIEZvcndhcmQgZGVjbGFyYXRpb25zIG9mIGVhY2ggdGhlbWUncyByZW5kZXIgZnVuY3Rpb24sIGFwcGVuZCB3aGVuIGFkZGluZyBuZXcgdGhlbWVzDQoJZXh0ZXJuIHZvaWQgUmVuZGVyQ2xhc3NpY1RoZW1lKCk7DQoJZXh0ZXJuIHZvaWQgUmVuZGVyTW9kZXJuVGhlbWUoKTsNCglleHRlcm4gdm9pZCBSZW5kZXJNb2Rlcm5WVGhlbWUoKTsNCglleHRlcm4gdm9pZCBSZW5kZXJNb2R1bGFyVGhlbWUoKTsNCglleHRlcm4gdm9pZCBTZXR1cFN0eWxlKCk7DQoJZXh0ZXJuIHZvaWQgRGVmYXVsdFN0eWxlKCk7DQp9DQo=
+#pragma once
+
+#include "core/frontend/manager/Category.hpp"
+#include "game/frontend/items/Items.hpp"
+
+namespace YimMenu
+{
+	// Forward declarations of each theme's render function, append when adding new themes
+	extern void RenderClassicTheme();
+	extern void RenderModernTheme();
+	extern void RenderModernVTheme();
+	extern void RenderModularTheme();
+	extern void SetupStyle();
+	extern void DefaultStyle();
+}

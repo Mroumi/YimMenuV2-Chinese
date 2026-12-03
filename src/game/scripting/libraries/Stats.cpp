@@ -1,1 +1,147 @@
-I2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YUxpYnJhcnkuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVNjcmlwdC5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhVXRpbHMuaHBwIg0KI2luY2x1ZGUgImdhbWUvZ3RhL1N0YXRzLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okx1YQ0Kew0KCWNsYXNzIFN0YXRzIDogTHVhTGlicmFyeQ0KCXsNCgkJdXNpbmcgTHVhTGlicmFyeTo6THVhTGlicmFyeTsNCg0KCQlzdGF0aWMgaW50IFNldEludChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlZaW1NZW51OjpTdGF0czo6U2V0SW50KENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMSksIGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAyKSk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU2V0Qm9vbChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlZaW1NZW51OjpTdGF0czo6U2V0Qm9vbChDaGVja1N0cmluZ1NhZmUoc3RhdGUsIDEpLCBDaGVja0Jvb2xlYW5TYWZlKHN0YXRlLCAyKSk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU2V0RmxvYXQobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJWWltTWVudTo6U3RhdHM6OlNldEZsb2F0KENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMSksIGx1YUxfY2hlY2tudW1iZXIoc3RhdGUsIDIpKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJLy8gU2V0RGF0ZQ0KDQoJCXN0YXRpYyBpbnQgU2V0U3RyaW5nKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCVlpbU1lbnU6OlN0YXRzOjpTZXRTdHJpbmcoQ2hlY2tTdHJpbmdTYWZlKHN0YXRlLCAxKSwgQ2hlY2tTdHJpbmdTYWZlKHN0YXRlLCAyKSk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU2V0UGFja2VkSW50KGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCVlpbU1lbnU6OlN0YXRzOjpTZXRQYWNrZWRJbnQobHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDEpLCBsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgMikpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFNldFBhY2tlZEJvb2wobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJWWltTWVudTo6U3RhdHM6OlNldFBhY2tlZEJvb2wobHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDEpLCBDaGVja0Jvb2xlYW5TYWZlKHN0YXRlLCAyKSk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU2V0UGFja2VkQm9vbFJhbmdlKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWludCBzdGFydCA9IGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAxKTsNCgkJCWludCBlbmQgPSBsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgMik7DQoJCQlib29sIHZhbHVlID0gQ2hlY2tCb29sZWFuU2FmZShzdGF0ZSwgMyk7DQoJCQlmb3IgKGludCBpID0gc3RhcnQ7IGkgPD0gZW5kOyBpKyspDQoJCQkJWWltTWVudTo6U3RhdHM6OlNldFBhY2tlZEJvb2woaSwgdmFsdWUpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFNldE1hc2tlZEludChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlZaW1NZW51OjpTdGF0czo6U2V0TWFza2VkSW50KENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMSksIGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAyKSwgbHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDMpLCBsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgNCkpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFNldE1hc2tlZEJvb2wobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJWWltTWVudTo6U3RhdHM6OlNldE1hc2tlZEJvb2woQ2hlY2tTdHJpbmdTYWZlKHN0YXRlLCAxKSwgbHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDIpLCBDaGVja0Jvb2xlYW5TYWZlKHN0YXRlLCAzKSk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgR2V0SW50KGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWx1YV9wdXNoaW50ZWdlcihzdGF0ZSwgWWltTWVudTo6U3RhdHM6OkdldEludChDaGVja1N0cmluZ1NhZmUoc3RhdGUsIDEpKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgR2V0Qm9vbChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIFlpbU1lbnU6OlN0YXRzOjpHZXRCb29sKENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMSkpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRGbG9hdChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaG51bWJlcihzdGF0ZSwgWWltTWVudTo6U3RhdHM6OkdldEZsb2F0KENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMSkpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJLy8gR2V0RGF0ZQ0KDQoJCXN0YXRpYyBpbnQgR2V0U3RyaW5nKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWx1YV9wdXNoc3RyaW5nKHN0YXRlLCBZaW1NZW51OjpTdGF0czo6R2V0U3RyaW5nKENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMSkpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRQYWNrZWRJbnQobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hpbnRlZ2VyKHN0YXRlLCBZaW1NZW51OjpTdGF0czo6R2V0UGFja2VkSW50KGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAxKSkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IEdldFBhY2tlZEJvb2wobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hib29sZWFuKHN0YXRlLCBZaW1NZW51OjpTdGF0czo6R2V0UGFja2VkQm9vbChsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgMSkpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRNYXNrZWRJbnQobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hpbnRlZ2VyKHN0YXRlLCBZaW1NZW51OjpTdGF0czo6R2V0TWFza2VkSW50KENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMSksIGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAyKSwgbHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDMpKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgR2V0TWFza2VkQm9vbChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIFlpbU1lbnU6OlN0YXRzOjpHZXRNYXNrZWRCb29sKENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMSksIGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAyKSkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQl2aXJ0dWFsIHZvaWQgUmVnaXN0ZXIobHVhX1N0YXRlKiBzdGF0ZSkgb3ZlcnJpZGUNCgkJew0KCQkJbHVhX25ld3RhYmxlKHN0YXRlKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBTZXRJbnQsICJzZXRfaW50Iik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgU2V0Qm9vbCwgInNldF9ib29sIik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgU2V0RmxvYXQsICJzZXRfZmxvYXQiKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBTZXRTdHJpbmcsICJzZXRfc3RyaW5nIik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgU2V0UGFja2VkSW50LCAic2V0X3BhY2tlZF9pbnQiKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBTZXRQYWNrZWRCb29sLCAic2V0X3BhY2tlZF9ib29sIik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgU2V0UGFja2VkQm9vbFJhbmdlLCAic2V0X3BhY2tlZF9ib29sX3JhbmdlIik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgU2V0TWFza2VkSW50LCAic2V0X21hc2tlZF9pbnQiKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBTZXRNYXNrZWRCb29sLCAic2V0X21hc2tlZF9ib29sIik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgR2V0SW50LCAiZ2V0X2ludCIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEdldEJvb2wsICJnZXRfYm9vbCIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEdldEZsb2F0LCAiZ2V0X2Zsb2F0Iik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgR2V0U3RyaW5nLCAiZ2V0X3N0cmluZyIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEdldFBhY2tlZEludCwgImdldF9wYWNrZWRfaW50Iik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgR2V0UGFja2VkQm9vbCwgImdldF9wYWNrZWRfYm9vbCIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEdldE1hc2tlZEludCwgImdldF9tYXNrZWRfaW50Iik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgR2V0TWFza2VkQm9vbCwgImdldF9tYXNrZWRfYm9vbCIpOw0KCQkJbHVhX3NldGdsb2JhbChzdGF0ZSwgInN0YXRzIik7DQoJCX0NCgl9Ow0KDQoJU3RhdHMgX1N0YXRzOw0KfQ==
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "game/gta/Stats.hpp"
+
+namespace YimMenu::Lua
+{
+	class Stats : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+
+		static int SetInt(lua_State* state)
+		{
+			YimMenu::Stats::SetInt(CheckStringSafe(state, 1), luaL_checkinteger(state, 2));
+			return 0;
+		}
+
+		static int SetBool(lua_State* state)
+		{
+			YimMenu::Stats::SetBool(CheckStringSafe(state, 1), CheckBooleanSafe(state, 2));
+			return 0;
+		}
+
+		static int SetFloat(lua_State* state)
+		{
+			YimMenu::Stats::SetFloat(CheckStringSafe(state, 1), luaL_checknumber(state, 2));
+			return 0;
+		}
+
+		// SetDate
+
+		static int SetString(lua_State* state)
+		{
+			YimMenu::Stats::SetString(CheckStringSafe(state, 1), CheckStringSafe(state, 2));
+			return 0;
+		}
+
+		static int SetPackedInt(lua_State* state)
+		{
+			YimMenu::Stats::SetPackedInt(luaL_checkinteger(state, 1), luaL_checkinteger(state, 2));
+			return 0;
+		}
+
+		static int SetPackedBool(lua_State* state)
+		{
+			YimMenu::Stats::SetPackedBool(luaL_checkinteger(state, 1), CheckBooleanSafe(state, 2));
+			return 0;
+		}
+
+		static int SetPackedBoolRange(lua_State* state)
+		{
+			int start = luaL_checkinteger(state, 1);
+			int end = luaL_checkinteger(state, 2);
+			bool value = CheckBooleanSafe(state, 3);
+			for (int i = start; i <= end; i++)
+				YimMenu::Stats::SetPackedBool(i, value);
+			return 0;
+		}
+
+		static int SetMaskedInt(lua_State* state)
+		{
+			YimMenu::Stats::SetMaskedInt(CheckStringSafe(state, 1), luaL_checkinteger(state, 2), luaL_checkinteger(state, 3), luaL_checkinteger(state, 4));
+			return 0;
+		}
+
+		static int SetMaskedBool(lua_State* state)
+		{
+			YimMenu::Stats::SetMaskedBool(CheckStringSafe(state, 1), luaL_checkinteger(state, 2), CheckBooleanSafe(state, 3));
+			return 0;
+		}
+
+		static int GetInt(lua_State* state)
+		{
+			lua_pushinteger(state, YimMenu::Stats::GetInt(CheckStringSafe(state, 1)));
+			return 1;
+		}
+
+		static int GetBool(lua_State* state)
+		{
+			lua_pushboolean(state, YimMenu::Stats::GetBool(CheckStringSafe(state, 1)));
+			return 1;
+		}
+
+		static int GetFloat(lua_State* state)
+		{
+			lua_pushnumber(state, YimMenu::Stats::GetFloat(CheckStringSafe(state, 1)));
+			return 1;
+		}
+
+		// GetDate
+
+		static int GetString(lua_State* state)
+		{
+			lua_pushstring(state, YimMenu::Stats::GetString(CheckStringSafe(state, 1)));
+			return 1;
+		}
+
+		static int GetPackedInt(lua_State* state)
+		{
+			lua_pushinteger(state, YimMenu::Stats::GetPackedInt(luaL_checkinteger(state, 1)));
+			return 1;
+		}
+
+		static int GetPackedBool(lua_State* state)
+		{
+			lua_pushboolean(state, YimMenu::Stats::GetPackedBool(luaL_checkinteger(state, 1)));
+			return 1;
+		}
+
+		static int GetMaskedInt(lua_State* state)
+		{
+			lua_pushinteger(state, YimMenu::Stats::GetMaskedInt(CheckStringSafe(state, 1), luaL_checkinteger(state, 2), luaL_checkinteger(state, 3)));
+			return 1;
+		}
+
+		static int GetMaskedBool(lua_State* state)
+		{
+			lua_pushboolean(state, YimMenu::Stats::GetMaskedBool(CheckStringSafe(state, 1), luaL_checkinteger(state, 2)));
+			return 1;
+		}
+
+		virtual void Register(lua_State* state) override
+		{
+			lua_newtable(state);
+			SetFunction(state, SetInt, "set_int");
+			SetFunction(state, SetBool, "set_bool");
+			SetFunction(state, SetFloat, "set_float");
+			SetFunction(state, SetString, "set_string");
+			SetFunction(state, SetPackedInt, "set_packed_int");
+			SetFunction(state, SetPackedBool, "set_packed_bool");
+			SetFunction(state, SetPackedBoolRange, "set_packed_bool_range");
+			SetFunction(state, SetMaskedInt, "set_masked_int");
+			SetFunction(state, SetMaskedBool, "set_masked_bool");
+			SetFunction(state, GetInt, "get_int");
+			SetFunction(state, GetBool, "get_bool");
+			SetFunction(state, GetFloat, "get_float");
+			SetFunction(state, GetString, "get_string");
+			SetFunction(state, GetPackedInt, "get_packed_int");
+			SetFunction(state, GetPackedBool, "get_packed_bool");
+			SetFunction(state, GetMaskedInt, "get_masked_int");
+			SetFunction(state, GetMaskedBool, "get_masked_bool");
+			lua_setglobal(state, "stats");
+		}
+	};
+
+	Stats _Stats;
+}

@@ -1,1 +1,20 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvcmFnZS92ZWN0b3IuaHBwIg0KI2luY2x1ZGUgInR5cGVzL25ldHdvcmsvc3luYy9DUHJvamVjdEJhc2VTeW5jRGF0YU5vZGUuaHBwIg0KI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9DR2FtZVNjcmlwdE9iakluZm8uaHBwIg0KDQpjbGFzcyBDUGlja3VwUGxhY2VtZW50Q3JlYXRpb25EYXRhTm9kZSA6IENQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZQ0Kew0KcHVibGljOg0KCWJvb2wgbV9IYXNQaWNrdXBEYXRhOyAgICAgICAgICAgICAgICAgIC8vMHgwMEMwDQoJcmFnZTo6ZnZlY3RvcjMgbV9QaWNrdXBQb3M7ICAgICAgICAgICAgLy8weDAwRDANCglyYWdlOjpmdmVjdG9yNCBtX1BpY2t1cE9yaWVudGF0aW9uOyAgICAvLzB4MDBFMA0KCXVpbnQzMl90IG1fUGlja3VwVHlwZTsgICAgICAgICAgICAgICAgIC8vMHgwMEYwDQoJdWludDMyX3QgbV9QaWNrdXBGbGFnczsgICAgICAgICAgICAgICAgLy8weDAwRjQNCgl1aW50MzJfdCBtX0Ftb3VudDsgICAgICAgICAgICAgICAgICAgICAvLzB4MDBGOA0KCXVpbnQzMl90IG1fQ3VzdG9tTW9kZWw7ICAgICAgICAgICAgICAgIC8vMHgwMEZDDQoJdWludDMyX3QgbV9DdXN0b21SZWdlbmVyYXRpb25UaW1lOyAgICAgLy8weDAxMDANCgl1aW50MzJfdCBtX1RlYW1QZXJtaXRzOyAgICAgICAgICAgICAgICAvLzB4MDEwNA0KCUNHYW1lU2NyaXB0T2JqSW5mbyBtX1NjcmlwdE9iamVjdEluZm87IC8vMHgwMTA4DQp9OyAvL1NpemU6IDB4MDE2MA0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ1BpY2t1cFBsYWNlbWVudENyZWF0aW9uRGF0YU5vZGUpID09IDB4MTYwKTsNCg==
+#pragma once
+#include "types/rage/vector.hpp"
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+#include "types/script/CGameScriptObjInfo.hpp"
+
+class CPickupPlacementCreationDataNode : CProjectBaseSyncDataNode
+{
+public:
+	bool m_HasPickupData;                  //0x00C0
+	rage::fvector3 m_PickupPos;            //0x00D0
+	rage::fvector4 m_PickupOrientation;    //0x00E0
+	uint32_t m_PickupType;                 //0x00F0
+	uint32_t m_PickupFlags;                //0x00F4
+	uint32_t m_Amount;                     //0x00F8
+	uint32_t m_CustomModel;                //0x00FC
+	uint32_t m_CustomRegenerationTime;     //0x0100
+	uint32_t m_TeamPermits;                //0x0104
+	CGameScriptObjInfo m_ScriptObjectInfo; //0x0108
+}; //Size: 0x0160
+static_assert(sizeof(CPickupPlacementCreationDataNode) == 0x160);

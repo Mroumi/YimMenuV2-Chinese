@@ -1,1 +1,537 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidmVjdG9yLmhwcCINCg0KI2luY2x1ZGUgPGNzdGRpbnQ+DQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3MgZGF0Qml0QnVmZmVyDQoJew0KCXB1YmxpYzoNCgkJZGF0Qml0QnVmZmVyKHZvaWQqIGRhdGEsIHVpbnQzMl90IHNpemUsIGJvb2wgcmVhZCA9IGZhbHNlKQ0KCQl7DQoJCQltX0RhdGEgPSBkYXRhOw0KCQkJbV9CaXRPZmZzZXQgPSAwOw0KCQkJbV9NYXhCaXQgPSBzaXplICogODsNCgkJCW1fQml0c1JlYWQgPSAwOw0KCQkJbV9DdXJCaXQgPSAwOw0KCQkJbV9IaWdoZXN0Qml0c1JlYWQgPSAwOw0KCQkJbV9GbGFnQml0cyA9IHJlYWQgPyAxIDogMDsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIFJlYWRCaXRzU2luZ2xlKHVpbnQ4X3QqIGRhdGEsIGludCogb3V0LCBpbnQgc2l6ZSwgaW50IG9mZnNldCkNCgkJew0KCQkJaW50IHY1OyAgICAgICAgICAgLy8gcjExZA0KCQkJaW50IHY2OyAgICAgICAgICAgLy8gZWJ4DQoJCQl1aW50OF90KiB2NzsgICAgICAvLyByMTQNCgkJCWNoYXIgdjg7ICAgICAgICAgIC8vIGNsDQoJCQlpbnQgdjk7ICAgICAgICAgICAvLyByMTFkDQoJCQl1bnNpZ25lZCBpbnQgdjEwOyAvLyByOGQNCgkJCWludCB2MTE7ICAgICAgICAgIC8vIGVzaQ0KCQkJX19pbnQ2NCB2MTI7ICAgICAgLy8gcjkNCg0KCQkJdjUgPSBvZmZzZXQ7DQoJCQl2NiA9IDE7DQoJCQl2NyA9ICZkYXRhW29mZnNldCA+PiAzXTsNCgkJCXY4ID0gb2Zmc2V0ICYgNzsNCgkJCWlmIChzaXplID4gMCkNCgkJCQl2NSA9IHNpemUgKyBvZmZzZXQgLSAxOw0KCQkJdjkgPSAodjUgPj4gMykgLSAob2Zmc2V0ID4+IDMpOw0KCQkJdjEwDQoJCQkJPSAodW5zaWduZWQgX19pbnQ4KSgqdjcgPDwgdjgpOw0KCQkJCXYxMSA9IDg7DQoJCQkJaWYgKHNpemUgPiA4KQ0KCQkJCXsNCgkJCQkJdjEyID0gMTsNCgkJCQkJZG8NCgkJCQkJew0KCQkJCQkJaWYgKHYxMiA+IHY5KQ0KCQkJCQkJCWJyZWFrOw0KCQkJCQkJKyt2NjsNCgkJCQkJCXYxMA0KCQkJCQkJCT0gKHYxMCA8PCA4KSB8ICh2N1t2MTIrK10gPDwgdjgpOw0KCQkJCQkJCXYxMSArPSA4Ow0KCQkJCQl9IHdoaWxlICh2MTEgPCBzaXplKTsNCgkJCQl9DQoJCQkJaWYgKHY2IDw9IHY5KQ0KCQkJCQl2MTANCgkJCQkJCXw9IHY3W3Y2XSA+PiAoOCAtIHY4KTsNCgkJCQkJCSpvdXQgPSB2MTAgPj4gKCgoc2l6ZSArIDcpICYgMHhGOCkgLSBzaXplKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIFdyaXRlQml0c1NpbmdsZSh1aW50OF90KiBkYXRhLCBpbnQgdmFsdWUsIGludCBzaXplLCBpbnQgb2Zmc2V0KQ0KCQl7DQoJCQl1aW50OF90KiB2NDsgICAgIC8vIHIxMA0KCQkJaW50IHY1OyAgICAgICAgICAvLyByOWQNCgkJCXVuc2lnbmVkIGludCB2NjsgLy8gcjExZA0KCQkJdWludDhfdCogdjc7ICAgICAvLyByMTANCgkJCXVuc2lnbmVkIGludCB2ODsgLy8gcjExZA0KCQkJaW50IHY5OyAgICAgICAgICAvLyBlYngNCgkJCV9faW50NjQgdjEwOyAgICAgLy8gcmR4DQoJCQljaGFyIHYxMTsgICAgICAgIC8vIGNsDQoNCgkJCXY0ID0gJmRhdGFbKF9faW50NjQpb2Zmc2V0ID4+IDNdOw0KCQkJdjUgPSBvZmZzZXQgJiA3Ow0KCQkJdjYgPSB2YWx1ZSA8PCAoMzIgLSBzaXplKTsNCgkJCSp2NCA9ICgodjYgPj4gMjQpID4+IHY1KSB8ICp2NCAmIH4oKHVuc2lnbmVkIGludCkoLTEgPDwgKDMyIC0gc2l6ZSkpID4+IDI0ID4+IHY1KTsNCgkJCXY3ID0gdjQgKyAxOw0KCQkJdjggPSB2NiA8PCAoOCAtIHY1KTsNCgkJCXY5ID0gLTEgPDwgKDMyIC0gc2l6ZSkgPDwgKDggLSB2NSk7DQoJCQlpZiAoOCAtIHY1IDwgc2l6ZSkNCgkJCXsNCgkJCQl2MTANCgkJCQkJPSAoKHVuc2lnbmVkIGludCkoc2l6ZSAtICg4IC0gdjUpIC0gMSkgPj4gMykgKyAxOw0KCQkJCQlkbw0KCQkJCQl7DQoJCQkJCQl2MTEgPSAodjggPj4gMjQpIHwgKnY3ICYgfih2OSA+PiAyNCk7DQoJCQkJCQl2OCA8PD0gODsNCgkJCQkJCSp2NysrID0gdjExOw0KCQkJCQkJdjkgPDw9IDg7DQoJCQkJCQktLXYxMDsNCgkJCQkJfSB3aGlsZSAodjEwKTsNCgkJCX0NCgkJfQ0KDQoJCS8vIGNvcGllZCBJREEgY29kZSwgcGxlYXNlIGltcHJvdmUhDQoJCS8vIFRPRE86IHRoaXMgYXBwZWFycyB0byBiZSBBUk0gY29kZSwgbm90IHN1cmUgaG93IEZpdmVNIGdvdCB0aGlzIG9yIGlmIHRoaXMgd29ya3Mgd2l0aCB4NjQNCgkJaW5saW5lIGJvb2wgQ29weUJpdHMoY29uc3Qgdm9pZCogZGVzdCwgY29uc3Qgdm9pZCogc291cmNlLCBpbnQgbGVuZ3RoLCBpbnQgZGVzdEJpdE9mZnNldCwgaW50IHNvdXJjZUJpdE9mZnNldCkNCgkJew0KCQkJYXV0byByZXN1bHQgPSAodWludDY0X3QpZGVzdDsNCgkJCWF1dG8gYTIgPSBzb3VyY2U7DQoJCQlhdXRvIGEzID0gbGVuZ3RoOw0KCQkJaW50IGE0ID0gZGVzdEJpdE9mZnNldDsNCgkJCWF1dG8gYTUgPSBzb3VyY2VCaXRPZmZzZXQ7DQoNCgkJCXVpbnQ2NF90IHY1OyAgICAgIC8vIHgyMQ0KCQkJaW50IHY2OyAgICAgICAgICAgLy8gdzIwDQoJCQl1aW50NjRfdCB2NzsgICAgICAvLyB4MTkNCgkJCWludCB2ODsgICAgICAgICAgIC8vIHcxMQ0KCQkJdWludDhfdCogdjk7ICAgICAgLy8geDIyDQoJCQlpbnQgdjEwOyAgICAgICAgICAvLyB3OA0KCQkJaW50IHYxMTsgICAgICAgICAgLy8gdzEwDQoJCQl1bnNpZ25lZCBpbnQgdjEyOyAvLyB3OQ0KCQkJdW5zaWduZWQgaW50IHYxMzsgLy8gdzE0DQoJCQl1bnNpZ25lZCBpbnQgdjE0OyAvLyB3OQ0KCQkJdW5zaWduZWQgaW50IHYxNTsgLy8gdzEwDQoJCQlpbnQgdjE2OyAgICAgICAgICAvLyB3MTENCgkJCXVpbnQ2NF90IHYxNzsgICAgIC8vIHgxMQ0KCQkJdWludDhfdCogdjE4OyAgICAgLy8geDEyDQoJCQlpbnQgdjE5OyAgICAgICAgICAvLyB3MTMNCgkJCXVuc2lnbmVkIGludCB2MjA7IC8vIHc4DQoJCQljaGFyIHYyMTsgICAgICAgICAvLyB3OQ0KCQkJY2hhciogdjIyOyAgICAgICAgLy8geDANCgkJCWludCB2MjM7ICAgICAgICAgIC8vIHcxNA0KCQkJY2hhciB2MjQ7ICAgICAgICAgLy8gdDENCgkJCWNoYXIgdjI1OyAgICAgICAgIC8vIHcxMA0KCQkJdW5zaWduZWQgaW50IHYyNjsgLy8gdzExDQoJCQlpbnQ2NF90IHYyNzsgICAgICAvLyB4MjMNCgkJCXVpbnQ4X3QqIHYyODsgICAgIC8vIHgxMw0KCQkJaW50IHYyOTsgICAgICAgICAgLy8gdzE2DQoJCQlpbnQgdjMwOyAgICAgICAgICAvLyB0MQ0KCQkJdW5zaWduZWQgaW50IHYzMTsgLy8gdzEwDQoJCQl1aW50NjRfdCB2MzI7ICAgICAvLyB4MTENCgkJCWludCB2MzM7ICAgICAgICAgIC8vIHc4DQoJCQl1bnNpZ25lZCBpbnQgdjM0OyAvLyB3OQ0KCQkJdW5zaWduZWQgaW50IHYzNTsgLy8gdzEwDQoJCQl1bnNpZ25lZCBpbnQgdjM2OyAvLyB3OQ0KCQkJdW5zaWduZWQgaW50IHYzNzsgLy8gdzEwDQoJCQl1aW50OF90KiB2Mzg7ICAgICAvLyB4MTENCgkJCWludCB2Mzk7ICAgICAgICAgIC8vIHcxMg0KCQkJaW50NjRfdCB2NDA7ICAgICAgLy8geDExDQoJCQlpbnQgdjQxOyAgICAgICAgICAvLyB3MTINCgkJCXVuc2lnbmVkIGludCB2NDI7IC8vIHc4DQoJCQl1bnNpZ25lZCBpbnQgdjQzOyAvLyB3OQ0KCQkJY2hhciB2NDQ7ICAgICAgICAgLy8gdzEzDQoJCQl1bnNpZ25lZCBpbnQgdjQ1OyAvLyB3OA0KCQkJdW5zaWduZWQgaW50IHY0NjsgLy8gdzkNCgkJCXVpbnQ2NF90IHY0NzsgICAgIC8vIHgxMA0KCQkJdWludDhfdCogdjQ4OyAgICAgLy8geDExDQoJCQlpbnQgdjQ5OyAgICAgICAgICAvLyB3MTINCg0KCQkJdjUgPSBhNDsNCgkJCXY2ID0gKHNpZ25lZCBpbnQpYTM7DQoJCQl2NyA9IHJlc3VsdDsNCgkJCXY4ID0gYTUgJiA3Ow0KCQkJdjkgPSAodWludDhfdCopYTIgKyAoYTUgPj4gMyk7DQoJCQlpZiAoYTUgJiA3KQ0KCQkJew0KCQkJCXYxMA0KCQkJCQk9IDggLSB2ODsNCgkJCQkJaWYgKDggLSB2OCA+IChzaWduZWQgaW50KWEzKQ0KCQkJCQkJdjEwDQoJCQkJCQkJPSAoc2lnbmVkIGludClhMzsNCgkJCQkJCQl2MTEgPSA4IC0gKHY1ICYgNyk7DQoJCQkJCQkJdjEyID0gLTEgPDwgKDMyIC0gdjEwKTsNCgkJCQkJCQl2MTMgPSAoKCp2OSA8PCB2OCkgJiAweEZGdSkgPj4gKDggLSB2MTApIDw8ICgzMiAtIHYxMCk7DQoJCQkJCQkJKih1aW50OF90KikocmVzdWx0ICsgKChpbnQ2NF90KSgodWludDY0X3QpYTQgPDwgMzIpID4+IDM1KSkgPSAodjEzID4+IDI0ID4+ICh2NSAmIDcpKSB8ICoodWludDhfdCopKHJlc3VsdCArICgoaW50NjRfdCkoKHVpbnQ2NF90KWE0IDw8IDMyKSA+PiAzNSkpICYgfih2MTIgPj4gMjQgPj4gKHY1ICYgNykpOw0KCQkJCQkJCWlmICh2MTEgPCB2MTApDQoJCQkJCQkJew0KCQkJCQkJCQl2MTQgPSB2MTIgPDwgdjExOw0KCQkJCQkJCQl2MTUgPSB2MTMgPDwgdjExOw0KCQkJCQkJCQl2MTYgPSB2OCAtIDk7DQoJCQkJCQkJCWlmICh2MTYgPCB+KHVpbnQzMl90KWEzKQ0KCQkJCQkJCQkJdjE2ID0gISh1aW50MzJfdClhMzsNCgkJCQkJCQkJdjE3ID0gKCgodW5zaWduZWQgaW50KSh2NSAmIDcpIC0gMTAgLSB2MTYpID4+IDMpICsgMTsNCgkJCQkJCQkJdjE4ID0gKHVpbnQ4X3QqKShyZXN1bHQgKyAoKGludDY0X3QpKCh1aW50NjRfdClhNCA8PCAzMikgPj4gMzUpICsgMSk7DQoJCQkJCQkJCWRvDQoJCQkJCQkJCXsNCgkJCQkJCQkJCS0tdjE3Ow0KCQkJCQkJCQkJdjE5ID0gKnYxOCAmIH4odjE0ID4+IDI0KSB8ICh2MTUgPj4gMjQpOw0KCQkJCQkJCQkJdjE1IDw8PSA4Ow0KCQkJCQkJCQkJKnYxOCsrID0gdjE5Ow0KCQkJCQkJCQkJdjE0IDw8PSA4Ow0KCQkJCQkJCQl9IHdoaWxlICh2MTcpOw0KCQkJCQkJCX0NCgkJCQkJCQkrK3Y5Ow0KCQkJCQkJCXY2ID0gKHVpbnQzMl90KWEzIC0gdjEwOw0KCQkJCQkJCXY1ID0gKHVuc2lnbmVkIGludCkodjEwICsgdjUpOw0KCQkJfQ0KCQkJaWYgKHY2ID49IDEpDQoJCQl7DQoJCQkJdjIwDQoJCQkJCT0gKHVuc2lnbmVkIGludCl2NiA+PiAzOw0KCQkJCQlpZiAoKHVuc2lnbmVkIGludCl2NiA+PiAzKQ0KCQkJCQl7DQoJCQkJCQl2MjEgPSB2NSAmIDc7DQoJCQkJCQl2MjIgPSAoY2hhciopKHJlc3VsdCArICh2NSA8PCAzMiA+PiAzNSkpOw0KCQkJCQkJaWYgKHY1ICYgNykNCgkJCQkJCXsNCgkJCQkJCQl2MjQgPSAqdjIyOw0KCQkJCQkJCXJlc3VsdCA9ICh1aW50NjRfdCkodjIyICsgMSk7DQoJCQkJCQkJdjIzID0gdjI0Ow0KCQkJCQkJCXYyNSA9IDggLSB2MjE7DQoJCQkJCQkJdjI2ID0gMHhGRnUgPj4gdjIxOw0KCQkJCQkJCXYyNyA9IHYyMCAtIDEgKyAxTEw7DQoJCQkJCQkJdjI4ID0gdjk7DQoJCQkJCQkJZG8NCgkJCQkJCQl7DQoJCQkJCQkJCXYyOSA9ICooaW50OF90KilyZXN1bHQ7DQoJCQkJCQkJCS0tdjIwOw0KCQkJCQkJCQkqKHVpbnQ4X3QqKShyZXN1bHQgLSAxKSA9ICgodW5zaWduZWQgaW50KSp2MjggPj4gdjIxKSB8ICgyNTUgPDwgKDggLSB2MjEpKSAmIHYyMzsNCgkJCQkJCQkJdjMwDQoJCQkJCQkJCQk9ICp2MjgrKzsNCgkJCQkJCQkJCXYyMyA9ICh2MzAgPDwgdjI1KSB8IHYyNiAmIHYyOTsNCgkJCQkJCQkJCSoodWludDhfdCopcmVzdWx0KysgPSAoKHVpbnQ4X3QpdjMwIDw8IHYyNSkgfCB2MjYgJiB2Mjk7DQoJCQkJCQkJfSB3aGlsZSAodjIwKTsNCgkJCQkJCQl2MzEgPSB2NiAmIDc7DQoJCQkJCQkJaWYgKCEodjYgJiA3KSkNCgkJCQkJCQkJcmV0dXJuIHRydWU7DQoJCQkJCQl9DQoJCQkJCQllbHNlDQoJCQkJCQl7DQoJCQkJCQkJdjI3ID0gdjIwOw0KCQkJCQkJCXJlc3VsdCA9IChsb25nIGxvbmcpbWVtY3B5KHYyMiwgdjksIHYyMCk7DQoJCQkJCQkJdjMxID0gdjYgJiA3Ow0KCQkJCQkJCWlmICghKHY2ICYgNykpDQoJCQkJCQkJCXJldHVybiB0cnVlOw0KCQkJCQkJfQ0KCQkJCQkJdjQwDQoJCQkJCQkJPSAoaW50NjRfdCkoKHVpbnQ2NF90KSgodW5zaWduZWQgaW50KXY1ICsgKHY2ICYgMHhGRkZGRkZGOCkpIDw8IDMyKSA+PiAzNTsNCgkJCQkJCQl2NDEgPSAoKHVpbnQ4X3QpdjUgKyAodjYgJiAweEY4KSkgJiA3Ow0KCQkJCQkJCXY0MiA9IC0xIDw8ICgzMiAtIHYzMSk7DQoJCQkJCQkJdjQzID0gdjlbdjI3XSA+PiAoOCAtIHYzMSkgPDwgKDMyIC0gdjMxKTsNCgkJCQkJCQl2NDQgPSA4IC0gdjQxOw0KCQkJCQkJCSoodWludDhfdCopKHY3ICsgdjQwKSA9ICh2NDMgPj4gMjQgPj4gdjQxKSB8ICoodWludDhfdCopKHY3ICsgdjQwKSAmIH4odjQyID4+IDI0ID4+IHY0MSk7DQoJCQkJCQkJaWYgKDggLSB2NDEgPCB2MzEpDQoJCQkJCQkJew0KCQkJCQkJCQl2NDUgPSB2NDIgPDwgdjQ0Ow0KCQkJCQkJCQl2NDYgPSB2NDMgPDwgdjQ0Ow0KCQkJCQkJCQl2NDcgPSAoKHYzMSArIHY0MSAtIDkpID4+IDMpICsgMTsNCgkJCQkJCQkJdjQ4ID0gKHVpbnQ4X3QqKSh2NyArIHY0MCArIDEpOw0KCQkJCQkJCQlkbw0KCQkJCQkJCQl7DQoJCQkJCQkJCQktLXY0NzsNCgkJCQkJCQkJCXY0OSA9ICp2NDggJiB+KHY0NSA+PiAyNCkgfCAodjQ2ID4+IDI0KTsNCgkJCQkJCQkJCXY0NiA8PD0gODsNCgkJCQkJCQkJCSp2NDgrKyA9IHY0OTsNCgkJCQkJCQkJCXY0NSA8PD0gODsNCgkJCQkJCQkJfSB3aGlsZSAodjQ3KTsNCgkJCQkJCQl9DQoJCQkJCX0NCgkJCQkJZWxzZQ0KCQkJCQl7DQoJCQkJCQl2MzIgPSB2NSA8PCAzMiA+PiAzNTsNCgkJCQkJCXYzMyA9IDggLSAodjUgJiA3KTsNCgkJCQkJCXYzNCA9IC0xIDw8ICgzMiAtIHY2KTsNCgkJCQkJCXYzNSA9ICh1bnNpZ25lZCBpbnQpKnY5ID4+ICg4IC0gdjYpIDw8ICgzMiAtIHY2KTsNCgkJCQkJCSoodWludDhfdCopKHJlc3VsdCArIHYzMikgPSAodjM1ID4+IDI0ID4+ICh2NSAmIDcpKSB8ICoodWludDhfdCopKHJlc3VsdCArIHYzMikgJiB+KHYzNCA+PiAyNCA+PiAodjUgJiA3KSk7DQoJCQkJCQlpZiAodjMzIDwgdjYpDQoJCQkJCQl7DQoJCQkJCQkJdjM2ID0gdjM0IDw8IHYzMzsNCgkJCQkJCQl2MzcgPSB2MzUgPDwgdjMzOw0KCQkJCQkJCXYzOCA9ICh1aW50OF90KikocmVzdWx0ICsgdjMyICsgMSk7DQoJCQkJCQkJZG8NCgkJCQkJCQl7DQoJCQkJCQkJCXYzMyArPSA4Ow0KCQkJCQkJCQl2MzkgPSAqdjM4ICYgfih2MzYgPj4gMjQpIHwgKHYzNyA+PiAyNCk7DQoJCQkJCQkJCXYzNyA8PD0gODsNCgkJCQkJCQkJKnYzOCsrID0gdjM5Ow0KCQkJCQkJCQl2MzYgPDw9IDg7DQoJCQkJCQkJfSB3aGlsZSAodjMzIDwgdjYpOw0KCQkJCQkJfQ0KCQkJCQl9DQoJCQl9DQoNCgkJCXJldHVybiB0cnVlOw0KCQl9DQoNCgkJaW5saW5lIGJvb2wgSXNSZWFkQnVmZmVyKCkgY29uc3QNCgkJew0KCQkJcmV0dXJuIG1fRmxhZ0JpdHMgJiAxOw0KCQl9DQoNCgkJaW5saW5lIGJvb2wgSXNTaXplQ2FsY3VsYXRvcigpIGNvbnN0DQoJCXsNCgkJCXJldHVybiBtX0ZsYWdCaXRzICYgMjsNCgkJfQ0KDQoJCXZvaWQgU2VlayhpbnQgYml0cykNCgkJew0KCQkJbV9CaXRzUmVhZCArPSBiaXRzOw0KDQoJCQlpZiAoSXNSZWFkQnVmZmVyKCkpDQoJCQl7DQoJCQkJaWYgKG1fSGlnaGVzdEJpdHNSZWFkID4gbV9DdXJCaXQpDQoJCQkJCW1fQ3VyQml0ID0gbV9IaWdoZXN0Qml0c1JlYWQ7DQoJCQl9DQoJCQllbHNlDQoJCQl7DQoJCQkJaWYgKG1fQml0c1JlYWQgPiBtX0N1ckJpdCkNCgkJCQkJbV9DdXJCaXQgPSBtX0JpdHNSZWFkOw0KCQkJfQ0KCQl9DQoNCgkJaW5saW5lIGJvb2wgUmVhZER3b3JkKGludCogb3V0LCBpbnQgc2l6ZSkNCgkJew0KCQkJaWYgKElzU2l6ZUNhbGN1bGF0b3IoKSkNCgkJCQlyZXR1cm4gZmFsc2U7DQoNCgkJCWlmIChtX0JpdHNSZWFkICsgc2l6ZSA+IChJc1JlYWRCdWZmZXIoKSA/IG1fTWF4Qml0IDogbV9DdXJCaXQpKQ0KCQkJCXJldHVybiBmYWxzZTsNCg0KCQkJUmVhZEJpdHNTaW5nbGUoc3RhdGljX2Nhc3Q8dWludDhfdCo+KG1fRGF0YSksIG91dCwgc2l6ZSwgbV9CaXRzUmVhZCArIG1fQml0T2Zmc2V0KTsNCgkJCVNlZWsoc2l6ZSk7DQoJCQlyZXR1cm4gdHJ1ZTsNCgkJfQ0KDQoJCWlubGluZSBib29sIFdyaXRlRHdvcmQoaW50IHZhbCwgaW50IHNpemUpDQoJCXsNCgkJCWlmIChJc1JlYWRCdWZmZXIoKSkNCgkJCQlyZXR1cm4gZmFsc2U7DQoNCgkJCWlmIChtX0JpdHNSZWFkICsgc2l6ZSA+IG1fTWF4Qml0KQ0KCQkJCXJldHVybiBmYWxzZTsNCg0KCQkJaWYgKCFJc1NpemVDYWxjdWxhdG9yKCkpDQoJCQkJV3JpdGVCaXRzU2luZ2xlKHN0YXRpY19jYXN0PHVpbnQ4X3QqPihtX0RhdGEpLCB2YWwsIHNpemUsIG1fQml0c1JlYWQgKyBtX0JpdE9mZnNldCk7DQoJCQlTZWVrKHNpemUpOw0KCQkJcmV0dXJuIHRydWU7DQoJCX0NCg0KCQlpbmxpbmUgYm9vbCBSZWFkUXdvcmQodWludDY0X3QqIG91dCwgaW50IHNpemUpDQoJCXsNCgkJCWlmIChzaXplIDw9IDMyKQ0KCQkJCXJldHVybiBSZWFkRHdvcmQocmVpbnRlcnByZXRfY2FzdDxpbnQqPihvdXQpLCBzaXplKTsNCg0KCQkJcmV0dXJuIFJlYWREd29yZChyZWludGVycHJldF9jYXN0PGludCo+KG91dCksIDMyKSAmJiAhUmVhZER3b3JkKHJlaW50ZXJwcmV0X2Nhc3Q8aW50Kj4ob3V0KSArIDEsIHNpemUgLSAzMik7DQoJCX0NCg0KCQlpbmxpbmUgYm9vbCBXcml0ZVF3b3JkKHVpbnQ2NF90IHZhbHVlLCBpbnQgc2l6ZSkNCgkJew0KCQkJaWYgKHNpemUgPD0gMzIpDQoJCQkJcmV0dXJuIFdyaXRlRHdvcmQoc3RhdGljX2Nhc3Q8dWludDMyX3Q+KHZhbHVlKSwgc2l6ZSk7DQoNCgkJCWludCBsb3cgPSAoaW50KSh2YWx1ZSkgJiAweEZGRkZGRkZGOw0KCQkJaW50IGhpZ2ggPSAoaW50KSgodWludDY0X3QpdmFsdWUgPj4gMzIpOw0KDQoJCQlyZXR1cm4gV3JpdGVEd29yZChsb3csIDMyKSAmJiBXcml0ZUR3b3JkKGhpZ2gsIHNpemUgLSAzMik7DQoJCX0NCg0KCQlpbmxpbmUgYm9vbCBSZWFkSW50NjQoaW50NjRfdCogdmFsdWUsIGludCBzaXplKQ0KCQl7DQoJCQl1bnNpZ25lZCBpbnQgbGFzdF9iaXR7fTsNCgkJCXVpbnQ2NF90IHJlc3R7fTsNCg0KCQkJaWYgKCFSZWFkUXdvcmQoKHVpbnQ2NF90KikmbGFzdF9iaXQsIDEpIHx8IFJlYWRRd29yZCgmcmVzdCwgc2l6ZSAtIDEpKQ0KCQkJCXJldHVybiBmYWxzZTsNCg0KCQkJKnZhbHVlID0gKCh1aW50NjRfdClsYXN0X2JpdCA8PCA2MykgfCByZXN0IF4gLShpbnQ2NF90KWxhc3RfYml0Ow0KCQkJcmV0dXJuIHRydWU7DQoJCX0NCg0KCQlpbmxpbmUgYm9vbCBXcml0ZUludDY0KGludDY0X3QgdmFsdWUsIGludCBzaXplKQ0KCQl7DQoJCQlhdXRvIGxhc3RfYml0ID0gdmFsdWUgPj4gNjM7DQoJCQlpZiAoIVdyaXRlUXdvcmQobGFzdF9iaXQsIDEpIHx8ICFXcml0ZVF3b3JkKCh1aW50NjRfdCl2YWx1ZSBeIC0oX19pbnQ2NCkodW5zaWduZWQgaW50KWxhc3RfYml0LCBzaXplIC0gMSkpDQoJCQkJcmV0dXJuIGZhbHNlOw0KDQoJCQlyZXR1cm4gdHJ1ZTsNCgkJfQ0KDQoJCS8vIHVuc2lnbmVkDQoJCS8vIFRPRE86IHNpZ25lZCBsaWtlbHkgb25seSB3b3JrcyBmb3IgNjQgYml0IHZhbHVlcyENCgkJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCgkJVCBSZWFkKGludCBzaXplLCBib29sIF9zaWduZWQgPSBmYWxzZSkNCgkJew0KCQkJc3RhdGljX2Fzc2VydChzaXplb2YoVCkgPD0gOCk7DQoNCgkJCXVpbnQ2NF90IGRhdGF7fTsNCgkJCWludDY0X3QgZGF0YV9zaWduZWR7fTsNCgkJCWlmIChfc2lnbmVkKQ0KCQkJCVJlYWRJbnQ2NCgmZGF0YV9zaWduZWQsIHNpemUpOw0KCQkJZWxzZQ0KCQkJCVJlYWRRd29yZCgmZGF0YSwgc2l6ZSk7DQoNCgkJCWlmIChfc2lnbmVkKQ0KCQkJCXJldHVybiBUKGRhdGFfc2lnbmVkKTsNCgkJCWVsc2UNCgkJCQlyZXR1cm4gVChkYXRhKTsNCgkJfQ0KDQoJCS8vIHVuc2lnbmVkDQoJCS8vIFRPRE86IHNpZ25lZCBsaWtlbHkgb25seSB3b3JrcyBmb3IgNjQgYml0IHZhbHVlcyENCgkJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCgkJdm9pZCBXcml0ZShUIGRhdGEsIGludCBzaXplLCBib29sIF9zaWduZWQgPSBmYWxzZSkNCgkJew0KCQkJc3RhdGljX2Fzc2VydChzaXplb2YoVCkgPD0gOCk7DQoNCgkJCWlmIChfc2lnbmVkKQ0KCQkJCVdyaXRlSW50NjQoaW50NjRfdChkYXRhKSwgc2l6ZSk7DQoJCQllbHNlDQoJCQkJV3JpdGVRd29yZCh1aW50NjRfdChkYXRhKSwgc2l6ZSk7DQoJCX0NCg0KCQl2b2lkIFdyaXRlQXJyYXkoY29uc3Qgdm9pZCogYXJyYXksIGludCBiaXRzKQ0KCQl7DQoJCQlpZiAoIUlzUmVhZEJ1ZmZlcigpKQ0KCQkJew0KCQkJCWlmICghSXNTaXplQ2FsY3VsYXRvcigpKQ0KCQkJCQlDb3B5Qml0cyhyZWludGVycHJldF9jYXN0PHZvaWQqPihyZWludGVycHJldF9jYXN0PHN0ZDo6dWludDY0X3Q+KG1fRGF0YSkgKyAobV9CaXRPZmZzZXQgPj4gMykpLCBhcnJheSwgYml0cywgbV9CaXRzUmVhZCArIChtX0JpdE9mZnNldCAmIDcpLCAwKTsNCgkJCQlTZWVrKGJpdHMpOw0KCQkJfQ0KCQl9DQoNCgkJdm9pZCBXcml0ZUFycmF5Qnl0ZXMoY29uc3Qgdm9pZCogYXJyYXksIGludCBieXRlcykNCgkJew0KCQkJV3JpdGVBcnJheShhcnJheSwgYnl0ZXMgKiA4KTsNCgkJfQ0KDQoJCXZvaWQgUmVhZEFycmF5KHZvaWQqIGFycmF5LCBpbnQgYml0cykNCgkJew0KCQkJaWYgKCFJc1JlYWRCdWZmZXIoKSkNCgkJCQlyZXR1cm47DQoNCgkJCWlmICghSXNTaXplQ2FsY3VsYXRvcigpKQ0KCQkJCUNvcHlCaXRzKGFycmF5LCByZWludGVycHJldF9jYXN0PHZvaWQqPihyZWludGVycHJldF9jYXN0PHN0ZDo6dWludDY0X3Q+KG1fRGF0YSkgKyAobV9CaXRPZmZzZXQgPj4gMykpLCBiaXRzLCAwLCBtX0JpdHNSZWFkICsgKG1fQml0T2Zmc2V0ICYgNykpOw0KCQkJU2VlayhiaXRzKTsNCgkJfQ0KDQoJCXZvaWQgUmVhZEFycmF5Qnl0ZXModm9pZCogYXJyYXksIGludCBieXRlcykNCgkJew0KCQkJUmVhZEFycmF5KGFycmF5LCBieXRlcyAqIDgpOw0KCQl9DQoNCgkJdm9pZCBXcml0ZVN0cmluZyhjb25zdCBjaGFyKiBzdHJpbmcsIGludCBtYXhfbGVuKQ0KCQl7DQoJCQlpbnQgbGVuID0gc3RybmxlbihzdHJpbmcsIG1heF9sZW4gLSAxKSArIDE7DQoJCQlib29sIGV4dGVuZGVkID0gbGVuID4gMTI3Ow0KDQoJCQlXcml0ZTxib29sPihleHRlbmRlZCwgMSk7DQoJCQlXcml0ZTxpbnQ+KGxlbiwgZXh0ZW5kZWQgPyAxNSA6IDcpOw0KCQkJV3JpdGVBcnJheUJ5dGVzKHN0cmluZywgbGVuKTsNCgkJfQ0KDQoJCXZvaWQgUmVhZFN0cmluZyhjaGFyKiBzdHJpbmcsIGludCBtYXhfbGVuKQ0KCQl7DQoJCQlhdXRvIGV4dGVuZGVkID0gUmVhZDxib29sPigxKTsNCgkJCWF1dG8gbGVuID0gUmVhZDxpbnQ+KGV4dGVuZGVkID8gMTUgOiA3KTsNCgkJCWlmIChsZW4gPD0gbWF4X2xlbikNCgkJCXsNCgkJCQlSZWFkQXJyYXlCeXRlcyhzdHJpbmcsIGxlbik7DQoJCQkJc3RyaW5nW2xlbiAtIDFdID0gMDsNCgkJCX0NCgkJfQ0KDQoJCWZsb2F0IFJlYWRGbG9hdChpbnQgc2l6ZSwgZmxvYXQgZGl2aXNvcikNCgkJew0KCQkJaW50IGludGVnZXIgPSBSZWFkPGludD4oc2l6ZSk7DQoNCgkJCWZsb2F0IG1heCA9ICgxIDw8IHNpemUpIC0gMTsNCgkJCXJldHVybiAoKGZsb2F0KWludGVnZXIgLyBtYXgpICogZGl2aXNvcjsNCgkJfQ0KDQoJCXZvaWQgV3JpdGVGbG9hdChpbnQgc2l6ZSwgZmxvYXQgZGl2aXNvciwgZmxvYXQgdmFsdWUpDQoJCXsNCgkJCWZsb2F0IG1heCA9ICgxIDw8IHNpemUpIC0gMTsNCgkJCWludCBpbnRlZ2VyID0gKGludCkoKHZhbHVlIC8gZGl2aXNvcikgKiBtYXgpOw0KDQoJCQlXcml0ZTxpbnQ+KGludGVnZXIsIHNpemUpOw0KCQl9DQoNCgkJZmxvYXQgUmVhZFNpZ25lZEZsb2F0KGludCBzaXplLCBmbG9hdCBkaXZpc29yKQ0KCQl7DQoJCQlpbnQgaW50ZWdlciA9IFJlYWQ8aW50PihzaXplLCB0cnVlKTsNCg0KCQkJZmxvYXQgbWF4ID0gKDEgPDwgKHNpemUgLSAxKSkgLSAxOw0KCQkJcmV0dXJuICgoZmxvYXQpaW50ZWdlciAvIG1heCkgKiBkaXZpc29yOw0KCQl9DQoNCgkJdm9pZCBXcml0ZVNpZ25lZEZsb2F0KGludCBzaXplLCBmbG9hdCBkaXZpc29yLCBmbG9hdCB2YWx1ZSkNCgkJew0KCQkJZmxvYXQgbWF4ID0gKDEgPDwgKHNpemUgLSAxKSkgLSAxOw0KCQkJaW50IGludGVnZXIgPSAoaW50KSgodmFsdWUgLyBkaXZpc29yKSAqIG1heCk7DQoNCgkJCVdyaXRlPGludD4oaW50ZWdlciwgc2l6ZSwgdHJ1ZSk7DQoJCX0NCg0KCQlyYWdlOjpmdmVjdG9yMyBSZWFkUG9zaXRpb24oaW50IHNpemUpDQoJCXsNCgkJCXJhZ2U6OmZ2ZWN0b3IzIHBvczsNCg0KCQkJcG9zLnggPSBSZWFkU2lnbmVkRmxvYXQoc2l6ZSwgMjc2NDguMGYpOw0KCQkJcG9zLnkgPSBSZWFkU2lnbmVkRmxvYXQoc2l6ZSwgMjc2NDguMGYpOw0KCQkJcG9zLnogPSBSZWFkRmxvYXQoc2l6ZSwgNDQxNi4wZikgLSAxNzAwLjBmOw0KDQoJCQlyZXR1cm4gcG9zOw0KCQl9DQoNCgkJdm9pZCBXcml0ZVBvc2l0aW9uKGludCBzaXplLCByYWdlOjpmdmVjdG9yMyYgcG9zKQ0KCQl7DQoJCQlXcml0ZVNpZ25lZEZsb2F0KHNpemUsIDI3NjQ4LjBmLCBwb3MueCk7DQoJCQlXcml0ZVNpZ25lZEZsb2F0KHNpemUsIDI3NjQ4LjBmLCBwb3MueSk7DQoJCQlXcml0ZUZsb2F0KHNpemUsIDQ0MTYuMGYsIHBvcy56ICsgMTcwMC4wZik7DQoJCX0NCg0KCQlyYWdlOjpmdmVjdG9yMyBSZWFkVmVjdG9yMyhpbnQgc2l6ZSwgZmxvYXQgZGl2aXNvcikNCgkJew0KCQkJcmFnZTo6ZnZlY3RvcjMgdmVjOw0KDQoJCQl2ZWMueCA9IFJlYWRTaWduZWRGbG9hdChzaXplLCBkaXZpc29yKTsNCgkJCXZlYy55ID0gUmVhZFNpZ25lZEZsb2F0KHNpemUsIGRpdmlzb3IpOw0KCQkJdmVjLnogPSBSZWFkU2lnbmVkRmxvYXQoc2l6ZSwgZGl2aXNvcik7DQoNCgkJCXJldHVybiB2ZWM7DQoJCX0NCg0KCQl2b2lkIFdyaXRlVmVjdG9yMyhpbnQgc2l6ZSwgZmxvYXQgZGl2aXNvciwgcmFnZTo6ZnZlY3RvcjMmIHZlYykNCgkJew0KCQkJV3JpdGVTaWduZWRGbG9hdChzaXplLCBkaXZpc29yLCB2ZWMueCk7DQoJCQlXcml0ZVNpZ25lZEZsb2F0KHNpemUsIGRpdmlzb3IsIHZlYy55KTsNCgkJCVdyaXRlU2lnbmVkRmxvYXQoc2l6ZSwgZGl2aXNvciwgdmVjLnopOw0KCQl9DQoNCgkJdm9pZCBBbGlnblRvQnl0ZUJvdW5kYXJ5KCkNCgkJew0KCQkJU2VlaygoKG1fQml0c1JlYWQgKyA3KSA+PiAzKSAtIG1fQml0c1JlYWQpOw0KCQl9DQoNCglwdWJsaWM6DQoJCXZvaWQqIG1fRGF0YTsgICAgICAgICAgICAgICAvLzB4MDAwMA0KCQl1aW50MzJfdCBtX0JpdE9mZnNldDsgICAgICAgLy8weDAwMDgNCgkJdWludDMyX3QgbV9NYXhCaXQ7ICAgICAgICAgIC8vMHgwMDBDDQoJCXVpbnQzMl90IG1fQml0c1JlYWQ7ICAgICAgICAvLzB4MDAxMA0KCQl1aW50MzJfdCBtX0N1ckJpdDsgICAgICAgICAgLy8weDAwMTQNCgkJdWludDMyX3QgbV9IaWdoZXN0Qml0c1JlYWQ7IC8vMHgwMDE4DQoJCXVpbnQ4X3QgbV9GbGFnQml0czsgICAgICAgICAvLzB4MDAxQw0KCX07DQp9
+#pragma once
+#include "vector.hpp"
+
+#include <cstdint>
+
+namespace rage
+{
+	class datBitBuffer
+	{
+	public:
+		datBitBuffer(void* data, uint32_t size, bool read = false)
+		{
+			m_Data = data;
+			m_BitOffset = 0;
+			m_MaxBit = size * 8;
+			m_BitsRead = 0;
+			m_CurBit = 0;
+			m_HighestBitsRead = 0;
+			m_FlagBits = read ? 1 : 0;
+		}
+
+		static void ReadBitsSingle(uint8_t* data, int* out, int size, int offset)
+		{
+			int v5;           // r11d
+			int v6;           // ebx
+			uint8_t* v7;      // r14
+			char v8;          // cl
+			int v9;           // r11d
+			unsigned int v10; // r8d
+			int v11;          // esi
+			__int64 v12;      // r9
+
+			v5 = offset;
+			v6 = 1;
+			v7 = &data[offset >> 3];
+			v8 = offset & 7;
+			if (size > 0)
+				v5 = size + offset - 1;
+			v9 = (v5 >> 3) - (offset >> 3);
+			v10
+				= (unsigned __int8)(*v7 << v8);
+				v11 = 8;
+				if (size > 8)
+				{
+					v12 = 1;
+					do
+					{
+						if (v12 > v9)
+							break;
+						++v6;
+						v10
+							= (v10 << 8) | (v7[v12++] << v8);
+							v11 += 8;
+					} while (v11 < size);
+				}
+				if (v6 <= v9)
+					v10
+						|= v7[v6] >> (8 - v8);
+						*out = v10 >> (((size + 7) & 0xF8) - size);
+		}
+
+		static void WriteBitsSingle(uint8_t* data, int value, int size, int offset)
+		{
+			uint8_t* v4;     // r10
+			int v5;          // r9d
+			unsigned int v6; // r11d
+			uint8_t* v7;     // r10
+			unsigned int v8; // r11d
+			int v9;          // ebx
+			__int64 v10;     // rdx
+			char v11;        // cl
+
+			v4 = &data[(__int64)offset >> 3];
+			v5 = offset & 7;
+			v6 = value << (32 - size);
+			*v4 = ((v6 >> 24) >> v5) | *v4 & ~((unsigned int)(-1 << (32 - size)) >> 24 >> v5);
+			v7 = v4 + 1;
+			v8 = v6 << (8 - v5);
+			v9 = -1 << (32 - size) << (8 - v5);
+			if (8 - v5 < size)
+			{
+				v10
+					= ((unsigned int)(size - (8 - v5) - 1) >> 3) + 1;
+					do
+					{
+						v11 = (v8 >> 24) | *v7 & ~(v9 >> 24);
+						v8 <<= 8;
+						*v7++ = v11;
+						v9 <<= 8;
+						--v10;
+					} while (v10);
+			}
+		}
+
+		// copied IDA code, please improve!
+		// TODO: this appears to be ARM code, not sure how FiveM got this or if this works with x64
+		inline bool CopyBits(const void* dest, const void* source, int length, int destBitOffset, int sourceBitOffset)
+		{
+			auto result = (uint64_t)dest;
+			auto a2 = source;
+			auto a3 = length;
+			int a4 = destBitOffset;
+			auto a5 = sourceBitOffset;
+
+			uint64_t v5;      // x21
+			int v6;           // w20
+			uint64_t v7;      // x19
+			int v8;           // w11
+			uint8_t* v9;      // x22
+			int v10;          // w8
+			int v11;          // w10
+			unsigned int v12; // w9
+			unsigned int v13; // w14
+			unsigned int v14; // w9
+			unsigned int v15; // w10
+			int v16;          // w11
+			uint64_t v17;     // x11
+			uint8_t* v18;     // x12
+			int v19;          // w13
+			unsigned int v20; // w8
+			char v21;         // w9
+			char* v22;        // x0
+			int v23;          // w14
+			char v24;         // t1
+			char v25;         // w10
+			unsigned int v26; // w11
+			int64_t v27;      // x23
+			uint8_t* v28;     // x13
+			int v29;          // w16
+			int v30;          // t1
+			unsigned int v31; // w10
+			uint64_t v32;     // x11
+			int v33;          // w8
+			unsigned int v34; // w9
+			unsigned int v35; // w10
+			unsigned int v36; // w9
+			unsigned int v37; // w10
+			uint8_t* v38;     // x11
+			int v39;          // w12
+			int64_t v40;      // x11
+			int v41;          // w12
+			unsigned int v42; // w8
+			unsigned int v43; // w9
+			char v44;         // w13
+			unsigned int v45; // w8
+			unsigned int v46; // w9
+			uint64_t v47;     // x10
+			uint8_t* v48;     // x11
+			int v49;          // w12
+
+			v5 = a4;
+			v6 = (signed int)a3;
+			v7 = result;
+			v8 = a5 & 7;
+			v9 = (uint8_t*)a2 + (a5 >> 3);
+			if (a5 & 7)
+			{
+				v10
+					= 8 - v8;
+					if (8 - v8 > (signed int)a3)
+						v10
+							= (signed int)a3;
+							v11 = 8 - (v5 & 7);
+							v12 = -1 << (32 - v10);
+							v13 = ((*v9 << v8) & 0xFFu) >> (8 - v10) << (32 - v10);
+							*(uint8_t*)(result + ((int64_t)((uint64_t)a4 << 32) >> 35)) = (v13 >> 24 >> (v5 & 7)) | *(uint8_t*)(result + ((int64_t)((uint64_t)a4 << 32) >> 35)) & ~(v12 >> 24 >> (v5 & 7));
+							if (v11 < v10)
+							{
+								v14 = v12 << v11;
+								v15 = v13 << v11;
+								v16 = v8 - 9;
+								if (v16 < ~(uint32_t)a3)
+									v16 = !(uint32_t)a3;
+								v17 = (((unsigned int)(v5 & 7) - 10 - v16) >> 3) + 1;
+								v18 = (uint8_t*)(result + ((int64_t)((uint64_t)a4 << 32) >> 35) + 1);
+								do
+								{
+									--v17;
+									v19 = *v18 & ~(v14 >> 24) | (v15 >> 24);
+									v15 <<= 8;
+									*v18++ = v19;
+									v14 <<= 8;
+								} while (v17);
+							}
+							++v9;
+							v6 = (uint32_t)a3 - v10;
+							v5 = (unsigned int)(v10 + v5);
+			}
+			if (v6 >= 1)
+			{
+				v20
+					= (unsigned int)v6 >> 3;
+					if ((unsigned int)v6 >> 3)
+					{
+						v21 = v5 & 7;
+						v22 = (char*)(result + (v5 << 32 >> 35));
+						if (v5 & 7)
+						{
+							v24 = *v22;
+							result = (uint64_t)(v22 + 1);
+							v23 = v24;
+							v25 = 8 - v21;
+							v26 = 0xFFu >> v21;
+							v27 = v20 - 1 + 1LL;
+							v28 = v9;
+							do
+							{
+								v29 = *(int8_t*)result;
+								--v20;
+								*(uint8_t*)(result - 1) = ((unsigned int)*v28 >> v21) | (255 << (8 - v21)) & v23;
+								v30
+									= *v28++;
+									v23 = (v30 << v25) | v26 & v29;
+									*(uint8_t*)result++ = ((uint8_t)v30 << v25) | v26 & v29;
+							} while (v20);
+							v31 = v6 & 7;
+							if (!(v6 & 7))
+								return true;
+						}
+						else
+						{
+							v27 = v20;
+							result = (long long)memcpy(v22, v9, v20);
+							v31 = v6 & 7;
+							if (!(v6 & 7))
+								return true;
+						}
+						v40
+							= (int64_t)((uint64_t)((unsigned int)v5 + (v6 & 0xFFFFFFF8)) << 32) >> 35;
+							v41 = ((uint8_t)v5 + (v6 & 0xF8)) & 7;
+							v42 = -1 << (32 - v31);
+							v43 = v9[v27] >> (8 - v31) << (32 - v31);
+							v44 = 8 - v41;
+							*(uint8_t*)(v7 + v40) = (v43 >> 24 >> v41) | *(uint8_t*)(v7 + v40) & ~(v42 >> 24 >> v41);
+							if (8 - v41 < v31)
+							{
+								v45 = v42 << v44;
+								v46 = v43 << v44;
+								v47 = ((v31 + v41 - 9) >> 3) + 1;
+								v48 = (uint8_t*)(v7 + v40 + 1);
+								do
+								{
+									--v47;
+									v49 = *v48 & ~(v45 >> 24) | (v46 >> 24);
+									v46 <<= 8;
+									*v48++ = v49;
+									v45 <<= 8;
+								} while (v47);
+							}
+					}
+					else
+					{
+						v32 = v5 << 32 >> 35;
+						v33 = 8 - (v5 & 7);
+						v34 = -1 << (32 - v6);
+						v35 = (unsigned int)*v9 >> (8 - v6) << (32 - v6);
+						*(uint8_t*)(result + v32) = (v35 >> 24 >> (v5 & 7)) | *(uint8_t*)(result + v32) & ~(v34 >> 24 >> (v5 & 7));
+						if (v33 < v6)
+						{
+							v36 = v34 << v33;
+							v37 = v35 << v33;
+							v38 = (uint8_t*)(result + v32 + 1);
+							do
+							{
+								v33 += 8;
+								v39 = *v38 & ~(v36 >> 24) | (v37 >> 24);
+								v37 <<= 8;
+								*v38++ = v39;
+								v36 <<= 8;
+							} while (v33 < v6);
+						}
+					}
+			}
+
+			return true;
+		}
+
+		inline bool IsReadBuffer() const
+		{
+			return m_FlagBits & 1;
+		}
+
+		inline bool IsSizeCalculator() const
+		{
+			return m_FlagBits & 2;
+		}
+
+		void Seek(int bits)
+		{
+			m_BitsRead += bits;
+
+			if (IsReadBuffer())
+			{
+				if (m_HighestBitsRead > m_CurBit)
+					m_CurBit = m_HighestBitsRead;
+			}
+			else
+			{
+				if (m_BitsRead > m_CurBit)
+					m_CurBit = m_BitsRead;
+			}
+		}
+
+		inline bool ReadDword(int* out, int size)
+		{
+			if (IsSizeCalculator())
+				return false;
+
+			if (m_BitsRead + size > (IsReadBuffer() ? m_MaxBit : m_CurBit))
+				return false;
+
+			ReadBitsSingle(static_cast<uint8_t*>(m_Data), out, size, m_BitsRead + m_BitOffset);
+			Seek(size);
+			return true;
+		}
+
+		inline bool WriteDword(int val, int size)
+		{
+			if (IsReadBuffer())
+				return false;
+
+			if (m_BitsRead + size > m_MaxBit)
+				return false;
+
+			if (!IsSizeCalculator())
+				WriteBitsSingle(static_cast<uint8_t*>(m_Data), val, size, m_BitsRead + m_BitOffset);
+			Seek(size);
+			return true;
+		}
+
+		inline bool ReadQword(uint64_t* out, int size)
+		{
+			if (size <= 32)
+				return ReadDword(reinterpret_cast<int*>(out), size);
+
+			return ReadDword(reinterpret_cast<int*>(out), 32) && !ReadDword(reinterpret_cast<int*>(out) + 1, size - 32);
+		}
+
+		inline bool WriteQword(uint64_t value, int size)
+		{
+			if (size <= 32)
+				return WriteDword(static_cast<uint32_t>(value), size);
+
+			int low = (int)(value) & 0xFFFFFFFF;
+			int high = (int)((uint64_t)value >> 32);
+
+			return WriteDword(low, 32) && WriteDword(high, size - 32);
+		}
+
+		inline bool ReadInt64(int64_t* value, int size)
+		{
+			unsigned int last_bit{};
+			uint64_t rest{};
+
+			if (!ReadQword((uint64_t*)&last_bit, 1) || ReadQword(&rest, size - 1))
+				return false;
+
+			*value = ((uint64_t)last_bit << 63) | rest ^ -(int64_t)last_bit;
+			return true;
+		}
+
+		inline bool WriteInt64(int64_t value, int size)
+		{
+			auto last_bit = value >> 63;
+			if (!WriteQword(last_bit, 1) || !WriteQword((uint64_t)value ^ -(__int64)(unsigned int)last_bit, size - 1))
+				return false;
+
+			return true;
+		}
+
+		// unsigned
+		// TODO: signed likely only works for 64 bit values!
+		template<typename T>
+		T Read(int size, bool _signed = false)
+		{
+			static_assert(sizeof(T) <= 8);
+
+			uint64_t data{};
+			int64_t data_signed{};
+			if (_signed)
+				ReadInt64(&data_signed, size);
+			else
+				ReadQword(&data, size);
+
+			if (_signed)
+				return T(data_signed);
+			else
+				return T(data);
+		}
+
+		// unsigned
+		// TODO: signed likely only works for 64 bit values!
+		template<typename T>
+		void Write(T data, int size, bool _signed = false)
+		{
+			static_assert(sizeof(T) <= 8);
+
+			if (_signed)
+				WriteInt64(int64_t(data), size);
+			else
+				WriteQword(uint64_t(data), size);
+		}
+
+		void WriteArray(const void* array, int bits)
+		{
+			if (!IsReadBuffer())
+			{
+				if (!IsSizeCalculator())
+					CopyBits(reinterpret_cast<void*>(reinterpret_cast<std::uint64_t>(m_Data) + (m_BitOffset >> 3)), array, bits, m_BitsRead + (m_BitOffset & 7), 0);
+				Seek(bits);
+			}
+		}
+
+		void WriteArrayBytes(const void* array, int bytes)
+		{
+			WriteArray(array, bytes * 8);
+		}
+
+		void ReadArray(void* array, int bits)
+		{
+			if (!IsReadBuffer())
+				return;
+
+			if (!IsSizeCalculator())
+				CopyBits(array, reinterpret_cast<void*>(reinterpret_cast<std::uint64_t>(m_Data) + (m_BitOffset >> 3)), bits, 0, m_BitsRead + (m_BitOffset & 7));
+			Seek(bits);
+		}
+
+		void ReadArrayBytes(void* array, int bytes)
+		{
+			ReadArray(array, bytes * 8);
+		}
+
+		void WriteString(const char* string, int max_len)
+		{
+			int len = strnlen(string, max_len - 1) + 1;
+			bool extended = len > 127;
+
+			Write<bool>(extended, 1);
+			Write<int>(len, extended ? 15 : 7);
+			WriteArrayBytes(string, len);
+		}
+
+		void ReadString(char* string, int max_len)
+		{
+			auto extended = Read<bool>(1);
+			auto len = Read<int>(extended ? 15 : 7);
+			if (len <= max_len)
+			{
+				ReadArrayBytes(string, len);
+				string[len - 1] = 0;
+			}
+		}
+
+		float ReadFloat(int size, float divisor)
+		{
+			int integer = Read<int>(size);
+
+			float max = (1 << size) - 1;
+			return ((float)integer / max) * divisor;
+		}
+
+		void WriteFloat(int size, float divisor, float value)
+		{
+			float max = (1 << size) - 1;
+			int integer = (int)((value / divisor) * max);
+
+			Write<int>(integer, size);
+		}
+
+		float ReadSignedFloat(int size, float divisor)
+		{
+			int integer = Read<int>(size, true);
+
+			float max = (1 << (size - 1)) - 1;
+			return ((float)integer / max) * divisor;
+		}
+
+		void WriteSignedFloat(int size, float divisor, float value)
+		{
+			float max = (1 << (size - 1)) - 1;
+			int integer = (int)((value / divisor) * max);
+
+			Write<int>(integer, size, true);
+		}
+
+		rage::fvector3 ReadPosition(int size)
+		{
+			rage::fvector3 pos;
+
+			pos.x = ReadSignedFloat(size, 27648.0f);
+			pos.y = ReadSignedFloat(size, 27648.0f);
+			pos.z = ReadFloat(size, 4416.0f) - 1700.0f;
+
+			return pos;
+		}
+
+		void WritePosition(int size, rage::fvector3& pos)
+		{
+			WriteSignedFloat(size, 27648.0f, pos.x);
+			WriteSignedFloat(size, 27648.0f, pos.y);
+			WriteFloat(size, 4416.0f, pos.z + 1700.0f);
+		}
+
+		rage::fvector3 ReadVector3(int size, float divisor)
+		{
+			rage::fvector3 vec;
+
+			vec.x = ReadSignedFloat(size, divisor);
+			vec.y = ReadSignedFloat(size, divisor);
+			vec.z = ReadSignedFloat(size, divisor);
+
+			return vec;
+		}
+
+		void WriteVector3(int size, float divisor, rage::fvector3& vec)
+		{
+			WriteSignedFloat(size, divisor, vec.x);
+			WriteSignedFloat(size, divisor, vec.y);
+			WriteSignedFloat(size, divisor, vec.z);
+		}
+
+		void AlignToByteBoundary()
+		{
+			Seek(((m_BitsRead + 7) >> 3) - m_BitsRead);
+		}
+
+	public:
+		void* m_Data;               //0x0000
+		uint32_t m_BitOffset;       //0x0008
+		uint32_t m_MaxBit;          //0x000C
+		uint32_t m_BitsRead;        //0x0010
+		uint32_t m_CurBit;          //0x0014
+		uint32_t m_HighestBitsRead; //0x0018
+		uint8_t m_FlagBits;         //0x001C
+	};
+}

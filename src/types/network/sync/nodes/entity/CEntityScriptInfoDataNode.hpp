@@ -1,1 +1,11 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L0NHYW1lU2NyaXB0T2JqSW5mby5ocHAiDQoNCnN0cnVjdCBDRW50aXR5U2NyaXB0SW5mb0RhdGFOb2RlIDogQ1N5bmNEYXRhTm9kZUluZnJlcXVlbnQNCnsNCnB1YmxpYzoNCglib29sIG1fSGFzU2NyaXB0SW5mbzsNCglDR2FtZVNjcmlwdE9iakluZm8gbV9TY3JpcHRJbmZvOw0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKENFbnRpdHlTY3JpcHRJbmZvRGF0YU5vZGUpID09IDB4MTE4KTs=
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+#include "types/script/CGameScriptObjInfo.hpp"
+
+struct CEntityScriptInfoDataNode : CSyncDataNodeInfrequent
+{
+public:
+	bool m_HasScriptInfo;
+	CGameScriptObjInfo m_ScriptInfo;
+};
+static_assert(sizeof(CEntityScriptInfoDataNode) == 0x118);

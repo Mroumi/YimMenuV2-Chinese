@@ -1,1 +1,10 @@
-I2luY2x1ZGUgInNjclRocmVhZC5ocHAiDQojaW5jbHVkZSAidHlwZXMvcmFnZS90bHNDb250ZXh0LmhwcCINCg0KbmFtZXNwYWNlIHJhZ2UNCnsNCglyYWdlOjpzY3JUaHJlYWQqIHNjclRocmVhZDo6R2V0UnVubmluZ1RocmVhZCgpDQoJew0KCQlyZXR1cm4gcmFnZTo6dGxzQ29udGV4dDo6R2V0KCktPm1fQ3VycmVudFNjcmlwdFRocmVhZDsNCgl9DQp9
+#include "scrThread.hpp"
+#include "types/rage/tlsContext.hpp"
+
+namespace rage
+{
+	rage::scrThread* scrThread::GetRunningThread()
+	{
+		return rage::tlsContext::Get()->m_CurrentScriptThread;
+	}
+}

@@ -1,1 +1,13 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAibHVhLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgljbGFzcyBMdWFMaWJyYXJ5DQoJew0KCXB1YmxpYzoNCgkJTHVhTGlicmFyeSgpOw0KDQoJCXZpcnR1YWwgdm9pZCBSZWdpc3RlcihsdWFfU3RhdGUqIHN0YXRlKSA9IDA7DQoJfTsNCn0=
+#pragma once
+#include "lua.hpp"
+
+namespace YimMenu
+{
+	class LuaLibrary
+	{
+	public:
+		LuaLibrary();
+
+		virtual void Register(lua_State* state) = 0;
+	};
+}

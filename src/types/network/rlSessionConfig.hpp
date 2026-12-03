@@ -1,1 +1,16 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiTWF0Y2htYWtpbmdBdHRyaWJ1dGVzLmhwcCINCg0KbmFtZXNwYWNlIHJhZ2UNCnsNCgljbGFzcyBybFNlc3Npb25Db25maWcNCgl7DQoJcHVibGljOg0KCQljaGFyIG1fcGFkWzB4NF07ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MDANCgkJaW50IG1fUHVibGljU2xvdHM7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyAweDA0DQoJCWludCBtX1ByaXZhdGVTbG90czsgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gMHgwOA0KCQlNYXRjaG1ha2luZ0F0dHJpYnV0ZXMgbV9NYXRjaG1ha2luZ0F0dHJpYnV0ZXM7IC8vIDB4MEMNCgkJY2hhciBtX3BhZDJbMHgxOF07ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyAweDEwQw0KCX07DQoJc3RhdGljX2Fzc2VydChzaXplb2YocmFnZTo6cmxTZXNzaW9uQ29uZmlnKSA9PSAweDEzMCk7DQp9
+#pragma once
+#include "MatchmakingAttributes.hpp"
+
+namespace rage
+{
+	class rlSessionConfig
+	{
+	public:
+		char m_pad[0x4];                               // 0x00
+		int m_PublicSlots;                             // 0x04
+		int m_PrivateSlots;                            // 0x08
+		MatchmakingAttributes m_MatchmakingAttributes; // 0x0C
+		char m_pad2[0x18];                             // 0x10C
+	};
+	static_assert(sizeof(rage::rlSessionConfig) == 0x130);
+}

@@ -1,1 +1,33 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3N5bmMvQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlLmhwcCINCg0KY2xhc3MgQ1ZlaGljbGVIZWFsdGhEYXRhTm9kZSA6IENTeW5jRGF0YU5vZGVJbmZyZXF1ZW50DQp7DQpwdWJsaWM6DQoJZmxvYXQgbV90aXJlc191bmsxNFsxMF07ICAgICAgICAgICAvLzB4MDBDMA0KCWZsb2F0IG1fdGlyZXNfb3Blbl93aGVlbF9oZWF0WzEwXTsgLy8weDAwRTgNCglib29sIG1fdGlyZXNfYnVyc3RlZFsxMF07ICAgICAgICAgIC8vMHgwMTEwDQoJYm9vbCBtX3RpcmVzX2J1cnN0ZWRfb25fcmltWzEwXTsgICAvLzB4MDExQQ0KCWJvb2wgbV90aXJlc191bmsxMVsxMF07ICAgICAgICAgICAgLy8weDAxMjQNCglib29sIG1fdGlyZXNfdW5rMTJbMTBdOyAgICAgICAgICAgIC8vMHgwMTJFDQoJdWludDY0X3QgbV91bmsyNDsgICAgICAgICAgICAgICAgICAvLzB4MDEzOA0KCWludDMyX3QgbV9lbmdpbmVfaGVhbHRoOyAgICAgICAgICAgLy8weDAxNDANCgl1aW50MzJfdCBtX3BldHJvbF90YW5rX2hlYWx0aDsgICAgIC8vMHgwMTQ0DQoJdWludDMyX3QgbV9udW1fdGlyZXM7ICAgICAgICAgICAgICAvLzB4MDE0OA0KCWJvb2wgbV90aXJlc19maW5lOyAgICAgICAgICAgICAgICAgLy8weDAxNEMNCglib29sIG1fdW5rNzsgICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMTREDQoJY2hhciBwYWRfMDE0RVsxXTsgICAgICAgICAgICAgICAgICAvLzB4MDE0RQ0KCWJvb2wgbV9oZWFsdGhfY2hhbmdlZDsgICAgICAgICAgICAgLy8weDAxNEYNCgl1aW50MzJfdCBtX2hlYWx0aDsgICAgICAgICAgICAgICAgIC8vMHgwMTUwDQoJdWludDMyX3QgbV9ib2R5X2hlYWx0aDsgICAgICAgICAgICAvLzB4MDE1NA0KCXVpbnQzMl90IG1fZGFtYWdlX3dlYXBvbjsgICAgICAgICAgLy8weDAxNTgNCglpbnQxNl90IG1fZGFtYWdlcl9uZXRfaWQ7ICAgICAgICAgIC8vMHgwMTVDDQoJdWludDhfdCBtX3RvdGFsX3JlcGFpcnM7ICAgICAgICAgICAvLzB4MDE1RQ0KCXVpbnQ4X3QgbV91bmsyMTsgICAgICAgICAgICAgICAgICAgLy8weDAxNUYNCglib29sIG1fdW5rMTsgICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMTYwDQoJYm9vbCBtX3VuazI7ICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDE2MQ0KCWJvb2wgbV9ib2R5X2hlYWx0aF9jaGFuZ2VkOyAgICAgICAgLy8weDAxNjINCgl1aW50MzJfdCBtX3BhZDI7ICAgICAgICAgICAgICAgICAgIC8vIDB4MDE2NA0KfTsgLy9TaXplOiAweDAzODANCnN0YXRpY19hc3NlcnQoc2l6ZW9mKENWZWhpY2xlSGVhbHRoRGF0YU5vZGUpID09IDB4MTY4KTs=
+#pragma once
+#include <cstdint>
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CVehicleHealthDataNode : CSyncDataNodeInfrequent
+{
+public:
+	float m_tires_unk14[10];           //0x00C0
+	float m_tires_open_wheel_heat[10]; //0x00E8
+	bool m_tires_bursted[10];          //0x0110
+	bool m_tires_bursted_on_rim[10];   //0x011A
+	bool m_tires_unk11[10];            //0x0124
+	bool m_tires_unk12[10];            //0x012E
+	uint64_t m_unk24;                  //0x0138
+	int32_t m_engine_health;           //0x0140
+	uint32_t m_petrol_tank_health;     //0x0144
+	uint32_t m_num_tires;              //0x0148
+	bool m_tires_fine;                 //0x014C
+	bool m_unk7;                       //0x014D
+	char pad_014E[1];                  //0x014E
+	bool m_health_changed;             //0x014F
+	uint32_t m_health;                 //0x0150
+	uint32_t m_body_health;            //0x0154
+	uint32_t m_damage_weapon;          //0x0158
+	int16_t m_damager_net_id;          //0x015C
+	uint8_t m_total_repairs;           //0x015E
+	uint8_t m_unk21;                   //0x015F
+	bool m_unk1;                       //0x0160
+	bool m_unk2;                       //0x0161
+	bool m_body_health_changed;        //0x0162
+	uint32_t m_pad2;                   // 0x0164
+}; //Size: 0x0380
+static_assert(sizeof(CVehicleHealthDataNode) == 0x168);

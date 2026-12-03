@@ -1,1 +1,348 @@
-I2luY2x1ZGUgIlNjcmlwdHMuaHBwIg0KI2luY2x1ZGUgImNvcmUvYmFja2VuZC9TY3JpcHRNZ3IuaHBwIg0KI2luY2x1ZGUgImdhbWUvcG9pbnRlcnMvUG9pbnRlcnMuaHBwIg0KI2luY2x1ZGUgInR5cGVzL3JhZ2UvYXRBcnJheS5ocHAiDQojaW5jbHVkZSAidHlwZXMvcmFnZS90bHNDb250ZXh0LmhwcCINCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvR3RhVGhyZWFkLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvc2NyUHJvZ3JhbS5ocHAiDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L0NHYW1lU2NyaXB0SGFuZGxlci5ocHAiDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L0NHYW1lU2NyaXB0SGFuZGxlck5ldENvbXBvbmVudC5ocHAiDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L0NHYW1lU2NyaXB0SWQuaHBwIg0KI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9nbG9iYWxzL0dsb2JhbFBsYXllckJELmhwcCINCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvZ2xvYmFscy9HUEJEX0ZNXzMuaHBwIg0KI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9nbG9iYWxzL0xhdW5jaGVyU2VydmVyRGF0YS5ocHAiDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L2xvY2Fscy9MYXVuY2hlckNsaWVudERhdGEuaHBwIg0KI2luY2x1ZGUgImdhbWUvZ3RhL05hdGl2ZXMuaHBwIg0KI2luY2x1ZGUgImdhbWUvZ3RhL1BhY2tldC5ocHAiDQojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1BsYXllcnMuaHBwIg0KI2luY2x1ZGUgImdhbWUvYmFja2VuZC9TZWxmLmhwcCINCiNpbmNsdWRlICJjb3JlL21lbW9yeS9QYXR0ZXJuLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9kYXRhL0xhdW5jaGVyU2NyaXB0cy5ocHAiDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L1NjcmlwdEV2ZW50LmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRHbG9iYWwuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudTo6U2NyaXB0cw0Kew0KCWludCBTdGFydFNjcmlwdChqb2FhdF90IGhhc2gsIGVTdGFja1NpemVzIHN0YWNrU2l6ZSwgdm9pZCogYXJncywgaW50IGFyZ0NvdW50KQ0KCXsNCgkJaWYgKCFTQ1JJUFQ6OkRPRVNfU0NSSVBUX1dJVEhfTkFNRV9IQVNIX0VYSVNUKGhhc2gpKQ0KCQkJcmV0dXJuIDA7DQoNCgkJaWYgKFNDUklQVDo6R0VUX05VTUJFUl9PRl9USFJFQURTX1JVTk5JTkdfVEhFX1NDUklQVF9XSVRIX1RISVNfSEFTSChoYXNoKSA+IDApDQoJCQlyZXR1cm4gRmluZFNjcmlwdFRocmVhZChoYXNoKS0+bV9Db250ZXh0Lm1fVGhyZWFkSWQ7DQoNCgkJZm9yIChpbnQgaSA9IDA7ICFTQ1JJUFQ6OkhBU19TQ1JJUFRfV0lUSF9OQU1FX0hBU0hfTE9BREVEKGhhc2gpOyBpKyspDQoJCXsNCgkJCVNDUklQVDo6UkVRVUVTVF9TQ1JJUFRfV0lUSF9OQU1FX0hBU0goaGFzaCk7DQoJCQlTY3JpcHRNZ3I6OllpZWxkKCk7DQoNCgkJCWlmIChpID4gMzApDQoJCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlpbnQgaWQgPSAwOw0KCQlpZiAoYXJncyAmJiBhcmdDb3VudCA+IDApDQoJCXsNCgkJCWlkID0gQlVJTFRJTjo6U1RBUlRfTkVXX1NDUklQVF9XSVRIX05BTUVfSEFTSF9BTkRfQVJHUyhoYXNoLCBhcmdzLCBhcmdDb3VudCwgc3RhdGljX2Nhc3Q8aW50PihzdGFja1NpemUpKTsNCgkJfQ0KCQllbHNlDQoJCXsNCgkJCWlkID0gQlVJTFRJTjo6U1RBUlRfTkVXX1NDUklQVF9XSVRIX05BTUVfSEFTSChoYXNoLCBzdGF0aWNfY2FzdDxpbnQ+KHN0YWNrU2l6ZSkpOw0KCQl9DQoNCgkJU0NSSVBUOjpTRVRfU0NSSVBUX1dJVEhfTkFNRV9IQVNIX0FTX05PX0xPTkdFUl9ORUVERUQoaGFzaCk7DQoJCXJldHVybiBpZDsNCgl9DQoNCglib29sIElzU2NyaXB0QWN0aXZlKGpvYWF0X3QgaGFzaCkNCgl7DQoJCWlmIChhdXRvIHByb2dyYW0gPSBGaW5kU2NyaXB0UHJvZ3JhbShoYXNoKSkNCgkJCXJldHVybiAocHJvZ3JhbS0+bV9SZWZDb3VudCAtIDEpID4gMDsNCg0KCQlyZXR1cm4gZmFsc2U7DQoJfQ0KDQoJcmFnZTo6c2NyVGhyZWFkKiBGaW5kU2NyaXB0VGhyZWFkKGpvYWF0X3QgaGFzaCkNCgl7DQoJCWZvciAoYXV0byYgdGhyZWFkIDogKlBvaW50ZXJzLlNjcmlwdFRocmVhZHMpDQoJCXsNCgkJCWlmICh0aHJlYWQgJiYgdGhyZWFkLT5tX0NvbnRleHQubV9UaHJlYWRJZCAmJiB0aHJlYWQtPm1fU2NyaXB0SGFzaCA9PSBoYXNoKQ0KCQkJew0KCQkJCXJldHVybiB0aHJlYWQ7DQoJCQl9DQoJCX0NCg0KCQlyZXR1cm4gbnVsbHB0cjsNCgl9DQoNCglyYWdlOjpzY3JUaHJlYWQqIEZpbmRTY3JpcHRUaHJlYWRCeUlEKHN0ZDo6dWludDMyX3QgaWQpDQoJew0KCQlmb3IgKGF1dG8mIHRocmVhZCA6ICpQb2ludGVycy5TY3JpcHRUaHJlYWRzKQ0KCQl7DQoJCQlpZiAodGhyZWFkICYmIHRocmVhZC0+bV9Db250ZXh0Lm1fVGhyZWFkSWQgPT0gaWQpDQoJCQl7DQoJCQkJcmV0dXJuIHRocmVhZDsNCgkJCX0NCgkJfQ0KDQoJCXJldHVybiBudWxscHRyOw0KCX0NCg0KCXJhZ2U6OnNjclByb2dyYW0qIEZpbmRTY3JpcHRQcm9ncmFtKGpvYWF0X3QgaGFzaCkNCgl7DQoJCWZvciAoaW50IGkgPSAwOyBpIDwgMTc2OyBpKyspDQoJCXsNCgkJCWlmIChQb2ludGVycy5TY3JpcHRQcm9ncmFtc1tpXSAmJiBQb2ludGVycy5TY3JpcHRQcm9ncmFtc1tpXS0+bV9OYW1lSGFzaCA9PSBoYXNoKQ0KCQkJCXJldHVybiBQb2ludGVycy5TY3JpcHRQcm9ncmFtc1tpXTsNCgkJfQ0KDQoJCXJldHVybiBudWxscHRyOw0KCX0NCg0KCXZvaWQgUnVuQXNTY3JpcHQocmFnZTo6c2NyVGhyZWFkKiB0aHJlYWQsIHN0ZDo6ZnVuY3Rpb248dm9pZCgpPiBjYWxsYmFjaykNCgl7DQoJCWF1dG8gb2dfdGhyZWFkID0gcmFnZTo6dGxzQ29udGV4dDo6R2V0KCktPm1fQ3VycmVudFNjcmlwdFRocmVhZDsNCgkJYXV0byBvZ19ydW5uaW5nX2luX3NjcnRocmVhZCA9IHJhZ2U6OnRsc0NvbnRleHQ6OkdldCgpLT5tX1NjcmlwdFRocmVhZEFjdGl2ZTsNCgkJcmFnZTo6dGxzQ29udGV4dDo6R2V0KCktPm1fQ3VycmVudFNjcmlwdFRocmVhZCA9IHRocmVhZDsNCgkJcmFnZTo6dGxzQ29udGV4dDo6R2V0KCktPm1fU2NyaXB0VGhyZWFkQWN0aXZlID0gdHJ1ZTsNCgkJY2FsbGJhY2soKTsNCgkJcmFnZTo6dGxzQ29udGV4dDo6R2V0KCktPm1fU2NyaXB0VGhyZWFkQWN0aXZlID0gb2dfcnVubmluZ19pbl9zY3J0aHJlYWQ7DQoJCXJhZ2U6OnRsc0NvbnRleHQ6OkdldCgpLT5tX0N1cnJlbnRTY3JpcHRUaHJlYWQgPSBvZ190aHJlYWQ7DQoJfQ0KDQoJdm9pZCBSdW5XaXRoU3Bvb2ZlZFRocmVhZE5hbWUoc3RkOjp1aW50MzJfdCBuYW1lLCBzdGQ6OmZ1bmN0aW9uPHZvaWQoKT4gY2FsbGJhY2spDQoJew0KCQlpZiAoYXV0byB0aHJlYWQgPSByZWludGVycHJldF9jYXN0PEd0YVRocmVhZCo+KHJhZ2U6OnRsc0NvbnRleHQ6OkdldCgpLT5tX0N1cnJlbnRTY3JpcHRUaHJlYWQpKQ0KCQl7DQoJCQlhdXRvIGhhc2hfMSA9IHRocmVhZC0+bV9Db250ZXh0Lm1fU2NyaXB0SGFzaDsNCgkJCWF1dG8gaGFzaF8yID0gdGhyZWFkLT5tX1NjcmlwdEhhc2g7DQoJCQlhdXRvIGhhc2hfMyA9IHRocmVhZC0+bV9TY3JpcHRIYXNoMjsNCgkJCXN0ZDo6b3B0aW9uYWw8c3RkOjp1aW50MzJfdD4gaGFzaF80Ow0KCQkJaWYgKGF1dG8gaGFuZGxlciA9IHRocmVhZC0+bV9TY3JpcHRIYW5kbGVyKQ0KCQkJCWhhc2hfNCA9IGhhbmRsZXItPkdldElkKCktPm1fSGFzaDsNCg0KCQkJdGhyZWFkLT5tX0NvbnRleHQubV9TY3JpcHRIYXNoID0gbmFtZTsNCgkJCXRocmVhZC0+bV9TY3JpcHRIYXNoID0gbmFtZTsNCgkJCXRocmVhZC0+bV9TY3JpcHRIYXNoMiA9IG5hbWU7DQoJCQlpZiAoaGFzaF80KQ0KCQkJCXRocmVhZC0+bV9TY3JpcHRIYW5kbGVyLT5HZXRJZCgpLT5tX0hhc2ggPSBuYW1lOw0KDQoJCQljYWxsYmFjaygpOw0KDQoJCQl0aHJlYWQtPm1fQ29udGV4dC5tX1NjcmlwdEhhc2ggPSBoYXNoXzE7DQoJCQl0aHJlYWQtPm1fU2NyaXB0SGFzaCA9IGhhc2hfMjsNCgkJCXRocmVhZC0+bV9TY3JpcHRIYXNoMiA9IGhhc2hfMzsNCgkJCWlmIChoYXNoXzQpDQoJCQkJdGhyZWFkLT5tX1NjcmlwdEhhbmRsZXItPkdldElkKCktPm1fSGFzaCA9ICpoYXNoXzQ7DQoJCX0NCgl9DQoNCgkvLyB3ZSBuZWVkIHRoaXMgYmVjYXVzZSBtb2RpZnlpbmcgcGxheWVyIGJyb2FkY2FzdCBkYXRhIGJlZm9yZSB0aGV5IGFyZSByZWdpc3RlcmVkIGNhdXNlcyB0aGUgZGVmYXVsdCB2YWx1ZXMgKHdoZW4gYSBuZXcgcGxheWVyIGpvaW5zKSB0byBiZSBjaGFuZ2VkIGFzIHdlbGwNCglib29sIFNhZmVUb01vZGlmeUZyZWVtb2RlQnJvYWRjYXN0R2xvYmFscygpDQoJew0KCQlpZiAoISpQb2ludGVycy5Jc1Nlc3Npb25TdGFydGVkKQ0KCQkJcmV0dXJuIGZhbHNlOw0KDQoJCWlmICghRmluZFNjcmlwdFRocmVhZCgiZnJlZW1vZGUiX0opKQ0KCQkJcmV0dXJuIGZhbHNlOw0KDQoJCWlmIChhdXRvIGdwYmQgPSBHbG9iYWxQbGF5ZXJCRDo6R2V0KCkpDQoJCXsNCgkJCXJldHVybiBncGJkLT5FbnRyaWVzW1NlbGY6OkdldFBsYXllcigpLkdldElkKCldLkZyZWVtb2RlU3RhdGUgPT0gZUZyZWVtb2RlU3RhdGU6OlJVTk5JTkc7DQoJCX0NCg0KCQlyZXR1cm4gZmFsc2U7DQoJfQ0KDQoJc3RkOjpvcHRpb25hbDxzdGQ6OnVpbnQzMl90PiBHZXRDb2RlTG9jYXRpb25CeVBhdHRlcm4ocmFnZTo6c2NyUHJvZ3JhbSogcHJvZ3JhbSwgU2ltcGxlUGF0dGVybiBwYXR0ZXJuKQ0KCXsNCgkJdWludDMyX3QgY29kZVNpemUgPSBwcm9ncmFtLT5tX0NvZGVTaXplOw0KCQlmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgKGNvZGVTaXplIC0gcGF0dGVybi5tX0J5dGVzLnNpemUoKSk7IGkrKykNCgkJew0KCQkJZm9yICh1aW50MzJfdCBqID0gMDsgaiA8IHBhdHRlcm4ubV9CeXRlcy5zaXplKCk7IGorKykNCgkJCQlpZiAocGF0dGVybi5tX0J5dGVzW2pdLmhhc192YWx1ZSgpKQ0KCQkJCQlpZiAocGF0dGVybi5tX0J5dGVzW2pdLnZhbHVlKCkgIT0gKnByb2dyYW0tPkdldENvZGVBZGRyZXNzKGkgKyBqKSkNCgkJCQkJCWdvdG8gaW5jb3JyZWN0Ow0KDQoJCQlyZXR1cm4gaTsNCgkJaW5jb3JyZWN0Og0KCQkJY29udGludWU7DQoJCX0NCg0KCQlyZXR1cm4gc3RkOjpudWxsb3B0Ow0KCX0NCg0KCXZvaWQgRm9yY2VTY3JpcHRIb3N0KHJhZ2U6OnNjclRocmVhZCogdGhyZWFkKQ0KCXsNCgkJaWYgKGF1dG8gbmV0X2NvbXBvbmVudCA9IHJlaW50ZXJwcmV0X2Nhc3Q8R3RhVGhyZWFkKj4odGhyZWFkKS0+bV9OZXRDb21wb25lbnQpDQoJCXsNCgkJCWlmIChuZXRfY29tcG9uZW50LT5Jc0xvY2FsUGxheWVySG9zdCgpKQ0KCQkJCXJldHVybjsNCg0KCQkJbmV0X2NvbXBvbmVudC0+RG9Ib3N0TWlncmF0aW9uKFNlbGY6OkdldFBsYXllcigpLkdldEhhbmRsZSgpLCBuZXRfY29tcG9uZW50LT5tX0hvc3RUb2tlbiArIDEsIGZhbHNlKTsNCg0KCQkJUGFja2V0IHBrdDsNCgkJCXBrdC5Xcml0ZU1lc3NhZ2VIZWFkZXIocmFnZTo6bmV0TWVzc2FnZTo6VHlwZTo6U2NyaXB0VmVyaWZ5SG9zdEFjayk7DQoJCQluZXRfY29tcG9uZW50LT5tX1NjcmlwdEhhbmRsZXItPkdldElkKCktPlNlcmlhbGl6ZSgmcGt0LkdldEJ1ZmZlcigpKTsNCgkJCXBrdC5HZXRCdWZmZXIoKS5Xcml0ZTxib29sPih0cnVlLCAxKTsNCgkJCXBrdC5HZXRCdWZmZXIoKS5Xcml0ZTxib29sPih0cnVlLCAxKTsNCgkJCXBrdC5HZXRCdWZmZXIoKS5Xcml0ZTxzdGQ6OnVpbnQxNl90PihuZXRfY29tcG9uZW50LT5tX0hvc3RUb2tlbiwgMTYpOw0KDQoJCQlmb3IgKGF1dG8mIHBsYXllciA6IFBsYXllcnM6OkdldFBsYXllcnMoKSkNCgkJCQlpZiAoIXBsYXllci5zZWNvbmQuSXNMb2NhbCgpKQ0KCQkJCQlwa3QuU2VuZChwbGF5ZXIuc2Vjb25kLkdldE1lc3NhZ2VJZCgpKTsNCgkJfQ0KCX0NCg0KCXN0ZDo6b3B0aW9uYWw8aW50PiBHZXRMYXVuY2hlckluZGV4RnJvbVNjcmlwdChqb2FhdF90IGhhc2gpDQoJew0KCQlmb3IgKGludCBpID0gMDsgaSA8IGdfTGF1bmNoZXJTY3JpcHRzLnNpemUoKTsgaSsrKQ0KCQkJaWYgKGdfTGF1bmNoZXJTY3JpcHRzW2ldID09IGhhc2gpDQoJCQkJcmV0dXJuIGk7DQoNCgkJcmV0dXJuIHN0ZDo6bnVsbG9wdDsNCgl9DQoNCgl2b2lkIFN0YXJ0TGF1bmNoZXJTY3JpcHQoam9hYXRfdCBoYXNoKQ0KCXsNCgkJYXV0byBpbmRleCA9IEdldExhdW5jaGVySW5kZXhGcm9tU2NyaXB0KGhhc2gpOw0KDQoJCWlmICghaW5kZXgpDQoJCQlyZXR1cm47DQoNCgkJc3RhdGljIGF1dG8gYXRMZWFzdE9uZVBsYXllckluU3RhdGUgPSBbXShHdGFUaHJlYWQqIGxhdW5jaGVyLCBlTGF1bmNoZXJTdGF0ZSBzdGF0ZSkgLT4gYm9vbCB7DQoJCQlib29sIHNldCA9IGZhbHNlOw0KDQoJCQlpZiAoIWxhdW5jaGVyLT5tX05ldENvbXBvbmVudCkNCgkJCQlyZXR1cm4gZmFsc2U7DQoNCgkJCWZvciAoYXV0byYgW18sIHBseXJdIDogUGxheWVyczo6R2V0UGxheWVycygpKQ0KCQkJew0KCQkJCWlmIChsYXVuY2hlci0+bV9OZXRDb21wb25lbnQtPklzUGFydGljaXBhbnQocGx5ci5HZXRJZCgpKSkNCgkJCQl7DQoJCQkJCWlmIChMYXVuY2hlckNsaWVudERhdGE6OkdldChsYXVuY2hlciktPkVudHJpZXNbcGx5ci5HZXRJZCgpXS5MYXVuY2hlclN0YXRlID09IHN0YXRlKQ0KCQkJCQl7DQoJCQkJCQlzZXQgPSB0cnVlOw0KCQkJCQkJYnJlYWs7DQoJCQkJCX0NCgkJCQl9DQoJCQl9DQoNCgkJCXJldHVybiBzZXQ7DQoJCX07DQoNCgkJLy8gMSkgR2V0IGxhdW5jaGVyDQoJCWlmIChhdXRvIGxhdW5jaGVyID0gcmVpbnRlcnByZXRfY2FzdDxHdGFUaHJlYWQqPihGaW5kU2NyaXB0VGhyZWFkKCJhbV9sYXVuY2hlciJfSikpOyBsYXVuY2hlciAmJiBsYXVuY2hlci0+bV9OZXRDb21wb25lbnQpDQoJCXsNCgkJCS8vIDIpIEZvcmNlIGhvc3Qgb2YgbGF1bmNoZXINCgkJCWlmICghbGF1bmNoZXItPm1fTmV0Q29tcG9uZW50LT5Jc0xvY2FsUGxheWVySG9zdCgpKQ0KCQkJew0KCQkJCUZvcmNlU2NyaXB0SG9zdChsYXVuY2hlcik7DQoJCQkJU2NyaXB0TWdyOjpZaWVsZCg0MDBtcyk7DQoJCQl9DQoJCQkNCgkJCWxhdW5jaGVyLT5tX0NvbnRleHQubV9TdGF0ZSA9IHJhZ2U6OnNjclRocmVhZDo6U3RhdGU6OlBBVVNFRDsNCg0KCQkJYXV0byBzZXJ2ZXJEYXRhID0gTGF1bmNoZXJTZXJ2ZXJEYXRhOjpHZXQoKTsNCg0KCQkJLy8gMykgUmVtb3ZlIHBsYXllcnMgZnJvbSB0aGF0IGFubm95aW5nIHdhaXRpbmcgc3RhZ2UNCgkJCWlmIChhdExlYXN0T25lUGxheWVySW5TdGF0ZShsYXVuY2hlciwgZUxhdW5jaGVyU3RhdGU6OldBSVRfRk9SX0FDSykpDQoJCQl7DQoJCQkJZm9yIChpbnQgaSA9IDA7IGF0TGVhc3RPbmVQbGF5ZXJJblN0YXRlKGxhdW5jaGVyLCBlTGF1bmNoZXJTdGF0ZTo6V0FJVF9GT1JfQUNLKTsgaSsrKQ0KCQkJCXsNCgkJCQkJaWYgKGkgPiAyMDApDQoJCQkJCQlicmVhazsgLy8gM0YpIFRpbWVvdXQNCg0KCQkJCQlzZXJ2ZXJEYXRhLT5DdXJyZW50U2NyaXB0LkxhdW5jaGVySW5kZXggPSAwOw0KCQkJCQlzZXJ2ZXJEYXRhLT5MYXVuY2hlclN0YXRlID0gZUxhdW5jaGVyU3RhdGU6OlNUQVJUX1NDUklQVDsNCgkJCQkJU2NyaXB0TWdyOjpZaWVsZCgxMG1zKTsNCgkJCQl9DQoJCQl9IC8vIFN0YXRlIHNob3VsZCBub3cgYmUgNiBvciAwDQoNCgkJCS8vIDQpIENoZWNrIGlmIGEgc2NyaXB0IGlzIGFscmVhZHkgYmVpbmcgZXhlY3V0ZWQsIGFuZCB1bnN0dWNrIGZyb20gdGhhdCBzdGF0ZSBpZiBzbw0KCQkJaWYgKGF0TGVhc3RPbmVQbGF5ZXJJblN0YXRlKGxhdW5jaGVyLCBlTGF1bmNoZXJTdGF0ZTo6U1RBUlRfU0NSSVBUKSkNCgkJCXsNCgkJCQlmb3IgKGludCBpID0gMDsgYXRMZWFzdE9uZVBsYXllckluU3RhdGUobGF1bmNoZXIsIGVMYXVuY2hlclN0YXRlOjpTVEFSVF9TQ1JJUFQpOyBpKyspDQoJCQkJew0KCQkJCQlpZiAoaSA+IDIwMCkNCgkJCQkJCWJyZWFrOyAvLyA0RikgVGltZW91dA0KDQoJCQkJCXNlcnZlckRhdGEtPkN1cnJlbnRTY3JpcHQuTGF1bmNoZXJJbmRleCA9IDA7DQoJCQkJCXNlcnZlckRhdGEtPkxhdW5jaGVyU3RhdGUgPSBlTGF1bmNoZXJTdGF0ZTo6V0FJVF9GT1JfVEVSTUlOQVRJT047DQoJCQkJCVNjcmlwdE1ncjo6WWllbGQoMTBtcyk7DQoJCQkJfQ0KCQkJfSAvLyBTdGF0ZSBzaG91bGQgbm93IGJlIDcgb3IgMA0KDQoJCQkvLyA1KSBHZXQgZXZlcnlvbmUgb3V0IG9mIHN0YXRlIDcNCgkJCWlmIChhdExlYXN0T25lUGxheWVySW5TdGF0ZShsYXVuY2hlciwgZUxhdW5jaGVyU3RhdGU6OldBSVRfRk9SX1RFUk1JTkFUSU9OKSkNCgkJCXsNCgkJCQlmb3IgKGludCBpID0gMDsgYXRMZWFzdE9uZVBsYXllckluU3RhdGUobGF1bmNoZXIsIGVMYXVuY2hlclN0YXRlOjpXQUlUX0ZPUl9URVJNSU5BVElPTik7IGkrKykNCgkJCQl7DQoJCQkJCWlmIChpID4gMjAwKQ0KCQkJCQkJYnJlYWs7IC8vIDVGKSBUaW1lb3V0DQoNCgkJCQkJc2VydmVyRGF0YS0+TGF1bmNoZXJTdGF0ZSA9IGVMYXVuY2hlclN0YXRlOjpFTVBUWTsNCgkJCQkJU2NyaXB0TWdyOjpZaWVsZCgxMG1zKTsNCgkJCQl9DQoJCQl9IC8vIFN0YXRlIHNob3VsZCBub3cgYmUgMA0KDQoJCQkvLyA2KSBBY3R1YWxseSBnZXQgdGhlIHNjcmlwdCB0byBzdGFydA0KCQkJc2VydmVyRGF0YS0+RmxhZ3MuU2V0KGVMYXVuY2hlckZsYWdzOjpSVU5fSU1NRURJQVRFTFkpOw0KCQkJc2VydmVyRGF0YS0+Q3VycmVudFNjcmlwdC5FdmVudEluZGV4ID0gMDsNCgkJCXNlcnZlckRhdGEtPkN1cnJlbnRTY3JpcHQuTGF1bmNoZXJJbmRleCA9ICppbmRleDsNCgkJCXNlcnZlckRhdGEtPkN1cnJlbnRTY3JpcHQuVGVybWluYXRlZCA9IGZhbHNlOw0KCQkJc2VydmVyRGF0YS0+TGF1bmNoZXJTdGF0ZSA9IGVMYXVuY2hlclN0YXRlOjpTVEFSVF9TQ1JJUFQ7DQoJCQlMYXVuY2hlckNsaWVudERhdGE6OkdldChsYXVuY2hlciktPkVudHJpZXNbU2VsZjo6R2V0UGxheWVyKCkuR2V0SWQoKV0uTGF1bmNoZXJTdGF0ZSA9IGVMYXVuY2hlclN0YXRlOjpTVEFSVF9TQ1JJUFQ7DQoNCgkJCWxhdW5jaGVyLT5tX0NvbnRleHQubV9TdGF0ZSA9IHJhZ2U6OnNjclRocmVhZDo6U3RhdGU6OlJVTk5JTkc7DQoJCX0NCgl9DQoNCgl2b2lkIEZvcmNlU2NyaXB0T25QbGF5ZXIoam9hYXRfdCBoYXNoLCBpbnQgYml0cykNCgl7DQoJCWF1dG8gaW5kZXggPSBHZXRMYXVuY2hlckluZGV4RnJvbVNjcmlwdChoYXNoKTsNCg0KCQlpZiAoIWluZGV4KQ0KCQkJcmV0dXJuOw0KDQoJCWludCByYW5kb21faW50ID0gdGltZSgwKSBeIC0qaW5kZXg7DQoNCgkJTVBfU0NSSVBUX0RBVEEgZGF0YXt9Ow0KCQlkYXRhLk1pc3Npb25JbmRleCA9ICppbmRleDsNCgkJc3RyY3B5KGRhdGEuQ2xvdWRGaWxlTmFtZS5EYXRhLCAiMCIpOw0KCQlkYXRhLkluc3RhbmNlSWQgPSAtMTsNCgkJZGF0YS5VbmlxdWVJZCA9IHJhbmRvbV9pbnQ7DQoJCWRhdGEuR2VuZXJpY0ludCA9IDA7DQoNCgkJU0NSSVBUX0VWRU5UX0ZPUkNFX1BMQVlFUl9PTl9NSVNTSU9OIGV2ZW50Ow0KCQlldmVudC5TY3JpcHREYXRhID0gZGF0YTsNCgkJZXZlbnQuRmxhZ3MgPSAwOw0KCQlldmVudC5SZXBsYXlQcm90ZWN0aW9uVmFsdWUgPSBHUEJEX0ZNXzM6OkdldCgpLT5FbnRyaWVzW1NlbGY6OkdldFBsYXllcigpLkdldElkKCldLlNjcmlwdEV2ZW50UmVwbGF5UHJvdGVjdGlvbkNvdW50ZXI7DQoJCWV2ZW50LlBBRF8wMDI2ID0gcmFuZG9tX2ludCBeIDkxNzM5MTU4MyBeIHJhbmQoKTsNCg0KCQkvLyB3ZSBuZWVkIHRvIFJFQUxMWSBtYWtlIHN1cmUgd2UncmUgZ2V0dGluZyBhbiB1bmlxdWUgcmFuZG9tIG51bWJlciBzaW5jZSB0aGUgc2NyaXB0IGNoZWNrcyBpdCBhZ2FpbnN0IHRoZSBsYXN0IGZpdmUgZXZlbnRzIHNlbnQNCgkJYXV0byYgcmFuZF9pbnRfMiA9IGV2ZW50LkdldEV2ZW50SW5kZXgoKTsNCgkJcmFuZF9pbnRfMiBePSAocmFuZG9tX2ludCBeIC0yMDI0NzkxNDAxKTsgLy8gVE9ETzogdGhpcyBpcyBhIHByZXR0eSBnaGV0dG8gd2F5IHRvIGNyZWF0ZSByYW5kb20gbnVtYmVycw0KCQlyYW5kX2ludF8yIF49IChyYW5kb21faW50IF4gOTE3MzkxNTgzKTsNCg0KCQlhdXRvIGJ5cGFzc19nbG9iYWwgPSBTY3JpcHRHbG9iYWwoMTk5MTM4Nik7IC8vIHRoaXMgZ2xvYmFsIHdpbGwgYnlwYXNzIHRoZSBuZXcgY2hlY2tzIGFkZGVkIHRoaXMgdXBkYXRlDQoJCWF1dG8gb2xkX3ZhbCA9ICpieXBhc3NfZ2xvYmFsLkFzPGludCo+KCk7DQoJCSpieXBhc3NfZ2xvYmFsLkFzPGludCo+KCkgPSByYW5kX2ludF8yIF4gcmFuZCgpIF4gdGltZSgwKTsNCgkJDQoJCWV2ZW50LlNldFBsYXllckJpdHMoYml0cyk7DQoJCWV2ZW50LlNlbmQoKTsNCg0KCQlmb3IgKGludCBpID0gMDsgaSA8IDI7IGkrKykNCgkJew0KCQkJU0NSSVBUX0VWRU5UX0ZPUkNFX1BMQVlFUl9PTl9NSVNTSU9OX1NFUlZFUl9BQ0sgYWNrOyAvLyBub3Qgc3RyaWN0bHkgbmVjZXNzYXJ5IGJ1dCBzdGlsbCB1c2VmdWwNCgkJCWFjay5TY3JpcHREYXRhID0gZGF0YTsNCgkJCWFjay5TZXRQbGF5ZXJCaXRzKGJpdHMpOw0KCQkJYWNrLlNlbmQoKTsNCg0KCQkJU2NyaXB0TWdyOjpZaWVsZCgyMG1zKTsNCgkJfQ0KDQoJCS8vIHJlc3RvcmUgZ2xvYmFsIGp1c3QgaW4gY2FzZQ0KCQkqYnlwYXNzX2dsb2JhbC5BczxpbnQqPigpID0gb2xkX3ZhbDsNCgl9DQp9
+#include "Scripts.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/rage/atArray.hpp"
+#include "types/rage/tlsContext.hpp"
+#include "types/script/GtaThread.hpp"
+#include "types/script/scrProgram.hpp"
+#include "types/script/CGameScriptHandler.hpp"
+#include "types/script/CGameScriptHandlerNetComponent.hpp"
+#include "types/script/CGameScriptId.hpp"
+#include "types/script/globals/GlobalPlayerBD.hpp"
+#include "types/script/globals/GPBD_FM_3.hpp"
+#include "types/script/globals/LauncherServerData.hpp"
+#include "types/script/locals/LauncherClientData.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/gta/Packet.hpp"
+#include "game/backend/Players.hpp"
+#include "game/backend/Self.hpp"
+#include "core/memory/Pattern.hpp"
+#include "game/gta/data/LauncherScripts.hpp"
+#include "types/script/ScriptEvent.hpp"
+#include "game/gta/ScriptGlobal.hpp"
+
+namespace YimMenu::Scripts
+{
+	int StartScript(joaat_t hash, eStackSizes stackSize, void* args, int argCount)
+	{
+		if (!SCRIPT::DOES_SCRIPT_WITH_NAME_HASH_EXIST(hash))
+			return 0;
+
+		if (SCRIPT::GET_NUMBER_OF_THREADS_RUNNING_THE_SCRIPT_WITH_THIS_HASH(hash) > 0)
+			return FindScriptThread(hash)->m_Context.m_ThreadId;
+
+		for (int i = 0; !SCRIPT::HAS_SCRIPT_WITH_NAME_HASH_LOADED(hash); i++)
+		{
+			SCRIPT::REQUEST_SCRIPT_WITH_NAME_HASH(hash);
+			ScriptMgr::Yield();
+
+			if (i > 30)
+				return 0;
+		}
+
+		int id = 0;
+		if (args && argCount > 0)
+		{
+			id = BUILTIN::START_NEW_SCRIPT_WITH_NAME_HASH_AND_ARGS(hash, args, argCount, static_cast<int>(stackSize));
+		}
+		else
+		{
+			id = BUILTIN::START_NEW_SCRIPT_WITH_NAME_HASH(hash, static_cast<int>(stackSize));
+		}
+
+		SCRIPT::SET_SCRIPT_WITH_NAME_HASH_AS_NO_LONGER_NEEDED(hash);
+		return id;
+	}
+
+	bool IsScriptActive(joaat_t hash)
+	{
+		if (auto program = FindScriptProgram(hash))
+			return (program->m_RefCount - 1) > 0;
+
+		return false;
+	}
+
+	rage::scrThread* FindScriptThread(joaat_t hash)
+	{
+		for (auto& thread : *Pointers.ScriptThreads)
+		{
+			if (thread && thread->m_Context.m_ThreadId && thread->m_ScriptHash == hash)
+			{
+				return thread;
+			}
+		}
+
+		return nullptr;
+	}
+
+	rage::scrThread* FindScriptThreadByID(std::uint32_t id)
+	{
+		for (auto& thread : *Pointers.ScriptThreads)
+		{
+			if (thread && thread->m_Context.m_ThreadId == id)
+			{
+				return thread;
+			}
+		}
+
+		return nullptr;
+	}
+
+	rage::scrProgram* FindScriptProgram(joaat_t hash)
+	{
+		for (int i = 0; i < 176; i++)
+		{
+			if (Pointers.ScriptPrograms[i] && Pointers.ScriptPrograms[i]->m_NameHash == hash)
+				return Pointers.ScriptPrograms[i];
+		}
+
+		return nullptr;
+	}
+
+	void RunAsScript(rage::scrThread* thread, std::function<void()> callback)
+	{
+		auto og_thread = rage::tlsContext::Get()->m_CurrentScriptThread;
+		auto og_running_in_scrthread = rage::tlsContext::Get()->m_ScriptThreadActive;
+		rage::tlsContext::Get()->m_CurrentScriptThread = thread;
+		rage::tlsContext::Get()->m_ScriptThreadActive = true;
+		callback();
+		rage::tlsContext::Get()->m_ScriptThreadActive = og_running_in_scrthread;
+		rage::tlsContext::Get()->m_CurrentScriptThread = og_thread;
+	}
+
+	void RunWithSpoofedThreadName(std::uint32_t name, std::function<void()> callback)
+	{
+		if (auto thread = reinterpret_cast<GtaThread*>(rage::tlsContext::Get()->m_CurrentScriptThread))
+		{
+			auto hash_1 = thread->m_Context.m_ScriptHash;
+			auto hash_2 = thread->m_ScriptHash;
+			auto hash_3 = thread->m_ScriptHash2;
+			std::optional<std::uint32_t> hash_4;
+			if (auto handler = thread->m_ScriptHandler)
+				hash_4 = handler->GetId()->m_Hash;
+
+			thread->m_Context.m_ScriptHash = name;
+			thread->m_ScriptHash = name;
+			thread->m_ScriptHash2 = name;
+			if (hash_4)
+				thread->m_ScriptHandler->GetId()->m_Hash = name;
+
+			callback();
+
+			thread->m_Context.m_ScriptHash = hash_1;
+			thread->m_ScriptHash = hash_2;
+			thread->m_ScriptHash2 = hash_3;
+			if (hash_4)
+				thread->m_ScriptHandler->GetId()->m_Hash = *hash_4;
+		}
+	}
+
+	// we need this because modifying player broadcast data before they are registered causes the default values (when a new player joins) to be changed as well
+	bool SafeToModifyFreemodeBroadcastGlobals()
+	{
+		if (!*Pointers.IsSessionStarted)
+			return false;
+
+		if (!FindScriptThread("freemode"_J))
+			return false;
+
+		if (auto gpbd = GlobalPlayerBD::Get())
+		{
+			return gpbd->Entries[Self::GetPlayer().GetId()].FreemodeState == eFreemodeState::RUNNING;
+		}
+
+		return false;
+	}
+
+	std::optional<std::uint32_t> GetCodeLocationByPattern(rage::scrProgram* program, SimplePattern pattern)
+	{
+		uint32_t codeSize = program->m_CodeSize;
+		for (uint32_t i = 0; i < (codeSize - pattern.m_Bytes.size()); i++)
+		{
+			for (uint32_t j = 0; j < pattern.m_Bytes.size(); j++)
+				if (pattern.m_Bytes[j].has_value())
+					if (pattern.m_Bytes[j].value() != *program->GetCodeAddress(i + j))
+						goto incorrect;
+
+			return i;
+		incorrect:
+			continue;
+		}
+
+		return std::nullopt;
+	}
+
+	void ForceScriptHost(rage::scrThread* thread)
+	{
+		if (auto net_component = reinterpret_cast<GtaThread*>(thread)->m_NetComponent)
+		{
+			if (net_component->IsLocalPlayerHost())
+				return;
+
+			net_component->DoHostMigration(Self::GetPlayer().GetHandle(), net_component->m_HostToken + 1, false);
+
+			Packet pkt;
+			pkt.WriteMessageHeader(rage::netMessage::Type::ScriptVerifyHostAck);
+			net_component->m_ScriptHandler->GetId()->Serialize(&pkt.GetBuffer());
+			pkt.GetBuffer().Write<bool>(true, 1);
+			pkt.GetBuffer().Write<bool>(true, 1);
+			pkt.GetBuffer().Write<std::uint16_t>(net_component->m_HostToken, 16);
+
+			for (auto& player : Players::GetPlayers())
+				if (!player.second.IsLocal())
+					pkt.Send(player.second.GetMessageId());
+		}
+	}
+
+	std::optional<int> GetLauncherIndexFromScript(joaat_t hash)
+	{
+		for (int i = 0; i < g_LauncherScripts.size(); i++)
+			if (g_LauncherScripts[i] == hash)
+				return i;
+
+		return std::nullopt;
+	}
+
+	void StartLauncherScript(joaat_t hash)
+	{
+		auto index = GetLauncherIndexFromScript(hash);
+
+		if (!index)
+			return;
+
+		static auto atLeastOnePlayerInState = [](GtaThread* launcher, eLauncherState state) -> bool {
+			bool set = false;
+
+			if (!launcher->m_NetComponent)
+				return false;
+
+			for (auto& [_, plyr] : Players::GetPlayers())
+			{
+				if (launcher->m_NetComponent->IsParticipant(plyr.GetId()))
+				{
+					if (LauncherClientData::Get(launcher)->Entries[plyr.GetId()].LauncherState == state)
+					{
+						set = true;
+						break;
+					}
+				}
+			}
+
+			return set;
+		};
+
+		// 1) Get launcher
+		if (auto launcher = reinterpret_cast<GtaThread*>(FindScriptThread("am_launcher"_J)); launcher && launcher->m_NetComponent)
+		{
+			// 2) Force host of launcher
+			if (!launcher->m_NetComponent->IsLocalPlayerHost())
+			{
+				ForceScriptHost(launcher);
+				ScriptMgr::Yield(400ms);
+			}
+			
+			launcher->m_Context.m_State = rage::scrThread::State::PAUSED;
+
+			auto serverData = LauncherServerData::Get();
+
+			// 3) Remove players from that annoying waiting stage
+			if (atLeastOnePlayerInState(launcher, eLauncherState::WAIT_FOR_ACK))
+			{
+				for (int i = 0; atLeastOnePlayerInState(launcher, eLauncherState::WAIT_FOR_ACK); i++)
+				{
+					if (i > 200)
+						break; // 3F) Timeout
+
+					serverData->CurrentScript.LauncherIndex = 0;
+					serverData->LauncherState = eLauncherState::START_SCRIPT;
+					ScriptMgr::Yield(10ms);
+				}
+			} // State should now be 6 or 0
+
+			// 4) Check if a script is already being executed, and unstuck from that state if so
+			if (atLeastOnePlayerInState(launcher, eLauncherState::START_SCRIPT))
+			{
+				for (int i = 0; atLeastOnePlayerInState(launcher, eLauncherState::START_SCRIPT); i++)
+				{
+					if (i > 200)
+						break; // 4F) Timeout
+
+					serverData->CurrentScript.LauncherIndex = 0;
+					serverData->LauncherState = eLauncherState::WAIT_FOR_TERMINATION;
+					ScriptMgr::Yield(10ms);
+				}
+			} // State should now be 7 or 0
+
+			// 5) Get everyone out of state 7
+			if (atLeastOnePlayerInState(launcher, eLauncherState::WAIT_FOR_TERMINATION))
+			{
+				for (int i = 0; atLeastOnePlayerInState(launcher, eLauncherState::WAIT_FOR_TERMINATION); i++)
+				{
+					if (i > 200)
+						break; // 5F) Timeout
+
+					serverData->LauncherState = eLauncherState::EMPTY;
+					ScriptMgr::Yield(10ms);
+				}
+			} // State should now be 0
+
+			// 6) Actually get the script to start
+			serverData->Flags.Set(eLauncherFlags::RUN_IMMEDIATELY);
+			serverData->CurrentScript.EventIndex = 0;
+			serverData->CurrentScript.LauncherIndex = *index;
+			serverData->CurrentScript.Terminated = false;
+			serverData->LauncherState = eLauncherState::START_SCRIPT;
+			LauncherClientData::Get(launcher)->Entries[Self::GetPlayer().GetId()].LauncherState = eLauncherState::START_SCRIPT;
+
+			launcher->m_Context.m_State = rage::scrThread::State::RUNNING;
+		}
+	}
+
+	void ForceScriptOnPlayer(joaat_t hash, int bits)
+	{
+		auto index = GetLauncherIndexFromScript(hash);
+
+		if (!index)
+			return;
+
+		int random_int = time(0) ^ -*index;
+
+		MP_SCRIPT_DATA data{};
+		data.MissionIndex = *index;
+		strcpy(data.CloudFileName.Data, "0");
+		data.InstanceId = -1;
+		data.UniqueId = random_int;
+		data.GenericInt = 0;
+
+		SCRIPT_EVENT_FORCE_PLAYER_ON_MISSION event;
+		event.ScriptData = data;
+		event.Flags = 0;
+		event.ReplayProtectionValue = GPBD_FM_3::Get()->Entries[Self::GetPlayer().GetId()].ScriptEventReplayProtectionCounter;
+		event.PAD_0026 = random_int ^ 917391583 ^ rand();
+
+		// we need to REALLY make sure we're getting an unique random number since the script checks it against the last five events sent
+		auto& rand_int_2 = event.GetEventIndex();
+		rand_int_2 ^= (random_int ^ -2024791401); // TODO: this is a pretty ghetto way to create random numbers
+		rand_int_2 ^= (random_int ^ 917391583);
+
+		auto bypass_global = ScriptGlobal(1991386); // this global will bypass the new checks added this update
+		auto old_val = *bypass_global.As<int*>();
+		*bypass_global.As<int*>() = rand_int_2 ^ rand() ^ time(0);
+		
+		event.SetPlayerBits(bits);
+		event.Send();
+
+		for (int i = 0; i < 2; i++)
+		{
+			SCRIPT_EVENT_FORCE_PLAYER_ON_MISSION_SERVER_ACK ack; // not strictly necessary but still useful
+			ack.ScriptData = data;
+			ack.SetPlayerBits(bits);
+			ack.Send();
+
+			ScriptMgr::Yield(20ms);
+		}
+
+		// restore global just in case
+		*bypass_global.As<int*>() = old_val;
+	}
+}

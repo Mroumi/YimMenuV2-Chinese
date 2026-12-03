@@ -1,1 +1,18 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlIDxnYW1lL2d0YS9OYXRpdmVzLmhwcD4KCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBTa2lwQ29udmVyc2F0aW9uIDogQ29tbWFuZAoJewoJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCXsKCQkJQVVESU86OlNLSVBfVE9fTkVYVF9TQ1JJUFRFRF9DT05WRVJTQVRJT05fTElORSgpOwoJCX0KCX07CgoJc3RhdGljIFNraXBDb252ZXJzYXRpb24gX1NraXBDb252ZXJzYXRpb257InNraXBjb252ZXJzYXRpb24iLCAi6Lez6L+H5a+56K+dIiwgIui3s+i/h+aJi+acuuS4reeahOW9k+WJjeWvueivneOAgiJ9Owp9
+﻿#include "core/commands/Command.hpp"
+#include "game/backend/Self.hpp"
+#include <game/gta/Natives.hpp>
+
+namespace YimMenu::Features
+{
+	class SkipConversation : Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			AUDIO::SKIP_TO_NEXT_SCRIPTED_CONVERSATION_LINE();
+		}
+	};
+
+	static SkipConversation _SkipConversation{"skipconversation", "跳过对话", "跳过手机中的当前对话。"};
+}

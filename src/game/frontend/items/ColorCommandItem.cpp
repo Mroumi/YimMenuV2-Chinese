@@ -1,1 +1,43 @@
-77u/I2luY2x1ZGUgIkl0ZW1zLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29sb3JDb21tYW5kLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0NvbW1hbmRzLmhwcCIKI2luY2x1ZGUgImNvcmUvZnJvbnRlbmQvd2lkZ2V0cy90b2dnbGUvaW1ndWlfdG9nZ2xlLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51CnsKCUNvbG9yQ29tbWFuZEl0ZW06OkNvbG9yQ29tbWFuZEl0ZW0oam9hYXRfdCBpZCwgc3RkOjpvcHRpb25hbDxzdGQ6OnN0cmluZz4gbGFiZWxPdmVycmlkZSkgOgoJICAgIG1fQ29tbWFuZChDb21tYW5kczo6R2V0Q29tbWFuZDxDb2xvckNvbW1hbmQ+KGlkKSksCgkgICAgbV9MYWJlbE92ZXJyaWRlKGxhYmVsT3ZlcnJpZGUpCgl7Cgl9CgoJdm9pZCBDb2xvckNvbW1hbmRJdGVtOjpEcmF3KCkKCXsKCQlpZiAoIW1fQ29tbWFuZCkKCQl7CgkJCUltR3VpOjpUZXh0KCLmnKrnn6XnmoTpopzoibLpgInmi6nlmajvvIEiKTsKCQkJcmV0dXJuOwoJCX0KCgkJYXV0byBjb2xvciA9IG1fQ29tbWFuZC0+R2V0U3RhdGUoKTsKCQlhdXRvIGxhYmVsID0gbV9MYWJlbE92ZXJyaWRlLmhhc192YWx1ZSgpID8gbV9MYWJlbE92ZXJyaWRlLnZhbHVlKCkuY19zdHIoKSA6IG1fQ29tbWFuZC0+R2V0TGFiZWwoKS5jX3N0cigpOwoKCQlJbUd1aTo6U2FtZUxpbmUoKTsKCgkJSW1HdWk6OlNldE5leHRJdGVtV2lkdGgoMTUwKTsKCQlpZiAoSW1HdWk6OkNvbG9yQnV0dG9uKGxhYmVsLCBjb2xvcikpCgkJewoJCQlJbUd1aTo6T3BlblBvcHVwKGxhYmVsKTsKCQl9CgoJCWlmIChJbUd1aTo6QmVnaW5Qb3B1cChsYWJlbCkpCgkJewoJCQlpZiAoSW1HdWk6OkNvbG9yUGlja2VyNCgiIyNwaWNrZXIiLCAoZmxvYXQqKSZjb2xvcikpCgkJCXsKCQkJCW1fQ29tbWFuZC0+U2V0U3RhdGUoY29sb3IpOwoJCQl9CgkJCUltR3VpOjpFbmRQb3B1cCgpOwoJCX0KCX0KfQ==
+﻿#include "Items.hpp"
+#include "core/commands/ColorCommand.hpp"
+#include "core/commands/Command.hpp"
+#include "core/commands/Commands.hpp"
+#include "core/frontend/widgets/toggle/imgui_toggle.hpp"
+
+namespace YimMenu
+{
+	ColorCommandItem::ColorCommandItem(joaat_t id, std::optional<std::string> labelOverride) :
+	    m_Command(Commands::GetCommand<ColorCommand>(id)),
+	    m_LabelOverride(labelOverride)
+	{
+	}
+
+	void ColorCommandItem::Draw()
+	{
+		if (!m_Command)
+		{
+			ImGui::Text("未知的颜色选择器！");
+			return;
+		}
+
+		auto color = m_Command->GetState();
+		auto label = m_LabelOverride.has_value() ? m_LabelOverride.value().c_str() : m_Command->GetLabel().c_str();
+
+		ImGui::SameLine();
+
+		ImGui::SetNextItemWidth(150);
+		if (ImGui::ColorButton(label, color))
+		{
+			ImGui::OpenPopup(label);
+		}
+
+		if (ImGui::BeginPopup(label))
+		{
+			if (ImGui::ColorPicker4("##picker", (float*)&color))
+			{
+				m_Command->SetState(color);
+			}
+			ImGui::EndPopup();
+		}
+	}
+}

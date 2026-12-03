@@ -1,1 +1,11 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS9mcm9udGVuZC9tYW5hZ2VyL1VJTWFuYWdlci5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51OjpTdWJtZW51cw0Kew0KCWNsYXNzIFZlaGljbGUgOiBwdWJsaWMgU3VibWVudQ0KCXsNCglwdWJsaWM6DQoJCVZlaGljbGUoKTsNCgl9Ow0KfQ==
+#pragma once
+#include "core/frontend/manager/UIManager.hpp"
+
+namespace YimMenu::Submenus
+{
+	class Vehicle : public Submenu
+	{
+	public:
+		Vehicle();
+	};
+}

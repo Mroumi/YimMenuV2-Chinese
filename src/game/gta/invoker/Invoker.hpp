@@ -1,1 +1,100 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiQ3Jvc3NtYXAuaHBwIg0KI2luY2x1ZGUgImdhbWUvcG9pbnRlcnMvUG9pbnRlcnMuaHBwIg0KI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9zY3JOYXRpdmVIYW5kbGVyLmhwcCINCg0KZW51bSBjbGFzcyBOYXRpdmVJbmRleDsNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgQ3VzdG9tQ2FsbENvbnRleHQgOiBwdWJsaWMgcmFnZTo6c2NyTmF0aXZlQ2FsbENvbnRleHQNCgl7DQoJcHVibGljOg0KCQljb25zdGV4cHIgQ3VzdG9tQ2FsbENvbnRleHQoKQ0KCQl7DQoJCQltX1JldHVyblZhbHVlID0gJm1fUmV0dXJuU3RhY2tbMF07DQoJCQltX0FyZ3MgPSAmbV9BcmdTdGFja1swXTsNCgkJfQ0KDQoJcHJpdmF0ZToNCgkJdWludDY0X3QgbV9SZXR1cm5TdGFja1sxMF07DQoJCXVpbnQ2NF90IG1fQXJnU3RhY2tbNDBdOw0KCX07DQoNCgljbGFzcyBOYXRpdmVJbnZva2VyDQoJew0KCQlzdGF0aWMgdm9pZCBEZWZhdWx0SGFuZGxlcihyYWdlOjpzY3JOYXRpdmVDYWxsQ29udGV4dCogY3R4KTsNCgkJc3RhdGljIGlubGluZSBzdGQ6OmFycmF5PHJhZ2U6OnNjck5hdGl2ZUhhbmRsZXIsIGdfQ3Jvc3NtYXAuc2l6ZSgpPiBtX0hhbmRsZXJzOw0KCQlzdGF0aWMgaW5saW5lIGJvb2wgbV9BcmVIYW5kbGVyc0NhY2hlZHtmYWxzZX07DQoNCglwdWJsaWM6DQoJCWNvbnN0ZXhwciBOYXRpdmVJbnZva2VyKCkge307DQoNCgkJY29uc3RleHByIHZvaWQgQmVnaW5DYWxsKCkNCgkJew0KCQkJbV9DYWxsQ29udGV4dC5yZXNldCgpOw0KCQl9DQoNCgkJdGVtcGxhdGU8aW50IGluZGV4LCBib29sIGZpeF92ZWN0b3JzPg0KCQljb25zdGV4cHIgdm9pZCBFbmRDYWxsKCkNCgkJew0KCQkJbV9IYW5kbGVyc1tpbmRleF0oJm1fQ2FsbENvbnRleHQpOw0KCQkJaWYgY29uc3RleHByIChmaXhfdmVjdG9ycykNCgkJCQltX0NhbGxDb250ZXh0LkZpeFZlY3RvcnMoKTsNCgkJfQ0KDQoJCWNvbnN0ZXhwciB2b2lkIEVuZENhbGwoaW50IGluZGV4LCBib29sIGZpeF92ZWN0b3JzKQ0KCQl7DQoJCQltX0hhbmRsZXJzW2luZGV4XSgmbV9DYWxsQ29udGV4dCk7DQoJCQlpZiAoZml4X3ZlY3RvcnMpDQoJCQkJbV9DYWxsQ29udGV4dC5GaXhWZWN0b3JzKCk7DQoJCX0NCg0KCQl0ZW1wbGF0ZTx0eXBlbmFtZSBUPg0KCQljb25zdGV4cHIgdm9pZCBQdXNoQXJnKFQmJiB2YWx1ZSkNCgkJew0KCQkJbV9DYWxsQ29udGV4dC5QdXNoQXJnKHN0ZDo6Zm9yd2FyZDxUPih2YWx1ZSkpOw0KCQl9DQoNCgkJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCgkJY29uc3RleHByIFQmIEdldFJldHVyblZhbHVlKCkNCgkJew0KCQkJcmV0dXJuICptX0NhbGxDb250ZXh0LkdldFJldHVyblZhbHVlPFQ+KCk7DQoJCX0NCg0KCXB1YmxpYzoNCgkJc3RhdGljIHZvaWQgQ2FjaGVIYW5kbGVycygpOw0KDQoJCXRlbXBsYXRlPGludCBpbmRleCwgdHlwZW5hbWUgUmV0LCBib29sIGZpeF92ZWN0b3JzLCB0eXBlbmFtZS4uLiBBcmdzPg0KCQlzdGF0aWMgY29uc3RleHByIEZPUkNFSU5MSU5FIFJldCBJbnZva2UoQXJncyYmLi4uIGFyZ3MpDQoJCXsNCgkJCWlmICghbV9BcmVIYW5kbGVyc0NhY2hlZCkgW1t1bmxpa2VseV1dIC8vIHdlIGNhbid0IGdldCByaWQgb2YgdGhpcyB1bmxlc3Mgd2UgcmV3cml0ZSBHZXROYXRpdmVIYW5kbGVyDQoJCQkJQ2FjaGVIYW5kbGVycygpOw0KDQoJCQlOYXRpdmVJbnZva2VyIGludm9rZXJ7fTsNCg0KCQkJaW52b2tlci5CZWdpbkNhbGwoKTsNCgkJCShpbnZva2VyLlB1c2hBcmcoc3RkOjpmb3J3YXJkPEFyZ3M+KGFyZ3MpKSwgLi4uKTsNCgkJCWludm9rZXIuRW5kQ2FsbDxpbmRleCwgZml4X3ZlY3RvcnM+KCk7DQoNCgkJCWlmIGNvbnN0ZXhwciAoIXN0ZDo6aXNfc2FtZV92PFJldCwgdm9pZD4pDQoJCQl7DQoJCQkJcmV0dXJuIGludm9rZXIuR2V0UmV0dXJuVmFsdWU8UmV0PigpOw0KCQkJfQ0KCQl9DQoNCgkJc3RhdGljIGlubGluZSByYWdlOjpzY3JOYXRpdmVIYW5kbGVyIEdldE5hdGl2ZUhhbmRsZXIoTmF0aXZlSW5kZXggaW5kZXgpDQoJCXsNCgkJCWlmICghbV9BcmVIYW5kbGVyc0NhY2hlZCkgW1t1bmxpa2VseV1dDQoJCQkJQ2FjaGVIYW5kbGVycygpOw0KDQoJCQlyZXR1cm4gbV9IYW5kbGVyc1soaW50KWluZGV4XTsNCgkJfQ0KDQoJCXN0YXRpYyBpbmxpbmUgYm9vbCBBcmVIYW5kbGVyc0NhY2hlZCgpDQoJCXsNCgkJCXJldHVybiBtX0FyZUhhbmRsZXJzQ2FjaGVkOw0KCQl9DQoNCgkJQ3VzdG9tQ2FsbENvbnRleHQgbV9DYWxsQ29udGV4dHt9Ow0KCX07DQp9
+#pragma once
+#include "Crossmap.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/script/scrNativeHandler.hpp"
+
+enum class NativeIndex;
+namespace YimMenu
+{
+	class CustomCallContext : public rage::scrNativeCallContext
+	{
+	public:
+		constexpr CustomCallContext()
+		{
+			m_ReturnValue = &m_ReturnStack[0];
+			m_Args = &m_ArgStack[0];
+		}
+
+	private:
+		uint64_t m_ReturnStack[10];
+		uint64_t m_ArgStack[40];
+	};
+
+	class NativeInvoker
+	{
+		static void DefaultHandler(rage::scrNativeCallContext* ctx);
+		static inline std::array<rage::scrNativeHandler, g_Crossmap.size()> m_Handlers;
+		static inline bool m_AreHandlersCached{false};
+
+	public:
+		constexpr NativeInvoker() {};
+
+		constexpr void BeginCall()
+		{
+			m_CallContext.reset();
+		}
+
+		template<int index, bool fix_vectors>
+		constexpr void EndCall()
+		{
+			m_Handlers[index](&m_CallContext);
+			if constexpr (fix_vectors)
+				m_CallContext.FixVectors();
+		}
+
+		constexpr void EndCall(int index, bool fix_vectors)
+		{
+			m_Handlers[index](&m_CallContext);
+			if (fix_vectors)
+				m_CallContext.FixVectors();
+		}
+
+		template<typename T>
+		constexpr void PushArg(T&& value)
+		{
+			m_CallContext.PushArg(std::forward<T>(value));
+		}
+
+		template<typename T>
+		constexpr T& GetReturnValue()
+		{
+			return *m_CallContext.GetReturnValue<T>();
+		}
+
+	public:
+		static void CacheHandlers();
+
+		template<int index, typename Ret, bool fix_vectors, typename... Args>
+		static constexpr FORCEINLINE Ret Invoke(Args&&... args)
+		{
+			if (!m_AreHandlersCached) [[unlikely]] // we can't get rid of this unless we rewrite GetNativeHandler
+				CacheHandlers();
+
+			NativeInvoker invoker{};
+
+			invoker.BeginCall();
+			(invoker.PushArg(std::forward<Args>(args)), ...);
+			invoker.EndCall<index, fix_vectors>();
+
+			if constexpr (!std::is_same_v<Ret, void>)
+			{
+				return invoker.GetReturnValue<Ret>();
+			}
+		}
+
+		static inline rage::scrNativeHandler GetNativeHandler(NativeIndex index)
+		{
+			if (!m_AreHandlersCached) [[unlikely]]
+				CacheHandlers();
+
+			return m_Handlers[(int)index];
+		}
+
+		static inline bool AreHandlersCached()
+		{
+			return m_AreHandlersCached;
+		}
+
+		CustomCallContext m_CallContext{};
+	};
+}

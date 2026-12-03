@@ -1,1 +1,106 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL05vZGVIb29rcy5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCgojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL25vZGVzL3BlZC9DUGVkR2FtZVN0YXRlRGF0YU5vZGUuaHBwIgojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL25vZGVzL3Byb3hpbWl0eV9taWdyYXRlYWJsZS9DU2VjdG9yRGF0YU5vZGUuaHBwIgojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL25vZGVzL3BsYXllci9DUGxheWVyU2VjdG9yUG9zTm9kZS5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgSGFyYXNzUGxheWVycyA6IHB1YmxpYyBCb29sQ29tbWFuZAoJewoJCXVzaW5nIEJvb2xDb21tYW5kOjpCb29sQ29tbWFuZDsKCgkJc3RkOjpzaGFyZWRfcHRyPE5vZGVIb29rczo6SG9vaz4gbV9QZWRHYW1lU3RhdGVIb29rOwoJCXN0ZDo6c2hhcmVkX3B0cjxOb2RlSG9va3M6Okhvb2s+IG1fU2VjdG9yRGF0YU5vZGVIb29rOwoJCXN0ZDo6c2hhcmVkX3B0cjxOb2RlSG9va3M6Okhvb2s+IG1fUGxheWVyU2VjdG9yUG9zTm9kZUhvb2s7CgoJCXZpcnR1YWwgdm9pZCBPbkVuYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlpZiAoIW1fUGVkR2FtZVN0YXRlSG9vaykKCQkJewoJCQkJbV9QZWRHYW1lU3RhdGVIb29rID0gTm9kZUhvb2tzOjpBZGRIb29rKAoJCQkJICAgICJDUGVkR2FtZVN0YXRlRGF0YU5vZGUiLAoJCQkJICAgIFtdKHJhZ2U6Om5ldE9iamVjdCogb2JqZWN0LCBQbGF5ZXIgdGFyZ2V0KSB7CgkJCQkJICAgIHJldHVybiBvYmplY3QgPT0gU2VsZjo6R2V0UGVkKCkuR2V0TmV0d29ya09iamVjdCgpOwoJCQkJICAgIH0sCgkJCQkgICAgW10ocmFnZTo6bmV0T2JqZWN0KiBvYmplY3QsIFBsYXllciB0YXJnZXQsIENQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZSogbm9kZSkgewoJCQkJCSAgICBhdXRvIHBlZF9nYW1lX3N0YXRlID0gcmVpbnRlcnByZXRfY2FzdDxDUGVkR2FtZVN0YXRlRGF0YU5vZGUqPihub2RlKTsKCQkJCQkgICAgaWYgKGF1dG8gcGxheWVyX3BlZCA9IHRhcmdldC5HZXRQZWQoKTsgcGxheWVyX3BlZCAmJiBwbGF5ZXJfcGVkLkdldE5ldHdvcmtPYmplY3QoKSkKCQkJCQkgICAgewoJCQkJCQkgICAgcGVkX2dhbWVfc3RhdGUtPm1fVmVoaWNsZUlkID0gcGxheWVyX3BlZC5HZXRWZWhpY2xlT2JqZWN0SWQoKTsKCQkJCQkJICAgIHBlZF9nYW1lX3N0YXRlLT5tX1ZlaGljbGVTZWF0ID0gMjsKCQkJCQkJICAgIHBlZF9nYW1lX3N0YXRlLT5tX0luVmVoaWNsZSA9IHRydWU7CgkJCQkJCSAgICBwZWRfZ2FtZV9zdGF0ZS0+bV9JblNlYXQgPSB0cnVlOwoJCQkJCSAgICB9CgkJCQkgICAgfSwKCQkJCSAgICB0cnVlLAoJCQkJICAgIHRydWUpOwoJCQl9CgoJCQlpZiAoIW1fU2VjdG9yRGF0YU5vZGVIb29rKQoJCQl7CgkJCQltX1NlY3RvckRhdGFOb2RlSG9vayA9IE5vZGVIb29rczo6QWRkSG9vaygKCQkJCSAgICAiQ1NlY3RvckRhdGFOb2RlIiwKCQkJCSAgICBbXShyYWdlOjpuZXRPYmplY3QqIG9iamVjdCwgUGxheWVyIHRhcmdldCkgewoJCQkJCSAgICByZXR1cm4gb2JqZWN0ID09IFNlbGY6OkdldFBlZCgpLkdldE5ldHdvcmtPYmplY3QoKTsKCQkJCSAgICB9LAoJCQkJICAgIFtdKHJhZ2U6Om5ldE9iamVjdCogb2JqZWN0LCBQbGF5ZXIgdGFyZ2V0LCBDUHJvamVjdEJhc2VTeW5jRGF0YU5vZGUqIG5vZGUpIHsKCQkJCQkgICAgYXV0byBzZWN0b3JfZGF0YSA9IHJlaW50ZXJwcmV0X2Nhc3Q8Q1NlY3RvckRhdGFOb2RlKj4obm9kZSk7CgkJCQkJICAgIGlmIChhdXRvIHBsYXllcl9wZWQgPSB0YXJnZXQuR2V0UGVkKCkpCgkJCQkJICAgIHsKCQkJCQkJICAgIGF1dG8gcG9zID0gcGxheWVyX3BlZC5HZXRQb3NpdGlvbigpOwoKCQkJCQkJICAgIHNlY3Rvcl9kYXRhLT5tX1NlY3RvclggPSBpbnQoKHBvcy54IC8gNTQuMGYpICsgNTEyLjBmKTsKCQkJCQkJICAgIHNlY3Rvcl9kYXRhLT5tX1NlY3RvclkgPSBpbnQoKHBvcy55IC8gNTQuMGYpICsgNTEyLjBmKTsKCQkJCQkJICAgIHNlY3Rvcl9kYXRhLT5tX1NlY3RvclogPSBpbnQoKHBvcy56ICsgMTcwMC4wZikgLyA2OS4wZik7CgkJCQkJICAgIH0KCQkJCSAgICB9LAoJCQkJICAgIHRydWUsCgkJCQkgICAgdHJ1ZSk7CgkJCX0KCgkJCWlmICghbV9QbGF5ZXJTZWN0b3JQb3NOb2RlSG9vaykKCQkJewoJCQkJbV9QbGF5ZXJTZWN0b3JQb3NOb2RlSG9vayA9IE5vZGVIb29rczo6QWRkSG9vaygKCQkJCSAgICAiQ1BsYXllclNlY3RvclBvc05vZGUiLAoJCQkJICAgIFtdKHJhZ2U6Om5ldE9iamVjdCogb2JqZWN0LCBQbGF5ZXIgdGFyZ2V0KSB7CgkJCQkJICAgIHJldHVybiBvYmplY3QgPT0gU2VsZjo6R2V0UGVkKCkuR2V0TmV0d29ya09iamVjdCgpOwoJCQkJICAgIH0sCgkJCQkgICAgW10ocmFnZTo6bmV0T2JqZWN0KiBvYmplY3QsIFBsYXllciB0YXJnZXQsIENQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZSogbm9kZSkgewoJCQkJCSAgICBhdXRvIHNlY3Rvcl9wb3NfZGF0YSA9IHJlaW50ZXJwcmV0X2Nhc3Q8Q1BsYXllclNlY3RvclBvc05vZGUqPihub2RlKTsKCQkJCQkgICAgaWYgKGF1dG8gcGxheWVyX3BlZCA9IHRhcmdldC5HZXRQZWQoKSkKCQkJCQkgICAgewoJCQkJCQkgICAgYXV0byBwb3MgPSBwbGF5ZXJfcGVkLkdldFBvc2l0aW9uKCk7CgoJCQkJCQkgICAgaW50IHNlY3RvclggPSBpbnQoKHBvcy54IC8gNTQuMGYpICsgNTEyLjBmKTsKCQkJCQkJICAgIGludCBzZWN0b3JZID0gaW50KChwb3MueSAvIDU0LjBmKSArIDUxMi4wZik7CgkJCQkJCSAgICBpbnQgc2VjdG9yWiA9IGludCgocG9zLnogKyAxNzAwLjBmKSAvIDY5LjBmKTsKCgkJCQkJCSAgICBzZWN0b3JfcG9zX2RhdGEtPm1fU2VjdG9yUG9zWCA9IHBvcy54IC0gKChzZWN0b3JYIC0gNTEyLjBmKSAqIDU0LjBmKTsKCQkJCQkJICAgIHNlY3Rvcl9wb3NfZGF0YS0+bV9TZWN0b3JQb3NZID0gcG9zLnkgLSAoKHNlY3RvclkgLSA1MTIuMGYpICogNTQuMGYpOwoJCQkJCQkgICAgc2VjdG9yX3Bvc19kYXRhLT5tX1NlY3RvclBvc1ogPSBwb3MueiAtICgoc2VjdG9yWiAqIDY5LjBmKSAtIDE3MDAuMGYpOwoKCQkJCQkJICAgIHNlY3Rvcl9wb3NfZGF0YS0+bV9Jc1N0YW5kaW5nT25FbnRpdHkgPSBmYWxzZTsKCQkJCQkgICAgfQoJCQkJICAgIH0sCgkJCQkgICAgdHJ1ZSwKCQkJCSAgICB0cnVlKTsKCQkJfQoKCQkJbV9QZWRHYW1lU3RhdGVIb29rLT5FbmFibGUoKTsKCQkJbV9TZWN0b3JEYXRhTm9kZUhvb2stPkVuYWJsZSgpOwoJCQltX1BsYXllclNlY3RvclBvc05vZGVIb29rLT5FbmFibGUoKTsKCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkRpc2FibGUoKSBvdmVycmlkZQoJCXsKCQkJbV9QZWRHYW1lU3RhdGVIb29rLT5EaXNhYmxlKCk7CgkJCW1fU2VjdG9yRGF0YU5vZGVIb29rLT5EaXNhYmxlKCk7CgkJCW1fUGxheWVyU2VjdG9yUG9zTm9kZUhvb2stPkRpc2FibGUoKTsKCQl9Cgl9OwoKCXN0YXRpYyBIYXJhc3NQbGF5ZXJzIF9IYXJhc3NQbGF5ZXJzeyJoYXJhc3NwbGF5ZXJzIiwgIumqmuaJsOeOqeWutiIsICLkvKroo4XkvaDnmoTkvY3nva7vvIzorqnkvaDnnIvotbfmnaXlp4vnu4jntKfotLTmiJjlsYDkuK3miYDmnInnjqnlrrbjgILor7fosKjmhY7kvb/nlKgifTsKfQ==
+﻿#include "core/commands/BoolCommand.hpp"
+#include "game/backend/NodeHooks.hpp"
+#include "game/backend/Self.hpp"
+
+#include "types/network/sync/nodes/ped/CPedGameStateDataNode.hpp"
+#include "types/network/sync/nodes/proximity_migrateable/CSectorDataNode.hpp"
+#include "types/network/sync/nodes/player/CPlayerSectorPosNode.hpp"
+
+namespace YimMenu::Features
+{
+	class HarassPlayers : public BoolCommand
+	{
+		using BoolCommand::BoolCommand;
+
+		std::shared_ptr<NodeHooks::Hook> m_PedGameStateHook;
+		std::shared_ptr<NodeHooks::Hook> m_SectorDataNodeHook;
+		std::shared_ptr<NodeHooks::Hook> m_PlayerSectorPosNodeHook;
+
+		virtual void OnEnable() override
+		{
+			if (!m_PedGameStateHook)
+			{
+				m_PedGameStateHook = NodeHooks::AddHook(
+				    "CPedGameStateDataNode",
+				    [](rage::netObject* object, Player target) {
+					    return object == Self::GetPed().GetNetworkObject();
+				    },
+				    [](rage::netObject* object, Player target, CProjectBaseSyncDataNode* node) {
+					    auto ped_game_state = reinterpret_cast<CPedGameStateDataNode*>(node);
+					    if (auto player_ped = target.GetPed(); player_ped && player_ped.GetNetworkObject())
+					    {
+						    ped_game_state->m_VehicleId = player_ped.GetVehicleObjectId();
+						    ped_game_state->m_VehicleSeat = 2;
+						    ped_game_state->m_InVehicle = true;
+						    ped_game_state->m_InSeat = true;
+					    }
+				    },
+				    true,
+				    true);
+			}
+
+			if (!m_SectorDataNodeHook)
+			{
+				m_SectorDataNodeHook = NodeHooks::AddHook(
+				    "CSectorDataNode",
+				    [](rage::netObject* object, Player target) {
+					    return object == Self::GetPed().GetNetworkObject();
+				    },
+				    [](rage::netObject* object, Player target, CProjectBaseSyncDataNode* node) {
+					    auto sector_data = reinterpret_cast<CSectorDataNode*>(node);
+					    if (auto player_ped = target.GetPed())
+					    {
+						    auto pos = player_ped.GetPosition();
+
+						    sector_data->m_SectorX = int((pos.x / 54.0f) + 512.0f);
+						    sector_data->m_SectorY = int((pos.y / 54.0f) + 512.0f);
+						    sector_data->m_SectorZ = int((pos.z + 1700.0f) / 69.0f);
+					    }
+				    },
+				    true,
+				    true);
+			}
+
+			if (!m_PlayerSectorPosNodeHook)
+			{
+				m_PlayerSectorPosNodeHook = NodeHooks::AddHook(
+				    "CPlayerSectorPosNode",
+				    [](rage::netObject* object, Player target) {
+					    return object == Self::GetPed().GetNetworkObject();
+				    },
+				    [](rage::netObject* object, Player target, CProjectBaseSyncDataNode* node) {
+					    auto sector_pos_data = reinterpret_cast<CPlayerSectorPosNode*>(node);
+					    if (auto player_ped = target.GetPed())
+					    {
+						    auto pos = player_ped.GetPosition();
+
+						    int sectorX = int((pos.x / 54.0f) + 512.0f);
+						    int sectorY = int((pos.y / 54.0f) + 512.0f);
+						    int sectorZ = int((pos.z + 1700.0f) / 69.0f);
+
+						    sector_pos_data->m_SectorPosX = pos.x - ((sectorX - 512.0f) * 54.0f);
+						    sector_pos_data->m_SectorPosY = pos.y - ((sectorY - 512.0f) * 54.0f);
+						    sector_pos_data->m_SectorPosZ = pos.z - ((sectorZ * 69.0f) - 1700.0f);
+
+						    sector_pos_data->m_IsStandingOnEntity = false;
+					    }
+				    },
+				    true,
+				    true);
+			}
+
+			m_PedGameStateHook->Enable();
+			m_SectorDataNodeHook->Enable();
+			m_PlayerSectorPosNodeHook->Enable();
+		}
+
+		virtual void OnDisable() override
+		{
+			m_PedGameStateHook->Disable();
+			m_SectorDataNodeHook->Disable();
+			m_PlayerSectorPosNodeHook->Disable();
+		}
+	};
+
+	static HarassPlayers _HarassPlayers{"harassplayers", "骚扰玩家", "伪装你的位置，让你看起来始终紧贴战局中所有玩家。请谨慎使用"};
+}

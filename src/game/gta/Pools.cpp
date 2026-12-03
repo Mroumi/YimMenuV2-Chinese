@@ -1,1 +1,35 @@
-I2luY2x1ZGUgIlBvb2xzLmhwcCINCg0KI2luY2x1ZGUgImdhbWUvcG9pbnRlcnMvUG9pbnRlcnMuaHBwIg0KI2luY2x1ZGUgInR5cGVzL3JhZ2UvUG9vbEVuY3J5cHRpb24uaHBwIg0KDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJcmFnZTo6ZndCYXNlUG9vbCogR2V0UGVkUG9vbCgpDQoJew0KCQlpZiAoUG9pbnRlcnMuUGVkUG9vbC0+bV9Jc1NldCkNCgkJew0KCQkJdWludDY0X3QgeCA9IF9yb3RsNjQoUG9pbnRlcnMuUGVkUG9vbC0+bV9TZWNvbmQsIDMwKTsNCgkJCXJldHVybiByZWludGVycHJldF9jYXN0PHJhZ2U6OmZ3QmFzZVBvb2wqPih+X3JvdGw2NChfcm90bDY0KHggXiBQb2ludGVycy5QZWRQb29sLT5tX0ZpcnN0LCAzMiksICgodWludDhfdCl4ICYgMHgxRnUpICsgMikpOw0KCQl9DQoNCgkJcmV0dXJuIG51bGxwdHI7DQoJfQ0KDQoJcmFnZTo6ZndCYXNlUG9vbCogR2V0T2JqZWN0UG9vbCgpDQoJew0KCQlpZiAoUG9pbnRlcnMuT2JqZWN0UG9vbC0+bV9Jc1NldCkNCgkJew0KCQkJdWludDY0X3QgeCA9IF9yb3RsNjQoUG9pbnRlcnMuT2JqZWN0UG9vbC0+bV9TZWNvbmQsIDMwKTsNCgkJCXJldHVybiByZWludGVycHJldF9jYXN0PHJhZ2U6OmZ3QmFzZVBvb2wqPih+X3JvdGw2NChfcm90bDY0KHggXiBQb2ludGVycy5PYmplY3RQb29sLT5tX0ZpcnN0LCAzMiksICgodWludDhfdCl4ICYgMHgxRnUpICsgMykpOw0KCQl9DQoNCgkJcmV0dXJuIG51bGxwdHI7DQoJfQ0KDQoJcmFnZTo6ZndWZWhpY2xlUG9vbCogR2V0VmVoaWNsZVBvb2woKQ0KCXsNCgkJcmV0dXJuICoqUG9pbnRlcnMuVmVoaWNsZVBvb2w7DQoJfQ0KfQ==
+#include "Pools.hpp"
+
+#include "game/pointers/Pointers.hpp"
+#include "types/rage/PoolEncryption.hpp"
+
+
+namespace YimMenu
+{
+	rage::fwBasePool* GetPedPool()
+	{
+		if (Pointers.PedPool->m_IsSet)
+		{
+			uint64_t x = _rotl64(Pointers.PedPool->m_Second, 30);
+			return reinterpret_cast<rage::fwBasePool*>(~_rotl64(_rotl64(x ^ Pointers.PedPool->m_First, 32), ((uint8_t)x & 0x1Fu) + 2));
+		}
+
+		return nullptr;
+	}
+
+	rage::fwBasePool* GetObjectPool()
+	{
+		if (Pointers.ObjectPool->m_IsSet)
+		{
+			uint64_t x = _rotl64(Pointers.ObjectPool->m_Second, 30);
+			return reinterpret_cast<rage::fwBasePool*>(~_rotl64(_rotl64(x ^ Pointers.ObjectPool->m_First, 32), ((uint8_t)x & 0x1Fu) + 3));
+		}
+
+		return nullptr;
+	}
+
+	rage::fwVehiclePool* GetVehiclePool()
+	{
+		return **Pointers.VehiclePool;
+	}
+}

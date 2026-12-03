@@ -1,1 +1,79 @@
-77u/I2luY2x1ZGUgImdhbWUvYmFja2VuZC9TZWxmLmhwcCIKI2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0xpc3RDb21tYW5kLmhwcCIKI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9nbG9iYWxzL0dsb2JhbFBsYXllckJELmhwcCIKI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9TY3JpcHRFdmVudC5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJc3RhdGljIHN0ZDo6dmVjdG9yPHN0ZDo6cGFpcjxpbnQsIGNvbnN0IGNoYXIqPj4gZ19JbnRlcmlvcnMgPSB7CgkgICAgeyhpbnQpZVNpbXBsZUludGVyaW9ySW5kZXg6OlNJTVBMRV9JTlRFUklPUl9BUk1PUllfVFJVQ0tfMSwgIk1PQyJ9LAoJICAgIHsoaW50KWVTaW1wbGVJbnRlcmlvckluZGV4OjpTSU1QTEVfSU5URVJJT1JfQ0FTSU5PLCAiQ2FzaW5vIn0sCgkgICAgeyhpbnQpZVNpbXBsZUludGVyaW9ySW5kZXg6OlNJTVBMRV9JTlRFUklPUl9DQVNJTk9fQVBULCAiQ2FzaW5vIFBlbnRob3VzZSJ9LAoJICAgIHsoaW50KWVTaW1wbGVJbnRlcmlvckluZGV4OjpTSU1QTEVfSU5URVJJT1JfQVJDQURFX0RBVklTLCAiQXJjYWRlIChEYXZpcykifSwKCSAgICB7KGludCllU2ltcGxlSW50ZXJpb3JJbmRleDo6U0lNUExFX0lOVEVSSU9SX0FSQ0FERV9HUkFQRVNFRUQsICJBcmNhZGUgKEdyYXBlc2VlZCkifSwKCSAgICB7KGludCllU2ltcGxlSW50ZXJpb3JJbmRleDo6U0lNUExFX0lOVEVSSU9SX0FSQ0FERV9MQV9NRVNBLCAiQXJjYWRlIChMYSBNZXNhKSJ9LAoJICAgIHsoaW50KWVTaW1wbGVJbnRlcmlvckluZGV4OjpTSU1QTEVfSU5URVJJT1JfQVJDQURFX1BBTEVUT19CQVksICJBcmNhZGUgKFBhbGV0byBCYXkpIn0sCgkgICAgeyhpbnQpZVNpbXBsZUludGVyaW9ySW5kZXg6OlNJTVBMRV9JTlRFUklPUl9BUkNBREVfUk9DS0ZPUkRfSElMTFMsICJBcmNhZGUgKFJvY2tmb3JkIEhpbGxzKSJ9LAoJICAgIHsoaW50KWVTaW1wbGVJbnRlcmlvckluZGV4OjpTSU1QTEVfSU5URVJJT1JfQVJDQURFX1dFU1RfVklORVdPT0QsICJBcmNhZGUgKFdlc3QgVmluZXdvb2QpIn0sCgkgICAgeyhpbnQpZVNpbXBsZUludGVyaW9ySW5kZXg6OlNJTVBMRV9JTlRFUklPUl9DQVNJTk9fTklHSFRDTFVCLCAiTXVzaWMgTG9ja2VyIn0sCgkgICAgeyhpbnQpZVNpbXBsZUludGVyaW9ySW5kZXg6OlNJTVBMRV9JTlRFUklPUl9BVVRPX1NIT1BfQlVSVE9OLCAiQXV0byBTaG9wIChCdXJ0b24pIn0sCgkgICAgeyhpbnQpZVNpbXBsZUludGVyaW9ySW5kZXg6OlNJTVBMRV9JTlRFUklPUl9BVVRPX1NIT1BfTEFfTUVTQSwgIkF1dG8gU2hvcCAoTGEgTWVzYSkifSwKCSAgICB7KGludCllU2ltcGxlSW50ZXJpb3JJbmRleDo6U0lNUExFX0lOVEVSSU9SX0FVVE9fU0hPUF9NSVNTSU9OX1JPVywgIkF1dG8gU2hvcCAoTWlzc2lvbiBSb3cpIn0sCgkgICAgeyhpbnQpZVNpbXBsZUludGVyaW9ySW5kZXg6OlNJTVBMRV9JTlRFUklPUl9BVVRPX1NIT1BfUkFOQ0hPLCAiQXV0byBTaG9wIChSYW5jaG8pIn0sCgkgICAgeyhpbnQpZVNpbXBsZUludGVyaW9ySW5kZXg6OlNJTVBMRV9JTlRFUklPUl9BVVRPX1NIT1BfU1RSQVdCRVJSWSwgIkF1dG8gU2hvcCAoU3RyYXdiZXJyeSkifSwKCSAgICB7KGludCllU2ltcGxlSW50ZXJpb3JJbmRleDo6U0lNUExFX0lOVEVSSU9SX0NBUl9NRUVULCAiQ2FyIE1lZXQifSwgLy8gcmVxdWlyZXMgcGxheWVycyB0byBoYXZlIGJlZW4gdGhlcmUgYXQgbGVhc3Qgb25jZSBvbiB0aGVpciBvd24KCSAgICB7KGludCllU2ltcGxlSW50ZXJpb3JJbmRleDo6U0lNUExFX0lOVEVSSU9SX0ZJWEVSX0hRX0hBV0lDSywgIkFnZW5jeSAoSGF3aWNrKSJ9LAoJICAgIHsoaW50KWVTaW1wbGVJbnRlcmlvckluZGV4OjpTSU1QTEVfSU5URVJJT1JfRklYRVJfSFFfUk9DS0ZPUkQsICJBZ2VuY3kgKFJvY2tmb3JkKSJ9LAoJICAgIHsoaW50KWVTaW1wbGVJbnRlcmlvckluZGV4OjpTSU1QTEVfSU5URVJJT1JfRklYRVJfSFFfU0VPVUwsICJBZ2VuY3kgKExpdHRsZSBTZW91bCkifSwKCSAgICB7KGludCllU2ltcGxlSW50ZXJpb3JJbmRleDo6U0lNUExFX0lOVEVSSU9SX0ZJWEVSX0hRX1ZFU1BVQ0NJLCAiQWdlbmN5IChWZXNwdWNjaSkifSwKCSAvLyB7KGludCllU2ltcGxlSW50ZXJpb3JJbmRleDo6U0lNUExFX0lOVEVSSU9SX0FDSURfTEFCLCAiQWNpZCBMYWIifSwgc3R1Y2sgaW4gYmxhY2sgc2NyZWVuCgkgICAgeyhpbnQpZVNpbXBsZUludGVyaW9ySW5kZXg6OlNJTVBMRV9JTlRFUklPUl9KVUdHQUxPX0hJREVPVVQsICJGcmVha2hvdXNlIn0sCgkgICAgeyhpbnQpZVNpbXBsZUludGVyaW9ySW5kZXg6OlNJTVBMRV9JTlRFUklPUl9TQUxWQUdFX1lBUkRfTEFfUFVFUlRBLCAiU2FsdmFnZSBZYXJkIChMYSBQdWVydGEpIn0sCgkgICAgeyhpbnQpZVNpbXBsZUludGVyaW9ySW5kZXg6OlNJTVBMRV9JTlRFUklPUl9TQUxWQUdFX1lBUkRfTVVSSUVUVEFfSEVJR0hUUywgIlNhbHZhZ2UgWWFyZCAoTXVyaWV0dGEgSGVpZ2h0cykifSwKCSAgICB7KGludCllU2ltcGxlSW50ZXJpb3JJbmRleDo6U0lNUExFX0lOVEVSSU9SX1NBTFZBR0VfWUFSRF9QQUxFVE9fQkFZLCAiU2FsdmFnZSBZYXJkIChQYWxldG8gQmF5KSJ9LAoJICAgIHsoaW50KWVTaW1wbGVJbnRlcmlvckluZGV4OjpTSU1QTEVfSU5URVJJT1JfU0FMVkFHRV9ZQVJEX1NBTkRZX1NIT1JFUywgIlNhbHZhZ2UgWWFyZCAoU2FuZHkgU2hvcmVzKSJ9LAoJICAgIHsoaW50KWVTaW1wbGVJbnRlcmlvckluZGV4OjpTSU1QTEVfSU5URVJJT1JfU0FMVkFHRV9ZQVJEX1NUUkFXQkVSUlksICJTYWx2YWdlIFlhcmQgKFN0cmF3YmVycnkpIn0sCgkgICAgeyhpbnQpZVNpbXBsZUludGVyaW9ySW5kZXg6OlNJTVBMRV9JTlRFUklPUl9CQUlMX09GRklDRV9EQVZJUywgIkJhaWwgT2ZmaWNlIChEYXZpcykifSwKCSAgICB7KGludCllU2ltcGxlSW50ZXJpb3JJbmRleDo6U0lNUExFX0lOVEVSSU9SX0JBSUxfT0ZGSUNFX0RFTF9QRVJSTywgIkJhaWwgT2ZmaWNlIChEZWwgUGVycm8pIn0sCgkgICAgeyhpbnQpZVNpbXBsZUludGVyaW9ySW5kZXg6OlNJTVBMRV9JTlRFUklPUl9CQUlMX09GRklDRV9NSVNTSU9OX1JPVywgIkJhaWwgT2ZmaWNlIChNaXNzaW9uIFJvdykifSwKCSAgICB7KGludCllU2ltcGxlSW50ZXJpb3JJbmRleDo6U0lNUExFX0lOVEVSSU9SX0JBSUxfT0ZGSUNFX1BBTEVUT19CQVksICJCYWlsIE9mZmljZSAoUGFsZXRvIEJheSkifSwKCSAgICB7KGludCllU2ltcGxlSW50ZXJpb3JJbmRleDo6U0lNUExFX0lOVEVSSU9SX0JBSUxfT0ZGSUNFX1dFU1RfVklORVdPT0QsICJCYWlsIE9mZmljZSAoV2VzdCBWaW5ld29vZCkifSwKCSAgICB7KGludCllU2ltcGxlSW50ZXJpb3JJbmRleDo6U0lNUExFX0lOVEVSSU9SX0hBQ0tFUl9ERU4sICJHYXJtZW50IEZhY3RvcnkifSwKCSAgICB7KGludCllU2ltcGxlSW50ZXJpb3JJbmRleDo6U0lNUExFX0lOVEVSSU9SX0ZJRUxEX0hBTkdBUiwgIkZpZWxkIEhhbmdhciJ9LAoJICAgIHsoaW50KWVTaW1wbGVJbnRlcmlvckluZGV4OjpTSU1QTEVfSU5URVJJT1JfU01BTExfQlVTSU5FU1NfQ0FSX1dBU0gsICJDYXIgV2FzaCJ9LAoJICAgIHsoaW50KWVTaW1wbGVJbnRlcmlvckluZGV4OjpTSU1QTEVfSU5URVJJT1JfU01BTExfQlVTSU5FU1NfV0VFRF9TSE9QLCAiV2VlZCBTaG9wIn0sCgkgICAgeyhpbnQpZVNpbXBsZUludGVyaW9ySW5kZXg6OlNJTVBMRV9JTlRFUklPUl9TTUFMTF9CVVNJTkVTU19IRUxJX1RPVVJTLCAiSGVsaSBUb3VycyJ9LAoKCX07CgoJc3RhdGljIExpc3RDb21tYW5kIF9TZWxlY3RlZEludGVyaW9yeyJzZW5kdG9pbnRlcmlvcmluZGV4IiwgIumAgeWFpeWupOWGhee0ouW8lSIsICLopoHlsIbnjqnlrrbpgIHlhaXnmoTlrqTlhoXntKLlvJUiLCBnX0ludGVyaW9ycywgKGludCllU2ltcGxlSW50ZXJpb3JJbmRleDo6U0lNUExFX0lOVEVSSU9SX0FSTU9SWV9UUlVDS18xfTsKCgljbGFzcyBTZW5kVG9JbnRlcmlvciA6IHB1YmxpYyBQbGF5ZXJDb21tYW5kCgl7CgkJdXNpbmcgUGxheWVyQ29tbWFuZDo6UGxheWVyQ29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uQ2FsbChQbGF5ZXIgcGxheWVyKSBvdmVycmlkZQoJCXsKCQkJT25DYWxsKHN0ZDo6dmVjdG9ye3BsYXllcn0pOwoJCX0KCgkJdmlydHVhbCB2b2lkIE9uQ2FsbChjb25zdCBzdGQ6OnZlY3RvcjxQbGF5ZXI+JiBwbGF5ZXJzKSBvdmVycmlkZQoJCXsKCQkJU0NSSVBUX0VWRU5UX1NFTkRfVE9fSU5URVJJT1IgbWVzc2FnZTsKCQkJbWVzc2FnZS5JbnRlcmlvciA9IF9TZWxlY3RlZEludGVyaW9yLkdldFN0YXRlKCk7CgkJCW1lc3NhZ2UuRW50ZXJPd25lckludGVyaW9yID0gdHJ1ZTsKCQkJbWVzc2FnZS5Hb29uc09ubHkgPSBmYWxzZTsKCQkJbWVzc2FnZS5JbnN0YW5jZUlkID0gMDsKCQkJbWVzc2FnZS5TdWJJbnN0YW5jZUlkID0gLTE7CgkJCW1lc3NhZ2UuT3duZXIgPSBTZWxmOjpHZXRQbGF5ZXIoKS5HZXRJZCgpOwoJCQltZXNzYWdlLkRpc3RhbmNlID0gOTk5OTk7CgkJCW1lc3NhZ2UuUG9zaXRpb24gPSB7MCwgMCwgMH07CgkJCWZvciAoYXV0byYgcGxheWVyIDogcGxheWVycykKCQkJCW1lc3NhZ2UuU2V0UGxheWVyKHBsYXllci5HZXRJZCgpKTsKCQkJbWVzc2FnZS5TZW5kKCk7CgkJfQoJfTsKCglzdGF0aWMgU2VuZFRvSW50ZXJpb3IgX1NlbmRUb0ludGVyaW9yeyJzZW5kdG9pbnRlcmlvciIsICLpgIHlhaXlrqTlhoUiLCAi5bCG546p5a626YCB5YWl5omA6YCJ5a6k5YaFIn07Cn0=
+﻿#include "game/backend/Self.hpp"
+#include "game/commands/PlayerCommand.hpp"
+#include "core/commands/ListCommand.hpp"
+#include "types/script/globals/GlobalPlayerBD.hpp"
+#include "types/script/ScriptEvent.hpp"
+
+namespace YimMenu::Features
+{
+	static std::vector<std::pair<int, const char*>> g_Interiors = {
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_ARMORY_TRUCK_1, "MOC"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_CASINO, "Casino"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_CASINO_APT, "Casino Penthouse"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_ARCADE_DAVIS, "Arcade (Davis)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_ARCADE_GRAPESEED, "Arcade (Grapeseed)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_ARCADE_LA_MESA, "Arcade (La Mesa)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_ARCADE_PALETO_BAY, "Arcade (Paleto Bay)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_ARCADE_ROCKFORD_HILLS, "Arcade (Rockford Hills)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_ARCADE_WEST_VINEWOOD, "Arcade (West Vinewood)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_CASINO_NIGHTCLUB, "Music Locker"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_AUTO_SHOP_BURTON, "Auto Shop (Burton)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_AUTO_SHOP_LA_MESA, "Auto Shop (La Mesa)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_AUTO_SHOP_MISSION_ROW, "Auto Shop (Mission Row)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_AUTO_SHOP_RANCHO, "Auto Shop (Rancho)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_AUTO_SHOP_STRAWBERRY, "Auto Shop (Strawberry)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_CAR_MEET, "Car Meet"}, // requires players to have been there at least once on their own
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_FIXER_HQ_HAWICK, "Agency (Hawick)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_FIXER_HQ_ROCKFORD, "Agency (Rockford)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_FIXER_HQ_SEOUL, "Agency (Little Seoul)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_FIXER_HQ_VESPUCCI, "Agency (Vespucci)"},
+	 // {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_ACID_LAB, "Acid Lab"}, stuck in black screen
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_JUGGALO_HIDEOUT, "Freakhouse"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_SALVAGE_YARD_LA_PUERTA, "Salvage Yard (La Puerta)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_SALVAGE_YARD_MURIETTA_HEIGHTS, "Salvage Yard (Murietta Heights)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_SALVAGE_YARD_PALETO_BAY, "Salvage Yard (Paleto Bay)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_SALVAGE_YARD_SANDY_SHORES, "Salvage Yard (Sandy Shores)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_SALVAGE_YARD_STRAWBERRY, "Salvage Yard (Strawberry)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_BAIL_OFFICE_DAVIS, "Bail Office (Davis)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_BAIL_OFFICE_DEL_PERRO, "Bail Office (Del Perro)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_BAIL_OFFICE_MISSION_ROW, "Bail Office (Mission Row)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_BAIL_OFFICE_PALETO_BAY, "Bail Office (Paleto Bay)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_BAIL_OFFICE_WEST_VINEWOOD, "Bail Office (West Vinewood)"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_HACKER_DEN, "Garment Factory"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_FIELD_HANGAR, "Field Hangar"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_SMALL_BUSINESS_CAR_WASH, "Car Wash"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_SMALL_BUSINESS_WEED_SHOP, "Weed Shop"},
+	    {(int)eSimpleInteriorIndex::SIMPLE_INTERIOR_SMALL_BUSINESS_HELI_TOURS, "Heli Tours"},
+
+	};
+
+	static ListCommand _SelectedInterior{"sendtointeriorindex", "送入室内索引", "要将玩家送入的室内索引", g_Interiors, (int)eSimpleInteriorIndex::SIMPLE_INTERIOR_ARMORY_TRUCK_1};
+
+	class SendToInterior : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+
+		virtual void OnCall(Player player) override
+		{
+			OnCall(std::vector{player});
+		}
+
+		virtual void OnCall(const std::vector<Player>& players) override
+		{
+			SCRIPT_EVENT_SEND_TO_INTERIOR message;
+			message.Interior = _SelectedInterior.GetState();
+			message.EnterOwnerInterior = true;
+			message.GoonsOnly = false;
+			message.InstanceId = 0;
+			message.SubInstanceId = -1;
+			message.Owner = Self::GetPlayer().GetId();
+			message.Distance = 99999;
+			message.Position = {0, 0, 0};
+			for (auto& player : players)
+				message.SetPlayer(player.GetId());
+			message.Send();
+		}
+	};
+
+	static SendToInterior _SendToInterior{"sendtointerior", "送入室内", "将玩家送入所选室内"};
+}

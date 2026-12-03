@@ -1,1 +1,90 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTGlzdENvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1NlbGYuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvU2NyaXB0R2xvYmFsLmhwcCIKI2luY2x1ZGUgImdhbWUvcG9pbnRlcnMvUG9pbnRlcnMuaHBwIgojaW5jbHVkZSAidHlwZXMvc2NyaXB0L2dsb2JhbHMvR1BCRF9GTS5ocHAiCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvZ2xvYmFscy9HUEJEX0ZNXzIuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCWVudW0gY2xhc3MgZUFwcFZpbmV3b29kTWVudVNhZmUKCXsKCQlOSUdIVENMVUIsCgkJQVJDQURFLAoJCUFHRU5DWSwKCQlTQUxWQUdFX1lBUkQsCgkJQkFJTF9PRkZJQ0UsCgkJR0FSTUVOVF9GQUNUT1JZLAoJCUhBTkRTX09OX0NBUl9XQVNICgl9OwoKCXN0YXRpYyBzdGQ6OnZlY3RvcjxzdGQ6OnBhaXI8aW50LCBjb25zdCBjaGFyKj4+IGJ1c2luZXNzTmFtZXMgPSB7CgkgICAge3N0YXRpY19jYXN0PGludD4oZUFwcFZpbmV3b29kTWVudVNhZmU6Ok5JR0hUQ0xVQiksICLlpJzmgLvkvJoifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihlQXBwVmluZXdvb2RNZW51U2FmZTo6QVJDQURFKSwgIuihl+acuuWOhSJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KGVBcHBWaW5ld29vZE1lbnVTYWZlOjpBR0VOQ1kpLCAi5LqL5Yqh5omAIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oZUFwcFZpbmV3b29kTWVudVNhZmU6OlNBTFZBR0VfWUFSRCksICLlup/ovablnLoifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihlQXBwVmluZXdvb2RNZW51U2FmZTo6QkFJTF9PRkZJQ0UpLCAi5L+d6YeK5Yqe5YWs5a6kIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oZUFwcFZpbmV3b29kTWVudVNhZmU6OkdBUk1FTlRfRkFDVE9SWSksICLmnI3oo4XljoIifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihlQXBwVmluZXdvb2RNZW51U2FmZTo6SEFORFNfT05fQ0FSX1dBU0gpLCAi5rSX6L2m6KGMIn19OwoKCXN0YXRpYyBMaXN0Q29tbWFuZCBfU2VsZWN0ZWRCdXNpbmVzc3siYnVzaW5lc3NzYWZlIiwgIuS6p+S4miIsICLopoHpooblj5bmlLbnm4rnmoTkuqfkuJrjgIIiLCBidXNpbmVzc05hbWVzLCAwfTsKCgljbGFzcyBDbGFpbVNhZmVFYXJuaW5ncyA6IHB1YmxpYyBDb21tYW5kCgl7CgkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJewoJCQlpZiAoISpQb2ludGVycy5Jc1Nlc3Npb25TdGFydGVkKQoJCQkJcmV0dXJuOwoKCQkJc3dpdGNoIChzdGF0aWNfY2FzdDxlQXBwVmluZXdvb2RNZW51U2FmZT4oX1NlbGVjdGVkQnVzaW5lc3MuR2V0U3RhdGUoKSkpCgkJCXsKCQkJY2FzZSBlQXBwVmluZXdvb2RNZW51U2FmZTo6TklHSFRDTFVCOgoJCQl7CgkJCQlpZiAoR1BCRF9GTTo6R2V0KCktPkVudHJpZXNbU2VsZjo6R2V0UGxheWVyKCkuR2V0SWQoKV0uUHJvcGVydHlEYXRhLk5pZ2h0Y2x1YkRhdGEuU2FmZUNhc2hWYWx1ZSA+IDApCgkJCQkJKlNjcmlwdEdsb2JhbCgyNzA4OTQzKS5BczxCT09MKj4oKSA9IFRSVUU7CgkJCQlicmVhazsKCQkJfQoJCQljYXNlIGVBcHBWaW5ld29vZE1lbnVTYWZlOjpBUkNBREU6CgkJCXsKCQkJCWlmIChHUEJEX0ZNOjpHZXQoKS0+RW50cmllc1tTZWxmOjpHZXRQbGF5ZXIoKS5HZXRJZCgpXS5Qcm9wZXJ0eURhdGEuQXJjYWRlRGF0YS5TYWZlQ2FzaFZhbHVlID4gMCkKCQkJCQkqU2NyaXB0R2xvYmFsKDI3MDg5NTIpLkFzPEJPT0wqPigpID0gVFJVRTsKCQkJCWJyZWFrOwoJCQl9CgkJCWNhc2UgZUFwcFZpbmV3b29kTWVudVNhZmU6OkFHRU5DWToKCQkJewoJCQkJaWYgKEdQQkRfRk06OkdldCgpLT5FbnRyaWVzW1NlbGY6OkdldFBsYXllcigpLkdldElkKCldLlByb3BlcnR5RGF0YS5GaXhlckhRRGF0YS5TYWZlQ2FzaFZhbHVlID4gMCkKCQkJCQkqU2NyaXB0R2xvYmFsKDI3MDg5NjEpLkFzPEJPT0wqPigpID0gVFJVRTsKCQkJCWJyZWFrOwoJCQl9CgkJCWNhc2UgZUFwcFZpbmV3b29kTWVudVNhZmU6OlNBTFZBR0VfWUFSRDoKCQkJewoJCQkJaWYgKEdQQkRfRk06OkdldCgpLT5FbnRyaWVzW1NlbGY6OkdldFBsYXllcigpLkdldElkKCldLlByb3BlcnR5RGF0YS5TYWx2YWdlWWFyZERhdGEuVG90YWxFYXJuaW5ncyA+IDApCgkJCQkJKlNjcmlwdEdsb2JhbCgyNzA4OTcwKS5BczxCT09MKj4oKSA9IFRSVUU7CgkJCQlicmVhazsKCQkJfQoJCQljYXNlIGVBcHBWaW5ld29vZE1lbnVTYWZlOjpCQUlMX09GRklDRToKCQkJewoJCQkJaWYgKEdQQkRfRk06OkdldCgpLT5FbnRyaWVzW1NlbGY6OkdldFBsYXllcigpLkdldElkKCldLlByb3BlcnR5RGF0YS5CYWlsU2hvcERhdGEuU2FmZUNhc2hWYWx1ZSA+IDApCgkJCQkJKlNjcmlwdEdsb2JhbCgyNzA4OTc5KS5BczxCT09MKj4oKSA9IFRSVUU7CgkJCQlicmVhazsKCQkJfQoJCQljYXNlIGVBcHBWaW5ld29vZE1lbnVTYWZlOjpHQVJNRU5UX0ZBQ1RPUlk6CgkJCXsKCQkJCWlmIChHUEJEX0ZNOjpHZXQoKS0+RW50cmllc1tTZWxmOjpHZXRQbGF5ZXIoKS5HZXRJZCgpXS5Qcm9wZXJ0eURhdGEuSGFja2VyRGVuRGF0YS5TYWZlQ2FzaFZhbHVlID4gMCkKCQkJCQkqU2NyaXB0R2xvYmFsKDI3MDg5OTQpLkFzPEJPT0wqPigpID0gVFJVRTsKCQkJCWJyZWFrOwoJCQl9CgkJCWNhc2UgZUFwcFZpbmV3b29kTWVudVNhZmU6OkhBTkRTX09OX0NBUl9XQVNIOgoJCQl7CgkJCQlpZiAoR1BCRF9GTV8yOjpHZXQoKS0+RW50cmllc1tTZWxmOjpHZXRQbGF5ZXIoKS5HZXRJZCgpXS5TWVZlaFNhbGVEYXRhLkhPV0NEYXRhLlNhZmVDYXNoVmFsdWUgPiAwKQoJCQkJCSpTY3JpcHRHbG9iYWwoMjcwOTAwMSkuQXM8Qk9PTCo+KCkgPSBUUlVFOwoJCQkJYnJlYWs7CgkJCX0KCQkJfQoJCX0KCX07CgoJc3RhdGljIENsYWltU2FmZUVhcm5pbmdzIF9DbGFpbVNhZmVFYXJuaW5nc3siY2xhaW1zYWZlZWFybmluZ3MiLCAi6aKG5Y+W5L+d6Zmp566x5pS255uKIiwgIuS7juaJgOmAieS6p+S4mumihuWPluS/nemZqeeuseaUtuebiuOAgiJ9Owp9
+﻿#include "core/commands/ListCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/ScriptGlobal.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/script/globals/GPBD_FM.hpp"
+#include "types/script/globals/GPBD_FM_2.hpp"
+
+namespace YimMenu::Features
+{
+	enum class eAppVinewoodMenuSafe
+	{
+		NIGHTCLUB,
+		ARCADE,
+		AGENCY,
+		SALVAGE_YARD,
+		BAIL_OFFICE,
+		GARMENT_FACTORY,
+		HANDS_ON_CAR_WASH
+	};
+
+	static std::vector<std::pair<int, const char*>> businessNames = {
+	    {static_cast<int>(eAppVinewoodMenuSafe::NIGHTCLUB), "夜总会"},
+	    {static_cast<int>(eAppVinewoodMenuSafe::ARCADE), "街机厅"},
+	    {static_cast<int>(eAppVinewoodMenuSafe::AGENCY), "事务所"},
+	    {static_cast<int>(eAppVinewoodMenuSafe::SALVAGE_YARD), "废车场"},
+	    {static_cast<int>(eAppVinewoodMenuSafe::BAIL_OFFICE), "保释办公室"},
+	    {static_cast<int>(eAppVinewoodMenuSafe::GARMENT_FACTORY), "服装厂"},
+	    {static_cast<int>(eAppVinewoodMenuSafe::HANDS_ON_CAR_WASH), "洗车行"}};
+
+	static ListCommand _SelectedBusiness{"businesssafe", "产业", "要领取收益的产业。", businessNames, 0};
+
+	class ClaimSafeEarnings : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			if (!*Pointers.IsSessionStarted)
+				return;
+
+			switch (static_cast<eAppVinewoodMenuSafe>(_SelectedBusiness.GetState()))
+			{
+			case eAppVinewoodMenuSafe::NIGHTCLUB:
+			{
+				if (GPBD_FM::Get()->Entries[Self::GetPlayer().GetId()].PropertyData.NightclubData.SafeCashValue > 0)
+					*ScriptGlobal(2708943).As<BOOL*>() = TRUE;
+				break;
+			}
+			case eAppVinewoodMenuSafe::ARCADE:
+			{
+				if (GPBD_FM::Get()->Entries[Self::GetPlayer().GetId()].PropertyData.ArcadeData.SafeCashValue > 0)
+					*ScriptGlobal(2708952).As<BOOL*>() = TRUE;
+				break;
+			}
+			case eAppVinewoodMenuSafe::AGENCY:
+			{
+				if (GPBD_FM::Get()->Entries[Self::GetPlayer().GetId()].PropertyData.FixerHQData.SafeCashValue > 0)
+					*ScriptGlobal(2708961).As<BOOL*>() = TRUE;
+				break;
+			}
+			case eAppVinewoodMenuSafe::SALVAGE_YARD:
+			{
+				if (GPBD_FM::Get()->Entries[Self::GetPlayer().GetId()].PropertyData.SalvageYardData.TotalEarnings > 0)
+					*ScriptGlobal(2708970).As<BOOL*>() = TRUE;
+				break;
+			}
+			case eAppVinewoodMenuSafe::BAIL_OFFICE:
+			{
+				if (GPBD_FM::Get()->Entries[Self::GetPlayer().GetId()].PropertyData.BailShopData.SafeCashValue > 0)
+					*ScriptGlobal(2708979).As<BOOL*>() = TRUE;
+				break;
+			}
+			case eAppVinewoodMenuSafe::GARMENT_FACTORY:
+			{
+				if (GPBD_FM::Get()->Entries[Self::GetPlayer().GetId()].PropertyData.HackerDenData.SafeCashValue > 0)
+					*ScriptGlobal(2708994).As<BOOL*>() = TRUE;
+				break;
+			}
+			case eAppVinewoodMenuSafe::HANDS_ON_CAR_WASH:
+			{
+				if (GPBD_FM_2::Get()->Entries[Self::GetPlayer().GetId()].SYVehSaleData.HOWCData.SafeCashValue > 0)
+					*ScriptGlobal(2709001).As<BOOL*>() = TRUE;
+				break;
+			}
+			}
+		}
+	};
+
+	static ClaimSafeEarnings _ClaimSafeEarnings{"claimsafeearnings", "领取保险箱收益", "从所选产业领取保险箱收益。"};
+}

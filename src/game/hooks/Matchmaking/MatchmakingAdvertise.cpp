@@ -1,1 +1,14 @@
-I2luY2x1ZGUgImdhbWUvaG9va3MvSG9va3MuaHBwIg0KI2luY2x1ZGUgImNvcmUvaG9va2luZy9EZXRvdXJIb29rLmhwcCINCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvQ3VzdG9tTWF0Y2htYWtpbmcuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudTo6SG9va3MNCnsNCglib29sIE1hdGNobWFraW5nOjpNYXRjaG1ha2luZ0FkdmVydGlzZShpbnQgcHJvZmlsZV9pbmRleCwgaW50IG51bV9zbG90cywgaW50IGF2YWlsYWJsZV9zbG90cywgTWF0Y2htYWtpbmdBdHRyaWJ1dGVzKiBkYXRhLCBzdGQ6OnVpbnQ2NF90IHNlc3Npb25faWQsIHJhZ2U6OnJsU2Vzc2lvbkluZm8qIGluZm8sIE1hdGNobWFraW5nSWQqIG91dF9pZCwgcmFnZTo6cmxUYXNrU3RhdHVzKiBzdGF0dXMpDQoJew0KCQlpZiAoIUN1c3RvbU1hdGNobWFraW5nOjpPbkFkdmVydGlzZShudW1fc2xvdHMsIGF2YWlsYWJsZV9zbG90cywgaW5mbywgZGF0YSwgb3V0X2lkLCBzdGF0dXMpKQ0KCQkJcmV0dXJuIHRydWU7DQoNCgkJcmV0dXJuIEJhc2VIb29rOjpHZXQ8TWF0Y2htYWtpbmc6Ok1hdGNobWFraW5nQWR2ZXJ0aXNlLCBEZXRvdXJIb29rPGRlY2x0eXBlKCZNYXRjaG1ha2luZzo6TWF0Y2htYWtpbmdBZHZlcnRpc2UpPj4oKS0+T3JpZ2luYWwoKShwcm9maWxlX2luZGV4LCBudW1fc2xvdHMsIGF2YWlsYWJsZV9zbG90cywgZGF0YSwgc2Vzc2lvbl9pZCwgaW5mbywgb3V0X2lkLCBzdGF0dXMpOw0KCX0NCn0=
+#include "game/hooks/Hooks.hpp"
+#include "core/hooking/DetourHook.hpp"
+#include "game/backend/CustomMatchmaking.hpp"
+
+namespace YimMenu::Hooks
+{
+	bool Matchmaking::MatchmakingAdvertise(int profile_index, int num_slots, int available_slots, MatchmakingAttributes* data, std::uint64_t session_id, rage::rlSessionInfo* info, MatchmakingId* out_id, rage::rlTaskStatus* status)
+	{
+		if (!CustomMatchmaking::OnAdvertise(num_slots, available_slots, info, data, out_id, status))
+			return true;
+
+		return BaseHook::Get<Matchmaking::MatchmakingAdvertise, DetourHook<decltype(&Matchmaking::MatchmakingAdvertise)>>()->Original()(profile_index, num_slots, available_slots, data, session_id, info, out_id, status);
+	}
+}

@@ -1,1 +1,36 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9Qb29scy5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgS2lsbEFsbCA6IHB1YmxpYyBDb21tYW5kCgl7CgkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJewoJCQlmb3IgKGF1dG8gcGVkIDogUG9vbHM6OkdldFBlZHMoKSkKCQkJewoJCQkJaWYgKCFwZWQuSXNQbGF5ZXIoKSkKCQkJCQlwZWQuS2lsbCgpOwoJCQl9CgkJfQoJfTsKCgljbGFzcyBLaWxsQWxsRW5lbWllcyA6IHB1YmxpYyBDb21tYW5kCgl7CgkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJewoJCQlmb3IgKGF1dG8gcGVkIDogUG9vbHM6OkdldFBlZHMoKSkKCQkJewoJCQkJaWYgKCFwZWQuSXNQbGF5ZXIoKSAmJiBwZWQuSXNFbmVteSgpKQoJCQkJCXBlZC5LaWxsKCk7CgkJCX0KCQl9Cgl9OwoKCXN0YXRpYyBLaWxsQWxsIF9LaWxsQWxseyJraWxsYWxscGVkcyIsICLlh7vmnYDmiYDmnInooYzkuroiLCAi5Ye75p2A5ri45oiP5LiW55WM5Lit55qE5omA5pyJ6KGM5Lq6In07CglzdGF0aWMgS2lsbEFsbEVuZW1pZXMgX0tpbGxBbGxFbmVtaWVzeyJraWxsYWxsZW5lbWllcyIsICLlh7vmnYDmiYDmnInmlYzkuroiLCAi5Ye75p2A5ri45oiP5LiW55WM5Lit55qE5omA5pyJ5pWM5Lq6In07Cn0=
+﻿#include "core/commands/Command.hpp"
+#include "game/gta/Pools.hpp"
+
+namespace YimMenu::Features
+{
+	class KillAll : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			for (auto ped : Pools::GetPeds())
+			{
+				if (!ped.IsPlayer())
+					ped.Kill();
+			}
+		}
+	};
+
+	class KillAllEnemies : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			for (auto ped : Pools::GetPeds())
+			{
+				if (!ped.IsPlayer() && ped.IsEnemy())
+					ped.Kill();
+			}
+		}
+	};
+
+	static KillAll _KillAll{"killallpeds", "击杀所有行人", "击杀游戏世界中的所有行人"};
+	static KillAllEnemies _KillAllEnemies{"killallenemies", "击杀所有敌人", "击杀游戏世界中的所有敌人"};
+}

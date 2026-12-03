@@ -1,1 +1,52 @@
-I2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YUxpYnJhcnkuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVNjcmlwdC5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhVXRpbHMuaHBwIg0KI2luY2x1ZGUgImNvcmUvdXRpbC9Kb2FhdC5ocHAiDQoNCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCINCg0KI2luY2x1ZGUgPGNocm9ubz4NCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okx1YQ0Kew0KCWNsYXNzIFV0aWwgOiBMdWFMaWJyYXJ5DQoJew0KCQl1c2luZyBMdWFMaWJyYXJ5OjpMdWFMaWJyYXJ5Ow0KDQoJCXN0YXRpYyBpbnQgSm9hYXQobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJY29uc3QgY2hhciogc3RyaW5nID0gQ2hlY2tTdHJpbmdTYWZlKHN0YXRlLCAxKTsNCgkJCWx1YV9wdXNoaW50ZWdlcihzdGF0ZSwgKGludClZaW1NZW51OjpKb2FhdChzdHJpbmcpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBUaW1lKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8gbm93ID0gc3RkOjpjaHJvbm86OnN5c3RlbV9jbG9jazo6bm93KCk7DQoJCQlhdXRvIGR1cmF0aW9uID0gbm93LnRpbWVfc2luY2VfZXBvY2goKTsNCgkJCWF1dG8gbWlsbGlzZWNvbmRzID0gc3RkOjpjaHJvbm86OmR1cmF0aW9uX2Nhc3Q8c3RkOjpjaHJvbm86Om1pbGxpc2Vjb25kcz4oZHVyYXRpb24pLmNvdW50KCk7DQoNCgkJCWx1YV9wdXNoaW50ZWdlcihzdGF0ZSwgbWlsbGlzZWNvbmRzKTsNCg0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IEdldEdhbWVWZXJzaW9uKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWx1YV9wdXNoc3RyaW5nKHN0YXRlLCBQb2ludGVycy5PbmxpbmVWZXJzaW9uKTsNCgkJCWx1YV9wdXNoc3RyaW5nKHN0YXRlLCBQb2ludGVycy5HYW1lVmVyc2lvbik7DQoJCQlyZXR1cm4gMjsNCgkJfQ0KDQoJCXZpcnR1YWwgdm9pZCBSZWdpc3RlcihsdWFfU3RhdGUqIHN0YXRlKSBvdmVycmlkZQkNCgkJew0KCQkJbHVhX25ld3RhYmxlKHN0YXRlKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBKb2FhdCwgImpvYWF0Iik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgVGltZSwgInRpbWUiKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBHZXRHYW1lVmVyc2lvbiwgImdldF9nYW1lX3ZlcnNpb24iKTsNCgkJCWx1YV9zZXRnbG9iYWwoc3RhdGUsICJ1dGlsIik7DQoJCX0NCgl9Ow0KDQoJVXRpbCBfVXRpbDsNCn0NCg==
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "core/util/Joaat.hpp"
+
+#include "game/pointers/Pointers.hpp"
+
+#include <chrono>
+
+namespace YimMenu::Lua
+{
+	class Util : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+
+		static int Joaat(lua_State* state)
+		{
+			const char* string = CheckStringSafe(state, 1);
+			lua_pushinteger(state, (int)YimMenu::Joaat(string));
+			return 1;
+		}
+
+		static int Time(lua_State* state)
+		{
+			auto now = std::chrono::system_clock::now();
+			auto duration = now.time_since_epoch();
+			auto milliseconds = std::chrono::duration_cast<std::chrono::milliseconds>(duration).count();
+
+			lua_pushinteger(state, milliseconds);
+
+			return 1;
+		}
+
+		static int GetGameVersion(lua_State* state)
+		{
+			lua_pushstring(state, Pointers.OnlineVersion);
+			lua_pushstring(state, Pointers.GameVersion);
+			return 2;
+		}
+
+		virtual void Register(lua_State* state) override	
+		{
+			lua_newtable(state);
+			SetFunction(state, Joaat, "joaat");
+			SetFunction(state, Time, "time");
+			SetFunction(state, GetGameVersion, "get_game_version");
+			lua_setglobal(state, "util");
+		}
+	};
+
+	Util _Util;
+}

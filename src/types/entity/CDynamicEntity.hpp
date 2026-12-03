@@ -1,1 +1,16 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiQ0VudGl0eS5ocHAiDQojaW5jbHVkZSA8Y3N0ZGRlZj4NCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3MgbmV0T2JqZWN0Ow0KfQ0KDQpjbGFzcyBDRHluYW1pY0VudGl0eSA6IHB1YmxpYyBDRW50aXR5DQp7DQpwdWJsaWM6DQoJY2xhc3MgcmFnZTo6bmV0T2JqZWN0KiBtX05ldE9iamVjdDsgLy8weDAwRDANCgljaGFyIGdhcEQ4WzE2XTsNCgl1aW50NjRfdCBxd29yZEU4Ow0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKENEeW5hbWljRW50aXR5KSA9PSAweEYwKTs=
+#pragma once
+#include "CEntity.hpp"
+#include <cstddef>
+namespace rage
+{
+	class netObject;
+}
+
+class CDynamicEntity : public CEntity
+{
+public:
+	class rage::netObject* m_NetObject; //0x00D0
+	char gapD8[16];
+	uint64_t qwordE8;
+};
+static_assert(sizeof(CDynamicEntity) == 0xF0);

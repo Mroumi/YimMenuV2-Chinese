@@ -1,1 +1,51 @@
-I2luY2x1ZGUgIkxpc3RDb21tYW5kLmhwcCINCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvRmliZXJQb29sLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgl2b2lkIExpc3RDb21tYW5kOjpPbkNhbGwoKQ0KCXsNCgl9DQoNCgl2b2lkIExpc3RDb21tYW5kOjpTYXZlU3RhdGUobmxvaG1hbm46Ompzb24mIHZhbHVlKQ0KCXsNCgkJdmFsdWUgPSBtX1N0YXRlOw0KCX0NCg0KCXZvaWQgTGlzdENvbW1hbmQ6OkxvYWRTdGF0ZShubG9obWFubjo6anNvbiYgdmFsdWUpDQoJew0KCQltX1N0YXRlID0gdmFsdWU7DQoJfQ0KDQoJTGlzdENvbW1hbmQ6Okxpc3RDb21tYW5kKHN0ZDo6c3RyaW5nIG5hbWUsIHN0ZDo6c3RyaW5nIGxhYmVsLCBzdGQ6OnN0cmluZyBkZXNjcmlwdGlvbiwgc3RkOjp2ZWN0b3I8c3RkOjpwYWlyPGludCwgY29uc3QgY2hhcio+PiBsaXN0LCBpbnQgZGVmX3ZhbCkgOg0KCSAgICBDb21tYW5kKG5hbWUsIGxhYmVsLCBkZXNjcmlwdGlvbiwgMCksDQoJICAgIG1fTGlzdChsaXN0KSwNCgkgICAgbV9TdGF0ZShkZWZfdmFsKQ0KCXsNCgl9DQoNCglpbnQgTGlzdENvbW1hbmQ6OkdldFN0YXRlKCkNCgl7DQoJCXJldHVybiBtX1N0YXRlOw0KCX0NCg0KCXZvaWQgTGlzdENvbW1hbmQ6OlNldFN0YXRlKGludCBzdGF0ZSkNCgl7DQoJCUZpYmVyUG9vbDo6UHVzaChbdGhpc10gew0KCQkJT25DaGFuZ2UoKTsNCgkJfSk7DQoJCW1fU3RhdGUgPSBzdGF0ZTsNCgkJTWFya0RpcnR5KCk7DQoJfQ0KDQoJdm9pZCBMaXN0Q29tbWFuZDo6U2V0TGlzdChzdGQ6OnZlY3RvcjxzdGQ6OnBhaXI8aW50LCBjb25zdCBjaGFyKj4+IGxpc3QpDQoJew0KCQltX0xpc3QgPSBzdGQ6Om1vdmUobGlzdCk7DQoJCU1hcmtEaXJ0eSgpOw0KCX0NCg0KCXN0ZDo6dmVjdG9yPHN0ZDo6cGFpcjxpbnQsIGNvbnN0IGNoYXIqPj4mIExpc3RDb21tYW5kOjpHZXRMaXN0KCkNCgl7DQoJCXJldHVybiBtX0xpc3Q7DQoJfQ0KfQ==
+#include "ListCommand.hpp"
+#include "core/backend/FiberPool.hpp"
+
+namespace YimMenu
+{
+	void ListCommand::OnCall()
+	{
+	}
+
+	void ListCommand::SaveState(nlohmann::json& value)
+	{
+		value = m_State;
+	}
+
+	void ListCommand::LoadState(nlohmann::json& value)
+	{
+		m_State = value;
+	}
+
+	ListCommand::ListCommand(std::string name, std::string label, std::string description, std::vector<std::pair<int, const char*>> list, int def_val) :
+	    Command(name, label, description, 0),
+	    m_List(list),
+	    m_State(def_val)
+	{
+	}
+
+	int ListCommand::GetState()
+	{
+		return m_State;
+	}
+
+	void ListCommand::SetState(int state)
+	{
+		FiberPool::Push([this] {
+			OnChange();
+		});
+		m_State = state;
+		MarkDirty();
+	}
+
+	void ListCommand::SetList(std::vector<std::pair<int, const char*>> list)
+	{
+		m_List = std::move(list);
+		MarkDirty();
+	}
+
+	std::vector<std::pair<int, const char*>>& ListCommand::GetList()
+	{
+		return m_List;
+	}
+}

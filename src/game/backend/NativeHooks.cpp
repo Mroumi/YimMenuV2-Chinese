@@ -1,1 +1,134 @@
-I2luY2x1ZGUgIk5hdGl2ZUhvb2tzLmhwcCINCg0KI2luY2x1ZGUgImdhbWUvZ3RhL2ludm9rZXIvSW52b2tlci5ocHAiDQoNCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvc2NyUHJvZ3JhbS5ocHAiDQoNCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglOYXRpdmVIb29rczo6UHJvZ3JhbTo6UHJvZ3JhbShyYWdlOjpzY3JQcm9ncmFtKiBwcm9ncmFtKSA6DQoJICAgIG1fUHJvZ3JhbShwcm9ncmFtKSwNCgkgICAgbV9Ib29rKHN0ZDo6bWFrZV91bmlxdWU8Vk1USG9vaz4oInJhZ2U6OnNjclByb2dyYW0iLCBwcm9ncmFtLCA5KSkNCgl7DQoJCW1fSG9vay0+SG9vayg2LCByZWludGVycHJldF9jYXN0PHZvaWQqPigmU2NyUHJvZ3JhbV9EdG9yKSk7DQoJCW1fSG9vay0+RW5hYmxlKCk7DQoJCW1fT3JpZ0hhbmRsZXJzID0gbmV3IHJhZ2U6OnNjck5hdGl2ZUhhbmRsZXJbcHJvZ3JhbS0+bV9OYXRpdmVDb3VudF07DQoJCW1lbWNweShtX09yaWdIYW5kbGVycywgcHJvZ3JhbS0+bV9OYXRpdmVFbnRyeXBvaW50cywgcHJvZ3JhbS0+bV9OYXRpdmVDb3VudCAqIHNpemVvZihyYWdlOjpzY3JOYXRpdmVIYW5kbGVyKSk7DQoJfQ0KDQoJdm9pZCBOYXRpdmVIb29rczo6UHJvZ3JhbTo6QXBwbHkoSG9vayBob29rKQ0KCXsNCgkJYXV0byBvbGRfbmF0aXZlID0gTmF0aXZlSW52b2tlcjo6R2V0TmF0aXZlSGFuZGxlcihob29rLm1fSW5kZXgpOw0KCQlhdXRvIG9sZF9uYXRpdmVfYWRkciA9IG1fUHJvZ3JhbS0+R2V0QWRkcmVzc09mTmF0aXZlRW50cnlwb2ludChvbGRfbmF0aXZlKTsNCgkJaWYgKG9sZF9uYXRpdmVfYWRkcikNCgkJCSpvbGRfbmF0aXZlX2FkZHIgPSBob29rLm1fUmVwbGFjZW1lbnQ7DQoJfQ0KDQoJdm9pZCBOYXRpdmVIb29rczo6UHJvZ3JhbTo6Q2xlYW51cCgpDQoJew0KCQltZW1jcHkobV9Qcm9ncmFtLT5tX05hdGl2ZUVudHJ5cG9pbnRzLCBtX09yaWdIYW5kbGVycywgbV9Qcm9ncmFtLT5tX05hdGl2ZUNvdW50ICogc2l6ZW9mKHJhZ2U6OnNjck5hdGl2ZUhhbmRsZXIpKTsNCgkJZGVsZXRlW10gbV9PcmlnSGFuZGxlcnM7DQoJCW1fSG9vay0+RGlzYWJsZSgpOw0KCX0NCg0KCXZvaWQgTmF0aXZlSG9va3M6OlByb2dyYW06OlNjclByb2dyYW1fRHRvcihyYWdlOjpzY3JQcm9ncmFtKiBfdGhpcywgYm9vbCBmcmVlX21lbSkNCgl7DQoJCU5hdGl2ZUhvb2tzOjpVbnJlZ2lzdGVyUHJvZ3JhbShfdGhpcyk7DQoJCWF1dG8gdnRhYmxlID0gKnJlaW50ZXJwcmV0X2Nhc3Q8dm9pZCoqKj4oX3RoaXMpOw0KCQlhdXRvIGRlc3RydWN0b3IgPSAqKHZ0YWJsZSArIDYpOw0KCQlyZWludGVycHJldF9jYXN0PGRlY2x0eXBlKCZOYXRpdmVIb29rczo6UHJvZ3JhbTo6U2NyUHJvZ3JhbV9EdG9yKT4oZGVzdHJ1Y3RvcikoX3RoaXMsIGZyZWVfbWVtKTsNCgl9DQoNCglOYXRpdmVIb29rczo6TmF0aXZlSG9va3MoKSA6DQoJICAgIG1fUmVnaXN0ZXJlZFByb2dyYW1zKCksDQoJICAgIG1fUmVnaXN0ZXJlZEhvb2tzKCkNCgl7DQoJCW1fUmVnaXN0ZXJlZEhvb2tzLmVtcGxhY2UoQUxMX1NDUklQVFMsIHN0ZDo6dmVjdG9yPEhvb2s+KCkpOw0KCX0NCg0KCXZvaWQgTmF0aXZlSG9va3M6OlJ1blNjcmlwdEltcGwoKQ0KCXsNCgkJZm9yIChpbnQgaSA9IDA7IGkgPCAxNzY7IGkrKykNCgkJew0KCQkJaWYgKFBvaW50ZXJzLlNjcmlwdFByb2dyYW1zW2ldICE9IG51bGxwdHIgJiYgUG9pbnRlcnMuU2NyaXB0UHJvZ3JhbXNbaV0tPm1fQ29kZVNpemUgJiYgUG9pbnRlcnMuU2NyaXB0UHJvZ3JhbXNbaV0tPm1fQ29kZUJsb2NrcykNCgkJCQlSZWdpc3RlclByb2dyYW0oUG9pbnRlcnMuU2NyaXB0UHJvZ3JhbXNbaV0pOw0KCQl9DQoJfQ0KDQoJdm9pZCBOYXRpdmVIb29rczo6QWRkSG9va0ltcGwoam9hYXRfdCBzY3JpcHQsIE5hdGl2ZUluZGV4IGluZGV4LCByYWdlOjpzY3JOYXRpdmVIYW5kbGVyIGhvb2spDQoJew0KCQlpZiAoIWdfUnVubmluZykNCgkJCXJldHVybjsNCg0KCQlpZiAoYXV0byBpdCA9IG1fUmVnaXN0ZXJlZEhvb2tzLmZpbmQoc2NyaXB0KTsgaXQgIT0gbV9SZWdpc3RlcmVkSG9va3MuZW5kKCkpDQoJCXsNCgkJCWl0LT5zZWNvbmQucHVzaF9iYWNrKEhvb2soaW5kZXgsIGhvb2spKTsNCgkJfQ0KCQllbHNlDQoJCXsNCgkJCXN0ZDo6dmVjdG9yPEhvb2s+IGhvb2tzID0ge0hvb2soaW5kZXgsIGhvb2spfTsNCgkJCWlmICghbV9SZWdpc3RlcmVkSG9va3MuZW1wbGFjZShzY3JpcHQsIGhvb2tzKS5zZWNvbmQpDQoJCQl7DQoJCQkJTE9HRihXQVJOSU5HLCAiTmF0aXZlSG9va3M6OkFkZEhvb2tJbXBsOiB7Olh9IGFscmVhZHkgcmVnaXN0ZXJlZCBmb3Igc2NyaXB0IHs6WH0iLCBzdGF0aWNfY2FzdDxzdGQ6OnVpbnQ2NF90PihpbmRleCksIHNjcmlwdCk7DQoJCQl9DQoJCX0NCg0KCQlmb3IgKGF1dG8mIFtzY3AsIHByb2dyYW1dIDogbV9SZWdpc3RlcmVkUHJvZ3JhbXMpDQoJCXsNCgkJCWlmIChzY3AtPm1fTmFtZUhhc2ggPT0gc2NyaXB0IHx8IHNjcmlwdCA9PSBBTExfU0NSSVBUUykNCgkJCXsNCgkJCQlwcm9ncmFtLT5BcHBseShIb29rKGluZGV4LCBob29rKSk7DQoJCQl9DQoJCX0NCgl9DQoNCgl2b2lkIE5hdGl2ZUhvb2tzOjpSZWdpc3RlclByb2dyYW1JbXBsKHJhZ2U6OnNjclByb2dyYW0qIHByb2dyYW0pDQoJew0KCQlpZiAoIWdfUnVubmluZykNCgkJCXJldHVybjsNCg0KCQlpZiAobV9SZWdpc3RlcmVkUHJvZ3JhbXMuY29udGFpbnMocHJvZ3JhbSkpDQoJCXsNCgkJCS8vIExPRyhGQVRBTCkgPDwgIldlJ3ZlIGFscmVhZHkgcmVnaXN0ZXJlZCAiIDw8IHByb2dyYW0tPm1fTmFtZSA8PCAiLiBUaGlzIGlzIGJhZCEiOw0KCQkJcmV0dXJuOw0KCQl9DQoNCgkJYXV0byB0ID0gbmV3IFByb2dyYW0ocHJvZ3JhbSk7DQoJCW1fUmVnaXN0ZXJlZFByb2dyYW1zLmVtcGxhY2UocHJvZ3JhbSwgc3RkOjptb3ZlKHQpKTsNCg0KCQlhdXRvJiBwZ3JtID0gbV9SZWdpc3RlcmVkUHJvZ3JhbXNbcHJvZ3JhbV07DQoNCgkJaWYgKGF1dG8gaXQgPSBtX1JlZ2lzdGVyZWRIb29rcy5maW5kKHByb2dyYW0tPm1fTmFtZUhhc2gpOyBpdCAhPSBtX1JlZ2lzdGVyZWRIb29rcy5lbmQoKSkNCgkJew0KCQkJZm9yIChhdXRvJiBob29rIDogaXQtPnNlY29uZCkNCgkJCXsNCgkJCQlwZ3JtLT5BcHBseShob29rKTsNCgkJCX0NCgkJfQ0KDQoJCWZvciAoYXV0byYgaG9vayA6IG1fUmVnaXN0ZXJlZEhvb2tzLmF0KEFMTF9TQ1JJUFRTKSkNCgkJew0KCQkJcGdybS0+QXBwbHkoaG9vayk7DQoJCX0NCgl9DQoNCgl2b2lkIE5hdGl2ZUhvb2tzOjpVbnJlZ2lzdGVyUHJvZ3JhbUltcGwocmFnZTo6c2NyUHJvZ3JhbSogcHJvZ3JhbSkNCgl7DQoJCWlmIChhdXRvIGl0ID0gbV9SZWdpc3RlcmVkUHJvZ3JhbXMuZmluZChwcm9ncmFtKTsgaXQgIT0gbV9SZWdpc3RlcmVkUHJvZ3JhbXMuZW5kKCkpDQoJCXsNCgkJCWl0LT5zZWNvbmQtPkNsZWFudXAoKTsNCgkJCW1fUmVnaXN0ZXJlZFByb2dyYW1zLmVyYXNlKGl0KTsNCgkJfQ0KCQllbHNlDQoJCXsNCgkJCUxPRyhGQVRBTCkgPDwgIkNhbm5vdCBmaW5kIHByb2dyYW0gIiA8PCBwcm9ncmFtLT5tX05hbWUgPDwgIiBpbiByZWdpc3RyeS4gVGhpcyBpcyBiYWQhIjsNCgkJfQ0KCX0NCg0KCXZvaWQgTmF0aXZlSG9va3M6OkRlc3Ryb3lJbXBsKCkNCgl7DQoJCWZvciAoYXV0byYgW18sIHByb2dyYW1dIDogbV9SZWdpc3RlcmVkUHJvZ3JhbXMpDQoJCQlwcm9ncmFtLT5DbGVhbnVwKCk7DQoJfQ0KfQ==
+#include "NativeHooks.hpp"
+
+#include "game/gta/invoker/Invoker.hpp"
+
+#include "types/script/scrProgram.hpp"
+
+
+namespace YimMenu
+{
+	NativeHooks::Program::Program(rage::scrProgram* program) :
+	    m_Program(program),
+	    m_Hook(std::make_unique<VMTHook>("rage::scrProgram", program, 9))
+	{
+		m_Hook->Hook(6, reinterpret_cast<void*>(&ScrProgram_Dtor));
+		m_Hook->Enable();
+		m_OrigHandlers = new rage::scrNativeHandler[program->m_NativeCount];
+		memcpy(m_OrigHandlers, program->m_NativeEntrypoints, program->m_NativeCount * sizeof(rage::scrNativeHandler));
+	}
+
+	void NativeHooks::Program::Apply(Hook hook)
+	{
+		auto old_native = NativeInvoker::GetNativeHandler(hook.m_Index);
+		auto old_native_addr = m_Program->GetAddressOfNativeEntrypoint(old_native);
+		if (old_native_addr)
+			*old_native_addr = hook.m_Replacement;
+	}
+
+	void NativeHooks::Program::Cleanup()
+	{
+		memcpy(m_Program->m_NativeEntrypoints, m_OrigHandlers, m_Program->m_NativeCount * sizeof(rage::scrNativeHandler));
+		delete[] m_OrigHandlers;
+		m_Hook->Disable();
+	}
+
+	void NativeHooks::Program::ScrProgram_Dtor(rage::scrProgram* _this, bool free_mem)
+	{
+		NativeHooks::UnregisterProgram(_this);
+		auto vtable = *reinterpret_cast<void***>(_this);
+		auto destructor = *(vtable + 6);
+		reinterpret_cast<decltype(&NativeHooks::Program::ScrProgram_Dtor)>(destructor)(_this, free_mem);
+	}
+
+	NativeHooks::NativeHooks() :
+	    m_RegisteredPrograms(),
+	    m_RegisteredHooks()
+	{
+		m_RegisteredHooks.emplace(ALL_SCRIPTS, std::vector<Hook>());
+	}
+
+	void NativeHooks::RunScriptImpl()
+	{
+		for (int i = 0; i < 176; i++)
+		{
+			if (Pointers.ScriptPrograms[i] != nullptr && Pointers.ScriptPrograms[i]->m_CodeSize && Pointers.ScriptPrograms[i]->m_CodeBlocks)
+				RegisterProgram(Pointers.ScriptPrograms[i]);
+		}
+	}
+
+	void NativeHooks::AddHookImpl(joaat_t script, NativeIndex index, rage::scrNativeHandler hook)
+	{
+		if (!g_Running)
+			return;
+
+		if (auto it = m_RegisteredHooks.find(script); it != m_RegisteredHooks.end())
+		{
+			it->second.push_back(Hook(index, hook));
+		}
+		else
+		{
+			std::vector<Hook> hooks = {Hook(index, hook)};
+			if (!m_RegisteredHooks.emplace(script, hooks).second)
+			{
+				LOGF(WARNING, "NativeHooks::AddHookImpl: {:X} already registered for script {:X}", static_cast<std::uint64_t>(index), script);
+			}
+		}
+
+		for (auto& [scp, program] : m_RegisteredPrograms)
+		{
+			if (scp->m_NameHash == script || script == ALL_SCRIPTS)
+			{
+				program->Apply(Hook(index, hook));
+			}
+		}
+	}
+
+	void NativeHooks::RegisterProgramImpl(rage::scrProgram* program)
+	{
+		if (!g_Running)
+			return;
+
+		if (m_RegisteredPrograms.contains(program))
+		{
+			// LOG(FATAL) << "We've already registered " << program->m_Name << ". This is bad!";
+			return;
+		}
+
+		auto t = new Program(program);
+		m_RegisteredPrograms.emplace(program, std::move(t));
+
+		auto& pgrm = m_RegisteredPrograms[program];
+
+		if (auto it = m_RegisteredHooks.find(program->m_NameHash); it != m_RegisteredHooks.end())
+		{
+			for (auto& hook : it->second)
+			{
+				pgrm->Apply(hook);
+			}
+		}
+
+		for (auto& hook : m_RegisteredHooks.at(ALL_SCRIPTS))
+		{
+			pgrm->Apply(hook);
+		}
+	}
+
+	void NativeHooks::UnregisterProgramImpl(rage::scrProgram* program)
+	{
+		if (auto it = m_RegisteredPrograms.find(program); it != m_RegisteredPrograms.end())
+		{
+			it->second->Cleanup();
+			m_RegisteredPrograms.erase(it);
+		}
+		else
+		{
+			LOG(FATAL) << "Cannot find program " << program->m_Name << " in registry. This is bad!";
+		}
+	}
+
+	void NativeHooks::DestroyImpl()
+	{
+		for (auto& [_, program] : m_RegisteredPrograms)
+			program->Cleanup();
+	}
+}

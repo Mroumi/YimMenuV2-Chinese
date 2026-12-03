@@ -1,1 +1,48 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvcmFnZS9SVFRJLmhwcCINCiNpbmNsdWRlICJQbGF0Zm9ybUFjY291bnRJZC5ocHAiDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3MgcmxHYW1lckluZm87DQp9DQpjbGFzcyBDTm9uUGh5c2ljYWxQbGF5ZXJEYXRhOw0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KI3ByYWdtYSBwYWNrKHB1c2gsIDgpDQoJY2xhc3MgbmV0UGxheWVyDQoJew0KCXB1YmxpYzoNCgkJREVGSU5FX1JBR0VfUlRUSShuZXRQbGF5ZXIpOw0KDQoJCXZpcnR1YWwgdm9pZCBSZXNldCgpID0gMDsNCgkJdmlydHVhbCBib29sIElzUGh5c2ljYWwoKSA9IDA7DQoJCXZpcnR1YWwgY29uc3QgY2hhciogR2V0TmFtZSgpID0gMDsNCgkJdmlydHVhbCBzdGQ6OnVpbnQ2NF90IEdldEhvc3RUb2tlbigpID0gMDsNCgkJdmlydHVhbCB2b2lkIFVwZGF0ZVBlcm1pc3Npb25zKCkgPSAwOyAvLyBkZXYgc3RhdHVzLCBjb21tIHBlcm1zLCBldGMuDQoJCXZpcnR1YWwgYm9vbCBJc0hvc3QoKSA9IDA7DQoJCXZpcnR1YWwgcmFnZTo6cmxHYW1lckluZm8qIEdldEdhbWVySW5mbygpID0gMDsNCgkJdmlydHVhbCB2b2lkIFVwZGF0ZVVuaygpID0gMDsgLy8gZm9yY2UgdXBkYXRlcyBhIHBsYXllciBwZWQgZGF0YSBub2RlDQoNCgkJaW5saW5lIGJvb2wgSXNMb2NhbCgpIGNvbnN0DQoJCXsNCgkJCXJldHVybiAobV9GbGFncyAmIDEpICE9IDA7DQoJCX0NCg0KCQlpbnQgbV9BY2NvdW50SWQ7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDAwOA0KCQlpbnQ2NF90IG1fUm9ja3N0YXJJZDsgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDAxMA0KCQlQbGF0Zm9ybUFjY291bnRJZCBtX1BsYXRmb3JtQWNjb3VudElkOyAgICAgICAvLzB4MDAxOA0KCQl1aW50MzJfdCB1bmtfMDA0ODsgICAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDA0OA0KCQlDTm9uUGh5c2ljYWxQbGF5ZXJEYXRhKiBtX05vblBoeXNpY2FsUGxheWVyOyAvLzB4MDA1MA0KCQl1aW50MzJfdCBtX01lc3NhZ2VJZDsgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDA1OA0KCQljaGFyIHBhZF8wMDVDWzRdOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDA1Qw0KCQl1aW50OF90IG1fQWN0aXZlSW5kZXg7ICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDA2MA0KCQl1aW50OF90IG1fUGxheWVySW5kZXg7ICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDA2MQ0KCQljaGFyIHBhZF8wMDYyWzB4NkVdOyAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDA2Mg0KCQl1aW50OF90IG1fRmxhZ3M7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDBEMA0KCQljaGFyIHBhZF8wMDkxWzB4Rl07ICAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDBEMQ0KCX07IC8vU2l6ZTogMHgwMEEwDQoJc3RhdGljX2Fzc2VydChzaXplb2YobmV0UGxheWVyKSA9PSAweEUwKTsNCiNwcmFnbWEgcGFjayhwb3ApDQp9
+#pragma once
+#include "types/rage/RTTI.hpp"
+#include "PlatformAccountId.hpp"
+
+namespace rage
+{
+	class rlGamerInfo;
+}
+class CNonPhysicalPlayerData;
+
+namespace rage
+{
+#pragma pack(push, 8)
+	class netPlayer
+	{
+	public:
+		DEFINE_RAGE_RTTI(netPlayer);
+
+		virtual void Reset() = 0;
+		virtual bool IsPhysical() = 0;
+		virtual const char* GetName() = 0;
+		virtual std::uint64_t GetHostToken() = 0;
+		virtual void UpdatePermissions() = 0; // dev status, comm perms, etc.
+		virtual bool IsHost() = 0;
+		virtual rage::rlGamerInfo* GetGamerInfo() = 0;
+		virtual void UpdateUnk() = 0; // force updates a player ped data node
+
+		inline bool IsLocal() const
+		{
+			return (m_Flags & 1) != 0;
+		}
+
+		int m_AccountId;                             //0x0008
+		int64_t m_RockstarId;                        //0x0010
+		PlatformAccountId m_PlatformAccountId;       //0x0018
+		uint32_t unk_0048;                           //0x0048
+		CNonPhysicalPlayerData* m_NonPhysicalPlayer; //0x0050
+		uint32_t m_MessageId;                        //0x0058
+		char pad_005C[4];                            //0x005C
+		uint8_t m_ActiveIndex;                       //0x0060
+		uint8_t m_PlayerIndex;                       //0x0061
+		char pad_0062[0x6E];                         //0x0062
+		uint8_t m_Flags;                             //0x00D0
+		char pad_0091[0xF];                          //0x00D1
+	}; //Size: 0x00A0
+	static_assert(sizeof(netPlayer) == 0xE0);
+#pragma pack(pop)
+}

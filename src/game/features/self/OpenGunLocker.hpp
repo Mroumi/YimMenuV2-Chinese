@@ -1,1 +1,34 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3Mgc2NyVGhyZWFkOw0KfQ0KDQpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMNCnsNCgljbGFzcyBPcGVuR3VuTG9ja2VyDQoJew0KCQlzdGF0aWMgT3Blbkd1bkxvY2tlciYgR2V0SW5zdGFuY2UoKQ0KCQl7DQoJCQlzdGF0aWMgT3Blbkd1bkxvY2tlciBpbnN0YW5jZTsNCgkJCXJldHVybiBpbnN0YW5jZTsNCgkJfQ0KDQoJCXJhZ2U6OnNjclRocmVhZCogbV9UaHJlYWQgPSBudWxscHRyOw0KCQlib29sIG1fU2hvdWxkUnVuU2NyaXB0ID0gZmFsc2U7DQoNCgkJdm9pZCBSdW5TY3JpcHRJbXBsKCk7DQoNCglwdWJsaWM6DQoJCXN0YXRpYyB2b2lkIFJ1blNjcmlwdCgpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuUnVuU2NyaXB0SW1wbCgpOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgU2V0U2hvdWxkUnVuU2NyaXB0KGJvb2wgcnVuKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLm1fU2hvdWxkUnVuU2NyaXB0ID0gcnVuOw0KCQl9DQoJfTsNCn0=
+#pragma once
+
+namespace rage
+{
+	class scrThread;
+}
+
+namespace YimMenu::Features
+{
+	class OpenGunLocker
+	{
+		static OpenGunLocker& GetInstance()
+		{
+			static OpenGunLocker instance;
+			return instance;
+		}
+
+		rage::scrThread* m_Thread = nullptr;
+		bool m_ShouldRunScript = false;
+
+		void RunScriptImpl();
+
+	public:
+		static void RunScript()
+		{
+			GetInstance().RunScriptImpl();
+		}
+
+		static void SetShouldRunScript(bool run)
+		{
+			GetInstance().m_ShouldRunScript = run;
+		}
+	};
+}

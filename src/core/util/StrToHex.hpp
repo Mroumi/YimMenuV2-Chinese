@@ -1,1 +1,16 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglpbmxpbmUgY29uc3RleHByIHN0ZDo6dWludDhfdCBTdHJUb0hleChjb25zdCBjaGFyJiBjaCkgbm9leGNlcHQNCgl7DQoJCWlmIChjaCA+PSAnMCcgJiYgY2ggPD0gJzknKQ0KCQkJcmV0dXJuIGNoIC0gJzAnOw0KDQoJCWlmIChjaCA+PSAnQScgJiYgY2ggPD0gJ0YnKQ0KCQkJcmV0dXJuIGNoIC0gJ0EnICsgMTA7DQoNCgkJcmV0dXJuIGNoIC0gJ2EnICsgMTA7DQoJfQ0KfQ==
+#pragma once
+#include <cstdint>
+
+namespace YimMenu
+{
+	inline constexpr std::uint8_t StrToHex(const char& ch) noexcept
+	{
+		if (ch >= '0' && ch <= '9')
+			return ch - '0';
+
+		if (ch >= 'A' && ch <= 'F')
+			return ch - 'A' + 10;
+
+		return ch - 'a' + 10;
+	}
+}

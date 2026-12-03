@@ -1,1 +1,15 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3N5bmMvQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlLmhwcCINCg0Kc3RydWN0IENQaHlzaWNhbEhlYWx0aERhdGFOb2RlIDogQ1N5bmNEYXRhTm9kZUluZnJlcXVlbnQNCnsNCglib29sIHVua18wMEMwOyAgICAgICAgICAgICAgICAgLy8weDAwQzANCglib29sIG1fSGFzTWF4SGVhbHRoQ2hhbmdlZDsgICAgLy8weDAwQzENCgl1aW50MzJfdCBtX01heEhlYWx0aDsgICAgICAgICAgLy8weDAwQzQNCgl1aW50MzJfdCBtX0N1cnJlbnRIZWFsdGg7ICAgICAgLy8weDAwQzgNCgl1aW50MTZfdCBtX1dlYXBvbkRhbWFnZUVudGl0eTsgLy8weDAwQ0MNCgl1aW50MzJfdCBtX1dlYXBvbkRhbWFnZUhhc2g7ICAgLy8weDAwRDANCgl1aW50NjRfdCB1bmtfMDBEODsgICAgICAgICAgICAgLy8weDAwRDgNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDUGh5c2ljYWxIZWFsdGhEYXRhTm9kZSkgPT0gMHhFMCk7
+#pragma once
+#include <cstdint>
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+struct CPhysicalHealthDataNode : CSyncDataNodeInfrequent
+{
+	bool unk_00C0;                 //0x00C0
+	bool m_HasMaxHealthChanged;    //0x00C1
+	uint32_t m_MaxHealth;          //0x00C4
+	uint32_t m_CurrentHealth;      //0x00C8
+	uint16_t m_WeaponDamageEntity; //0x00CC
+	uint32_t m_WeaponDamageHash;   //0x00D0
+	uint64_t unk_00D8;             //0x00D8
+};
+static_assert(sizeof(CPhysicalHealthDataNode) == 0xE0);

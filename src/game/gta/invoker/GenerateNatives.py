@@ -1,1 +1,320 @@
-ZnJvbSBlbnVtIGltcG9ydCBnbG9iYWxfZW51bV9yZXByDQppbXBvcnQganNvbg0KDQpuYXRpdmVzID0ge30NCmN1cnJlbnRfaWR4ID0gMA0KaGFzaF9saXN0ID0gW10NCg0KY2xhc3MgQXJnOg0KICAgIGRlZiBfX2luaXRfXyhzZWxmLCBuYW1lOiBzdHIsIHR5cGU6IHN0cik6DQogICAgICAgIHNlbGYubmFtZSA9IG5hbWUucmVwbGFjZSgiLi4uIiwgInZhcmFyZ3MiKQ0KICAgICAgICBzZWxmLnR5cGUgPSB0eXBlLnJlcGxhY2UoIkFueSoiLCAidm9pZCoiKQ0KDQogICAgICAgIGlmIChzZWxmLnR5cGUgPT0gIiIpOg0KICAgICAgICAgICAgc2VsZi50eXBlID0gIkFyZ3MmJi4uLiINCg0KICAgIGRlZiBfX3N0cl9fKHNlbGYpIC0+IHN0cjoNCiAgICAgICAgcmV0dXJuIHN0cihzZWxmLnR5cGUpICsgIiAiICsgc3RyKHNlbGYubmFtZSkNCg0KY2xhc3MgTmF0aXZlRnVuYzoNCiAgICBkZWYgX19pbml0X18oc2VsZiwgbmFtZXNwYWNlOiBzdHIsIG5hbWU6IHN0ciwgaGFzaDogaW50LCBhcmdzOiBsaXN0W2RpY3RdLCByZXR1cm5fdHlwZTogc3RyKToNCiAgICAgICAgZ2xvYmFsIGN1cnJlbnRfaWR4LCBoYXNoX2xpc3QNCg0KICAgICAgICBzZWxmLm5hbWVzcGFjZSA9IG5hbWVzcGFjZQ0KICAgICAgICBzZWxmLm5hbWUgPSBuYW1lDQogICAgICAgIHNlbGYuaGFzaCA9IGhhc2gNCiAgICAgICAgc2VsZi5hcmdzOiBsaXN0W0FyZ10gPSBbXQ0KICAgICAgICBzZWxmLnJldHVybl90eXBlID0gcmV0dXJuX3R5cGUucmVwbGFjZSgiQW55KiIsICJ2b2lkKiIpDQogICAgICAgIHNlbGYubmF0aXZlX2luZGV4ID0gY3VycmVudF9pZHgNCiAgICAgICAgc2VsZi52YXJpYWRpYyA9IEZhbHNlDQogICAgICAgIGN1cnJlbnRfaWR4ICs9IDENCiAgICAgICAgaGFzaF9saXN0LmFwcGVuZChoYXNoKQ0KDQogICAgICAgIHNlbGYuZml4X3ZlY3RvcnMgPSAiZmFsc2UiDQoNCiAgICAgICAgZm9yIGFyZyBpbiBhcmdzOg0KICAgICAgICAgICAgaWYgKGFyZ1sibmFtZSJdID09ICIuLi4iKToNCiAgICAgICAgICAgICAgICBzZWxmLnZhcmlhZGljID0gVHJ1ZQ0KICAgICAgICAgICAgaWYgYXJnWyJ0eXBlIl0gPT0gIlZlY3RvcjMqIjoNCiAgICAgICAgICAgICAgICBzZWxmLmZpeF92ZWN0b3JzID0gInRydWUiDQogICAgICAgICAgICBzZWxmLmFyZ3MuYXBwZW5kKEFyZyhhcmdbIm5hbWUiXSwgYXJnWyJ0eXBlIl0pKQ0KICAgIA0KICAgIGRlZiBnZXRfbmF0aXZlX2RlZl9zdHIoc2VsZikgLT4gc3RyOg0KICAgICAgICBhc3NlcnQgc2VsZi5uYXRpdmVfaW5kZXggIT0gLTENCg0KICAgICAgICBwYXJhbV9kZWNsID0gIiINCiAgICAgICAgcGFyYW1fcGFzcyA9ICIiDQogICAgICAgIGlmIGxlbihzZWxmLmFyZ3MpID4gMDoNCiAgICAgICAgICAgIGZvciBhcmcgaW4gc2VsZi5hcmdzOg0KICAgICAgICAgICAgICAgIHBhcmFtX2RlY2wgKz0gc3RyKGFyZykgKyAiLCAiDQogICAgICAgICAgICAgICAgaWYgYXJnLm5hbWUgPT0gInZhcmFyZ3MiOg0KICAgICAgICAgICAgICAgICAgICBwYXJhbV9wYXNzICs9IGFyZy5uYW1lICsgIi4uLiwgIg0KICAgICAgICAgICAgICAgIGVsc2U6DQogICAgICAgICAgICAgICAgICAgIHBhcmFtX3Bhc3MgKz0gYXJnLm5hbWUgKyAiLCAiDQogICAgICAgICAgICBwYXJhbV9kZWNsID0gcGFyYW1fZGVjbFs6LTJdDQogICAgICAgICAgICBwYXJhbV9wYXNzID0gcGFyYW1fcGFzc1s6LTJdDQogICAgICAgIA0KICAgICAgICB2YXJfdGVtcGxhdGUgPSAiIg0KICAgICAgICBpZiBzZWxmLnZhcmlhZGljOg0KICAgICAgICAgICAgdmFyX3RlbXBsYXRlID0gInRlbXBsYXRlIDx0eXBlbmFtZS4uLiBBcmdzPiAiDQoNCiAgICAgICAgcmV0dXJuIGYie3Zhcl90ZW1wbGF0ZX1GT1JDRUlOTElORSBjb25zdGV4cHIge3NlbGYucmV0dXJuX3R5cGV9IHtzZWxmLm5hbWV9KHtwYXJhbV9kZWNsfSkge3sgcmV0dXJuIFlpbU1lbnU6Ok5hdGl2ZUludm9rZXI6Okludm9rZTx7c2VsZi5uYXRpdmVfaW5kZXh9LCB7c2VsZi5yZXR1cm5fdHlwZX0sIHtzZWxmLmZpeF92ZWN0b3JzfT4oe3BhcmFtX3Bhc3N9KTsgfX0iDQogICAgDQpkZWYgbG9hZF9uYXRpdmVzX2RhdGEoKToNCiAgICBnbG9iYWwgbmF0aXZlcw0KDQogICAgZGF0YSA9IGpzb24ubG9hZChvcGVuKCJuYXRpdmVzX2dlbjkuanNvbiIpKQ0KICAgIGZvciBucywgbmF0aXZlc19saXN0IGluIGRhdGEuaXRlbXMoKToNCiAgICAgICAgbmF0aXZlc1tuc10gPSBbXQ0KICAgICAgICBmb3IgaGFzaF9zdHIsIG5hdGl2ZV9kYXRhIGluIG5hdGl2ZXNfbGlzdC5pdGVtcygpOg0KICAgICAgICAgICAgbmF0aXZlc1tuc10uYXBwZW5kKE5hdGl2ZUZ1bmMobnMsIG5hdGl2ZV9kYXRhWyJuYW1lIl0sIGludChoYXNoX3N0ciwgMTYpLCBuYXRpdmVfZGF0YVsicGFyYW1zIl0sIG5hdGl2ZV9kYXRhWyJyZXR1cm5fdHlwZSJdKSkNCg0KZGVmIHdyaXRlX2Nyb3NzbWFwX2hlYWRlcigpOg0KICAgICAgICBvcGVuKCJDcm9zc21hcC5ocHAiLCAidysiKS53cml0ZShmIiIiI3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L3Njck5hdGl2ZUhhbmRsZXIuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Ke3sNCgljb25zdGV4cHIgc3RkOjphcnJheTxyYWdlOjpzY3JOYXRpdmVIYXNoLCB7bGVuKGhhc2hfbGlzdCl9PiBnX0Nyb3NzbWFwID0ge3t7IiwiLmpvaW4oW2YiMHh7eDpYfSIgZm9yIHggaW4gaGFzaF9saXN0XSl9fX07DQp9fQ0KIiIiKQ0KDQpkZWYgbG9hZF9jcm9zc21hcF9kYXRhKCk6DQogICAgZGF0YSA9IG9wZW4oImNyb3NzbWFwLnR4dCIpLnJlYWRsaW5lcygpDQogICAgZm9yIGl0ZW0gaW4gZGF0YToNCiAgICAgICAgdHJhbnNsYXRpb24gPSBpdGVtLnNwbGl0KCIsIikNCiAgICAgICAgb2xkID0gaW50KHRyYW5zbGF0aW9uWzBdLCAxNikNCiAgICAgICAgbmV3ID0gaW50KHRyYW5zbGF0aW9uWzFdLCAxNikNCiAgICAgICAgdHJ5Og0KICAgICAgICAgICAgaGFzaF9saXN0W2hhc2hfbGlzdC5pbmRleChvbGQpXSA9IG5ldw0KICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6DQogICAgICAgICAgICBwYXNzDQoNCmRlZiB3cml0ZV9uYXRpdmVzX2hlYWRlcigpOg0KICAgIG5hdGl2ZXNfYnVmID0gIiINCiAgICBuYXRpdmVzX2luZGV4X2J1ZiA9ICIiDQoNCiAgICBmb3IgbnMsIG52cyBpbiBuYXRpdmVzLml0ZW1zKCk6DQogICAgICAgIG5hdGl2ZXNfYnVmICs9IGYibmFtZXNwYWNlIHtuc31cbnt7XG4iDQogICAgICAgIGZvciBuYXRfZGF0YSBpbiBudnM6DQogICAgICAgICAgICBpZiBuYXRfZGF0YS5uYXRpdmVfaW5kZXggPT0gLTE6DQogICAgICAgICAgICAgICAgY29udGludWUNCg0KICAgICAgICAgICAgbmF0aXZlc19idWYgKz0gZiJcdHtuYXRfZGF0YS5nZXRfbmF0aXZlX2RlZl9zdHIoKX1cbiINCiAgICAgICAgICAgIG5hdGl2ZXNfaW5kZXhfYnVmICs9IGYiXHR7bmF0X2RhdGEubmFtZX0gPSB7bmF0X2RhdGEubmF0aXZlX2luZGV4fSxcbiINCiAgICAgICAgbmF0aXZlc19idWYgKz0gIn1cblxuIg0KICAgIA0KICAgIG5hdGl2ZXNfYnVmID0gbmF0aXZlc19idWZbOi0yXQ0KDQogICAgb3BlbigiLi4vTmF0aXZlcy5ocHAiLCAidysiKS53cml0ZShmIiIiI3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiaW52b2tlci9JbnZva2VyLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvdHlwZXMuaHBwIg0KDQovLyBjbGFuZy1mb3JtYXQgb2ZmDQplbnVtIGNsYXNzIE5hdGl2ZUluZGV4DQp7ew0Ke25hdGl2ZXNfaW5kZXhfYnVmfX19Ow0KDQp7bmF0aXZlc19idWZ9DQovLyBjbGFuZy1mb3JtYXQgb24NCiIiIikNCg0KIyBtYWtlIHN1cmUgd2UgYmxvY2sgb2J2aW91cyBmb290Z3Vucw0KbHVhX2JsYWNrbGlzdCA9IHsNCiAgICAiV0FJVCI6ICJVc2Ugc2NyaXB0LnlpZWxkIGluc3RlYWQiLA0KICAgICJSRUdJU1RFUl9TQ1JJUFRfVkFSSUFCTEUiOiAiTm90IGFsbG93ZWQiLA0KICAgICJVTlJFR0lTVEVSX1NDUklQVF9WQVJJQUJMRSI6ICJOb3QgYWxsb3dlZCIsDQogICAgIkZPUkNFX0NIRUNLX1NDUklQVF9WQVJJQUJMRVMiOiAiTm90IGFsbG93ZWQiLA0KICAgICJORVRXT1JLX0RFTEVURV9DSEFSQUNURVIiOiAiTm90IGFsbG93ZWQiLA0KICAgICJORVRXT1JLX01BTlVBTF9ERUxFVEVfQ0hBUkFDVEVSIjogIk5vdCBhbGxvd2VkIiwNCiAgICAiTkVUX0dBTUVTRVJWRVJfREVMRVRFX0NIQVJBQ1RFUiI6ICJOb3QgYWxsb3dlZCIsDQogICAgIk5FVFdPUktfUkVQT1JUX0NPREVfVEFNUEVSIjogIk5vdCBhbGxvd2VkIiwNCiAgICAiQUREX09XTkVEX0VYUExPU0lPTiI6ICJBRERfT1dORURfRVhQTE9TSU9OIGlzIG5vIGxvbmdlciBzYWZlIHRvIHVzZSIsDQogICAgIyBtb3JlIHRlbGVtZXRyeQ0KICAgICJTVEFSVF9CRUlOR19CT1NTIjogIk5vdCBhbGxvd2VkIiwNCiAgICAiU1RBUlRfQkVJTkdfR09PTiI6ICJOb3QgYWxsb3dlZCIsDQogICAgIkVORF9CRUlOR19CT1NTIjogIk5vdCBhbGxvd2VkIiwNCiAgICAiRU5EX0JFSU5HX0dPT04iOiAiTm90IGFsbG93ZWQiLA0KICAgICJISVJFRF9MSU1PIjogIk5vdCBhbGxvd2VkIiwNCiAgICAiT1JERVJfQk9TU19WRUhJQ0xFIjogIk5vdCBhbGxvd2VkIiwNCiAgICAiQ0hBTkdFX1VOSUZPUk0iOiAiTm90IGFsbG93ZWQiLA0KICAgICJDSEFOR0VfR09PTl9MT09LSU5HX0ZPUl9XT1JLIjogIk5vdCBhbGxvd2VkIiwNCiAgICAiU0VORF9NRVRSSUNfR0hPU1RJTkdfVE9fUExBWUVSIjogIk5vdCBhbGxvd2VkIiwNCiAgICAiU0VORF9NRVRSSUNfVklQX1BPQUNIIjogIk5vdCBhbGxvd2VkIiwNCiAgICAiU0VORF9NRVRSSUNfUFVOSVNIX0JPRFlHVUFSRCI6ICJOb3QgYWxsb3dlZCIsDQp9DQoNCmRlZiBnZXRfYmxhY2tsaXN0X3JlYXNvbihuYXRpdmU6IHN0cik6DQogICAgaWYgbmF0aXZlIGluIGx1YV9ibGFja2xpc3Q6DQogICAgICAgIHJldHVybiBsdWFfYmxhY2tsaXN0W25hdGl2ZV0NCiAgICAjaWYgIlBMQVlTVEFUUyIgaW4gbmF0aXZlOg0KICAgICMgICAgcmV0dXJuICJOb3QgYWxsb3dlZCINCiAgICByZXR1cm4gTm9uZQ0KDQpkZWYgbmF0aXZlX3R5cGVfdG9fbHVhX3R5cGUodHlwZTogc3RyKToNCiAgICBpZiB0eXBlID09ICJ2b2lkIjoNCiAgICAgICAgcmV0dXJuICJuIiAjIG5vdGhpbmcNCiAgICBlbGlmIHR5cGUgPT0gImNvbnN0IGNoYXIqIiBvciB0eXBlID09ICJjaGFyKiI6DQogICAgICAgIHJldHVybiAicyIgIyBzdHJpbmcNCiAgICBlbGlmIHR5cGUgPT0gImludCIgb3IgdHlwZSA9PSAiQW55IjoNCiAgICAgICAgcmV0dXJuICJpIiAjIGludA0KICAgIGVsaWYgdHlwZSA9PSAiSGFzaCI6DQogICAgICAgIHJldHVybiAiaCIgIyBoYXNoDQogICAgZWxpZiB0eXBlID09ICJmbG9hdCI6DQogICAgICAgIHJldHVybiAiZiIgIyBmbG9hdA0KICAgIGVsaWYgdHlwZSA9PSAiQk9PTCI6DQogICAgICAgIHJldHVybiAiYiIgIyBib29sZWFuDQogICAgZWxpZiB0eXBlID09ICJWZWN0b3IzIiBvciB0eXBlID09ICJWZWN0b3IzKiI6DQogICAgICAgIHJldHVybiAidiIgIyB2ZWN0b3INCiAgICBlbGlmICIqIiBpbiB0eXBlOg0KICAgICAgICByZXR1cm4gInAiICMgcG9pbnRlcg0KICAgIGVsc2U6DQogICAgICAgIHJldHVybiAiaSIgIyBQZWQsIEVudGl0eSwgZXRjLg0KDQoNCmRlZiBnZW5lcmF0ZV9sdWFfZnVuY19zaWduYXR1cmUobmF0aXZlOiBOYXRpdmVGdW5jKToNCiAgICBzaWcgPSAiIg0KICAgIG4gPSAwDQogICAgZm9yIGFyZyBpbiBuYXRpdmUuYXJnczoNCiAgICAgICAgc2lnICs9IGNocig5NyArIG4pICsgIiwiDQogICAgICAgIG4gKz0gMQ0KICAgICAgICBpZiBuID49IDI2Og0KICAgICAgICAgICAgbiA9IC0zMiAjIHN3aXRjaCB0byB1cHBlcmNhc2UgbGV0dGVycyAoOTcgLSAzMCA9IEEpDQogICAgc2lnID0gc2lnWzotMV0NCiAgICByZXR1cm4gc2lnDQoNCmRlZiBnZW5lcmF0ZV9sdWFfcGFyYW1fc3RyaW5nKG5hdGl2ZTogTmF0aXZlRnVuYyk6DQogICAgc3RyaW5nID0gIiINCiAgICBmb3IgYXJnIGluIG5hdGl2ZS5hcmdzOg0KICAgICAgICBzdHJpbmcgKz0gbmF0aXZlX3R5cGVfdG9fbHVhX3R5cGUoYXJnLnR5cGUpDQogICAgc3RyaW5nICs9ICI9IiArIG5hdGl2ZV90eXBlX3RvX2x1YV90eXBlKG5hdGl2ZS5yZXR1cm5fdHlwZSkNCiAgICByZXR1cm4gc3RyaW5nDQoNCmRlZiBjcmVhdGVfbHVhX2Z1bmMobmF0aXZlOiBOYXRpdmVGdW5jKToNCiAgICBibGFja2xpc3RfcmVhc29uID0gZ2V0X2JsYWNrbGlzdF9yZWFzb24obmF0aXZlLm5hbWUpDQogICAgc2lnbiA9IGdlbmVyYXRlX2x1YV9mdW5jX3NpZ25hdHVyZShuYXRpdmUpDQogICAgaWYgc2lnbiAhPSAiIjoNCiAgICAgICAgc2lnbiA9ICIsIitzaWduDQogICAgdXNpbmdfdmFyYXJncyA9IGxlbihuYXRpdmUuYXJncykgPiAyDQogICAgaWYgYmxhY2tsaXN0X3JlYXNvbjoNCiAgICAgICAgcmV0dXJuIGYie25hdGl2ZS5uYW1lfT1mdW5jdGlvbigpZXJyb3IoJ3tibGFja2xpc3RfcmVhc29ufScpZW5kLCINCiAgICByZXR1cm4gZiJ7bmF0aXZlLm5hbWV9PWZ1bmN0aW9uKHsiLi4uIiBpZiB1c2luZ192YXJhcmdzIGVsc2UgZ2VuZXJhdGVfbHVhX2Z1bmNfc2lnbmF0dXJlKG5hdGl2ZSl9KXsiIiBpZiBuYXRpdmUucmV0dXJuX3R5cGUgPT0gInZvaWQiIGVsc2UgInJldHVybiAifV9JKHtuYXRpdmUubmF0aXZlX2luZGV4fSwne2dlbmVyYXRlX2x1YV9wYXJhbV9zdHJpbmcobmF0aXZlKX0neyIsLi4uIiBpZiB1c2luZ192YXJhcmdzIGVsc2Ugc2lnbn0pZW5kLCINCg0KIyBkb2VzIE1TVkMgc3RpbGwgbGl2ZSBpbiB0aGUgMjAwMHM/DQpkZWYgY2h1bmtzdHJpbmcoc3RyaW5nLCBsZW5ndGgpOg0KICAgIHJldHVybiAoc3RyaW5nWzAraTpsZW5ndGgraV0gZm9yIGkgaW4gcmFuZ2UoMCwgbGVuKHN0cmluZyksIGxlbmd0aCkpDQoNCmRlZiBjcmVhdGVfbHVhX25hbWVzcGFjZShuYW1lOiBzdHIsIG5hdGl2ZXM6IGxpc3RbTmF0aXZlRnVuY10pOg0KICAgIHN0cmluZyA9IGYie25hbWV9PXt7Ig0KICAgIGZvciBuYXRpdmUgaW4gbmF0aXZlczoNCiAgICAgICAgc3RyaW5nICs9IGNyZWF0ZV9sdWFfZnVuYyhuYXRpdmUpDQogICAgc3RyaW5nID0gc3RyaW5nWzotMV0gKyAifSINCiAgICBjaHVua3MgPSBjaHVua3N0cmluZyhzdHJpbmcsIDE1MDAwKQ0KICAgIHJlYWxfc3RyaW5nID0gIlx0Ig0KICAgIGZvciBjaHVuayBpbiBjaHVua3M6DQogICAgICAgIHJlYWxfc3RyaW5nICs9ICciJyArIGNodW5rICsgJyInDQogICAgcmVhbF9zdHJpbmcgKz0gIixcbiINCiAgICByZXR1cm4gcmVhbF9zdHJpbmcNCg0KZGVmIGNyZWF0ZV9sdWFfZGVmcygpOg0KICAgIHdpdGggb3BlbigiLi4vLi4vc2NyaXB0aW5nL2xpYnJhcmllcy9OYXRpdmVEZWZzLmNwcCIsICJ3KyIpIGFzIGZpbGU6DQogICAgICAgIHN0cmluZyA9ICIjaW5jbHVkZSBcIk5hdGl2ZURlZnMuaHBwXCJcblxuY29uc3QgY2hhciogZ19MdWFOYXRpdmVEZWZzW10gPSBcbntcbiINCiAgICAgICAgZm9yIG5zLCBuYXRpdmVzX2xpc3QgaW4gbmF0aXZlcy5pdGVtcygpOg0KICAgICAgICAgICAgc3RyaW5nICs9IGNyZWF0ZV9sdWFfbmFtZXNwYWNlKG5zLCBuYXRpdmVzX2xpc3QpDQogICAgICAgIHN0cmluZyArPSBmIn19O1xuXG5pbnQgZ19OdW1MdWFOYXRpdmVEZWZzID0ge2xlbihuYXRpdmVzLml0ZW1zKCkpfTsiDQogICAgICAgIGZpbGUud3JpdGUoc3RyaW5nKQ0KDQpMVUFfS0VZV09SRFMgPSB7DQogICAgImFuZCIsICJicmVhayIsICJkbyIsICJlbHNlIiwgImVsc2VpZiIsICJlbmQiLCAiZmFsc2UiLCAiZm9yIiwgImZ1bmN0aW9uIiwNCiAgICAiZ290byIsICJpZiIsICJpbiIsICJsb2NhbCIsICJuaWwiLCAibm90IiwgIm9yIiwgInJlcGVhdCIsICJyZXR1cm4iLA0KICAgICJ0aGVuIiwgInRydWUiLCAidW50aWwiLCAid2hpbGUiLA0KfQ0KDQpJTlRFR0VSX1RZUEVTID0gew0KICAgICJpbnQiLCAiQW55IiwgIkhhc2giLCAiUGVkIiwgIlZlaGljbGUiLCAiRW50aXR5IiwgIk9iamVjdCIsICJQbGF5ZXIiLA0KICAgICJCbGlwIiwgIkNhbSIsICJGaXJlSWQiLCAiSW50ZXJpb3IiLCAiUGlja3VwIiwgIlNjckhhbmRsZSIsDQp9DQoNCmRlZiBuYXRpdmVfdHlwZV90b19sdWFscyhuYXRpdmVfdHlwZTogc3RyLCBpc19yZXR1cm46IGJvb2wpIC0+IHN0ciB8IE5vbmU6DQogICAgIiIiTWFwcyBhIG5hdGl2ZSBDIHR5cGUgdG8gYSBMdWFMUyB0eXBlIGFubm90YXRpb24uIFJldHVybnMgTm9uZSBmb3IgYHZvaWRgDQogICAgcmV0dXJuIHR5cGVzIHNvIHRoZSBjYWxsZXIgY2FuIG9taXQgdGhlIEByZXR1cm4gdGFnLiIiIg0KICAgIGlmIG5hdGl2ZV90eXBlID09ICJ2b2lkIjoNCiAgICAgICAgcmV0dXJuIE5vbmUgaWYgaXNfcmV0dXJuIGVsc2UgImFueSINCiAgICBpZiBuYXRpdmVfdHlwZSBpbiAoImNvbnN0IGNoYXIqIiwgImNoYXIqIik6DQogICAgICAgIHJldHVybiAic3RyaW5nIg0KICAgIGlmIG5hdGl2ZV90eXBlID09ICJIYXNoIjoNCiAgICAgICAgIyBIYXNoIGFyZ3VtZW50cyBhY2NlcHQgZWl0aGVyIGEgam9hYXQnZCBzdHJpbmcgb3IgYW4gaW50ZWdlciBoYXNoOw0KICAgICAgICAjIG5hdGl2ZXMgcmV0dXJuIHRoZSBpbnRlZ2VyIGZvcm0uDQogICAgICAgIHJldHVybiAiaW50ZWdlciIgaWYgaXNfcmV0dXJuIGVsc2UgImludGVnZXJ8c3RyaW5nIg0KICAgIGlmIG5hdGl2ZV90eXBlIGluIElOVEVHRVJfVFlQRVM6DQogICAgICAgIHJldHVybiAiaW50ZWdlciINCiAgICBpZiBuYXRpdmVfdHlwZSA9PSAiQk9PTCI6DQogICAgICAgIHJldHVybiAiYm9vbGVhbiINCiAgICBpZiBuYXRpdmVfdHlwZSA9PSAiZmxvYXQiOg0KICAgICAgICByZXR1cm4gIm51bWJlciINCiAgICBpZiBuYXRpdmVfdHlwZSBpbiAoIlZlY3RvcjMiLCAiVmVjdG9yMyoiKToNCiAgICAgICAgcmV0dXJuICJWZWN0b3IzIg0KICAgIGlmICIqIiBpbiBuYXRpdmVfdHlwZToNCiAgICAgICAgIyBgVCpgIGFyZ3VtZW50cyBhY2NlcHQgYSBgcG9pbnRlcmAgdXNlcmRhdGEgKHNlZSBjb3JlL3NjcmlwdGluZy8NCiAgICAgICAgIyBsaWJyYXJpZXMvUG9pbnRlci5jcHApIG9yIG5pbCBmb3IgTlVMTC4gUmV0dXJuZWQgcG9pbnRlcnMgY29tZQ0KICAgICAgICAjIGJhY2sgYXMgYHBvaW50ZXJgIHRvby4NCiAgICAgICAgcmV0dXJuICJwb2ludGVyIiBpZiBpc19yZXR1cm4gZWxzZSAicG9pbnRlcnxuaWwiDQogICAgcmV0dXJuICJpbnRlZ2VyIg0KDQpkZWYgc2FuaXRpemVfbHVhX3BhcmFtX25hbWUobmFtZTogc3RyKSAtPiBzdHI6DQogICAgaWYgbm90IG5hbWU6DQogICAgICAgIHJldHVybiAiXyINCiAgICBpZiBuYW1lIGluIExVQV9LRVlXT1JEUyBvciBuYW1lWzBdLmlzZGlnaXQoKToNCiAgICAgICAgcmV0dXJuIGYicF97bmFtZX0iDQogICAgcmV0dXJuIG5hbWUNCg0KZGVmIGdlbmVyYXRlX2x1YV9uYXRpdmVfc3R1YihuYXRpdmU6IE5hdGl2ZUZ1bmMpIC0+IHN0cjoNCiAgICBsaW5lcyA9IFtdDQogICAgYmxhY2tsaXN0X3JlYXNvbiA9IGdldF9ibGFja2xpc3RfcmVhc29uKG5hdGl2ZS5uYW1lKQ0KICAgIGlmIGJsYWNrbGlzdF9yZWFzb246DQogICAgICAgIGxpbmVzLmFwcGVuZChmIi0tLUBkZXByZWNhdGVkIHtibGFja2xpc3RfcmVhc29ufSIpDQoNCiAgICBwYXJhbV9uYW1lczogbGlzdFtzdHJdID0gW10NCiAgICBmb3IgYXJnIGluIG5hdGl2ZS5hcmdzOg0KICAgICAgICBpZiBhcmcubmFtZSA9PSAidmFyYXJncyI6DQogICAgICAgICAgICBsaW5lcy5hcHBlbmQoIi0tLUBwYXJhbSAuLi4gYW55IikNCiAgICAgICAgICAgIHBhcmFtX25hbWVzLmFwcGVuZCgiLi4uIikNCiAgICAgICAgZWxzZToNCiAgICAgICAgICAgIHBfbmFtZSA9IHNhbml0aXplX2x1YV9wYXJhbV9uYW1lKGFyZy5uYW1lKQ0KICAgICAgICAgICAgbGluZXMuYXBwZW5kKGYiLS0tQHBhcmFtIHtwX25hbWV9IHtuYXRpdmVfdHlwZV90b19sdWFscyhhcmcudHlwZSwgRmFsc2UpfSIpDQogICAgICAgICAgICBwYXJhbV9uYW1lcy5hcHBlbmQocF9uYW1lKQ0KDQogICAgcmV0ID0gbmF0aXZlX3R5cGVfdG9fbHVhbHMobmF0aXZlLnJldHVybl90eXBlLCBUcnVlKQ0KICAgIGlmIHJldCBpcyBub3QgTm9uZToNCiAgICAgICAgbGluZXMuYXBwZW5kKGYiLS0tQHJldHVybiB7cmV0fSIpDQoNCiAgICBsaW5lcy5hcHBlbmQoZiJmdW5jdGlvbiB7bmF0aXZlLm5hbWVzcGFjZX0ue25hdGl2ZS5uYW1lfSh7JywgJy5qb2luKHBhcmFtX25hbWVzKX0pIGVuZCIpDQogICAgcmV0dXJuICJcbiIuam9pbihsaW5lcykNCg0KZGVmIGNyZWF0ZV9sdWFsc19uYXRpdmVzKCk6DQogICAgb3V0X3BhdGggPSAiLi4vLi4vLi4vLi4vZG9jcy9uYXRpdmVzLmx1YSINCiAgICB3aXRoIG9wZW4ob3V0X3BhdGgsICJ3KyIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGZpbGU6DQogICAgICAgIGZpbGUud3JpdGUoIi0tLUBtZXRhXG4iKQ0KICAgICAgICBmaWxlLndyaXRlKCItLS0gR1RBIG5hdGl2ZSBkZWZpbml0aW9ucyBmb3IgTHVhTFMgLyBFbW15THVhLlxuIikNCiAgICAgICAgZmlsZS53cml0ZSgiLS0tXG4iKQ0KICAgICAgICBmaWxlLndyaXRlKCItLS0gRWFjaCBuYXRpdmUgbmFtZXNwYWNlIGlzIGEgZ2xvYmFsIHRhYmxlIHBvcHVsYXRlZCBieSBgbmF0aXZlcy5sb2FkX25hdGl2ZXMoKWAuXG4iKQ0KICAgICAgICBmaWxlLndyaXRlKCItLS0gQmxhY2tsaXN0ZWQgbmF0aXZlcyBhcmUgbWFya2VkIGAtLS1AZGVwcmVjYXRlZGBcbiIpDQogICAgICAgIGZpbGUud3JpdGUoIlxuIikNCg0KICAgICAgICBmb3IgbnMsIG5hdGl2ZXNfbGlzdCBpbiBuYXRpdmVzLml0ZW1zKCk6DQogICAgICAgICAgICBmaWxlLndyaXRlKCItLSA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT1cbiIpDQogICAgICAgICAgICBmaWxlLndyaXRlKGYiLS0ge25zfVxuIikNCiAgICAgICAgICAgIGZpbGUud3JpdGUoIi0tID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PVxuXG4iKQ0KICAgICAgICAgICAgZmlsZS53cml0ZShmIi0tLUBjbGFzcyBuYXRpdmVzLntuc31cbiIpDQogICAgICAgICAgICBmaWxlLndyaXRlKGYie25zfSA9IHt7fX1cblxuIikNCiAgICAgICAgICAgIGZvciBuYXRpdmUgaW4gbmF0aXZlc19saXN0Og0KICAgICAgICAgICAgICAgIGZpbGUud3JpdGUoZ2VuZXJhdGVfbHVhX25hdGl2ZV9zdHViKG5hdGl2ZSkpDQogICAgICAgICAgICAgICAgZmlsZS53cml0ZSgiXG5cbiIpDQoNCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6DQogICAgbG9hZF9uYXRpdmVzX2RhdGEoKQ0KICAgIGxvYWRfY3Jvc3NtYXBfZGF0YSgpDQogICAgd3JpdGVfY3Jvc3NtYXBfaGVhZGVyKCkNCiAgICB3cml0ZV9uYXRpdmVzX2hlYWRlcigpDQogICAgY3JlYXRlX2x1YV9kZWZzKCkNCiAgICBjcmVhdGVfbHVhbHNfbmF0aXZlcygp
+from enum import global_enum_repr
+import json
+
+natives = {}
+current_idx = 0
+hash_list = []
+
+class Arg:
+    def __init__(self, name: str, type: str):
+        self.name = name.replace("...", "varargs")
+        self.type = type.replace("Any*", "void*")
+
+        if (self.type == ""):
+            self.type = "Args&&..."
+
+    def __str__(self) -> str:
+        return str(self.type) + " " + str(self.name)
+
+class NativeFunc:
+    def __init__(self, namespace: str, name: str, hash: int, args: list[dict], return_type: str):
+        global current_idx, hash_list
+
+        self.namespace = namespace
+        self.name = name
+        self.hash = hash
+        self.args: list[Arg] = []
+        self.return_type = return_type.replace("Any*", "void*")
+        self.native_index = current_idx
+        self.variadic = False
+        current_idx += 1
+        hash_list.append(hash)
+
+        self.fix_vectors = "false"
+
+        for arg in args:
+            if (arg["name"] == "..."):
+                self.variadic = True
+            if arg["type"] == "Vector3*":
+                self.fix_vectors = "true"
+            self.args.append(Arg(arg["name"], arg["type"]))
+    
+    def get_native_def_str(self) -> str:
+        assert self.native_index != -1
+
+        param_decl = ""
+        param_pass = ""
+        if len(self.args) > 0:
+            for arg in self.args:
+                param_decl += str(arg) + ", "
+                if arg.name == "varargs":
+                    param_pass += arg.name + "..., "
+                else:
+                    param_pass += arg.name + ", "
+            param_decl = param_decl[:-2]
+            param_pass = param_pass[:-2]
+        
+        var_template = ""
+        if self.variadic:
+            var_template = "template <typename... Args> "
+
+        return f"{var_template}FORCEINLINE constexpr {self.return_type} {self.name}({param_decl}) {{ return YimMenu::NativeInvoker::Invoke<{self.native_index}, {self.return_type}, {self.fix_vectors}>({param_pass}); }}"
+    
+def load_natives_data():
+    global natives
+
+    data = json.load(open("natives_gen9.json"))
+    for ns, natives_list in data.items():
+        natives[ns] = []
+        for hash_str, native_data in natives_list.items():
+            natives[ns].append(NativeFunc(ns, native_data["name"], int(hash_str, 16), native_data["params"], native_data["return_type"]))
+
+def write_crossmap_header():
+        open("Crossmap.hpp", "w+").write(f"""#pragma once
+#include "types/script/scrNativeHandler.hpp"
+
+namespace YimMenu
+{{
+	constexpr std::array<rage::scrNativeHash, {len(hash_list)}> g_Crossmap = {{{",".join([f"0x{x:X}" for x in hash_list])}}};
+}}
+""")
+
+def load_crossmap_data():
+    data = open("crossmap.txt").readlines()
+    for item in data:
+        translation = item.split(",")
+        old = int(translation[0], 16)
+        new = int(translation[1], 16)
+        try:
+            hash_list[hash_list.index(old)] = new
+        except Exception as e:
+            pass
+
+def write_natives_header():
+    natives_buf = ""
+    natives_index_buf = ""
+
+    for ns, nvs in natives.items():
+        natives_buf += f"namespace {ns}\n{{\n"
+        for nat_data in nvs:
+            if nat_data.native_index == -1:
+                continue
+
+            natives_buf += f"\t{nat_data.get_native_def_str()}\n"
+            natives_index_buf += f"\t{nat_data.name} = {nat_data.native_index},\n"
+        natives_buf += "}\n\n"
+    
+    natives_buf = natives_buf[:-2]
+
+    open("../Natives.hpp", "w+").write(f"""#pragma once
+#include "invoker/Invoker.hpp"
+#include "types/script/types.hpp"
+
+// clang-format off
+enum class NativeIndex
+{{
+{natives_index_buf}}};
+
+{natives_buf}
+// clang-format on
+""")
+
+# make sure we block obvious footguns
+lua_blacklist = {
+    "WAIT": "Use script.yield instead",
+    "REGISTER_SCRIPT_VARIABLE": "Not allowed",
+    "UNREGISTER_SCRIPT_VARIABLE": "Not allowed",
+    "FORCE_CHECK_SCRIPT_VARIABLES": "Not allowed",
+    "NETWORK_DELETE_CHARACTER": "Not allowed",
+    "NETWORK_MANUAL_DELETE_CHARACTER": "Not allowed",
+    "NET_GAMESERVER_DELETE_CHARACTER": "Not allowed",
+    "NETWORK_REPORT_CODE_TAMPER": "Not allowed",
+    "ADD_OWNED_EXPLOSION": "ADD_OWNED_EXPLOSION is no longer safe to use",
+    # more telemetry
+    "START_BEING_BOSS": "Not allowed",
+    "START_BEING_GOON": "Not allowed",
+    "END_BEING_BOSS": "Not allowed",
+    "END_BEING_GOON": "Not allowed",
+    "HIRED_LIMO": "Not allowed",
+    "ORDER_BOSS_VEHICLE": "Not allowed",
+    "CHANGE_UNIFORM": "Not allowed",
+    "CHANGE_GOON_LOOKING_FOR_WORK": "Not allowed",
+    "SEND_METRIC_GHOSTING_TO_PLAYER": "Not allowed",
+    "SEND_METRIC_VIP_POACH": "Not allowed",
+    "SEND_METRIC_PUNISH_BODYGUARD": "Not allowed",
+}
+
+def get_blacklist_reason(native: str):
+    if native in lua_blacklist:
+        return lua_blacklist[native]
+    #if "PLAYSTATS" in native:
+    #    return "Not allowed"
+    return None
+
+def native_type_to_lua_type(type: str):
+    if type == "void":
+        return "n" # nothing
+    elif type == "const char*" or type == "char*":
+        return "s" # string
+    elif type == "int" or type == "Any":
+        return "i" # int
+    elif type == "Hash":
+        return "h" # hash
+    elif type == "float":
+        return "f" # float
+    elif type == "BOOL":
+        return "b" # boolean
+    elif type == "Vector3" or type == "Vector3*":
+        return "v" # vector
+    elif "*" in type:
+        return "p" # pointer
+    else:
+        return "i" # Ped, Entity, etc.
+
+
+def generate_lua_func_signature(native: NativeFunc):
+    sig = ""
+    n = 0
+    for arg in native.args:
+        sig += chr(97 + n) + ","
+        n += 1
+        if n >= 26:
+            n = -32 # switch to uppercase letters (97 - 30 = A)
+    sig = sig[:-1]
+    return sig
+
+def generate_lua_param_string(native: NativeFunc):
+    string = ""
+    for arg in native.args:
+        string += native_type_to_lua_type(arg.type)
+    string += "=" + native_type_to_lua_type(native.return_type)
+    return string
+
+def create_lua_func(native: NativeFunc):
+    blacklist_reason = get_blacklist_reason(native.name)
+    sign = generate_lua_func_signature(native)
+    if sign != "":
+        sign = ","+sign
+    using_varargs = len(native.args) > 2
+    if blacklist_reason:
+        return f"{native.name}=function()error('{blacklist_reason}')end,"
+    return f"{native.name}=function({"..." if using_varargs else generate_lua_func_signature(native)}){"" if native.return_type == "void" else "return "}_I({native.native_index},'{generate_lua_param_string(native)}'{",..." if using_varargs else sign})end,"
+
+# does MSVC still live in the 2000s?
+def chunkstring(string, length):
+    return (string[0+i:length+i] for i in range(0, len(string), length))
+
+def create_lua_namespace(name: str, natives: list[NativeFunc]):
+    string = f"{name}={{"
+    for native in natives:
+        string += create_lua_func(native)
+    string = string[:-1] + "}"
+    chunks = chunkstring(string, 15000)
+    real_string = "\t"
+    for chunk in chunks:
+        real_string += '"' + chunk + '"'
+    real_string += ",\n"
+    return real_string
+
+def create_lua_defs():
+    with open("../../scripting/libraries/NativeDefs.cpp", "w+") as file:
+        string = "#include \"NativeDefs.hpp\"\n\nconst char* g_LuaNativeDefs[] = \n{\n"
+        for ns, natives_list in natives.items():
+            string += create_lua_namespace(ns, natives_list)
+        string += f"}};\n\nint g_NumLuaNativeDefs = {len(natives.items())};"
+        file.write(string)
+
+LUA_KEYWORDS = {
+    "and", "break", "do", "else", "elseif", "end", "false", "for", "function",
+    "goto", "if", "in", "local", "nil", "not", "or", "repeat", "return",
+    "then", "true", "until", "while",
+}
+
+INTEGER_TYPES = {
+    "int", "Any", "Hash", "Ped", "Vehicle", "Entity", "Object", "Player",
+    "Blip", "Cam", "FireId", "Interior", "Pickup", "ScrHandle",
+}
+
+def native_type_to_luals(native_type: str, is_return: bool) -> str | None:
+    """Maps a native C type to a LuaLS type annotation. Returns None for `void`
+    return types so the caller can omit the @return tag."""
+    if native_type == "void":
+        return None if is_return else "any"
+    if native_type in ("const char*", "char*"):
+        return "string"
+    if native_type == "Hash":
+        # Hash arguments accept either a joaat'd string or an integer hash;
+        # natives return the integer form.
+        return "integer" if is_return else "integer|string"
+    if native_type in INTEGER_TYPES:
+        return "integer"
+    if native_type == "BOOL":
+        return "boolean"
+    if native_type == "float":
+        return "number"
+    if native_type in ("Vector3", "Vector3*"):
+        return "Vector3"
+    if "*" in native_type:
+        # `T*` arguments accept a `pointer` userdata (see core/scripting/
+        # libraries/Pointer.cpp) or nil for NULL. Returned pointers come
+        # back as `pointer` too.
+        return "pointer" if is_return else "pointer|nil"
+    return "integer"
+
+def sanitize_lua_param_name(name: str) -> str:
+    if not name:
+        return "_"
+    if name in LUA_KEYWORDS or name[0].isdigit():
+        return f"p_{name}"
+    return name
+
+def generate_lua_native_stub(native: NativeFunc) -> str:
+    lines = []
+    blacklist_reason = get_blacklist_reason(native.name)
+    if blacklist_reason:
+        lines.append(f"---@deprecated {blacklist_reason}")
+
+    param_names: list[str] = []
+    for arg in native.args:
+        if arg.name == "varargs":
+            lines.append("---@param ... any")
+            param_names.append("...")
+        else:
+            p_name = sanitize_lua_param_name(arg.name)
+            lines.append(f"---@param {p_name} {native_type_to_luals(arg.type, False)}")
+            param_names.append(p_name)
+
+    ret = native_type_to_luals(native.return_type, True)
+    if ret is not None:
+        lines.append(f"---@return {ret}")
+
+    lines.append(f"function {native.namespace}.{native.name}({', '.join(param_names)}) end")
+    return "\n".join(lines)
+
+def create_luals_natives():
+    out_path = "../../../../docs/natives.lua"
+    with open(out_path, "w+", encoding="utf-8") as file:
+        file.write("---@meta\n")
+        file.write("--- GTA native definitions for LuaLS / EmmyLua.\n")
+        file.write("---\n")
+        file.write("--- Each native namespace is a global table populated by `natives.load_natives()`.\n")
+        file.write("--- Blacklisted natives are marked `---@deprecated`\n")
+        file.write("\n")
+
+        for ns, natives_list in natives.items():
+            file.write("-- ============================================================\n")
+            file.write(f"-- {ns}\n")
+            file.write("-- ============================================================\n\n")
+            file.write(f"---@class natives.{ns}\n")
+            file.write(f"{ns} = {{}}\n\n")
+            for native in natives_list:
+                file.write(generate_lua_native_stub(native))
+                file.write("\n\n")
+
+if __name__ == "__main__":
+    load_natives_data()
+    load_crossmap_data()
+    write_crossmap_header()
+    write_natives_header()
+    create_lua_defs()
+    create_luals_natives()

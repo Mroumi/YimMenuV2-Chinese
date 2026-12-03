@@ -1,1 +1,17 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3MgbmV0QXJyYXlIYW5kbGVyQmFzZTsNCn0NCg0KbmFtZXNwYWNlIHJhZ2UNCnsNCgljbGFzcyBuZXRBcnJheU1ncg0KCXsNCglwdWJsaWM6DQoJCWNoYXIgcGFkZGluZ1sweDQwXTsNCgkJcmFnZTo6bmV0QXJyYXlIYW5kbGVyQmFzZSogbV9TdGFydDsNCgl9Ow0KCXN0YXRpY19hc3NlcnQoc2l6ZW9mKG5ldEFycmF5TWdyKSA9PSAweDQ4KTsNCn0=
+#pragma once
+
+namespace rage
+{
+	class netArrayHandlerBase;
+}
+
+namespace rage
+{
+	class netArrayMgr
+	{
+	public:
+		char padding[0x40];
+		rage::netArrayHandlerBase* m_Start;
+	};
+	static_assert(sizeof(netArrayMgr) == 0x48);
+}

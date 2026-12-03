@@ -1,1 +1,19 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiLi4vdHlwZXMuaHBwIg0KI2luY2x1ZGUgIi4uL2dsb2JhbHMvTGF1bmNoZXJTZXJ2ZXJEYXRhLmhwcCINCg0Kc3RydWN0IExhdW5jaGVyQ2xpZW50RGF0YUVudHJ5DQp7DQoJU0NSX0lOVCBDbGllbnRTdGF0ZTsNCglTQ1JfSU5UIEZsYWdzOw0KCWFsaWduYXMoOCkgZUxhdW5jaGVyU3RhdGUgTGF1bmNoZXJTdGF0ZTsNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihMYXVuY2hlckNsaWVudERhdGFFbnRyeSkgPT0gMyAqIDgpOw0KDQpzdHJ1Y3QgTGF1bmNoZXJDbGllbnREYXRhDQp7DQoJU0NSX0FSUkFZPExhdW5jaGVyQ2xpZW50RGF0YUVudHJ5LCAzMj4gRW50cmllczsNCg0KCXN0YXRpYyBMYXVuY2hlckNsaWVudERhdGEqIEdldChyYWdlOjpzY3JUaHJlYWQqIHRocmVhZCk7DQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoTGF1bmNoZXJDbGllbnREYXRhKSA9PSA5NyAqIDgpOw==
+#pragma once
+#include "../types.hpp"
+#include "../globals/LauncherServerData.hpp"
+
+struct LauncherClientDataEntry
+{
+	SCR_INT ClientState;
+	SCR_INT Flags;
+	alignas(8) eLauncherState LauncherState;
+};
+static_assert(sizeof(LauncherClientDataEntry) == 3 * 8);
+
+struct LauncherClientData
+{
+	SCR_ARRAY<LauncherClientDataEntry, 32> Entries;
+
+	static LauncherClientData* Get(rage::scrThread* thread);
+};
+static_assert(sizeof(LauncherClientData) == 97 * 8);

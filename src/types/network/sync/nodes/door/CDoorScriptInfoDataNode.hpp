@@ -1,1 +1,13 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L0NHYW1lU2NyaXB0T2JqSW5mby5ocHAiDQoNCnN0cnVjdCBDRG9vclNjcmlwdEluZm9EYXRhTm9kZSA6IENTeW5jRGF0YU5vZGVJbmZyZXF1ZW50DQp7DQpwdWJsaWM6DQoJYm9vbCBtX0hhc1NjcmlwdEluZm87ICAgICAgICAgICAgLy8weDAwQzANCglDR2FtZVNjcmlwdE9iakluZm8gbV9TY3JpcHRJbmZvOyAvLzB4MDBDOA0KCXVpbnQzMl90IG1fRG9vclN5c3RlbUhhc2g7ICAgICAgIC8vMHgwMTE4DQoJYm9vbCBtX0V4aXN0aW5nRG9vclN5c3RlbUVudHJ5OyAgLy8weDAxMUMNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDRG9vclNjcmlwdEluZm9EYXRhTm9kZSkgPT0gMHgxMjApOw==
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+#include "types/script/CGameScriptObjInfo.hpp"
+
+struct CDoorScriptInfoDataNode : CSyncDataNodeInfrequent
+{
+public:
+	bool m_HasScriptInfo;            //0x00C0
+	CGameScriptObjInfo m_ScriptInfo; //0x00C8
+	uint32_t m_DoorSystemHash;       //0x0118
+	bool m_ExistingDoorSystemEntry;  //0x011C
+};
+static_assert(sizeof(CDoorScriptInfoDataNode) == 0x120);

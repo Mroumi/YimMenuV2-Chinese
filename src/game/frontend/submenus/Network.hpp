@@ -1,1 +1,11 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS9mcm9udGVuZC9tYW5hZ2VyL1VJTWFuYWdlci5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51OjpTdWJtZW51cw0Kew0KCWNsYXNzIE5ldHdvcmsgOiBwdWJsaWMgU3VibWVudQ0KCXsNCglwdWJsaWM6DQoJCU5ldHdvcmsoKTsNCgl9Ow0KfQ==
+#pragma once
+#include "core/frontend/manager/UIManager.hpp"
+
+namespace YimMenu::Submenus
+{
+	class Network : public Submenu
+	{
+	public:
+		Network();
+	};
+}

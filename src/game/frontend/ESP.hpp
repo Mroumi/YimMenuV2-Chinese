@@ -1,1 +1,11 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiZ2FtZS9ndGEvUGxheWVyLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgljbGFzcyBFU1ANCgl7DQoJcHVibGljOg0KCQlzdGF0aWMgdm9pZCBEcmF3KCk7DQoJfTsNCn0=
+#pragma once
+#include "game/gta/Player.hpp"
+
+namespace YimMenu
+{
+	class ESP
+	{
+	public:
+		static void Draw();
+	};
+}

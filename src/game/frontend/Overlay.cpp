@@ -1,1 +1,35 @@
-77u/I2luY2x1ZGUgIk92ZXJsYXkuaHBwIgojaW5jbHVkZSAiTWVudS5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0Jvb2xDb21tYW5kLmhwcCIKI2luY2x1ZGUgImdhbWUvcG9pbnRlcnMvUG9pbnRlcnMuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvaW52b2tlci9JbnZva2VyLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL05hdGl2ZXMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCUJvb2xDb21tYW5kIF9PdmVybGF5RW5hYmxlZCgib3ZlcmxheSIsICLlkK/nlKjmgqzmta7kv6Hmga8iLCAi5Zyo5bGP5bmV5bem5LiK6KeS5pi+56S65L+h5oGv5oKs5rWu5bGCIik7CglCb29sQ29tbWFuZCBfT3ZlcmxheVNob3dGUFMoIm92ZXJsYXlmcHMiLCAi5oKs5rWu5L+h5oGv5pi+56S65bin546HIiwgIuWcqOS/oeaBr+aCrOa1ruWxguS4reaYvuekuuW4p+eOhyIpOwp9CgpuYW1lc3BhY2UgWWltTWVudQp7Cgl2b2lkIE92ZXJsYXk6OkRyYXcoKQoJewoJCWlmICghRmVhdHVyZXM6Ol9PdmVybGF5RW5hYmxlZC5HZXRTdGF0ZSgpIHx8ICFOYXRpdmVJbnZva2VyOjpBcmVIYW5kbGVyc0NhY2hlZCgpKQoJCQlyZXR1cm47CgoJCUltR3VpOjpTZXROZXh0V2luZG93U2l6ZShJbVZlYzIoKlBvaW50ZXJzLlNjcmVlblJlc1ggLSAxMC4wZiwgKlBvaW50ZXJzLlNjcmVlblJlc1kgLSAxMC4wZiksIEltR3VpQ29uZF9BbHdheXMpOwoJCUltR3VpOjpTZXROZXh0V2luZG93UG9zKEltVmVjMigxMC4wZiwgMTAuMGYpLCBJbUd1aUNvbmRfQWx3YXlzKTsKCQlJbUd1aTo6UHVzaFN0eWxlQ29sb3IoSW1HdWlDb2xfQm9yZGVyLCBJbVZlYzQoMC4wZiwgMC4wZiwgMC4wZiwgMC4wZikpOwoJCUltR3VpOjpQdXNoRm9udChNZW51OjpGb250OjpnX092ZXJsYXlGb250KTsKCgkJSW1HdWk6OkJlZ2luKCIjI292ZXJsYXkiLCBudWxscHRyLCBJbUd1aVdpbmRvd0ZsYWdzX05vVGl0bGVCYXIgfCBJbUd1aVdpbmRvd0ZsYWdzX05vUmVzaXplIHwgSW1HdWlXaW5kb3dGbGFnc19Ob01vdmUgfCBJbUd1aVdpbmRvd0ZsYWdzX05vQ29sbGFwc2UgfCBJbUd1aVdpbmRvd0ZsYWdzX05vU2F2ZWRTZXR0aW5ncyB8IEltR3VpV2luZG93RmxhZ3NfTm9TY3JvbGxiYXIgfCBJbUd1aVdpbmRvd0ZsYWdzX05vU2Nyb2xsV2l0aE1vdXNlIHwgSW1HdWlXaW5kb3dGbGFnc19Ob0JhY2tncm91bmQgfCBJbUd1aVdpbmRvd0ZsYWdzX05vSW5wdXRzKTsKCgkJaWYgKEZlYXR1cmVzOjpfT3ZlcmxheVNob3dGUFMuR2V0U3RhdGUoKSkKCQkJSW1HdWk6OlRleHQoIkZQUzogJWQiLCAoaW50KShJbUd1aTo6R2V0SU8oKS5GcmFtZXJhdGUpKTsKCgkJSW1HdWk6OlBvcEZvbnQoKTsKCQlJbUd1aTo6UG9wU3R5bGVDb2xvcigpOwoJCUltR3VpOjpFbmQoKTsKCX0KfQ==
+﻿#include "Overlay.hpp"
+#include "Menu.hpp"
+#include "core/commands/BoolCommand.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "game/gta/invoker/Invoker.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Features
+{
+	BoolCommand _OverlayEnabled("overlay", "启用悬浮信息", "在屏幕左上角显示信息悬浮层");
+	BoolCommand _OverlayShowFPS("overlayfps", "悬浮信息显示帧率", "在信息悬浮层中显示帧率");
+}
+
+namespace YimMenu
+{
+	void Overlay::Draw()
+	{
+		if (!Features::_OverlayEnabled.GetState() || !NativeInvoker::AreHandlersCached())
+			return;
+
+		ImGui::SetNextWindowSize(ImVec2(*Pointers.ScreenResX - 10.0f, *Pointers.ScreenResY - 10.0f), ImGuiCond_Always);
+		ImGui::SetNextWindowPos(ImVec2(10.0f, 10.0f), ImGuiCond_Always);
+		ImGui::PushStyleColor(ImGuiCol_Border, ImVec4(0.0f, 0.0f, 0.0f, 0.0f));
+		ImGui::PushFont(Menu::Font::g_OverlayFont);
+
+		ImGui::Begin("##overlay", nullptr, ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_NoResize | ImGuiWindowFlags_NoMove | ImGuiWindowFlags_NoCollapse | ImGuiWindowFlags_NoSavedSettings | ImGuiWindowFlags_NoScrollbar | ImGuiWindowFlags_NoScrollWithMouse | ImGuiWindowFlags_NoBackground | ImGuiWindowFlags_NoInputs);
+
+		if (Features::_OverlayShowFPS.GetState())
+			ImGui::Text("FPS: %d", (int)(ImGui::GetIO().Framerate));
+
+		ImGui::PopFont();
+		ImGui::PopStyleColor();
+		ImGui::End();
+	}
+}

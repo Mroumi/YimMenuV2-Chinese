@@ -1,1 +1,32 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1NjcmlwdFBhdGNoZXMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCWNsYXNzIERlc3Bhd25CeXBhc3MgOiBwdWJsaWMgQm9vbENvbW1hbmQKCXsKCQl1c2luZyBCb29sQ29tbWFuZDo6Qm9vbENvbW1hbmQ7CgoJCVNjcmlwdFBhdGNoIG1fU2hvcFBhdGNoe307CgoJCXZpcnR1YWwgdm9pZCBPbkVuYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlpZiAoIW1fU2hvcFBhdGNoKQoJCQl7CgkJCQltX1Nob3BQYXRjaCA9IFNjcmlwdFBhdGNoZXM6OkFkZFBhdGNoKCJzaG9wX2NvbnRyb2xsZXIiX0osIFNjcmlwdFBvaW50ZXIoIlNob3BQYXRjaCIsICIyRCAwMSAwNCAwMCAwMCAyQyA/ID8gPyA1NiA/ID8gNzEiKS5BZGQoNSksIHsweDcxLCAweDJFLCAweDAxLCAweDAxfSk7IC8vIGRpc2FibGUgdGhlIGtpY2sgb3V0IHN1YnJvdXRpbmUKCQkJfQoJCQltX1Nob3BQYXRjaC0+RW5hYmxlKCk7CgkJfQoKCgkJdmlydHVhbCB2b2lkIE9uRGlzYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlpZiAobV9TaG9wUGF0Y2gpCgkJCXsKCQkJCW1fU2hvcFBhdGNoLT5EaXNhYmxlKCk7CgkJCX0KCQl9Cgl9OwoKCXN0YXRpYyBEZXNwYXduQnlwYXNzIF9EZXNwYXduQnlwYXNzeyJkZXNwYXduYnlwYXNzIiwgIuWFgeiuuOWNleacuuS9v+eUqOWkmuS6uui9veWFtyIsICLlhYHorrjlnKjljZXmnLrmqKHlvI/kvb/nlKjlpJrkurrovb3lhbciLCB0cnVlfTsKfQ==
+﻿#include "core/commands/BoolCommand.hpp"
+#include "game/backend/ScriptPatches.hpp"
+
+namespace YimMenu::Features
+{
+	class DespawnBypass : public BoolCommand
+	{
+		using BoolCommand::BoolCommand;
+
+		ScriptPatch m_ShopPatch{};
+
+		virtual void OnEnable() override
+		{
+			if (!m_ShopPatch)
+			{
+				m_ShopPatch = ScriptPatches::AddPatch("shop_controller"_J, ScriptPointer("ShopPatch", "2D 01 04 00 00 2C ? ? ? 56 ? ? 71").Add(5), {0x71, 0x2E, 0x01, 0x01}); // disable the kick out subroutine
+			}
+			m_ShopPatch->Enable();
+		}
+
+
+		virtual void OnDisable() override
+		{
+			if (m_ShopPatch)
+			{
+				m_ShopPatch->Disable();
+			}
+		}
+	};
+
+	static DespawnBypass _DespawnBypass{"despawnbypass", "允许单机使用多人载具", "允许在单机模式使用多人载具", true};
+}

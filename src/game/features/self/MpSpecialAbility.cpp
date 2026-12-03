@@ -1,1 +1,79 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0xpc3RDb21tYW5kLmhwcCIKI2luY2x1ZGUgImdhbWUvYmFja2VuZC9OYXRpdmVIb29rcy5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKI2luY2x1ZGUgImdhbWUvcG9pbnRlcnMvUG9pbnRlcnMuaHBwIgojaW5jbHVkZSAidHlwZXMvcGFkL0NvbnRyb2xsZXJJbnB1dHMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCXN0YXRpYyB2b2lkIElzQ29udHJvbFByZXNzZWRIb29rKHJhZ2U6OnNjck5hdGl2ZUNhbGxDb250ZXh0KiBjdHgpOwoKCWNvbnN0IHN0ZDo6dmVjdG9yPHN0ZDo6cGFpcjxpbnQsIGNvbnN0IGNoYXIqPj4gZ19TcGVjaWFsQWJpbGl0eVR5cGVzID0gewoJICAgIHswLCAi5ruR5rWBIn0sCgkgICAgezIsICLmrbvnpZ7kuYvnnLwifSwKCSAgICB7MSwgIuW0lOS9m+eLguaatCJ9LAoJICAgIHszLCAi5b+r54Wn77yI556E5YeG5aS06YOo77yJIn0sCgkgICAgezQsICLovrHpqoIifSwKCX07CglzdGF0aWMgTGlzdENvbW1hbmQgX1NlbGVjdGVkU3BlY2lhbEFiaWxpdHl7InNlbHNwZWNpYWxhYmlsaXR5IiwgIuWkmuS6uuaooeW8j+eJueauiuiDveWKmyIsICLkuLrlpJrkurrop5LoibLlkK/nlKjnmoTnibnmrorog73lipsiLCBnX1NwZWNpYWxBYmlsaXR5VHlwZXMsIDB9OwoKCWNsYXNzIE1wU3BlY2lhbEFiaWxpdHkgOiBwdWJsaWMgTG9vcGVkQ29tbWFuZAoJewoJCXVzaW5nIExvb3BlZENvbW1hbmQ6Okxvb3BlZENvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkVuYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlzdGF0aWMgYXV0byBob29rZWQgPSBbXSgpIHsKCQkJCU5hdGl2ZUhvb2tzOjpBZGRIb29rKCJmcmVlbW9kZSJfSiwgTmF0aXZlSW5kZXg6OklTX0NPTlRST0xfUFJFU1NFRCwgJklzQ29udHJvbFByZXNzZWRIb29rKTsKCQkJCXJldHVybiB0cnVlOwoJCQl9KCk7CgoJCQlQb2ludGVycy5BYmlsaXR5QmFyUGF0Y2gtPkFwcGx5KCk7CgkJCWlmICgqUG9pbnRlcnMuSXNTZXNzaW9uU3RhcnRlZCkKCQkJewoJCQkJSFVEOjpTRVRfQUxMT1dfQUJJTElUWV9CQVIodHJ1ZSk7CgkJCQlIVUQ6OlNFVF9BQklMSVRZX0JBUl9WSVNJQklMSVRZKHRydWUpOwoJCQkJSFVEOjpGTEFTSF9BQklMSVRZX0JBUigyMDAwKTsKCQkJfQoJCX0KCgkJdmlydHVhbCB2b2lkIE9uVGljaygpIG92ZXJyaWRlCgkJewoJCQlpZiAoIVNlbGY6OkdldFBlZCgpIHx8ICEqUG9pbnRlcnMuSXNTZXNzaW9uU3RhcnRlZCkKCQkJCXJldHVybjsKCgkJCWF1dG8gaWQgPSBTZWxmOjpHZXRQbGF5ZXIoKS5HZXRJZCgpOwoJCQlpZiAoIVBMQVlFUjo6SVNfU1BFQ0lBTF9BQklMSVRZX1VOTE9DS0VEKDApKQoJCQkJUExBWUVSOjpTUEVDSUFMX0FCSUxJVFlfVU5MT0NLKDAsIHRydWUpOyAvLyB0aGUgc2Vjb25kIHBhcmFtZXRlciBlbmFibGVzIHRoZSBjdXQgQyZDIGFiaWxpdHkgbW9kZQoKCQkJaWYgKCFQTEFZRVI6OklTX1NQRUNJQUxfQUJJTElUWV9BQ1RJVkUoaWQsIDApKQoJCQkJUExBWUVSOjpTRVRfU1BFQ0lBTF9BQklMSVRZX01QKGlkLCBfU2VsZWN0ZWRTcGVjaWFsQWJpbGl0eS5HZXRTdGF0ZSgpLCAwKTsKCQkJSFVEOjpTRVRfQUxMT1dfQUJJTElUWV9CQVIodHJ1ZSk7CgkJCUhVRDo6U0VUX0FCSUxJVFlfQkFSX1ZJU0lCSUxJVFkodHJ1ZSk7CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25EaXNhYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCVBvaW50ZXJzLkFiaWxpdHlCYXJQYXRjaC0+UmVzdG9yZSgpOwoJCQlQTEFZRVI6OlNQRUNJQUxfQUJJTElUWV9MT0NLKDAsIHRydWUpOwoJCQlIVUQ6OlNFVF9BTExPV19BQklMSVRZX0JBUihmYWxzZSk7CgkJfQoJfTsKCglzdGF0aWMgTXBTcGVjaWFsQWJpbGl0eSBfTXBTcGVjaWFsQWJpbGl0eXsibXBzcGVjaWFsYWJpbGl0eSIsICLlnKjlpJrkurrmqKHlvI/lkK/nlKjnibnmrorog73lipsiLCAi5Zyo5aSa5Lq65qih5byP5ZCv55So54m55q6K6IO95Yqb44CC6L+Z5Lya6YeN5paw5ZCv55So6KKr5Yig5YeP55qE5YaF5a6577yM5Y+v6IO95LiN56iz5a6aIn07CgoJdm9pZCBJc0NvbnRyb2xQcmVzc2VkSG9vayhyYWdlOjpzY3JOYXRpdmVDYWxsQ29udGV4dCogY3R4KQoJewoJCWlmIChfTXBTcGVjaWFsQWJpbGl0eS5HZXRTdGF0ZSgpKQoJCXsKCQkJYXV0byBpbnB1dCA9IHN0YXRpY19jYXN0PENvbnRyb2xsZXJJbnB1dHM+KGN0eC0+R2V0QXJnPGludD4oMSkpOwoKCQkJaWYgKGlucHV0ID09IENvbnRyb2xsZXJJbnB1dHM6OklOUFVUX1NQRUNJQUxfQUJJTElUWV9QQyB8fCBpbnB1dCA9PSBDb250cm9sbGVySW5wdXRzOjpJTlBVVF9TUEVDSUFMX0FCSUxJVFkgfHwgaW5wdXQgPT0gQ29udHJvbGxlcklucHV0czo6SU5QVVRfU1BFQ0lBTF9BQklMSVRZX1NFQ09OREFSWSkKCQkJCWN0eC0+U2V0UmV0dXJuVmFsdWUoRkFMU0UpOwoJCX0KCgkJcmV0dXJuIGN0eC0+U2V0UmV0dXJuVmFsdWUoUEFEOjpJU19DT05UUk9MX1BSRVNTRUQoY3R4LT5HZXRBcmc8aW50PigwKSwgY3R4LT5HZXRBcmc8aW50PigxKSkpOwoJfQp9
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "core/commands/ListCommand.hpp"
+#include "game/backend/NativeHooks.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/pad/ControllerInputs.hpp"
+
+namespace YimMenu::Features
+{
+	static void IsControlPressedHook(rage::scrNativeCallContext* ctx);
+
+	const std::vector<std::pair<int, const char*>> g_SpecialAbilityTypes = {
+	    {0, "滑流"},
+	    {2, "死神之眼"},
+	    {1, "崔佛狂暴"},
+	    {3, "快照（瞄准头部）"},
+	    {4, "辱骂"},
+	};
+	static ListCommand _SelectedSpecialAbility{"selspecialability", "多人模式特殊能力", "为多人角色启用的特殊能力", g_SpecialAbilityTypes, 0};
+
+	class MpSpecialAbility : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnEnable() override
+		{
+			static auto hooked = []() {
+				NativeHooks::AddHook("freemode"_J, NativeIndex::IS_CONTROL_PRESSED, &IsControlPressedHook);
+				return true;
+			}();
+
+			Pointers.AbilityBarPatch->Apply();
+			if (*Pointers.IsSessionStarted)
+			{
+				HUD::SET_ALLOW_ABILITY_BAR(true);
+				HUD::SET_ABILITY_BAR_VISIBILITY(true);
+				HUD::FLASH_ABILITY_BAR(2000);
+			}
+		}
+
+		virtual void OnTick() override
+		{
+			if (!Self::GetPed() || !*Pointers.IsSessionStarted)
+				return;
+
+			auto id = Self::GetPlayer().GetId();
+			if (!PLAYER::IS_SPECIAL_ABILITY_UNLOCKED(0))
+				PLAYER::SPECIAL_ABILITY_UNLOCK(0, true); // the second parameter enables the cut C&C ability mode
+
+			if (!PLAYER::IS_SPECIAL_ABILITY_ACTIVE(id, 0))
+				PLAYER::SET_SPECIAL_ABILITY_MP(id, _SelectedSpecialAbility.GetState(), 0);
+			HUD::SET_ALLOW_ABILITY_BAR(true);
+			HUD::SET_ABILITY_BAR_VISIBILITY(true);
+		}
+
+		virtual void OnDisable() override
+		{
+			Pointers.AbilityBarPatch->Restore();
+			PLAYER::SPECIAL_ABILITY_LOCK(0, true);
+			HUD::SET_ALLOW_ABILITY_BAR(false);
+		}
+	};
+
+	static MpSpecialAbility _MpSpecialAbility{"mpspecialability", "在多人模式启用特殊能力", "在多人模式启用特殊能力。这会重新启用被删减的内容，可能不稳定"};
+
+	void IsControlPressedHook(rage::scrNativeCallContext* ctx)
+	{
+		if (_MpSpecialAbility.GetState())
+		{
+			auto input = static_cast<ControllerInputs>(ctx->GetArg<int>(1));
+
+			if (input == ControllerInputs::INPUT_SPECIAL_ABILITY_PC || input == ControllerInputs::INPUT_SPECIAL_ABILITY || input == ControllerInputs::INPUT_SPECIAL_ABILITY_SECONDARY)
+				ctx->SetReturnValue(FALSE);
+		}
+
+		return ctx->SetReturnValue(PAD::IS_CONTROL_PRESSED(ctx->GetArg<int>(0), ctx->GetArg<int>(1)));
+	}
+}

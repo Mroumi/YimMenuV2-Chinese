@@ -1,1 +1,19 @@
-I2luY2x1ZGUgIkNhdGVnb3J5LmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgl2b2lkIENhdGVnb3J5OjpEcmF3KCkNCgl7DQoJCWZvciAoYXV0byYgaXRlbSA6IG1fSXRlbXMpDQoJCQlpdGVtLT5EcmF3KCk7DQoJfQ0KDQoJaW50IENhdGVnb3J5OjpHZXRMZW5ndGgoKQ0KCXsNCgkJaWYgKG1fTGVuZ3RoLmhhc192YWx1ZSgpKQ0KCQkJcmV0dXJuIG1fTGVuZ3RoLnZhbHVlKCk7DQoNCgkJbV9MZW5ndGggPSBzdGQ6Om1heChJbUd1aTo6Q2FsY1RleHRTaXplKG1fTmFtZS5jX3N0cigpKS54ICsgMjUuMGYsIDc1LjBmKTsNCgkJcmV0dXJuIG1fTGVuZ3RoLnZhbHVlKCk7DQoJfQ0KfQ==
+#include "Category.hpp"
+
+namespace YimMenu
+{
+	void Category::Draw()
+	{
+		for (auto& item : m_Items)
+			item->Draw();
+	}
+
+	int Category::GetLength()
+	{
+		if (m_Length.has_value())
+			return m_Length.value();
+
+		m_Length = std::max(ImGui::CalcTextSize(m_Name.c_str()).x + 25.0f, 75.0f);
+		return m_Length.value();
+	}
+}

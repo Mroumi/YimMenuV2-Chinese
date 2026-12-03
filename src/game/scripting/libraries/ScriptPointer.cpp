@@ -1,1 +1,114 @@
-I2luY2x1ZGUgImNvcmUvbWVtb3J5L1BhdHRlcm4uaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YUxpYnJhcnkuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVNjcmlwdC5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhVXRpbHMuaHBwIg0KI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdFBvaW50ZXIuaHBwIg0KI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdHMuaHBwIg0KI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9zY3JQcm9ncmFtLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okx1YQ0Kew0KCWNsYXNzIFNjcmlwdFBvaW50ZXJCaW5kaW5nIDogTHVhTGlicmFyeQ0KCXsNCgkJdXNpbmcgTHVhTGlicmFyeTo6THVhTGlicmFyeTsNCg0KCQlzdGF0aWMgaW50IE5ldyhsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlhdXRvIG5hbWUgICAgPSBDaGVja1N0cmluZ1NhZmUoc3RhdGUsIDEpOw0KCQkJYXV0byBwYXR0ZXJuID0gQ2hlY2tTdHJpbmdTYWZlKHN0YXRlLCAyKTsNCgkJCWF1dG8gb2Zmc2V0ICA9IHN0YXRpY19jYXN0PHN0ZDo6aW50MzJfdD4obHVhTF9vcHRpbnRlZ2VyKHN0YXRlLCAzLCAwKSk7DQoJCQlib29sIHJpcCAgICAgPSBsdWFfaXNub25lb3JuaWwoc3RhdGUsIDQpID8gZmFsc2UgOiBsdWFfdG9ib29sZWFuKHN0YXRlLCA0KTsNCgkJCWF1dG8gYWRkcmVzcyA9IHN0YXRpY19jYXN0PHN0ZDo6dWludDMyX3Q+KGx1YUxfb3B0aW50ZWdlcihzdGF0ZSwgNSwgMCkpOw0KDQoJCQlDcmVhdGVPYmplY3Q8U2NyaXB0UG9pbnRlcj4oc3RhdGUsIHN0ZDo6c3RyaW5nKG5hbWUpLCBTaW1wbGVQYXR0ZXJuKHBhdHRlcm4pLCBvZmZzZXQsIHJpcCwgYWRkcmVzcyk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgQWRkKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8mIHNlbGYgPSBHZXRPYmplY3Q8U2NyaXB0UG9pbnRlcj4oc3RhdGUsIDEpOw0KCQkJYXV0byBvZmZzZXQgPSBzdGF0aWNfY2FzdDxzdGQ6OnVpbnQzMl90PihsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgMikpOw0KCQkJUHVzaE9iamVjdDxTY3JpcHRQb2ludGVyPihzdGF0ZSwgc2VsZi5BZGQob2Zmc2V0KSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU3ViKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8mIHNlbGYgPSBHZXRPYmplY3Q8U2NyaXB0UG9pbnRlcj4oc3RhdGUsIDEpOw0KCQkJYXV0byBvZmZzZXQgPSBzdGF0aWNfY2FzdDxzdGQ6OnVpbnQzMl90PihsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgMikpOw0KCQkJUHVzaE9iamVjdDxTY3JpcHRQb2ludGVyPihzdGF0ZSwgc2VsZi5TdWIob2Zmc2V0KSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgUmlwKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8mIHNlbGYgPSBHZXRPYmplY3Q8U2NyaXB0UG9pbnRlcj4oc3RhdGUsIDEpOw0KCQkJUHVzaE9iamVjdDxTY3JpcHRQb2ludGVyPihzdGF0ZSwgc2VsZi5SaXAoKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KCQkNCgkJc3RhdGljIGludCBTY2FuKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8mIHNlbGYgPSBHZXRPYmplY3Q8U2NyaXB0UG9pbnRlcj4oc3RhdGUsIDEpOw0KCQkJYXV0byBoYXNoID0gR2V0SGFzaEFyZ3VtZW50KHN0YXRlLCAyKTsNCgkJCWF1dG8qIHByb2dyYW0gPSBTY3JpcHRzOjpGaW5kU2NyaXB0UHJvZ3JhbShoYXNoKTsNCgkJCQ0KCQkJaWYgKCFwcm9ncmFtKQ0KCQkJew0KCQkJCWx1YV9wdXNobmlsKHN0YXRlKTsNCgkJCQlyZXR1cm4gMTsNCgkJCX0NCg0KCQkJUHVzaE9iamVjdDxTY3JpcHRQb2ludGVyPihzdGF0ZSwgc2VsZi5TY2FuKHByb2dyYW0pKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRBZGRyZXNzKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8mIHNlbGYgPSBHZXRPYmplY3Q8U2NyaXB0UG9pbnRlcj4oc3RhdGUsIDEpOw0KCQkJbHVhX3B1c2hpbnRlZ2VyKHN0YXRlLCBzZWxmLkFzPHN0ZDo6dWludDMyX3Q+KCkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IEdldE5hbWUobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJYXV0byYgc2VsZiA9IEdldE9iamVjdDxTY3JpcHRQb2ludGVyPihzdGF0ZSwgMSk7DQoJCQlhdXRvIG5hbWUgID0gc2VsZi5HZXROYW1lKCk7DQoJCQlsdWFfcHVzaGxzdHJpbmcoc3RhdGUsIG5hbWUuZGF0YSgpLCBuYW1lLnNpemUoKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgR0MobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJYXV0byYgc2VsZiA9IEdldE9iamVjdDxTY3JpcHRQb2ludGVyPihzdGF0ZSwgMSk7DQoJCQlzZWxmLn5TY3JpcHRQb2ludGVyKCk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXZpcnR1YWwgdm9pZCBSZWdpc3RlcihsdWFfU3RhdGUqIHN0YXRlKSBvdmVycmlkZQ0KCQl7DQoJCQlsdWFMX25ld21ldGF0YWJsZShzdGF0ZSwgIlNjcmlwdFBvaW50ZXIiKTsNCgkJCXsNCgkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgR0MsICJfX2djIik7DQoNCgkJCQlsdWFfbmV3dGFibGUoc3RhdGUpOw0KCQkJCXsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEFkZCwgImFkZCIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgU3ViLCAic3ViIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBSaXAsICJyaXAiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFNjYW4sICJzY2FuIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBHZXRBZGRyZXNzLCAiZ2V0X2FkZHJlc3MiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEdldE5hbWUsICJnZXRfbmFtZSIpOw0KCQkJCX0NCgkJCQlsdWFfc2V0ZmllbGQoc3RhdGUsIC0yLCAiX19pbmRleCIpOw0KCQkJfQ0KCQkJTWV0YXRhYmxlPFNjcmlwdFBvaW50ZXI+OjpSZWdpc3RlcihzdGF0ZSk7DQoNCgkJCWx1YV9uZXd0YWJsZShzdGF0ZSk7DQoJCQlTZXRDb25zdHJ1Y3RvcjxOZXc+KHN0YXRlKTsNCgkJCWx1YV9zZXRnbG9iYWwoc3RhdGUsICJTY3JpcHRQb2ludGVyIik7DQoJCX0NCgl9Ow0KDQoJU2NyaXB0UG9pbnRlckJpbmRpbmcgX1NjcmlwdFBvaW50ZXJCaW5kaW5nOw0KfQ0K
+#include "core/memory/Pattern.hpp"
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "game/gta/ScriptPointer.hpp"
+#include "game/gta/Scripts.hpp"
+#include "types/script/scrProgram.hpp"
+
+namespace YimMenu::Lua
+{
+	class ScriptPointerBinding : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+
+		static int New(lua_State* state)
+		{
+			auto name    = CheckStringSafe(state, 1);
+			auto pattern = CheckStringSafe(state, 2);
+			auto offset  = static_cast<std::int32_t>(luaL_optinteger(state, 3, 0));
+			bool rip     = lua_isnoneornil(state, 4) ? false : lua_toboolean(state, 4);
+			auto address = static_cast<std::uint32_t>(luaL_optinteger(state, 5, 0));
+
+			CreateObject<ScriptPointer>(state, std::string(name), SimplePattern(pattern), offset, rip, address);
+			return 1;
+		}
+
+		static int Add(lua_State* state)
+		{
+			auto& self = GetObject<ScriptPointer>(state, 1);
+			auto offset = static_cast<std::uint32_t>(luaL_checkinteger(state, 2));
+			PushObject<ScriptPointer>(state, self.Add(offset));
+			return 1;
+		}
+
+		static int Sub(lua_State* state)
+		{
+			auto& self = GetObject<ScriptPointer>(state, 1);
+			auto offset = static_cast<std::uint32_t>(luaL_checkinteger(state, 2));
+			PushObject<ScriptPointer>(state, self.Sub(offset));
+			return 1;
+		}
+
+		static int Rip(lua_State* state)
+		{
+			auto& self = GetObject<ScriptPointer>(state, 1);
+			PushObject<ScriptPointer>(state, self.Rip());
+			return 1;
+		}
+		
+		static int Scan(lua_State* state)
+		{
+			auto& self = GetObject<ScriptPointer>(state, 1);
+			auto hash = GetHashArgument(state, 2);
+			auto* program = Scripts::FindScriptProgram(hash);
+			
+			if (!program)
+			{
+				lua_pushnil(state);
+				return 1;
+			}
+
+			PushObject<ScriptPointer>(state, self.Scan(program));
+			return 1;
+		}
+
+		static int GetAddress(lua_State* state)
+		{
+			auto& self = GetObject<ScriptPointer>(state, 1);
+			lua_pushinteger(state, self.As<std::uint32_t>());
+			return 1;
+		}
+
+		static int GetName(lua_State* state)
+		{
+			auto& self = GetObject<ScriptPointer>(state, 1);
+			auto name  = self.GetName();
+			lua_pushlstring(state, name.data(), name.size());
+			return 1;
+		}
+
+		static int GC(lua_State* state)
+		{
+			auto& self = GetObject<ScriptPointer>(state, 1);
+			self.~ScriptPointer();
+			return 0;
+		}
+
+		virtual void Register(lua_State* state) override
+		{
+			luaL_newmetatable(state, "ScriptPointer");
+			{
+				SetFunction(state, GC, "__gc");
+
+				lua_newtable(state);
+				{
+					SetFunction(state, Add, "add");
+					SetFunction(state, Sub, "sub");
+					SetFunction(state, Rip, "rip");
+					SetFunction(state, Scan, "scan");
+					SetFunction(state, GetAddress, "get_address");
+					SetFunction(state, GetName, "get_name");
+				}
+				lua_setfield(state, -2, "__index");
+			}
+			Metatable<ScriptPointer>::Register(state);
+
+			lua_newtable(state);
+			SetConstructor<New>(state);
+			lua_setglobal(state, "ScriptPointer");
+		}
+	};
+
+	ScriptPointerBinding _ScriptPointerBinding;
+}

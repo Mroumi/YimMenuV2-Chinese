@@ -1,1 +1,7 @@
-I2luY2x1ZGUgIlNjcmlwdEV2ZW50LmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCINCg0Kdm9pZCBTQ1JJUFRfRVZFTlQ6OlNlbmRJbXBsKGludCBzaXplKQ0Kew0KCVNDUklQVDo6X1NFTkRfVFVfU0NSSVBUX0VWRU5UX05FVygxLCB0aGlzLCBzaXplIC8gc2l6ZW9mKHN0ZDo6dWludDY0X3QpLCBQbGF5ZXJCaXRzLCBFdmVudEluZGV4KTsNCn0NCg==
+#include "ScriptEvent.hpp"
+#include "game/gta/Natives.hpp"
+
+void SCRIPT_EVENT::SendImpl(int size)
+{
+	SCRIPT::_SEND_TU_SCRIPT_EVENT_NEW(1, this, size / sizeof(std::uint64_t), PlayerBits, EventIndex);
+}

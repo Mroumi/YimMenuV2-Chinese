@@ -1,1 +1,67 @@
-IyBVc2UgYHppZyBjY2AgYXMgdGhlIGNvbXBpbGVyIGZvciBDIGZpbGVzDQpJZjoNCiAgUGF0aE1hdGNoOiBbDQogICAgLipcLmMsDQogICAgLipcLmgsDQogIF0NCkNvbXBpbGVGbGFnczoNCiAgQ29tcGlsZXI6IHppZyBjYw0KLS0tDQojIFVzZSBgY2xhbmdgIGFzIHRoZSBjb21waWxlciBmb3IgQyBmaWxlcw0KSWY6DQogIFBhdGhNYXRjaDogWw0KICAgIC4qXC5jLA0KICAgIC4qXC5oLA0KICBdDQpDb21waWxlRmxhZ3M6DQogIENvbXBpbGVyOiBjbGFuZw0KLS0tDQojIFVzZSBgemlnIGMrK2AgYXMgdGhlIGNvbXBpbGVyIGZvciBDKysgZmlsZXMNCklmOg0KICBQYXRoTWF0Y2g6IFsNCiAgICAuKlwuY3BwLA0KICAgIC4qXC5jXCtcKywNCiAgICAuKlwuY2MsDQogICAgLipcLmNwLA0KICAgIC4qXC5jcHBtLA0KICAgIC4qXC5jeHgsDQogICAgLipcLmhcK1wrLA0KICAgIC4qXC5oaCwNCiAgICAuKlwuaHBwLA0KICAgIC4qXC5oeHgsDQogICAgLipcLmluYywNCiAgICAuKlwuaW5sLA0KICAgIC4qXC5pbm8sDQogICAgLipcLmlwcCwNCiAgICAuKlwuaXh4LA0KICAgIC4qXC5yZSwNCiAgICAuKlwudGNjLA0KICAgIC4qXC50cHAsDQogIF0NCkNvbXBpbGVGbGFnczoNCiAgQ29tcGlsZXI6IHppZyBjKysNCi0tLQ0KIyBVc2UgYGNsYW5nKytgIGFzIHRoZSBjb21waWxlciBmb3IgQysrIGZpbGVzDQpJZjoNCiAgUGF0aE1hdGNoOiBbDQogICAgLipcLmNwcCwNCiAgICAuKlwuY1wrXCssDQogICAgLipcLmNjLA0KICAgIC4qXC5jcCwNCiAgICAuKlwuY3BwbSwNCiAgICAuKlwuY3h4LA0KICAgIC4qXC5oXCtcKywNCiAgICAuKlwuaGgsDQogICAgLipcLmhwcCwNCiAgICAuKlwuaHh4LA0KICAgIC4qXC5pbmMsDQogICAgLipcLmlubCwNCiAgICAuKlwuaW5vLA0KICAgIC4qXC5pcHAsDQogICAgLipcLml4eCwNCiAgICAuKlwucmUsDQogICAgLipcLnRjYywNCiAgICAuKlwudHBwLA0KICBdDQpDb21waWxlRmxhZ3M6DQogIENvbXBpbGVyOiBjbGFuZysr
+# Use `zig cc` as the compiler for C files
+If:
+  PathMatch: [
+    .*\.c,
+    .*\.h,
+  ]
+CompileFlags:
+  Compiler: zig cc
+---
+# Use `clang` as the compiler for C files
+If:
+  PathMatch: [
+    .*\.c,
+    .*\.h,
+  ]
+CompileFlags:
+  Compiler: clang
+---
+# Use `zig c++` as the compiler for C++ files
+If:
+  PathMatch: [
+    .*\.cpp,
+    .*\.c\+\+,
+    .*\.cc,
+    .*\.cp,
+    .*\.cppm,
+    .*\.cxx,
+    .*\.h\+\+,
+    .*\.hh,
+    .*\.hpp,
+    .*\.hxx,
+    .*\.inc,
+    .*\.inl,
+    .*\.ino,
+    .*\.ipp,
+    .*\.ixx,
+    .*\.re,
+    .*\.tcc,
+    .*\.tpp,
+  ]
+CompileFlags:
+  Compiler: zig c++
+---
+# Use `clang++` as the compiler for C++ files
+If:
+  PathMatch: [
+    .*\.cpp,
+    .*\.c\+\+,
+    .*\.cc,
+    .*\.cp,
+    .*\.cppm,
+    .*\.cxx,
+    .*\.h\+\+,
+    .*\.hh,
+    .*\.hpp,
+    .*\.hxx,
+    .*\.inc,
+    .*\.inl,
+    .*\.ino,
+    .*\.ipp,
+    .*\.ixx,
+    .*\.re,
+    .*\.tcc,
+    .*\.tpp,
+  ]
+CompileFlags:
+  Compiler: clang++

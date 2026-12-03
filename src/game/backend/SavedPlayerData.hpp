@@ -1,1 +1,57 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJc3RydWN0IEZldGNoZWRQbGF5ZXJEYXRhDQoJew0KCQllbnVtIGNsYXNzIEdhbWVTdGF0ZQ0KCQl7DQoJCQlJTlZBTElEID0gLTEsDQoJCQlJTlZJVEVfT05MWSwNCgkJCUZSSUVORFNfT05MWSwNCgkJCUNMT1NFRF9DUkVXLA0KCQkJT1BFTl9DUkVXLA0KCQkJSk9CX1NFU1NJT04sDQoJCQlQVUJMSUMsDQoJCQlNQVgNCgkJfTsNCg0KCQllbnVtIGNsYXNzIE1pc3Npb25UeXBlDQoJCXsNCgkJCU5PTkUgPSAtMSwNCgkJCU1JU1NJT04sDQoJCQlERUFUSE1BVENILA0KCQkJUkFDRSwNCgkJCVNVUlZJVkFMLA0KCQkJR0FOR19BVFRBQ0sgPSA2LA0KCQkJR09MRiA9IDExLA0KCQkJVEVOTklTLA0KCQkJU0hPT1RJTkdfUkFOR0UNCgkJfTsNCg0KCQlHYW1lU3RhdGUgbV9HYW1lU3RhdGU7DQoJCWJvb2wgbV9Ib3N0T2ZTZXNzaW9uOw0KCQlib29sIG1fU3BlY3RhdGluZzsNCgkJYm9vbCBtX0luVHJhbnNpdGlvbjsNCgkJYm9vbCBtX0hvc3RPZlRyYW5zaXRpb247DQoJCU1pc3Npb25UeXBlIG1fTWlzc2lvblR5cGU7DQoJCXN0ZDo6b3B0aW9uYWw8c3RkOjpzdHJpbmc+IG1fTWlzc2lvbk5hbWU7DQoJCXN0ZDo6c3RyaW5nIG1fTWlzc2lvbklkOw0KDQoJCXN0YXRpYyBzdGQ6OnN0cmluZ192aWV3IEdhbWVTdGF0ZVRvU3RyaW5nKEdhbWVTdGF0ZSBzdGF0ZSk7DQoJCXN0YXRpYyBzdGQ6OnN0cmluZ192aWV3IE1pc3Npb25UeXBlVG9TdHJpbmcoTWlzc2lvblR5cGUgdHlwZSk7DQoJfTsNCg0KCXN0cnVjdCBTYXZlZFBsYXllckRhdGENCgl7DQoJCS8vIHN0b3JlZA0KCQlzdGQ6OnN0cmluZyBtX05hbWUgPSAiIjsNCgkJYm9vbCBtX0lzTW9kZGVyID0gZmFsc2U7DQoJCWJvb2wgbV9UcmFja1BsYXllciA9IGZhbHNlOw0KDQoJCS8vIG5vdCBzdG9yZWQNCgkJc3RkOjpvcHRpb25hbDxGZXRjaGVkUGxheWVyRGF0YT4gbV9GZXRjaGVkRGF0YSA9IHN0ZDo6bnVsbG9wdDsNCg0KCQlOTE9ITUFOTl9ERUZJTkVfVFlQRV9JTlRSVVNJVkUoU2F2ZWRQbGF5ZXJEYXRhLCBtX05hbWUsIG1fSXNNb2RkZXIsIG1fVHJhY2tQbGF5ZXIpOw0KCX07DQp9
+#pragma once
+
+namespace YimMenu
+{
+	struct FetchedPlayerData
+	{
+		enum class GameState
+		{
+			INVALID = -1,
+			INVITE_ONLY,
+			FRIENDS_ONLY,
+			CLOSED_CREW,
+			OPEN_CREW,
+			JOB_SESSION,
+			PUBLIC,
+			MAX
+		};
+
+		enum class MissionType
+		{
+			NONE = -1,
+			MISSION,
+			DEATHMATCH,
+			RACE,
+			SURVIVAL,
+			GANG_ATTACK = 6,
+			GOLF = 11,
+			TENNIS,
+			SHOOTING_RANGE
+		};
+
+		GameState m_GameState;
+		bool m_HostOfSession;
+		bool m_Spectating;
+		bool m_InTransition;
+		bool m_HostOfTransition;
+		MissionType m_MissionType;
+		std::optional<std::string> m_MissionName;
+		std::string m_MissionId;
+
+		static std::string_view GameStateToString(GameState state);
+		static std::string_view MissionTypeToString(MissionType type);
+	};
+
+	struct SavedPlayerData
+	{
+		// stored
+		std::string m_Name = "";
+		bool m_IsModder = false;
+		bool m_TrackPlayer = false;
+
+		// not stored
+		std::optional<FetchedPlayerData> m_FetchedData = std::nullopt;
+
+		NLOHMANN_DEFINE_TYPE_INTRUSIVE(SavedPlayerData, m_Name, m_IsModder, m_TrackPlayer);
+	};
+}

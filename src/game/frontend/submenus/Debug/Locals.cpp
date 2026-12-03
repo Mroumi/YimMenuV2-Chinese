@@ -1,1 +1,125 @@
-77u/I2luY2x1ZGUgIkxvY2Fscy5ocHAiCiNpbmNsdWRlICJEcmF3VmFyaWFibGUuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvU2NyaXB0cy5ocHAiCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvc2NyVGhyZWFkLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpTdWJtZW51cwp7CglzdGF0aWMgdm9pZCBTYXZlTG9jYWwoU2F2ZWRMb2NhbCYgbG9jYWxPYmopCgl7CgkJZm9yIChhdXRvJiBsb2NhbCA6IFNhdmVkVmFyaWFibGVzOjpHZXRTYXZlZExvY2FscygpKQoJCXsKCQkJaWYgKGxvY2FsLm5hbWUgPT0gbG9jYWxPYmoubmFtZSAmJiBsb2NhbC5zY3JpcHQgPT0gbG9jYWxPYmouc2NyaXB0KQoJCQl7CgkJCQlsb2NhbCA9IGxvY2FsT2JqOwoJCQkJU2F2ZWRWYXJpYWJsZXM6OlNhdmUoKTsKCQkJCXJldHVybjsKCQkJfQoJCX0KCgkJU2F2ZWRWYXJpYWJsZXM6OkdldFNhdmVkTG9jYWxzKCkucHVzaF9iYWNrKGxvY2FsT2JqKTsKCQlTYXZlZFZhcmlhYmxlczo6U2F2ZSgpOwoJfQoKCXN0YXRpYyB2b2lkIERlbGV0ZUxvY2FsKFNhdmVkTG9jYWwmIGxvY2FsT2JqKQoJewoJCXN0ZDo6ZXJhc2VfaWYoU2F2ZWRWYXJpYWJsZXM6OkdldFNhdmVkTG9jYWxzKCksIFsmXShTYXZlZExvY2FsJiBnKSB7CgkJCXJldHVybiBnLm5hbWUgPT0gbG9jYWxPYmoubmFtZSAmJiBnLnNjcmlwdCA9PSBsb2NhbE9iai5zY3JpcHQ7CgkJfSk7CgkJU2F2ZWRWYXJpYWJsZXM6OlNhdmUoKTsKCX0KCglzdGQ6OnNoYXJlZF9wdHI8Q2F0ZWdvcnk+IEJ1aWxkTG9jYWxzTWVudSgpCgl7CgkJYXV0byBsb2NhbHMgPSBzdGQ6Om1ha2VfdW5pcXVlPENhdGVnb3J5Pigi5bGA6YOo5Y+Y6YePIik7CgoJCWF1dG8gZWRpdG9yID0gc3RkOjptYWtlX3VuaXF1ZTxHcm91cD4oIue8lui+keWZqCIpOwoJCWF1dG8gc2F2ZWQgPSBzdGQ6Om1ha2VfdW5pcXVlPEdyb3VwPigi5bey5L+d5a2YIik7CgoJCXN0YXRpYyBib29sIGVuc3VyZVZhcnNMb2FkZWQgPSAoW10gewoJCQlTYXZlZFZhcmlhYmxlczo6SW5pdCgpOwoJCQlyZXR1cm4gdHJ1ZTsKCQl9KSgpOwoKCQlzdGF0aWMgY2hhciBzY3JpcHROYW1lWzI1NV17fTsKCQlzdGF0aWMgY2hhciBsb2NhbE5hbWVbMjU1XXt9OwoJCXN0YXRpYyBTYXZlZExvY2FsIGN1ckxvY2Fse307CgkJc3RhdGljIHJhZ2U6OnNjclRocmVhZCogY3VyVGhyZWFkID0gbnVsbHB0cjsKCgkJZWRpdG9yLT5BZGRJdGVtKHN0ZDo6bWFrZV91bmlxdWU8SW1HdWlJdGVtPihbXSB7CgkJCUltR3VpOjpTZXROZXh0SXRlbVdpZHRoKDIwMC5mKTsKCQkJSW1HdWk6OklucHV0VGV4dCgiU2NyaXB0Iiwgc2NyaXB0TmFtZSwgc2l6ZW9mKHNjcmlwdE5hbWUpKTsKCgkJCWN1clRocmVhZCA9IFNjcmlwdHM6OkZpbmRTY3JpcHRUaHJlYWQoSm9hYXQoc2NyaXB0TmFtZSkpOwoJCQlpZiAoIWN1clRocmVhZCkKCQkJCXJldHVybiBJbUd1aTo6VGV4dERpc2FibGVkKCJJbnZhbGlkIik7CgoJCQlEcmF3U2F2ZWRWYXJpYWJsZShjdXJMb2NhbCk7CgkJCURyYXdTYXZlZFZhcmlhYmxlRWRpdChjdXJMb2NhbCwgY3VyTG9jYWwuUmVhZChjdXJUaHJlYWQpKTsKCQl9KSk7CgoJCXNhdmVkLT5BZGRJdGVtKHN0ZDo6bWFrZV91bmlxdWU8SW1HdWlJdGVtPihbXSB7CgkJCWlmICghY3VyVGhyZWFkKQoJCQkJcmV0dXJuIEltR3VpOjpUZXh0RGlzYWJsZWQoIkludmFsaWQiKTsKCgkJCWF1dG8gc2NyaXB0SWRmID0gY3VyVGhyZWFkLT5tX1NjcmlwdEhhc2g7CgkJCWlmIChzY3JpcHRJZGYgIT0gY3VyTG9jYWwuc2NyaXB0KQoJCQl7CgkJCQljdXJMb2NhbCA9IFNhdmVkTG9jYWwoKTsKCQkJCWN1ckxvY2FsLnNjcmlwdCA9IHNjcmlwdElkZjsKCQkJfQoKCQkJaWYgKEltR3VpOjpCZWdpbkxpc3RCb3goIiMjc2F2ZWRsb2NhbHMiLCBJbVZlYzIoMjAwLCAyMDApKSkKCQkJewoJCQkJZm9yIChhdXRvJiB2YXIgOiBTYXZlZFZhcmlhYmxlczo6R2V0U2F2ZWRMb2NhbHMoKSkKCQkJCXsKCQkJCQlpZiAodmFyLnNjcmlwdCAhPSBzY3JpcHRJZGYpCgkJCQkJCWNvbnRpbnVlOwoKCQkJCQlpZiAoSW1HdWk6OlNlbGVjdGFibGUodmFyLm5hbWUuY19zdHIoKSwgdmFyLm5hbWUgPT0gY3VyTG9jYWwubmFtZSkpCgkJCQkJewoJCQkJCQljdXJMb2NhbCA9IHZhcjsKCQkJCQkJc3RybmNweShsb2NhbE5hbWUsIHZhci5uYW1lLmNfc3RyKCksIHNpemVvZihsb2NhbE5hbWUpKTsKCQkJCQl9CgkJCQl9CgkJCQlJbUd1aTo6RW5kTGlzdEJveCgpOwoJCQl9CgkJCUltR3VpOjpTYW1lTGluZSgpOwoJCQlpZiAoSW1HdWk6OkJlZ2luTGlzdEJveCgiIyNsb2NhbHZhbHVlcyIsIEltVmVjMigyMDAsIDIwMCkpKQoJCQl7CgkJCQlmb3IgKGF1dG8mIHZhciA6IFNhdmVkVmFyaWFibGVzOjpHZXRTYXZlZExvY2FscygpKQoJCQkJewoJCQkJCWlmICh2YXIuc2NyaXB0ICE9IHNjcmlwdElkZikKCQkJCQkJY29udGludWU7CgoJCQkJCURyYXdTYXZlZFZhcmlhYmxlUHJldmlldyh2YXIsIHZhci5SZWFkKGN1clRocmVhZCkpOwoJCQkJfQoJCQkJSW1HdWk6OkVuZExpc3RCb3goKTsKCQkJfQoKCQkJSW1HdWk6OkJlZ2luR3JvdXAoKTsKCgkJCUltR3VpOjpTZXROZXh0SXRlbVdpZHRoKDIwMC5mKTsKCQkJSW1HdWk6OklucHV0VGV4dCgiIyNsb2NhbG5hbWUiLCBsb2NhbE5hbWUsIHNpemVvZihsb2NhbE5hbWUpKTsKCQkJSW1HdWk6OlNhbWVMaW5lKCk7CgkJCWlmIChJbUd1aTo6QnV0dG9uKCLkv53lrZgiKSkKCQkJewoJCQkJY3VyTG9jYWwubmFtZSA9IGxvY2FsTmFtZTsKCQkJCVNhdmVMb2NhbChjdXJMb2NhbCk7CgkJCX0KCQkJSW1HdWk6OlNhbWVMaW5lKCk7CgkJCWlmIChJbUd1aTo6QnV0dG9uKCLliKDpmaQiKSkKCQkJewoJCQkJY3VyTG9jYWwubmFtZSA9IGxvY2FsTmFtZTsKCQkJCURlbGV0ZUxvY2FsKGN1ckxvY2FsKTsKCQkJCWN1ckxvY2FsID0gU2F2ZWRMb2NhbCgpOwoJCQl9CgoJCQlJbUd1aTo6RW5kR3JvdXAoKTsKCQl9KSk7CgoJCWxvY2Fscy0+QWRkSXRlbShzdGQ6Om1vdmUoZWRpdG9yKSk7CgkJbG9jYWxzLT5BZGRJdGVtKHN0ZDo6bW92ZShzYXZlZCkpOwoJCXJldHVybiBsb2NhbHM7Cgl9Cn0=
+﻿#include "Locals.hpp"
+#include "DrawVariable.hpp"
+#include "game/gta/Scripts.hpp"
+#include "types/script/scrThread.hpp"
+
+namespace YimMenu::Submenus
+{
+	static void SaveLocal(SavedLocal& localObj)
+	{
+		for (auto& local : SavedVariables::GetSavedLocals())
+		{
+			if (local.name == localObj.name && local.script == localObj.script)
+			{
+				local = localObj;
+				SavedVariables::Save();
+				return;
+			}
+		}
+
+		SavedVariables::GetSavedLocals().push_back(localObj);
+		SavedVariables::Save();
+	}
+
+	static void DeleteLocal(SavedLocal& localObj)
+	{
+		std::erase_if(SavedVariables::GetSavedLocals(), [&](SavedLocal& g) {
+			return g.name == localObj.name && g.script == localObj.script;
+		});
+		SavedVariables::Save();
+	}
+
+	std::shared_ptr<Category> BuildLocalsMenu()
+	{
+		auto locals = std::make_unique<Category>("局部变量");
+
+		auto editor = std::make_unique<Group>("编辑器");
+		auto saved = std::make_unique<Group>("已保存");
+
+		static bool ensureVarsLoaded = ([] {
+			SavedVariables::Init();
+			return true;
+		})();
+
+		static char scriptName[255]{};
+		static char localName[255]{};
+		static SavedLocal curLocal{};
+		static rage::scrThread* curThread = nullptr;
+
+		editor->AddItem(std::make_unique<ImGuiItem>([] {
+			ImGui::SetNextItemWidth(200.f);
+			ImGui::InputText("Script", scriptName, sizeof(scriptName));
+
+			curThread = Scripts::FindScriptThread(Joaat(scriptName));
+			if (!curThread)
+				return ImGui::TextDisabled("Invalid");
+
+			DrawSavedVariable(curLocal);
+			DrawSavedVariableEdit(curLocal, curLocal.Read(curThread));
+		}));
+
+		saved->AddItem(std::make_unique<ImGuiItem>([] {
+			if (!curThread)
+				return ImGui::TextDisabled("Invalid");
+
+			auto scriptIdf = curThread->m_ScriptHash;
+			if (scriptIdf != curLocal.script)
+			{
+				curLocal = SavedLocal();
+				curLocal.script = scriptIdf;
+			}
+
+			if (ImGui::BeginListBox("##savedlocals", ImVec2(200, 200)))
+			{
+				for (auto& var : SavedVariables::GetSavedLocals())
+				{
+					if (var.script != scriptIdf)
+						continue;
+
+					if (ImGui::Selectable(var.name.c_str(), var.name == curLocal.name))
+					{
+						curLocal = var;
+						strncpy(localName, var.name.c_str(), sizeof(localName));
+					}
+				}
+				ImGui::EndListBox();
+			}
+			ImGui::SameLine();
+			if (ImGui::BeginListBox("##localvalues", ImVec2(200, 200)))
+			{
+				for (auto& var : SavedVariables::GetSavedLocals())
+				{
+					if (var.script != scriptIdf)
+						continue;
+
+					DrawSavedVariablePreview(var, var.Read(curThread));
+				}
+				ImGui::EndListBox();
+			}
+
+			ImGui::BeginGroup();
+
+			ImGui::SetNextItemWidth(200.f);
+			ImGui::InputText("##localname", localName, sizeof(localName));
+			ImGui::SameLine();
+			if (ImGui::Button("保存"))
+			{
+				curLocal.name = localName;
+				SaveLocal(curLocal);
+			}
+			ImGui::SameLine();
+			if (ImGui::Button("删除"))
+			{
+				curLocal.name = localName;
+				DeleteLocal(curLocal);
+				curLocal = SavedLocal();
+			}
+
+			ImGui::EndGroup();
+		}));
+
+		locals->AddItem(std::move(editor));
+		locals->AddItem(std::move(saved));
+		return locals;
+	}
+}

@@ -1,1 +1,25 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9Qb29scy5ocHAiCgojaW5jbHVkZSA8Z2FtZS9ndGEvTmF0aXZlcy5ocHA+CgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgQ29wc0Rpc3BhdGNoIDogcHVibGljIExvb3BlZENvbW1hbmQKCXsKCQl1c2luZyBMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kOwoJCXZpcnR1YWwgdm9pZCBPblRpY2soKSBvdmVycmlkZQoJCXsKCQkJUExBWUVSOjpTRVRfRElTUEFUQ0hfQ09QU19GT1JfUExBWUVSKFNlbGY6OkdldFBsYXllcigpLkdldElkKCksIEZBTFNFKTsKCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkRpc2FibGUoKSBvdmVycmlkZQoJCXsKCQkJUExBWUVSOjpTRVRfRElTUEFUQ0hfQ09QU19GT1JfUExBWUVSKFNlbGY6OkdldFBsYXllcigpLkdldElkKCksIFRSVUUpOwoJCX0KCX07CgoJc3RhdGljIENvcHNEaXNwYXRjaCBfQ29wc0Rpc3BhdGNoeyJDb3BzRGlzcGF0Y2giLCAi6K2m5a+f5Ye65YqoIiwgIuW9k+S9oOiiq+mAmue8ieaXtu+8jOS4jeS8muWGjeWIt+WHuuitpuWvn+OAgiJ9OwoKfQ==
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Pools.hpp"
+
+#include <game/gta/Natives.hpp>
+
+namespace YimMenu::Features
+{
+	class CopsDispatch : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+		virtual void OnTick() override
+		{
+			PLAYER::SET_DISPATCH_COPS_FOR_PLAYER(Self::GetPlayer().GetId(), FALSE);
+		}
+
+		virtual void OnDisable() override
+		{
+			PLAYER::SET_DISPATCH_COPS_FOR_PLAYER(Self::GetPlayer().GetId(), TRUE);
+		}
+	};
+
+	static CopsDispatch _CopsDispatch{"CopsDispatch", "警察出动", "当你被通缉时，不会再刷出警察。"};
+
+}

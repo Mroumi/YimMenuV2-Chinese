@@ -1,1 +1,113 @@
-I2luY2x1ZGUgIlNhdmVkTG9jYXRpb25zLmhwcCINCg0KI2luY2x1ZGUgImNvcmUvZmlsZW1nci9GaWxlTWdyLmhwcCINCiNpbmNsdWRlICJjb3JlL2Zyb250ZW5kL05vdGlmaWNhdGlvbnMuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCXN0ZDo6ZmlsZXN5c3RlbTo6cGF0aCBTYXZlZExvY2F0aW9uczo6R2V0U2F2ZWRMb2NhdGlvbnNGaWxlUGF0aCgpDQoJew0KCQlyZXR1cm4gRmlsZU1ncjo6R2V0UHJvamVjdEZpbGUoIi4vc2F2ZWRfbG9jYXRpb25zLmpzb24iKS5QYXRoKCk7DQoJfQ0KDQoJc3RkOjp2ZWN0b3I8U2F2ZWRMb2NhdGlvbj4gU2F2ZWRMb2NhdGlvbnM6OlNhdmVkTG9jYXRpb25zRmlsdGVyZWRMaXN0SW1wbChzdGQ6OnN0cmluZyBmaWx0ZXIpDQoJew0KCQlzdGQ6OnZlY3RvcjxTYXZlZExvY2F0aW9uPiBmaWx0ZXJMaXN0e307DQoNCgkJc3RhdGljIGF1dG8gdG9Mb3dlciA9IFs9XShzdGQ6OnN0cmluZyB0ZXh0KSAtPiBzdGQ6OnN0cmluZyB7DQoJCQlzdGQ6OnRyYW5zZm9ybSh0ZXh0LmJlZ2luKCksIHRleHQuZW5kKCksIHRleHQuYmVnaW4oKSwgOjp0b2xvd2VyKTsNCgkJCXJldHVybiB0ZXh0Ow0KCQl9Ow0KDQoJCWZvciAoYXV0byYgbG9jYXRpb24gOiBtX0FsbFNhdmVkTG9jYXRpb25zIHwgc3RkOjp2aWV3czo6dmFsdWVzIHwgc3RkOjp2aWV3czo6am9pbikNCgkJCWlmICh0b0xvd2VyKGxvY2F0aW9uLm5hbWUpLmZpbmQodG9Mb3dlcihmaWx0ZXIpKSAhPSBzdGQ6OnN0cmluZzo6bnBvcykNCgkJCQlmaWx0ZXJMaXN0LnB1c2hfYmFjayhsb2NhdGlvbik7DQoNCgkJcmV0dXJuIGZpbHRlckxpc3Q7DQoJfQ0KDQoJYm9vbCBTYXZlZExvY2F0aW9uczo6RmV0Y2hTYXZlZExvY2F0aW9uc0ltcGwoKQ0KCXsNCgkJbV9BbGxTYXZlZExvY2F0aW9ucy5jbGVhcigpOw0KDQoJCWF1dG8gcGF0aCA9IEdldFNhdmVkTG9jYXRpb25zRmlsZVBhdGgoKTsNCgkJc3RkOjppZnN0cmVhbSBmaWxlKHBhdGgsIHN0ZDo6aW9zOjpiaW5hcnkpOw0KDQoJCXRyeQ0KCQl7DQoJCQlpZiAoIWZpbGUuaXNfb3BlbigpKQ0KCQkJCXJldHVybiBmYWxzZTsNCg0KCQkJbmxvaG1hbm46Ompzb24gajsNCgkJCWZpbGUgPj4gajsNCgkJCW1fQWxsU2F2ZWRMb2NhdGlvbnMgPSBqLmdldDxzdGQ6Om1hcDxzdGQ6OnN0cmluZywgc3RkOjp2ZWN0b3I8U2F2ZWRMb2NhdGlvbj4+PigpOw0KDQoJCQlyZXR1cm4gdHJ1ZTsNCgkJfQ0KCQljYXRjaCAoY29uc3Qgc3RkOjpleGNlcHRpb24mIGUpDQoJCXsNCgkJCUxPRyhXQVJOSU5HKSA8PCAiRmFpbGVkIGZldGNoaW5nIHNhdmVkIGxvY2F0aW9uczogIiA8PCBlLndoYXQoKSA8PCAnXG4nOw0KCQkJcmV0dXJuIGZhbHNlOw0KCQl9DQoNCgkJcmV0dXJuIGZhbHNlOw0KCX0NCg0KCWJvb2wgU2F2ZWRMb2NhdGlvbnM6OlNhdmVOZXdMb2NhdGlvbkltcGwoY29uc3Qgc3RkOjpzdHJpbmcmIGNhdGVnb3J5LCBTYXZlZExvY2F0aW9uIHQpDQoJew0KCQljb25zdCBhdXRvJiBwYWlyID0gbV9BbGxTYXZlZExvY2F0aW9ucy5pbnNlcnQoe2NhdGVnb3J5LCB7dH19KTsNCgkJaWYgKCFwYWlyLnNlY29uZCkNCgkJew0KCQkJcGFpci5maXJzdC0+c2Vjb25kLnB1c2hfYmFjayh0KTsNCgkJfQ0KDQoJCWF1dG8gcGF0aCA9IEdldFNhdmVkTG9jYXRpb25zRmlsZVBhdGgoKTsNCg0KCQlzdGQ6Om9mc3RyZWFtIGZpbGVPdXQocGF0aCwgc3RkOjpvZnN0cmVhbTo6dHJ1bmMgfCBzdGQ6Om9mc3RyZWFtOjpiaW5hcnkpOw0KCQlpZiAoIWZpbGVPdXQuaXNfb3BlbigpKQ0KCQkJcmV0dXJuIGZhbHNlOw0KDQoJCW5sb2htYW5uOjpqc29uIGogPSBtX0FsbFNhdmVkTG9jYXRpb25zOw0KCQlmaWxlT3V0IDw8IGouZHVtcCg0KTsNCgkJZmlsZU91dC5jbG9zZSgpOw0KDQoJCXJldHVybiB0cnVlOw0KCX0NCg0KCWJvb2wgU2F2ZWRMb2NhdGlvbnM6OkRlbGV0ZVNhdmVkTG9jYXRpb25JbXBsKGNvbnN0IHN0ZDo6c3RyaW5nJiBjYXRlZ29yeSwgY29uc3Qgc3RkOjpzdHJpbmcmIGxvY2F0aW9uTmFtZSkNCgl7DQoJCWF1dG8gcGF0aCA9IEdldFNhdmVkTG9jYXRpb25zRmlsZVBhdGgoKTsNCg0KCQljb25zdCBhdXRvJiBpdCA9IG1fQWxsU2F2ZWRMb2NhdGlvbnMuZmluZChjYXRlZ29yeSk7DQoJCWlmIChpdCA9PSBtX0FsbFNhdmVkTG9jYXRpb25zLmVuZCgpKQ0KCQkJcmV0dXJuIGZhbHNlOw0KDQoJCXN0ZDo6ZXJhc2VfaWYoaXQtPnNlY29uZCwgW2xvY2F0aW9uTmFtZV0oU2F2ZWRMb2NhdGlvbiB0KSB7DQoJCQlyZXR1cm4gdC5uYW1lID09IGxvY2F0aW9uTmFtZTsNCgkJfSk7DQoNCgkJaWYgKCFpdC0+c2Vjb25kLnNpemUoKSkNCgkJew0KCQkJbV9BbGxTYXZlZExvY2F0aW9ucy5lcmFzZShjYXRlZ29yeSk7DQoJCX0NCg0KCQlzdGQ6Om9mc3RyZWFtIGZpbGVPdXQocGF0aCwgc3RkOjpvZnN0cmVhbTo6dHJ1bmMgfCBzdGQ6Om9mc3RyZWFtOjpiaW5hcnkpOw0KCQlpZiAoIWZpbGVPdXQuaXNfb3BlbigpKQ0KCQkJcmV0dXJuIGZhbHNlOw0KDQoJCW5sb2htYW5uOjpqc29uIGogPSBtX0FsbFNhdmVkTG9jYXRpb25zOw0KCQlmaWxlT3V0IDw8IGouZHVtcCg0KTsNCgkJZmlsZU91dC5jbG9zZSgpOw0KDQoJCXJldHVybiB0cnVlOw0KCX0NCg0KCVNhdmVkTG9jYXRpb24qIFNhdmVkTG9jYXRpb25zOjpHZXRTYXZlZExvY2F0aW9uQnlOYW1lSW1wbChzdGQ6OnN0cmluZyBuYW1lKQ0KCXsNCgkJZm9yIChhdXRvJiBsb2MgOiBTYXZlZExvY2F0aW9uc0ZpbHRlcmVkTGlzdCgpKQ0KCQkJaWYgKGxvYy5uYW1lID09IG5hbWUpDQoJCQkJcmV0dXJuICZsb2M7DQoNCgkJcmV0dXJuIG51bGxwdHI7DQoJfQ0KfQ==
+#include "SavedLocations.hpp"
+
+#include "core/filemgr/FileMgr.hpp"
+#include "core/frontend/Notifications.hpp"
+
+namespace YimMenu
+{
+	std::filesystem::path SavedLocations::GetSavedLocationsFilePath()
+	{
+		return FileMgr::GetProjectFile("./saved_locations.json").Path();
+	}
+
+	std::vector<SavedLocation> SavedLocations::SavedLocationsFilteredListImpl(std::string filter)
+	{
+		std::vector<SavedLocation> filterList{};
+
+		static auto toLower = [=](std::string text) -> std::string {
+			std::transform(text.begin(), text.end(), text.begin(), ::tolower);
+			return text;
+		};
+
+		for (auto& location : m_AllSavedLocations | std::views::values | std::views::join)
+			if (toLower(location.name).find(toLower(filter)) != std::string::npos)
+				filterList.push_back(location);
+
+		return filterList;
+	}
+
+	bool SavedLocations::FetchSavedLocationsImpl()
+	{
+		m_AllSavedLocations.clear();
+
+		auto path = GetSavedLocationsFilePath();
+		std::ifstream file(path, std::ios::binary);
+
+		try
+		{
+			if (!file.is_open())
+				return false;
+
+			nlohmann::json j;
+			file >> j;
+			m_AllSavedLocations = j.get<std::map<std::string, std::vector<SavedLocation>>>();
+
+			return true;
+		}
+		catch (const std::exception& e)
+		{
+			LOG(WARNING) << "Failed fetching saved locations: " << e.what() << '\n';
+			return false;
+		}
+
+		return false;
+	}
+
+	bool SavedLocations::SaveNewLocationImpl(const std::string& category, SavedLocation t)
+	{
+		const auto& pair = m_AllSavedLocations.insert({category, {t}});
+		if (!pair.second)
+		{
+			pair.first->second.push_back(t);
+		}
+
+		auto path = GetSavedLocationsFilePath();
+
+		std::ofstream fileOut(path, std::ofstream::trunc | std::ofstream::binary);
+		if (!fileOut.is_open())
+			return false;
+
+		nlohmann::json j = m_AllSavedLocations;
+		fileOut << j.dump(4);
+		fileOut.close();
+
+		return true;
+	}
+
+	bool SavedLocations::DeleteSavedLocationImpl(const std::string& category, const std::string& locationName)
+	{
+		auto path = GetSavedLocationsFilePath();
+
+		const auto& it = m_AllSavedLocations.find(category);
+		if (it == m_AllSavedLocations.end())
+			return false;
+
+		std::erase_if(it->second, [locationName](SavedLocation t) {
+			return t.name == locationName;
+		});
+
+		if (!it->second.size())
+		{
+			m_AllSavedLocations.erase(category);
+		}
+
+		std::ofstream fileOut(path, std::ofstream::trunc | std::ofstream::binary);
+		if (!fileOut.is_open())
+			return false;
+
+		nlohmann::json j = m_AllSavedLocations;
+		fileOut << j.dump(4);
+		fileOut.close();
+
+		return true;
+	}
+
+	SavedLocation* SavedLocations::GetSavedLocationByNameImpl(std::string name)
+	{
+		for (auto& loc : SavedLocationsFilteredList())
+			if (loc.name == name)
+				return &loc;
+
+		return nullptr;
+	}
+}

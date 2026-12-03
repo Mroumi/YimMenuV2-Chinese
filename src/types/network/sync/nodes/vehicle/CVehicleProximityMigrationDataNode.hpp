@@ -1,1 +1,19 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvcmFnZS92ZWN0b3IuaHBwIg0KI2luY2x1ZGUgInR5cGVzL25ldHdvcmsvc3luYy9DUHJvamVjdEJhc2VTeW5jRGF0YU5vZGUuaHBwIg0KDQpjbGFzcyBDVmVoaWNsZVByb3hpbWl0eU1pZ3JhdGlvbkRhdGFOb2RlIDogQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlDQp7DQpwdWJsaWM6DQoJdWludDMyX3QgbV9NYXhPY2N1cGFudHM7DQoJYm9vbCBtX0hhc09jY3VwYW50c1sxNl07DQoJaW50MTZfdCBtX09jY3VwYW50c1sxNl07DQoJY2hhciBwYWRbMTZdOw0KCWJvb2wgbV9PdmVycmlkZVBvc2l0aW9uOw0KCXJhZ2U6OmZ2ZWN0b3IzIG1fUG9zaXRpb247DQoJc3RkOjppbnQzMl90IG1fVmVsb2NpdHlYOw0KCXN0ZDo6aW50MzJfdCBtX1ZlbG9jaXR5WTsNCglzdGQ6OmludDMyX3QgbV9WZWxvY2l0eVo7DQoJY2hhciBwYWQzWzExNl07DQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ1ZlaGljbGVQcm94aW1pdHlNaWdyYXRpb25EYXRhTm9kZSkgPT0gMHgxQTApOw==
+#pragma once
+#include "types/rage/vector.hpp"
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CVehicleProximityMigrationDataNode : CProjectBaseSyncDataNode
+{
+public:
+	uint32_t m_MaxOccupants;
+	bool m_HasOccupants[16];
+	int16_t m_Occupants[16];
+	char pad[16];
+	bool m_OverridePosition;
+	rage::fvector3 m_Position;
+	std::int32_t m_VelocityX;
+	std::int32_t m_VelocityY;
+	std::int32_t m_VelocityZ;
+	char pad3[116];
+};
+static_assert(sizeof(CVehicleProximityMigrationDataNode) == 0x1A0);

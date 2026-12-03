@@ -1,1 +1,97 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3Mgc2NyVGhyZWFkOw0KfQ0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCWVudW0gY2xhc3MgVmFyaWFibGVUeXBlDQoJew0KCQlJTlQsDQoJCUlOVDY0LA0KCQlCSVRTRVQsDQoJCUJPT0wsDQoJCUZMT0FULA0KCQlWRUNUT1IsDQoJCVNUUklORw0KCX07DQoNCglzdHJ1Y3QgVmFyaWFibGVBcHBlbmRhZ2UNCgl7DQoJCWVudW0gY2xhc3MgVHlwZQ0KCQl7DQoJCQlPRkZTRVQsDQoJCQlQTEFZRVJfSUQNCgkJfTsNCg0KCQlUeXBlIHR5cGU7DQoJCWludCBvZmZzZXQ7DQoJCWludCBzaXplOw0KCQlOTE9ITUFOTl9ERUZJTkVfVFlQRV9JTlRSVVNJVkUoVmFyaWFibGVBcHBlbmRhZ2UsIHR5cGUsIG9mZnNldCwgc2l6ZSk7DQoJfTsNCg0KCXN0cnVjdCBTYXZlZFZhcmlhYmxlQmFzZQ0KCXsNCgkJc3RkOjpzdHJpbmcgbmFtZTsNCgkJc3RkOjp1aW50MzJfdCBiYXNlOw0KCQlzdGQ6OnZlY3RvcjxWYXJpYWJsZUFwcGVuZGFnZT4gYXBwZW5kYWdlczsNCgkJVmFyaWFibGVUeXBlIHR5cGU7DQoNCgkJc3RkOjp1aW50MzJfdCBDYWxjdWxhdGVPZmZzZXQoKTsNCgl9Ow0KDQoJc3RydWN0IFNhdmVkTG9jYWwgOiBwdWJsaWMgU2F2ZWRWYXJpYWJsZUJhc2UNCgl7DQoJCXN0ZDo6dWludDMyX3Qgc2NyaXB0Ow0KCQlOTE9ITUFOTl9ERUZJTkVfVFlQRV9JTlRSVVNJVkUoU2F2ZWRMb2NhbCwgbmFtZSwgYmFzZSwgYXBwZW5kYWdlcywgdHlwZSwgc2NyaXB0KTsNCg0KCQl2b2lkKiBSZWFkKHJhZ2U6OnNjclRocmVhZCogdGhyZWFkKTsNCgl9Ow0KDQoJc3RydWN0IFNhdmVkR2xvYmFsIDogcHVibGljIFNhdmVkVmFyaWFibGVCYXNlDQoJew0KCQlOTE9ITUFOTl9ERUZJTkVfVFlQRV9JTlRSVVNJVkUoU2F2ZWRHbG9iYWwsIG5hbWUsIGJhc2UsIGFwcGVuZGFnZXMsIHR5cGUpOw0KDQoJCXZvaWQqIFJlYWQoKTsNCgl9Ow0KDQoJY2xhc3MgU2F2ZWRWYXJpYWJsZXMNCgl7DQoJCXN0ZDo6dmVjdG9yPFNhdmVkR2xvYmFsPiBtX1NhdmVkR2xvYmFsc3t9Ow0KCQlzdGQ6OnZlY3RvcjxTYXZlZExvY2FsPiBtX1NhdmVkTG9jYWxze307DQoJCXN0ZDo6YXRvbWljX2Jvb2wgbV9Jbml0aWFsaXplZCA9IGZhbHNlOw0KDQoJcHVibGljOg0KCQlzdGF0aWMgc3RkOjp2ZWN0b3I8U2F2ZWRHbG9iYWw+JiBHZXRTYXZlZEdsb2JhbHMoKQ0KCQl7DQoJCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5tX1NhdmVkR2xvYmFsczsNCgkJfQ0KDQoJCXN0YXRpYyBzdGQ6OnZlY3RvcjxTYXZlZExvY2FsPiYgR2V0U2F2ZWRMb2NhbHMoKQ0KCQl7DQoJCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5tX1NhdmVkTG9jYWxzOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgSW5pdCgpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuSW5pdEltcGwoKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIFNhdmUoKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLlNhdmVJbXBsKCk7DQoJCX0NCg0KCXByaXZhdGU6DQoJCXN0YXRpYyBTYXZlZFZhcmlhYmxlcyYgR2V0SW5zdGFuY2UoKQ0KCQl7DQoJCQlzdGF0aWMgU2F2ZWRWYXJpYWJsZXMgaW5zdGFuY2U7DQoJCQlyZXR1cm4gaW5zdGFuY2U7DQoJCX0NCg0KCQl2b2lkIEluaXRJbXBsKCk7DQoJCXZvaWQgU2F2ZUltcGwoKTsNCgl9Ow0KfQ==
+#pragma once
+
+namespace rage
+{
+	class scrThread;
+}
+
+namespace YimMenu
+{
+	enum class VariableType
+	{
+		INT,
+		INT64,
+		BITSET,
+		BOOL,
+		FLOAT,
+		VECTOR,
+		STRING
+	};
+
+	struct VariableAppendage
+	{
+		enum class Type
+		{
+			OFFSET,
+			PLAYER_ID
+		};
+
+		Type type;
+		int offset;
+		int size;
+		NLOHMANN_DEFINE_TYPE_INTRUSIVE(VariableAppendage, type, offset, size);
+	};
+
+	struct SavedVariableBase
+	{
+		std::string name;
+		std::uint32_t base;
+		std::vector<VariableAppendage> appendages;
+		VariableType type;
+
+		std::uint32_t CalculateOffset();
+	};
+
+	struct SavedLocal : public SavedVariableBase
+	{
+		std::uint32_t script;
+		NLOHMANN_DEFINE_TYPE_INTRUSIVE(SavedLocal, name, base, appendages, type, script);
+
+		void* Read(rage::scrThread* thread);
+	};
+
+	struct SavedGlobal : public SavedVariableBase
+	{
+		NLOHMANN_DEFINE_TYPE_INTRUSIVE(SavedGlobal, name, base, appendages, type);
+
+		void* Read();
+	};
+
+	class SavedVariables
+	{
+		std::vector<SavedGlobal> m_SavedGlobals{};
+		std::vector<SavedLocal> m_SavedLocals{};
+		std::atomic_bool m_Initialized = false;
+
+	public:
+		static std::vector<SavedGlobal>& GetSavedGlobals()
+		{
+			return GetInstance().m_SavedGlobals;
+		}
+
+		static std::vector<SavedLocal>& GetSavedLocals()
+		{
+			return GetInstance().m_SavedLocals;
+		}
+
+		static void Init()
+		{
+			GetInstance().InitImpl();
+		}
+
+		static void Save()
+		{
+			GetInstance().SaveImpl();
+		}
+
+	private:
+		static SavedVariables& GetInstance()
+		{
+			static SavedVariables instance;
+			return instance;
+		}
+
+		void InitImpl();
+		void SaveImpl();
+	};
+}

@@ -1,1 +1,111 @@
-I3ByYWdtYSBvbmNlDQoNCg0KI2luY2x1ZGUgIi4uL3JhZ2UvUlRUSS5ocHAiDQojaW5jbHVkZSAiLi4vcmFnZS9md0V4dGVuc2libGVCYXNlLmhwcCINCiNpbmNsdWRlICIuLi9yYWdlL3ZlY3Rvci5ocHAiDQoNCiNpbmNsdWRlIDxjc3RkaW50Pg0KDQpjbGFzcyBDTW92ZU9iamVjdFBvb2xlZE9iamVjdDsNCmNsYXNzIENOYXZpZ2F0aW9uOw0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCWNsYXNzIGZ3RHluYW1pY0VudGl0eUNvbXBvbmVudDsNCgljbGFzcyBjcm10UmVxdWVzdFBvc2U7DQoJY2xhc3MgY3JtdFJlcXVlc3RJazsNCgljbGFzcyBjckZyYW1lRmlsdGVyOw0KCWNsYXNzIGZ3QXVkRW50aXR5Ow0KCWNsYXNzIGZ3RHJhd0RhdGE7DQoNCgljbGFzcyBmd0VudGl0eSA6IHB1YmxpYyBmd0V4dGVuc2libGVCYXNlDQoJew0KCXB1YmxpYzoNCgkJREVGSU5FX1JBR0VfUlRUSShyYWdlOjpmd0VudGl0eSk7DQoNCgkJdmlydHVhbCB2b2lkKiBfMHgzOCh2b2lkKiwgdm9pZCopID0gMDsNCgkJdmlydHVhbCB2b2lkIEFkZEV4dGVuc2lvbih2b2lkKiBleHRlbnNpb24pID0gMDsgLy8gMHg0MA0KCQl2aXJ0dWFsIHZvaWQgXzB4NDgoKSA9IDA7ICAgICAgICAgICAgICAgICAgICAgICAvLyBub3QgaW1wbGVtZW50ZWQNCgkJdmlydHVhbCB2b2lkIF8weDUwKCkgPSAwOyAgICAgICAgICAgICAgICAgICAgICAgLy8gb25seSBpbXBsZW1lbnRlZCBieSBDRW50aXR5QmF0Y2gNCgkJdmlydHVhbCB2b2lkIF8weDU4KCkgPSAwOw0KCQl2aXJ0dWFsIHZvaWQgU2V0TW9kZWxJbmZvKHN0ZDo6dWludDE2X3QqIG1vZGVsX2luZGV4KSA9IDA7IC8vIDB4NjANCgkJdmlydHVhbCB2b2lkIF8weDY4KGludCwgdmVjdG9yNCopID0gMDsNCgkJdmlydHVhbCB2b2lkKiBfMHg3MChpbnQpID0gMDsNCgkJdmlydHVhbCBDTmF2aWdhdGlvbiogR2V0TmF2aWdhdGlvbigpID0gMDsgICAgICAgICAgICAgICAgLy8gMHg3OA0KCQl2aXJ0dWFsIENNb3ZlT2JqZWN0UG9vbGVkT2JqZWN0KiBDcmVhdGVNb3ZlT2JqZWN0KCkgPSAwOyAvLyAweDgwDQoJCXZpcnR1YWwgc3RkOjp1aW50MzJfdCogR2V0VHlwZSgpID0gMDsgICAgICAgICAgICAgICAgICAgIC8vIDB4ODgNCgkJdmlydHVhbCB2b2lkIF8weDkwKCkgPSAwOw0KCQl2aXJ0dWFsIGZsb2F0IF8weDk4KCkgPSAwOw0KCQl2aXJ0dWFsIGJvb2wgVHJ5UmVxdWVzdEludmVyc2VLaW5lbWF0aWNzKHJhZ2U6OmNybXRSZXF1ZXN0UG9zZSogcG9zZSwgcmFnZTo6Y3JtdFJlcXVlc3RJayogaWspID0gMDsgLy8gMHhBMCBpbXBsZW1lbnRlZCBvbmx5IGJ5IENQZWQNCgkJdmlydHVhbCBib29sIFRyeVJlcXVlc3RGYWNpYWxBbmltcyh2b2lkKikgPSAwOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4QTggaW1wbGVtZW50ZWQgb25seSBieSBDUGVkDQoJCXZpcnR1YWwgdm9pZCogXzB4QjAoKSA9IDA7DQoJCXZpcnR1YWwgc3RkOjp1aW50OF90IF8weEI4KCkgPSAwOyAgICAgICAgICAgICAgICAgIC8vIGltcGxlbWVudGVkIG9ubHkgYnkgQ1BlZA0KCQl2aXJ0dWFsIHJhZ2U6OmNyRnJhbWVGaWx0ZXIqIEdldEZyYW1lRmlsdGVyKCkgPSAwOyAvLyAweEMwDQoJCXZpcnR1YWwgcmFnZTo6ZndBdWRFbnRpdHkqIEdldEVudGl0eUF1ZGlvKCkgPSAwOyAgIC8vIDB4QzgNCgkJdmlydHVhbCB2b2lkIF8weEQwKCkgPSAwOw0KCQl2aXJ0dWFsIHZvaWQgU2V0VHJhbnNmb3JtKG1hdHJpeDQ0KiBtYXRyaXgsIGJvb2wgdXBkYXRlX3BvcykgPSAwOyAgLy8gMHhEOA0KCQl2aXJ0dWFsIHZvaWQgU2V0VHJhbnNmb3JtMihtYXRyaXg0NCogbWF0cml4LCBib29sIHVwZGF0ZV9wb3MpID0gMDsgLy8gMHhFMA0KCQl2aXJ0dWFsIHZvaWQgU2V0UG9zaXRpb24oZnZlY3RvcjQqIHBvcywgYm9vbCB1cGRhdGVfcG9zKSA9IDA7ICAgICAgLy8gMHhFOA0KCQl2aXJ0dWFsIHZvaWQgU2V0SGVhZGluZyhmbG9hdCBoZWFkaW5nLCBib29sIHVwZGF0ZV9wb3MpID0gMDsgICAgICAgLy8gMHhGMA0KCQl2aXJ0dWFsIHZvaWQgU2V0RW50aXR5VHlwZUZsYWdzKCkgPSAwOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gMHhGOA0KCQl2aXJ0dWFsIHZvaWQgXzB4MTAwKCkgPSAwOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gbm90IGltcGxlbWVudGVkDQoJCXZpcnR1YWwgdm9pZCBVcGRhdGVQaHlzaWNzKENOYXZpZ2F0aW9uKiBuYXZpZ2F0aW9uKSA9IDA7ICAgICAgICAgICAvLyAweDEwOA0KCQl2aXJ0dWFsIHZvaWQgVXBkYXRlUGh5c2ljczIoQ05hdmlnYXRpb24qIG5hdmlnYXRpb24pID0gMDsgICAgICAgICAgLy8gMHgxMTANCgkJdmlydHVhbCB2b2lkIFVwZGF0ZVBvc2l0aW9uKCkgPSAwOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MTE4DQoNCgkJZW51bSBjbGFzcyBGbGFncw0KCQl7DQoJCQlJU19WSVNJQkxFID0gKDEgPDwgMCkNCgkJfTsNCg0KCQllbnVtIGNsYXNzIFR5cGUgOiBzdGQ6OnVpbnQ4X3QNCgkJew0KCQkJVkVISUNMRSA9IDMsDQoJCQlQRUQsDQoJCQlPQkpFQ1QNCgkJfTsNCg0KCQljbGFzcyBDQmFzZU1vZGVsSW5mbyogbV9Nb2RlbEluZm87ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAwMjANCgkJVHlwZSBtX1R5cGU7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMDI4DQoJCWNoYXIgZ2FwMjk7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDAyOQ0KCQl1aW50MTZfdCBnYXAyQTsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAwMkENCgkJdWludDMyX3QgbV9GbGFnczsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMDJEDQoJCWNsYXNzIENOYXZpZ2F0aW9uKiBtX05hdmlnYXRpb247ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDAzMA0KCQl1aW50MTZfdCBnYXAzODsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAwMzgNCgkJdWludDE2X3QgZ2FwM0E7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMDNBDQoJCXVpbnQzMl90IGdhcDNDOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDAzQw0KCQljbGFzcyByYWdlOjpmd0R5bmFtaWNFbnRpdHlDb21wb25lbnQqIG1fRHluYW1pY0VudGl0eUNvbXBvbmVudDsgLy8weDAwNDAgKHN0b3JlcyBhdHRhY2htZW50cyBhbmQgc3R1ZmYpDQoJCWNsYXNzIHJhZ2U6OmZ3RHJhd0RhdGEqIG1fRHJhd0RhdGE7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDA0OA0KCQljbGFzcyByYWdlOjpmd0R5bmFtaWNFbnRpdHlDb21wb25lbnQqIGdhcDUwOyAgICAgICAgICAgICAgICAgICAgLy8weDAwNTANCgkJdWludDY0X3QgZ2FwNTg7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMDU4DQoJCW1hdHJpeDQ0IG1fVHJhbnNmb3JtOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDA2MA0KCQlyYWdlOjpmd0VudGl0eSogbV9SZW5kZXJGb2N1c0VudGl0eTsgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAwQTANCgkJdWludDMyX3QgbV9SZW5kZXJGb2N1c0Rpc3RhbmNlOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMEE4DQoJCXVpbnQzMl90IG1fRmxhZ3MyOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDBBQw0KCQl1aW50MzJfdCBtX1NoYWRvd0ZsYWdzOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAwQjANCgkJY2hhciBnYXBCNFs0XTsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMEI0DQoJCXN0ZDo6dWludDhfdCBieXRlQjg7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDBCOA0KDQoJCXJhZ2U6OmZ2ZWN0b3IzKiBHZXRQb3NpdGlvbigpDQoJCXsNCgkJCXJldHVybiByZWludGVycHJldF9jYXN0PHJhZ2U6OmZ2ZWN0b3IzKj4oJm1fVHJhbnNmb3JtLnJvd3NbM10pOw0KCQl9DQoNCgkJYm9vbCBJc1ZlaGljbGUoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gbV9UeXBlID09IFR5cGU6OlZFSElDTEU7DQoJCX0NCg0KCQlib29sIElzUGVkKCkgY29uc3QNCgkJew0KCQkJcmV0dXJuIG1fVHlwZSA9PSBUeXBlOjpQRUQ7DQoJCX0NCg0KCQlib29sIElzT2JqZWN0KCkgY29uc3QNCgkJew0KCQkJcmV0dXJuIG1fVHlwZSA9PSBUeXBlOjpPQkpFQ1Q7DQoJCX0NCgl9Ow0KCXN0YXRpY19hc3NlcnQoc2l6ZW9mKGZ3RW50aXR5KSA9PSAweEMwKTsNCn0=
+#pragma once
+
+
+#include "../rage/RTTI.hpp"
+#include "../rage/fwExtensibleBase.hpp"
+#include "../rage/vector.hpp"
+
+#include <cstdint>
+
+class CMoveObjectPooledObject;
+class CNavigation;
+
+namespace rage
+{
+	class fwDynamicEntityComponent;
+	class crmtRequestPose;
+	class crmtRequestIk;
+	class crFrameFilter;
+	class fwAudEntity;
+	class fwDrawData;
+
+	class fwEntity : public fwExtensibleBase
+	{
+	public:
+		DEFINE_RAGE_RTTI(rage::fwEntity);
+
+		virtual void* _0x38(void*, void*) = 0;
+		virtual void AddExtension(void* extension) = 0; // 0x40
+		virtual void _0x48() = 0;                       // not implemented
+		virtual void _0x50() = 0;                       // only implemented by CEntityBatch
+		virtual void _0x58() = 0;
+		virtual void SetModelInfo(std::uint16_t* model_index) = 0; // 0x60
+		virtual void _0x68(int, vector4*) = 0;
+		virtual void* _0x70(int) = 0;
+		virtual CNavigation* GetNavigation() = 0;                // 0x78
+		virtual CMoveObjectPooledObject* CreateMoveObject() = 0; // 0x80
+		virtual std::uint32_t* GetType() = 0;                    // 0x88
+		virtual void _0x90() = 0;
+		virtual float _0x98() = 0;
+		virtual bool TryRequestInverseKinematics(rage::crmtRequestPose* pose, rage::crmtRequestIk* ik) = 0; // 0xA0 implemented only by CPed
+		virtual bool TryRequestFacialAnims(void*) = 0;                                                      // 0xA8 implemented only by CPed
+		virtual void* _0xB0() = 0;
+		virtual std::uint8_t _0xB8() = 0;                  // implemented only by CPed
+		virtual rage::crFrameFilter* GetFrameFilter() = 0; // 0xC0
+		virtual rage::fwAudEntity* GetEntityAudio() = 0;   // 0xC8
+		virtual void _0xD0() = 0;
+		virtual void SetTransform(matrix44* matrix, bool update_pos) = 0;  // 0xD8
+		virtual void SetTransform2(matrix44* matrix, bool update_pos) = 0; // 0xE0
+		virtual void SetPosition(fvector4* pos, bool update_pos) = 0;      // 0xE8
+		virtual void SetHeading(float heading, bool update_pos) = 0;       // 0xF0
+		virtual void SetEntityTypeFlags() = 0;                             // 0xF8
+		virtual void _0x100() = 0;                                         // not implemented
+		virtual void UpdatePhysics(CNavigation* navigation) = 0;           // 0x108
+		virtual void UpdatePhysics2(CNavigation* navigation) = 0;          // 0x110
+		virtual void UpdatePosition() = 0;                                 // 0x118
+
+		enum class Flags
+		{
+			IS_VISIBLE = (1 << 0)
+		};
+
+		enum class Type : std::uint8_t
+		{
+			VEHICLE = 3,
+			PED,
+			OBJECT
+		};
+
+		class CBaseModelInfo* m_ModelInfo;                              //0x0020
+		Type m_Type;                                                    //0x0028
+		char gap29;                                                     //0x0029
+		uint16_t gap2A;                                                 //0x002A
+		uint32_t m_Flags;                                               //0x002D
+		class CNavigation* m_Navigation;                                //0x0030
+		uint16_t gap38;                                                 //0x0038
+		uint16_t gap3A;                                                 //0x003A
+		uint32_t gap3C;                                                 //0x003C
+		class rage::fwDynamicEntityComponent* m_DynamicEntityComponent; //0x0040 (stores attachments and stuff)
+		class rage::fwDrawData* m_DrawData;                             //0x0048
+		class rage::fwDynamicEntityComponent* gap50;                    //0x0050
+		uint64_t gap58;                                                 //0x0058
+		matrix44 m_Transform;                                           //0x0060
+		rage::fwEntity* m_RenderFocusEntity;                            //0x00A0
+		uint32_t m_RenderFocusDistance;                                 //0x00A8
+		uint32_t m_Flags2;                                              //0x00AC
+		uint32_t m_ShadowFlags;                                         //0x00B0
+		char gapB4[4];                                                  //0x00B4
+		std::uint8_t byteB8;                                            //0x00B8
+
+		rage::fvector3* GetPosition()
+		{
+			return reinterpret_cast<rage::fvector3*>(&m_Transform.rows[3]);
+		}
+
+		bool IsVehicle() const
+		{
+			return m_Type == Type::VEHICLE;
+		}
+
+		bool IsPed() const
+		{
+			return m_Type == Type::PED;
+		}
+
+		bool IsObject() const
+		{
+			return m_Type == Type::OBJECT;
+		}
+	};
+	static_assert(sizeof(fwEntity) == 0xC0);
+}

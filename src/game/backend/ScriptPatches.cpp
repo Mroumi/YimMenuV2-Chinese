@@ -1,1 +1,222 @@
-I2luY2x1ZGUgIlNjcmlwdFBhdGNoZXMuaHBwIg0KDQojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1NjcmlwdFBvaW50ZXJzLmhwcCINCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCINCg0KI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9zY3JQcm9ncmFtLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglzdGQ6Om9wdGlvbmFsPHVpbnQzMl90PiBTY3JpcHRQYXRjaGVzOjpQYXRjaDo6R2V0UEMoKQ0KCXsNCgkJaWYgKG1fUGMuaGFzX3ZhbHVlKCkpDQoJCQlyZXR1cm4gbV9QYzsNCg0KCQlhdXRvIGRhdGEgPSBHZXRJbnN0YW5jZSgpLkdldERhdGFJbXBsKG1fSGFzaCk7DQoNCgkJaWYgKCFkYXRhKQ0KCQkJcmV0dXJuIHN0ZDo6bnVsbG9wdDsNCg0KCQlpZiAoYXV0byBhZGRyZXNzID0gU2NyaXB0UG9pbnRlcnM6OkdldFBvaW50ZXIobV9IYXNoLCBKb2FhdChtX1BvaW50ZXIuR2V0TmFtZSgpKSkpDQoJCXsNCgkJCW1fUGMgPSBhZGRyZXNzOw0KCQl9DQoJCWVsc2UNCgkJew0KCQkJbV9QYyA9IG1fUG9pbnRlci5TY2FuKGRhdGEpLkFzPHN0ZDo6dWludDMyX3Q+KCk7DQoJCQlTY3JpcHRQb2ludGVyczo6Q2FjaGVQb2ludGVyKG1fSGFzaCwgSm9hYXQobV9Qb2ludGVyLkdldE5hbWUoKSksIG1fUGMudmFsdWUoKSk7DQoJCX0NCg0KCQlyZXR1cm4gbV9QYzsNCgl9DQoNCgl2b2lkIFNjcmlwdFBhdGNoZXM6OlBhdGNoOjpBcHBseSgpDQoJew0KCQlhdXRvIHBjID0gR2V0UEMoKTsNCgkJYXV0byBkYXRhID0gR2V0SW5zdGFuY2UoKS5HZXREYXRhSW1wbChtX0hhc2gpOw0KDQoJCWlmICghcGMgfHwgIWRhdGEpDQoJCQlyZXR1cm47DQoNCgkJaWYgKG1fT3JpZ2luYWxCeXRlcy5zaXplKCkgPT0gMCkNCgkJew0KCQkJbV9PcmlnaW5hbEJ5dGVzLnJlc2l6ZShtX1BhdGNoZWRCeXRlcy5zaXplKCkpOw0KCQkJbWVtY3B5KG1fT3JpZ2luYWxCeXRlcy5kYXRhKCksIFNjcmlwdERhdGE6OkdldENvZGVMb2NhdGlvbihkYXRhLCBwYy52YWx1ZSgpKSwgbV9QYXRjaGVkQnl0ZXMuc2l6ZSgpKTsNCgkJfQ0KDQoJCW1lbWNweShTY3JpcHREYXRhOjpHZXRDb2RlTG9jYXRpb24oZGF0YSwgcGMudmFsdWUoKSksIG1fUGF0Y2hlZEJ5dGVzLmRhdGEoKSwgbV9QYXRjaGVkQnl0ZXMuc2l6ZSgpKTsNCgl9DQoNCgl2b2lkIFNjcmlwdFBhdGNoZXM6OlBhdGNoOjpSZXN0b3JlKCkNCgl7DQoJCWlmIChtX09yaWdpbmFsQnl0ZXMuc2l6ZSgpID09IDApDQoJCQlyZXR1cm47IC8vIG5vdGhpbmcgdG8gcmVzdG9yZQ0KDQoJCWF1dG8gcGMgPSBHZXRQQygpOw0KCQlhdXRvIGRhdGEgPSBHZXRJbnN0YW5jZSgpLkdldERhdGFJbXBsKG1fSGFzaCk7DQoNCgkJaWYgKCFwYyB8fCAhZGF0YSkNCgkJCXJldHVybjsNCg0KCQltZW1jcHkoU2NyaXB0RGF0YTo6R2V0Q29kZUxvY2F0aW9uKGRhdGEsIHBjLnZhbHVlKCkpLCBtX09yaWdpbmFsQnl0ZXMuZGF0YSgpLCBtX09yaWdpbmFsQnl0ZXMuc2l6ZSgpKTsNCgl9DQoNCglTY3JpcHRQYXRjaGVzOjpQYXRjaDo6UGF0Y2goam9hYXRfdCBzY3JpcHQsIFNjcmlwdFBvaW50ZXIgcG9pbnRlciwgc3RkOjp2ZWN0b3I8dWludDhfdD4gcGF0Y2gpIDoNCgkgICAgbV9QYXRjaGVkQnl0ZXMocGF0Y2gpLA0KCSAgICBtX1BvaW50ZXIocG9pbnRlciksDQoJICAgIG1fRW5hYmxlZChmYWxzZSksDQoJICAgIG1fUGMoc3RkOjpudWxsb3B0KSwNCgkgICAgbV9PcmlnaW5hbEJ5dGVzKHt9KSwNCgkgICAgbV9IYXNoKHNjcmlwdCkNCgl7DQoJfQ0KDQoJdm9pZCBTY3JpcHRQYXRjaGVzOjpQYXRjaDo6RW5hYmxlKCkNCgl7DQoJCWlmICghbV9FbmFibGVkKQ0KCQl7DQoJCQlBcHBseSgpOw0KCQkJbV9FbmFibGVkID0gdHJ1ZTsNCgkJfQ0KCX0NCg0KCXZvaWQgU2NyaXB0UGF0Y2hlczo6UGF0Y2g6OkRpc2FibGUoKQ0KCXsNCgkJaWYgKG1fRW5hYmxlZCkNCgkJew0KCQkJUmVzdG9yZSgpOw0KCQkJbV9FbmFibGVkID0gZmFsc2U7DQoJCX0NCgl9DQoNCgl2b2lkIFNjcmlwdFBhdGNoZXM6OlBhdGNoOjpVcGRhdGUoKQ0KCXsNCgkJaWYgKG1fRW5hYmxlZCkNCgkJew0KCQkJQXBwbHkoKTsNCgkJfQ0KCQllbHNlDQoJCXsNCgkJCVJlc3RvcmUoKTsNCgkJfQ0KCX0NCg0KCWJvb2wgU2NyaXB0UGF0Y2hlczo6UGF0Y2g6OkluU2NvcGUoc3RkOjp1aW50MzJfdCBoYXNoKQ0KCXsNCgkJcmV0dXJuIG1fSGFzaCA9PSBoYXNoOw0KCX0NCg0KCXN0ZDo6c2hhcmVkX3B0cjxTY3JpcHRQYXRjaGVzOjpQYXRjaD4gU2NyaXB0UGF0Y2hlczo6QWRkUGF0Y2hJbXBsKGpvYWF0X3Qgc2NyaXB0LCBTY3JpcHRQb2ludGVyIHBvaW50ZXIsIHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+IHBhdGNoKQ0KCXsNCgkJYXV0byBzY3JfcGF0Y2ggPSBzdGQ6Om1ha2Vfc2hhcmVkPFBhdGNoPihzY3JpcHQsIHBvaW50ZXIsIHBhdGNoKTsNCg0KCQkvLyBhZGQgcGF0Y2ggdG8gbWFwDQoJCW1fUGF0Y2hlcy5wdXNoX2JhY2soc2NyX3BhdGNoKTsNCg0KCQkvLyBmaW5kIGV4aXN0aW5nIHByb2dyYW1zIHRvIHJlZ2lzdGVyDQoJCWZvciAoaW50IGkgPSAwOyBpIDwgMTc2OyBpKyspDQoJCXsNCgkJCWlmIChQb2ludGVycy5TY3JpcHRQcm9ncmFtc1tpXSAmJiBQb2ludGVycy5TY3JpcHRQcm9ncmFtc1tpXS0+bV9OYW1lSGFzaCA9PSBzY3JpcHQgJiYgUG9pbnRlcnMuU2NyaXB0UHJvZ3JhbXNbaV0tPm1fQ29kZVNpemUgJiYgUG9pbnRlcnMuU2NyaXB0UHJvZ3JhbXNbaV0tPm1fQ29kZUJsb2NrcykNCgkJCQlSZWdpc3RlclByb2dyYW0oUG9pbnRlcnMuU2NyaXB0UHJvZ3JhbXNbaV0pOw0KCQl9DQoNCgkJcmV0dXJuIHNjcl9wYXRjaDsNCgl9DQoNCgl2b2lkIFNjcmlwdFBhdGNoZXM6OlJlbW92ZVBhdGNoSW1wbChjb25zdCBzdGQ6OnNoYXJlZF9wdHI8UGF0Y2g+JiBwYXRjaCkNCgl7DQoJCWlmICghcGF0Y2gpDQoJCQlyZXR1cm47DQoJCQkNCgkJcGF0Y2gtPkRpc2FibGUoKTsNCgkJc3RkOjplcmFzZShtX1BhdGNoZXMsIHBhdGNoKTsNCgl9DQoNCgl2b2lkIFNjcmlwdFBhdGNoZXM6OlJlZ2lzdGVyUHJvZ3JhbUltcGwocmFnZTo6c2NyUHJvZ3JhbSogcHJvZ3JhbSkNCgl7DQoJCWlmIChhdXRvIGl0ID0gbV9EYXRhcy5maW5kKHByb2dyYW0tPm1fTmFtZUhhc2gpOyBpdCAhPSBtX0RhdGFzLmVuZCgpKQ0KCQl7DQoJCQlyZXR1cm47DQoJCX0NCg0KCQkvLyBjaGVjayBpZiB0aGlzIHByb2dyYW0gaXMgaW4gc2NvcGUNCg0KCQlib29sIGluX3Njb3BlID0gZmFsc2U7DQoNCgkJZm9yIChhdXRvJiBwYXRjaCA6IG1fUGF0Y2hlcykNCgkJew0KCQkJaWYgKHBhdGNoLT5JblNjb3BlKHByb2dyYW0tPm1fTmFtZUhhc2gpKQ0KCQkJew0KCQkJCWluX3Njb3BlID0gdHJ1ZTsNCgkJCQlicmVhazsNCgkJCX0NCgkJfQ0KDQoJCWlmICghaW5fc2NvcGUpDQoJCQlyZXR1cm47IC8vIGF2b2lkIHBvbGx1dGluZyBtZW1vcnkgd2l0aCB1bnVzZWQgcHJvZ3JhbSBieXRlY29kZQ0KDQoJCW1fRGF0YXMuZW1wbGFjZShwcm9ncmFtLT5tX05hbWVIYXNoLCBzdGQ6Om1vdmUoc3RkOjptYWtlX3VuaXF1ZTxTY3JpcHREYXRhPihwcm9ncmFtKSkpOw0KDQoJCS8vIHJlZnJlc2ggcGF0Y2hlcyBzbyB0aGV5IGNhbiBlbmFibGUgdGhlbXNlbHZlcw0KCQlmb3IgKGF1dG8mIHBhdGNoIDogbV9QYXRjaGVzKQ0KCQl7DQoJCQlpZiAocGF0Y2gtPkluU2NvcGUocHJvZ3JhbS0+bV9OYW1lSGFzaCkpDQoJCQl7DQoJCQkJcGF0Y2gtPlVwZGF0ZSgpOw0KCQkJfQ0KCQl9DQoJfQ0KDQoJdm9pZCBTY3JpcHRQYXRjaGVzOjpVbnJlZ2lzdGVyUHJvZ3JhbUltcGwocmFnZTo6c2NyUHJvZ3JhbSogcHJvZ3JhbSkNCgl7DQoJCS8vIHdlIGN1cnJlbnRseSBkbyBub3QgdW5yZWdpc3RlciBwcm9ncmFtcw0KCQkvLyB0aGlzIGxlYWtzIGFuIGFjY2VwdGFibGUgYW1vdW50IG9mIG1lbW9yeQ0KCX0NCg0KCXZvaWQgU2NyaXB0UGF0Y2hlczo6T25TY3JpcHRWTUVudGVySW1wbChyYWdlOjpzY3JQcm9ncmFtKiBwcm9ncmFtKQ0KCXsNCgkJaWYgKG1fQ3VycmVudGx5UmVwbGFjZWRCeXRlY29kZSkNCgkJew0KCQkJTE9HKEZBVEFMKSA8PCAiV2UndmUgYWxyZWFkeSBzaGFkb3dlZCB0aGUgYnl0ZWNvZGUgb2YgYW5vdGhlciBwcm9ncmFtISI7DQoJCQlyZXR1cm47DQoJCX0NCg0KCQlhdXRvIGRhdGEgPSBHZXREYXRhSW1wbChwcm9ncmFtLT5tX05hbWVIYXNoKTsNCg0KCQlpZiAoIWRhdGEpDQoJCXsNCgkJCXJldHVybjsgLy8gbm90aGluZyB0byBkbyBoZXJlDQoJCX0NCg0KCQltX0N1cnJlbnRseVJlcGxhY2VkQnl0ZWNvZGUgPSBwcm9ncmFtLT5tX0NvZGVCbG9ja3M7DQoJCXByb2dyYW0tPm1fQ29kZUJsb2NrcyA9IGRhdGEtPkdldERhdGEoKTsNCgl9DQoNCgl2b2lkIFNjcmlwdFBhdGNoZXM6Ok9uU2NyaXB0Vk1MZWF2ZUltcGwocmFnZTo6c2NyUHJvZ3JhbSogcHJvZ3JhbSkNCgl7DQoJCWlmIChtX0N1cnJlbnRseVJlcGxhY2VkQnl0ZWNvZGUpDQoJCXsNCgkJCXByb2dyYW0tPm1fQ29kZUJsb2NrcyA9IG1fQ3VycmVudGx5UmVwbGFjZWRCeXRlY29kZTsNCgkJCW1fQ3VycmVudGx5UmVwbGFjZWRCeXRlY29kZSA9IG51bGxwdHI7DQoJCX0NCgl9DQoNCglTY3JpcHREYXRhKiBTY3JpcHRQYXRjaGVzOjpHZXREYXRhSW1wbChqb2FhdF90IHNjcmlwdCkNCgl7DQoJCWlmIChhdXRvIGl0ID0gbV9EYXRhcy5maW5kKHNjcmlwdCk7IGl0ICE9IG1fRGF0YXMuZW5kKCkpDQoJCQlyZXR1cm4gaXQtPnNlY29uZC5nZXQoKTsNCg0KCQlyZXR1cm4gbnVsbHB0cjsNCgl9DQoNCglTY3JpcHRQYXRjaGVzOjpTY3JpcHRQYXRjaGVzKCkgOg0KCSAgICBtX0N1cnJlbnRseVJlcGxhY2VkQnl0ZWNvZGUobnVsbHB0cikNCgl7DQoJfQ0KDQoJU2NyaXB0UGF0Y2hlczo6flNjcmlwdFBhdGNoZXMoKQ0KCXsNCgkJbV9QYXRjaGVzLmNsZWFyKCk7DQoJCW1fRGF0YXMuY2xlYXIoKTsNCgl9DQp9
+#include "ScriptPatches.hpp"
+
+#include "game/backend/ScriptPointers.hpp"
+#include "game/pointers/Pointers.hpp"
+
+#include "types/script/scrProgram.hpp"
+
+namespace YimMenu
+{
+	std::optional<uint32_t> ScriptPatches::Patch::GetPC()
+	{
+		if (m_Pc.has_value())
+			return m_Pc;
+
+		auto data = GetInstance().GetDataImpl(m_Hash);
+
+		if (!data)
+			return std::nullopt;
+
+		if (auto address = ScriptPointers::GetPointer(m_Hash, Joaat(m_Pointer.GetName())))
+		{
+			m_Pc = address;
+		}
+		else
+		{
+			m_Pc = m_Pointer.Scan(data).As<std::uint32_t>();
+			ScriptPointers::CachePointer(m_Hash, Joaat(m_Pointer.GetName()), m_Pc.value());
+		}
+
+		return m_Pc;
+	}
+
+	void ScriptPatches::Patch::Apply()
+	{
+		auto pc = GetPC();
+		auto data = GetInstance().GetDataImpl(m_Hash);
+
+		if (!pc || !data)
+			return;
+
+		if (m_OriginalBytes.size() == 0)
+		{
+			m_OriginalBytes.resize(m_PatchedBytes.size());
+			memcpy(m_OriginalBytes.data(), ScriptData::GetCodeLocation(data, pc.value()), m_PatchedBytes.size());
+		}
+
+		memcpy(ScriptData::GetCodeLocation(data, pc.value()), m_PatchedBytes.data(), m_PatchedBytes.size());
+	}
+
+	void ScriptPatches::Patch::Restore()
+	{
+		if (m_OriginalBytes.size() == 0)
+			return; // nothing to restore
+
+		auto pc = GetPC();
+		auto data = GetInstance().GetDataImpl(m_Hash);
+
+		if (!pc || !data)
+			return;
+
+		memcpy(ScriptData::GetCodeLocation(data, pc.value()), m_OriginalBytes.data(), m_OriginalBytes.size());
+	}
+
+	ScriptPatches::Patch::Patch(joaat_t script, ScriptPointer pointer, std::vector<uint8_t> patch) :
+	    m_PatchedBytes(patch),
+	    m_Pointer(pointer),
+	    m_Enabled(false),
+	    m_Pc(std::nullopt),
+	    m_OriginalBytes({}),
+	    m_Hash(script)
+	{
+	}
+
+	void ScriptPatches::Patch::Enable()
+	{
+		if (!m_Enabled)
+		{
+			Apply();
+			m_Enabled = true;
+		}
+	}
+
+	void ScriptPatches::Patch::Disable()
+	{
+		if (m_Enabled)
+		{
+			Restore();
+			m_Enabled = false;
+		}
+	}
+
+	void ScriptPatches::Patch::Update()
+	{
+		if (m_Enabled)
+		{
+			Apply();
+		}
+		else
+		{
+			Restore();
+		}
+	}
+
+	bool ScriptPatches::Patch::InScope(std::uint32_t hash)
+	{
+		return m_Hash == hash;
+	}
+
+	std::shared_ptr<ScriptPatches::Patch> ScriptPatches::AddPatchImpl(joaat_t script, ScriptPointer pointer, std::vector<uint8_t> patch)
+	{
+		auto scr_patch = std::make_shared<Patch>(script, pointer, patch);
+
+		// add patch to map
+		m_Patches.push_back(scr_patch);
+
+		// find existing programs to register
+		for (int i = 0; i < 176; i++)
+		{
+			if (Pointers.ScriptPrograms[i] && Pointers.ScriptPrograms[i]->m_NameHash == script && Pointers.ScriptPrograms[i]->m_CodeSize && Pointers.ScriptPrograms[i]->m_CodeBlocks)
+				RegisterProgram(Pointers.ScriptPrograms[i]);
+		}
+
+		return scr_patch;
+	}
+
+	void ScriptPatches::RemovePatchImpl(const std::shared_ptr<Patch>& patch)
+	{
+		if (!patch)
+			return;
+			
+		patch->Disable();
+		std::erase(m_Patches, patch);
+	}
+
+	void ScriptPatches::RegisterProgramImpl(rage::scrProgram* program)
+	{
+		if (auto it = m_Datas.find(program->m_NameHash); it != m_Datas.end())
+		{
+			return;
+		}
+
+		// check if this program is in scope
+
+		bool in_scope = false;
+
+		for (auto& patch : m_Patches)
+		{
+			if (patch->InScope(program->m_NameHash))
+			{
+				in_scope = true;
+				break;
+			}
+		}
+
+		if (!in_scope)
+			return; // avoid polluting memory with unused program bytecode
+
+		m_Datas.emplace(program->m_NameHash, std::move(std::make_unique<ScriptData>(program)));
+
+		// refresh patches so they can enable themselves
+		for (auto& patch : m_Patches)
+		{
+			if (patch->InScope(program->m_NameHash))
+			{
+				patch->Update();
+			}
+		}
+	}
+
+	void ScriptPatches::UnregisterProgramImpl(rage::scrProgram* program)
+	{
+		// we currently do not unregister programs
+		// this leaks an acceptable amount of memory
+	}
+
+	void ScriptPatches::OnScriptVMEnterImpl(rage::scrProgram* program)
+	{
+		if (m_CurrentlyReplacedBytecode)
+		{
+			LOG(FATAL) << "We've already shadowed the bytecode of another program!";
+			return;
+		}
+
+		auto data = GetDataImpl(program->m_NameHash);
+
+		if (!data)
+		{
+			return; // nothing to do here
+		}
+
+		m_CurrentlyReplacedBytecode = program->m_CodeBlocks;
+		program->m_CodeBlocks = data->GetData();
+	}
+
+	void ScriptPatches::OnScriptVMLeaveImpl(rage::scrProgram* program)
+	{
+		if (m_CurrentlyReplacedBytecode)
+		{
+			program->m_CodeBlocks = m_CurrentlyReplacedBytecode;
+			m_CurrentlyReplacedBytecode = nullptr;
+		}
+	}
+
+	ScriptData* ScriptPatches::GetDataImpl(joaat_t script)
+	{
+		if (auto it = m_Datas.find(script); it != m_Datas.end())
+			return it->second.get();
+
+		return nullptr;
+	}
+
+	ScriptPatches::ScriptPatches() :
+	    m_CurrentlyReplacedBytecode(nullptr)
+	{
+	}
+
+	ScriptPatches::~ScriptPatches()
+	{
+		m_Patches.clear();
+		m_Datas.clear();
+	}
+}

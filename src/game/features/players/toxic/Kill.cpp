@@ -1,1 +1,17 @@
-77u/I2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgS2lsbCA6IHB1YmxpYyBQbGF5ZXJDb21tYW5kCgl7CgkJdXNpbmcgUGxheWVyQ29tbWFuZDo6UGxheWVyQ29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uQ2FsbChQbGF5ZXIgcGxheWVyKSBvdmVycmlkZQoJCXsKCQkJaWYgKGF1dG8gcGVkID0gcGxheWVyLkdldFBlZCgpKQoJCQkJcGVkLktpbGwoKTsKCQl9Cgl9OwoKCXN0YXRpYyBLaWxsIF9LaWxseyJraWxsIiwgIuWHu+adgCIsICLlh7vmnYDnjqnlrrYifTsKfQ==
+﻿#include "game/commands/PlayerCommand.hpp"
+
+namespace YimMenu::Features
+{
+	class Kill : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+
+		virtual void OnCall(Player player) override
+		{
+			if (auto ped = player.GetPed())
+				ped.Kill();
+		}
+	};
+
+	static Kill _Kill{"kill", "击杀", "击杀玩家"};
+}

@@ -1,1 +1,30 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3N5bmMvQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlLmhwcCINCg0KY2xhc3MgQ1ZlaGljbGVEYW1hZ2VTdGF0dXNEYXRhTm9kZSA6IENTeW5jRGF0YU5vZGVJbmZyZXF1ZW50DQp7DQpwdWJsaWM6DQoJdWludDhfdCBtX2J1bGxldF9jb3VudHNbNl07ICAgICAgICAvLyAweEMwDQoJdWludDhfdCBtX2Zyb250X2RhbWFnZV9sZXZlbDsgICAgICAvLyAweEM2DQoJdWludDhfdCBtX3JlYXJfZGFtYWdlX2xldmVsOyAgICAgICAvLyAweEM3DQoJdWludDhfdCBtX2xlZnRfZGFtYWdlX2xldmVsOyAgICAgICAvLyAweEM4DQoJdWludDhfdCBtX3JpZ2h0X2RhbWFnZV9sZXZlbDsgICAgICAvLyAweEM5DQoJdWludDhfdCBtX3JlYXJfbGVmdF9kYW1hZ2VfbGV2ZWw7ICAvLyAweENBDQoJdWludDhfdCBtX3JlYXJfcmlnaHRfZGFtYWdlX2xldmVsOyAvLyAweENCDQoJdWludDhfdCBtX3dpbmRvd3Nfc3RhdGVbOF07ICAgICAgICAvLyAweENDDQoJZmxvYXQgbV91bmsyWzhdOyAgICAgICAgICAgICAgICAgICAvLyAweEQ0DQoJYm9vbCBtX3NpcmVuc19icm9rZW5bMjBdOyAgICAgICAgICAvLyAweEY0DQoJYm9vbCBtX2xpZ2h0c19icm9rZW5bMjBdOyAgICAgICAgICAvLyAweDEwOA0KCXVpbnQ4X3QgbV9mcm9udF9idW1wZXJfc3RhdGU7ICAgICAgLy8gMHgxMUUNCgl1aW50OF90IG1fcmVhcl9idW1wZXJfc3RhdGU7ICAgICAgIC8vIDB4MTFGDQoJdWludDhfdCBtX3VuazNbOF07ICAgICAgICAgICAgICAgICAvLyAweDEyMA0KCWJvb2wgbV9oYXNfZGFtYWdlX2xldmVsczsgICAgICAgICAgLy8gMHgxMjgNCglib29sIG1faGFzX2Jyb2tlbl9saWdodHM7ICAgICAgICAgIC8vIDB4MTI5DQoJYm9vbCBtX2hhc19icm9rZW5fc2lyZW5zOyAgICAgICAgICAvLyAweDEyQQ0KCWJvb2wgbV9oYXNfYnJva2VuX3dpbmRvd3M7ICAgICAgICAgLy8gMHgxMkINCglib29sIG1faGFzX2Jyb2tlbl9idW1wZXJzOyAgICAgICAgIC8vIDB4MTJDDQoJYm9vbCBtX2hhc19idWxsZXRzOyAgICAgICAgICAgICAgICAvLyAweDEyRA0KCWJvb2wgbV9oYXNfdW5rOyAgICAgICAgICAgICAgICAgICAgLy8gMHgxMkUNCn07IC8vU2l6ZTogMHgwMEM4DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDVmVoaWNsZURhbWFnZVN0YXR1c0RhdGFOb2RlKSA9PSAweDEzMCk7DQo=
+#pragma once
+#include <cstdint>
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CVehicleDamageStatusDataNode : CSyncDataNodeInfrequent
+{
+public:
+	uint8_t m_bullet_counts[6];        // 0xC0
+	uint8_t m_front_damage_level;      // 0xC6
+	uint8_t m_rear_damage_level;       // 0xC7
+	uint8_t m_left_damage_level;       // 0xC8
+	uint8_t m_right_damage_level;      // 0xC9
+	uint8_t m_rear_left_damage_level;  // 0xCA
+	uint8_t m_rear_right_damage_level; // 0xCB
+	uint8_t m_windows_state[8];        // 0xCC
+	float m_unk2[8];                   // 0xD4
+	bool m_sirens_broken[20];          // 0xF4
+	bool m_lights_broken[20];          // 0x108
+	uint8_t m_front_bumper_state;      // 0x11E
+	uint8_t m_rear_bumper_state;       // 0x11F
+	uint8_t m_unk3[8];                 // 0x120
+	bool m_has_damage_levels;          // 0x128
+	bool m_has_broken_lights;          // 0x129
+	bool m_has_broken_sirens;          // 0x12A
+	bool m_has_broken_windows;         // 0x12B
+	bool m_has_broken_bumpers;         // 0x12C
+	bool m_has_bullets;                // 0x12D
+	bool m_has_unk;                    // 0x12E
+}; //Size: 0x00C8
+static_assert(sizeof(CVehicleDamageStatusDataNode) == 0x130);

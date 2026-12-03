@@ -1,1 +1,41 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlICJpbWd1aS5oIg0KDQovLyBJbUd1aVRvZ2dsZVBhbGV0dGU6IEEgY29sbGVjdGlvbiBvZiBjb2xvcnMgdXNlZCB0byBjdXN0b21pemUgdGhlIHJlbmRlcmluZyBvZiBhIHRvZ2dsZSB3aWRnZXQuDQovLyAgIExlYXZpbmcgYW55IEltVmVjNCBhcyBkZWZhdWx0ICh6ZXJvKSB3aWxsIGFsbG93IHRoZSB0aGVtZSBjb2xvciB0byBiZSB1c2VkIGZvciB0aGF0IG1lbWJlci4NCnN0cnVjdCBJbUd1aVRvZ2dsZVBhbGV0dGUNCnsNCgkvLyBUaGUgZGVmYXVsdCBrbm9iIGNvbG9yLg0KCUltVmVjNCBLbm9iOw0KDQoJLy8gVGhlIGRlZmF1bHQga25vYiBjb2xvciwgdXNlZCB3aGVuIHdoZW4gdGhlIGtub2IgaXMgaG92ZXJlZC4NCglJbVZlYzQgS25vYkhvdmVyOw0KDQoJLy8gVGhlIGJhY2tncm91bmQgY29sb3Igb2YgdGhlIHRvZ2dsZSBmcmFtZS4NCglJbVZlYzQgRnJhbWU7DQoNCgkvLyBUaGUgYmFja2dyb3VuZCBjb2xvciBvZiB0aGUgdG9nZ2xlIGZyYW1lIHdoZW4gdGhlIHRvZ2dsZSBpcyBob3ZlcmVkLg0KCUltVmVjNCBGcmFtZUhvdmVyOw0KDQoJLy8gVGhlIGJhY2tncm91bmQgY29sb3Igb2YgdGhlIHRvZ2dsZSBmcmFtZSdzIGJvcmRlciB1c2VkIHdoZW4gSW1HdWlUb2dnbGVGbGFnc19Cb3JkZXJlZEZyYW1lIGlzIHNwZWNpZmllZC4NCglJbVZlYzQgRnJhbWVCb3JkZXI7DQoNCgkvLyBUaGUgc2hhZG93IGNvbG9yIG9mIHRoZSB0b2dnbGUgZnJhbWUuDQoJSW1WZWM0IEZyYW1lU2hhZG93Ow0KDQoJLy8gVGhlIGJhY2tncm91bmQgY29sb3Igb2YgdGhlIHRvZ2dsZSBrbm9iJ3MgYm9yZGVyIHVzZWQgd2hlbiBJbUd1aVRvZ2dsZUZsYWdzX0JvcmRlcmVkS25vYiBpcyBzcGVjaWZpZWQuDQoJSW1WZWM0IEtub2JCb3JkZXI7DQoNCgkvLyBUaGUgc2hhZG93IGNvbG9yIG9mIHRoZSB0b2dnbGUga25vYi4NCglJbVZlYzQgS25vYlNoYWRvdzsNCg0KCS8vIFRoZSBjb2xvciBvZiB0aGUgYWNjZXNzaWJpbGl0eSBsYWJlbCBvciBnbHlwaC4NCglJbVZlYzQgQTExeUdseXBoOw0KfTsNCg0KbmFtZXNwYWNlIEltR3VpDQp7DQoJdm9pZCBVbmlvblBhbGV0dGUoSW1HdWlUb2dnbGVQYWxldHRlKiB0YXJnZXQsIGNvbnN0IEltR3VpVG9nZ2xlUGFsZXR0ZSogY2FuZGlkYXRlLCBjb25zdCBJbVZlYzQgY29sb3JzW10sIGJvb2wgdik7DQoJdm9pZCBCbGVuZFBhbGV0dGVzKEltR3VpVG9nZ2xlUGFsZXR0ZSogcmVzdWx0LCBjb25zdCBJbUd1aVRvZ2dsZVBhbGV0dGUmIGEsIGNvbnN0IEltR3VpVG9nZ2xlUGFsZXR0ZSYgYiwgZmxvYXQgYmxlbmRfYW1vdW50KTsNCn0NCg==
+#pragma once
+
+#include "imgui.h"
+
+// ImGuiTogglePalette: A collection of colors used to customize the rendering of a toggle widget.
+//   Leaving any ImVec4 as default (zero) will allow the theme color to be used for that member.
+struct ImGuiTogglePalette
+{
+	// The default knob color.
+	ImVec4 Knob;
+
+	// The default knob color, used when when the knob is hovered.
+	ImVec4 KnobHover;
+
+	// The background color of the toggle frame.
+	ImVec4 Frame;
+
+	// The background color of the toggle frame when the toggle is hovered.
+	ImVec4 FrameHover;
+
+	// The background color of the toggle frame's border used when ImGuiToggleFlags_BorderedFrame is specified.
+	ImVec4 FrameBorder;
+
+	// The shadow color of the toggle frame.
+	ImVec4 FrameShadow;
+
+	// The background color of the toggle knob's border used when ImGuiToggleFlags_BorderedKnob is specified.
+	ImVec4 KnobBorder;
+
+	// The shadow color of the toggle knob.
+	ImVec4 KnobShadow;
+
+	// The color of the accessibility label or glyph.
+	ImVec4 A11yGlyph;
+};
+
+namespace ImGui
+{
+	void UnionPalette(ImGuiTogglePalette* target, const ImGuiTogglePalette* candidate, const ImVec4 colors[], bool v);
+	void BlendPalettes(ImGuiTogglePalette* result, const ImGuiTogglePalette& a, const ImGuiTogglePalette& b, float blend_amount);
+}

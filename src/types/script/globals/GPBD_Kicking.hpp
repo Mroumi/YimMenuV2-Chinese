@@ -1,1 +1,19 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiLi4vdHlwZXMuaHBwIg0KDQpzdHJ1Y3QgR1BCRF9LaWNraW5nRW50cnkNCnsNCglTQ1JfQVJSQVk8dWludDY0X3QsIDMyPiBLaWNrVm90ZXM7IC8vIHBsYXllcnMgeW91IGFyZSB2b3RpbmcgdG8ga2ljayAoYXJyYXkgb2YgYm9vbCkNCglTQ1JfQVJSQVk8dWludDY0X3QsIDMyPiBLaWNrV2FybmluZ3NTaG93bjsNCglTQ1JfQk9PTCBXaWxsQmVLaWNrZWRTb29uOw0KCVNDUl9BUlJBWTx1aW50NjRfdCwgMzI+IFBsYXllcnNUb0JlS2lja2VkU29vbjsNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihHUEJEX0tpY2tpbmdFbnRyeSkgPT0gMTAwICogOCk7DQoNCnN0cnVjdCBHUEJEX0tpY2tpbmcNCnsNCglTQ1JfQVJSQVk8R1BCRF9LaWNraW5nRW50cnksIDMyPiBFbnRyaWVzOw0KDQoJc3RhdGljIEdQQkRfS2lja2luZyogR2V0KCk7DQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoR1BCRF9LaWNraW5nKSA9PSAzMjAxICogOCk7
+#pragma once
+#include "../types.hpp"
+
+struct GPBD_KickingEntry
+{
+	SCR_ARRAY<uint64_t, 32> KickVotes; // players you are voting to kick (array of bool)
+	SCR_ARRAY<uint64_t, 32> KickWarningsShown;
+	SCR_BOOL WillBeKickedSoon;
+	SCR_ARRAY<uint64_t, 32> PlayersToBeKickedSoon;
+};
+static_assert(sizeof(GPBD_KickingEntry) == 100 * 8);
+
+struct GPBD_Kicking
+{
+	SCR_ARRAY<GPBD_KickingEntry, 32> Entries;
+
+	static GPBD_Kicking* Get();
+};
+static_assert(sizeof(GPBD_Kicking) == 3201 * 8);

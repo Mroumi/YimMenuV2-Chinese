@@ -1,1 +1,43 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1NjcmlwdFBhdGNoZXMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnUKewoJc3RhdGljIGNvbnN0ZXhwciBhdXRvIGNyZWF0b3JTY3JpcHRzID0gc3RkOjp0b19hcnJheSh7CgkgICAgImZtX3JhY2VfY3JlYXRvciJfSiwKCSAgICAiZm1fc3Vydml2YWxfY3JlYXRvciJfSiwKCSAgICAiZm1fbHRzX2NyZWF0b3IiX0osCgkgICAgImZtX2RlYXRobWF0Y2hfY3JlYXRvciJfSiwKCSAgICAiZm1fY2FwdHVyZV9jcmVhdG9yIl9KLAoJICAgICJwdWJsaWNfbWlzc2lvbl9jcmVhdG9yIl9KLAoJfSk7CgkKCWNsYXNzIEVuYWJsZUNyZWF0b3JEZXZNb2RlIDogcHVibGljIEJvb2xDb21tYW5kCgl7CgkJdXNpbmcgQm9vbENvbW1hbmQ6OkJvb2xDb21tYW5kOwoKCQlzdGQ6OnZlY3RvcjxTY3JpcHRQYXRjaD4gbV9Jc0Rldk1vZGVFbmFibGVkUGF0Y2hlczsKCgkJdmlydHVhbCB2b2lkIE9uRW5hYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCWlmIChtX0lzRGV2TW9kZUVuYWJsZWRQYXRjaGVzLmVtcHR5KCkpCgkJCXsKCQkJCWZvciAoaW50IGkgPSAwOyBpIDwgY3JlYXRvclNjcmlwdHMuc2l6ZSgpOyBpKyspCgkJCQl7CgkJCQkJbV9Jc0Rldk1vZGVFbmFibGVkUGF0Y2hlcy5wdXNoX2JhY2soU2NyaXB0UGF0Y2hlczo6QWRkUGF0Y2goY3JlYXRvclNjcmlwdHNbaV0sIFNjcmlwdFBvaW50ZXIoIklzRGV2TW9kZUVuYWJsZWRQYXRjaCIsICI1RCA/ID8gPyAyQSA1NiA/ID8gNUQgPyA/ID8gMDYgMUYgNTYgPyA/IDM4IDAwIDQ2ID8gPyA3NiIpLkFkZCgxKS5SaXAoKSwgezB4MkQsIDB4MDAsIDB4MDIsIDB4MDAsIDB4MDAsIDB4NzIsIDB4MkUsIDB4MDAsIDB4MDF9KSk7CgkJCQl9CgkJCX0KCgkJCWZvciAoYXV0byYgcGF0Y2ggOiBtX0lzRGV2TW9kZUVuYWJsZWRQYXRjaGVzKQoJCQkJcGF0Y2gtPkVuYWJsZSgpOwoJCX0KCgkJdmlydHVhbCB2b2lkIE9uRGlzYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlmb3IgKGF1dG8mIHBhdGNoIDogbV9Jc0Rldk1vZGVFbmFibGVkUGF0Y2hlcykKCQkJCXBhdGNoLT5EaXNhYmxlKCk7CgkJfQoJfTsKCglzdGF0aWMgRW5hYmxlQ3JlYXRvckRldk1vZGUgX0VuYWJsZUNyZWF0b3JEZXZNb2RleyJlbmFibGVjcmVhdG9yZGV2bW9kZSIsICLlkK/nlKjliJvkvZzlmajlvIDlj5HogIXmqKHlvI8iLCAi5Zyo5Yib5L2c5Zmo5Lit5ZCv55So5byA5Y+R6ICF5qih5byP44CCIn07Cn0=
+﻿#include "core/commands/BoolCommand.hpp"
+#include "game/backend/ScriptPatches.hpp"
+
+namespace YimMenu
+{
+	static constexpr auto creatorScripts = std::to_array({
+	    "fm_race_creator"_J,
+	    "fm_survival_creator"_J,
+	    "fm_lts_creator"_J,
+	    "fm_deathmatch_creator"_J,
+	    "fm_capture_creator"_J,
+	    "public_mission_creator"_J,
+	});
+	
+	class EnableCreatorDevMode : public BoolCommand
+	{
+		using BoolCommand::BoolCommand;
+
+		std::vector<ScriptPatch> m_IsDevModeEnabledPatches;
+
+		virtual void OnEnable() override
+		{
+			if (m_IsDevModeEnabledPatches.empty())
+			{
+				for (int i = 0; i < creatorScripts.size(); i++)
+				{
+					m_IsDevModeEnabledPatches.push_back(ScriptPatches::AddPatch(creatorScripts[i], ScriptPointer("IsDevModeEnabledPatch", "5D ? ? ? 2A 56 ? ? 5D ? ? ? 06 1F 56 ? ? 38 00 46 ? ? 76").Add(1).Rip(), {0x2D, 0x00, 0x02, 0x00, 0x00, 0x72, 0x2E, 0x00, 0x01}));
+				}
+			}
+
+			for (auto& patch : m_IsDevModeEnabledPatches)
+				patch->Enable();
+		}
+
+		virtual void OnDisable() override
+		{
+			for (auto& patch : m_IsDevModeEnabledPatches)
+				patch->Disable();
+		}
+	};
+
+	static EnableCreatorDevMode _EnableCreatorDevMode{"enablecreatordevmode", "启用创作器开发者模式", "在创作器中启用开发者模式。"};
+}

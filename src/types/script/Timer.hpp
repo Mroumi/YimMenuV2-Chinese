@@ -1,1 +1,17 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMuaHBwIg0KDQpzdHJ1Y3QgVElNRVINCnsNCglTQ1JfSU5UIFRpbWU7DQoJU0NSX0JPT0wgSXNJbml0aWFsaXplZDsNCg0KCXZvaWQgSW5pdGlhbGl6ZShib29sIGxvY2FsVGltZXIgPSBmYWxzZSk7DQoJdm9pZCBSZXNldChib29sIGxvY2FsVGltZXIgPSBmYWxzZSk7DQoJdm9pZCBEZXN0cm95KCk7DQoJYm9vbCBfSXNJbml0aWFsaXplZCgpOw0KCWJvb2wgSGFzVGltZVBhc3NlZChpbnQgbXMsIGJvb2wgbG9jYWxUaW1lciA9IGZhbHNlKTsNCglpbnQgR2V0UmVtYWluaW5nVGltZShpbnQgbXMsIGJvb2wgbG9jYWxUaW1lciA9IGZhbHNlKTsNCglzdGQ6OnN0cmluZyBHZXRSZW1haW5pbmdUaW1lU3RyKGludCBtcywgYm9vbCBsb2NhbFRpbWVyID0gZmFsc2UpOw0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKFRJTUVSKSA9PSAyICogOCk7
+#pragma once
+#include "types.hpp"
+
+struct TIMER
+{
+	SCR_INT Time;
+	SCR_BOOL IsInitialized;
+
+	void Initialize(bool localTimer = false);
+	void Reset(bool localTimer = false);
+	void Destroy();
+	bool _IsInitialized();
+	bool HasTimePassed(int ms, bool localTimer = false);
+	int GetRemainingTime(int ms, bool localTimer = false);
+	std::string GetRemainingTimeStr(int ms, bool localTimer = false);
+};
+static_assert(sizeof(TIMER) == 2 * 8);

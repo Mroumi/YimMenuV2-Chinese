@@ -1,1 +1,44 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0xpc3RDb21tYW5kLmhwcCIKI2luY2x1ZGUgImdhbWUvcG9pbnRlcnMvUG9pbnRlcnMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCXN0YXRpYyBzdGQ6OnZlY3RvcjxzdGQ6OnBhaXI8aW50LCBjb25zdCBjaGFyKj4+IGdfUmVnaW9uQ29kZXMgPSB7CgkgICAgezAsICLni6zogZTkvZMifSwKCSAgICB7MSwgIuWNl+e+jiJ9LAoJICAgIHsyLCAi576O5Zu95Lic6YOoIn0sCgkgICAgezMsICLmrKfmtLIifSwKCSAgICB7NCwgIuS4reWbvSJ9LAoJICAgIHs1LCAi5r6z5aSn5Yip5LqaIn0sCgkgICAgezYsICLnvo7lm73opb/pg6gifSwKCSAgICB7NywgIuaXpeacrCJ9LAoJICAgIHs4LCAi5pyq55+lIn0sCgl9OwoKCXN0YXRpYyBMaXN0Q29tbWFuZCBfU3Bvb2ZlZFJlZ2lvbnsibW1yZWdpb24iLCAi5Yy56YWN5Zyw5Yy6IiwgIuimgeS8quijheeahOWMuemFjeWcsOWMuiIsIGdfUmVnaW9uQ29kZXMsIDB9OwoKCWNsYXNzIFNwb29mTWF0Y2htYWtpbmdSZWdpb24gOiBwdWJsaWMgTG9vcGVkQ29tbWFuZAoJewoJCXVzaW5nIExvb3BlZENvbW1hbmQ6Okxvb3BlZENvbW1hbmQ7CgoJCWludCBtX09sZFJlZ2lvbjsKCgkJdmlydHVhbCB2b2lkIE9uRW5hYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCW1fT2xkUmVnaW9uID0gKlBvaW50ZXJzLlJlZ2lvbkNvZGU7CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCSpQb2ludGVycy5SZWdpb25Db2RlID0gX1Nwb29mZWRSZWdpb24uR2V0U3RhdGUoKTsKCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkRpc2FibGUoKSBvdmVycmlkZQoJCXsKCQkJKlBvaW50ZXJzLlJlZ2lvbkNvZGUgPSBtX09sZFJlZ2lvbjsKCQl9Cgl9OwoKCXN0YXRpYyBTcG9vZk1hdGNobWFraW5nUmVnaW9uIF9TcG9vZk1hdGNobWFraW5nUmVnaW9ueyJzcG9vZm1tcmVnaW9uIiwgIuS8quijheWMuemFjeWcsOWMuiIsICLlsIbkvaDljLnphY3nmoTlnLDljLrmm7TmlLnkuLrmjIflrprlgLwifTsKfQ==
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "core/commands/ListCommand.hpp"
+#include "game/pointers/Pointers.hpp"
+
+namespace YimMenu::Features
+{
+	static std::vector<std::pair<int, const char*>> g_RegionCodes = {
+	    {0, "独联体"},
+	    {1, "南美"},
+	    {2, "美国东部"},
+	    {3, "欧洲"},
+	    {4, "中国"},
+	    {5, "澳大利亚"},
+	    {6, "美国西部"},
+	    {7, "日本"},
+	    {8, "未知"},
+	};
+
+	static ListCommand _SpoofedRegion{"mmregion", "匹配地区", "要伪装的匹配地区", g_RegionCodes, 0};
+
+	class SpoofMatchmakingRegion : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		int m_OldRegion;
+
+		virtual void OnEnable() override
+		{
+			m_OldRegion = *Pointers.RegionCode;
+		}
+
+		virtual void OnTick() override
+		{
+			*Pointers.RegionCode = _SpoofedRegion.GetState();
+		}
+
+		virtual void OnDisable() override
+		{
+			*Pointers.RegionCode = m_OldRegion;
+		}
+	};
+
+	static SpoofMatchmakingRegion _SpoofMatchmakingRegion{"spoofmmregion", "伪装匹配地区", "将你匹配的地区更改为指定值"};
+}

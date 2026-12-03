@@ -1,1 +1,23 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3N5bmMvQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlLmhwcCINCg0Kc3RydWN0IENQZWRUYXNrRGF0YQ0Kew0KCWludCBtX1Rhc2tUeXBlOyAgIC8vIDB4MDANCglpbnQgbV9Qcmlvcml0eTsgICAvLyAweDA0DQoJaW50IG1fVHJlZURlcHRoOyAgLy8gMHgwOA0KCWludCBtX1NlcXVlbmNlSWQ7IC8vIDB4MEMNCglib29sIG1fQWN0aXZlOyAgICAvLyAweDEwDQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ1BlZFRhc2tEYXRhKSA9PSAweDE0KTsNCg0KY2xhc3MgQ1BlZFRhc2tUcmVlRGF0YU5vZGUgOiBDU3luY0RhdGFOb2RlRnJlcXVlbnQNCnsNCnB1YmxpYzoNCglDUGVkVGFza0RhdGEgbV9UYXNrc1s4XTsgIC8vIDB4QzANCglpbnQgbV9UYXNrQml0c2V0OyAgICAgICAgIC8vIDB4MTYwDQoJaW50IG1fU2NyaXB0Q29tbWFuZDsgICAgICAvLyAweDE2NA0KCWludCBtX1NjcmlwdENvbW1hbmRTdGFnZTsgLy8gMHgxNjgNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDUGVkVGFza1RyZWVEYXRhTm9kZSkgPT0gMHgxNzApOw==
+#pragma once
+#include <cstdint>
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+struct CPedTaskData
+{
+	int m_TaskType;   // 0x00
+	int m_Priority;   // 0x04
+	int m_TreeDepth;  // 0x08
+	int m_SequenceId; // 0x0C
+	bool m_Active;    // 0x10
+};
+static_assert(sizeof(CPedTaskData) == 0x14);
+
+class CPedTaskTreeDataNode : CSyncDataNodeFrequent
+{
+public:
+	CPedTaskData m_Tasks[8];  // 0xC0
+	int m_TaskBitset;         // 0x160
+	int m_ScriptCommand;      // 0x164
+	int m_ScriptCommandStage; // 0x168
+};
+static_assert(sizeof(CPedTaskTreeDataNode) == 0x170);

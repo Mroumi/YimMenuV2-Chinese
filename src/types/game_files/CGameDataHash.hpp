@@ -1,1 +1,14 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvcmFnZS9PYmZWYXIuaHBwIg0KI2luY2x1ZGUgPGFycmF5Pg0KDQojcHJhZ21hIHBhY2socHVzaCwgOCkNCmNsYXNzIENHYW1lRGF0YUhhc2gNCnsNCnB1YmxpYzoNCglib29sIG1fSXNKYXBhbmVzZVZlcnNpb247DQoJc3RkOjphcnJheTxyYWdlOjpPYmYzMiwgMTY+IG1fRGF0YTsNCgljaGFyIG1fR2FtZVNrZWxldG9uSGFzaFsweDE4XTsgLy8gT2JmNjQNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDR2FtZURhdGFIYXNoKSA9PSAweDExQyk7DQojcHJhZ21hIHBhY2socG9wKQ0K
+#pragma once
+#include "types/rage/ObfVar.hpp"
+#include <array>
+
+#pragma pack(push, 8)
+class CGameDataHash
+{
+public:
+	bool m_IsJapaneseVersion;
+	std::array<rage::Obf32, 16> m_Data;
+	char m_GameSkeletonHash[0x18]; // Obf64
+};
+static_assert(sizeof(CGameDataHash) == 0x11C);
+#pragma pack(pop)

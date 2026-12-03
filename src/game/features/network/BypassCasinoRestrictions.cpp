@@ -1,1 +1,39 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL05hdGl2ZUhvb2tzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL05hdGl2ZXMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCXN0YXRpYyB2b2lkIE5ldHdvcmtDYXNpbm9DYW5CZXRIb29rKHJhZ2U6OnNjck5hdGl2ZUNhbGxDb250ZXh0KiBjdHgpOwoJc3RhdGljIHZvaWQgTmV0d29ya0Nhc2lub0NhbkJ1eUNoaXBzUFZDSG9vayhyYWdlOjpzY3JOYXRpdmVDYWxsQ29udGV4dCogY3R4KTsKCgljbGFzcyBCeXBhc3NDYXNpbm9SZXN0cmljdGlvbnMgOiBwdWJsaWMgQm9vbENvbW1hbmQKCXsKCQl1c2luZyBCb29sQ29tbWFuZDo6Qm9vbENvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkVuYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlzdGF0aWMgYXV0byBob29rZWQgPSBbXSgpIHsKCQkJCU5hdGl2ZUhvb2tzOjpBZGRIb29rKE5hdGl2ZUhvb2tzOjpBTExfU0NSSVBUUywgTmF0aXZlSW5kZXg6Ok5FVFdPUktfQ0FTSU5PX0NBTl9CRVQsICZOZXR3b3JrQ2FzaW5vQ2FuQmV0SG9vayk7CgkJCQlOYXRpdmVIb29rczo6QWRkSG9vayhOYXRpdmVIb29rczo6QUxMX1NDUklQVFMsIE5hdGl2ZUluZGV4OjpORVRXT1JLX0NBU0lOT19DQU5fQlVZX0NISVBTX1BWQywgJk5ldHdvcmtDYXNpbm9DYW5CdXlDaGlwc1BWQ0hvb2spOwoJCQkJcmV0dXJuIHRydWU7CgkJCX0oKTsKCQl9Cgl9OwoKCXN0YXRpYyBCeXBhc3NDYXNpbm9SZXN0cmljdGlvbnMgX0J5cGFzc0Nhc2lub1Jlc3RyaWN0aW9uc3siYnlwYXNzY2FzaW5vZ2VvYmxvY2siLCAi57uV6L+H6LWM5Zy66ZmQ5Yi2IiwgIue7lei/h+aJgOaciei1jOWcuuWcsOWMuumZkOWItiJ9OyAvLyBUT0RPOiBlbmFibGUgYnkgZGVmYXVsdD8KCglzdGF0aWMgdm9pZCBOZXR3b3JrQ2FzaW5vQ2FuQmV0SG9vayhyYWdlOjpzY3JOYXRpdmVDYWxsQ29udGV4dCogY3R4KQoJewoJCWlmIChfQnlwYXNzQ2FzaW5vUmVzdHJpY3Rpb25zLkdldFN0YXRlKCkpCgkJCXJldHVybiBjdHgtPlNldFJldHVyblZhbHVlKFRSVUUpOwoJCU5hdGl2ZUludm9rZXI6OkdldE5hdGl2ZUhhbmRsZXIoTmF0aXZlSW5kZXg6Ok5FVFdPUktfQ0FTSU5PX0NBTl9CRVQpKGN0eCk7Cgl9CgoJc3RhdGljIHZvaWQgTmV0d29ya0Nhc2lub0NhbkJ1eUNoaXBzUFZDSG9vayhyYWdlOjpzY3JOYXRpdmVDYWxsQ29udGV4dCogY3R4KQoJewoJCWlmIChfQnlwYXNzQ2FzaW5vUmVzdHJpY3Rpb25zLkdldFN0YXRlKCkpCgkJCXJldHVybiBjdHgtPlNldFJldHVyblZhbHVlKFRSVUUpOwoJCU5hdGl2ZUludm9rZXI6OkdldE5hdGl2ZUhhbmRsZXIoTmF0aXZlSW5kZXg6Ok5FVFdPUktfQ0FTSU5PX0NBTl9CVVlfQ0hJUFNfUFZDKShjdHgpOwoJfQp9
+﻿#include "core/commands/BoolCommand.hpp"
+#include "game/backend/NativeHooks.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Features
+{
+	static void NetworkCasinoCanBetHook(rage::scrNativeCallContext* ctx);
+	static void NetworkCasinoCanBuyChipsPVCHook(rage::scrNativeCallContext* ctx);
+
+	class BypassCasinoRestrictions : public BoolCommand
+	{
+		using BoolCommand::BoolCommand;
+
+		virtual void OnEnable() override
+		{
+			static auto hooked = []() {
+				NativeHooks::AddHook(NativeHooks::ALL_SCRIPTS, NativeIndex::NETWORK_CASINO_CAN_BET, &NetworkCasinoCanBetHook);
+				NativeHooks::AddHook(NativeHooks::ALL_SCRIPTS, NativeIndex::NETWORK_CASINO_CAN_BUY_CHIPS_PVC, &NetworkCasinoCanBuyChipsPVCHook);
+				return true;
+			}();
+		}
+	};
+
+	static BypassCasinoRestrictions _BypassCasinoRestrictions{"bypasscasinogeoblock", "绕过赌场限制", "绕过所有赌场地区限制"}; // TODO: enable by default?
+
+	static void NetworkCasinoCanBetHook(rage::scrNativeCallContext* ctx)
+	{
+		if (_BypassCasinoRestrictions.GetState())
+			return ctx->SetReturnValue(TRUE);
+		NativeInvoker::GetNativeHandler(NativeIndex::NETWORK_CASINO_CAN_BET)(ctx);
+	}
+
+	static void NetworkCasinoCanBuyChipsPVCHook(rage::scrNativeCallContext* ctx)
+	{
+		if (_BypassCasinoRestrictions.GetState())
+			return ctx->SetReturnValue(TRUE);
+		NativeInvoker::GetNativeHandler(NativeIndex::NETWORK_CASINO_CAN_BUY_CHIPS_PVC)(ctx);
+	}
+}

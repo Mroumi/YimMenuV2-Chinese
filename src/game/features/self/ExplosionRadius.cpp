@@ -1,1 +1,26 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiICAKI2luY2x1ZGUgImdhbWUvYmFja2VuZC9TZWxmLmhwcCIgIAojaW5jbHVkZSAiZ2FtZS9ndGEvUG9vbHMuaHBwIiAgCiNpbmNsdWRlIDxnYW1lL2d0YS9OYXRpdmVzLmhwcD4gIAojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9GbG9hdENvbW1hbmQuaHBwIiAgCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMgIAp7ICAKCXN0YXRpYyBGbG9hdENvbW1hbmQgX0V4cGxvc2lvblJhZGl1c1NjYWxleyJleHBsb3Npb25yYWRpdXNzY2FsZSIsICLmrablmajniIbngrjljYrlvoTlgI3njociLCAi5L+u5pS55q2m5Zmo54iG54K45Y2K5b6E5YCN546HIiwgMC4wZiwgMTAuMGYsIDEuMGZ9OyAgCgoJY2xhc3MgRXhwbG9zaW9uUmFkaXVzIDogcHVibGljIExvb3BlZENvbW1hbmQgIAoJeyAgCgkJdXNpbmcgTG9vcGVkQ29tbWFuZDo6TG9vcGVkQ29tbWFuZDsgIAoKCQl2b2lkIE9uVGljaygpIG92ZXJyaWRlICAKCQl7ICAKCQkJSGFzaCB3ZWFwb247ICAKCQkJaWYgKFdFQVBPTjo6R0VUX0NVUlJFTlRfUEVEX1dFQVBPTihTZWxmOjpHZXRQZWQoKS5HZXRIYW5kbGUoKSwgJndlYXBvbiwgMCkpICAKCQkJeyAgCgkJCQlXRUFQT046OlNFVF9XRUFQT05fQU9FX01PRElGSUVSKHdlYXBvbiwgX0V4cGxvc2lvblJhZGl1c1NjYWxlLkdldFN0YXRlKCkpOyAgCgkJCX0gIAoJCX0gIAoJfTsgIAoKCXN0YXRpYyBFeHBsb3Npb25SYWRpdXMgX0V4cGxvc2lvblJhZGl1c3siZXhwbG9zaW9ucmFkaXVzIiwgIuatpuWZqOeIhueCuOWNiuW+hCIsICLkv67mlLnmrablmajniIbngrjljYrlvoQifTsgIAp9
+﻿#include "core/commands/LoopedCommand.hpp"  
+#include "game/backend/Self.hpp"  
+#include "game/gta/Pools.hpp"  
+#include <game/gta/Natives.hpp>  
+#include "core/commands/FloatCommand.hpp"  
+
+namespace YimMenu::Features  
+{  
+	static FloatCommand _ExplosionRadiusScale{"explosionradiusscale", "武器爆炸半径倍率", "修改武器爆炸半径倍率", 0.0f, 10.0f, 1.0f};  
+
+	class ExplosionRadius : public LoopedCommand  
+	{  
+		using LoopedCommand::LoopedCommand;  
+
+		void OnTick() override  
+		{  
+			Hash weapon;  
+			if (WEAPON::GET_CURRENT_PED_WEAPON(Self::GetPed().GetHandle(), &weapon, 0))  
+			{  
+				WEAPON::SET_WEAPON_AOE_MODIFIER(weapon, _ExplosionRadiusScale.GetState());  
+			}  
+		}  
+	};  
+
+	static ExplosionRadius _ExplosionRadius{"explosionradius", "武器爆炸半径", "修改武器爆炸半径"};  
+}

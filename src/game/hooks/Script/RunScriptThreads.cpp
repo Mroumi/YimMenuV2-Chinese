@@ -1,1 +1,27 @@
-I2luY2x1ZGUgImNvcmUvaG9va2luZy9EZXRvdXJIb29rLmhwcCINCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvU2NyaXB0TWdyLmhwcCINCiNpbmNsdWRlICJnYW1lL2hvb2tzL0hvb2tzLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRzLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okhvb2tzDQp7DQoJYm9vbCBTY3JpcHQ6OlJ1blNjcmlwdFRocmVhZHMoaW50IG9wc190b19leGVjdXRlKQ0KCXsNCgkJYXV0byByZXMgPSBCYXNlSG9vazo6R2V0PFNjcmlwdDo6UnVuU2NyaXB0VGhyZWFkcywgRGV0b3VySG9vazxkZWNsdHlwZSgmUnVuU2NyaXB0VGhyZWFkcyk+PigpLT5PcmlnaW5hbCgpKG9wc190b19leGVjdXRlKTsgLy8gbGV0J3Mgc2VlIHdoYXQgaGFwcGVucyBpZiB3ZSBydW4gb3VyIHN0dWZmIGFmdGVyIHRoZSBnYW1lIGNvZGUgaW5zdGVhZCBvZiBiZWZvcmUNCgkJaWYgKGdfUnVubmluZykNCgkJew0KCQkJYXV0byB0aHJlYWQgPSBTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkKCJmcmVlbW9kZSJfSik7DQoJCQlpZiAoIXRocmVhZCkNCgkJCQl0aHJlYWQgPSBTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkKCJtYWluX3BlcnNpc3RlbnQiX0opOw0KCQkJaWYgKCF0aHJlYWQpDQoJCQkJdGhyZWFkID0gU2NyaXB0czo6RmluZFNjcmlwdFRocmVhZCgic3RhcnR1cCJfSik7DQoJCQlpZiAodGhyZWFkKQ0KCQkJew0KCQkJCVNjcmlwdHM6OlJ1bkFzU2NyaXB0KHRocmVhZCwgW10gew0KCQkJCQlTY3JpcHRNZ3I6OlRpY2soKTsNCgkJCQl9KTsNCgkJCX0NCgkJfQ0KCQlyZXR1cm4gcmVzOw0KCX0NCn0=
+#include "core/hooking/DetourHook.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "game/hooks/Hooks.hpp"
+#include "game/gta/Scripts.hpp"
+
+namespace YimMenu::Hooks
+{
+	bool Script::RunScriptThreads(int ops_to_execute)
+	{
+		auto res = BaseHook::Get<Script::RunScriptThreads, DetourHook<decltype(&RunScriptThreads)>>()->Original()(ops_to_execute); // let's see what happens if we run our stuff after the game code instead of before
+		if (g_Running)
+		{
+			auto thread = Scripts::FindScriptThread("freemode"_J);
+			if (!thread)
+				thread = Scripts::FindScriptThread("main_persistent"_J);
+			if (!thread)
+				thread = Scripts::FindScriptThread("startup"_J);
+			if (thread)
+			{
+				Scripts::RunAsScript(thread, [] {
+					ScriptMgr::Tick();
+				});
+			}
+		}
+		return res;
+	}
+}

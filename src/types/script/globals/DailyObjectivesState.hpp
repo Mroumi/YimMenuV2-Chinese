@@ -1,1 +1,11 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L3R5cGVzLmhwcCINCg0Kc3RydWN0IERhaWx5T2JqZWN0aXZlc1N0YXRlDQp7DQoJU0NSX0JPT0wgQ29tcGxldGVkOyAvLyAwDQoJU0NSX0FSUkFZPHVpbnQ2NF90LCAzPiBPYmplY3RpdmU7IC8vIDENCg0KCXN0YXRpYyBEYWlseU9iamVjdGl2ZXNTdGF0ZSogR2V0KCk7DQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoRGFpbHlPYmplY3RpdmVzU3RhdGUpID09IDUgKiA4KTs=
+#pragma once
+#include "types/script/types.hpp"
+
+struct DailyObjectivesState
+{
+	SCR_BOOL Completed; // 0
+	SCR_ARRAY<uint64_t, 3> Objective; // 1
+
+	static DailyObjectivesState* Get();
+};
+static_assert(sizeof(DailyObjectivesState) == 5 * 8);

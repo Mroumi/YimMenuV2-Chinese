@@ -1,1 +1,8 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS9mcm9udGVuZC9tYW5hZ2VyL0NhdGVnb3J5LmhwcCINCiNpbmNsdWRlICJnYW1lL2Zyb250ZW5kL2l0ZW1zL0l0ZW1zLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6OlN1Ym1lbnVzDQp7DQoJc3RkOjpzaGFyZWRfcHRyPENhdGVnb3J5PiBCdWlsZERhaWx5QWN0aXZpdGllc01lbnUoKTsNCn0=
+#pragma once
+#include "core/frontend/manager/Category.hpp"
+#include "game/frontend/items/Items.hpp"
+
+namespace YimMenu::Submenus
+{
+	std::shared_ptr<Category> BuildDailyActivitiesMenu();
+}

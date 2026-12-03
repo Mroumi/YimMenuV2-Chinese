@@ -1,1 +1,27 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3MgcmxRdWVyeUFjY291bnRzUmVzdWx0DQoJew0KCXB1YmxpYzoNCgkJZW51bSBjbGFzcyBSZWxhdGlvbnNoaXAgOiBzdGQ6OnVpbnQzMl90DQoJCXsNCgkJCU5PTkUgPSAxLA0KCQkJQkxPQ0tFRF9CWV9NRSA9IDIsDQoJCQlCTE9DS0VEX0JZX1RIRU0gPSA0LA0KCQkJQkxPQ0tFRF9CWV9CT1RIID0gNiwNCgkJCUlOVklURURfQllfTUUgPSA4LA0KCQkJSU5WSVRFRF9CWV9USEVNID0gMTYsDQoJCQlGUklFTkQgPSAzMg0KCQl9Ow0KDQoJCXN0ZDo6dWludDY0X3QgbV9Sb2Nrc3RhcklkOyAgLy8gMHgwMCAoZ2V0cyBwYXJzZWQgYXMgYSAzMiBiaXQgdmFsdWU/IHd0Zj8pDQoJCWNoYXIgbV9OaWNrbmFtZVs1MV07ICAgICAgICAgLy8gMHgwOA0KCQljaGFyIG1fQXZhdGFyVXJsWzIwNDhdOyAgICAgIC8vIDB4M0INCgkJYm9vbCBtX0lzVmlzaWJsZTsgICAgICAgICAgICAvLyAweDgzQg0KCQlSZWxhdGlvbnNoaXAgbV9SZWxhdGlvbnNoaXA7IC8vIDB4ODNDDQoJCWJvb2wgbV9Jc0NsYW5tYXRlOyAgICAgICAgICAgLy8gMHg4NDANCgl9Ow0KCXN0YXRpY19hc3NlcnQoc2l6ZW9mKHJsUXVlcnlBY2NvdW50c1Jlc3VsdCkgPT0gMHg4NDgpOw0KfQ==
+#pragma once
+
+namespace rage
+{
+	class rlQueryAccountsResult
+	{
+	public:
+		enum class Relationship : std::uint32_t
+		{
+			NONE = 1,
+			BLOCKED_BY_ME = 2,
+			BLOCKED_BY_THEM = 4,
+			BLOCKED_BY_BOTH = 6,
+			INVITED_BY_ME = 8,
+			INVITED_BY_THEM = 16,
+			FRIEND = 32
+		};
+
+		std::uint64_t m_RockstarId;  // 0x00 (gets parsed as a 32 bit value? wtf?)
+		char m_Nickname[51];         // 0x08
+		char m_AvatarUrl[2048];      // 0x3B
+		bool m_IsVisible;            // 0x83B
+		Relationship m_Relationship; // 0x83C
+		bool m_IsClanmate;           // 0x840
+	};
+	static_assert(sizeof(rlQueryAccountsResult) == 0x848);
+}

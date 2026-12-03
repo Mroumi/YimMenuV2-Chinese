@@ -1,1 +1,64 @@
-I2luY2x1ZGUgIkJ5dGVQYXRjaGVzLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglCeXRlUGF0Y2hlczo6UGF0Y2g6On5QYXRjaCgpDQoJew0KCX0NCg0KCXZvaWQgQnl0ZVBhdGNoZXM6OlBhdGNoOjpBcHBseSgpDQoJew0KCQlpZiAobV9BcHBsaWVkIHx8ICFnX1J1bm5pbmcpDQoJCQlyZXR1cm47DQoNCgkJc3RkOjpsb2NrX2d1YXJkIGxvY2sobV9NdXRleCk7IC8vIHRoaXMgZnVuY3Rpb24gc2hvdWxkIGJlIHRocmVhZC1zYWZlLCBidXQgZG9lc24ndCBodXJ0DQoNCgkJdW5zaWduZWQgbG9uZyBvbGRfcHJvdGVjdDsNCgkJdW5zaWduZWQgbG9uZyB0ZW1wOw0KCQlWaXJ0dWFsUHJvdGVjdChtX0FkZHJlc3MsIG1fU2l6ZSwgUEFHRV9FWEVDVVRFX1JFQURXUklURSwgJm9sZF9wcm90ZWN0KTsNCgkJbWVtY3B5KG1fQWRkcmVzcywgbV9WYWx1ZS5nZXQoKSwgbV9TaXplKTsNCgkJVmlydHVhbFByb3RlY3QobV9BZGRyZXNzLCBtX1NpemUsIG9sZF9wcm90ZWN0LCAmdGVtcCk7DQoJCW1fQXBwbGllZCA9IHRydWU7DQoJfQ0KDQoJdm9pZCBCeXRlUGF0Y2hlczo6UGF0Y2g6OlJlc3RvcmUoKQ0KCXsNCgkJaWYgKCFtX0FwcGxpZWQpDQoJCQlyZXR1cm47DQoNCgkJc3RkOjpsb2NrX2d1YXJkIGxvY2sobV9NdXRleCk7DQoNCgkJdW5zaWduZWQgbG9uZyBvbGRfcHJvdGVjdDsNCgkJdW5zaWduZWQgbG9uZyB0ZW1wOw0KCQlWaXJ0dWFsUHJvdGVjdChtX0FkZHJlc3MsIG1fU2l6ZSwgUEFHRV9FWEVDVVRFX1JFQURXUklURSwgJm9sZF9wcm90ZWN0KTsNCgkJbWVtY3B5KG1fQWRkcmVzcywgbV9PcmlnaW5hbEJ5dGVzLmdldCgpLCBtX1NpemUpOw0KCQlWaXJ0dWFsUHJvdGVjdChtX0FkZHJlc3MsIG1fU2l6ZSwgb2xkX3Byb3RlY3QsICZ0ZW1wKTsNCgkJbV9BcHBsaWVkID0gZmFsc2U7DQoJfQ0KDQoJYm9vbCBvcGVyYXRvcj09KGNvbnN0IHN0ZDo6c2hhcmVkX3B0cjxCeXRlUGF0Y2hlczo6UGF0Y2g+JiBhLCBjb25zdCBCeXRlUGF0Y2hlczo6UGF0Y2gqIGIpDQoJew0KCQlyZXR1cm4gYS0+bV9BZGRyZXNzID09IGItPm1fQWRkcmVzczsNCgl9DQoNCgl2b2lkIEJ5dGVQYXRjaGVzOjpSZW1vdmUoc3RkOjpzaGFyZWRfcHRyPFBhdGNoPiYgcGF0Y2gpDQoJew0KCQlwYXRjaC0+UmVzdG9yZSgpOw0KDQoJCWlmIChjb25zdCBhdXRvIGl0ID0gc3RkOjpmaW5kKG1fUGF0Y2hlcy5iZWdpbigpLCBtX1BhdGNoZXMuZW5kKCksIHBhdGNoLmdldCgpKTsgaXQgIT0gbV9QYXRjaGVzLmVuZCgpKQ0KCQl7DQoJCQltX1BhdGNoZXMuZXJhc2UoaXQpOw0KCQl9DQoJCXBhdGNoLnJlc2V0KCk7DQoJfQ0KDQoJdm9pZCBCeXRlUGF0Y2hlczo6UmVzdG9yZUFsbCgpDQoJew0KCQlmb3IgKGF1dG8mIHBhdGNoIDogbV9QYXRjaGVzKQ0KCQl7DQoJCQlwYXRjaC0+UmVzdG9yZSgpOw0KCQl9DQoNCgkJbV9QYXRjaGVzLmNsZWFyKCk7DQoJfQ0KfQ==
+#include "BytePatches.hpp"
+
+namespace YimMenu
+{
+	BytePatches::Patch::~Patch()
+	{
+	}
+
+	void BytePatches::Patch::Apply()
+	{
+		if (m_Applied || !g_Running)
+			return;
+
+		std::lock_guard lock(m_Mutex); // this function should be thread-safe, but doesn't hurt
+
+		unsigned long old_protect;
+		unsigned long temp;
+		VirtualProtect(m_Address, m_Size, PAGE_EXECUTE_READWRITE, &old_protect);
+		memcpy(m_Address, m_Value.get(), m_Size);
+		VirtualProtect(m_Address, m_Size, old_protect, &temp);
+		m_Applied = true;
+	}
+
+	void BytePatches::Patch::Restore()
+	{
+		if (!m_Applied)
+			return;
+
+		std::lock_guard lock(m_Mutex);
+
+		unsigned long old_protect;
+		unsigned long temp;
+		VirtualProtect(m_Address, m_Size, PAGE_EXECUTE_READWRITE, &old_protect);
+		memcpy(m_Address, m_OriginalBytes.get(), m_Size);
+		VirtualProtect(m_Address, m_Size, old_protect, &temp);
+		m_Applied = false;
+	}
+
+	bool operator==(const std::shared_ptr<BytePatches::Patch>& a, const BytePatches::Patch* b)
+	{
+		return a->m_Address == b->m_Address;
+	}
+
+	void BytePatches::Remove(std::shared_ptr<Patch>& patch)
+	{
+		patch->Restore();
+
+		if (const auto it = std::find(m_Patches.begin(), m_Patches.end(), patch.get()); it != m_Patches.end())
+		{
+			m_Patches.erase(it);
+		}
+		patch.reset();
+	}
+
+	void BytePatches::RestoreAll()
+	{
+		for (auto& patch : m_Patches)
+		{
+			patch->Restore();
+		}
+
+		m_Patches.clear();
+	}
+}

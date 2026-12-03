@@ -1,1 +1,26 @@
-77u/I2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvU2NyaXB0RXZlbnQuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCWNsYXNzIE51bGxGdW5jdGlvbktpY2sgOiBwdWJsaWMgUGxheWVyQ29tbWFuZAoJewoJCXVzaW5nIFBsYXllckNvbW1hbmQ6OlBsYXllckNvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoUGxheWVyIHBsYXllcikgb3ZlcnJpZGUKCQl7CgkJCU9uQ2FsbChzdGQ6OnZlY3RvcntwbGF5ZXJ9KTsKCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoY29uc3Qgc3RkOjp2ZWN0b3I8UGxheWVyPiYgcGxheWVycykgb3ZlcnJpZGUKCQl7CgkJCVNDUklQVF9FVkVOVF9TRU5EX1RPX0lOVEVSSU9SIG1lc3NhZ2U7CgkJCW1lc3NhZ2UuSW50ZXJpb3IgPSAxMzM3OwoJCQlmb3IgKGF1dG8mIHBsYXllciA6IHBsYXllcnMpCgkJCQltZXNzYWdlLlNldFBsYXllcihwbGF5ZXIuR2V0SWQoKSk7CgkJCW1lc3NhZ2UuU2VuZCgpOwoJCX0KCX07CgoJc3RhdGljIE51bGxGdW5jdGlvbktpY2sgX051bGxGdW5jdGlvbktpY2t7Im5ma2ljayIsICLnqbrlh73mlbDouKLlh7oiLCAi6YCa6L+H5by65Yi2546p5a626LCD55So56m66ISa5pys5Ye95pWw5p2l6Lii5Ye6546p5a62In07Cn0=
+﻿#include "game/commands/PlayerCommand.hpp"
+#include "types/script/ScriptEvent.hpp"
+
+namespace YimMenu::Features
+{
+	class NullFunctionKick : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+
+		virtual void OnCall(Player player) override
+		{
+			OnCall(std::vector{player});
+		}
+
+		virtual void OnCall(const std::vector<Player>& players) override
+		{
+			SCRIPT_EVENT_SEND_TO_INTERIOR message;
+			message.Interior = 1337;
+			for (auto& player : players)
+				message.SetPlayer(player.GetId());
+			message.Send();
+		}
+	};
+
+	static NullFunctionKick _NullFunctionKick{"nfkick", "空函数踢出", "通过强制玩家调用空脚本函数来踢出玩家"};
+}

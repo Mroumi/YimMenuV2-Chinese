@@ -1,1 +1,14 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiQmFzZU9iai5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgRmlsZTsNCgljbGFzcyBGb2xkZXIgZmluYWwgOiBwdWJsaWMgQmFzZU9iag0KCXsNCglwdWJsaWM6DQoJCUZvbGRlcihjb25zdCBzdGQ6OmZpbGVzeXN0ZW06OnBhdGgmIGZvbGRlcik7DQoNCgkJRmlsZSBHZXRGaWxlKHN0ZDo6ZmlsZXN5c3RlbTo6cGF0aCBmaWxlX3BhdGgpIGNvbnN0Ow0KCX07DQp9
+#pragma once
+#include "BaseObj.hpp"
+
+namespace YimMenu
+{
+	class File;
+	class Folder final : public BaseObj
+	{
+	public:
+		Folder(const std::filesystem::path& folder);
+
+		File GetFile(std::filesystem::path file_path) const;
+	};
+}

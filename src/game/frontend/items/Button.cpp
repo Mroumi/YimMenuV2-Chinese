@@ -1,1 +1,26 @@
-I2luY2x1ZGUgIkl0ZW1zLmhwcCINCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvRmliZXJQb29sLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglCdXR0b246OkJ1dHRvbihjb25zdCBzdGQ6OnN0cmluZ192aWV3JiBuYW1lLCBzdGQ6OmZ1bmN0aW9uPHZvaWQoKT4gb25DbGljaywgY29uc3QgSW1WZWMyIHNpemUsIGNvbnN0IHN0ZDo6c3RyaW5nX3ZpZXcmIGluZm9ybWF0aW9uKSA6DQoJICAgIG1fTmFtZShuYW1lKSwNCgkgICAgbV9JbmZvcm1hdGlvbihpbmZvcm1hdGlvbiksDQoJICAgIG1fT25DbGljayhvbkNsaWNrKSwNCgkgICAgbV9TaXplKHNpemUpDQoJew0KCX0NCg0KCXZvaWQgQnV0dG9uOjpEcmF3KCkNCgl7DQoJCWlmIChJbUd1aTo6QnV0dG9uKG1fTmFtZS5kYXRhKCksIG1fU2l6ZSkpDQoJCXsNCgkJCWlmIChtX09uQ2xpY2sgIT0gbnVsbHB0cikNCgkJCXsNCgkJCQlGaWJlclBvb2w6OlB1c2goWyZdIHsNCgkJCQkJbV9PbkNsaWNrKCk7DQoJCQkJfSk7DQoJCQl9DQoJCX0NCgl9DQp9
+#include "Items.hpp"
+#include "core/backend/FiberPool.hpp"
+
+namespace YimMenu
+{
+	Button::Button(const std::string_view& name, std::function<void()> onClick, const ImVec2 size, const std::string_view& information) :
+	    m_Name(name),
+	    m_Information(information),
+	    m_OnClick(onClick),
+	    m_Size(size)
+	{
+	}
+
+	void Button::Draw()
+	{
+		if (ImGui::Button(m_Name.data(), m_Size))
+		{
+			if (m_OnClick != nullptr)
+			{
+				FiberPool::Push([&] {
+					m_OnClick();
+				});
+			}
+		}
+	}
+}

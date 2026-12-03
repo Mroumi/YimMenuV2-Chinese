@@ -1,1 +1,191 @@
-77u/I2luY2x1ZGUgIlN0YXRzLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6OlN0YXRzDQp7DQoJc3RhdGljIHZvaWQgQ29udmVydE1QWChzdGQ6OnN0cmluZyYgc3RhdE5hbWUpDQoJew0KCQlzdGQ6OnRyYW5zZm9ybShzdGF0TmFtZS5iZWdpbigpLCBzdGF0TmFtZS5lbmQoKSwgc3RhdE5hbWUuYmVnaW4oKSwgOjp0b2xvd2VyKTsNCgkJaWYgKHN0YXROYW1lLnN1YnN0cigwLCAzKSA9PSAibXB4IikNCgkJCXN0YXROYW1lWzJdID0gR2V0Q2hhckluZGV4KCkgKyAnMCc7DQoJfQ0KDQoJaW50IEdldENoYXJJbmRleCgpDQoJew0KCQlpbnQgaW5kZXh7fTsNCgkJU1RBVFM6OlNUQVRfR0VUX0lOVCgiTVBQTFlfTEFTVF9NUF9DSEFSIl9KLCAmaW5kZXgsIC0xKTsNCgkJcmV0dXJuIGluZGV4Ow0KCX0NCg0KCXZvaWQgU2V0SW50KHN0ZDo6c3RyaW5nIHN0YXROYW1lLCBpbnQgdmFsdWUpDQoJew0KCQlDb252ZXJ0TVBYKHN0YXROYW1lKTsNCgkJU1RBVFM6OlNUQVRfU0VUX0lOVChKb2FhdChzdGF0TmFtZSksIHZhbHVlLCBUUlVFKTsNCgl9DQoNCgl2b2lkIFNldEJvb2woc3RkOjpzdHJpbmcgc3RhdE5hbWUsIGJvb2wgdmFsdWUpDQoJew0KCQlDb252ZXJ0TVBYKHN0YXROYW1lKTsNCgkJU1RBVFM6OlNUQVRfU0VUX0JPT0woSm9hYXQoc3RhdE5hbWUpLCB2YWx1ZSwgVFJVRSk7DQoJfQ0KDQoJdm9pZCBTZXRGbG9hdChzdGQ6OnN0cmluZyBzdGF0TmFtZSwgZmxvYXQgdmFsdWUpDQoJew0KCQlDb252ZXJ0TVBYKHN0YXROYW1lKTsNCgkJU1RBVFM6OlNUQVRfU0VUX0ZMT0FUKEpvYWF0KHN0YXROYW1lKSwgdmFsdWUsIFRSVUUpOw0KCX0NCg0KCXZvaWQgU2V0RGF0ZShzdGQ6OnN0cmluZyBzdGF0TmFtZSwgRGF0ZSogdmFsdWUpDQoJew0KCQlDb252ZXJ0TVBYKHN0YXROYW1lKTsNCgkJU1RBVFM6OlNUQVRfU0VUX0RBVEUoSm9hYXQoc3RhdE5hbWUpLCB2YWx1ZSwgU0NSX1NJWkVPRihEYXRlKSwgVFJVRSk7DQoJfQ0KDQoJdm9pZCBTZXRTdHJpbmcoc3RkOjpzdHJpbmcgc3RhdE5hbWUsIGNvbnN0IGNoYXIqIHZhbHVlKQ0KCXsNCgkJQ29udmVydE1QWChzdGF0TmFtZSk7DQoJCVNUQVRTOjpTVEFUX1NFVF9TVFJJTkcoSm9hYXQoc3RhdE5hbWUpLCB2YWx1ZSwgVFJVRSk7DQoJfQ0KDQoJaW50IEdldEludChzdGQ6OnN0cmluZyBzdGF0TmFtZSkNCgl7DQoJCWludCB2YWx1ZXt9Ow0KCQlDb252ZXJ0TVBYKHN0YXROYW1lKTsNCgkJU1RBVFM6OlNUQVRfR0VUX0lOVChKb2FhdChzdGF0TmFtZSksICZ2YWx1ZSwgLTEpOw0KCQlyZXR1cm4gdmFsdWU7DQoJfQ0KDQoJYm9vbCBHZXRCb29sKHN0ZDo6c3RyaW5nIHN0YXROYW1lKQ0KCXsNCgkJQk9PTCB2YWx1ZXt9Ow0KCQlDb252ZXJ0TVBYKHN0YXROYW1lKTsNCgkJU1RBVFM6OlNUQVRfR0VUX0JPT0woSm9hYXQoc3RhdE5hbWUpLCAmdmFsdWUsIC0xKTsNCgkJcmV0dXJuIHZhbHVlOw0KCX0NCg0KCWZsb2F0IEdldEZsb2F0KHN0ZDo6c3RyaW5nIHN0YXROYW1lKQ0KCXsNCgkJZmxvYXQgdmFsdWV7fTsNCgkJQ29udmVydE1QWChzdGF0TmFtZSk7DQoJCVNUQVRTOjpTVEFUX0dFVF9GTE9BVChKb2FhdChzdGF0TmFtZSksICZ2YWx1ZSwgLTEpOw0KCQlyZXR1cm4gdmFsdWU7DQoJfQ0KDQoJRGF0ZSBHZXREYXRlKHN0ZDo6c3RyaW5nIHN0YXROYW1lKQ0KCXsNCgkJRGF0ZSB2YWx1ZXt9Ow0KCQlDb252ZXJ0TVBYKHN0YXROYW1lKTsNCgkJU1RBVFM6OlNUQVRfR0VUX0RBVEUoSm9hYXQoc3RhdE5hbWUpLCAmdmFsdWUsIFNDUl9TSVpFT0YoRGF0ZSksIC0xKTsNCgkJcmV0dXJuIHZhbHVlOw0KCX0NCg0KCWNvbnN0IGNoYXIqIEdldFN0cmluZyhzdGQ6OnN0cmluZyBzdGF0TmFtZSkNCgl7DQoJCUNvbnZlcnRNUFgoc3RhdE5hbWUpOw0KCQlyZXR1cm4gU1RBVFM6OlNUQVRfR0VUX1NUUklORyhKb2FhdChzdGF0TmFtZSksIC0xKTsgLy8gVGhlIG5hdGl2ZSBpcyBudWxsLXNhZmUNCgl9DQoNCgl2b2lkIFNldFBhY2tlZEJvb2woaW50IGluZGV4LCBib29sIHZhbHVlKQ0KCXsNCgkJU1RBVFM6OlNFVF9QQUNLRURfU1RBVF9CT09MX0NPREUoaW5kZXgsIHZhbHVlLCAtMSk7DQoJfQ0KDQoJdm9pZCBTZXRQYWNrZWRJbnQoaW50IGluZGV4LCBpbnQgdmFsdWUpDQoJew0KCQlTVEFUUzo6U0VUX1BBQ0tFRF9TVEFUX0lOVF9DT0RFKGluZGV4LCB2YWx1ZSwgLTEpOw0KCX0NCg0KCWJvb2wgR2V0UGFja2VkQm9vbChpbnQgaW5kZXgpDQoJew0KCQlyZXR1cm4gU1RBVFM6OkdFVF9QQUNLRURfU1RBVF9CT09MX0NPREUoaW5kZXgsIC0xKTsNCgl9DQoNCglpbnQgR2V0UGFja2VkSW50KGludCBpbmRleCkNCgl7DQoJCXJldHVybiBTVEFUUzo6R0VUX1BBQ0tFRF9TVEFUX0lOVF9DT0RFKGluZGV4LCAtMSk7DQoJfQ0KDQoJdm9pZCBTZXRNYXNrZWRCb29sKHN0ZDo6c3RyaW5nIHN0YXROYW1lLCBpbnQgYml0SW5kZXgsIGJvb2wgdmFsdWUpDQoJew0KCQlDb252ZXJ0TVBYKHN0YXROYW1lKTsNCgkJU1RBVFM6OlNUQVRfU0VUX01BU0tFRF9JTlQoSm9hYXQoc3RhdE5hbWUpLCB2YWx1ZSwgYml0SW5kZXgsIDEsIHRydWUpOw0KCX0NCg0KCXZvaWQgU2V0TWFza2VkSW50KHN0ZDo6c3RyaW5nIHN0YXROYW1lLCBpbnQgYml0U3RhcnQsIGludCBiaXRTaXplLCBpbnQgdmFsdWUpDQoJew0KCQlDb252ZXJ0TVBYKHN0YXROYW1lKTsNCgkJU1RBVFM6OlNUQVRfU0VUX01BU0tFRF9JTlQoSm9hYXQoc3RhdE5hbWUpLCB2YWx1ZSwgYml0U3RhcnQsIGJpdFNpemUsIHRydWUpOw0KCX0NCg0KCWJvb2wgR2V0TWFza2VkQm9vbChzdGQ6OnN0cmluZyBzdGF0TmFtZSwgaW50IGJpdEluZGV4KQ0KCXsNCgkJaW50IHZhbHVle307DQoJCUNvbnZlcnRNUFgoc3RhdE5hbWUpOw0KCQlTVEFUUzo6U1RBVF9HRVRfTUFTS0VEX0lOVChKb2FhdChzdGF0TmFtZSksICZ2YWx1ZSwgYml0SW5kZXgsIDEsIC0xKTsNCgkJcmV0dXJuIHZhbHVlICE9IDA7DQoJfQ0KDQoJaW50IEdldE1hc2tlZEludChzdGQ6OnN0cmluZyBzdGF0TmFtZSwgaW50IGJpdEluZGV4LCBpbnQgYml0U2l6ZSkNCgl7DQoJCWludCB2YWx1ZXt9Ow0KCQlDb252ZXJ0TVBYKHN0YXROYW1lKTsNCgkJU1RBVFM6OlNUQVRfR0VUX01BU0tFRF9JTlQoSm9hYXQoc3RhdE5hbWUpLCAmdmFsdWUsIGJpdEluZGV4LCBiaXRTaXplLCAtMSk7DQoJCXJldHVybiB2YWx1ZTsNCgl9DQoNCg0KCXZvaWQgU3RhdHM6OlNldE1hc2tlZEFsbChIYXNoIGhhc2gsIHVpbnQ2NF90IHZhbHVlKQ0KCXsNCgkJdWludDY0X3QgdWludDY0X3ZhbHVlID0gdmFsdWU7DQoJCWludCBwYXJ0MCA9IHVpbnQ2NF92YWx1ZSAmIDB4RkZGRnU7DQoJCWludCBwYXJ0MSA9ICh1aW50NjRfdmFsdWUgPj4gMTYpICYgMHhGRkZGdTsNCgkJaW50IHBhcnQyID0gKHVpbnQ2NF92YWx1ZSA+PiAzMikgJiAweEZGRkZ1Ow0KCQlpbnQgcGFydDMgPSAodWludDY0X3ZhbHVlID4+IDQ4KSAmIDB4RkZGRnU7DQoJCS8vIFRoZSBzZWNvbmQgaW5wdXQgcGFyYW1ldGVyIGlzIG9mIHR5cGUgaW50LiBVc2luZyAtMSB3aWxsIGNhdXNlIHRoZSBlbnRpcmUgZGF0YSB0byBvdmVyZmxvdw0KCQkvL3NvIHlvdSBoYXZlIHRvIHNwbGl0IHRoZSA2NC1iaXQgZGF0YSBpbnRvIDQgcGFydHMgdG8gd3JpdGUgaXQuDQoJCVNUQVRTOjpTVEFUX1NFVF9NQVNLRURfSU5UKGhhc2gsIHBhcnQwLCAwLCAxNiwgdHJ1ZSk7ICAvL2JpdDAtYml0MTUNCgkJU1RBVFM6OlNUQVRfU0VUX01BU0tFRF9JTlQoaGFzaCwgcGFydDEsIDE2LCAxNiwgdHJ1ZSk7IC8vYml0MTYtYml0MzENCgkJU1RBVFM6OlNUQVRfU0VUX01BU0tFRF9JTlQoaGFzaCwgcGFydDIsIDMyLCAxNiwgdHJ1ZSk7IC8vYml0MzItYml0NDcNCgkJU1RBVFM6OlNUQVRfU0VUX01BU0tFRF9JTlQoaGFzaCwgcGFydDMsIDQ4LCAxNiwgdHJ1ZSk7IC8vYml0NDgtYml0NjMNCgl9DQoNCgl2b2lkIFN0YXRzOjpTZXRNYXNrZWRBbGwoc3RkOjpzdHJpbmcgc3RhdE5hbWUsIHVpbnQ2NF90IHZhbHVlKQ0KCXsNCgkJQ29udmVydE1QWChzdGF0TmFtZSk7DQoJCXVpbnQ2NF90IHVpbnQ2NF92YWx1ZSA9IHZhbHVlOw0KCQlpbnQgcGFydDAgPSB1aW50NjRfdmFsdWUgJiAweEZGRkZ1Ow0KCQlpbnQgcGFydDEgPSAodWludDY0X3ZhbHVlID4+IDE2KSAmIDB4RkZGRnU7DQoJCWludCBwYXJ0MiA9ICh1aW50NjRfdmFsdWUgPj4gMzIpICYgMHhGRkZGdTsNCgkJaW50IHBhcnQzID0gKHVpbnQ2NF92YWx1ZSA+PiA0OCkgJiAweEZGRkZ1Ow0KCQkNCgkJYXV0byBoYXNoID0gSm9hYXQoc3RhdE5hbWUpOw0KCQlTVEFUUzo6U1RBVF9TRVRfTUFTS0VEX0lOVChoYXNoLCBwYXJ0MCwgMCwgMTYsIHRydWUpOyAgLy9iaXQwLWJpdDE1DQoJCVNUQVRTOjpTVEFUX1NFVF9NQVNLRURfSU5UKGhhc2gsIHBhcnQxLCAxNiwgMTYsIHRydWUpOyAvL2JpdDE2LWJpdDMxDQoJCVNUQVRTOjpTVEFUX1NFVF9NQVNLRURfSU5UKGhhc2gsIHBhcnQyLCAzMiwgMTYsIHRydWUpOyAvL2JpdDMyLWJpdDQ3DQoJCVNUQVRTOjpTVEFUX1NFVF9NQVNLRURfSU5UKGhhc2gsIHBhcnQzLCA0OCwgMTYsIHRydWUpOyAvL2JpdDQ4LWJpdDYzDQoJfQ0KDQoJdWludDY0X3QgR2V0TWFza2VkQWxsKEhhc2ggaGFzaCwgaW50IHBsYXllcmluZGV4KQ0KCXsNCgkJaW50IHBhcnQwID0gMCwgcGFydDEgPSAwLCBwYXJ0MiA9IDAsIHBhcnQzID0gMDsNCgkJU1RBVFM6OlNUQVRfR0VUX01BU0tFRF9JTlQoaGFzaCwgJnBhcnQwLCAwLCAxNiwgcGxheWVyaW5kZXgpOw0KCQlTVEFUUzo6U1RBVF9HRVRfTUFTS0VEX0lOVChoYXNoLCAmcGFydDEsIDE2LCAxNiwgcGxheWVyaW5kZXgpOw0KCQlTVEFUUzo6U1RBVF9HRVRfTUFTS0VEX0lOVChoYXNoLCAmcGFydDIsIDMyLCAxNiwgcGxheWVyaW5kZXgpOw0KCQlTVEFUUzo6U1RBVF9HRVRfTUFTS0VEX0lOVChoYXNoLCAmcGFydDMsIDQ4LCAxNiwgcGxheWVyaW5kZXgpOw0KCQl1aW50NjRfdCB2YWx1ZSA9IChzdGF0aWNfY2FzdDx1aW50NjRfdD4ocGFydDMpIDw8IDQ4KSB8IChzdGF0aWNfY2FzdDx1aW50NjRfdD4ocGFydDIpIDw8IDMyKSB8IChzdGF0aWNfY2FzdDx1aW50NjRfdD4ocGFydDEpIDw8IDE2KSB8IHBhcnQwOw0KCQlyZXR1cm4gdmFsdWU7DQoJfQ0KDQoJdWludDY0X3QgR2V0TWFza2VkQWxsKHN0ZDo6c3RyaW5nIHN0YXROYW1lLCBpbnQgcGxheWVyaW5kZXgpDQoJew0KCQlIYXNoIGhhc2ggPSBKb2FhdChzdGF0TmFtZSk7DQoJCWludCBwYXJ0MCA9IDAsIHBhcnQxID0gMCwgcGFydDIgPSAwLCBwYXJ0MyA9IDA7DQoJCVNUQVRTOjpTVEFUX0dFVF9NQVNLRURfSU5UKGhhc2gsICZwYXJ0MCwgMCwgMTYsIHBsYXllcmluZGV4KTsNCgkJU1RBVFM6OlNUQVRfR0VUX01BU0tFRF9JTlQoaGFzaCwgJnBhcnQxLCAxNiwgMTYsIHBsYXllcmluZGV4KTsNCgkJU1RBVFM6OlNUQVRfR0VUX01BU0tFRF9JTlQoaGFzaCwgJnBhcnQyLCAzMiwgMTYsIHBsYXllcmluZGV4KTsNCgkJU1RBVFM6OlNUQVRfR0VUX01BU0tFRF9JTlQoaGFzaCwgJnBhcnQzLCA0OCwgMTYsIHBsYXllcmluZGV4KTsNCgkJdWludDY0X3QgdmFsdWUgPSAoc3RhdGljX2Nhc3Q8dWludDY0X3Q+KHBhcnQzKSA8PCA0OCkgfCAoc3RhdGljX2Nhc3Q8dWludDY0X3Q+KHBhcnQyKSA8PCAzMikgfCAoc3RhdGljX2Nhc3Q8dWludDY0X3Q+KHBhcnQxKSA8PCAxNikgfCBwYXJ0MDsNCgkJcmV0dXJuIHZhbHVlOw0KCX0NCg0KfQ==
+﻿#include "Stats.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Stats
+{
+	static void ConvertMPX(std::string& statName)
+	{
+		std::transform(statName.begin(), statName.end(), statName.begin(), ::tolower);
+		if (statName.substr(0, 3) == "mpx")
+			statName[2] = GetCharIndex() + '0';
+	}
+
+	int GetCharIndex()
+	{
+		int index{};
+		STATS::STAT_GET_INT("MPPLY_LAST_MP_CHAR"_J, &index, -1);
+		return index;
+	}
+
+	void SetInt(std::string statName, int value)
+	{
+		ConvertMPX(statName);
+		STATS::STAT_SET_INT(Joaat(statName), value, TRUE);
+	}
+
+	void SetBool(std::string statName, bool value)
+	{
+		ConvertMPX(statName);
+		STATS::STAT_SET_BOOL(Joaat(statName), value, TRUE);
+	}
+
+	void SetFloat(std::string statName, float value)
+	{
+		ConvertMPX(statName);
+		STATS::STAT_SET_FLOAT(Joaat(statName), value, TRUE);
+	}
+
+	void SetDate(std::string statName, Date* value)
+	{
+		ConvertMPX(statName);
+		STATS::STAT_SET_DATE(Joaat(statName), value, SCR_SIZEOF(Date), TRUE);
+	}
+
+	void SetString(std::string statName, const char* value)
+	{
+		ConvertMPX(statName);
+		STATS::STAT_SET_STRING(Joaat(statName), value, TRUE);
+	}
+
+	int GetInt(std::string statName)
+	{
+		int value{};
+		ConvertMPX(statName);
+		STATS::STAT_GET_INT(Joaat(statName), &value, -1);
+		return value;
+	}
+
+	bool GetBool(std::string statName)
+	{
+		BOOL value{};
+		ConvertMPX(statName);
+		STATS::STAT_GET_BOOL(Joaat(statName), &value, -1);
+		return value;
+	}
+
+	float GetFloat(std::string statName)
+	{
+		float value{};
+		ConvertMPX(statName);
+		STATS::STAT_GET_FLOAT(Joaat(statName), &value, -1);
+		return value;
+	}
+
+	Date GetDate(std::string statName)
+	{
+		Date value{};
+		ConvertMPX(statName);
+		STATS::STAT_GET_DATE(Joaat(statName), &value, SCR_SIZEOF(Date), -1);
+		return value;
+	}
+
+	const char* GetString(std::string statName)
+	{
+		ConvertMPX(statName);
+		return STATS::STAT_GET_STRING(Joaat(statName), -1); // The native is null-safe
+	}
+
+	void SetPackedBool(int index, bool value)
+	{
+		STATS::SET_PACKED_STAT_BOOL_CODE(index, value, -1);
+	}
+
+	void SetPackedInt(int index, int value)
+	{
+		STATS::SET_PACKED_STAT_INT_CODE(index, value, -1);
+	}
+
+	bool GetPackedBool(int index)
+	{
+		return STATS::GET_PACKED_STAT_BOOL_CODE(index, -1);
+	}
+
+	int GetPackedInt(int index)
+	{
+		return STATS::GET_PACKED_STAT_INT_CODE(index, -1);
+	}
+
+	void SetMaskedBool(std::string statName, int bitIndex, bool value)
+	{
+		ConvertMPX(statName);
+		STATS::STAT_SET_MASKED_INT(Joaat(statName), value, bitIndex, 1, true);
+	}
+
+	void SetMaskedInt(std::string statName, int bitStart, int bitSize, int value)
+	{
+		ConvertMPX(statName);
+		STATS::STAT_SET_MASKED_INT(Joaat(statName), value, bitStart, bitSize, true);
+	}
+
+	bool GetMaskedBool(std::string statName, int bitIndex)
+	{
+		int value{};
+		ConvertMPX(statName);
+		STATS::STAT_GET_MASKED_INT(Joaat(statName), &value, bitIndex, 1, -1);
+		return value != 0;
+	}
+
+	int GetMaskedInt(std::string statName, int bitIndex, int bitSize)
+	{
+		int value{};
+		ConvertMPX(statName);
+		STATS::STAT_GET_MASKED_INT(Joaat(statName), &value, bitIndex, bitSize, -1);
+		return value;
+	}
+
+
+	void Stats::SetMaskedAll(Hash hash, uint64_t value)
+	{
+		uint64_t uint64_value = value;
+		int part0 = uint64_value & 0xFFFFu;
+		int part1 = (uint64_value >> 16) & 0xFFFFu;
+		int part2 = (uint64_value >> 32) & 0xFFFFu;
+		int part3 = (uint64_value >> 48) & 0xFFFFu;
+		// The second input parameter is of type int. Using -1 will cause the entire data to overflow
+		//so you have to split the 64-bit data into 4 parts to write it.
+		STATS::STAT_SET_MASKED_INT(hash, part0, 0, 16, true);  //bit0-bit15
+		STATS::STAT_SET_MASKED_INT(hash, part1, 16, 16, true); //bit16-bit31
+		STATS::STAT_SET_MASKED_INT(hash, part2, 32, 16, true); //bit32-bit47
+		STATS::STAT_SET_MASKED_INT(hash, part3, 48, 16, true); //bit48-bit63
+	}
+
+	void Stats::SetMaskedAll(std::string statName, uint64_t value)
+	{
+		ConvertMPX(statName);
+		uint64_t uint64_value = value;
+		int part0 = uint64_value & 0xFFFFu;
+		int part1 = (uint64_value >> 16) & 0xFFFFu;
+		int part2 = (uint64_value >> 32) & 0xFFFFu;
+		int part3 = (uint64_value >> 48) & 0xFFFFu;
+		
+		auto hash = Joaat(statName);
+		STATS::STAT_SET_MASKED_INT(hash, part0, 0, 16, true);  //bit0-bit15
+		STATS::STAT_SET_MASKED_INT(hash, part1, 16, 16, true); //bit16-bit31
+		STATS::STAT_SET_MASKED_INT(hash, part2, 32, 16, true); //bit32-bit47
+		STATS::STAT_SET_MASKED_INT(hash, part3, 48, 16, true); //bit48-bit63
+	}
+
+	uint64_t GetMaskedAll(Hash hash, int playerindex)
+	{
+		int part0 = 0, part1 = 0, part2 = 0, part3 = 0;
+		STATS::STAT_GET_MASKED_INT(hash, &part0, 0, 16, playerindex);
+		STATS::STAT_GET_MASKED_INT(hash, &part1, 16, 16, playerindex);
+		STATS::STAT_GET_MASKED_INT(hash, &part2, 32, 16, playerindex);
+		STATS::STAT_GET_MASKED_INT(hash, &part3, 48, 16, playerindex);
+		uint64_t value = (static_cast<uint64_t>(part3) << 48) | (static_cast<uint64_t>(part2) << 32) | (static_cast<uint64_t>(part1) << 16) | part0;
+		return value;
+	}
+
+	uint64_t GetMaskedAll(std::string statName, int playerindex)
+	{
+		Hash hash = Joaat(statName);
+		int part0 = 0, part1 = 0, part2 = 0, part3 = 0;
+		STATS::STAT_GET_MASKED_INT(hash, &part0, 0, 16, playerindex);
+		STATS::STAT_GET_MASKED_INT(hash, &part1, 16, 16, playerindex);
+		STATS::STAT_GET_MASKED_INT(hash, &part2, 32, 16, playerindex);
+		STATS::STAT_GET_MASKED_INT(hash, &part3, 48, 16, playerindex);
+		uint64_t value = (static_cast<uint64_t>(part3) << 48) | (static_cast<uint64_t>(part2) << 32) | (static_cast<uint64_t>(part1) << 16) | part0;
+		return value;
+	}
+
+}

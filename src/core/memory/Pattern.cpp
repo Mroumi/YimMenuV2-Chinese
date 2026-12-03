@@ -1,1 +1,62 @@
-I2luY2x1ZGUgIlBhdHRlcm4uaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCXN0YXRpYyBpbmxpbmUgY29uc3RleHByIHN0ZDo6b3B0aW9uYWw8dWludDhfdD4gVG9IZXgoY2hhciBjb25zdCBjKQ0KCXsNCgkJc3dpdGNoIChjKQ0KCQl7DQoJCWNhc2UgJzAnOiByZXR1cm4gc3RhdGljX2Nhc3Q8dWludDhfdD4oMHgwKTsNCgkJY2FzZSAnMSc6IHJldHVybiBzdGF0aWNfY2FzdDx1aW50OF90PigweDEpOw0KCQljYXNlICcyJzogcmV0dXJuIHN0YXRpY19jYXN0PHVpbnQ4X3Q+KDB4Mik7DQoJCWNhc2UgJzMnOiByZXR1cm4gc3RhdGljX2Nhc3Q8dWludDhfdD4oMHgzKTsNCgkJY2FzZSAnNCc6IHJldHVybiBzdGF0aWNfY2FzdDx1aW50OF90PigweDQpOw0KCQljYXNlICc1JzogcmV0dXJuIHN0YXRpY19jYXN0PHVpbnQ4X3Q+KDB4NSk7DQoJCWNhc2UgJzYnOiByZXR1cm4gc3RhdGljX2Nhc3Q8dWludDhfdD4oMHg2KTsNCgkJY2FzZSAnNyc6IHJldHVybiBzdGF0aWNfY2FzdDx1aW50OF90PigweDcpOw0KCQljYXNlICc4JzogcmV0dXJuIHN0YXRpY19jYXN0PHVpbnQ4X3Q+KDB4OCk7DQoJCWNhc2UgJzknOiByZXR1cm4gc3RhdGljX2Nhc3Q8dWludDhfdD4oMHg5KTsNCgkJY2FzZSAnYSc6IHJldHVybiBzdGF0aWNfY2FzdDx1aW50OF90PigweGEpOw0KCQljYXNlICdiJzogcmV0dXJuIHN0YXRpY19jYXN0PHVpbnQ4X3Q+KDB4Yik7DQoJCWNhc2UgJ2MnOiByZXR1cm4gc3RhdGljX2Nhc3Q8dWludDhfdD4oMHhjKTsNCgkJY2FzZSAnZCc6IHJldHVybiBzdGF0aWNfY2FzdDx1aW50OF90PigweGQpOw0KCQljYXNlICdlJzogcmV0dXJuIHN0YXRpY19jYXN0PHVpbnQ4X3Q+KDB4ZSk7DQoJCWNhc2UgJ2YnOiByZXR1cm4gc3RhdGljX2Nhc3Q8dWludDhfdD4oMHhmKTsNCgkJY2FzZSAnQSc6IHJldHVybiBzdGF0aWNfY2FzdDx1aW50OF90PigweEEpOw0KCQljYXNlICdCJzogcmV0dXJuIHN0YXRpY19jYXN0PHVpbnQ4X3Q+KDB4Qik7DQoJCWNhc2UgJ0MnOiByZXR1cm4gc3RhdGljX2Nhc3Q8dWludDhfdD4oMHhDKTsNCgkJY2FzZSAnRCc6IHJldHVybiBzdGF0aWNfY2FzdDx1aW50OF90PigweEQpOw0KCQljYXNlICdFJzogcmV0dXJuIHN0YXRpY19jYXN0PHVpbnQ4X3Q+KDB4RSk7DQoJCWNhc2UgJ0YnOiByZXR1cm4gc3RhdGljX2Nhc3Q8dWludDhfdD4oMHhGKTsNCgkJZGVmYXVsdDogcmV0dXJuIHN0ZDo6bnVsbG9wdDsNCgkJfQ0KCX0NCg0KCVNpbXBsZVBhdHRlcm46OlNpbXBsZVBhdHRlcm4oc3RkOjpzdHJpbmdfdmlldyBpZGFfc2lnKQ0KCXsNCgkJY29uc3QgYXV0byBzaXplX21pbnVzX29uZSA9IGlkYV9zaWcuc2l6ZSgpIC0gMTsNCgkJbV9CeXRlcy5yZXNlcnZlKHNpemVfbWludXNfb25lIC8gMik7DQoJCWZvciAoc2l6ZV90IGkgPSAwOyBpIDwgc2l6ZV9taW51c19vbmU7ICsraSkNCgkJew0KCQkJaWYgKGlkYV9zaWdbaV0gPT0gJyAnKQ0KCQkJCWNvbnRpbnVlOw0KCQkJaWYgKGlkYV9zaWdbaV0gIT0gJz8nKQ0KCQkJew0KCQkJCWF1dG8gYzEgPSBUb0hleChpZGFfc2lnW2ldKTsNCgkJCQlhdXRvIGMyID0gVG9IZXgoaWRhX3NpZ1tpICsgMV0pOw0KCQkJCWlmIChjMSAmJiBjMikNCgkJCQl7DQoJCQkJCW1fQnl0ZXMuZW1wbGFjZV9iYWNrKHN0YXRpY19jYXN0PHVpbnQ4X3Q+KCgqYzEgKiAweDEwKSArICpjMikpOw0KCQkJCQlpKys7DQoJCQkJfQ0KCQkJfQ0KCQkJZWxzZQ0KCQkJew0KCQkJCW1fQnl0ZXMucHVzaF9iYWNrKHt9KTsNCgkJCQlpZiAoaWRhX3NpZ1tpICsgMV0gPT0gJz8nKQ0KCQkJCQlpKys7DQoJCQl9DQoJCX0NCgl9DQoNCn0=
+#include "Pattern.hpp"
+
+namespace YimMenu
+{
+	static inline constexpr std::optional<uint8_t> ToHex(char const c)
+	{
+		switch (c)
+		{
+		case '0': return static_cast<uint8_t>(0x0);
+		case '1': return static_cast<uint8_t>(0x1);
+		case '2': return static_cast<uint8_t>(0x2);
+		case '3': return static_cast<uint8_t>(0x3);
+		case '4': return static_cast<uint8_t>(0x4);
+		case '5': return static_cast<uint8_t>(0x5);
+		case '6': return static_cast<uint8_t>(0x6);
+		case '7': return static_cast<uint8_t>(0x7);
+		case '8': return static_cast<uint8_t>(0x8);
+		case '9': return static_cast<uint8_t>(0x9);
+		case 'a': return static_cast<uint8_t>(0xa);
+		case 'b': return static_cast<uint8_t>(0xb);
+		case 'c': return static_cast<uint8_t>(0xc);
+		case 'd': return static_cast<uint8_t>(0xd);
+		case 'e': return static_cast<uint8_t>(0xe);
+		case 'f': return static_cast<uint8_t>(0xf);
+		case 'A': return static_cast<uint8_t>(0xA);
+		case 'B': return static_cast<uint8_t>(0xB);
+		case 'C': return static_cast<uint8_t>(0xC);
+		case 'D': return static_cast<uint8_t>(0xD);
+		case 'E': return static_cast<uint8_t>(0xE);
+		case 'F': return static_cast<uint8_t>(0xF);
+		default: return std::nullopt;
+		}
+	}
+
+	SimplePattern::SimplePattern(std::string_view ida_sig)
+	{
+		const auto size_minus_one = ida_sig.size() - 1;
+		m_Bytes.reserve(size_minus_one / 2);
+		for (size_t i = 0; i < size_minus_one; ++i)
+		{
+			if (ida_sig[i] == ' ')
+				continue;
+			if (ida_sig[i] != '?')
+			{
+				auto c1 = ToHex(ida_sig[i]);
+				auto c2 = ToHex(ida_sig[i + 1]);
+				if (c1 && c2)
+				{
+					m_Bytes.emplace_back(static_cast<uint8_t>((*c1 * 0x10) + *c2));
+					i++;
+				}
+			}
+			else
+			{
+				m_Bytes.push_back({});
+				if (ida_sig[i + 1] == '?')
+					i++;
+			}
+		}
+	}
+
+}

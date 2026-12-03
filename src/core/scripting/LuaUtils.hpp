@@ -1,1 +1,208 @@
-I2luY2x1ZGUgImx1YS5ocHAiDQojaW5jbHVkZSAiY29yZS91dGlsL0pvYWF0LmhwcCINCiN1bmRlZiBHZXRPYmplY3QgLy8gYW5vdGhlciBkdW1iIFdpbmRvd3MuaCBkZWZpbml0aW9uDQoNCm5hbWVzcGFjZSBZaW1NZW51OjpMdWENCnsNCgl0ZW1wbGF0ZTx0eXBlbmFtZSBUPg0KCWNsYXNzIE1ldGF0YWJsZQ0KCXsNCglwdWJsaWM6DQoJCXN0cnVjdCBTdWJjbGFzcw0KCQl7DQoJCQlpbnQgbV9JbmRleDsNCgkJCXN0ZDo6c2l6ZV90IG1fQWxpZ25tZW50Ow0KCQl9Ow0KDQoJcHJpdmF0ZToNCgkJaW5saW5lIHN0YXRpYyBpbnQgbV9JbmRleDsNCgkJaW5saW5lIHN0YXRpYyBzdGQ6OnZlY3RvcjxTdWJjbGFzcz4gbV9TdWJjbGFzc2VzOw0KDQoJcHVibGljOg0KCQlzdGF0aWMgaW5saW5lIHZvaWQgUmVnaXN0ZXIobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbV9JbmRleCA9IGx1YUxfcmVmKHN0YXRlLCBMVUFfUkVHSVNUUllJTkRFWCk7DQoJCX0NCg0KCQlzdGF0aWMgaW5saW5lIGludCBHZXQoKQ0KCQl7DQoJCQlyZXR1cm4gbV9JbmRleDsNCgkJfQ0KDQoJCXN0YXRpYyBpbmxpbmUgY29uc3Qgc3RkOjp2ZWN0b3I8U3ViY2xhc3M+JiBHZXRTdWJjbGFzc2VzKCkNCgkJew0KCQkJcmV0dXJuIG1fU3ViY2xhc3NlczsNCgkJfQ0KDQoJCXRlbXBsYXRlPHR5cGVuYW1lIFQyPg0KCQlzdGF0aWMgaW5saW5lIHZvaWQgQWRkU3ViY2xhc3MoKQ0KCQl7DQoJCQltX1N1YmNsYXNzZXMucHVzaF9iYWNrKHtNZXRhdGFibGU8VDI+OjpHZXQoKSwgYWxpZ25vZihUMil9KTsNCgkJfQ0KCX07DQoNCgl0ZW1wbGF0ZTx0eXBlbmFtZSBUPg0KCWlubGluZSBUJiBHZXRBbGlnbmVkT2JqZWN0KGx1YV9TdGF0ZSogc3RhdGUsIGludCBpZHgsIHZvaWQqIGRhdGEsIHN0ZDo6c2l6ZV90IGFsaWdubWVudCkNCgl7DQoJCWF1dG8gc2l6ZSA9IGx1YV9vYmpsZW4oc3RhdGUsIGlkeCk7DQoJCWlmICghc3RkOjphbGlnbihhbGlnbm1lbnQsIHNpemVvZihUKSwgZGF0YSwgc2l6ZSkpDQoJCQlsdWFMX2FyZ2Vycm9yKHN0YXRlLCBpZHgsICJ1c2VyZGF0YSBpcyB0b28gc21hbGwgZm9yIHRoZSBvYmplY3QiKTsNCgkJcmV0dXJuICpzdGF0aWNfY2FzdDxUKj4oZGF0YSk7DQoJfQ0KDQoJLy8gVHJpZXMgdG8gZ2V0IHRoZSB1c2VyZGF0YSBvciBlcnJvcnMgb3V0DQoJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCglpbmxpbmUgVCYgR2V0T2JqZWN0KGx1YV9TdGF0ZSogc3RhdGUsIGludCBpZHgpDQoJew0KCQlhdXRvIGRhdGEgPSBsdWFfdG91c2VyZGF0YShzdGF0ZSwgaWR4KTsNCgkJaWYgKCFkYXRhKQ0KCQkJbHVhTF9hcmdlcnJvcihzdGF0ZSwgaWR4LCAiY2Fubm90IGdldCB1c2VyZGF0YSBhdCB0aGlzIGluZGV4Iik7DQoNCgkJaWYgKCFsdWFfZ2V0bWV0YXRhYmxlKHN0YXRlLCBpZHgpKQ0KCQkJbHVhTF9hcmdlcnJvcihzdGF0ZSwgaWR4LCAiY2Fubm90IGdldCBtZXRhdGFibGUgZm9yIHRoZSB1c2VyZGF0YSBhdCB0aGlzIGluZGV4Iik7DQoNCgkJbHVhX3Jhd2dldGkoc3RhdGUsIExVQV9SRUdJU1RSWUlOREVYLCBNZXRhdGFibGU8VD46OkdldCgpKTsNCgkJYXV0byBlcXVhbHMgPSBsdWFfcmF3ZXF1YWwoc3RhdGUsIC0xLCAtMik7DQoJCWx1YV9wb3Aoc3RhdGUsIDEpOw0KDQoJCWlmIChlcXVhbHMpDQoJCXsNCgkJCWx1YV9wb3Aoc3RhdGUsIDEpOw0KCQkJcmV0dXJuIEdldEFsaWduZWRPYmplY3Q8VD4oc3RhdGUsIGlkeCwgZGF0YSwgYWxpZ25vZihUKSk7DQoJCX0NCg0KCQljb25zdCBhdXRvJiBzdWJjbGFzc2VzID0gTWV0YXRhYmxlPFQ+OjpHZXRTdWJjbGFzc2VzKCk7DQoJCWlmICghZXF1YWxzICYmIHN1YmNsYXNzZXMuc2l6ZSgpKQ0KCQl7DQoJCQlmb3IgKGNvbnN0IGF1dG8mIHN1YmNsYXNzIDogc3ViY2xhc3NlcykNCgkJCXsNCgkJCQlsdWFfcmF3Z2V0aShzdGF0ZSwgTFVBX1JFR0lTVFJZSU5ERVgsIHN1YmNsYXNzLm1fSW5kZXgpOw0KCQkJCWF1dG8gZXF1YWxzID0gbHVhX3Jhd2VxdWFsKHN0YXRlLCAtMSwgLTIpOw0KCQkJCWx1YV9wb3Aoc3RhdGUsIDEpOw0KDQoJCQkJaWYgKGVxdWFscykNCgkJCQl7DQoJCQkJCWx1YV9wb3Aoc3RhdGUsIDEpOw0KCQkJCQlyZXR1cm4gR2V0QWxpZ25lZE9iamVjdDxUPihzdGF0ZSwgaWR4LCBkYXRhLCBzdWJjbGFzcy5tX0FsaWdubWVudCk7DQoJCQkJfQ0KCQkJfQ0KCQl9DQoNCgkJbHVhX3BvcChzdGF0ZSwgMSk7DQoJCWx1YUxfYXJnZXJyb3Ioc3RhdGUsIGlkeCwgInRoZSBtZXRhdGFibGUgZm9yIHRoaXMgdXNlcmRhdGEgYXQgdGhpcyBpbmRleCBpcyBpbmNvcnJlY3QiKTsNCgkJc3RkOjp1bnJlYWNoYWJsZSgpOw0KCX0NCg0KCWlubGluZSB2b2lkIFNldEZ1bmN0aW9uKGx1YV9TdGF0ZSogc3RhdGUsIGx1YV9DRnVuY3Rpb24gZnVuYywgY29uc3QgY2hhciogbmFtZSkNCgl7DQoJCWx1YV9wdXNoY2Z1bmN0aW9uKHN0YXRlLCBmdW5jKTsNCgkJbHVhX3NldGZpZWxkKHN0YXRlLCAtMiwgbmFtZSk7DQoJfQ0KDQoJc3RhdGljIGludCBDYXB0dXJlRnVuY3Rpb24obHVhX1N0YXRlKiBzdGF0ZSwgaW50IGlkeCwgYm9vbCByZXF1aXJlZCkNCgl7DQoJCWlmIChsdWFfaXNub25lb3JuaWwoc3RhdGUsIGlkeCkpDQoJCXsNCgkJCWlmIChyZXF1aXJlZCkNCgkJCQlsdWFMX2FyZ2Vycm9yKHN0YXRlLCBpZHgsICJleHBlY3RlZCBhIGZ1bmN0aW9uIik7DQoJCQlyZXR1cm4gTFVBX05PUkVGOw0KCQl9DQoJCWx1YUxfY2hlY2t0eXBlKHN0YXRlLCBpZHgsIExVQV9URlVOQ1RJT04pOw0KCQlsdWFfcHVzaHZhbHVlKHN0YXRlLCBpZHgpOw0KCQlyZXR1cm4gbHVhTF9yZWYoc3RhdGUsIExVQV9SRUdJU1RSWUlOREVYKTsNCgl9DQoNCglzdHJ1Y3QgRW51bUVudHJ5DQoJew0KCQljb25zdCBjaGFyKiBuYW1lOw0KCQlpbnQgdmFsdWU7DQoJfTsNCg0KCWlubGluZSB2b2lkIFJlZ2lzdGVyRW51bShsdWFfU3RhdGUqIHN0YXRlLCBjb25zdCBjaGFyKiB0YWJsZV9uYW1lLCBjb25zdCBFbnVtRW50cnkqIGVudHJpZXMsIHNpemVfdCBjb3VudCkNCgl7DQoJCWx1YV9uZXd0YWJsZShzdGF0ZSk7DQoJCWZvciAoc2l6ZV90IGkgPSAwOyBpIDwgY291bnQ7IGkrKykNCgkJew0KCQkJbHVhX3B1c2hpbnRlZ2VyKHN0YXRlLCBlbnRyaWVzW2ldLnZhbHVlKTsNCgkJCWx1YV9zZXRmaWVsZChzdGF0ZSwgLTIsIGVudHJpZXNbaV0ubmFtZSk7DQoJCX0NCgkJbHVhX3NldGdsb2JhbChzdGF0ZSwgdGFibGVfbmFtZSk7DQoJfQ0KDQoJLy8gVGhpcyBpcyBhIHRlcnJpYmxlIGhhY2sNCgl0ZW1wbGF0ZTxsdWFfQ0Z1bmN0aW9uIGFjdHVhbF9mdW5jPg0KCWlubGluZSBpbnQgRHJvcFNlbGYobHVhX1N0YXRlKiBzdGF0ZSkNCgl7DQoJCWx1YV9yZW1vdmUoc3RhdGUsIDEpOw0KCQlyZXR1cm4gYWN0dWFsX2Z1bmMoc3RhdGUpOw0KCX0NCg0KCS8vIFJlcXVpcmVzIHlvdXIgdGFibGUgdG8gYmUgYXQgdGhlIHRvcCBvZiBzdGFjaw0KCS8vIENyZWF0ZXMgYSBtZXRhdGFibGUgZm9yIHRoZSB0YWJsZSwgd2hpY2ggbWlnaHQgbm90IGRlc2lyYWJsZQ0KCXRlbXBsYXRlPGx1YV9DRnVuY3Rpb24gY3Rvcj4NCglpbmxpbmUgdm9pZCBTZXRDb25zdHJ1Y3RvcihsdWFfU3RhdGUqIHN0YXRlKQ0KCXsNCgkJU2V0RnVuY3Rpb24oc3RhdGUsIGN0b3IsICJuZXciKTsNCg0KCQlsdWFfbmV3dGFibGUoc3RhdGUpOw0KCQlTZXRGdW5jdGlvbihzdGF0ZSwgRHJvcFNlbGY8Y3Rvcj4sICJfX2NhbGwiKTsNCgkJbHVhX3NldG1ldGF0YWJsZShzdGF0ZSwgLTIpOw0KCX0NCg0KCS8vIENyZWF0ZXMgYW4gb2JqZWN0IGFuZCBwdXNoZXMgaXQgb24gdGhlIHN0YWNrDQoJdGVtcGxhdGU8dHlwZW5hbWUgVCwgY2xhc3MuLi4gQXJncz4NCglpbmxpbmUgVCogQ3JlYXRlT2JqZWN0KGx1YV9TdGF0ZSogc3RhdGUsIEFyZ3MmJi4uLiBhcmdzKQ0KCXsNCgkJYXV0byBzaXplID0gc2l6ZW9mKFQpICsgYWxpZ25vZihUKSAtIDE7DQoJCXZvaWQqIGRhdGEgPSBsdWFfbmV3dXNlcmRhdGEoc3RhdGUsIHNpemUpOw0KCQlzdGQ6OmFsaWduKGFsaWdub2YoVCksIHNpemVvZihUKSwgZGF0YSwgc2l6ZSk7DQoJCWF1dG8gb2JqZWN0ID0gbmV3IChkYXRhKSBUKHN0ZDo6Zm9yd2FyZDxBcmdzPihhcmdzKS4uLik7DQoJCWx1YV9yYXdnZXRpKHN0YXRlLCBMVUFfUkVHSVNUUllJTkRFWCwgTWV0YXRhYmxlPFQ+OjpHZXQoKSk7DQoJCWx1YV9zZXRtZXRhdGFibGUoc3RhdGUsIC0yKTsNCgkJcmV0dXJuIG9iamVjdDsNCgl9DQoNCgkvLyBDb3BpZXMgYW4gZXhpc3Rpbmcgb2JqZWN0IGFuZCBwdXNoZXMgaXQgb24gdGhlIHN0YWNrDQoJLy8gQSBjb3B5IGN0b3IgbXVzdCBiZSBkZWZpbmVkIG9yIHNvbWV0aGluZyBsaWtlIHRoYXQNCgl0ZW1wbGF0ZTx0eXBlbmFtZSBULCBjbGFzcy4uLiBBcmdzPg0KCWlubGluZSBUKiBDb3B5T2JqZWN0KGx1YV9TdGF0ZSogc3RhdGUsIGNvbnN0IFQmIGV4aXN0aW5nKQ0KCXsNCgkJcmV0dXJuIENyZWF0ZU9iamVjdDxUPihzdGF0ZSwgZXhpc3RpbmcpOw0KCX0NCg0KCXRlbXBsYXRlPHR5cGVuYW1lIFQsIHR5cGVuYW1lIFU+DQoJc3RhdGljIFQqIFB1c2hPYmplY3QobHVhX1N0YXRlKiBzdGF0ZSwgVSYmIHNvdXJjZSkNCgl7DQoJCXJldHVybiBDcmVhdGVPYmplY3Q8VD4oc3RhdGUsIHN0ZDo6Zm9yd2FyZDxVPihzb3VyY2UpKTsNCgl9DQoNCgkvLyBNb3ZlcyBhbiBleGlzdGluZyBvYmplY3QgYW5kIHB1c2hlcyBpdCBvbiB0aGUgc3RhY2sNCgkvLyBBIG1vdmUgY3RvciBtdXN0IGJlIGRlZmluZWQgb3Igc29tZXRoaW5nIGxpa2UgdGhhdA0KCXRlbXBsYXRlPHR5cGVuYW1lIFQsIGNsYXNzLi4uIEFyZ3M+DQoJaW5saW5lIFQqIE1vdmVPYmplY3QobHVhX1N0YXRlKiBzdGF0ZSwgVCYmIGV4aXN0aW5nKQ0KCXsNCgkJcmV0dXJuIENyZWF0ZU9iamVjdDxUPihzdGF0ZSwgc3RkOjptb3ZlKGV4aXN0aW5nKSk7DQoJfQ0KDQoJaW5saW5lIHN0ZDo6dWludDMyX3QgR2V0SGFzaEFyZ3VtZW50KGx1YV9TdGF0ZSogc3RhdGUsIGludCBpbmRleCkNCgl7DQoJCWlmIChsdWFfdHlwZShzdGF0ZSwgaW5kZXgpID09IExVQV9UU1RSSU5HKQ0KCQkJcmV0dXJuIEpvYWF0KGx1YV90b3N0cmluZyhzdGF0ZSwgaW5kZXgpKTsNCgkJZWxzZQ0KCQkJcmV0dXJuIGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCBpbmRleCk7DQoJfQ0KDQoJLy8gbHVhTF9jaGVja3N0cmluZyBhdXRvbWF0aWNhbGx5IGNvbnZlcnRzIGludHMgaW50byBzdHJpbmdzLCB3aGljaCB3ZSBkb24ndCB3YW50DQoJaW5saW5lIGNvbnN0IGNoYXIqIENoZWNrU3RyaW5nU2FmZShsdWFfU3RhdGUqIHN0YXRlLCBpbnQgaW5kZXgsIHNpemVfdCogc2l6ZSA9IG51bGxwdHIpDQoJew0KCQlsdWFMX2NoZWNrdHlwZShzdGF0ZSwgaW5kZXgsIExVQV9UU1RSSU5HKTsNCgkJcmV0dXJuIGx1YV90b2xzdHJpbmcoc3RhdGUsIGluZGV4LCBzaXplKTsNCgl9DQoNCgkvLyBsdWEgZG9lc24ndCBldmVuIG9mZmVyIGEgY2hlY2sgZnVuY3Rpb24gZm9yIGJvb2xzDQoJaW5saW5lIGJvb2wgQ2hlY2tCb29sZWFuU2FmZShsdWFfU3RhdGUqIHN0YXRlLCBpbnQgaW5kZXgpDQoJew0KCQlsdWFMX2NoZWNrdHlwZShzdGF0ZSwgaW5kZXgsIExVQV9UQk9PTEVBTik7DQoJCXJldHVybiBsdWFfdG9ib29sZWFuKHN0YXRlLCBpbmRleCk7DQoJfQ0KfQ0K
+#include "lua.hpp"
+#include "core/util/Joaat.hpp"
+#undef GetObject // another dumb Windows.h definition
+
+namespace YimMenu::Lua
+{
+	template<typename T>
+	class Metatable
+	{
+	public:
+		struct Subclass
+		{
+			int m_Index;
+			std::size_t m_Alignment;
+		};
+
+	private:
+		inline static int m_Index;
+		inline static std::vector<Subclass> m_Subclasses;
+
+	public:
+		static inline void Register(lua_State* state)
+		{
+			m_Index = luaL_ref(state, LUA_REGISTRYINDEX);
+		}
+
+		static inline int Get()
+		{
+			return m_Index;
+		}
+
+		static inline const std::vector<Subclass>& GetSubclasses()
+		{
+			return m_Subclasses;
+		}
+
+		template<typename T2>
+		static inline void AddSubclass()
+		{
+			m_Subclasses.push_back({Metatable<T2>::Get(), alignof(T2)});
+		}
+	};
+
+	template<typename T>
+	inline T& GetAlignedObject(lua_State* state, int idx, void* data, std::size_t alignment)
+	{
+		auto size = lua_objlen(state, idx);
+		if (!std::align(alignment, sizeof(T), data, size))
+			luaL_argerror(state, idx, "userdata is too small for the object");
+		return *static_cast<T*>(data);
+	}
+
+	// Tries to get the userdata or errors out
+	template<typename T>
+	inline T& GetObject(lua_State* state, int idx)
+	{
+		auto data = lua_touserdata(state, idx);
+		if (!data)
+			luaL_argerror(state, idx, "cannot get userdata at this index");
+
+		if (!lua_getmetatable(state, idx))
+			luaL_argerror(state, idx, "cannot get metatable for the userdata at this index");
+
+		lua_rawgeti(state, LUA_REGISTRYINDEX, Metatable<T>::Get());
+		auto equals = lua_rawequal(state, -1, -2);
+		lua_pop(state, 1);
+
+		if (equals)
+		{
+			lua_pop(state, 1);
+			return GetAlignedObject<T>(state, idx, data, alignof(T));
+		}
+
+		const auto& subclasses = Metatable<T>::GetSubclasses();
+		if (!equals && subclasses.size())
+		{
+			for (const auto& subclass : subclasses)
+			{
+				lua_rawgeti(state, LUA_REGISTRYINDEX, subclass.m_Index);
+				auto equals = lua_rawequal(state, -1, -2);
+				lua_pop(state, 1);
+
+				if (equals)
+				{
+					lua_pop(state, 1);
+					return GetAlignedObject<T>(state, idx, data, subclass.m_Alignment);
+				}
+			}
+		}
+
+		lua_pop(state, 1);
+		luaL_argerror(state, idx, "the metatable for this userdata at this index is incorrect");
+		std::unreachable();
+	}
+
+	inline void SetFunction(lua_State* state, lua_CFunction func, const char* name)
+	{
+		lua_pushcfunction(state, func);
+		lua_setfield(state, -2, name);
+	}
+
+	static int CaptureFunction(lua_State* state, int idx, bool required)
+	{
+		if (lua_isnoneornil(state, idx))
+		{
+			if (required)
+				luaL_argerror(state, idx, "expected a function");
+			return LUA_NOREF;
+		}
+		luaL_checktype(state, idx, LUA_TFUNCTION);
+		lua_pushvalue(state, idx);
+		return luaL_ref(state, LUA_REGISTRYINDEX);
+	}
+
+	struct EnumEntry
+	{
+		const char* name;
+		int value;
+	};
+
+	inline void RegisterEnum(lua_State* state, const char* table_name, const EnumEntry* entries, size_t count)
+	{
+		lua_newtable(state);
+		for (size_t i = 0; i < count; i++)
+		{
+			lua_pushinteger(state, entries[i].value);
+			lua_setfield(state, -2, entries[i].name);
+		}
+		lua_setglobal(state, table_name);
+	}
+
+	// This is a terrible hack
+	template<lua_CFunction actual_func>
+	inline int DropSelf(lua_State* state)
+	{
+		lua_remove(state, 1);
+		return actual_func(state);
+	}
+
+	// Requires your table to be at the top of stack
+	// Creates a metatable for the table, which might not desirable
+	template<lua_CFunction ctor>
+	inline void SetConstructor(lua_State* state)
+	{
+		SetFunction(state, ctor, "new");
+
+		lua_newtable(state);
+		SetFunction(state, DropSelf<ctor>, "__call");
+		lua_setmetatable(state, -2);
+	}
+
+	// Creates an object and pushes it on the stack
+	template<typename T, class... Args>
+	inline T* CreateObject(lua_State* state, Args&&... args)
+	{
+		auto size = sizeof(T) + alignof(T) - 1;
+		void* data = lua_newuserdata(state, size);
+		std::align(alignof(T), sizeof(T), data, size);
+		auto object = new (data) T(std::forward<Args>(args)...);
+		lua_rawgeti(state, LUA_REGISTRYINDEX, Metatable<T>::Get());
+		lua_setmetatable(state, -2);
+		return object;
+	}
+
+	// Copies an existing object and pushes it on the stack
+	// A copy ctor must be defined or something like that
+	template<typename T, class... Args>
+	inline T* CopyObject(lua_State* state, const T& existing)
+	{
+		return CreateObject<T>(state, existing);
+	}
+
+	template<typename T, typename U>
+	static T* PushObject(lua_State* state, U&& source)
+	{
+		return CreateObject<T>(state, std::forward<U>(source));
+	}
+
+	// Moves an existing object and pushes it on the stack
+	// A move ctor must be defined or something like that
+	template<typename T, class... Args>
+	inline T* MoveObject(lua_State* state, T&& existing)
+	{
+		return CreateObject<T>(state, std::move(existing));
+	}
+
+	inline std::uint32_t GetHashArgument(lua_State* state, int index)
+	{
+		if (lua_type(state, index) == LUA_TSTRING)
+			return Joaat(lua_tostring(state, index));
+		else
+			return luaL_checkinteger(state, index);
+	}
+
+	// luaL_checkstring automatically converts ints into strings, which we don't want
+	inline const char* CheckStringSafe(lua_State* state, int index, size_t* size = nullptr)
+	{
+		luaL_checktype(state, index, LUA_TSTRING);
+		return lua_tolstring(state, index, size);
+	}
+
+	// lua doesn't even offer a check function for bools
+	inline bool CheckBooleanSafe(lua_State* state, int index)
+	{
+		luaL_checktype(state, index, LUA_TBOOLEAN);
+		return lua_toboolean(state, index);
+	}
+}

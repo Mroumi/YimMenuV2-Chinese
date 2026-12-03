@@ -1,1 +1,40 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS9tZW1vcnkvUGF0dGVybi5ocHAiDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3Mgc2NyUHJvZ3JhbTsNCn0NCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgljbGFzcyBTY3JpcHREYXRhDQoJew0KCQlzdGQ6OnVpbnQ4X3QqKiBtX0RhdGE7DQoJCXN0ZDo6dWludDMyX3QgbV9QYWdlczsNCgkJc3RkOjp1aW50MzJfdCBtX1NpemU7DQoJCWNvbnN0IGNoYXIqIG1fTmFtZTsNCg0KCXB1YmxpYzoNCgkJaW5saW5lIHN0ZDo6dWludDhfdCoqIEdldERhdGEoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gbV9EYXRhOw0KCQl9DQoNCgkJaW5saW5lIHN0ZDo6dWludDMyX3QgR2V0U2l6ZSgpIGNvbnN0DQoJCXsNCgkJCXJldHVybiBtX1NpemU7DQoJCX0NCg0KCQlpbmxpbmUgY29uc3QgY2hhciogR2V0TmFtZSgpIGNvbnN0DQoJCXsNCgkJCXJldHVybiBtX05hbWU7DQoJCX0NCg0KCQlTY3JpcHREYXRhKHJhZ2U6OnNjclByb2dyYW0qIHByb2dyYW0pOw0KCQl+U2NyaXB0RGF0YSgpOw0KDQoJCXN0YXRpYyB1aW50OF90KiBHZXRDb2RlTG9jYXRpb24oU2NyaXB0RGF0YSogZGF0YSwgaW50IGlkeCk7DQoJCXN0YXRpYyBzdGQ6Om9wdGlvbmFsPHVpbnQzMl90PiBHZXRDb2RlTG9jYXRpb25CeVBhdHRlcm4oU2NyaXB0RGF0YSogZGF0YSwgY29uc3QgU2ltcGxlUGF0dGVybiYgcGF0dGVybik7DQoJfTsNCn0=
+#pragma once
+#include "core/memory/Pattern.hpp"
+
+namespace rage
+{
+	class scrProgram;
+}
+
+namespace YimMenu
+{
+	class ScriptData
+	{
+		std::uint8_t** m_Data;
+		std::uint32_t m_Pages;
+		std::uint32_t m_Size;
+		const char* m_Name;
+
+	public:
+		inline std::uint8_t** GetData() const
+		{
+			return m_Data;
+		}
+
+		inline std::uint32_t GetSize() const
+		{
+			return m_Size;
+		}
+
+		inline const char* GetName() const
+		{
+			return m_Name;
+		}
+
+		ScriptData(rage::scrProgram* program);
+		~ScriptData();
+
+		static uint8_t* GetCodeLocation(ScriptData* data, int idx);
+		static std::optional<uint32_t> GetCodeLocationByPattern(ScriptData* data, const SimplePattern& pattern);
+	};
+}

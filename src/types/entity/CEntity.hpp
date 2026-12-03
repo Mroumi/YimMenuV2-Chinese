@@ -1,1 +1,46 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlICJmd0VudGl0eS5ocHAiDQoNCiNpbmNsdWRlIDxjc3RkaW50Pg0KDQpjbGFzcyBDRW50aXR5RHJhd0hhbmRsZXI7DQoNCmNsYXNzIENFbnRpdHkgOiBwdWJsaWMgcmFnZTo6ZndFbnRpdHkNCnsNCnB1YmxpYzoNCgl2aXJ0dWFsIHZvaWQqIF8weDEyMCgpID0gMDsgICAgICAgICAgICAvLyBpbXBsZW1lbnRlZCBvbmx5IGJ5IENQZWQNCgl2aXJ0dWFsIHZvaWQgVXBkYXRlUG9zaXRpb25JbXBsKCkgPSAwOyAvLyAweDEyOA0KCXZpcnR1YWwgdm9pZCBfMHgxMzAoKSA9IDA7DQoJdmlydHVhbCB2b2lkIF8weDEzOCh2b2lkKikgPSAwOw0KCXZpcnR1YWwgdm9pZCBfMHgxNDAoKSA9IDA7DQoJdmlydHVhbCB2b2lkIF8weDE0OChpbnQpID0gMDsNCgl2aXJ0dWFsIGJvb2wgXzB4MTUwKCkgPSAwOw0KCXZpcnR1YWwgQ0VudGl0eURyYXdIYW5kbGVyKiBDcmVhdGVEcmF3SGFuZGxlcigpID0gMDsgLy8gMHgxNTgNCgl2aXJ0dWFsIGludCBHZXRUeXBlRmxhZ3MoKSA9IDA7ICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MTYwDQoJdmlydHVhbCBpbnQgR2V0VHlwZUZsYWdzMigpID0gMDsgICAgICAgICAgICAgICAgICAgICAvLyAweDE2OA0KCXZpcnR1YWwgYm9vbCBfMHgxNzAoKSA9IDA7ICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gaW1wbGVtZW50ZWQgb25seSBieSBDUGlja3VwDQoJdmlydHVhbCBib29sIF8weDE3OCgpID0gMDsNCgl2aXJ0dWFsIHZvaWQgXzB4MTgwKGJvb2wpID0gMDsNCgl2aXJ0dWFsIGJvb2wgXzB4MTg4KCkgPSAwOw0KCXZpcnR1YWwgYm9vbCBfMHgxOTAoKSA9IDA7DQoJdmlydHVhbCB2b2lkIENsZWFyRGVjYWxzKCkgPSAwOyAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MTk4DQoJdmlydHVhbCB2b2lkIEdldE1vZGVsQm91bmRzKHJhZ2U6OmZ2ZWN0b3IzKiBib3VuZHMpID0gMDsgIC8vIDB4MUEwDQoJdmlydHVhbCB2b2lkIEdldE1vZGVsQm91bmRzMihyYWdlOjpmdmVjdG9yMyogYm91bmRzKSA9IDA7IC8vIDB4MUE4DQoJdmlydHVhbCBmbG9hdCBHZXRCb3VuZGluZ0JveFNpemUoKSA9IDA7ICAgICAgICAgICAgICAgICAgIC8vIDB4MUIwDQoJdmlydHVhbCBmbG9hdCBfMHgxQjgodm9pZCopID0gMDsNCgl2aXJ0dWFsIGZsb2F0IF8weDFDMCh2b2lkKikgPSAwOw0KCXZpcnR1YWwgcmFnZTo6ZnZlY3RvcjMqIF8weDFDOCgpID0gMDsNCgl2aXJ0dWFsIHJhZ2U6OmZ2ZWN0b3IzKiBHZXRDYW1lcmFPZmZzZXQoKSA9IDA7ICAgICAgICAgICAgICAgLy8gMHgxRDANCgl2aXJ0dWFsIHZvaWQgR2V0Q2FtZXJhQmFzZVBvc2l0aW9uKHJhZ2U6OmZ2ZWN0b3IzKiBwb3MpID0gMDsgLy8gMHgxRDgNCgl2aXJ0dWFsIGJvb2wgXzB4MUUwKCkgPSAwOw0KCXZpcnR1YWwgYm9vbCBVcGRhdGUoKSA9IDA7IC8vIDB4MUU4IGFsd2F5cyByZXR1cm5zIHRydWUNCgl2aXJ0dWFsIGJvb2wgXzB4MUYwKCkgPSAwOw0KCXZpcnR1YWwgdm9pZCBXYXJwKHJhZ2U6OmZ2ZWN0b3IzKiBwb3MsIGZsb2F0IGhlYWRpbmcsIGJvb2wpID0gMDsgLy8gMHgxRjgNCg0KCXVpbnQzMl90IG1fZmxhZ3NfMzsgLy8weDAwQzANCgl1aW50MzJfdCBtX2ZsYWdzXzQ7IC8vMHgwMEM0DQoJdWludDMyX3QgZHdvcmRDODsNCgl1aW50MzJfdCBkd29yZENDOw0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKENFbnRpdHkpID09IDB4RDApOw==
+#pragma once
+
+#include "fwEntity.hpp"
+
+#include <cstdint>
+
+class CEntityDrawHandler;
+
+class CEntity : public rage::fwEntity
+{
+public:
+	virtual void* _0x120() = 0;            // implemented only by CPed
+	virtual void UpdatePositionImpl() = 0; // 0x128
+	virtual void _0x130() = 0;
+	virtual void _0x138(void*) = 0;
+	virtual void _0x140() = 0;
+	virtual void _0x148(int) = 0;
+	virtual bool _0x150() = 0;
+	virtual CEntityDrawHandler* CreateDrawHandler() = 0; // 0x158
+	virtual int GetTypeFlags() = 0;                      // 0x160
+	virtual int GetTypeFlags2() = 0;                     // 0x168
+	virtual bool _0x170() = 0;                           // implemented only by CPickup
+	virtual bool _0x178() = 0;
+	virtual void _0x180(bool) = 0;
+	virtual bool _0x188() = 0;
+	virtual bool _0x190() = 0;
+	virtual void ClearDecals() = 0;                           // 0x198
+	virtual void GetModelBounds(rage::fvector3* bounds) = 0;  // 0x1A0
+	virtual void GetModelBounds2(rage::fvector3* bounds) = 0; // 0x1A8
+	virtual float GetBoundingBoxSize() = 0;                   // 0x1B0
+	virtual float _0x1B8(void*) = 0;
+	virtual float _0x1C0(void*) = 0;
+	virtual rage::fvector3* _0x1C8() = 0;
+	virtual rage::fvector3* GetCameraOffset() = 0;               // 0x1D0
+	virtual void GetCameraBasePosition(rage::fvector3* pos) = 0; // 0x1D8
+	virtual bool _0x1E0() = 0;
+	virtual bool Update() = 0; // 0x1E8 always returns true
+	virtual bool _0x1F0() = 0;
+	virtual void Warp(rage::fvector3* pos, float heading, bool) = 0; // 0x1F8
+
+	uint32_t m_flags_3; //0x00C0
+	uint32_t m_flags_4; //0x00C4
+	uint32_t dwordC8;
+	uint32_t dwordCC;
+};
+static_assert(sizeof(CEntity) == 0xD0);

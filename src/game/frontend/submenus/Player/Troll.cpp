@@ -1,1 +1,30 @@
-77u/I2luY2x1ZGUgIlRyb2xsLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpTdWJtZW51cwp7CglzdGQ6OnNoYXJlZF9wdHI8Q2F0ZWdvcnk+IEJ1aWxkVHJvbGxNZW51KCkKCXsKCQlhdXRvIG1lbnUgPSBzdGQ6Om1ha2Vfc2hhcmVkPENhdGVnb3J5Pigi5oG25pCeIik7CgoJCWF1dG8gZ2VuZXJhbCA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLluLjop4QiKTsKCQlhdXRvIGJvdW50eSA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLmgqzotY8iLCAxKTsKCQlhdXRvIHZlaGljbGUgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi6L295YW3Iik7CgoJCWdlbmVyYWwtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxQbGF5ZXJDb21tYW5kSXRlbT4oInNlbmRzZXh0Il9KKSk7CgkJZ2VuZXJhbC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPFBsYXllckNvbW1hbmRJdGVtPigic2VuZHBoYW50b21jYXIiX0opKTsKCQlnZW5lcmFsLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8UGxheWVyQ29tbWFuZEl0ZW0+KCJzZW5kZ29vY2giX0opKTsKCQlnZW5lcmFsLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8UGxheWVyQ29tbWFuZEl0ZW0+KCJnaXZld2VhcG9ucyJfSikpOwoKCQlib3VudHktPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxJbnRDb21tYW5kSXRlbT4oImJvdW50eWFtb3VudCJfSiwgIuaVsOmHjyIpKTsKCQlib3VudHktPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJhbm9ueW1vdXNib3VudHkiX0osICLljL/lkI0iKSk7CgkJYm91bnR5LT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8UGxheWVyQ29tbWFuZEl0ZW0+KCJzZXRib3VudHkiX0opKTsKCgkJdmVoaWNsZS0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPFBsYXllckNvbW1hbmRJdGVtPigiZGVsZXRldmVoIl9KKSk7CgoJCW1lbnUtPkFkZEl0ZW0oZ2VuZXJhbCk7CgkJbWVudS0+QWRkSXRlbShib3VudHkpOwoJCW1lbnUtPkFkZEl0ZW0odmVoaWNsZSk7CgoJCXJldHVybiBtZW51OwoJfQp9
+﻿#include "Troll.hpp"
+
+namespace YimMenu::Submenus
+{
+	std::shared_ptr<Category> BuildTrollMenu()
+	{
+		auto menu = std::make_shared<Category>("恶搞");
+
+		auto general = std::make_shared<Group>("常规");
+		auto bounty = std::make_shared<Group>("悬赏", 1);
+		auto vehicle = std::make_shared<Group>("载具");
+
+		general->AddItem(std::make_shared<PlayerCommandItem>("sendsext"_J));
+		general->AddItem(std::make_shared<PlayerCommandItem>("sendphantomcar"_J));
+		general->AddItem(std::make_shared<PlayerCommandItem>("sendgooch"_J));
+		general->AddItem(std::make_shared<PlayerCommandItem>("giveweapons"_J));
+
+		bounty->AddItem(std::make_shared<IntCommandItem>("bountyamount"_J, "数量"));
+		bounty->AddItem(std::make_shared<BoolCommandItem>("anonymousbounty"_J, "匿名"));
+		bounty->AddItem(std::make_shared<PlayerCommandItem>("setbounty"_J));
+
+		vehicle->AddItem(std::make_shared<PlayerCommandItem>("deleteveh"_J));
+
+		menu->AddItem(general);
+		menu->AddItem(bounty);
+		menu->AddItem(vehicle);
+
+		return menu;
+	}
+}

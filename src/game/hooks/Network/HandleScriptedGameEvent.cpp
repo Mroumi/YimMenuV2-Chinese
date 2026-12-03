@@ -1,1 +1,96 @@
-I2luY2x1ZGUgImdhbWUvYmFja2VuZC9TZWxmLmhwcCINCiNpbmNsdWRlICJnYW1lL2hvb2tzL0hvb2tzLmhwcCINCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL25ldEdhbWVFdmVudC5ocHAiDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L2dsb2JhbHMvR1BCRF9GTV8zLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvZ2xvYmFscy9HbG9iYWxQbGF5ZXJCRC5ocHAiDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L1NjcmlwdEV2ZW50LmhwcCINCiNpbmNsdWRlICJjb3JlL3NjcmlwdGluZy9MdWFNYW5hZ2VyLmhwcCINCiNpbmNsdWRlICJjb3JlL3NjcmlwdGluZy9MdWFVdGlscy5ocHAiDQojaW5jbHVkZSAiY29yZS91dGlsL0pvYWF0LmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okhvb2tzDQp7DQoJc3RhdGljIGJvb2wgQ2hlY2tMdWFTY3JpcHRzKFBsYXllciBwbGF5ZXIsIENTY3JpcHRlZEdhbWVFdmVudCYgZXZlbnQpDQoJew0KCQlyZXR1cm4gTHVhTWFuYWdlcjo6RGlzcGF0Y2hFdmVudChNZW51RXZlbnQ6OlNjcmlwdGVkR2FtZUV2ZW50UmVjZWl2ZWQsIFtwbGF5ZXIsICZldmVudF0obHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJTHVhOjpDcmVhdGVPYmplY3Q8WWltTWVudTo6UGxheWVyPihzdGF0ZSwgcGxheWVyKTsNCg0KCQkJbHVhX25ld3RhYmxlKHN0YXRlKTsNCgkJCWF1dG8gbGVuZ3RoID0gZXZlbnQubV9BcmdzU2l6ZSAvIDg7DQoJCQlmb3IgKGludCBpID0gMDsgaSA8IGxlbmd0aDsgaSsrKQ0KCQkJew0KCQkJCWx1YV9wdXNoaW50ZWdlcihzdGF0ZSwgaSA9PSAwID8gKHB0cmRpZmZfdCkoaW50KWV2ZW50Lm1fQXJnc1tpXSA6IGV2ZW50Lm1fQXJnc1tpXSk7DQoJCQkJbHVhX3Jhd3NldGkoc3RhdGUsIC0yLCBpICsgMSk7DQoJCQl9DQoNCgkJCXJldHVybiAyOw0KCQl9LCB0cnVlKTsNCgl9DQoNCglib29sIE5ldHdvcms6OkhhbmRsZVNjcmlwdGVkR2FtZUV2ZW50KFBsYXllciBwbGF5ZXIsIENTY3JpcHRlZEdhbWVFdmVudCYgZXZlbnQpDQoJew0KCQlpZiAoIUNoZWNrTHVhU2NyaXB0cyhwbGF5ZXIsIGV2ZW50KSkNCgkJCXJldHVybiBmYWxzZTsNCg0KCQlTQ1JJUFRfRVZFTlQqIHNjcmlwdF9ldmVudCA9IHJlaW50ZXJwcmV0X2Nhc3Q8U0NSSVBUX0VWRU5UKj4oZXZlbnQubV9BcmdzKTsNCg0KCQlzd2l0Y2ggKHN0YXRpY19jYXN0PFNjcmlwdEV2ZW50SW5kZXg+KHNjcmlwdF9ldmVudC0+R2V0RXZlbnRJbmRleCgpKSkNCgkJew0KCQljYXNlIFNjcmlwdEV2ZW50SW5kZXg6OkJvdW50eToNCgkJew0KCQkJU0NSSVBUX0VWRU5UX0JPVU5UWSogYm91bnR5ID0gc3RhdGljX2Nhc3Q8U0NSSVBUX0VWRU5UX0JPVU5UWSo+KHNjcmlwdF9ldmVudCk7DQoNCgkJCWlmIChldmVudC5tX0FyZ3NTaXplICE9IFNDUklQVF9FVkVOVF9CT1VOVFk6OkdldFNpemUoKSkNCgkJCXsNCgkJCQkvL3BsYXllci5BZGREZXRlY3Rpb24oKTsNCgkJCQlyZXR1cm4gZmFsc2U7DQoJCQl9DQoNCgkJCWlmIChib3VudHktPlRhcmdldCA9PSBTZWxmOjpHZXRQbGF5ZXIoKS5HZXRJZCgpKQ0KCQkJew0KCQkJCXJldHVybiBmYWxzZTsNCgkJCX0NCg0KCQkJYnJlYWs7DQoJCX0NCgkJY2FzZSBTY3JpcHRFdmVudEluZGV4OjpTZW5kVGV4dExhYmVsU01TOg0KCQl7DQoJCQkvL3BsYXllci5BZGREZXRlY3Rpb24oKTsNCgkJCXJldHVybiBmYWxzZTsNCgkJfQ0KCQljYXNlIFNjcmlwdEV2ZW50SW5kZXg6OkNlb0tpY2s6DQoJCXsNCgkJCWlmIChwbGF5ZXIuR2V0SWQoKSAhPSBHUEJEX0ZNXzM6OkdldCgpLT5FbnRyaWVzW1NlbGY6OkdldFBsYXllcigpLkdldElkKCldLkJvc3NHb29uLkJvc3MpDQoJCQl7DQoJCQkJcmV0dXJuIGZhbHNlOw0KCQkJfQ0KDQoJCQlicmVhazsNCgkJfQ0KCQljYXNlIFNjcmlwdEV2ZW50SW5kZXg6OkludGVyaW9yQ29udHJvbDoNCgkJew0KCQkJU0NSSVBUX0VWRU5UX1NFTkRfVE9fSU5URVJJT1IqIGludGVyaW9yX2NvbnRyb2wgPSBzdGF0aWNfY2FzdDxTQ1JJUFRfRVZFTlRfU0VORF9UT19JTlRFUklPUio+KHNjcmlwdF9ldmVudCk7DQoNCgkJCWlmIChpbnRlcmlvcl9jb250cm9sLT5JbnRlcmlvciA8IDAgfHwgaW50ZXJpb3JfY29udHJvbC0+SW50ZXJpb3IgPj0gc3RhdGljX2Nhc3Q8aW50PihlU2ltcGxlSW50ZXJpb3JJbmRleDo6U0lNUExFX0lOVEVSSU9SX01BWCkpIC8vIHRoZSB1cHBlciBib3VuZCB3aWxsIGNoYW5nZSBhZnRlciBhbiB1cGRhdGUNCgkJCXsNCgkJCQkvLyBudWxsIGZ1bmN0aW9uIGtpY2sNCgkJCQlyZXR1cm4gZmFsc2U7DQoJCQl9DQoNCgkJCWlmICghaW50ZXJpb3JfY29udHJvbC0+R29vbnNPbmx5KQ0KCQkJew0KCQkJCS8vIHNlbmQgdG8gaW50ZXJpb3INCgkJCQlyZXR1cm4gZmFsc2U7DQoJCQl9DQoNCgkJCWJyZWFrOw0KCQl9DQoJCWRlZmF1bHQ6DQoJCQlicmVhazsNCgkJfQ0KDQoJCXJldHVybiB0cnVlOw0KCX0NCn0=
+#include "game/backend/Self.hpp"
+#include "game/hooks/Hooks.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/network/netGameEvent.hpp"
+#include "types/script/globals/GPBD_FM_3.hpp"
+#include "types/script/globals/GlobalPlayerBD.hpp"
+#include "types/script/ScriptEvent.hpp"
+#include "core/scripting/LuaManager.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "core/util/Joaat.hpp"
+
+namespace YimMenu::Hooks
+{
+	static bool CheckLuaScripts(Player player, CScriptedGameEvent& event)
+	{
+		return LuaManager::DispatchEvent(MenuEvent::ScriptedGameEventReceived, [player, &event](lua_State* state)
+		{
+			Lua::CreateObject<YimMenu::Player>(state, player);
+
+			lua_newtable(state);
+			auto length = event.m_ArgsSize / 8;
+			for (int i = 0; i < length; i++)
+			{
+				lua_pushinteger(state, i == 0 ? (ptrdiff_t)(int)event.m_Args[i] : event.m_Args[i]);
+				lua_rawseti(state, -2, i + 1);
+			}
+
+			return 2;
+		}, true);
+	}
+
+	bool Network::HandleScriptedGameEvent(Player player, CScriptedGameEvent& event)
+	{
+		if (!CheckLuaScripts(player, event))
+			return false;
+
+		SCRIPT_EVENT* script_event = reinterpret_cast<SCRIPT_EVENT*>(event.m_Args);
+
+		switch (static_cast<ScriptEventIndex>(script_event->GetEventIndex()))
+		{
+		case ScriptEventIndex::Bounty:
+		{
+			SCRIPT_EVENT_BOUNTY* bounty = static_cast<SCRIPT_EVENT_BOUNTY*>(script_event);
+
+			if (event.m_ArgsSize != SCRIPT_EVENT_BOUNTY::GetSize())
+			{
+				//player.AddDetection();
+				return false;
+			}
+
+			if (bounty->Target == Self::GetPlayer().GetId())
+			{
+				return false;
+			}
+
+			break;
+		}
+		case ScriptEventIndex::SendTextLabelSMS:
+		{
+			//player.AddDetection();
+			return false;
+		}
+		case ScriptEventIndex::CeoKick:
+		{
+			if (player.GetId() != GPBD_FM_3::Get()->Entries[Self::GetPlayer().GetId()].BossGoon.Boss)
+			{
+				return false;
+			}
+
+			break;
+		}
+		case ScriptEventIndex::InteriorControl:
+		{
+			SCRIPT_EVENT_SEND_TO_INTERIOR* interior_control = static_cast<SCRIPT_EVENT_SEND_TO_INTERIOR*>(script_event);
+
+			if (interior_control->Interior < 0 || interior_control->Interior >= static_cast<int>(eSimpleInteriorIndex::SIMPLE_INTERIOR_MAX)) // the upper bound will change after an update
+			{
+				// null function kick
+				return false;
+			}
+
+			if (!interior_control->GoonsOnly)
+			{
+				// send to interior
+				return false;
+			}
+
+			break;
+		}
+		default:
+			break;
+		}
+
+		return true;
+	}
+}

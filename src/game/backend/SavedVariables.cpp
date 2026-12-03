@@ -1,1 +1,100 @@
-I2luY2x1ZGUgIlNhdmVkVmFyaWFibGVzLmhwcCINCg0KI2luY2x1ZGUgImNvcmUvZmlsZW1nci9GaWxlTWdyLmhwcCINCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiDQojaW5jbHVkZSAiZ2FtZS9ndGEvU2NyaXB0R2xvYmFsLmhwcCINCg0KI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9zY3JUaHJlYWQuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCXN0ZDo6dWludDMyX3QgU2F2ZWRWYXJpYWJsZUJhc2U6OkNhbGN1bGF0ZU9mZnNldCgpDQoJew0KCQlhdXRvIG9mZnNldCA9IGJhc2U7DQoNCgkJZm9yIChhdXRvJiBhcHBlbmRhZ2UgOiBhcHBlbmRhZ2VzKQ0KCQl7DQoJCQlpbnQgYWRkOw0KCQkJaWYgKGFwcGVuZGFnZS50eXBlID09IFZhcmlhYmxlQXBwZW5kYWdlOjpUeXBlOjpPRkZTRVQpDQoJCQkJYWRkID0gYXBwZW5kYWdlLm9mZnNldDsNCgkJCWVsc2UNCgkJCQlhZGQgPSBTZWxmOjpHZXRQbGF5ZXIoKS5HZXRJZCgpOw0KDQoJCQlpZiAoYXBwZW5kYWdlLnNpemUpDQoJCQkJb2Zmc2V0ICs9IDEgKyAoYWRkICogYXBwZW5kYWdlLnNpemUpOw0KCQkJZWxzZQ0KCQkJCW9mZnNldCArPSBhZGQ7DQoJCX0NCg0KCQlyZXR1cm4gb2Zmc2V0Ow0KCX0NCg0KCXZvaWQqIFNhdmVkTG9jYWw6OlJlYWQocmFnZTo6c2NyVGhyZWFkKiB0aHJlYWQpDQoJew0KCQlhdXRvIG9mZnNldCA9IENhbGN1bGF0ZU9mZnNldCgpOw0KDQoJCWlmICghdGhyZWFkKQ0KCQkJcmV0dXJuIG51bGxwdHI7DQoNCgkJaWYgKCF0aHJlYWQtPm1fU3RhY2spDQoJCQlyZXR1cm4gbnVsbHB0cjsNCg0KCQlpZiAodGhyZWFkLT5tX0NvbnRleHQubV9TdGFja1NpemUgPD0gb2Zmc2V0KQ0KCQkJcmV0dXJuIG51bGxwdHI7DQoNCgkJcmV0dXJuIHJlaW50ZXJwcmV0X2Nhc3Q8dm9pZCoqPih0aHJlYWQtPm1fU3RhY2spICsgb2Zmc2V0Ow0KCX0NCg0KCXZvaWQqIFNhdmVkR2xvYmFsOjpSZWFkKCkNCgl7DQoJCWF1dG8gZ2xvYmFsID0gU2NyaXB0R2xvYmFsKENhbGN1bGF0ZU9mZnNldCgpKTsNCg0KCQlpZiAoIWdsb2JhbC5DYW5BY2Nlc3MoKSkNCgkJCXJldHVybiBudWxscHRyOw0KDQoJCXJldHVybiBnbG9iYWwuQXM8dm9pZCo+KCk7DQoJfQ0KDQoJdm9pZCBTYXZlZFZhcmlhYmxlczo6SW5pdEltcGwoKQ0KCXsNCgkJaWYgKG1fSW5pdGlhbGl6ZWQpDQoJCQlyZXR1cm47DQoNCgkJbV9Jbml0aWFsaXplZCA9IHRydWU7DQoNCgkJbmxvaG1hbm46Ompzb24gdmFyc3t9Ow0KDQoJCWF1dG8gZmlsZSA9IEZpbGVNZ3I6OkdldFByb2plY3RGaWxlKCIuL3NhdmVkX3ZhcmlhYmxlcy5qc29uIik7DQoJCWlmIChmaWxlLkV4aXN0cygpKQ0KCQl7DQoJCQl0cnkNCgkJCXsNCgkJCQlzdGQ6Omlmc3RyZWFtIGlmZnN0cmVhbV9maWxlKGZpbGUuUGF0aCgpKTsNCgkJCQlpZmZzdHJlYW1fZmlsZSA+PiB2YXJzOw0KCQkJfQ0KCQkJY2F0Y2ggKHN0ZDo6ZXhjZXB0aW9uJiBlKQ0KCQkJew0KCQkJCUxPR0YoV0FSTklORywgIkZhaWxlZCB0byByZWFkIHZhcmlhYmxlcy5qc29uOiB7fSIsIGUud2hhdCgpKTsNCgkJCX0NCgkJfQ0KCQllbHNlDQoJCXsNCgkJCXJldHVybjsNCgkJfQ0KDQoJCW1fU2F2ZWRHbG9iYWxzID0gdmFyc1siZ2xvYmFscyJdOw0KCQltX1NhdmVkTG9jYWxzID0gdmFyc1sibG9jYWxzIl07DQoJfQ0KDQoJdm9pZCBTYXZlZFZhcmlhYmxlczo6U2F2ZUltcGwoKQ0KCXsNCgkJbmxvaG1hbm46Ompzb24gdmFyc3t9Ow0KDQoJCXZhcnNbImdsb2JhbHMiXSA9IG1fU2F2ZWRHbG9iYWxzOw0KCQl2YXJzWyJsb2NhbHMiXSA9IG1fU2F2ZWRMb2NhbHM7DQoJCWF1dG8gZmlsZSA9IEZpbGVNZ3I6OkdldFByb2plY3RGaWxlKCIuL3NhdmVkX3ZhcmlhYmxlcy5qc29uIik7DQoJCXN0ZDo6b2ZzdHJlYW0gb2Zmc3RyZWFtX2ZpbGUoZmlsZS5QYXRoKCksIHN0ZDo6aW9zOjpvdXQgfCBzdGQ6Omlvczo6dHJ1bmMpOw0KCQlvZmZzdHJlYW1fZmlsZSA8PCB2YXJzLmR1bXAoNCk7DQoJCW9mZnN0cmVhbV9maWxlLmNsb3NlKCk7DQoJfQ0KfQ==
+#include "SavedVariables.hpp"
+
+#include "core/filemgr/FileMgr.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/ScriptGlobal.hpp"
+
+#include "types/script/scrThread.hpp"
+
+namespace YimMenu
+{
+	std::uint32_t SavedVariableBase::CalculateOffset()
+	{
+		auto offset = base;
+
+		for (auto& appendage : appendages)
+		{
+			int add;
+			if (appendage.type == VariableAppendage::Type::OFFSET)
+				add = appendage.offset;
+			else
+				add = Self::GetPlayer().GetId();
+
+			if (appendage.size)
+				offset += 1 + (add * appendage.size);
+			else
+				offset += add;
+		}
+
+		return offset;
+	}
+
+	void* SavedLocal::Read(rage::scrThread* thread)
+	{
+		auto offset = CalculateOffset();
+
+		if (!thread)
+			return nullptr;
+
+		if (!thread->m_Stack)
+			return nullptr;
+
+		if (thread->m_Context.m_StackSize <= offset)
+			return nullptr;
+
+		return reinterpret_cast<void**>(thread->m_Stack) + offset;
+	}
+
+	void* SavedGlobal::Read()
+	{
+		auto global = ScriptGlobal(CalculateOffset());
+
+		if (!global.CanAccess())
+			return nullptr;
+
+		return global.As<void*>();
+	}
+
+	void SavedVariables::InitImpl()
+	{
+		if (m_Initialized)
+			return;
+
+		m_Initialized = true;
+
+		nlohmann::json vars{};
+
+		auto file = FileMgr::GetProjectFile("./saved_variables.json");
+		if (file.Exists())
+		{
+			try
+			{
+				std::ifstream iffstream_file(file.Path());
+				iffstream_file >> vars;
+			}
+			catch (std::exception& e)
+			{
+				LOGF(WARNING, "Failed to read variables.json: {}", e.what());
+			}
+		}
+		else
+		{
+			return;
+		}
+
+		m_SavedGlobals = vars["globals"];
+		m_SavedLocals = vars["locals"];
+	}
+
+	void SavedVariables::SaveImpl()
+	{
+		nlohmann::json vars{};
+
+		vars["globals"] = m_SavedGlobals;
+		vars["locals"] = m_SavedLocals;
+		auto file = FileMgr::GetProjectFile("./saved_variables.json");
+		std::ofstream offstream_file(file.Path(), std::ios::out | std::ios::trunc);
+		offstream_file << vars.dump(4);
+		offstream_file.close();
+	}
+}

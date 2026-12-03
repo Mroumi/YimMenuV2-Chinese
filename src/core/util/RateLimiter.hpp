@@ -1,1 +1,42 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y2hyb25vPg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCWNsYXNzIFJhdGVMaW1pdGVyDQoJew0KCQl1aW50MzJfdCBtX0F0dGVtcHRzQWxsb3dlZEluVGltZVBlcmlvZDsNCgkJc3RkOjpjaHJvbm86Om1pbGxpc2Vjb25kcyBtX1RpbWVQZXJpb2Q7DQoJCXN0ZDo6Y2hyb25vOjpzeXN0ZW1fY2xvY2s6OnRpbWVfcG9pbnQgbV9MYXN0RXZlbnRUaW1le307DQoJCXVpbnQzMl90IG1fTnVtQXR0ZW1wdHNBbGxvd2VkID0gMDsNCg0KCXB1YmxpYzoNCgkJUmF0ZUxpbWl0ZXIoc3RkOjpjaHJvbm86Om1pbGxpc2Vjb25kcyBwZXJpb2QsIHVpbnQzMl90IG51bUFsbG93ZWRBdHRlbXB0cykgOg0KCQkgICAgbV9BdHRlbXB0c0FsbG93ZWRJblRpbWVQZXJpb2QobnVtQWxsb3dlZEF0dGVtcHRzKSwNCgkJICAgIG1fVGltZVBlcmlvZChwZXJpb2QpDQoJCXsNCgkJfQ0KDQoJCS8vIFJldHVybnMgdHJ1ZSBpZiB0aGUgcmF0ZSBsaW1pdCBoYXMgYmVlbiBleGNlZWRlZA0KCQlib29sIFByb2Nlc3MoKQ0KCQl7DQoJCQlpZiAoc3RkOjpjaHJvbm86OnN5c3RlbV9jbG9jazo6bm93KCkgLSBtX0xhc3RFdmVudFRpbWUgPCBtX1RpbWVQZXJpb2QpDQoJCQl7DQoJCQkJaWYgKCsrbV9OdW1BdHRlbXB0c0FsbG93ZWQgPiBtX0F0dGVtcHRzQWxsb3dlZEluVGltZVBlcmlvZCkNCgkJCQkJcmV0dXJuIHRydWU7DQoJCQl9DQoJCQllbHNlDQoJCQl7DQoJCQkJbV9MYXN0RXZlbnRUaW1lID0gc3RkOjpjaHJvbm86OnN5c3RlbV9jbG9jazo6bm93KCk7DQoJCQkJbV9OdW1BdHRlbXB0c0FsbG93ZWQgPSAxOw0KCQkJfQ0KCQkJcmV0dXJuIGZhbHNlOw0KCQl9DQoNCgkJLy8gQ2hlY2sgaWYgdGhlIHJhdGUgbGltaXQgd2FzIGV4Y2VlZGVkIGJ5IHRoZSBsYXN0IHByb2Nlc3MoKSBjYWxsLiBVc2UgdGhpcyB0byBwcmV2ZW50IHRoZSBwbGF5ZXIgZnJvbSBiZWluZyBmbG9vZGVkIHdpdGggbm90aWZpY2F0aW9ucw0KCQlib29sIEV4Y2VlZGVkTGFzdFByb2Nlc3MoKQ0KCQl7DQoJCQlyZXR1cm4gKG1fTnVtQXR0ZW1wdHNBbGxvd2VkIC0gMSkgPT0gbV9BdHRlbXB0c0FsbG93ZWRJblRpbWVQZXJpb2Q7DQoJCX0NCgl9Ow0KfQ==
+#pragma once
+#include <chrono>
+
+namespace YimMenu
+{
+	class RateLimiter
+	{
+		uint32_t m_AttemptsAllowedInTimePeriod;
+		std::chrono::milliseconds m_TimePeriod;
+		std::chrono::system_clock::time_point m_LastEventTime{};
+		uint32_t m_NumAttemptsAllowed = 0;
+
+	public:
+		RateLimiter(std::chrono::milliseconds period, uint32_t numAllowedAttempts) :
+		    m_AttemptsAllowedInTimePeriod(numAllowedAttempts),
+		    m_TimePeriod(period)
+		{
+		}
+
+		// Returns true if the rate limit has been exceeded
+		bool Process()
+		{
+			if (std::chrono::system_clock::now() - m_LastEventTime < m_TimePeriod)
+			{
+				if (++m_NumAttemptsAllowed > m_AttemptsAllowedInTimePeriod)
+					return true;
+			}
+			else
+			{
+				m_LastEventTime = std::chrono::system_clock::now();
+				m_NumAttemptsAllowed = 1;
+			}
+			return false;
+		}
+
+		// Check if the rate limit was exceeded by the last process() call. Use this to prevent the player from being flooded with notifications
+		bool ExceededLastProcess()
+		{
+			return (m_NumAttemptsAllowed - 1) == m_AttemptsAllowedInTimePeriod;
+		}
+	};
+}

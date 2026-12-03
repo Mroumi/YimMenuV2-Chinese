@@ -1,1 +1,25 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9Qb29scy5ocHAiCgojaW5jbHVkZSA8Z2FtZS9ndGEvTmF0aXZlcy5ocHA+CgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgUGVkUmlvdE1vZGUgOiBwdWJsaWMgTG9vcGVkQ29tbWFuZAoJewoJCXVzaW5nIExvb3BlZENvbW1hbmQ6Okxvb3BlZENvbW1hbmQ7CgkJdmlydHVhbCB2b2lkIE9uVGljaygpIG92ZXJyaWRlCgkJewoJCQlNSVNDOjpTRVRfUklPVF9NT0RFX0VOQUJMRUQoVFJVRSk7CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25EaXNhYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCU1JU0M6OlNFVF9SSU9UX01PREVfRU5BQkxFRChGQUxTRSk7CgkJfQoJfTsKCglzdGF0aWMgUGVkUmlvdE1vZGUgX1BlZFJpb3RNb2RleyJQZWRSaW90TW9kZSIsICLmmrTkubHmqKHlvI8iLCAi5omA5pyJIE5QQyDkupLnm7jmlLvlh7vjgIIifTsKCn0=
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Pools.hpp"
+
+#include <game/gta/Natives.hpp>
+
+namespace YimMenu::Features
+{
+	class PedRiotMode : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+		virtual void OnTick() override
+		{
+			MISC::SET_RIOT_MODE_ENABLED(TRUE);
+		}
+
+		virtual void OnDisable() override
+		{
+			MISC::SET_RIOT_MODE_ENABLED(FALSE);
+		}
+	};
+
+	static PedRiotMode _PedRiotMode{"PedRiotMode", "暴乱模式", "所有 NPC 互相攻击。"};
+
+}

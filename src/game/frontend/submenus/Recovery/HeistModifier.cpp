@@ -1,1 +1,25 @@
-77u/I2luY2x1ZGUgIkhlaXN0TW9kaWZpZXIuaHBwIgojaW5jbHVkZSAiSGVpc3QvQXBhcnRtZW50SGVpc3QuaHBwIgojaW5jbHVkZSAiSGVpc3QvRGlhbW9uZENhc2lub0hlaXN0LmhwcCIKI2luY2x1ZGUgIkhlaXN0L0NheW9QZXJpY29IZWlzdC5ocHAiCiNpbmNsdWRlICJIZWlzdC9Eb29tc2RheUhlaXN0LmhwcCIKI2luY2x1ZGUgIkhlaXN0L0tvcnR6Q2VudGVySGVpc3QuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OlN1Ym1lbnVzCnsKCXN0ZDo6c2hhcmVkX3B0cjxDYXRlZ29yeT4gQnVpbGRIZWlzdE1vZGlmaWVyTWVudSgpCgl7CgkJYXV0byBtZW51ICAgICAgICA9IHN0ZDo6bWFrZV9zaGFyZWQ8Q2F0ZWdvcnk+KCLmiqLliqvku7vliqEiKTsKCQlhdXRvIGhlaXN0VGFiQmFyID0gc3RkOjptYWtlX3NoYXJlZDxUYWJCYXJJdGVtPigiSGVpc3QgTW9kaWZpZXIiKTsKCgkJaGVpc3RUYWJCYXItPkFkZEl0ZW0oUmVuZGVyQXBhcnRtZW50SGVpc3RNZW51KCkpOwoJCWhlaXN0VGFiQmFyLT5BZGRJdGVtKFJlbmRlckRpYW1vbmRDYXNpbm9IZWlzdE1lbnUoKSk7CgkJaGVpc3RUYWJCYXItPkFkZEl0ZW0oUmVuZGVyQ2F5b1Blcmljb0hlaXN0TWVudSgpKTsKCQloZWlzdFRhYkJhci0+QWRkSXRlbShSZW5kZXJEb29tc2RheUhlaXN0TWVudSgpKTsKCQloZWlzdFRhYkJhci0+QWRkSXRlbShSZW5kZXJLb3J0ekNlbnRlckhlaXN0TWVudSgpKTsKCgkJbWVudS0+QWRkSXRlbShzdGQ6Om1vdmUoaGVpc3RUYWJCYXIpKTsKCgkJcmV0dXJuIG1lbnU7Cgl9Cn0=
+﻿#include "HeistModifier.hpp"
+#include "Heist/ApartmentHeist.hpp"
+#include "Heist/DiamondCasinoHeist.hpp"
+#include "Heist/CayoPericoHeist.hpp"
+#include "Heist/DoomsdayHeist.hpp"
+#include "Heist/KortzCenterHeist.hpp"
+
+namespace YimMenu::Submenus
+{
+	std::shared_ptr<Category> BuildHeistModifierMenu()
+	{
+		auto menu        = std::make_shared<Category>("抢劫任务");
+		auto heistTabBar = std::make_shared<TabBarItem>("Heist Modifier");
+
+		heistTabBar->AddItem(RenderApartmentHeistMenu());
+		heistTabBar->AddItem(RenderDiamondCasinoHeistMenu());
+		heistTabBar->AddItem(RenderCayoPericoHeistMenu());
+		heistTabBar->AddItem(RenderDoomsdayHeistMenu());
+		heistTabBar->AddItem(RenderKortzCenterHeistMenu());
+
+		menu->AddItem(std::move(heistTabBar));
+
+		return menu;
+	}
+}

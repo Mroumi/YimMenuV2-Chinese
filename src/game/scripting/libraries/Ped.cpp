@@ -1,1 +1,264 @@
-I2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YUxpYnJhcnkuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVNjcmlwdC5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhVXRpbHMuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0xhdGVudEZ1bmN0aW9uLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9QZWQuaHBwIg0KI2luY2x1ZGUgIkVudGl0eS5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51OjpMdWENCnsNCgljbGFzcyBQZWQgOiBMdWFMaWJyYXJ5DQoJew0KCXB1YmxpYzoNCgkJdXNpbmcgTHVhTGlicmFyeTo6THVhTGlicmFyeTsNCg0KCQlzdGF0aWMgaW50IE5ldyhsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlDcmVhdGVPYmplY3Q8WWltTWVudTo6UGVkPihzdGF0ZSwgbHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDEpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBDcmVhdGUobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJQ29weU9iamVjdDxZaW1NZW51OjpQZWQ+KHN0YXRlLCBZaW1NZW51OjpQZWQ6OkNyZWF0ZShHZXRIYXNoQXJndW1lbnQoc3RhdGUsIDEpLCBHZXRPYmplY3Q8cmFnZTo6ZnZlY3RvcjM+KHN0YXRlLCAyKSwgbHVhX2dldHRvcChzdGF0ZSkgPj0gMyA/IGx1YUxfY2hlY2tudW1iZXIoc3RhdGUsIDMpIDogMC4wZikpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IEdldFZlaGljbGUobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJQ29weU9iamVjdDxZaW1NZW51OjpWZWhpY2xlPihzdGF0ZSwgR2V0T2JqZWN0PFlpbU1lbnU6OlBlZD4oc3RhdGUsIDEpLkdldFZlaGljbGUoKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgR2V0TGFzdFZlaGljbGUobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJQ29weU9iamVjdDxZaW1NZW51OjpWZWhpY2xlPihzdGF0ZSwgR2V0T2JqZWN0PFlpbU1lbnU6OlBlZD4oc3RhdGUsIDEpLkdldExhc3RWZWhpY2xlKCkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IEdldFZlaGljbGVPYmplY3RJZChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaGludGVnZXIoc3RhdGUsIEdldE9iamVjdDxZaW1NZW51OjpQZWQ+KHN0YXRlLCAxKS5HZXRWZWhpY2xlT2JqZWN0SWQoKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU2V0SW5WZWhpY2xlKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUdldE9iamVjdDxZaW1NZW51OjpQZWQ+KHN0YXRlLCAxKS5TZXRJblZlaGljbGUoR2V0T2JqZWN0PFlpbU1lbnU6OlZlaGljbGU+KHN0YXRlLCAyKSwgbHVhX2dldHRvcChzdGF0ZSkgPj0gMyA/IGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAzKSA6IDApOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IEdldFJhZ2RvbGwobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hib29sZWFuKHN0YXRlLCBHZXRPYmplY3Q8WWltTWVudTo6UGVkPihzdGF0ZSwgMSkuR2V0UmFnZG9sbCgpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBTZXRSYWdkb2xsKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUdldE9iamVjdDxZaW1NZW51OjpQZWQ+KHN0YXRlLCAxKS5TZXRSYWdkb2xsKENoZWNrQm9vbGVhblNhZmUoc3RhdGUsIDIpKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRCb25lUG9zaXRpb24obHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJTW92ZU9iamVjdDxyYWdlOjpmdmVjdG9yMz4oc3RhdGUsIEdldE9iamVjdDxZaW1NZW51OjpQZWQ+KHN0YXRlLCAxKS5HZXRCb25lUG9zaXRpb24obHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDIpKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCS8vIEdldENvbmZpZ0ZsYWcNCgkJLy8gU2V0Q29uZmlnRmxhZw0KCQkvLyBTZXRDb21iYXRBdHRyaWJ1dGUNCg0KCQlzdGF0aWMgaW50IElzRW5lbXkobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hib29sZWFuKHN0YXRlLCBHZXRPYmplY3Q8WWltTWVudTo6UGVkPihzdGF0ZSwgMSkuSXNFbmVteSgpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRBY2N1cmFjeShsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaGludGVnZXIoc3RhdGUsIEdldE9iamVjdDxZaW1NZW51OjpQZWQ+KHN0YXRlLCAxKS5HZXRBY2N1cmFjeSgpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBTZXRBY2N1cmFjeShsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlHZXRPYmplY3Q8WWltTWVudTo6UGVkPihzdGF0ZSwgMSkuU2V0QWNjdXJhY3kobHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDIpKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJLy8gR2V0UGxheWVyDQoNCgkJc3RhdGljIGludCBHaXZlV2VhcG9uKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUdldE9iamVjdDxZaW1NZW51OjpQZWQ+KHN0YXRlLCAxKS5HaXZlV2VhcG9uKEdldEhhc2hBcmd1bWVudChzdGF0ZSwgMiksIGx1YV9nZXR0b3Aoc3RhdGUpID49IDMgPyBDaGVja0Jvb2xlYW5TYWZlKHN0YXRlLCAzKSA6IGZhbHNlKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBSZW1vdmVXZWFwb24obHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJR2V0T2JqZWN0PFlpbU1lbnU6OlBlZD4oc3RhdGUsIDEpLlJlbW92ZVdlYXBvbihHZXRIYXNoQXJndW1lbnQoc3RhdGUsIDIpKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBHZXRDdXJyZW50V2VhcG9uKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWx1YV9wdXNoaW50ZWdlcihzdGF0ZSwgR2V0T2JqZWN0PFlpbU1lbnU6OlBlZD4oc3RhdGUsIDEpLkdldEN1cnJlbnRXZWFwb24oKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgSGFzV2VhcG9uKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWx1YV9wdXNoYm9vbGVhbihzdGF0ZSwgR2V0T2JqZWN0PFlpbU1lbnU6OlBlZD4oc3RhdGUsIDEpLkhhc1dlYXBvbihHZXRIYXNoQXJndW1lbnQoc3RhdGUsIDIpKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU2V0SW5maW5pdGVBbW1vKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUdldE9iamVjdDxZaW1NZW51OjpQZWQ+KHN0YXRlLCAxKS5TZXRJbmZpbml0ZUFtbW8oQ2hlY2tCb29sZWFuU2FmZShzdGF0ZSwgMikpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFNldEluZmluaXRlQ2xpcChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlHZXRPYmplY3Q8WWltTWVudTo6UGVkPihzdGF0ZSwgMSkuU2V0SW5maW5pdGVDbGlwKENoZWNrQm9vbGVhblNhZmUoc3RhdGUsIDIpKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBTZXRNYXhBbW1vRm9yV2VhcG9uKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUdldE9iamVjdDxZaW1NZW51OjpQZWQ+KHN0YXRlLCAxKS5TZXRNYXhBbW1vRm9yV2VhcG9uKEdldEhhc2hBcmd1bWVudChzdGF0ZSwgMikpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFRlbGVwb3J0VG8obHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJR2V0T2JqZWN0PFlpbU1lbnU6OlBlZD4oc3RhdGUsIDEpLlRlbGVwb3J0VG8oR2V0T2JqZWN0PHJhZ2U6OmZ2ZWN0b3IzPihzdGF0ZSwgMikpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IEdldEFybW91cihsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaGludGVnZXIoc3RhdGUsIEdldE9iamVjdDxZaW1NZW51OjpQZWQ+KHN0YXRlLCAxKS5HZXRBcm1vdXIoKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgU2V0QXJtb3VyKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUdldE9iamVjdDxZaW1NZW51OjpQZWQ+KHN0YXRlLCAxKS5TZXRBcm1vdXIobHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDIpKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBTZXRMZWFkZXJPZkdyb3VwKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUdldE9iamVjdDxZaW1NZW51OjpQZWQ+KHN0YXRlLCAxKS5TZXRMZWFkZXJPZkdyb3VwKGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAyKSk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgQWRkVG9Hcm91cChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlHZXRPYmplY3Q8WWltTWVudTo6UGVkPihzdGF0ZSwgMSkuQWRkVG9Hcm91cChsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgMikpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFJlbW92ZUZyb21Hcm91cChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlHZXRPYmplY3Q8WWltTWVudTo6UGVkPihzdGF0ZSwgMSkuUmVtb3ZlRnJvbUdyb3VwKCk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgSXNNZW1iZXJPZkdyb3VwKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWx1YV9wdXNoYm9vbGVhbihzdGF0ZSwgR2V0T2JqZWN0PFlpbU1lbnU6OlBlZD4oc3RhdGUsIDEpLklzTWVtYmVyT2ZHcm91cChsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgMikpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBSYW5kb21pemVPdXRmaXQobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJR2V0T2JqZWN0PFlpbU1lbnU6OlBlZD4oc3RhdGUsIDEpLlJhbmRvbWl6ZU91dGZpdCgpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFN0YXJ0U2NlbmFyaW8obHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJR2V0T2JqZWN0PFlpbU1lbnU6OlBlZD4oc3RhdGUsIDEpLlN0YXJ0U2NlbmFyaW8oQ2hlY2tTdHJpbmdTYWZlKHN0YXRlLCAyKSwgbHVhX2dldHRvcChzdGF0ZSkgPj0gMyA/IGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAzKSA6IC0xLCBsdWFfZ2V0dG9wKHN0YXRlKSA+PSA0ID8gQ2hlY2tCb29sZWFuU2FmZShzdGF0ZSwgNCkgOiB0cnVlKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBTZXRLZWVwVGFzayhsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlHZXRPYmplY3Q8WWltTWVudTo6UGVkPihzdGF0ZSwgMSkuU2V0S2VlcFRhc2soQ2hlY2tCb29sZWFuU2FmZShzdGF0ZSwgMikpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IENsZWFyRGFtYWdlKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUdldE9iamVjdDxZaW1NZW51OjpQZWQ+KHN0YXRlLCAxKS5DbGVhckRhbWFnZSgpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFNldE1heFRpbWVVbmRlcndhdGVyKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUdldE9iamVjdDxZaW1NZW51OjpQZWQ+KHN0YXRlLCAxKS5TZXRNYXhUaW1lVW5kZXJ3YXRlcihsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgMikpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFNldEFzQ29wKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCUdldE9iamVjdDxZaW1NZW51OjpQZWQ+KHN0YXRlLCAxKS5TZXRBc0NvcCgpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQl2aXJ0dWFsIHZvaWQgUmVnaXN0ZXIobHVhX1N0YXRlKiBzdGF0ZSkgb3ZlcnJpZGUNCgkJew0KCQkJbHVhTF9uZXdtZXRhdGFibGUoc3RhdGUsICJQZWQiKTsNCgkJCXsNCgkJCQlsdWFfbmV3dGFibGUoc3RhdGUpOw0KCQkJCXsNCgkJCQkJUmVnaXN0ZXJFbnRpdHlNZXRob2RzKHN0YXRlKTsgLy8gcmUtcmVnaXN0ZXJpbmcgdGhlIGVudGl0eSBtZXRob2RzIHVuZGVyIHRoZSB2ZWhpY2xlIHRhYmxlIGlzIG1vcmUgZWZmaWNpZW50IHRoYW4gc3ViY2xhc3NpbmcNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEdldFZlaGljbGUsICJnZXRfdmVoaWNsZSIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgR2V0TGFzdFZlaGljbGUsICJnZXRfbGFzdF92ZWhpY2xlIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBHZXRWZWhpY2xlT2JqZWN0SWQsICJnZXRfdmVoaWNsZV9vYmplY3RfaWQiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFNldEluVmVoaWNsZSwgInNldF9pbl92ZWhpY2xlIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBHZXRSYWdkb2xsLCAiZ2V0X3JhZ2RvbGwiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFNldFJhZ2RvbGwsICJzZXRfcmFnZG9sbCIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgR2V0Qm9uZVBvc2l0aW9uLCAiZ2V0X2JvbmVfcG9zaXRpb24iKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIElzRW5lbXksICJpc19lbmVteSIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgR2V0QWNjdXJhY3ksICJnZXRfYWNjdXJhY3kiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFNldEFjY3VyYWN5LCAic2V0X2FjY3VyYWN5Iik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBHaXZlV2VhcG9uLCAiZ2l2ZV93ZWFwb24iKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFJlbW92ZVdlYXBvbiwgInJlbW92ZV93ZWFwb24iKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEdldEN1cnJlbnRXZWFwb24sICJnZXRfY3VycmVudF93ZWFwb24iKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEhhc1dlYXBvbiwgImhhc193ZWFwb24iKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFNldEluZmluaXRlQW1tbywgInNldF9pbmZpbml0ZV9hbW1vIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBTZXRJbmZpbml0ZUNsaXAsICJzZXRfaW5maW5pdGVfY2xpcCIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgU2V0TWF4QW1tb0ZvcldlYXBvbiwgInNldF9tYXhfYW1tb19mb3Jfd2VhcG9uIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBUZWxlcG9ydFRvLCAidGVsZXBvcnRfdG8iKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEdldEFybW91ciwgImdldF9hcm1vdXIiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFNldEFybW91ciwgInNldF9hcm1vdXIiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFNldExlYWRlck9mR3JvdXAsICJzZXRfbGVhZGVyX29mX2dyb3VwIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBBZGRUb0dyb3VwLCAiYWRkX3RvX2dyb3VwIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBSZW1vdmVGcm9tR3JvdXAsICJyZW1vdmVfZnJvbV9ncm91cCIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgSXNNZW1iZXJPZkdyb3VwLCAiaXNfbWVtYmVyX29mX2dyb3VwIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBSYW5kb21pemVPdXRmaXQsICJyYW5kb21pemVfb3V0Zml0Iik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBTdGFydFNjZW5hcmlvLCAic3RhcnRfc2NlbmFyaW8iKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFNldEtlZXBUYXNrLCAic2V0X2tlZXBfdGFzayIpOw0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgQ2xlYXJEYW1hZ2UsICJjbGVhcl9kYW1hZ2UiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFNldE1heFRpbWVVbmRlcndhdGVyLCAic2V0X21heF90aW1lX3VuZGVyd2F0ZXIiKTsNCgkJCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFNldEFzQ29wLCAic2V0X2FzX2NvcCIpOw0KCQkJCX0NCgkJCQlsdWFfc2V0ZmllbGQoc3RhdGUsIC0yLCAiX19pbmRleCIpOyAvLyBwcm90b3R5cGUNCgkJCX0NCgkJCU1ldGF0YWJsZTxZaW1NZW51OjpQZWQ+OjpSZWdpc3RlcihzdGF0ZSk7DQoJCQlNZXRhdGFibGU8WWltTWVudTo6RW50aXR5Pjo6QWRkU3ViY2xhc3M8WWltTWVudTo6UGVkPigpOw0KDQoJCQlsdWFfbmV3dGFibGUoc3RhdGUpOw0KCQkJU2V0Q29uc3RydWN0b3I8TmV3PihzdGF0ZSk7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgTGF0ZW50RnVuY3Rpb248Q3JlYXRlPiwgImNyZWF0ZSIpOw0KCQkJbHVhX3NldGdsb2JhbChzdGF0ZSwgIlBlZCIpOw0KCQl9DQoJfTsNCg0KCVBlZCBfUGVkOw0KfQ0K
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "core/scripting/LatentFunction.hpp"
+#include "game/gta/Ped.hpp"
+#include "Entity.hpp"
+
+namespace YimMenu::Lua
+{
+	class Ped : LuaLibrary
+	{
+	public:
+		using LuaLibrary::LuaLibrary;
+
+		static int New(lua_State* state)
+		{
+			CreateObject<YimMenu::Ped>(state, luaL_checkinteger(state, 1));
+			return 1;
+		}
+
+		static int Create(lua_State* state)
+		{
+			CopyObject<YimMenu::Ped>(state, YimMenu::Ped::Create(GetHashArgument(state, 1), GetObject<rage::fvector3>(state, 2), lua_gettop(state) >= 3 ? luaL_checknumber(state, 3) : 0.0f));
+			return 1;
+		}
+
+		static int GetVehicle(lua_State* state)
+		{
+			CopyObject<YimMenu::Vehicle>(state, GetObject<YimMenu::Ped>(state, 1).GetVehicle());
+			return 1;
+		}
+
+		static int GetLastVehicle(lua_State* state)
+		{
+			CopyObject<YimMenu::Vehicle>(state, GetObject<YimMenu::Ped>(state, 1).GetLastVehicle());
+			return 1;
+		}
+
+		static int GetVehicleObjectId(lua_State* state)
+		{
+			lua_pushinteger(state, GetObject<YimMenu::Ped>(state, 1).GetVehicleObjectId());
+			return 1;
+		}
+
+		static int SetInVehicle(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).SetInVehicle(GetObject<YimMenu::Vehicle>(state, 2), lua_gettop(state) >= 3 ? luaL_checkinteger(state, 3) : 0);
+			return 0;
+		}
+
+		static int GetRagdoll(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Ped>(state, 1).GetRagdoll());
+			return 1;
+		}
+
+		static int SetRagdoll(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).SetRagdoll(CheckBooleanSafe(state, 2));
+			return 0;
+		}
+
+		static int GetBonePosition(lua_State* state)
+		{
+			MoveObject<rage::fvector3>(state, GetObject<YimMenu::Ped>(state, 1).GetBonePosition(luaL_checkinteger(state, 2)));
+			return 1;
+		}
+
+		// GetConfigFlag
+		// SetConfigFlag
+		// SetCombatAttribute
+
+		static int IsEnemy(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Ped>(state, 1).IsEnemy());
+			return 1;
+		}
+
+		static int GetAccuracy(lua_State* state)
+		{
+			lua_pushinteger(state, GetObject<YimMenu::Ped>(state, 1).GetAccuracy());
+			return 1;
+		}
+
+		static int SetAccuracy(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).SetAccuracy(luaL_checkinteger(state, 2));
+			return 0;
+		}
+
+		// GetPlayer
+
+		static int GiveWeapon(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).GiveWeapon(GetHashArgument(state, 2), lua_gettop(state) >= 3 ? CheckBooleanSafe(state, 3) : false);
+			return 0;
+		}
+
+		static int RemoveWeapon(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).RemoveWeapon(GetHashArgument(state, 2));
+			return 0;
+		}
+
+		static int GetCurrentWeapon(lua_State* state)
+		{
+			lua_pushinteger(state, GetObject<YimMenu::Ped>(state, 1).GetCurrentWeapon());
+			return 1;
+		}
+
+		static int HasWeapon(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Ped>(state, 1).HasWeapon(GetHashArgument(state, 2)));
+			return 1;
+		}
+
+		static int SetInfiniteAmmo(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).SetInfiniteAmmo(CheckBooleanSafe(state, 2));
+			return 0;
+		}
+
+		static int SetInfiniteClip(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).SetInfiniteClip(CheckBooleanSafe(state, 2));
+			return 0;
+		}
+
+		static int SetMaxAmmoForWeapon(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).SetMaxAmmoForWeapon(GetHashArgument(state, 2));
+			return 0;
+		}
+
+		static int TeleportTo(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).TeleportTo(GetObject<rage::fvector3>(state, 2));
+			return 0;
+		}
+
+		static int GetArmour(lua_State* state)
+		{
+			lua_pushinteger(state, GetObject<YimMenu::Ped>(state, 1).GetArmour());
+			return 1;
+		}
+
+		static int SetArmour(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).SetArmour(luaL_checkinteger(state, 2));
+			return 0;
+		}
+
+		static int SetLeaderOfGroup(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).SetLeaderOfGroup(luaL_checkinteger(state, 2));
+			return 0;
+		}
+
+		static int AddToGroup(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).AddToGroup(luaL_checkinteger(state, 2));
+			return 0;
+		}
+
+		static int RemoveFromGroup(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).RemoveFromGroup();
+			return 0;
+		}
+
+		static int IsMemberOfGroup(lua_State* state)
+		{
+			lua_pushboolean(state, GetObject<YimMenu::Ped>(state, 1).IsMemberOfGroup(luaL_checkinteger(state, 2)));
+			return 1;
+		}
+
+		static int RandomizeOutfit(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).RandomizeOutfit();
+			return 0;
+		}
+
+		static int StartScenario(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).StartScenario(CheckStringSafe(state, 2), lua_gettop(state) >= 3 ? luaL_checkinteger(state, 3) : -1, lua_gettop(state) >= 4 ? CheckBooleanSafe(state, 4) : true);
+			return 0;
+		}
+
+		static int SetKeepTask(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).SetKeepTask(CheckBooleanSafe(state, 2));
+			return 0;
+		}
+
+		static int ClearDamage(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).ClearDamage();
+			return 0;
+		}
+
+		static int SetMaxTimeUnderwater(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).SetMaxTimeUnderwater(luaL_checkinteger(state, 2));
+			return 0;
+		}
+
+		static int SetAsCop(lua_State* state)
+		{
+			GetObject<YimMenu::Ped>(state, 1).SetAsCop();
+			return 0;
+		}
+
+		virtual void Register(lua_State* state) override
+		{
+			luaL_newmetatable(state, "Ped");
+			{
+				lua_newtable(state);
+				{
+					RegisterEntityMethods(state); // re-registering the entity methods under the vehicle table is more efficient than subclassing
+					SetFunction(state, GetVehicle, "get_vehicle");
+					SetFunction(state, GetLastVehicle, "get_last_vehicle");
+					SetFunction(state, GetVehicleObjectId, "get_vehicle_object_id");
+					SetFunction(state, SetInVehicle, "set_in_vehicle");
+					SetFunction(state, GetRagdoll, "get_ragdoll");
+					SetFunction(state, SetRagdoll, "set_ragdoll");
+					SetFunction(state, GetBonePosition, "get_bone_position");
+					SetFunction(state, IsEnemy, "is_enemy");
+					SetFunction(state, GetAccuracy, "get_accuracy");
+					SetFunction(state, SetAccuracy, "set_accuracy");
+					SetFunction(state, GiveWeapon, "give_weapon");
+					SetFunction(state, RemoveWeapon, "remove_weapon");
+					SetFunction(state, GetCurrentWeapon, "get_current_weapon");
+					SetFunction(state, HasWeapon, "has_weapon");
+					SetFunction(state, SetInfiniteAmmo, "set_infinite_ammo");
+					SetFunction(state, SetInfiniteClip, "set_infinite_clip");
+					SetFunction(state, SetMaxAmmoForWeapon, "set_max_ammo_for_weapon");
+					SetFunction(state, TeleportTo, "teleport_to");
+					SetFunction(state, GetArmour, "get_armour");
+					SetFunction(state, SetArmour, "set_armour");
+					SetFunction(state, SetLeaderOfGroup, "set_leader_of_group");
+					SetFunction(state, AddToGroup, "add_to_group");
+					SetFunction(state, RemoveFromGroup, "remove_from_group");
+					SetFunction(state, IsMemberOfGroup, "is_member_of_group");
+					SetFunction(state, RandomizeOutfit, "randomize_outfit");
+					SetFunction(state, StartScenario, "start_scenario");
+					SetFunction(state, SetKeepTask, "set_keep_task");
+					SetFunction(state, ClearDamage, "clear_damage");
+					SetFunction(state, SetMaxTimeUnderwater, "set_max_time_underwater");
+					SetFunction(state, SetAsCop, "set_as_cop");
+				}
+				lua_setfield(state, -2, "__index"); // prototype
+			}
+			Metatable<YimMenu::Ped>::Register(state);
+			Metatable<YimMenu::Entity>::AddSubclass<YimMenu::Ped>();
+
+			lua_newtable(state);
+			SetConstructor<New>(state);
+			SetFunction(state, LatentFunction<Create>, "create");
+			lua_setglobal(state, "Ped");
+		}
+	};
+
+	Ped _Ped;
+}

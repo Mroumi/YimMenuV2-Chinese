@@ -1,1 +1,85 @@
-I2luY2x1ZGUgImltZ3VpX3RvZ2dsZV9wYWxldHRlLmhwcCINCiNpbmNsdWRlICJpbWd1aV90b2dnbGVfbWF0aC5ocHAiDQoNCiNpbmNsdWRlICJpbWd1aS5oIg0KI2lmbmRlZiBJTUdVSV9ERUZJTkVfTUFUSF9PUEVSQVRPUlMNCgkjZGVmaW5lIElNR1VJX0RFRklORV9NQVRIX09QRVJBVE9SUw0KI2VuZGlmIC8vIElNR1VJX0RFRklORV9NQVRIX09QRVJBVE9SUw0KI2luY2x1ZGUgImltZ3VpX2ludGVybmFsLmgiDQoNCnVzaW5nIG5hbWVzcGFjZSBJbUd1aVRvZ2dsZU1hdGg7DQoNCnZvaWQgSW1HdWk6OlVuaW9uUGFsZXR0ZShJbUd1aVRvZ2dsZVBhbGV0dGUqIHRhcmdldCwgY29uc3QgSW1HdWlUb2dnbGVQYWxldHRlKiBjYW5kaWRhdGUsIGNvbnN0IEltVmVjNCBjb2xvcnNbXSwgYm9vbCB2KQ0Kew0KCXRhcmdldC0+S25vYiA9IGNvbG9yc1tJbUd1aUNvbF9UZXh0XTsNCgl0YXJnZXQtPktub2JIb3ZlciA9IGNvbG9yc1tJbUd1aUNvbF9UZXh0XTsNCgl0YXJnZXQtPkZyYW1lID0gY29sb3JzWyF2ID8gSW1HdWlDb2xfRnJhbWVCZyA6IEltR3VpQ29sX0J1dHRvbl07DQoJdGFyZ2V0LT5GcmFtZUhvdmVyID0gY29sb3JzWyF2ID8gSW1HdWlDb2xfRnJhbWVCZ0hvdmVyZWQgOiBJbUd1aUNvbF9CdXR0b25Ib3ZlcmVkXTsNCgl0YXJnZXQtPkZyYW1lQm9yZGVyID0gY29sb3JzW0ltR3VpQ29sX0JvcmRlcl07DQoJdGFyZ2V0LT5GcmFtZVNoYWRvdyA9IGNvbG9yc1tJbUd1aUNvbF9Cb3JkZXJTaGFkb3ddOw0KCXRhcmdldC0+S25vYkJvcmRlciA9IGNvbG9yc1tJbUd1aUNvbF9Cb3JkZXJdOw0KCXRhcmdldC0+S25vYlNoYWRvdyA9IGNvbG9yc1tJbUd1aUNvbF9Cb3JkZXJTaGFkb3ddOw0KCXRhcmdldC0+QTExeUdseXBoID0gY29sb3JzWyF2ID8gSW1HdWlDb2xfRnJhbWVCZyA6IEltR3VpQ29sX1RleHRdOw0KDQoJLy8gaWYgdGhlIHVzZXIgZGlkbid0IHByb3ZpZGUgYSBjYW5kaWRhdGUsIGp1c3QgcHJvdmlkZSB0aGUgdGhlbWUgY29sb3JlZCBwYWxldHRlLg0KCWlmIChjYW5kaWRhdGUgPT0gbnVsbHB0cikNCgl7DQoJCXJldHVybjsNCgl9DQoNCgkvLyBpZiB0aGUgdXNlciBkaWQgcHJvdmlkZSBhIGNhbmRpZGF0ZSwgcG9wdWxhdGUgYWxsIG5vbi16ZXJvIGNvbG9ycw0KI2RlZmluZSBHRVRfUEFMRVRURV9QT1BVTEFURV9OT05aRVJPKG1lbWJlcikgICAgXA0KCWRvICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgXA0KCXsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgXA0KCQlpZiAoSXNOb25aZXJvKGNhbmRpZGF0ZS0+bWVtYmVyKSkgICAgICAgXA0KCQl7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgXA0KCQkJdGFyZ2V0LT5tZW1iZXIgPSBjYW5kaWRhdGUtPm1lbWJlcjsgXA0KCQl9ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgXA0KCX0gd2hpbGUgKDApDQoNCglHRVRfUEFMRVRURV9QT1BVTEFURV9OT05aRVJPKEtub2IpOw0KCUdFVF9QQUxFVFRFX1BPUFVMQVRFX05PTlpFUk8oS25vYkhvdmVyKTsNCglHRVRfUEFMRVRURV9QT1BVTEFURV9OT05aRVJPKEZyYW1lKTsNCglHRVRfUEFMRVRURV9QT1BVTEFURV9OT05aRVJPKEZyYW1lSG92ZXIpOw0KCUdFVF9QQUxFVFRFX1BPUFVMQVRFX05PTlpFUk8oRnJhbWVCb3JkZXIpOw0KCUdFVF9QQUxFVFRFX1BPUFVMQVRFX05PTlpFUk8oRnJhbWVTaGFkb3cpOw0KCUdFVF9QQUxFVFRFX1BPUFVMQVRFX05PTlpFUk8oS25vYkJvcmRlcik7DQoJR0VUX1BBTEVUVEVfUE9QVUxBVEVfTk9OWkVSTyhLbm9iU2hhZG93KTsNCglHRVRfUEFMRVRURV9QT1BVTEFURV9OT05aRVJPKEExMXlHbHlwaCk7DQoNCiN1bmRlZiBHRVRfUEFMRVRURV9QT1BVTEFURV9OT05aRVJPDQp9DQoNCnZvaWQgSW1HdWk6OkJsZW5kUGFsZXR0ZXMoSW1HdWlUb2dnbGVQYWxldHRlKiByZXN1bHQsIGNvbnN0IEltR3VpVG9nZ2xlUGFsZXR0ZSYgYSwgY29uc3QgSW1HdWlUb2dnbGVQYWxldHRlJiBiLCBmbG9hdCBibGVuZF9hbW91bnQpDQp7DQoJLy8gYSBxdWljayBvdXQgZm9yIGlmIHdlIGFyZSBhdCBlaXRoZXIgZW5kIG9mIHRoZSBibGVuZC4NCglpZiAoSW1BcHByb3hpbWF0ZWx5KGJsZW5kX2Ftb3VudCwgMC4wZikpDQoJew0KCQkqcmVzdWx0ID0gYTsNCgkJcmV0dXJuOw0KCX0NCgllbHNlIGlmIChJbUFwcHJveGltYXRlbHkoYmxlbmRfYW1vdW50LCAxLjBmKSkNCgl7DQoJCSpyZXN1bHQgPSBiOw0KCQlyZXR1cm47DQoJfQ0KDQoNCiNkZWZpbmUgQkxFTkRfUEFMRVRURVNfTEVSUChtZW1iZXIpICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBcDQoJZG8gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgXA0KCXsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFwNCgkJcmVzdWx0LT5tZW1iZXIgPSBJbUxlcnAoYS5tZW1iZXIsIGIubWVtYmVyLCBibGVuZF9hbW91bnQpOyBcDQoJfSB3aGlsZSAoMCkNCg0KCUJMRU5EX1BBTEVUVEVTX0xFUlAoS25vYik7DQoJQkxFTkRfUEFMRVRURVNfTEVSUChLbm9iSG92ZXIpOw0KCUJMRU5EX1BBTEVUVEVTX0xFUlAoRnJhbWUpOw0KCUJMRU5EX1BBTEVUVEVTX0xFUlAoRnJhbWVIb3Zlcik7DQoJQkxFTkRfUEFMRVRURVNfTEVSUChGcmFtZUJvcmRlcik7DQoJQkxFTkRfUEFMRVRURVNfTEVSUChGcmFtZVNoYWRvdyk7DQoJQkxFTkRfUEFMRVRURVNfTEVSUChLbm9iQm9yZGVyKTsNCglCTEVORF9QQUxFVFRFU19MRVJQKEtub2JTaGFkb3cpOw0KCUJMRU5EX1BBTEVUVEVTX0xFUlAoQTExeUdseXBoKTsNCg0KI3VuZGVmIEJMRU5EX1BBTEVUVEVTX0xFUlANCn0NCg==
+#include "imgui_toggle_palette.hpp"
+#include "imgui_toggle_math.hpp"
+
+#include "imgui.h"
+#ifndef IMGUI_DEFINE_MATH_OPERATORS
+	#define IMGUI_DEFINE_MATH_OPERATORS
+#endif // IMGUI_DEFINE_MATH_OPERATORS
+#include "imgui_internal.h"
+
+using namespace ImGuiToggleMath;
+
+void ImGui::UnionPalette(ImGuiTogglePalette* target, const ImGuiTogglePalette* candidate, const ImVec4 colors[], bool v)
+{
+	target->Knob = colors[ImGuiCol_Text];
+	target->KnobHover = colors[ImGuiCol_Text];
+	target->Frame = colors[!v ? ImGuiCol_FrameBg : ImGuiCol_Button];
+	target->FrameHover = colors[!v ? ImGuiCol_FrameBgHovered : ImGuiCol_ButtonHovered];
+	target->FrameBorder = colors[ImGuiCol_Border];
+	target->FrameShadow = colors[ImGuiCol_BorderShadow];
+	target->KnobBorder = colors[ImGuiCol_Border];
+	target->KnobShadow = colors[ImGuiCol_BorderShadow];
+	target->A11yGlyph = colors[!v ? ImGuiCol_FrameBg : ImGuiCol_Text];
+
+	// if the user didn't provide a candidate, just provide the theme colored palette.
+	if (candidate == nullptr)
+	{
+		return;
+	}
+
+	// if the user did provide a candidate, populate all non-zero colors
+#define GET_PALETTE_POPULATE_NONZERO(member)    \
+	do                                          \
+	{                                           \
+		if (IsNonZero(candidate->member))       \
+		{                                       \
+			target->member = candidate->member; \
+		}                                       \
+	} while (0)
+
+	GET_PALETTE_POPULATE_NONZERO(Knob);
+	GET_PALETTE_POPULATE_NONZERO(KnobHover);
+	GET_PALETTE_POPULATE_NONZERO(Frame);
+	GET_PALETTE_POPULATE_NONZERO(FrameHover);
+	GET_PALETTE_POPULATE_NONZERO(FrameBorder);
+	GET_PALETTE_POPULATE_NONZERO(FrameShadow);
+	GET_PALETTE_POPULATE_NONZERO(KnobBorder);
+	GET_PALETTE_POPULATE_NONZERO(KnobShadow);
+	GET_PALETTE_POPULATE_NONZERO(A11yGlyph);
+
+#undef GET_PALETTE_POPULATE_NONZERO
+}
+
+void ImGui::BlendPalettes(ImGuiTogglePalette* result, const ImGuiTogglePalette& a, const ImGuiTogglePalette& b, float blend_amount)
+{
+	// a quick out for if we are at either end of the blend.
+	if (ImApproximately(blend_amount, 0.0f))
+	{
+		*result = a;
+		return;
+	}
+	else if (ImApproximately(blend_amount, 1.0f))
+	{
+		*result = b;
+		return;
+	}
+
+
+#define BLEND_PALETTES_LERP(member)                                \
+	do                                                             \
+	{                                                              \
+		result->member = ImLerp(a.member, b.member, blend_amount); \
+	} while (0)
+
+	BLEND_PALETTES_LERP(Knob);
+	BLEND_PALETTES_LERP(KnobHover);
+	BLEND_PALETTES_LERP(Frame);
+	BLEND_PALETTES_LERP(FrameHover);
+	BLEND_PALETTES_LERP(FrameBorder);
+	BLEND_PALETTES_LERP(FrameShadow);
+	BLEND_PALETTES_LERP(KnobBorder);
+	BLEND_PALETTES_LERP(KnobShadow);
+	BLEND_PALETTES_LERP(A11yGlyph);
+
+#undef BLEND_PALETTES_LERP
+}

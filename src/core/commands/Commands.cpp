@@ -1,1 +1,103 @@
-I2luY2x1ZGUgIkNvbW1hbmRzLmhwcCINCiNpbmNsdWRlICJDb21tYW5kLmhwcCINCiNpbmNsdWRlICJCb29sQ29tbWFuZC5ocHAiDQojaW5jbHVkZSAiTG9vcGVkQ29tbWFuZC5ocHAiDQojaW5jbHVkZSAiY29yZS9iYWNrZW5kL1NjcmlwdE1nci5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJQ29tbWFuZHM6OkNvbW1hbmRzKCkgOg0KCSAgICBJU3RhdGVTZXJpYWxpemVyKCJjb21tYW5kcyIpDQoJew0KCX0NCg0KCXZvaWQgQ29tbWFuZHM6OlJ1blNjcmlwdCgpDQoJew0KCQlDb21tYW5kczo6RW5hYmxlQm9vbENvbW1hbmRzKCk7DQoJCXdoaWxlIChnX1J1bm5pbmcpDQoJCXsNCgkJCUNvbW1hbmRzOjpSdW5Mb29wZWRDb21tYW5kcygpOw0KCQkJU2NyaXB0TWdyOjpZaWVsZCgpOw0KCQl9DQoJfQ0KDQoJdm9pZCBDb21tYW5kczo6QWRkQ29tbWFuZEltcGwoQ29tbWFuZCogY29tbWFuZCkNCgl7DQoJCW1fQ29tbWFuZHMuaW5zZXJ0KHtjb21tYW5kLT5HZXRIYXNoKCksIGNvbW1hbmR9KTsNCgl9DQoNCgl2b2lkIENvbW1hbmRzOjpBZGRCb29sQ29tbWFuZEltcGwoQm9vbENvbW1hbmQqIGNvbW1hbmQpDQoJew0KCQltX0Jvb2xDb21tYW5kcy5wdXNoX2JhY2soY29tbWFuZCk7DQoJfQ0KDQoJdm9pZCBDb21tYW5kczo6QWRkTG9vcGVkQ29tbWFuZEltcGwoTG9vcGVkQ29tbWFuZCogY29tbWFuZCkNCgl7DQoJCW1fTG9vcGVkQ29tbWFuZHMucHVzaF9iYWNrKGNvbW1hbmQpOw0KCX0NCg0KCXZvaWQgQ29tbWFuZHM6OlJlbW92ZUNvbW1hbmRJbXBsKENvbW1hbmQqIGNvbW1hbmQpDQoJew0KCQlpZiAoIWNvbW1hbmQpDQoJCQlyZXR1cm47DQoNCgkJbV9Db21tYW5kcy5lcmFzZShjb21tYW5kLT5HZXRIYXNoKCkpOw0KCQkNCgkJc3RkOjplcmFzZShtX0Jvb2xDb21tYW5kcywgZHluYW1pY19jYXN0PEJvb2xDb21tYW5kKj4oY29tbWFuZCkpOw0KCQlzdGQ6OmVyYXNlKG1fTG9vcGVkQ29tbWFuZHMsIGR5bmFtaWNfY2FzdDxMb29wZWRDb21tYW5kKj4oY29tbWFuZCkpOw0KCX0NCg0KCXZvaWQgQ29tbWFuZHM6OkVuYWJsZUJvb2xDb21tYW5kc0ltcGwoKQ0KCXsNCgkJZm9yIChhdXRvJiBjb21tYW5kIDogbV9Cb29sQ29tbWFuZHMpDQoJCQlpZiAoY29tbWFuZC0+R2V0U3RhdGUoKSkNCgkJCQljb21tYW5kLT5Jbml0aWFsaXplKCk7DQoJfQ0KDQoJdm9pZCBDb21tYW5kczo6UnVuTG9vcGVkQ29tbWFuZHNJbXBsKCkNCgl7DQoJCWZvciAoYXV0byYgY29tbWFuZCA6IG1fTG9vcGVkQ29tbWFuZHMpDQoJCQlpZiAoY29tbWFuZC0+R2V0U3RhdGUoKSAmJiBjb21tYW5kLT5Jc1JlYWR5KCkpDQoJCQkJY29tbWFuZC0+VGljaygpOw0KCX0NCg0KCUNvbW1hbmQqIENvbW1hbmRzOjpHZXRDb21tYW5kSW1wbChqb2FhdF90IGhhc2gpDQoJew0KCQlpZiAoYXV0byBpdCA9IG1fQ29tbWFuZHMuZmluZChoYXNoKTsgaXQgIT0gbV9Db21tYW5kcy5lbmQoKSkNCgkJCXJldHVybiBpdC0+c2Vjb25kOw0KCQlyZXR1cm4gbnVsbHB0cjsNCgl9DQoNCgl2b2lkIENvbW1hbmRzOjpTYXZlU3RhdGVJbXBsKG5sb2htYW5uOjpqc29uJiBzdGF0ZSkNCgl7DQoJCWZvciAoYXV0byYgY29tbWFuZCA6IG1fQ29tbWFuZHMpDQoJCXsNCgkJCWlmICghY29tbWFuZC5zZWNvbmQtPlNob3VsZFNhdmVTdGF0ZSgpKQ0KCQkJCWNvbnRpbnVlOw0KDQoJCQlpZiAoIXN0YXRlLmNvbnRhaW5zKGNvbW1hbmQuc2Vjb25kLT5HZXROYW1lKCkpKQ0KCQkJCXN0YXRlW2NvbW1hbmQuc2Vjb25kLT5HZXROYW1lKCldID0gbmxvaG1hbm46Ompzb246Om9iamVjdCgpOw0KDQoJCQljb21tYW5kLnNlY29uZC0+U2F2ZVN0YXRlKHN0YXRlW2NvbW1hbmQuc2Vjb25kLT5HZXROYW1lKCldKTsNCgkJfQ0KCX0NCg0KCXZvaWQgQ29tbWFuZHM6OkxvYWRTdGF0ZUltcGwobmxvaG1hbm46Ompzb24mIHN0YXRlKQ0KCXsNCgkJZm9yIChhdXRvJiBjb21tYW5kIDogbV9Db21tYW5kcykNCgkJew0KCQkJaWYgKCFjb21tYW5kLnNlY29uZC0+U2hvdWxkU2F2ZVN0YXRlKCkpDQoJCQkJY29udGludWU7DQoNCgkJCWlmIChzdGF0ZS5jb250YWlucyhjb21tYW5kLnNlY29uZC0+R2V0TmFtZSgpKSkNCgkJCQljb21tYW5kLnNlY29uZC0+TG9hZFN0YXRlKHN0YXRlW2NvbW1hbmQuc2Vjb25kLT5HZXROYW1lKCldKTsNCgkJfQ0KCX0NCg0KCXZvaWQgQ29tbWFuZHM6OlNodXRkb3duSW1wbCgpDQoJew0KCQlmb3IgKGF1dG8mIGNvbW1hbmQgOiBtX0xvb3BlZENvbW1hbmRzKQ0KCQkJaWYgKGNvbW1hbmQtPkdldFN0YXRlKCkpDQoJCQkJY29tbWFuZC0+U2h1dGRvd24oKTsNCgl9DQp9
+#include "Commands.hpp"
+#include "Command.hpp"
+#include "BoolCommand.hpp"
+#include "LoopedCommand.hpp"
+#include "core/backend/ScriptMgr.hpp"
+
+namespace YimMenu
+{
+	Commands::Commands() :
+	    IStateSerializer("commands")
+	{
+	}
+
+	void Commands::RunScript()
+	{
+		Commands::EnableBoolCommands();
+		while (g_Running)
+		{
+			Commands::RunLoopedCommands();
+			ScriptMgr::Yield();
+		}
+	}
+
+	void Commands::AddCommandImpl(Command* command)
+	{
+		m_Commands.insert({command->GetHash(), command});
+	}
+
+	void Commands::AddBoolCommandImpl(BoolCommand* command)
+	{
+		m_BoolCommands.push_back(command);
+	}
+
+	void Commands::AddLoopedCommandImpl(LoopedCommand* command)
+	{
+		m_LoopedCommands.push_back(command);
+	}
+
+	void Commands::RemoveCommandImpl(Command* command)
+	{
+		if (!command)
+			return;
+
+		m_Commands.erase(command->GetHash());
+		
+		std::erase(m_BoolCommands, dynamic_cast<BoolCommand*>(command));
+		std::erase(m_LoopedCommands, dynamic_cast<LoopedCommand*>(command));
+	}
+
+	void Commands::EnableBoolCommandsImpl()
+	{
+		for (auto& command : m_BoolCommands)
+			if (command->GetState())
+				command->Initialize();
+	}
+
+	void Commands::RunLoopedCommandsImpl()
+	{
+		for (auto& command : m_LoopedCommands)
+			if (command->GetState() && command->IsReady())
+				command->Tick();
+	}
+
+	Command* Commands::GetCommandImpl(joaat_t hash)
+	{
+		if (auto it = m_Commands.find(hash); it != m_Commands.end())
+			return it->second;
+		return nullptr;
+	}
+
+	void Commands::SaveStateImpl(nlohmann::json& state)
+	{
+		for (auto& command : m_Commands)
+		{
+			if (!command.second->ShouldSaveState())
+				continue;
+
+			if (!state.contains(command.second->GetName()))
+				state[command.second->GetName()] = nlohmann::json::object();
+
+			command.second->SaveState(state[command.second->GetName()]);
+		}
+	}
+
+	void Commands::LoadStateImpl(nlohmann::json& state)
+	{
+		for (auto& command : m_Commands)
+		{
+			if (!command.second->ShouldSaveState())
+				continue;
+
+			if (state.contains(command.second->GetName()))
+				command.second->LoadState(state[command.second->GetName()]);
+		}
+	}
+
+	void Commands::ShutdownImpl()
+	{
+		for (auto& command : m_LoopedCommands)
+			if (command->GetState())
+				command->Shutdown();
+	}
+}

@@ -1,1 +1,38 @@
-I2luY2x1ZGUgIlNlbGYuaHBwIg0KDQojaW5jbHVkZSAiY29yZS9iYWNrZW5kL1NjcmlwdE1nci5ocHAiDQojaW5jbHVkZSAiZ2FtZS9wb2ludGVycy9Qb2ludGVycy5ocHAiDQojaW5jbHVkZSAiZ2FtZS9ndGEvTmF0aXZlcy5ocHAiDQojaW5jbHVkZSAidHlwZXMvcGVkL0NQZWRGYWN0b3J5LmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglTZWxmOjpTZWxmKCkgOg0KCSAgICBtX1NlbGZQZWQobnVsbHB0ciksDQoJICAgIG1fU2VsZlBsYXllcihudWxscHRyKSwNCgkgICAgbV9WZWhpY2xlKG51bGxwdHIpDQoJew0KCX0NCg0KCXZvaWQgU2VsZjo6UnVuU2NyaXB0SW1wbCgpDQoJew0KCQl3aGlsZSAoZ19SdW5uaW5nKQ0KCQl7DQoJCQlVcGRhdGVJbXBsKCk7DQoJCQlTY3JpcHRNZ3I6OllpZWxkKCk7DQoJCX0NCgl9DQoNCgl2b2lkIFNlbGY6OlVwZGF0ZUltcGwoKQ0KCXsNCgkJQ1BlZCogcGVkX3B0ciA9IG51bGxwdHI7DQoJCWlmIChhdXRvIGZhY3RvcnkgPSAqUG9pbnRlcnMuUGVkRmFjdG9yeSkNCgkJCXBlZF9wdHIgPSBmYWN0b3J5LT5tX0xvY2FsUGVkOw0KCQltX1NlbGZQZWQgPSBQZWQocGVkX3B0ciwgUExBWUVSOjpQTEFZRVJfUEVEX0lEKCkpOw0KCQltX1NlbGZQbGF5ZXIgPSBQbGF5ZXIoUExBWUVSOjpQTEFZRVJfSUQoKSk7DQoJCWlmIChtX1NlbGZQZWQuSXNWYWxpZCgpKQ0KCQl7DQoJCQltX1ZlaGljbGUgPSBtX1NlbGZQZWQuR2V0VmVoaWNsZSgpOw0KCQl9DQoJfQ0KfQ==
+#include "Self.hpp"
+
+#include "core/backend/ScriptMgr.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "game/gta/Natives.hpp"
+#include "types/ped/CPedFactory.hpp"
+
+namespace YimMenu
+{
+	Self::Self() :
+	    m_SelfPed(nullptr),
+	    m_SelfPlayer(nullptr),
+	    m_Vehicle(nullptr)
+	{
+	}
+
+	void Self::RunScriptImpl()
+	{
+		while (g_Running)
+		{
+			UpdateImpl();
+			ScriptMgr::Yield();
+		}
+	}
+
+	void Self::UpdateImpl()
+	{
+		CPed* ped_ptr = nullptr;
+		if (auto factory = *Pointers.PedFactory)
+			ped_ptr = factory->m_LocalPed;
+		m_SelfPed = Ped(ped_ptr, PLAYER::PLAYER_PED_ID());
+		m_SelfPlayer = Player(PLAYER::PLAYER_ID());
+		if (m_SelfPed.IsValid())
+		{
+			m_Vehicle = m_SelfPed.GetVehicle();
+		}
+	}
+}

@@ -1,1 +1,34 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0xpc3RDb21tYW5kLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL05ldHdvcmsuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCXN0YXRpYyBzdGQ6OnZlY3RvcjxzdGQ6OnBhaXI8aW50LCBjb25zdCBjaGFyKj4+IGdfSm9pblR5cGVzID0gewoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KE5ldHdvcms6OkpvaW5UeXBlOjpKT0lOX1BVQkxJQyksICLlhazlvIAifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihOZXR3b3JrOjpKb2luVHlwZTo6TkVXX1BVQkxJQyksICLljZXkurrlhazlvIAifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihOZXR3b3JrOjpKb2luVHlwZTo6U0NfVFYpLCAiU0NUViJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KE5ldHdvcms6OkpvaW5UeXBlOjpDUkVXKSwgIuW4ruS8miJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KE5ldHdvcms6OkpvaW5UeXBlOjpKT0lOX0NSRVcpLCAi5Yqg5YWl5biu5LyaIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oTmV0d29yazo6Sm9pblR5cGU6OkNMT1NFRF9DUkVXKSwgIuWwgemXreW4ruS8miJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KE5ldHdvcms6OkpvaW5UeXBlOjpDTE9TRURfRlJJRU5EUyksICLlsIHpl63lpb3lj4sifSwKCSAgICB7c3RhdGljX2Nhc3Q8aW50PihOZXR3b3JrOjpKb2luVHlwZTo6RklORF9GUklFTkQpLCAi5p+l5om+5aW95Y+LIn0sCgkgICAge3N0YXRpY19jYXN0PGludD4oTmV0d29yazo6Sm9pblR5cGU6OklOVklURV9PTkxZKSwgIuS7hemCgOivtyJ9LAoJICAgIHtzdGF0aWNfY2FzdDxpbnQ+KE5ldHdvcms6OkpvaW5UeXBlOjpTT0xPKSwgIuWNleS6uiJ9LAoJfTsKCglzdGF0aWMgTGlzdENvbW1hbmQgX0pvaW5UeXBleyJqb2luc2Vzc2lvbnR5cGUiLCAi5Yqg5YWl5oiY5bGA57G75Z6LIiwgIuimgeWKoOWFpeeahOaImOWxgOexu+WeiyIsIGdfSm9pblR5cGVzLCBzdGF0aWNfY2FzdDxpbnQ+KE5ldHdvcms6OkpvaW5UeXBlOjpKT0lOX1BVQkxJQyl9OwoKCWNsYXNzIEpvaW5TZXNzaW9uIDogcHVibGljIENvbW1hbmQKCXsKCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQl7CgkJCU5ldHdvcms6OkxhdW5jaEpvaW5UeXBlKHN0YXRpY19jYXN0PE5ldHdvcms6OkpvaW5UeXBlPihfSm9pblR5cGUuR2V0U3RhdGUoKSkpOwoJCX0KCX07CglzdGF0aWMgSm9pblNlc3Npb24gX0pvaW5TZXNzaW9ueyJqb2luc2Vzc2lvbiIsICLliqDlhaXmiJjlsYAiLCAi5Yqg5YWl5oyH5a6a57G75Z6L55qE5oiY5bGAIn07CgoKfQ==
+﻿#include "core/commands/Command.hpp"
+#include "core/commands/ListCommand.hpp"
+#include "game/gta/Network.hpp"
+
+namespace YimMenu::Features
+{
+	static std::vector<std::pair<int, const char*>> g_JoinTypes = {
+	    {static_cast<int>(Network::JoinType::JOIN_PUBLIC), "公开"},
+	    {static_cast<int>(Network::JoinType::NEW_PUBLIC), "单人公开"},
+	    {static_cast<int>(Network::JoinType::SC_TV), "SCTV"},
+	    {static_cast<int>(Network::JoinType::CREW), "帮会"},
+	    {static_cast<int>(Network::JoinType::JOIN_CREW), "加入帮会"},
+	    {static_cast<int>(Network::JoinType::CLOSED_CREW), "封闭帮会"},
+	    {static_cast<int>(Network::JoinType::CLOSED_FRIENDS), "封闭好友"},
+	    {static_cast<int>(Network::JoinType::FIND_FRIEND), "查找好友"},
+	    {static_cast<int>(Network::JoinType::INVITE_ONLY), "仅邀请"},
+	    {static_cast<int>(Network::JoinType::SOLO), "单人"},
+	};
+
+	static ListCommand _JoinType{"joinsessiontype", "加入战局类型", "要加入的战局类型", g_JoinTypes, static_cast<int>(Network::JoinType::JOIN_PUBLIC)};
+
+	class JoinSession : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			Network::LaunchJoinType(static_cast<Network::JoinType>(_JoinType.GetState()));
+		}
+	};
+	static JoinSession _JoinSession{"joinsession", "加入战局", "加入指定类型的战局"};
+
+
+}

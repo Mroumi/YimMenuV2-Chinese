@@ -1,1 +1,24 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgSW5maW5pdGVDbGlwIDogcHVibGljIExvb3BlZENvbW1hbmQKCXsKCQl1c2luZyBMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCWlmIChTZWxmOjpHZXRQZWQoKSkKCQkJCVNlbGY6OkdldFBlZCgpLlNldEluZmluaXRlQ2xpcCh0cnVlKTsKCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkRpc2FibGUoKSBvdmVycmlkZQoJCXsKCQkJaWYgKFNlbGY6OkdldFBlZCgpKQoJCQkJU2VsZjo6R2V0UGVkKCkuU2V0SW5maW5pdGVDbGlwKGZhbHNlKTsKCQl9Cgl9OwoKCXN0YXRpYyBJbmZpbml0ZUNsaXAgX0luZmluaXRlQ2xpcHsiaW5maW5pdGVjbGlwIiwgIuaXoOmZkOW8ueWkuSIsICLkvaDnmoTmnqrmi6XmnInml6DpmZDlvLnlpLkifTsKfQ==
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu::Features
+{
+	class InfiniteClip : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			if (Self::GetPed())
+				Self::GetPed().SetInfiniteClip(true);
+		}
+
+		virtual void OnDisable() override
+		{
+			if (Self::GetPed())
+				Self::GetPed().SetInfiniteClip(false);
+		}
+	};
+
+	static InfiniteClip _InfiniteClip{"infiniteclip", "无限弹夹", "你的枪拥有无限弹夹"};
+}

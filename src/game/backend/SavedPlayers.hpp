@@ -1,1 +1,92 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1NhdmVkUGxheWVyRGF0YS5ocHAiDQojaW5jbHVkZSAiZ2FtZS9ndGEvUGxheWVyLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgljbGFzcyBTYXZlZFBsYXllcnMNCgl7DQoJCXN0YXRpYyBjb25zdGV4cHIgYXV0byBQTEFZRVJTX1BFUl9CVUNLRVQgPSAxMDA7DQoJCXN0YXRpYyBjb25zdGV4cHIgYXV0byBBVVRPX1JFRlJFU0hfVElNRSA9IDNtaW47DQoNCgkJc3RkOjp1bm9yZGVyZWRfbWFwPHN0ZDo6dWludDY0X3QsIFNhdmVkUGxheWVyRGF0YT4gbV9TYXZlZFBsYXllcnM7DQoJCWJvb2wgbV9GZXRjaGluZ1BsYXllckluZm87DQoJCXN0ZDo6ZmlsZXN5c3RlbTo6cGF0aCBtX1BsYXllcnNGaWxlOw0KCQlzdGQ6OmNocm9ubzo6c3lzdGVtX2Nsb2NrOjp0aW1lX3BvaW50IG1fTGFzdFBsYXllckluZm9GZXRjaDsNCg0KCQlTYXZlZFBsYXllcnMoKTsNCgkJflNhdmVkUGxheWVycygpOw0KDQoJCXZvaWQgVXBkYXRlRmV0Y2hlZERhdGEoU2F2ZWRQbGF5ZXJEYXRhJiBzYXZlZF9kYXRhLCBjb25zdCBGZXRjaGVkUGxheWVyRGF0YSYgZmV0Y2hlZF9kYXRhKTsNCg0KCQl2b2lkIFJ1blNjcmlwdEltcGwoKTsNCgkJdm9pZCBGZXRjaFBsYXllckluZm9JbXBsKGJvb2wgdHJhY2tlZF9vbmx5ID0gZmFsc2UpOw0KCQlTYXZlZFBsYXllckRhdGEqIEdldFBsYXllckRhdGFJbXBsKHN0ZDo6dWludDY0X3QgaWQpOw0KCQlTYXZlZFBsYXllckRhdGEqIEdldFBsYXllckRhdGFJbXBsKFBsYXllciBwbGF5ZXIsIGJvb2wgY3JlYXRlID0gdHJ1ZSk7DQoJCXZvaWQgQWRkUGxheWVyRGF0YUltcGwoc3RkOjp1aW50NjRfdCBpZCwgc3RkOjpzdHJpbmdfdmlldyB1c2VybmFtZSk7DQoJCXZvaWQgVXBkYXRlUm9ja3N0YXJJZEltcGwoc3RkOjp1aW50NjRfdCBpZCwgc3RkOjp1aW50NjRfdCBuZXdfaWQpOw0KCQl2b2lkIFJlbW92ZVBsYXllckRhdGFJbXBsKHN0ZDo6dWludDY0X3QgaWQpOw0KCQl2b2lkIExvYWRJbXBsKCk7DQoJCXZvaWQgU2F2ZUltcGwoKTsNCgkJdm9pZCBPblBsYXllckpvaW5JbXBsKFBsYXllciBwbGF5ZXIpOw0KDQoJCXN0YXRpYyBTYXZlZFBsYXllcnMmIEdldEluc3RhbmNlKCkNCgkJew0KCQkJc3RhdGljIFNhdmVkUGxheWVycyBpbnN0YW5jZTsNCgkJCXJldHVybiBpbnN0YW5jZTsNCgkJfQ0KDQoJcHVibGljOg0KCQlzdGF0aWMgdm9pZCBSdW5TY3JpcHQoKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLlJ1blNjcmlwdEltcGwoKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIEZldGNoUGxheWVySW5mbyhib29sIHRyYWNrZWRfb25seSA9IGZhbHNlKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLkZldGNoUGxheWVySW5mb0ltcGwodHJhY2tlZF9vbmx5KTsNCgkJfQ0KDQoJCXN0YXRpYyBTYXZlZFBsYXllckRhdGEqIEdldFBsYXllckRhdGEoc3RkOjp1aW50NjRfdCBpZCkNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkuR2V0UGxheWVyRGF0YUltcGwoaWQpOw0KCQl9DQoNCgkJc3RhdGljIFNhdmVkUGxheWVyRGF0YSogR2V0UGxheWVyRGF0YShQbGF5ZXIgcGxheWVyLCBib29sIGNyZWF0ZSA9IHRydWUpDQoJCXsNCgkJCXJldHVybiBHZXRJbnN0YW5jZSgpLkdldFBsYXllckRhdGFJbXBsKHBsYXllciwgY3JlYXRlKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIEFkZFBsYXllckRhdGEoc3RkOjp1aW50NjRfdCBpZCwgc3RkOjpzdHJpbmdfdmlldyB1c2VybmFtZSkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5BZGRQbGF5ZXJEYXRhSW1wbChpZCwgdXNlcm5hbWUpOw0KCQl9DQoNCgkJLy8gVE9ETzogdGhpcyBjYW5ub3QgYmUgc2FmZWx5IGNhbGxlZCBvdXRzaWRlIHRoZSBzYXZlZCBwbGF5ZXJzIGZyb250ZW5kIG1lbnUuIEludmFsaWRhdGVzIGFsbCBTYXZlZFBsYXllckRhdGEgcG9pbnRlcnMgZHVlIHRvIHBvdGVudGlhbCBtYXAgcmVhbGxvY2F0aW9uDQoJCXN0YXRpYyB2b2lkIFVwZGF0ZVJvY2tzdGFySWQoc3RkOjp1aW50NjRfdCBvbGRfaWQsIHN0ZDo6dWludDY0X3QgbmV3X2lkKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLlVwZGF0ZVJvY2tzdGFySWRJbXBsKG9sZF9pZCwgbmV3X2lkKTsNCgkJfQ0KDQoJCS8vIFRPRE86IHRoaXMgY2Fubm90IGJlIHNhZmVseSBjYWxsZWQgb3V0c2lkZSB0aGUgc2F2ZWQgcGxheWVycyBmcm9udGVuZCBtZW51DQoJCXN0YXRpYyB2b2lkIFJlbW92ZVBsYXllckRhdGEoc3RkOjp1aW50NjRfdCBpZCkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5SZW1vdmVQbGF5ZXJEYXRhSW1wbChpZCk7DQoJCX0NCg0KCQlzdGF0aWMgc3RkOjp1bm9yZGVyZWRfbWFwPHN0ZDo6dWludDY0X3QsIFNhdmVkUGxheWVyRGF0YT4mIEdldFNhdmVkUGxheWVycygpDQoJCXsNCgkJCXJldHVybiBHZXRJbnN0YW5jZSgpLm1fU2F2ZWRQbGF5ZXJzOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgU2F2ZSgpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuU2F2ZUltcGwoKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIE9uUGxheWVySm9pbihQbGF5ZXIgcGxheWVyKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLk9uUGxheWVySm9pbkltcGwocGxheWVyKTsNCgkJfQ0KCX07DQp9
+#pragma once
+#include "game/backend/SavedPlayerData.hpp"
+#include "game/gta/Player.hpp"
+
+namespace YimMenu
+{
+	class SavedPlayers
+	{
+		static constexpr auto PLAYERS_PER_BUCKET = 100;
+		static constexpr auto AUTO_REFRESH_TIME = 3min;
+
+		std::unordered_map<std::uint64_t, SavedPlayerData> m_SavedPlayers;
+		bool m_FetchingPlayerInfo;
+		std::filesystem::path m_PlayersFile;
+		std::chrono::system_clock::time_point m_LastPlayerInfoFetch;
+
+		SavedPlayers();
+		~SavedPlayers();
+
+		void UpdateFetchedData(SavedPlayerData& saved_data, const FetchedPlayerData& fetched_data);
+
+		void RunScriptImpl();
+		void FetchPlayerInfoImpl(bool tracked_only = false);
+		SavedPlayerData* GetPlayerDataImpl(std::uint64_t id);
+		SavedPlayerData* GetPlayerDataImpl(Player player, bool create = true);
+		void AddPlayerDataImpl(std::uint64_t id, std::string_view username);
+		void UpdateRockstarIdImpl(std::uint64_t id, std::uint64_t new_id);
+		void RemovePlayerDataImpl(std::uint64_t id);
+		void LoadImpl();
+		void SaveImpl();
+		void OnPlayerJoinImpl(Player player);
+
+		static SavedPlayers& GetInstance()
+		{
+			static SavedPlayers instance;
+			return instance;
+		}
+
+	public:
+		static void RunScript()
+		{
+			GetInstance().RunScriptImpl();
+		}
+
+		static void FetchPlayerInfo(bool tracked_only = false)
+		{
+			GetInstance().FetchPlayerInfoImpl(tracked_only);
+		}
+
+		static SavedPlayerData* GetPlayerData(std::uint64_t id)
+		{
+			return GetInstance().GetPlayerDataImpl(id);
+		}
+
+		static SavedPlayerData* GetPlayerData(Player player, bool create = true)
+		{
+			return GetInstance().GetPlayerDataImpl(player, create);
+		}
+
+		static void AddPlayerData(std::uint64_t id, std::string_view username)
+		{
+			GetInstance().AddPlayerDataImpl(id, username);
+		}
+
+		// TODO: this cannot be safely called outside the saved players frontend menu. Invalidates all SavedPlayerData pointers due to potential map reallocation
+		static void UpdateRockstarId(std::uint64_t old_id, std::uint64_t new_id)
+		{
+			GetInstance().UpdateRockstarIdImpl(old_id, new_id);
+		}
+
+		// TODO: this cannot be safely called outside the saved players frontend menu
+		static void RemovePlayerData(std::uint64_t id)
+		{
+			GetInstance().RemovePlayerDataImpl(id);
+		}
+
+		static std::unordered_map<std::uint64_t, SavedPlayerData>& GetSavedPlayers()
+		{
+			return GetInstance().m_SavedPlayers;
+		}
+
+		static void Save()
+		{
+			GetInstance().SaveImpl();
+		}
+
+		static void OnPlayerJoin(Player player)
+		{
+			GetInstance().OnPlayerJoinImpl(player);
+		}
+	};
+}

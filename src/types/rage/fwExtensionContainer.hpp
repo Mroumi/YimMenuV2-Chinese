@@ -1,1 +1,14 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlICJmd0V4dGVuc2lvbi5ocHAiDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3MgZndFeHRlbnNpb25Db250YWluZXINCgl7DQoJcHVibGljOg0KCQlmd0V4dGVuc2lvbiogbV9FbnRyeTsgICAgICAgICAvLzB4MDAwMA0KCQlmd0V4dGVuc2lvbkNvbnRhaW5lciogbV9OZXh0OyAvLzB4MDAwOA0KCX07IC8vU2l6ZTogMHgwMDEwDQoJc3RhdGljX2Fzc2VydChzaXplb2YoZndFeHRlbnNpb25Db250YWluZXIpID09IDB4MTApOw0KfQ==
+#pragma once
+
+#include "fwExtension.hpp"
+
+namespace rage
+{
+	class fwExtensionContainer
+	{
+	public:
+		fwExtension* m_Entry;         //0x0000
+		fwExtensionContainer* m_Next; //0x0008
+	}; //Size: 0x0010
+	static_assert(sizeof(fwExtensionContainer) == 0x10);
+}

@@ -1,1 +1,11 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJc3RydWN0IHJsU2NUYXNrU3RhdHVzDQoJew0KCQl2b2lkKiBtX1BhZCA9IG51bGxwdHI7DQoJCWludCBtX1N0YXR1cyA9IDA7DQoJCWludCBtX0Vycm9yQ29kZSA9IDA7DQoJfTsNCn0=
+#pragma once
+
+namespace rage
+{
+	struct rlScTaskStatus
+	{
+		void* m_Pad = nullptr;
+		int m_Status = 0;
+		int m_ErrorCode = 0;
+	};
+}

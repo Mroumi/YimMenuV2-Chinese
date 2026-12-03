@@ -1,1 +1,26 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBNb2JpbGVSYWRpbyA6IHB1YmxpYyBMb29wZWRDb21tYW5kCgl7CgkJdXNpbmcgTG9vcGVkQ29tbWFuZDo6TG9vcGVkQ29tbWFuZDsKCgoJCXZpcnR1YWwgdm9pZCBPblRpY2soKSBvdmVycmlkZQoJCXsKCQkJQVVESU86OlNFVF9NT0JJTEVfUEhPTkVfUkFESU9fU1RBVEUodHJ1ZSk7CgkJCUFVRElPOjpTRVRfTU9CSUxFX1JBRElPX0VOQUJMRURfRFVSSU5HX0dBTUVQTEFZKHRydWUpOwoJCX0KCgkJdmlydHVhbCB2b2lkIE9uRGlzYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlBVURJTzo6U0VUX01PQklMRV9QSE9ORV9SQURJT19TVEFURShmYWxzZSk7CgkJCUFVRElPOjpTRVRfTU9CSUxFX1JBRElPX0VOQUJMRURfRFVSSU5HX0dBTUVQTEFZKGZhbHNlKTsKCQl9Cgl9OwoKCXN0YXRpYyBNb2JpbGVSYWRpbyBfTW9iaWxlUmFkaW97Im1vYmlsZXJhZGlvIiwgIumaj+i6q+eUteWPsCIsICLlhYHorrjkvaDmraXooYzml7bnlKjlv6vmjbfplK4gUSDmlLblkKzku7vmhI/nlLXlj7AifTsKfQo=
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Features
+{
+	class MobileRadio : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+
+		virtual void OnTick() override
+		{
+			AUDIO::SET_MOBILE_PHONE_RADIO_STATE(true);
+			AUDIO::SET_MOBILE_RADIO_ENABLED_DURING_GAMEPLAY(true);
+		}
+
+		virtual void OnDisable() override
+		{
+			AUDIO::SET_MOBILE_PHONE_RADIO_STATE(false);
+			AUDIO::SET_MOBILE_RADIO_ENABLED_DURING_GAMEPLAY(false);
+		}
+	};
+
+	static MobileRadio _MobileRadio{"mobileradio", "随身电台", "允许你步行时用快捷键 Q 收听任意电台"};
+}

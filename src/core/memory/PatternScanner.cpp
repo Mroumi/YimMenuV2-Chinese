@@ -1,1 +1,98 @@
-I2luY2x1ZGUgIlBhdHRlcm5TY2FubmVyLmhwcCINCg0KI2luY2x1ZGUgIk1vZHVsZS5ocHAiDQojaW5jbHVkZSAiTW9kdWxlTWdyLmhwcCINCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvUGF0dGVybkNhY2hlLmhwcCINCg0KI2luY2x1ZGUgPGZ1dHVyZT4NCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglQYXR0ZXJuU2Nhbm5lcjo6UGF0dGVyblNjYW5uZXIoY29uc3QgTW9kdWxlKiBtb2R1bGUpIDoNCgkgICAgbV9Nb2R1bGUobW9kdWxlKSwNCgkgICAgbV9QYXR0ZXJucygpDQoJew0KCX0NCg0KCWJvb2wgUGF0dGVyblNjYW5uZXI6OlNjYW4oKQ0KCXsNCgkJaWYgKCFtX01vZHVsZSB8fCAhbV9Nb2R1bGUtPlZhbGlkKCkpDQoJCQlyZXR1cm4gZmFsc2U7DQoNCgkJYm9vbCBzY2FuU3VjY2VzcyA9IHRydWU7DQoNCgkJaWYgKCFNb2R1bGVNZ3IuSXNNYW51YWxNYXBwZWQoKSkNCgkJew0KCQkJc3RkOjp2ZWN0b3I8c3RkOjpmdXR1cmU8Ym9vbD4+IGpvYnM7DQoJCQlmb3IgKGNvbnN0IGF1dG8mIFtwYXR0ZXJuLCBmdW5jXSA6IG1fUGF0dGVybnMpDQoJCQl7DQoJCQkJam9icy5lbXBsYWNlX2JhY2soc3RkOjphc3luYygmUGF0dGVyblNjYW5uZXI6OlNjYW5JbnRlcm5hbCwgdGhpcywgcGF0dGVybiwgZnVuYykpOw0KCQkJfQ0KDQoJCQlmb3IgKGF1dG8mIGpvYiA6IGpvYnMpDQoJCQl7DQoJCQkJam9iLndhaXQoKTsNCg0KCQkJCWlmIChzY2FuU3VjY2VzcykNCgkJCQkJc2NhblN1Y2Nlc3MgPSBqb2IuZ2V0KCk7DQoJCQl9DQoJCX0NCgkJZWxzZQ0KCQl7DQoJCQkvLyBzcGF3bmluZyB0aHJlYWRzIHNlZW1zIHRvIHRocm93IFNUQVRVU19USFJFQURQT09MX0ZSRUVfTElCUkFSWV9PTl9DT01QTEVUSU9OX0ZBSUxFRCB3aGVuIG1hbnVhbCBtYXBwaW5nDQoJCQlmb3IgKGNvbnN0IGF1dG8mIFtwYXR0ZXJuLCBmdW5jXSA6IG1fUGF0dGVybnMpDQoJCQkJc2NhblN1Y2Nlc3MgPSBzY2FuU3VjY2VzcyAmJiBQYXR0ZXJuU2Nhbm5lcjo6U2NhbkludGVybmFsKHBhdHRlcm4sIGZ1bmMpOw0KCQl9DQoNCgkJcmV0dXJuIHNjYW5TdWNjZXNzOw0KCX0NCg0KCWJvb2wgUGF0dGVyblNjYW5uZXI6OlNjYW5JbnRlcm5hbChjb25zdCBJUGF0dGVybiogcGF0dGVybiwgUGF0dGVybkZ1bmMgZnVuYykgY29uc3QNCgl7DQoJCWNvbnN0IGF1dG8gc2lnbmF0dXJlID0gcGF0dGVybi0+U2lnbmF0dXJlKCk7DQoNCgkJaWYgKFBhdHRlcm5DYWNoZTo6SXNJbml0aWFsaXplZCgpKQ0KCQl7DQoJCQlhdXRvIG9mZnNldCA9IFBhdHRlcm5DYWNoZTo6R2V0Q2FjaGVkT2Zmc2V0KHBhdHRlcm4tPkhhc2goKS5VcGRhdGUobV9Nb2R1bGUtPlNpemUoKSkpOw0KCQkJaWYgKG9mZnNldC5oYXNfdmFsdWUoKSkNCgkJCXsNCgkJCQlMT0dGKElORk8sICJVc2luZyBjYWNoZWQgcGF0dGVybiBbe31dIDogW3s6WH1dIFtIYXNoKCk6IHs6WH1dIiwgcGF0dGVybi0+TmFtZSgpLCBtX01vZHVsZS0+QmFzZSgpICsgb2Zmc2V0LnZhbHVlKCksIHBhdHRlcm4tPkhhc2goKS5VcGRhdGUobV9Nb2R1bGUtPlNpemUoKSkubV9IYXNoKTsNCgkJCQlzdGQ6Omludm9rZShmdW5jLCBtX01vZHVsZS0+QmFzZSgpICsgb2Zmc2V0LnZhbHVlKCkpOw0KCQkJCXJldHVybiB0cnVlOw0KCQkJfQ0KCQl9DQoNCgkJZm9yIChhdXRvIGkgPSBtX01vZHVsZS0+QmFzZSgpOyBpIDwgbV9Nb2R1bGUtPkVuZCgpOyArK2kpDQoJCXsNCgkJCWlmIChzaWduYXR1cmUuc2l6ZSgpICsgaSA+IG1fTW9kdWxlLT5FbmQoKSkNCgkJCQlicmVhazsNCg0KCQkJY29uc3QgYXV0byBpbnN0cnVjdGlvbiA9IHJlaW50ZXJwcmV0X2Nhc3Q8c3RkOjp1aW50OF90Kj4oaSk7DQoJCQlib29sIGZvdW5kID0gdHJ1ZTsNCgkJCWZvciAoc3RkOjpzaXplX3QgaW5zdHJ1Y3Rpb25JZHggPSAwOyBpbnN0cnVjdGlvbklkeCA8IHNpZ25hdHVyZS5zaXplKCk7ICsraW5zdHJ1Y3Rpb25JZHgpDQoJCQl7DQoJCQkJaWYgKHNpZ25hdHVyZVtpbnN0cnVjdGlvbklkeF0gJiYgc2lnbmF0dXJlW2luc3RydWN0aW9uSWR4XS52YWx1ZSgpICE9IGluc3RydWN0aW9uW2luc3RydWN0aW9uSWR4XSkNCgkJCQl7DQoJCQkJCWZvdW5kID0gZmFsc2U7DQoJCQkJfQ0KCQkJfQ0KDQoJCQlpZiAoZm91bmQpDQoJCQl7DQoJCQkJTE9HKElORk8pIDw8ICJGb3VuZCBwYXR0ZXJuIFsiIDw8IHBhdHRlcm4tPk5hbWUoKSA8PCAiXSA6IFsiIDw8IEhFWChpKSA8PCAiXSI7DQoNCgkJCQlzdGQ6Omludm9rZShmdW5jLCBpKTsNCg0KCQkJCWlmIChQYXR0ZXJuQ2FjaGU6OklzSW5pdGlhbGl6ZWQoKSkNCgkJCQl7DQoJCQkJCVBhdHRlcm5DYWNoZTo6VXBkYXRlQ2FjaGVkT2Zmc2V0KHBhdHRlcm4tPkhhc2goKS5VcGRhdGUobV9Nb2R1bGUtPlNpemUoKSksIGkgLSBtX01vZHVsZS0+QmFzZSgpKTsNCgkJCQl9DQoNCgkJCQlyZXR1cm4gdHJ1ZTsNCgkJCX0NCgkJfQ0KDQoJCUxPRyhXQVJOSU5HKSA8PCAiRmFpbGVkIHRvIGZpbmQgcGF0dGVybiBbIiA8PCBwYXR0ZXJuLT5OYW1lKCkgPDwgIl0iOw0KCQlyZXR1cm4gZmFsc2U7DQoJfQ0KfQ==
+#include "PatternScanner.hpp"
+
+#include "Module.hpp"
+#include "ModuleMgr.hpp"
+#include "core/backend/PatternCache.hpp"
+
+#include <future>
+
+namespace YimMenu
+{
+	PatternScanner::PatternScanner(const Module* module) :
+	    m_Module(module),
+	    m_Patterns()
+	{
+	}
+
+	bool PatternScanner::Scan()
+	{
+		if (!m_Module || !m_Module->Valid())
+			return false;
+
+		bool scanSuccess = true;
+
+		if (!ModuleMgr.IsManualMapped())
+		{
+			std::vector<std::future<bool>> jobs;
+			for (const auto& [pattern, func] : m_Patterns)
+			{
+				jobs.emplace_back(std::async(&PatternScanner::ScanInternal, this, pattern, func));
+			}
+
+			for (auto& job : jobs)
+			{
+				job.wait();
+
+				if (scanSuccess)
+					scanSuccess = job.get();
+			}
+		}
+		else
+		{
+			// spawning threads seems to throw STATUS_THREADPOOL_FREE_LIBRARY_ON_COMPLETION_FAILED when manual mapping
+			for (const auto& [pattern, func] : m_Patterns)
+				scanSuccess = scanSuccess && PatternScanner::ScanInternal(pattern, func);
+		}
+
+		return scanSuccess;
+	}
+
+	bool PatternScanner::ScanInternal(const IPattern* pattern, PatternFunc func) const
+	{
+		const auto signature = pattern->Signature();
+
+		if (PatternCache::IsInitialized())
+		{
+			auto offset = PatternCache::GetCachedOffset(pattern->Hash().Update(m_Module->Size()));
+			if (offset.has_value())
+			{
+				LOGF(INFO, "Using cached pattern [{}] : [{:X}] [Hash(): {:X}]", pattern->Name(), m_Module->Base() + offset.value(), pattern->Hash().Update(m_Module->Size()).m_Hash);
+				std::invoke(func, m_Module->Base() + offset.value());
+				return true;
+			}
+		}
+
+		for (auto i = m_Module->Base(); i < m_Module->End(); ++i)
+		{
+			if (signature.size() + i > m_Module->End())
+				break;
+
+			const auto instruction = reinterpret_cast<std::uint8_t*>(i);
+			bool found = true;
+			for (std::size_t instructionIdx = 0; instructionIdx < signature.size(); ++instructionIdx)
+			{
+				if (signature[instructionIdx] && signature[instructionIdx].value() != instruction[instructionIdx])
+				{
+					found = false;
+				}
+			}
+
+			if (found)
+			{
+				LOG(INFO) << "Found pattern [" << pattern->Name() << "] : [" << HEX(i) << "]";
+
+				std::invoke(func, i);
+
+				if (PatternCache::IsInitialized())
+				{
+					PatternCache::UpdateCachedOffset(pattern->Hash().Update(m_Module->Size()), i - m_Module->Base());
+				}
+
+				return true;
+			}
+		}
+
+		LOG(WARNING) << "Failed to find pattern [" << pattern->Name() << "]";
+		return false;
+	}
+}

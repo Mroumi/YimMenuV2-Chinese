@@ -1,1 +1,13 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y2hyb25vPg0KI2luY2x1ZGUgPHVub3JkZXJlZF9zZXQ+DQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgUGxheWVyRGF0YQ0KCXsNCglwdWJsaWM6DQoJCWJvb2wgbV9Jc01vZGRlcnt9Ow0KCQlib29sIG1fUnVuRnJlZW1vZGVTdGF0ZUtpY2t7fTsNCgl9Ow0KfQ==
+#pragma once
+#include <chrono>
+#include <unordered_set>
+
+namespace YimMenu
+{
+	class PlayerData
+	{
+	public:
+		bool m_IsModder{};
+		bool m_RunFreemodeStateKick{};
+	};
+}

@@ -1,1 +1,49 @@
-77u/I2luY2x1ZGUgIlZlaGljbGUuaHBwIgojaW5jbHVkZSAiZ2FtZS9mcm9udGVuZC9pdGVtcy9JdGVtcy5ocHAiCiNpbmNsdWRlICJnYW1lL2Zyb250ZW5kL3N1Ym1lbnVzL1ZlaGljbGUvU3Bhd25WZWhpY2xlLmhwcCIKI2luY2x1ZGUgIlZlaGljbGUvVmVoaWNsZUVkaXRvci5ocHAiCiNpbmNsdWRlICJWZWhpY2xlL1NhdmVkVmVoaWNsZXMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OlN1Ym1lbnVzCnsKCVZlaGljbGU6OlZlaGljbGUoKSA6CgkJI2RlZmluZSBJQ09OX0ZBX0NBUiAiXHhlZlx4ODZceGI5IgoJICAgIFN1Ym1lbnU6OlN1Ym1lbnUoIui9veWFtyIsIElDT05fRkFfQ0FSKQoJewoJCWF1dG8gbWFpbiA9IHN0ZDo6bWFrZV9zaGFyZWQ8Q2F0ZWdvcnk+KCLkuLvoj5zljZUiKTsKCgkJYXV0byBnbG9iYWxzID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuWFqOWxgCIpOwoJCWF1dG8gdG9vbHMgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi5bel5YW3IiwgMik7CgkJYXV0byBtaXNjID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuadgumhuSIpOwoKCQlnbG9iYWxzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigidmVoaWNsZWdvZG1vZGUiX0osICLml6DmlYwiKSk7CgkJZ2xvYmFscy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImtlZXBmaXhlZCJfSiwgIuS/neaMgeS/ruWkjSIpKTsKCQlnbG9iYWxzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiaG9ybmJvb3N0Il9KKSk7CgkJZ2xvYmFscy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oIm1vZGlmeWJvb3N0YmVoYXZpb3IiX0opKTsKCQlnbG9iYWxzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29uZGl0aW9uYWxJdGVtPigibW9kaWZ5Ym9vc3RiZWhhdmlvciJfSiwgc3RkOjptYWtlX3NoYXJlZDxMaXN0Q29tbWFuZEl0ZW0+KCJib29zdGJlaGF2aW9yIl9KKSkpOwoKCQl0b29scy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiZW50ZXJsYXN0dmVoaWNsZSJfSikpOwoJCXRvb2xzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJyZXBhaXJ2ZWhpY2xlIl9KKSk7CgkJdG9vbHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImZpeGFsbHZlaGljbGVzIl9KKSk7CgkJdG9vbHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImNhbGxtZWNoYW5pYyJfSikpOwoJCXRvb2xzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJyZXF1ZXN0cHYiX0opKTsKCQl0b29scy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiZGVzcGF3bnB2Il9KKSk7CgkJdG9vbHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oInNhdmVwZXJzb25hbHZlaGljbGUiX0opKTsKCgkJbWlzYy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oInNwZWVkb21ldGVyIl9KKSk7CgkJbWlzYy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oInNlYXRiZWx0Il9KKSk7CgkJbWlzYy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImxvd2VydmVoaWNsZXN0YW5jZSJfSiwgIumZjeS9jui9pui6q+Wnv+aAgSIpKTsKCQltaXNjLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiYWxsb3doYXRzaW52ZWhpY2xlcyJfSikpOwoJCW1pc2MtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJsc2NjdXN0b21zYnlwYXNzIl9KKSk7CgkJbWlzYy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImRsY3ZlaGljbGVzIl9KKSk7CgoJCW1haW4tPkFkZEl0ZW0oZ2xvYmFscyk7CgkJbWFpbi0+QWRkSXRlbSh0b29scyk7CgkJbWFpbi0+QWRkSXRlbShtaXNjKTsKCgkJQWRkQ2F0ZWdvcnkoc3RkOjptb3ZlKG1haW4pKTsKCQlBZGRDYXRlZ29yeShCdWlsZFNwYXduVmVoaWNsZU1lbnUoKSk7CgkJQWRkQ2F0ZWdvcnkoQnVpbGRWZWhpY2xlRWRpdG9yTWVudSgpKTsKCQlBZGRDYXRlZ29yeShCdWlsZFNhdmVkVmVoaWNsZXNNZW51KCkpOwoJfQp9
+﻿#include "Vehicle.hpp"
+#include "game/frontend/items/Items.hpp"
+#include "game/frontend/submenus/Vehicle/SpawnVehicle.hpp"
+#include "Vehicle/VehicleEditor.hpp"
+#include "Vehicle/SavedVehicles.hpp"
+
+namespace YimMenu::Submenus
+{
+	Vehicle::Vehicle() :
+		#define ICON_FA_CAR "\xef\x86\xb9"
+	    Submenu::Submenu("载具", ICON_FA_CAR)
+	{
+		auto main = std::make_shared<Category>("主菜单");
+
+		auto globals = std::make_shared<Group>("全局");
+		auto tools = std::make_shared<Group>("工具", 2);
+		auto misc = std::make_shared<Group>("杂项");
+
+		globals->AddItem(std::make_shared<BoolCommandItem>("vehiclegodmode"_J, "无敌"));
+		globals->AddItem(std::make_shared<BoolCommandItem>("keepfixed"_J, "保持修复"));
+		globals->AddItem(std::make_shared<BoolCommandItem>("hornboost"_J));
+		globals->AddItem(std::make_shared<BoolCommandItem>("modifyboostbehavior"_J));
+		globals->AddItem(std::make_shared<ConditionalItem>("modifyboostbehavior"_J, std::make_shared<ListCommandItem>("boostbehavior"_J)));
+
+		tools->AddItem(std::make_shared<CommandItem>("enterlastvehicle"_J));
+		tools->AddItem(std::make_shared<CommandItem>("repairvehicle"_J));
+		tools->AddItem(std::make_shared<CommandItem>("fixallvehicles"_J));
+		tools->AddItem(std::make_shared<CommandItem>("callmechanic"_J));
+		tools->AddItem(std::make_shared<CommandItem>("requestpv"_J));
+		tools->AddItem(std::make_shared<CommandItem>("despawnpv"_J));
+		tools->AddItem(std::make_shared<CommandItem>("savepersonalvehicle"_J));
+
+		misc->AddItem(std::make_shared<BoolCommandItem>("speedometer"_J));
+		misc->AddItem(std::make_shared<BoolCommandItem>("seatbelt"_J));
+		misc->AddItem(std::make_shared<BoolCommandItem>("lowervehiclestance"_J, "降低车身姿态"));
+		misc->AddItem(std::make_shared<BoolCommandItem>("allowhatsinvehicles"_J));
+		misc->AddItem(std::make_shared<BoolCommandItem>("lsccustomsbypass"_J));
+		misc->AddItem(std::make_shared<BoolCommandItem>("dlcvehicles"_J));
+
+		main->AddItem(globals);
+		main->AddItem(tools);
+		main->AddItem(misc);
+
+		AddCategory(std::move(main));
+		AddCategory(BuildSpawnVehicleMenu());
+		AddCategory(BuildVehicleEditorMenu());
+		AddCategory(BuildSavedVehiclesMenu());
+	}
+}

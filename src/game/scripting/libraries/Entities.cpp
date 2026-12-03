@@ -1,1 +1,68 @@
-I2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YUxpYnJhcnkuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVNjcmlwdC5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhVXRpbHMuaHBwIg0KI2luY2x1ZGUgImdhbWUvZ3RhL1Bvb2xzLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okx1YQ0Kew0KCWNsYXNzIEVudGl0aWVzIDogTHVhTGlicmFyeQ0KCXsNCgkJdXNpbmcgTHVhTGlicmFyeTo6THVhTGlicmFyeTsNCg0KCQl0ZW1wbGF0ZTx0eXBlbmFtZSBQb29sVmlldz4NCgkJc3RhdGljIGludCBQdXNoSGFuZGxlc0Zyb21Qb29sKGx1YV9TdGF0ZSogc3RhdGUsIFBvb2xWaWV3IHBvb2wpDQoJCXsNCgkJCWx1YV9uZXd0YWJsZShzdGF0ZSk7DQoJCQlpbnQgaWR4ID0gMTsNCgkJCWZvciAoYXV0byBlbnRpdHkgOiBwb29sKQ0KCQkJew0KCQkJCWlmICghZW50aXR5KQ0KCQkJCQljb250aW51ZTsNCgkJCQlsdWFfcHVzaGludGVnZXIoc3RhdGUsIGVudGl0eS5HZXRIYW5kbGUoKSk7DQoJCQkJbHVhX3Jhd3NldGkoc3RhdGUsIC0yLCBpZHgrKyk7DQoJCQl9DQoJCQlyZXR1cm4gMTsNCgkJfQ0KCQkNCgkJc3RhdGljIGludCBHZXRBbGxWZWhpY2xlc0FzSGFuZGxlcyhsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlpZiAoIUdldFZlaGljbGVQb29sKCkpDQoJCQl7DQoJCQkJbHVhX25ld3RhYmxlKHN0YXRlKTsNCgkJCQlyZXR1cm4gMTsNCgkJCX0NCgkJCXJldHVybiBQdXNoSGFuZGxlc0Zyb21Qb29sKHN0YXRlLCBQb29sczo6R2V0VmVoaWNsZXMoKSk7DQoJCX0NCg0KCQlzdGF0aWMgaW50IEdldEFsbFBlZHNBc0hhbmRsZXMobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJaWYgKCFHZXRQZWRQb29sKCkpDQoJCQl7DQoJCQkJbHVhX25ld3RhYmxlKHN0YXRlKTsNCgkJCQlyZXR1cm4gMTsNCgkJCX0NCgkJCXJldHVybiBQdXNoSGFuZGxlc0Zyb21Qb29sKHN0YXRlLCBQb29sczo6R2V0UGVkcygpKTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgR2V0QWxsT2JqZWN0c0FzSGFuZGxlcyhsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlpZiAoIUdldE9iamVjdFBvb2woKSkNCgkJCXsNCgkJCQlsdWFfbmV3dGFibGUoc3RhdGUpOw0KCQkJCXJldHVybiAxOw0KCQkJfQ0KCQkJcmV0dXJuIFB1c2hIYW5kbGVzRnJvbVBvb2woc3RhdGUsIFBvb2xzOjpHZXRPYmplY3RzKCkpOw0KCQl9DQoNCgkJdmlydHVhbCB2b2lkIFJlZ2lzdGVyKGx1YV9TdGF0ZSogc3RhdGUpIG92ZXJyaWRlDQoJCXsNCgkJCWx1YV9uZXd0YWJsZShzdGF0ZSk7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgR2V0QWxsVmVoaWNsZXNBc0hhbmRsZXMsICJnZXRfYWxsX3ZlaGljbGVzX2FzX2hhbmRsZXMiKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBHZXRBbGxQZWRzQXNIYW5kbGVzLCAiZ2V0X2FsbF9wZWRzX2FzX2hhbmRsZXMiKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBHZXRBbGxPYmplY3RzQXNIYW5kbGVzLCAiZ2V0X2FsbF9vYmplY3RzX2FzX2hhbmRsZXMiKTsNCgkJCWx1YV9zZXRnbG9iYWwoc3RhdGUsICJlbnRpdGllcyIpOw0KCQl9DQoJfTsNCg0KCUVudGl0aWVzIF9FbnRpdGllczsNCn0NCg==
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "game/gta/Pools.hpp"
+
+namespace YimMenu::Lua
+{
+	class Entities : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+
+		template<typename PoolView>
+		static int PushHandlesFromPool(lua_State* state, PoolView pool)
+		{
+			lua_newtable(state);
+			int idx = 1;
+			for (auto entity : pool)
+			{
+				if (!entity)
+					continue;
+				lua_pushinteger(state, entity.GetHandle());
+				lua_rawseti(state, -2, idx++);
+			}
+			return 1;
+		}
+		
+		static int GetAllVehiclesAsHandles(lua_State* state)
+		{
+			if (!GetVehiclePool())
+			{
+				lua_newtable(state);
+				return 1;
+			}
+			return PushHandlesFromPool(state, Pools::GetVehicles());
+		}
+
+		static int GetAllPedsAsHandles(lua_State* state)
+		{
+			if (!GetPedPool())
+			{
+				lua_newtable(state);
+				return 1;
+			}
+			return PushHandlesFromPool(state, Pools::GetPeds());
+		}
+
+		static int GetAllObjectsAsHandles(lua_State* state)
+		{
+			if (!GetObjectPool())
+			{
+				lua_newtable(state);
+				return 1;
+			}
+			return PushHandlesFromPool(state, Pools::GetObjects());
+		}
+
+		virtual void Register(lua_State* state) override
+		{
+			lua_newtable(state);
+			SetFunction(state, GetAllVehiclesAsHandles, "get_all_vehicles_as_handles");
+			SetFunction(state, GetAllPedsAsHandles, "get_all_peds_as_handles");
+			SetFunction(state, GetAllObjectsAsHandles, "get_all_objects_as_handles");
+			lua_setglobal(state, "entities");
+		}
+	};
+
+	Entities _Entities;
+}

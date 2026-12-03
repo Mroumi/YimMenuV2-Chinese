@@ -1,1 +1,33 @@
-77u/I2luY2x1ZGUgIkRvb21zZGF5SGVpc3QuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OlN1Ym1lbnVzCnsKCXN0ZDo6c2hhcmVkX3B0cjxUYWJJdGVtPiBSZW5kZXJEb29tc2RheUhlaXN0TWVudSgpCgl7CgkJYXV0byB0YWIgPSBzdGQ6Om1ha2Vfc2hhcmVkPFRhYkl0ZW0+KCJEb29tc2RheSBIZWlzdCIpOwoKCQlhdXRvIGN1dHMgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi5YiG5oiQIiwgMik7CgkJYXV0byBzZXR1cHMgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi5Lu75Yqh5YeG5aSHIik7CgkJYXV0byBtaXNjID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuadgumhuSIsIDEpOwoKCQljdXRzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8SW50Q29tbWFuZEl0ZW0+KCJkb29tc2RheWhlaXN0Y3V0MSJfSikpOwoJCWN1dHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxJbnRDb21tYW5kSXRlbT4oImRvb21zZGF5aGVpc3RjdXQzIl9KKSk7CgkJY3V0cy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEludENvbW1hbmRJdGVtPigiZG9vbXNkYXloZWlzdGN1dDIiX0opKTsKCQljdXRzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8SW50Q29tbWFuZEl0ZW0+KCJkb29tc2RheWhlaXN0Y3V0NCJfSikpOwoJCWN1dHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImRvb21zZGF5aGVpc3Rmb3JjZXJlYWR5Il9KKSk7CgkJY3V0cy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiZG9vbXNkYXloZWlzdHNldGN1dHMiX0opKTsKCgkJc2V0dXBzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8TGlzdENvbW1hbmRJdGVtPigiZG9vbXNkYXloZWlzdGNhdGVnb3J5Il9KKSk7CgkJc2V0dXBzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJkb29tc2RheWhlaXN0c2V0dXAiX0opKTsKCgkJbWlzYy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiZG9vbXNkYXloZWlzdHNraXBoYWNraW5nIl9KKSk7CgkJbWlzYy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiZG9vbXNkYXloZWlzdGluc3RhbnRmaW5pc2giX0opKTsKCQltaXNjLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJkb29tc2RheWhlaXN0aW5zdGFudGZpbmlzaGFjdDMiX0opKTsKCgkJdGFiLT5BZGRJdGVtKGN1dHMpOwoJCXRhYi0+QWRkSXRlbShzZXR1cHMpOwoJCXRhYi0+QWRkSXRlbShtaXNjKTsKCgkJcmV0dXJuIHRhYjsKCX0KfQ==
+﻿#include "DoomsdayHeist.hpp"
+
+namespace YimMenu::Submenus
+{
+	std::shared_ptr<TabItem> RenderDoomsdayHeistMenu()
+	{
+		auto tab = std::make_shared<TabItem>("Doomsday Heist");
+
+		auto cuts = std::make_shared<Group>("分成", 2);
+		auto setups = std::make_shared<Group>("任务准备");
+		auto misc = std::make_shared<Group>("杂项", 1);
+
+		cuts->AddItem(std::make_shared<IntCommandItem>("doomsdayheistcut1"_J));
+		cuts->AddItem(std::make_shared<IntCommandItem>("doomsdayheistcut3"_J));
+		cuts->AddItem(std::make_shared<IntCommandItem>("doomsdayheistcut2"_J));
+		cuts->AddItem(std::make_shared<IntCommandItem>("doomsdayheistcut4"_J));
+		cuts->AddItem(std::make_shared<CommandItem>("doomsdayheistforceready"_J));
+		cuts->AddItem(std::make_shared<CommandItem>("doomsdayheistsetcuts"_J));
+
+		setups->AddItem(std::make_shared<ListCommandItem>("doomsdayheistcategory"_J));
+		setups->AddItem(std::make_shared<CommandItem>("doomsdayheistsetup"_J));
+
+		misc->AddItem(std::make_shared<CommandItem>("doomsdayheistskiphacking"_J));
+		misc->AddItem(std::make_shared<CommandItem>("doomsdayheistinstantfinish"_J));
+		misc->AddItem(std::make_shared<CommandItem>("doomsdayheistinstantfinishact3"_J));
+
+		tab->AddItem(cuts);
+		tab->AddItem(setups);
+		tab->AddItem(misc);
+
+		return tab;
+	}
+}

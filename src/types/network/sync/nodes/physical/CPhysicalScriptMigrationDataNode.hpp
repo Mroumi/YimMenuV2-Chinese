@@ -1,1 +1,12 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3N5bmMvQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlLmhwcCINCg0KY2xhc3MgQ1BoeXNpY2FsU2NyaXB0TWlncmF0aW9uRGF0YU5vZGUgOiBDUHJvamVjdEJhc2VTeW5jRGF0YU5vZGUNCnsNCnB1YmxpYzoNCglib29sIG1fSGFzRGF0YTsgICAgICAgICAgIC8vIDB4QzANCglpbnQgbV9TY3JpcHRQYXJ0aWNpcGFudHM7IC8vIDB4QzQNCgl1aW50MTZfdCBtX0hvc3RUb2tlbjsgICAgIC8vIDB4QzgNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDUGh5c2ljYWxTY3JpcHRNaWdyYXRpb25EYXRhTm9kZSkgPT0gMHhEMCk7
+#pragma once
+#include <cstdint>
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CPhysicalScriptMigrationDataNode : CProjectBaseSyncDataNode
+{
+public:
+	bool m_HasData;           // 0xC0
+	int m_ScriptParticipants; // 0xC4
+	uint16_t m_HostToken;     // 0xC8
+};
+static_assert(sizeof(CPhysicalScriptMigrationDataNode) == 0xD0);

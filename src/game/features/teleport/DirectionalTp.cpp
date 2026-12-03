@@ -1,1 +1,82 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0Zsb2F0Q29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CglzdGF0aWMgRmxvYXRDb21tYW5kIF9EaXJlY3Rpb25hbFRwRGlzdGFuY2V7ImRpcmVjdGlvbmFsdHBkaXN0YW5jZSIsICLkvKDpgIHot53nprsiLCAi5a6a5ZCR5Lyg6YCB55qE5Lyg6YCB6Led56a7In07CgoJY2xhc3MgVHBGb3J3YXJkIDogcHVibGljIENvbW1hbmQKCXsKCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQl7CgkJCWF1dG8gcGVkID0gU2VsZjo6R2V0UGVkKCk7CgkJCXBlZC5UZWxlcG9ydFRvKEVOVElUWTo6R0VUX09GRlNFVF9GUk9NX0VOVElUWV9JTl9XT1JMRF9DT09SRFMocGVkLkdldEhhbmRsZSgpLCAwLCBfRGlyZWN0aW9uYWxUcERpc3RhbmNlLkdldFN0YXRlKCksIDApKTsKCQl9Cgl9OwoKCWNsYXNzIFRwQmFja3dhcmQgOiBwdWJsaWMgQ29tbWFuZAoJewoJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCXsKCQkJYXV0byBwZWQgPSBTZWxmOjpHZXRQZWQoKTsKCQkJcGVkLlRlbGVwb3J0VG8oRU5USVRZOjpHRVRfT0ZGU0VUX0ZST01fRU5USVRZX0lOX1dPUkxEX0NPT1JEUyhwZWQuR2V0SGFuZGxlKCksIDAsIC1fRGlyZWN0aW9uYWxUcERpc3RhbmNlLkdldFN0YXRlKCksIDApKTsKCQl9Cgl9OwoKCWNsYXNzIFRwUmlnaHQgOiBwdWJsaWMgQ29tbWFuZAoJewoJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCXsKCQkJYXV0byBwZWQgPSBTZWxmOjpHZXRQZWQoKTsKCQkJcGVkLlRlbGVwb3J0VG8oRU5USVRZOjpHRVRfT0ZGU0VUX0ZST01fRU5USVRZX0lOX1dPUkxEX0NPT1JEUyhwZWQuR2V0SGFuZGxlKCksIF9EaXJlY3Rpb25hbFRwRGlzdGFuY2UuR2V0U3RhdGUoKSwgMCwgMCkpOwoJCX0KCX07CgoJY2xhc3MgVHBMZWZ0IDogcHVibGljIENvbW1hbmQKCXsKCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQl7CgkJCWF1dG8gcGVkID0gU2VsZjo6R2V0UGVkKCk7CgkJCXBlZC5UZWxlcG9ydFRvKEVOVElUWTo6R0VUX09GRlNFVF9GUk9NX0VOVElUWV9JTl9XT1JMRF9DT09SRFMocGVkLkdldEhhbmRsZSgpLCAtX0RpcmVjdGlvbmFsVHBEaXN0YW5jZS5HZXRTdGF0ZSgpLCAwLCAwKSk7CgkJfQoJfTsKCgljbGFzcyBUcFVwIDogcHVibGljIENvbW1hbmQKCXsKCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQl7CgkJCWF1dG8gcGVkID0gU2VsZjo6R2V0UGVkKCk7CgkJCXBlZC5UZWxlcG9ydFRvKEVOVElUWTo6R0VUX09GRlNFVF9GUk9NX0VOVElUWV9JTl9XT1JMRF9DT09SRFMocGVkLkdldEhhbmRsZSgpLCAwLCAwLCBfRGlyZWN0aW9uYWxUcERpc3RhbmNlLkdldFN0YXRlKCkpKTsKCQl9Cgl9OwoKCWNsYXNzIFRwRG93biA6IHB1YmxpYyBDb21tYW5kCgl7CgkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJewoJCQlhdXRvIHBlZCA9IFNlbGY6OkdldFBlZCgpOwoJCQlwZWQuVGVsZXBvcnRUbyhFTlRJVFk6OkdFVF9PRkZTRVRfRlJPTV9FTlRJVFlfSU5fV09STERfQ09PUkRTKHBlZC5HZXRIYW5kbGUoKSwgMCwgMCwgLV9EaXJlY3Rpb25hbFRwRGlzdGFuY2UuR2V0U3RhdGUoKSkpOwoJCX0KCX07CgoJc3RhdGljIFRwRm9yd2FyZCAgX0RpcmVjdGlvbmFsVHBGb3J3YXJkIHsiZGlyZWN0aW9uYWx0cGZvcndhcmQiLCAi5ZCR5YmN5Lyg6YCBIiwgIuWwhuS9oOWQkeWJjeS8oOmAgSIgICAgIH07CglzdGF0aWMgVHBCYWNrd2FyZCBfRGlyZWN0aW9uYWxUcEJhY2t3YXJkeyJkaXJlY3Rpb25hbHRwYmFja3dhcmQiLCAi5ZCR5ZCO5Lyg6YCBIiwgIuWwhuS9oOWQkeWQjuS8oOmAgSIgICAgfTsKCXN0YXRpYyBUcFJpZ2h0ICAgIF9EaXJlY3Rpb25hbFRwUmlnaHQgICB7ImRpcmVjdGlvbmFsdHByaWdodCIsICLlkJHlj7PkvKDpgIEiLCAi5bCG5L2g5ZCR5Y+z5Lyg6YCBIn07CglzdGF0aWMgVHBMZWZ0ICAgICBfRGlyZWN0aW9uYWxUcExlZnQgICAgeyJkaXJlY3Rpb25hbHRwbGVmdCIsICLlkJHlt6bkvKDpgIEiLCAi5bCG5L2g5ZCR5bem5Lyg6YCBIiB9OwoJc3RhdGljIFRwVXAgICAgICAgX0RpcmVjdGlvbmFsVHBVcCAgICAgIHsiZGlyZWN0aW9uYWx0cHVwIiwgIuWQkeS4iuS8oOmAgSIsICLlsIbkvaDlkJHkuIrkvKDpgIEiICAgICAgICAgIH07CglzdGF0aWMgVHBEb3duICAgICBfRGlyZWN0aW9uYWxUcERvd24gICAgeyJkaXJlY3Rpb25hbHRwZG93biIsICLlkJHkuIvkvKDpgIEiLCAi5bCG5L2g5ZCR5LiL5Lyg6YCBIiAgICAgICAgfTsKfQo=
+﻿#include "core/commands/Command.hpp"
+#include "core/commands/FloatCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Features
+{
+	static FloatCommand _DirectionalTpDistance{"directionaltpdistance", "传送距离", "定向传送的传送距离"};
+
+	class TpForward : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			auto ped = Self::GetPed();
+			ped.TeleportTo(ENTITY::GET_OFFSET_FROM_ENTITY_IN_WORLD_COORDS(ped.GetHandle(), 0, _DirectionalTpDistance.GetState(), 0));
+		}
+	};
+
+	class TpBackward : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			auto ped = Self::GetPed();
+			ped.TeleportTo(ENTITY::GET_OFFSET_FROM_ENTITY_IN_WORLD_COORDS(ped.GetHandle(), 0, -_DirectionalTpDistance.GetState(), 0));
+		}
+	};
+
+	class TpRight : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			auto ped = Self::GetPed();
+			ped.TeleportTo(ENTITY::GET_OFFSET_FROM_ENTITY_IN_WORLD_COORDS(ped.GetHandle(), _DirectionalTpDistance.GetState(), 0, 0));
+		}
+	};
+
+	class TpLeft : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			auto ped = Self::GetPed();
+			ped.TeleportTo(ENTITY::GET_OFFSET_FROM_ENTITY_IN_WORLD_COORDS(ped.GetHandle(), -_DirectionalTpDistance.GetState(), 0, 0));
+		}
+	};
+
+	class TpUp : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			auto ped = Self::GetPed();
+			ped.TeleportTo(ENTITY::GET_OFFSET_FROM_ENTITY_IN_WORLD_COORDS(ped.GetHandle(), 0, 0, _DirectionalTpDistance.GetState()));
+		}
+	};
+
+	class TpDown : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			auto ped = Self::GetPed();
+			ped.TeleportTo(ENTITY::GET_OFFSET_FROM_ENTITY_IN_WORLD_COORDS(ped.GetHandle(), 0, 0, -_DirectionalTpDistance.GetState()));
+		}
+	};
+
+	static TpForward  _DirectionalTpForward {"directionaltpforward", "向前传送", "将你向前传送"     };
+	static TpBackward _DirectionalTpBackward{"directionaltpbackward", "向后传送", "将你向后传送"    };
+	static TpRight    _DirectionalTpRight   {"directionaltpright", "向右传送", "将你向右传送"};
+	static TpLeft     _DirectionalTpLeft    {"directionaltpleft", "向左传送", "将你向左传送" };
+	static TpUp       _DirectionalTpUp      {"directionaltpup", "向上传送", "将你向上传送"          };
+	static TpDown     _DirectionalTpDown    {"directionaltpdown", "向下传送", "将你向下传送"        };
+}

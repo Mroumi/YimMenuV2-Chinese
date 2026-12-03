@@ -1,1 +1,67 @@
-77u/I2luY2x1ZGUgIkl0ZW1zLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZHMuaHBwIgojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9Db21tYW5kLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvSG90a2V5U3lzdGVtLmhwcCIKI2luY2x1ZGUgImNvcmUvYmFja2VuZC9GaWJlclBvb2wuaHBwIgojaW5jbHVkZSAiRHJhd0hvdGtleS5ocHAiCgpuYW1lc3BhY2UgWWltTWVudQp7CglDb21tYW5kSXRlbTo6Q29tbWFuZEl0ZW0oam9hYXRfdCBpZCwgc3RkOjpvcHRpb25hbDxzdGQ6OnN0cmluZz4gbGFiZWxfb3ZlcnJpZGUpIDoKCSAgICBtX0NvbW1hbmQoQ29tbWFuZHM6OkdldENvbW1hbmQ8Q29tbWFuZD4oaWQpKSwKCSAgICBtX0xhYmVsT3ZlcnJpZGUobGFiZWxfb3ZlcnJpZGUpCgl7Cgl9CgoJdm9pZCBDb21tYW5kSXRlbTo6RHJhdygpCgl7CgkJaWYgKCFtX0NvbW1hbmQpCgkJewoJCQlJbUd1aTo6VGV4dCgi5pyq55+l77yBIik7CgkJCXJldHVybjsKCQl9CgoJCWlmIChJbUd1aTo6QnV0dG9uKG1fTGFiZWxPdmVycmlkZS5oYXNfdmFsdWUoKSA/IG1fTGFiZWxPdmVycmlkZS52YWx1ZSgpLmRhdGEoKSA6IG1fQ29tbWFuZC0+R2V0TGFiZWwoKS5kYXRhKCkpKQoJCXsKCQkJLy8gQ2FwdHVyZSB0aGUgY29tbWFuZCBieSB2YWx1ZSwgbm90ICd0aGlzJy4gVGhpcyBpdGVtIG1heSBiZSBkcmF3biBmcm9tIGEgCgkJCS8vIEx1YSBjb21tYW5kIGhhbmRsZSdzIDpkcmF3KCkpIGFuZCBnZXRzIGRlc3Ryb3llZCBiZWZvcmUgdGhlIEZpYmVyUG9vbCB0YXNrIHJ1bnMuCgkJCWF1dG8gY29tbWFuZCA9IG1fQ29tbWFuZDsKCQkJRmliZXJQb29sOjpQdXNoKFtjb21tYW5kXSB7CgkJCQljb21tYW5kLT5DYWxsKCk7CgkJCX0pOwoJCX0KCgkJLy8gVE9ETzogcmVmYWN0b3IgdGhpcwoKCQlhdXRvIHdpbmRvd0xhYmVsID0gc3RkOjpmb3JtYXQoInt9IEhvdGtleSIsIG1fQ29tbWFuZC0+R2V0TGFiZWwoKSk7CgoJCWlmIChJbUd1aTo6SXNJdGVtSG92ZXJlZCgpKQoJCXsKCQkJSW1HdWk6OlNldFRvb2x0aXAoIiVzIiwgbV9Db21tYW5kLT5HZXREZXNjcmlwdGlvbigpLmRhdGEoKSk7CgkJCWlmIChHZXRBc3luY0tleVN0YXRlKFZLX0NBUElUQUwpICYgMHg4MDAwKQoJCQkJSW1HdWk6Ok9wZW5Qb3B1cChzdGQ6OmZvcm1hdCgie30gSG90a2V5IiwgbV9Db21tYW5kLT5HZXRMYWJlbCgpKS5kYXRhKCkpOwoJCX0KCgkJSW1HdWk6OlNldE5leHRXaW5kb3dTaXplKEltVmVjMig1MDAsIDEyMCkpOwoJCWlmIChJbUd1aTo6QmVnaW5Qb3B1cE1vZGFsKHdpbmRvd0xhYmVsLmRhdGEoKSwgbnVsbHB0ciwgSW1HdWlXaW5kb3dGbGFnc19Ob1Jlc2l6ZSB8IEltR3VpV2luZG93RmxhZ3NfTm9TY3JvbGxiYXIpKQoJCXsKCQkJSW1HdWk6OkJ1bGxldFRleHQoIkVudGVyIGEga2V5c3Ryb2tlIik7CgoJCQlJbUd1aTo6U2VwYXJhdG9yKCk7CgoJCQlIb3RrZXlTeXN0ZW06OlNldEJlaW5nTW9kaWZlZCh0cnVlKTsKCgkJCWlmIChhdXRvIGl0ID0gZ19Ib3RrZXlTeXN0ZW0ubV9Db21tYW5kSG90a2V5cy5maW5kKG1fQ29tbWFuZC0+R2V0SGFzaCgpKTsgaXQgIT0gZ19Ib3RrZXlTeXN0ZW0ubV9Db21tYW5kSG90a2V5cy5lbmQoKSkKCQkJCURyYXdIb3RrZXkoJml0LT5zZWNvbmQsIG1fQ29tbWFuZC0+R2V0TGFiZWwoKSk7CgoJCQlJbUd1aTo6U3BhY2luZygpOwoJCQlpZiAoSW1HdWk6OkJ1dHRvbigi5YWz6ZetIikgfHwgKCghSW1HdWk6OklzV2luZG93SG92ZXJlZCgpICYmICFJbUd1aTo6SXNBbnlJdGVtSG92ZXJlZCgpKSAmJiBJbUd1aTo6SXNNb3VzZUNsaWNrZWQoSW1HdWlNb3VzZUJ1dHRvbl9MZWZ0KSkpCgkJCXsKCQkJCUhvdGtleVN5c3RlbTo6U2V0QmVpbmdNb2RpZmVkKGZhbHNlKTsKCQkJCUltR3VpOjpDbG9zZUN1cnJlbnRQb3B1cCgpOwoJCQl9CgoJCQlJbUd1aTo6RW5kUG9wdXAoKTsKCQl9Cgl9Cn0=
+﻿#include "Items.hpp"
+#include "core/commands/Commands.hpp"
+#include "core/commands/Command.hpp"
+#include "core/commands/HotkeySystem.hpp"
+#include "core/backend/FiberPool.hpp"
+#include "DrawHotkey.hpp"
+
+namespace YimMenu
+{
+	CommandItem::CommandItem(joaat_t id, std::optional<std::string> label_override) :
+	    m_Command(Commands::GetCommand<Command>(id)),
+	    m_LabelOverride(label_override)
+	{
+	}
+
+	void CommandItem::Draw()
+	{
+		if (!m_Command)
+		{
+			ImGui::Text("未知！");
+			return;
+		}
+
+		if (ImGui::Button(m_LabelOverride.has_value() ? m_LabelOverride.value().data() : m_Command->GetLabel().data()))
+		{
+			// Capture the command by value, not 'this'. This item may be drawn from a 
+			// Lua command handle's :draw()) and gets destroyed before the FiberPool task runs.
+			auto command = m_Command;
+			FiberPool::Push([command] {
+				command->Call();
+			});
+		}
+
+		// TODO: refactor this
+
+		auto windowLabel = std::format("{} Hotkey", m_Command->GetLabel());
+
+		if (ImGui::IsItemHovered())
+		{
+			ImGui::SetTooltip("%s", m_Command->GetDescription().data());
+			if (GetAsyncKeyState(VK_CAPITAL) & 0x8000)
+				ImGui::OpenPopup(std::format("{} Hotkey", m_Command->GetLabel()).data());
+		}
+
+		ImGui::SetNextWindowSize(ImVec2(500, 120));
+		if (ImGui::BeginPopupModal(windowLabel.data(), nullptr, ImGuiWindowFlags_NoResize | ImGuiWindowFlags_NoScrollbar))
+		{
+			ImGui::BulletText("Enter a keystroke");
+
+			ImGui::Separator();
+
+			HotkeySystem::SetBeingModifed(true);
+
+			if (auto it = g_HotkeySystem.m_CommandHotkeys.find(m_Command->GetHash()); it != g_HotkeySystem.m_CommandHotkeys.end())
+				DrawHotkey(&it->second, m_Command->GetLabel());
+
+			ImGui::Spacing();
+			if (ImGui::Button("关闭") || ((!ImGui::IsWindowHovered() && !ImGui::IsAnyItemHovered()) && ImGui::IsMouseClicked(ImGuiMouseButton_Left)))
+			{
+				HotkeySystem::SetBeingModifed(false);
+				ImGui::CloseCurrentPopup();
+			}
+
+			ImGui::EndPopup();
+		}
+	}
+}

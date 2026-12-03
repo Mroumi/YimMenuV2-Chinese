@@ -1,1 +1,56 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS91dGlsL0pvYWF0LmhwcCINCg0KI2luY2x1ZGUgPG5sb2htYW5uL2pzb24uaHBwPg0KDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgQ29tbWFuZA0KCXsNCglwcml2YXRlOg0KCQlpbnQgbV9OdW1BcmdzID0gMDsgLy8gVE9ETzogY3VycmVudGx5IHVudXNlZA0KDQoJcHJvdGVjdGVkOg0KCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgPSAwOw0KCQl2b2lkIE1hcmtEaXJ0eSgpOw0KCQlzdGQ6OnN0cmluZyBtX05hbWU7DQoJCXN0ZDo6c3RyaW5nIG1fTGFiZWw7DQoJCXN0ZDo6c3RyaW5nIG1fRGVzY3JpcHRpb247DQoJCWpvYWF0X3QgbV9IYXNoOw0KDQoJcHVibGljOg0KCQlDb21tYW5kKHN0ZDo6c3RyaW5nIG5hbWUsIHN0ZDo6c3RyaW5nIGxhYmVsLCBzdGQ6OnN0cmluZyBkZXNjcmlwdGlvbiwgaW50IG51bV9hcmdzID0gMCk7DQoJCXZpcnR1YWwgfkNvbW1hbmQoKSA9IGRlZmF1bHQ7DQoJCXZvaWQgQ2FsbCgpOw0KDQoJCS8vIEx1YS1jcmVhdGVkIGNvbW1hbmRzIG92ZXJyaWRlIHRoaXMgc28gcnVudGltZSBjb21tYW5kcyBkb24ndCBsZWF2ZSBlbnRyaWVzIGJlaGluZCBpbiB0aGUgY29uZmlnIGZpbGUuDQoJCXZpcnR1YWwgYm9vbCBTaG91bGRTYXZlU3RhdGUoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gdHJ1ZTsNCgkJfQ0KDQoJCXZpcnR1YWwgdm9pZCBTYXZlU3RhdGUobmxvaG1hbm46Ompzb24mIHZhbHVlKSB7fTsNCgkJdmlydHVhbCB2b2lkIExvYWRTdGF0ZShubG9obWFubjo6anNvbiYgdmFsdWUpIHt9Ow0KDQoJCWNvbnN0IHN0ZDo6c3RyaW5nJiBHZXROYW1lKCkNCgkJew0KCQkJcmV0dXJuIG1fTmFtZTsNCgkJfQ0KDQoJCWNvbnN0IHN0ZDo6c3RyaW5nJiBHZXRMYWJlbCgpDQoJCXsNCgkJCXJldHVybiBtX0xhYmVsOw0KCQl9DQoNCgkJY29uc3Qgc3RkOjpzdHJpbmcmIEdldERlc2NyaXB0aW9uKCkNCgkJew0KCQkJcmV0dXJuIG1fRGVzY3JpcHRpb247DQoJCX0NCg0KCQlqb2FhdF90IEdldEhhc2goKQ0KCQl7DQoJCQlyZXR1cm4gbV9IYXNoOw0KCQl9DQoJfTsNCn0=
+#pragma once
+#include "core/util/Joaat.hpp"
+
+#include <nlohmann/json.hpp>
+
+
+namespace YimMenu
+{
+	class Command
+	{
+	private:
+		int m_NumArgs = 0; // TODO: currently unused
+
+	protected:
+		virtual void OnCall() = 0;
+		void MarkDirty();
+		std::string m_Name;
+		std::string m_Label;
+		std::string m_Description;
+		joaat_t m_Hash;
+
+	public:
+		Command(std::string name, std::string label, std::string description, int num_args = 0);
+		virtual ~Command() = default;
+		void Call();
+
+		// Lua-created commands override this so runtime commands don't leave entries behind in the config file.
+		virtual bool ShouldSaveState() const
+		{
+			return true;
+		}
+
+		virtual void SaveState(nlohmann::json& value) {};
+		virtual void LoadState(nlohmann::json& value) {};
+
+		const std::string& GetName()
+		{
+			return m_Name;
+		}
+
+		const std::string& GetLabel()
+		{
+			return m_Label;
+		}
+
+		const std::string& GetDescription()
+		{
+			return m_Description;
+		}
+
+		joaat_t GetHash()
+		{
+			return m_Hash;
+		}
+	};
+}

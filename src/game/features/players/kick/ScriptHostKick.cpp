@@ -1,1 +1,22 @@
-77u/I2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvZ2xvYmFscy9HU0JEX0tpY2tpbmcuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvU2NyaXB0cy5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgU2NyaXB0SG9zdEtpY2sgOiBwdWJsaWMgUGxheWVyQ29tbWFuZAoJewoJCXVzaW5nIFBsYXllckNvbW1hbmQ6OlBsYXllckNvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoUGxheWVyIHBsYXllcikgb3ZlcnJpZGUKCQl7CgkJCWlmIChhdXRvIGZyZWVtb2RlID0gU2NyaXB0czo6RmluZFNjcmlwdFRocmVhZCgiZnJlZW1vZGUiX0opOyBmcmVlbW9kZSAmJiBTY3JpcHRzOjpTYWZlVG9Nb2RpZnlGcmVlbW9kZUJyb2FkY2FzdEdsb2JhbHMoKSkKCQkJewoJCQkJU2NyaXB0czo6Rm9yY2VTY3JpcHRIb3N0KGZyZWVtb2RlKTsKCQkJCUdTQkRfS2lja2luZzo6R2V0KCktPktpY2tlZFBsYXllcnNbcGxheWVyLkdldElkKCldID0gdHJ1ZTsKCQkJfQoJCX0KCX07CgoJc3RhdGljIFNjcmlwdEhvc3RLaWNrIF9TY3JpcHRIb3N0S2lja3sic2hraWNrIiwgIuiEmuacrOaIv+S4u+i4ouWHuiIsICLpgJrov4fkvKrpgKDmipXnpajouKLlh7rnjqnlrrYifTsKfQ==
+﻿#include "game/commands/PlayerCommand.hpp"
+#include "types/script/globals/GSBD_Kicking.hpp"
+#include "game/gta/Scripts.hpp"
+
+namespace YimMenu::Features
+{
+	class ScriptHostKick : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+
+		virtual void OnCall(Player player) override
+		{
+			if (auto freemode = Scripts::FindScriptThread("freemode"_J); freemode && Scripts::SafeToModifyFreemodeBroadcastGlobals())
+			{
+				Scripts::ForceScriptHost(freemode);
+				GSBD_Kicking::Get()->KickedPlayers[player.GetId()] = true;
+			}
+		}
+	};
+
+	static ScriptHostKick _ScriptHostKick{"shkick", "脚本房主踢出", "通过伪造投票踢出玩家"};
+}

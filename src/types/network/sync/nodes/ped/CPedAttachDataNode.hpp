@@ -1,1 +1,19 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9yYWdlL3ZlY3Rvci5ocHAiDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCmNsYXNzIENQZWRBdHRhY2hEYXRhTm9kZSA6IENTeW5jRGF0YU5vZGVJbmZyZXF1ZW50DQp7DQpwdWJsaWM6DQoJcmFnZTo6ZnZlY3RvcjMgbV9PZmZzZXQ7ICAgICAgLy8weDAwQzANCglyYWdlOjpmdmVjdG9yNCBtX09yaWVudGF0aW9uOyAvLzB4MDBEMA0KCXVpbnQxNl90IG1fQXR0YWNoZWRUbzsgICAgICAgIC8vMHgwMEUwDQoJdWludDE2X3QgbV9BdHRhY2htZW50Qm9uZTsgICAgLy8weDAwRTINCgl1aW50MzJfdCBtX0F0dGFjaG1lbnRGbGFnczsgICAvLzB4MDBFNA0KCWZsb2F0IG1fSGVhZGluZzsgICAgICAgICAgICAgIC8vMHgwMEU4DQoJZmxvYXQgbV9IZWFkaW5nMjsgICAgICAgICAgICAgLy8weDAwRUMNCglib29sIG1fSXNBdHRhY2hlZDsgICAgICAgICAgICAvLzB4MDBGMA0KCWJvb2wgdW5rXzAwRjE7ICAgICAgICAgICAgICAgIC8vMHgwMEYxDQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ1BlZEF0dGFjaERhdGFOb2RlKSA9PSAweDEwMCk7
+#pragma once
+#include <cstdint>
+#include "types/rage/vector.hpp"
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CPedAttachDataNode : CSyncDataNodeInfrequent
+{
+public:
+	rage::fvector3 m_Offset;      //0x00C0
+	rage::fvector4 m_Orientation; //0x00D0
+	uint16_t m_AttachedTo;        //0x00E0
+	uint16_t m_AttachmentBone;    //0x00E2
+	uint32_t m_AttachmentFlags;   //0x00E4
+	float m_Heading;              //0x00E8
+	float m_Heading2;             //0x00EC
+	bool m_IsAttached;            //0x00F0
+	bool unk_00F1;                //0x00F1
+};
+static_assert(sizeof(CPedAttachDataNode) == 0x100);

@@ -1,1 +1,97 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvRmxvYXRDb21tYW5kLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKI2luY2x1ZGUgInR5cGVzL3BhZC9Db250cm9sbGVySW5wdXRzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CglzdGF0aWMgY29uc3RleHByIENvbnRyb2xsZXJJbnB1dHMgY29udHJvbHNbXSA9IHtDb250cm9sbGVySW5wdXRzOjpJTlBVVF9TUFJJTlQsIENvbnRyb2xsZXJJbnB1dHM6OklOUFVUX01PVkVfVVBfT05MWSwgQ29udHJvbGxlcklucHV0czo6SU5QVVRfTU9WRV9ET1dOX09OTFksIENvbnRyb2xsZXJJbnB1dHM6OklOUFVUX01PVkVfTEVGVF9PTkxZLCBDb250cm9sbGVySW5wdXRzOjpJTlBVVF9NT1ZFX1JJR0hUX09OTFksIENvbnRyb2xsZXJJbnB1dHM6OklOUFVUX0RVQ0ssIENvbnRyb2xsZXJJbnB1dHM6OklOUFVUX1ZFSF9IT1JOfTsKCXN0YXRpYyBGbG9hdENvbW1hbmQgX05vY2xpcFNwZWVkeyJub2NsaXBzcGVlZCIsICLnqb/lopnpgJ/luqYiLCAi56m/5aKZ5qih5byP55qE56e75Yqo6YCf5bqmIiwgMC4xZiwgMi4wZiwgMC4xNGZ9OwoKCWNsYXNzIE5vY2xpcCA6IHB1YmxpYyBMb29wZWRDb21tYW5kCgl7CgkJdXNpbmcgTG9vcGVkQ29tbWFuZDo6TG9vcGVkQ29tbWFuZDsKCgkJRW50aXR5IG1fRW50aXR5e251bGxwdHJ9OwoJCWZsb2F0IG1fU3BlZWRNdWx0aXBsaWVyOwoKCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCWZvciAoY29uc3QgYXV0byYgY29udHJvbCA6IGNvbnRyb2xzKQoJCQkJUEFEOjpESVNBQkxFX0NPTlRST0xfQUNUSU9OKDAsIHN0YXRpY19jYXN0PGludD4oY29udHJvbCksIHRydWUpOwoKCQkJRW50aXR5IGVudCA9IFNlbGY6OkdldFBlZCgpOwoJCQlpZiAoYXV0byB2ZWggPSBTZWxmOjpHZXRWZWhpY2xlKCkpCgkJCQllbnQgPSB2ZWg7CgoJCQljb25zdCBhdXRvIGxvY2F0aW9uID0gZW50LkdldFBvc2l0aW9uKCk7CgoJCQkvLyBjbGVhbnVwIHdoZW4gY2hhbmdpbmcgZW50aXRpZXMKCQkJaWYgKG1fRW50aXR5ICE9IGVudCkKCQkJewoJCQkJbV9FbnRpdHkuU2V0RnJvemVuKGZhbHNlKTsKCQkJCW1fRW50aXR5LlNldENvbGxpc2lvbih0cnVlKTsKCgkJCQltX0VudGl0eSA9IGVudDsKCQkJfQoKCQkJcmFnZTo6ZnZlY3RvcjMgdmVse307CgoJCQkvLyBMZWZ0IFNoaWZ0CgkJCWlmIChQQUQ6OklTX0RJU0FCTEVEX0NPTlRST0xfUFJFU1NFRCgwLCAoaW50KUNvbnRyb2xsZXJJbnB1dHM6OklOUFVUX1NQUklOVCkpCgkJCQl2ZWwueiArPSBfTm9jbGlwU3BlZWQuR2V0U3RhdGUoKSAvIDI7CgkJCS8vIExlZnQgQ29udHJvbAoJCQlpZiAoUEFEOjpJU19ESVNBQkxFRF9DT05UUk9MX1BSRVNTRUQoMCwgKGludClDb250cm9sbGVySW5wdXRzOjpJTlBVVF9EVUNLKSB8fCBQQUQ6OklTX0RJU0FCTEVEX0NPTlRST0xfUFJFU1NFRCgwLCAoaW50KUNvbnRyb2xsZXJJbnB1dHM6OklOUFVUX1ZFSF9IT1JOKSkKCQkJCXZlbC56IC09IF9Ob2NsaXBTcGVlZC5HZXRTdGF0ZSgpIC8gMjsKCQkJLy8gRm9yd2FyZAoJCQlpZiAoUEFEOjpJU19ESVNBQkxFRF9DT05UUk9MX1BSRVNTRUQoMCwgKGludClDb250cm9sbGVySW5wdXRzOjpJTlBVVF9NT1ZFX1VQX09OTFkpKQoJCQkJdmVsLnkgKz0gX05vY2xpcFNwZWVkLkdldFN0YXRlKCk7CgkJCS8vIEJhY2t3YXJkCgkJCWlmIChQQUQ6OklTX0RJU0FCTEVEX0NPTlRST0xfUFJFU1NFRCgwLCAoaW50KUNvbnRyb2xsZXJJbnB1dHM6OklOUFVUX01PVkVfRE9XTl9PTkxZKSkKCQkJCXZlbC55IC09IF9Ob2NsaXBTcGVlZC5HZXRTdGF0ZSgpOwoJCQkvLyBMZWZ0CgkJCWlmIChQQUQ6OklTX0RJU0FCTEVEX0NPTlRST0xfUFJFU1NFRCgwLCAoaW50KUNvbnRyb2xsZXJJbnB1dHM6OklOUFVUX01PVkVfTEVGVF9PTkxZKSkKCQkJCXZlbC54IC09IF9Ob2NsaXBTcGVlZC5HZXRTdGF0ZSgpOwoJCQkvLyBSaWdodAoJCQlpZiAoUEFEOjpJU19ESVNBQkxFRF9DT05UUk9MX1BSRVNTRUQoMCwgKGludClDb250cm9sbGVySW5wdXRzOjpJTlBVVF9NT1ZFX1JJR0hUX09OTFkpKQoJCQkJdmVsLnggKz0gX05vY2xpcFNwZWVkLkdldFN0YXRlKCk7CgoJCQlhdXRvIHJvdCA9IENBTUVSQTo6R0VUX0dBTUVQTEFZX0NBTV9ST1QoMik7CgkJCWVudC5TZXRSb3RhdGlvbih7MC4wZiwgcm90LnksIHJvdC56fSk7CgkJCWVudC5TZXRDb2xsaXNpb24oZmFsc2UpOwoKCQkJaWYgKHZlbC54ID09IDAuZiAmJiB2ZWwueSA9PSAwLmYgJiYgdmVsLnogPT0gMC5mKQoJCQl7CgkJCQkvLyBmcmVlemUgZW50aXR5IHRvIHByZXZlbnQgZHJpZnRpbmcgd2hlbiBzdGFuZGluZyBzdGlsbAoJCQkJZW50LlNldEZyb3plbih0cnVlKTsKCQkJCW1fU3BlZWRNdWx0aXBsaWVyID0gMC5mOwoJCQl9CgkJCWVsc2UKCQkJewoJCQkJaWYgKG1fU3BlZWRNdWx0aXBsaWVyIDwgMjAuZikKCQkJCQltX1NwZWVkTXVsdGlwbGllciArPSAwLjA3ZjsKCgkJCQllbnQuU2V0RnJvemVuKGZhbHNlKTsKCgoJCQkJewoJCQkJCWNvbnN0IGF1dG8gb2Zmc2V0ID0gRU5USVRZOjpHRVRfT0ZGU0VUX0ZST01fRU5USVRZX0lOX1dPUkxEX0NPT1JEUyhlbnQuR2V0SGFuZGxlKCksIHZlbC54ICogbV9TcGVlZE11bHRpcGxpZXIsIHZlbC55ICogbV9TcGVlZE11bHRpcGxpZXIsIHZlbC56ICogbV9TcGVlZE11bHRpcGxpZXIpOwoJCQkJCWVudC5TZXRWZWxvY2l0eSh7fSk7CgkJCQkJZW50LlNldFBvc2l0aW9uKHtvZmZzZXQueCwgb2Zmc2V0LnksIG9mZnNldC56fSk7CgkJCQl9CgkJCX0KCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkRpc2FibGUoKSBvdmVycmlkZQoJCXsKCQkJaWYgKG1fRW50aXR5KQoJCQl7CgkJCQltX0VudGl0eS5TZXRGcm96ZW4oZmFsc2UpOwoJCQkJbV9FbnRpdHkuU2V0Q29sbGlzaW9uKHRydWUpOwoJCQl9CgkJfQoJfTsKCglzdGF0aWMgTm9jbGlwIF9Ob0NsaXB7Im5vY2xpcCIsICLnqb/lopkiLCAi5YWB6K645L2g56m/6L+H5Zyw5Zu+6aOe6KGMIn07Cn0=
+﻿#include "core/commands/FloatCommand.hpp"
+#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+#include "types/pad/ControllerInputs.hpp"
+
+namespace YimMenu::Features
+{
+	static constexpr ControllerInputs controls[] = {ControllerInputs::INPUT_SPRINT, ControllerInputs::INPUT_MOVE_UP_ONLY, ControllerInputs::INPUT_MOVE_DOWN_ONLY, ControllerInputs::INPUT_MOVE_LEFT_ONLY, ControllerInputs::INPUT_MOVE_RIGHT_ONLY, ControllerInputs::INPUT_DUCK, ControllerInputs::INPUT_VEH_HORN};
+	static FloatCommand _NoclipSpeed{"noclipspeed", "穿墙速度", "穿墙模式的移动速度", 0.1f, 2.0f, 0.14f};
+
+	class Noclip : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		Entity m_Entity{nullptr};
+		float m_SpeedMultiplier;
+
+		virtual void OnTick() override
+		{
+			for (const auto& control : controls)
+				PAD::DISABLE_CONTROL_ACTION(0, static_cast<int>(control), true);
+
+			Entity ent = Self::GetPed();
+			if (auto veh = Self::GetVehicle())
+				ent = veh;
+
+			const auto location = ent.GetPosition();
+
+			// cleanup when changing entities
+			if (m_Entity != ent)
+			{
+				m_Entity.SetFrozen(false);
+				m_Entity.SetCollision(true);
+
+				m_Entity = ent;
+			}
+
+			rage::fvector3 vel{};
+
+			// Left Shift
+			if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_SPRINT))
+				vel.z += _NoclipSpeed.GetState() / 2;
+			// Left Control
+			if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_DUCK) || PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_VEH_HORN))
+				vel.z -= _NoclipSpeed.GetState() / 2;
+			// Forward
+			if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_MOVE_UP_ONLY))
+				vel.y += _NoclipSpeed.GetState();
+			// Backward
+			if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_MOVE_DOWN_ONLY))
+				vel.y -= _NoclipSpeed.GetState();
+			// Left
+			if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_MOVE_LEFT_ONLY))
+				vel.x -= _NoclipSpeed.GetState();
+			// Right
+			if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_MOVE_RIGHT_ONLY))
+				vel.x += _NoclipSpeed.GetState();
+
+			auto rot = CAMERA::GET_GAMEPLAY_CAM_ROT(2);
+			ent.SetRotation({0.0f, rot.y, rot.z});
+			ent.SetCollision(false);
+
+			if (vel.x == 0.f && vel.y == 0.f && vel.z == 0.f)
+			{
+				// freeze entity to prevent drifting when standing still
+				ent.SetFrozen(true);
+				m_SpeedMultiplier = 0.f;
+			}
+			else
+			{
+				if (m_SpeedMultiplier < 20.f)
+					m_SpeedMultiplier += 0.07f;
+
+				ent.SetFrozen(false);
+
+
+				{
+					const auto offset = ENTITY::GET_OFFSET_FROM_ENTITY_IN_WORLD_COORDS(ent.GetHandle(), vel.x * m_SpeedMultiplier, vel.y * m_SpeedMultiplier, vel.z * m_SpeedMultiplier);
+					ent.SetVelocity({});
+					ent.SetPosition({offset.x, offset.y, offset.z});
+				}
+			}
+		}
+
+		virtual void OnDisable() override
+		{
+			if (m_Entity)
+			{
+				m_Entity.SetFrozen(false);
+				m_Entity.SetCollision(true);
+			}
+		}
+	};
+
+	static Noclip _NoClip{"noclip", "穿墙", "允许你穿过地图飞行"};
+}

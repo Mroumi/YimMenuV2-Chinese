@@ -1,1 +1,67 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgU3RhY2tUcmFjZQ0KCXsNCglwdWJsaWM6DQoJCVN0YWNrVHJhY2UoKTsNCgkJdmlydHVhbCB+U3RhY2tUcmFjZSgpOw0KDQoJCWNvbnN0IHN0ZDo6dmVjdG9yPHVpbnQ2NF90PiYgR2V0RnJhbWVQb2ludGVycygpOw0KCQl2b2lkIE5ld1N0YWNrVHJhY2UoRVhDRVBUSU9OX1BPSU5URVJTKiBleGNlcHRpb25faW5mbyk7DQoJCXN0ZDo6c3RyaW5nIEdldFN0cmluZygpIGNvbnN0Ow0KCQl2b2lkIENsZWFyKCk7DQoNCgkJZnJpZW5kIHN0ZDo6b3N0cmVhbSYgb3BlcmF0b3I8PChzdGQ6Om9zdHJlYW0mIG9zLCBjb25zdCBTdGFja1RyYWNlJiBzdCk7DQoJCWZyaWVuZCBzdGQ6Om9zdHJlYW0mIG9wZXJhdG9yPDwoc3RkOjpvc3RyZWFtJiBvcywgY29uc3QgU3RhY2tUcmFjZSogc3QpOw0KDQoJcHJpdmF0ZToNCgkJc3RydWN0IE1vZHVsZUluZm8NCgkJew0KCQkJTW9kdWxlSW5mbyhzdGQ6OmZpbGVzeXN0ZW06OnBhdGggcGF0aCwgdm9pZCogYmFzZSkgOg0KCQkJICAgIG1fTmFtZShwYXRoLmZpbGVuYW1lKCkuc3RyaW5nKCkpLA0KCQkJICAgIG1fQmFzZShyZWludGVycHJldF9jYXN0PHVpbnRwdHJfdD4oYmFzZSkpDQoJCQl7DQoJCQkJY29uc3QgYXV0byBkb3NfaGVhZGVyID0gcmVpbnRlcnByZXRfY2FzdDxJTUFHRV9ET1NfSEVBREVSKj4oYmFzZSk7DQoJCQkJY29uc3QgYXV0byBudF9oZWFkZXIgPSByZWludGVycHJldF9jYXN0PElNQUdFX05UX0hFQURFUlMqPihtX0Jhc2UgKyBkb3NfaGVhZGVyLT5lX2xmYW5ldyk7DQoNCgkJCQltX1NpemUgPSBudF9oZWFkZXItPk9wdGlvbmFsSGVhZGVyLlNpemVPZkNvZGU7DQoJCQl9DQoNCgkJCXN0ZDo6c3RyaW5nIG1fTmFtZTsNCgkJCXVpbnRwdHJfdCBtX0Jhc2U7DQoJCQlzaXplX3QgbV9TaXplOw0KCQl9Ow0KDQoJcHJpdmF0ZToNCgkJdm9pZCBEdW1wTW9kdWxlSW5mbygpOw0KCQl2b2lkIER1bXBSZWdpc3RlcnMoKTsNCgkJdm9pZCBEdW1wU3RhY2t0cmFjZSgpOw0KCQl2b2lkIER1bXBFeGNlcHRpb25JbmZvKCk7DQoJCXZvaWQgR3JhYlN0YWNrdHJhY2UoKTsNCgkJY29uc3QgTW9kdWxlSW5mbyogR2V0TW9kdWxlQnlBZGRyZXNzKHVpbnQ2NF90IGFkZHIpIGNvbnN0Ow0KDQoJCXN0YXRpYyBzdGQ6OnN0cmluZyBFeGNlcHRpb25Db2RlVG9TdHJpbmcoY29uc3QgRFdPUkQgY29kZSk7DQoNCglwcml2YXRlOg0KCQlFWENFUFRJT05fUE9JTlRFUlMqIG1fRXhjZXB0aW9uSW5mbzsNCg0KCQlzdGQ6OnN0cmluZ3N0cmVhbSBtX0R1bXA7DQoJCXN0ZDo6dmVjdG9yPHVpbnQ2NF90PiBtX0ZyYW1lUG9pbnRlcnM7DQoNCgkJaW5saW5lIHN0YXRpYyBzdGQ6OnZlY3RvcjxNb2R1bGVJbmZvPiBtX01vZHVsZXM7DQoJfTsNCg0KCWlubGluZSBzdGQ6Om9zdHJlYW0mIG9wZXJhdG9yPDwoc3RkOjpvc3RyZWFtJiBvcywgY29uc3QgU3RhY2tUcmFjZSYgc3QpDQoJew0KCQlvcyA8PCBzdC5HZXRTdHJpbmcoKTsNCgkJcmV0dXJuIG9zOw0KCX0NCg0KCWlubGluZSBzdGQ6Om9zdHJlYW0mIG9wZXJhdG9yPDwoc3RkOjpvc3RyZWFtJiBvcywgY29uc3QgU3RhY2tUcmFjZSogc3QpDQoJew0KCQlvcyA8PCBzdC0+R2V0U3RyaW5nKCk7DQoJCXJldHVybiBvczsNCgl9DQp9
+#pragma once
+
+namespace YimMenu
+{
+	class StackTrace
+	{
+	public:
+		StackTrace();
+		virtual ~StackTrace();
+
+		const std::vector<uint64_t>& GetFramePointers();
+		void NewStackTrace(EXCEPTION_POINTERS* exception_info);
+		std::string GetString() const;
+		void Clear();
+
+		friend std::ostream& operator<<(std::ostream& os, const StackTrace& st);
+		friend std::ostream& operator<<(std::ostream& os, const StackTrace* st);
+
+	private:
+		struct ModuleInfo
+		{
+			ModuleInfo(std::filesystem::path path, void* base) :
+			    m_Name(path.filename().string()),
+			    m_Base(reinterpret_cast<uintptr_t>(base))
+			{
+				const auto dos_header = reinterpret_cast<IMAGE_DOS_HEADER*>(base);
+				const auto nt_header = reinterpret_cast<IMAGE_NT_HEADERS*>(m_Base + dos_header->e_lfanew);
+
+				m_Size = nt_header->OptionalHeader.SizeOfCode;
+			}
+
+			std::string m_Name;
+			uintptr_t m_Base;
+			size_t m_Size;
+		};
+
+	private:
+		void DumpModuleInfo();
+		void DumpRegisters();
+		void DumpStacktrace();
+		void DumpExceptionInfo();
+		void GrabStacktrace();
+		const ModuleInfo* GetModuleByAddress(uint64_t addr) const;
+
+		static std::string ExceptionCodeToString(const DWORD code);
+
+	private:
+		EXCEPTION_POINTERS* m_ExceptionInfo;
+
+		std::stringstream m_Dump;
+		std::vector<uint64_t> m_FramePointers;
+
+		inline static std::vector<ModuleInfo> m_Modules;
+	};
+
+	inline std::ostream& operator<<(std::ostream& os, const StackTrace& st)
+	{
+		os << st.GetString();
+		return os;
+	}
+
+	inline std::ostream& operator<<(std::ostream& os, const StackTrace* st)
+	{
+		os << st->GetString();
+		return os;
+	}
+}

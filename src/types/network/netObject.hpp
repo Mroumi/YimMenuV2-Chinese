@@ -1,1 +1,52 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlICIuLi9yYWdlL1JUVEkuaHBwIg0KI2luY2x1ZGUgPGNzdGRpbnQ+DQoNCmNsYXNzIENEeW5hbWljRW50aXR5Ow0KbmFtZXNwYWNlIHJhZ2UNCnsNCgljbGFzcyBuZXRPYmplY3QNCgl7DQoJcHVibGljOg0KCQllbnVtIGNsYXNzIFR5cGUgOiBzdGQ6OnVpbnQxNl90DQoJCXsNCgkJCUFVVE9NT0JJTEUsDQoJCQlCSUtFLA0KCQkJQk9BVCwNCgkJCURPT1IsDQoJCQlIRUxJLA0KCQkJT0JKRUNULA0KCQkJUEVELA0KCQkJUElDS1VQLA0KCQkJUElDS1VQX1BMQUNFTUVOVCwNCgkJCVBMQU5FLA0KCQkJU1VCTUFSSU5FLA0KCQkJUExBWUVSLA0KCQkJVFJBSUxFUiwNCgkJCVRSQUlOLA0KCQkJR0xBU1NfUEFORSwgICAgICAvLyBuZXcgaW4gRW5oYW5jZWQsIGJ1dCBkb2Vzbid0IGFjdHVhbGx5IHNlZW0gdG8gaGF2ZSBhIHN5bmMgdHJlZSBhc3NvY2lhdGVkIHdpdGggaXQNCgkJCU1BWCA9IEdMQVNTX1BBTkUgLy8gZm9yIGNvbXBhdGliaWxpdHkNCgkJfTsNCg0KCQlUeXBlIG1fT2JqZWN0VHlwZTsgICAgICAgICAgIC8vMHgwMDA4DQoJCWludDE2X3QgbV9PYmplY3RJZDsgICAgICAgICAgLy8weDAwMEENCgkJY2hhciBwYWRfMDAwQ1s2MV07ICAgICAgICAgICAvLzB4MDAwQw0KCQlpbnQ4X3QgbV9Pd25lcklkOyAgICAgICAgICAgIC8vMHgwMDQ5DQoJCWludDhfdCBtX05leHRPd25lcklkOyAgICAgICAgLy8weDAwNEENCgkJYm9vbCBtX0lzUmVtb3RlOyAgICAgICAgICAgICAvLzB4MDA0Qg0KCQl1aW50MTZfdCBtX0ZsYWdzOyAgICAgICAgICAgIC8vMHgwMDRDDQoJCXVpbnQxNl90IG1fRmxhZ3MyOyAgICAgICAgICAgLy8weDAwNEUNCgkJY2xhc3MgQ09iamVjdCogbV9HYW1lT2JqZWN0OyAvLzB4MDA1MA0KCQljaGFyIHBhZF8wMDU4WzQ4XTsgICAgICAgICAgIC8vMHgwMDU4DQoJCXVpbnQzMl90IG1fT3duZXJzaGlwVG9rZW47ICAgLy8weDAwODgNCg0KCQlERUZJTkVfUkFHRV9SVFRJKHJhZ2U6Om5ldE9iamVjdCk7DQoNCgkJaW5saW5lIGJvb2wgSXNWZWhpY2xlKCkgY29uc3QNCgkJew0KCQkJcmV0dXJuIG1fT2JqZWN0VHlwZSA9PSBUeXBlOjpBVVRPTU9CSUxFIHx8IG1fT2JqZWN0VHlwZSA9PSBUeXBlOjpCSUtFIHx8IG1fT2JqZWN0VHlwZSA9PSBUeXBlOjpCT0FUIHx8IG1fT2JqZWN0VHlwZSA9PSBUeXBlOjpIRUxJIHx8IG1fT2JqZWN0VHlwZSA9PSBUeXBlOjpQTEFORSB8fCBtX09iamVjdFR5cGUgPT0gVHlwZTo6U1VCTUFSSU5FIHx8IG1fT2JqZWN0VHlwZSA9PSBUeXBlOjpUUkFJTEVSOw0KCQl9DQoJfTsgLy9TaXplOiAweDAwOEMNCglzdGF0aWNfYXNzZXJ0KHNpemVvZihuZXRPYmplY3QpID09IDB4OTApOw0KfQ==
+#pragma once
+
+#include "../rage/RTTI.hpp"
+#include <cstdint>
+
+class CDynamicEntity;
+namespace rage
+{
+	class netObject
+	{
+	public:
+		enum class Type : std::uint16_t
+		{
+			AUTOMOBILE,
+			BIKE,
+			BOAT,
+			DOOR,
+			HELI,
+			OBJECT,
+			PED,
+			PICKUP,
+			PICKUP_PLACEMENT,
+			PLANE,
+			SUBMARINE,
+			PLAYER,
+			TRAILER,
+			TRAIN,
+			GLASS_PANE,      // new in Enhanced, but doesn't actually seem to have a sync tree associated with it
+			MAX = GLASS_PANE // for compatibility
+		};
+
+		Type m_ObjectType;           //0x0008
+		int16_t m_ObjectId;          //0x000A
+		char pad_000C[61];           //0x000C
+		int8_t m_OwnerId;            //0x0049
+		int8_t m_NextOwnerId;        //0x004A
+		bool m_IsRemote;             //0x004B
+		uint16_t m_Flags;            //0x004C
+		uint16_t m_Flags2;           //0x004E
+		class CObject* m_GameObject; //0x0050
+		char pad_0058[48];           //0x0058
+		uint32_t m_OwnershipToken;   //0x0088
+
+		DEFINE_RAGE_RTTI(rage::netObject);
+
+		inline bool IsVehicle() const
+		{
+			return m_ObjectType == Type::AUTOMOBILE || m_ObjectType == Type::BIKE || m_ObjectType == Type::BOAT || m_ObjectType == Type::HELI || m_ObjectType == Type::PLANE || m_ObjectType == Type::SUBMARINE || m_ObjectType == Type::TRAILER;
+		}
+	}; //Size: 0x008C
+	static_assert(sizeof(netObject) == 0x90);
+}

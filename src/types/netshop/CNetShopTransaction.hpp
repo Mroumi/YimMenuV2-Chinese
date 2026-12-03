@@ -1,1 +1,19 @@
-I3ByYWdtYSBvbmNlDQoNCi8vIGh0dHBzOi8vZ2l0aHViLmNvbS9MaWdodG5pbmctWC9BZXJhL2Jsb2IvYTgyNDM0MjFmZTRmM2YxZjJhMDU4M2U2MjVhOTE2ZWVkZWNhMDI3Mi9BZXJhL3NyYy9yYWdlL2NsYXNzZXMuaCNMMjE0MA0KY2xhc3MgQ05ldFNob3BUcmFuc2FjdGlvbg0Kew0KcHVibGljOg0KCXZpcnR1YWwgfkNOZXRTaG9wVHJhbnNhY3Rpb24oKSA9IDA7DQoNCglpbnQgbV9UcmFuc2FjdGlvbklkOyAvLyAweDA4DQoJaW50IG1fVHlwZTsgICAgICAgICAgLy8gMHgwQyAoYmFza2V0IHZzIHNlcnZpY2UpDQoJY2hhciBwYWRfMDAxMFs4XTsgICAgLy8gMHgxMA0KCWludCBtX0NhdGVnb3J5OyAgICAgIC8vIDB4MTgNCglpbnQgbV9TdGF0dXM7ICAgICAgICAvLyAweDFDDQoJY2hhciBwYWRfMDAyMFs0XTsgICAgLy8gMHgyMA0KCWludCBtX0FjdGlvbjsgICAgICAgIC8vIDB4MjQNCglpbnQgbV9GbGFnczsgICAgICAgICAvLyAweDI4DQoJYm9vbCBtX1J1bm5pbmc7ICAgICAgLy8gMHgyQw0KCSAgICAgICAgICAgICAgICAgICAgIC8vIC4uLg0KfTs=
+#pragma once
+
+// https://github.com/Lightning-X/Aera/blob/a8243421fe4f3f1f2a0583e625a916eedeca0272/Aera/src/rage/classes.h#L2140
+class CNetShopTransaction
+{
+public:
+	virtual ~CNetShopTransaction() = 0;
+
+	int m_TransactionId; // 0x08
+	int m_Type;          // 0x0C (basket vs service)
+	char pad_0010[8];    // 0x10
+	int m_Category;      // 0x18
+	int m_Status;        // 0x1C
+	char pad_0020[4];    // 0x20
+	int m_Action;        // 0x24
+	int m_Flags;         // 0x28
+	bool m_Running;      // 0x2C
+	                     // ...
+};

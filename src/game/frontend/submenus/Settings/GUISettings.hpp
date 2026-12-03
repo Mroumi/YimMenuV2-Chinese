@@ -1,1 +1,16 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlICJjb3JlL2Zyb250ZW5kL21hbmFnZXIvQ2F0ZWdvcnkuaHBwIg0KI2luY2x1ZGUgImdhbWUvZnJvbnRlbmQvaXRlbXMvSXRlbXMuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCXN0ZDo6c2hhcmVkX3B0cjxDYXRlZ29yeT4gRHJhd0dVSVNldHRpbmdzTWVudSgpOw0KCXZvaWQgSW5pdGlhbGl6ZUNvbG9yQ29tbWFuZHMoKTsNCgl2b2lkIFN5bmNDb2xvckNvbW1hbmRzVG9TdHlsZSgpOw0KCXZvaWQgTG9hZFNldHRpbmdzKCk7DQoJdm9pZCBTYXZlU2V0dGluZ3MoKTsNCgl2b2lkIEFwcGx5VGhlbWVUb0ltR3VpKCk7DQoJc3RhdGljIHZvaWQgRHJhd1N0eWxlVmVjMihjb25zdCBjaGFyKiBsYWJlbCwgZmxvYXQmIHgsIGZsb2F0JiB5LCBmbG9hdCBtaW4sIGZsb2F0IG1heCk7DQoJc3RhdGljIHZvaWQgRHJhd1N0eWxlRmxvYXQoY29uc3QgY2hhciogbGFiZWwsIGZsb2F0JiB2LCBmbG9hdCBtaW4sIGZsb2F0IG1heCk7DQp9DQo=
+#pragma once
+
+#include "core/frontend/manager/Category.hpp"
+#include "game/frontend/items/Items.hpp"
+
+namespace YimMenu
+{
+	std::shared_ptr<Category> DrawGUISettingsMenu();
+	void InitializeColorCommands();
+	void SyncColorCommandsToStyle();
+	void LoadSettings();
+	void SaveSettings();
+	void ApplyThemeToImGui();
+	static void DrawStyleVec2(const char* label, float& x, float& y, float min, float max);
+	static void DrawStyleFloat(const char* label, float& v, float min, float max);
+}

@@ -1,1 +1,22 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvcmFnZS92ZWN0b3IuaHBwIg0KI2luY2x1ZGUgIkNvbW1hbmQuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCWNsYXNzIFZlY3RvcjNDb21tYW5kIDogcHVibGljIENvbW1hbmQNCgl7DQoJcHJvdGVjdGVkOg0KCQl2aXJ0dWFsIHZvaWQgT25DaGFuZ2UoKSB7fTsNCgkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlOw0KCQl2aXJ0dWFsIHZvaWQgU2F2ZVN0YXRlKG5sb2htYW5uOjpqc29uJiB2YWx1ZSkgb3ZlcnJpZGU7DQoJCXZpcnR1YWwgdm9pZCBMb2FkU3RhdGUobmxvaG1hbm46Ompzb24mIHZhbHVlKSBvdmVycmlkZTsNCg0KCQlyYWdlOjpmdmVjdG9yMyBtX1N0YXRle307DQoNCglwdWJsaWM6DQoJCVZlY3RvcjNDb21tYW5kKHN0ZDo6c3RyaW5nIG5hbWUsIHN0ZDo6c3RyaW5nIGxhYmVsLCBzdGQ6OnN0cmluZyBkZXNjcmlwdGlvbiwgcmFnZTo6ZnZlY3RvcjMgZGVmX3ZhbCA9IHt9KTsNCgkJcmFnZTo6ZnZlY3RvcjMgR2V0U3RhdGUoKTsNCgkJdm9pZCBTZXRTdGF0ZShjb25zdCByYWdlOjpmdmVjdG9yMyYgc3RhdGUpOw0KCX07DQp9
+#pragma once
+#include "types/rage/vector.hpp"
+#include "Command.hpp"
+
+namespace YimMenu
+{
+	class Vector3Command : public Command
+	{
+	protected:
+		virtual void OnChange() {};
+		virtual void OnCall() override;
+		virtual void SaveState(nlohmann::json& value) override;
+		virtual void LoadState(nlohmann::json& value) override;
+
+		rage::fvector3 m_State{};
+
+	public:
+		Vector3Command(std::string name, std::string label, std::string description, rage::fvector3 def_val = {});
+		rage::fvector3 GetState();
+		void SetState(const rage::fvector3& state);
+	};
+}

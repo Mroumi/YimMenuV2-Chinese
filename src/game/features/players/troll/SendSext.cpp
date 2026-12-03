@@ -1,1 +1,29 @@
-77u/I2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvU2NyaXB0RXZlbnQuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCWNsYXNzIFNlbmRTZXh0IDogcHVibGljIFBsYXllckNvbW1hbmQKCXsKCQl1c2luZyBQbGF5ZXJDb21tYW5kOjpQbGF5ZXJDb21tYW5kOwoKCQlzdGF0aWMgY29uc3RleHByIGF1dG8gc21fU3RyaXBwZXJzID0gc3RkOjp0b19hcnJheSh7IkhDSCIsICJJTkYiLCAiSlVMIiwgIk5JSyIsICJTQVAiLCAiVFhJIn0pOwoJCXN0YXRpYyBjb25zdGV4cHIgYXV0byBzbV9TZXh0VHlwZXMgPSBzdGQ6OnRvX2FycmF5KHsiMVNUIiwgIjJORCIsICJORUVEIn0pOwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKFBsYXllciBwbGF5ZXIpIG92ZXJyaWRlCgkJewoJCQlPbkNhbGwoc3RkOjp2ZWN0b3J7cGxheWVyfSk7CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKGNvbnN0IHN0ZDo6dmVjdG9yPFBsYXllcj4mIHBsYXllcnMpIG92ZXJyaWRlCgkJewoJCQlTQ1JJUFRfRVZFTlRfU0VORF9URVhUX0xBQkVMX01FU1NBR0UgbWVzc2FnZTsKCQkJc3RybmNweShtZXNzYWdlLkxhYmVsLkRhdGEsIHN0ZDo6Zm9ybWF0KCJTWFRfe31fe30iLCBzbV9TdHJpcHBlcnNbcmFuZCgpICUgc21fU3RyaXBwZXJzLnNpemUoKV0sIHNtX1NleHRUeXBlc1tyYW5kKCkgJSBzbV9TZXh0VHlwZXMuc2l6ZSgpXSkuY19zdHIoKSwgMjQpOwoJCQlmb3IgKGF1dG8mIHBsYXllciA6IHBsYXllcnMpCgkJCQltZXNzYWdlLlNldFBsYXllcihwbGF5ZXIuR2V0SWQoKSk7CgkJCW1lc3NhZ2UuU2VuZCgpOwoJCX0KCX07CgoJc3RhdGljIFNlbmRTZXh0IF9TZW5kU2V4dHsic2VuZHNleHQiLCAi5Y+R6YCB6aqa5omw55+t5L+hIiwgIuWQkeaMh+WumueOqeWutuWPkemAgemaj+acuumqmuaJsOefreS/oSJ9Owp9
+﻿#include "game/commands/PlayerCommand.hpp"
+#include "types/script/ScriptEvent.hpp"
+
+namespace YimMenu::Features
+{
+	class SendSext : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+
+		static constexpr auto sm_Strippers = std::to_array({"HCH", "INF", "JUL", "NIK", "SAP", "TXI"});
+		static constexpr auto sm_SextTypes = std::to_array({"1ST", "2ND", "NEED"});
+
+		virtual void OnCall(Player player) override
+		{
+			OnCall(std::vector{player});
+		}
+
+		virtual void OnCall(const std::vector<Player>& players) override
+		{
+			SCRIPT_EVENT_SEND_TEXT_LABEL_MESSAGE message;
+			strncpy(message.Label.Data, std::format("SXT_{}_{}", sm_Strippers[rand() % sm_Strippers.size()], sm_SextTypes[rand() % sm_SextTypes.size()]).c_str(), 24);
+			for (auto& player : players)
+				message.SetPlayer(player.GetId());
+			message.Send();
+		}
+	};
+
+	static SendSext _SendSext{"sendsext", "发送骚扰短信", "向指定玩家发送随机骚扰短信"};
+}

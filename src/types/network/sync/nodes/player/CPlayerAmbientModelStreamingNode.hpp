@@ -1,1 +1,12 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCmNsYXNzIENQbGF5ZXJBbWJpZW50TW9kZWxTdHJlYW1pbmdOb2RlIDogQ1N5bmNEYXRhTm9kZUluZnJlcXVlbnQNCnsNCnB1YmxpYzoNCglpbnQgbV9BbGxvd2VkUGVkTW9kZWxTdGFydE9mZnNldDsgICAgICAgICAgIC8vIDB4QzANCglpbnQgbV9BbGxvd2VkVmVoaWNsZU1vZGVsU3RhcnRPZmZzZXQ7ICAgICAgIC8vIDB4QzQNCglpbnQgbV9WZWhpY2xlQW5pbVN0cmVhbWluZ1RhcmdldEVudHJ5cG9pbnQ7IC8vIDB4QzgNCglpbnQxNl90IG1fVmVoaWNsZUFuaW1TdHJlYW1pbmdUYXJnZXQ7ICAgICAgIC8vIDB4Q0MNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDUGxheWVyQW1iaWVudE1vZGVsU3RyZWFtaW5nTm9kZSkgPT0gMHhEMCk7
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CPlayerAmbientModelStreamingNode : CSyncDataNodeInfrequent
+{
+public:
+	int m_AllowedPedModelStartOffset;           // 0xC0
+	int m_AllowedVehicleModelStartOffset;       // 0xC4
+	int m_VehicleAnimStreamingTargetEntrypoint; // 0xC8
+	int16_t m_VehicleAnimStreamingTarget;       // 0xCC
+};
+static_assert(sizeof(CPlayerAmbientModelStreamingNode) == 0xD0);

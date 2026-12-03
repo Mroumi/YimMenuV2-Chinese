@@ -1,1 +1,106 @@
-77u/I2luY2x1ZGUgIkRhaWx5QWN0aXZpdGllcy5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6U3VibWVudXMKewoJc3RkOjpzaGFyZWRfcHRyPENhdGVnb3J5PiBCdWlsZERhaWx5QWN0aXZpdGllc01lbnUoKQoJewoJCWF1dG8gZGFpbHlBY3Rpdml0aWVzID0gc3RkOjptYWtlX3NoYXJlZDxDYXRlZ29yeT4oIuavj+aXpea0u+WKqCIpOwoKCQlhdXRvIGNoYWxsZW5nZXNUYWIgICAgICAgPSBzdGQ6Om1ha2Vfc2hhcmVkPENvbGxhcHNpbmdIZWFkZXJJdGVtPigiQ2hhbGxlbmdlcyIpOwoJCWF1dG8gaGlkZGVuQ2FjaGVUYWIgICAgICA9IHN0ZDo6bWFrZV9zaGFyZWQ8Q29sbGFwc2luZ0hlYWRlckl0ZW0+KCJIaWRkZW4gQ2FjaGVzIik7CgkJYXV0byB0cmVhc3VyZUNoZXN0VGFiICAgID0gc3RkOjptYWtlX3NoYXJlZDxDb2xsYXBzaW5nSGVhZGVySXRlbT4oIlRyZWFzdXJlIENoZXN0cyIpOwoJCWF1dG8gc2hpcHdyZWNrZWRUYWIgICAgICA9IHN0ZDo6bWFrZV9zaGFyZWQ8Q29sbGFwc2luZ0hlYWRlckl0ZW0+KCJTaGlwd3JlY2siKTsKCQlhdXRvIGJ1cmllZFN0YXNoVGFiICAgICAgPSBzdGQ6Om1ha2Vfc2hhcmVkPENvbGxhcHNpbmdIZWFkZXJJdGVtPigiQnVyaWVkIFN0YXNoZXMiKTsKCQlhdXRvIHNreWRpdmVUYWIgICAgICAgICAgPSBzdGQ6Om1ha2Vfc2hhcmVkPENvbGxhcHNpbmdIZWFkZXJJdGVtPigiSnVuayBFbmVyZ3kgU2t5ZGl2ZXMiKTsKCQlhdXRvIHRpbWVUcmlhbHNUYWIgICAgICAgPSBzdGQ6Om1ha2Vfc2hhcmVkPENvbGxhcHNpbmdIZWFkZXJJdGVtPigiVGltZSBUcmlhbHMiKTsKCQlhdXRvIGV4b3RpY0V4cG9ydHNUYWIgICAgPSBzdGQ6Om1ha2Vfc2hhcmVkPENvbGxhcHNpbmdIZWFkZXJJdGVtPigiRXhvdGljIEV4cG9ydHMiKTsKCQlhdXRvIGRlYWREcm9wVGFiICAgICAgICAgPSBzdGQ6Om1ha2Vfc2hhcmVkPENvbGxhcHNpbmdIZWFkZXJJdGVtPigiRydzIENhY2hlIik7CgkJYXV0byBzdGFzaEhvdXNlVGFiICAgICAgID0gc3RkOjptYWtlX3NoYXJlZDxDb2xsYXBzaW5nSGVhZGVySXRlbT4oIlN0YXNoIEhvdXNlIik7CgkJYXV0byBzdHJlZXREZWFsZXJUYWIgICAgID0gc3RkOjptYWtlX3NoYXJlZDxDb2xsYXBzaW5nSGVhZGVySXRlbT4oIlN0cmVldCBEZWFsZXJzIik7CgkJYXV0byBsc1RhZ3NUYWIgICAgICAgICAgID0gc3RkOjptYWtlX3NoYXJlZDxDb2xsYXBzaW5nSGVhZGVySXRlbT4oIkxTIFRhZ3MiKTsKCQlhdXRvIG1hZHJhem9IaXRzVGFiICAgICAgPSBzdGQ6Om1ha2Vfc2hhcmVkPENvbGxhcHNpbmdIZWFkZXJJdGVtPigiTWFkcmF6byBIaXRzIik7CgkJYXV0byB3aWxkbGlmZVBob3RvZ3JhcGh5ID0gc3RkOjptYWtlX3NoYXJlZDxDb2xsYXBzaW5nSGVhZGVySXRlbT4oIlNob290IEFuaW1hbHMgUGhvdG9ncmFwaHkiKTsKCQlhdXRvIHNtb2tlT25UaGVXYXRlciAgICAgPSBzdGQ6Om1ha2Vfc2hhcmVkPENvbGxhcHNpbmdIZWFkZXJJdGVtPigiU21va2Ugb24gdGhlIFdhdGVyIik7CgkJYXV0byBnb2xkZW5DbG92ZXIgICAgICAgID0gc3RkOjptYWtlX3NoYXJlZDxDb2xsYXBzaW5nSGVhZGVySXRlbT4oIkdvbGRlbiBDbG92ZXIiKTsKCgkJZGFpbHlBY3Rpdml0aWVzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJzZXRhbGxhY3Rpdml0aWVzY29tcGxldGVkIl9KKSk7CgkJZGFpbHlBY3Rpdml0aWVzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJyZXNldGFsbGFjdGl2aXRpZXMiX0opKTsKCgkJY2hhbGxlbmdlc1RhYi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiY29tcGxldGVhbGxjaGFsbGVuZ2VzIl9KKSk7CgoJCWhpZGRlbkNhY2hlVGFiLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8TGlzdENvbW1hbmRJdGVtPigiaGlkZGVuY2FjaGVpbmRleCJfSikpOwoJCWhpZGRlbkNhY2hlVGFiLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJ0cHRvaGlkZGVuY2FjaGUiX0opKTsKCQloaWRkZW5DYWNoZVRhYi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiY29sbGVjdGhpZGRlbmNhY2hlIl9KKSk7CgoJCXRyZWFzdXJlQ2hlc3RUYWItPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxMaXN0Q29tbWFuZEl0ZW0+KCJ0cmVhc3VyZWNoZXN0aW5kZXgiX0opKTsKCQl0cmVhc3VyZUNoZXN0VGFiLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJ0cHRvdHJlYXN1cmVjaGVzdCJfSikpOwoJCXRyZWFzdXJlQ2hlc3RUYWItPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImNvbGxlY3R0cmVhc3VyZWNoZXN0Il9KKSk7CgkJdHJlYXN1cmVDaGVzdFRhYi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImVuYWJsZXRyZWFzdXJlY2hlc3RpbmxzIl9KKSk7CgoJCXNoaXB3cmVja2VkVGFiLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJ0cHRvc2hpcHdyZWNrZWQiX0opKTsKCQlzaGlwd3JlY2tlZFRhYi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiY29sbGVjdHNoaXB3cmVja2VkIl9KKSk7CgoJCWJ1cmllZFN0YXNoVGFiLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8TGlzdENvbW1hbmRJdGVtPigiYnVyaWVkc3Rhc2hpbmRleCJfSikpOwoJCWJ1cmllZFN0YXNoVGFiLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJ0cHRvYnVyaWVkc3Rhc2giX0opKTsKCQlidXJpZWRTdGFzaFRhYi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiY29sbGVjdGJ1cmllZHN0YXNoIl9KKSk7CgkJYnVyaWVkU3Rhc2hUYWItPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJlbmFibGVidXJpZWRzdGFzaGlubHMiX0opKTsKCgkJc2t5ZGl2ZVRhYi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPExpc3RDb21tYW5kSXRlbT4oInNreWRpdmVpbmRleCJfSikpOwoJCXNreWRpdmVUYWItPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oInRwdG9za3lkaXZlIl9KKSk7CgkJc2t5ZGl2ZVRhYi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiY29tcGxldGVza3lkaXZlIl9KKSk7CgoJCS8vIFRPLURPOiBBZGQgSFNXIFRpbWUgVHJpYWwKCQl0aW1lVHJpYWxzVGFiLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8TGlzdENvbW1hbmRJdGVtPigidGltZXRyaWFsaW5kZXgiX0opKTsKCQl0aW1lVHJpYWxzVGFiLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJ0cHRvdGltZXRyaWFsIl9KKSk7CgkJdGltZVRyaWFsc1RhYi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiYmVhdHRpbWV0cmlhbCJfSikpOwoKCQlleG90aWNFeHBvcnRzVGFiLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJ0cHRvZXhvdGljZXhwb3J0c3ZlaGljbGUiX0opKTsKCQlleG90aWNFeHBvcnRzVGFiLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJkZWxpdmVybmV4dGV4b3RpY2V4cG9ydHN2ZWhpY2xlIl9KKSk7CgoJCWRlYWREcm9wVGFiLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJ0cHRvZGVhZGRyb3AiX0opKTsKCQlkZWFkRHJvcFRhYi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiY29sbGVjdGRlYWRkcm9wIl9KKSk7CgoJCXN0YXNoSG91c2VUYWItPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oInRwdG9zdGFzaGhvdXNlIl9KKSk7CgkJc3Rhc2hIb3VzZVRhYi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiZW50ZXJzdGFzaGhvdXNlc2FmZWNvZGUiX0opKTsKCgkJc3RyZWV0RGVhbGVyVGFiLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8TGlzdENvbW1hbmRJdGVtPigic3RyZWV0ZGVhbGVyaW5kZXgiX0opKTsKCQlzdHJlZXREZWFsZXJUYWItPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oInRwdG9zdHJlZXRkZWFsZXIiX0opKTsKCQlzdHJlZXREZWFsZXJUYWItPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oIm9wZW5zdHJlZXRkZWFsZXJtZW51Il9KKSk7CgoJCWxzVGFnc1RhYi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPExpc3RDb21tYW5kSXRlbT4oImxzdGFnaW5kZXgiX0opKTsKCQlsc1RhZ3NUYWItPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oInRwdG9sc3RhZyJfSikpOwoJCWxzVGFnc1RhYi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigic3ByYXlsc3RhZyJfSikpOwoKCQltYWRyYXpvSGl0c1RhYi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigidHB0b21hZHJhem9oaXQiX0opKTsKCQltYWRyYXpvSGl0c1RhYi0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigidHB0b21hZHJhem9oaXR0YXJnZXQiX0opKTsKCgkJd2lsZGxpZmVQaG90b2dyYXBoeS0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPExpc3RDb21tYW5kSXRlbT4oImFuaW1hbGluZGV4Il9KKSk7CgkJd2lsZGxpZmVQaG90b2dyYXBoeS0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigic3Bhd25hbmltYWwiX0opKTsKCQl3aWxkbGlmZVBob3RvZ3JhcGh5LT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJwaG90b2dyYXBoYW5pbWFsIl9KKSk7CgoJCXNtb2tlT25UaGVXYXRlci0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPExpc3RDb21tYW5kSXRlbT4oInByb2R1Y3RpbmRleCJfSikpOwoJCXNtb2tlT25UaGVXYXRlci0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigidHB0b3Byb2R1Y3QiX0opKTsKCQlzbW9rZU9uVGhlV2F0ZXItPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImNvbGxlY3Rwcm9kdWN0Il9KKSk7CgoJCWdvbGRlbkNsb3Zlci0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigidHB0b2dvbGRlbmNsb3ZlciJfSikpOwoJCWdvbGRlbkNsb3Zlci0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiY29sbGVjdGdvbGRlbmNsb3ZlciJfSikpOwoKCQlkYWlseUFjdGl2aXRpZXMtPkFkZEl0ZW0oc3RkOjptb3ZlKGNoYWxsZW5nZXNUYWIpKTsKCQlkYWlseUFjdGl2aXRpZXMtPkFkZEl0ZW0oc3RkOjptb3ZlKGhpZGRlbkNhY2hlVGFiKSk7CgkJZGFpbHlBY3Rpdml0aWVzLT5BZGRJdGVtKHN0ZDo6bW92ZSh0cmVhc3VyZUNoZXN0VGFiKSk7CgkJZGFpbHlBY3Rpdml0aWVzLT5BZGRJdGVtKHN0ZDo6bW92ZShzaGlwd3JlY2tlZFRhYikpOwoJCWRhaWx5QWN0aXZpdGllcy0+QWRkSXRlbShzdGQ6Om1vdmUoYnVyaWVkU3Rhc2hUYWIpKTsKCQlkYWlseUFjdGl2aXRpZXMtPkFkZEl0ZW0oc3RkOjptb3ZlKHNreWRpdmVUYWIpKTsKCQlkYWlseUFjdGl2aXRpZXMtPkFkZEl0ZW0oc3RkOjptb3ZlKHRpbWVUcmlhbHNUYWIpKTsKCQlkYWlseUFjdGl2aXRpZXMtPkFkZEl0ZW0oc3RkOjptb3ZlKGV4b3RpY0V4cG9ydHNUYWIpKTsKCQlkYWlseUFjdGl2aXRpZXMtPkFkZEl0ZW0oc3RkOjptb3ZlKGRlYWREcm9wVGFiKSk7CgkJZGFpbHlBY3Rpdml0aWVzLT5BZGRJdGVtKHN0ZDo6bW92ZShzdGFzaEhvdXNlVGFiKSk7CgkJZGFpbHlBY3Rpdml0aWVzLT5BZGRJdGVtKHN0ZDo6bW92ZShzdHJlZXREZWFsZXJUYWIpKTsKCQlkYWlseUFjdGl2aXRpZXMtPkFkZEl0ZW0oc3RkOjptb3ZlKGxzVGFnc1RhYikpOwoJCWRhaWx5QWN0aXZpdGllcy0+QWRkSXRlbShzdGQ6Om1vdmUobWFkcmF6b0hpdHNUYWIpKTsKCQlkYWlseUFjdGl2aXRpZXMtPkFkZEl0ZW0oc3RkOjptb3ZlKHdpbGRsaWZlUGhvdG9ncmFwaHkpKTsKCQlkYWlseUFjdGl2aXRpZXMtPkFkZEl0ZW0oc3RkOjptb3ZlKHNtb2tlT25UaGVXYXRlcikpOwoJCWRhaWx5QWN0aXZpdGllcy0+QWRkSXRlbShzdGQ6Om1vdmUoZ29sZGVuQ2xvdmVyKSk7CgkJcmV0dXJuIGRhaWx5QWN0aXZpdGllczsKCX0KfQ==
+﻿#include "DailyActivities.hpp"
+
+namespace YimMenu::Submenus
+{
+	std::shared_ptr<Category> BuildDailyActivitiesMenu()
+	{
+		auto dailyActivities = std::make_shared<Category>("每日活动");
+
+		auto challengesTab       = std::make_shared<CollapsingHeaderItem>("Challenges");
+		auto hiddenCacheTab      = std::make_shared<CollapsingHeaderItem>("Hidden Caches");
+		auto treasureChestTab    = std::make_shared<CollapsingHeaderItem>("Treasure Chests");
+		auto shipwreckedTab      = std::make_shared<CollapsingHeaderItem>("Shipwreck");
+		auto buriedStashTab      = std::make_shared<CollapsingHeaderItem>("Buried Stashes");
+		auto skydiveTab          = std::make_shared<CollapsingHeaderItem>("Junk Energy Skydives");
+		auto timeTrialsTab       = std::make_shared<CollapsingHeaderItem>("Time Trials");
+		auto exoticExportsTab    = std::make_shared<CollapsingHeaderItem>("Exotic Exports");
+		auto deadDropTab         = std::make_shared<CollapsingHeaderItem>("G's Cache");
+		auto stashHouseTab       = std::make_shared<CollapsingHeaderItem>("Stash House");
+		auto streetDealerTab     = std::make_shared<CollapsingHeaderItem>("Street Dealers");
+		auto lsTagsTab           = std::make_shared<CollapsingHeaderItem>("LS Tags");
+		auto madrazoHitsTab      = std::make_shared<CollapsingHeaderItem>("Madrazo Hits");
+		auto wildlifePhotography = std::make_shared<CollapsingHeaderItem>("Shoot Animals Photography");
+		auto smokeOnTheWater     = std::make_shared<CollapsingHeaderItem>("Smoke on the Water");
+		auto goldenClover        = std::make_shared<CollapsingHeaderItem>("Golden Clover");
+
+		dailyActivities->AddItem(std::make_shared<CommandItem>("setallactivitiescompleted"_J));
+		dailyActivities->AddItem(std::make_shared<CommandItem>("resetallactivities"_J));
+
+		challengesTab->AddItem(std::make_shared<CommandItem>("completeallchallenges"_J));
+
+		hiddenCacheTab->AddItem(std::make_shared<ListCommandItem>("hiddencacheindex"_J));
+		hiddenCacheTab->AddItem(std::make_shared<CommandItem>("tptohiddencache"_J));
+		hiddenCacheTab->AddItem(std::make_shared<CommandItem>("collecthiddencache"_J));
+
+		treasureChestTab->AddItem(std::make_shared<ListCommandItem>("treasurechestindex"_J));
+		treasureChestTab->AddItem(std::make_shared<CommandItem>("tptotreasurechest"_J));
+		treasureChestTab->AddItem(std::make_shared<CommandItem>("collecttreasurechest"_J));
+		treasureChestTab->AddItem(std::make_shared<BoolCommandItem>("enabletreasurechestinls"_J));
+
+		shipwreckedTab->AddItem(std::make_shared<CommandItem>("tptoshipwrecked"_J));
+		shipwreckedTab->AddItem(std::make_shared<CommandItem>("collectshipwrecked"_J));
+
+		buriedStashTab->AddItem(std::make_shared<ListCommandItem>("buriedstashindex"_J));
+		buriedStashTab->AddItem(std::make_shared<CommandItem>("tptoburiedstash"_J));
+		buriedStashTab->AddItem(std::make_shared<CommandItem>("collectburiedstash"_J));
+		buriedStashTab->AddItem(std::make_shared<BoolCommandItem>("enableburiedstashinls"_J));
+
+		skydiveTab->AddItem(std::make_shared<ListCommandItem>("skydiveindex"_J));
+		skydiveTab->AddItem(std::make_shared<CommandItem>("tptoskydive"_J));
+		skydiveTab->AddItem(std::make_shared<CommandItem>("completeskydive"_J));
+
+		// TO-DO: Add HSW Time Trial
+		timeTrialsTab->AddItem(std::make_shared<ListCommandItem>("timetrialindex"_J));
+		timeTrialsTab->AddItem(std::make_shared<CommandItem>("tptotimetrial"_J));
+		timeTrialsTab->AddItem(std::make_shared<CommandItem>("beattimetrial"_J));
+
+		exoticExportsTab->AddItem(std::make_shared<CommandItem>("tptoexoticexportsvehicle"_J));
+		exoticExportsTab->AddItem(std::make_shared<CommandItem>("delivernextexoticexportsvehicle"_J));
+
+		deadDropTab->AddItem(std::make_shared<CommandItem>("tptodeaddrop"_J));
+		deadDropTab->AddItem(std::make_shared<CommandItem>("collectdeaddrop"_J));
+
+		stashHouseTab->AddItem(std::make_shared<CommandItem>("tptostashhouse"_J));
+		stashHouseTab->AddItem(std::make_shared<CommandItem>("enterstashhousesafecode"_J));
+
+		streetDealerTab->AddItem(std::make_shared<ListCommandItem>("streetdealerindex"_J));
+		streetDealerTab->AddItem(std::make_shared<CommandItem>("tptostreetdealer"_J));
+		streetDealerTab->AddItem(std::make_shared<CommandItem>("openstreetdealermenu"_J));
+
+		lsTagsTab->AddItem(std::make_shared<ListCommandItem>("lstagindex"_J));
+		lsTagsTab->AddItem(std::make_shared<CommandItem>("tptolstag"_J));
+		lsTagsTab->AddItem(std::make_shared<CommandItem>("spraylstag"_J));
+
+		madrazoHitsTab->AddItem(std::make_shared<CommandItem>("tptomadrazohit"_J));
+		madrazoHitsTab->AddItem(std::make_shared<CommandItem>("tptomadrazohittarget"_J));
+
+		wildlifePhotography->AddItem(std::make_shared<ListCommandItem>("animalindex"_J));
+		wildlifePhotography->AddItem(std::make_shared<CommandItem>("spawnanimal"_J));
+		wildlifePhotography->AddItem(std::make_shared<CommandItem>("photographanimal"_J));
+
+		smokeOnTheWater->AddItem(std::make_shared<ListCommandItem>("productindex"_J));
+		smokeOnTheWater->AddItem(std::make_shared<CommandItem>("tptoproduct"_J));
+		smokeOnTheWater->AddItem(std::make_shared<CommandItem>("collectproduct"_J));
+
+		goldenClover->AddItem(std::make_shared<CommandItem>("tptogoldenclover"_J));
+		goldenClover->AddItem(std::make_shared<CommandItem>("collectgoldenclover"_J));
+
+		dailyActivities->AddItem(std::move(challengesTab));
+		dailyActivities->AddItem(std::move(hiddenCacheTab));
+		dailyActivities->AddItem(std::move(treasureChestTab));
+		dailyActivities->AddItem(std::move(shipwreckedTab));
+		dailyActivities->AddItem(std::move(buriedStashTab));
+		dailyActivities->AddItem(std::move(skydiveTab));
+		dailyActivities->AddItem(std::move(timeTrialsTab));
+		dailyActivities->AddItem(std::move(exoticExportsTab));
+		dailyActivities->AddItem(std::move(deadDropTab));
+		dailyActivities->AddItem(std::move(stashHouseTab));
+		dailyActivities->AddItem(std::move(streetDealerTab));
+		dailyActivities->AddItem(std::move(lsTagsTab));
+		dailyActivities->AddItem(std::move(madrazoHitsTab));
+		dailyActivities->AddItem(std::move(wildlifePhotography));
+		dailyActivities->AddItem(std::move(smokeOnTheWater));
+		dailyActivities->AddItem(std::move(goldenClover));
+		return dailyActivities;
+	}
+}

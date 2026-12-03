@@ -1,1 +1,15 @@
-I2luY2x1ZGUgImdhbWUvcG9pbnRlcnMvUG9pbnRlcnMuaHBwIg0KI2luY2x1ZGUgIlNjcmlwdEdsb2JhbC5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJdm9pZCogU2NyaXB0R2xvYmFsOjpHZXQoKSBjb25zdA0KCXsNCgkJcmV0dXJuIFBvaW50ZXJzLlNjcmlwdEdsb2JhbHNbbV9JbmRleCA+PiAweDEyICYgMHgzRl0gKyAobV9JbmRleCAmIDB4M0ZGRkYpOw0KCX0NCg0KCWJvb2wgU2NyaXB0R2xvYmFsOjpDYW5BY2Nlc3MoKSBjb25zdA0KCXsNCgkJcmV0dXJuIFBvaW50ZXJzLlNjcmlwdEdsb2JhbHMgJiYgUG9pbnRlcnMuU2NyaXB0R2xvYmFsc1ttX0luZGV4ID4+IDB4MTIgJiAweDNGXTsNCgl9DQp9
+#include "game/pointers/Pointers.hpp"
+#include "ScriptGlobal.hpp"
+
+namespace YimMenu
+{
+	void* ScriptGlobal::Get() const
+	{
+		return Pointers.ScriptGlobals[m_Index >> 0x12 & 0x3F] + (m_Index & 0x3FFFF);
+	}
+
+	bool ScriptGlobal::CanAccess() const
+	{
+		return Pointers.ScriptGlobals && Pointers.ScriptGlobals[m_Index >> 0x12 & 0x3F];
+	}
+}

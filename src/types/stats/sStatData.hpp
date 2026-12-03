@@ -1,1 +1,79 @@
-77u/I3ByYWdtYSBvbmNlDQoNCmNsYXNzIHNTdGF0RGF0YQ0Kew0KcHVibGljOg0KCWVudW0gY2xhc3MgVHlwZQ0KCXsNCgkJTk9ORT0wLA0KCQlJTlQgPSAxLA0KCQlGTE9BVCwNCgkJU1RSSU5HLA0KCQlfQk9PTCwNCgkJVUlOVDgsDQoJCVVJTlQxNiwNCgkJVUlOVDMyLA0KCQlVSU5UNjQsDQoJCURBVEUgPSAyMCwNCgkJUE9TLA0KCQlURVhUTEFCRUwgPSAyMiwNCgkJUEFDS0VEID0gMjMsDQoJCVVTRVJJRCA9IDI0LA0KCQlQUk9GSUxFX1NFVFRJTkcgPSAyNSwNCgkJSU5UNjQgPSAyNg0KCX07DQoNCgkvLyBpdCBpc24ndCByZWNvbW1lbmRlZCB0byBjYWxsIHRoZSBTZXRYWFgoKSBmdW5jdGlvbnMgZGlyZWN0bHksIHVzZSB0aGUgbmF0aXZlcyBpbnN0ZWFkDQoJdmlydHVhbCB+c1N0YXREYXRhKCkgPSBkZWZhdWx0OyAgICAgICAgICAgICAgICAgICAgIC8vIDB4MDANCgl2aXJ0dWFsIHZvaWQgUmVzZXQoKSA9IDA7ICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gMHgwOA0KCXZpcnR1YWwgdm9pZCBTZXRJbnQoaW50IHZhbHVlKSA9IDA7ICAgICAgICAgICAgICAgICAvLyAweDEwDQoJdmlydHVhbCB2b2lkIFNldEludDY0KHN0ZDo6aW50NjRfdCB2YWx1ZSkgPSAwOyAgICAgIC8vIDB4MTgNCgl2aXJ0dWFsIHZvaWQgU2V0RmxvYXQoZmxvYXQgdmFsdWUpID0gMDsgICAgICAgICAgICAgLy8gMHgyMA0KCXZpcnR1YWwgdm9pZCBTZXRCb29sKGJvb2wgdmFsdWUpID0gMDsgICAgICAgICAgICAgICAvLyAweDI4DQoJdmlydHVhbCB2b2lkIFNldFVJbnQ4KHN0ZDo6dWludDhfdCB2YWx1ZSkgPSAwOyAgICAgIC8vIDB4MzANCgl2aXJ0dWFsIHZvaWQgU2V0VUludDE2KHN0ZDo6dWludDE2X3QgdmFsdWUpID0gMDsgICAgLy8gMHgzOA0KCXZpcnR1YWwgdm9pZCBTZXRVSW50MzIoc3RkOjp1aW50MzJfdCB2YWx1ZSkgPSAwOyAgICAvLyAweDQwDQoJdmlydHVhbCB2b2lkIFNldFVJbnQ2NChzdGQ6OnVpbnQ2NF90IHZhbHVlKSA9IDA7ICAgIC8vIDB4NDgNCgl2aXJ0dWFsIHZvaWQgU2V0U3RyaW5nKGNvbnN0IGNoYXIqIHZhbHVlKSA9IDA7ICAgICAgLy8gMHg1MA0KCXZpcnR1YWwgYm9vbCBTZXRVc2VySUQoY29uc3QgY2hhciogdmFsdWUpID0gMDsgICAgICAvLyAweDU4DQoJdmlydHVhbCBpbnQgR2V0SW50KCkgPSAwOyAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4NjANCgl2aXJ0dWFsIHN0ZDo6aW50NjRfdCBHZXRJbnQ2NCgpID0gMDsgICAgICAgICAgICAgICAgLy8gMHg2OA0KCXZpcnR1YWwgZmxvYXQgR2V0RmxvYXQoKSA9IDA7ICAgICAgICAgICAgICAgICAgICAgICAvLyAweDcwDQoJdmlydHVhbCBib29sIEdldEJvb2woKSA9IDA7ICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4NzgNCgl2aXJ0dWFsIHN0ZDo6dWludDhfdCBHZXRVSW50OCgpID0gMDsgICAgICAgICAgICAgICAgLy8gMHg4MA0KCXZpcnR1YWwgc3RkOjp1aW50MTZfdCBHZXRVSW50MTYoKSA9IDA7ICAgICAgICAgICAgICAvLyAweDg4DQoJdmlydHVhbCBzdGQ6OnVpbnQzMl90IEdldFVJbnQzMigpID0gMDsgICAgICAgICAgICAgIC8vIDB4OTANCgl2aXJ0dWFsIHN0ZDo6dWludDY0X3QgR2V0VUludDY0KCkgPSAwOyAgICAgICAgICAgICAgLy8gMHg5OA0KCXZpcnR1YWwgY29uc3QgY2hhciogR2V0U3RyaW5nKCkgPSAwOyAgICAgICAgICAgICAgICAvLyAweEEwDQoJdmlydHVhbCBib29sIEdldFVzZXJJRChjaGFyKiBidWZmZXIsIGludCBzaXplKSA9IDA7IC8vIDB4QTgNCgl2aXJ0dWFsIGJvb2wgR2V0UHJvZmlsZVNldHRpbmcodm9pZCogYnVmZmVyKSA9IDA7ICAgLy8gMHhCMA0KCXZpcnR1YWwgYm9vbCBJc0VxdWFsKHN0ZDo6dWludDY0X3QqIHZhbHVlKSA9IDA7ICAgICAvLyAweEI4DQoJdmlydHVhbCBUeXBlIEdldFR5cGUoKSA9IDA7ICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4QzANCgl2aXJ0dWFsIGNvbnN0IGNoYXIqIEdldFR5cGVTdHJpbmcoKSA9IDA7ICAgICAgICAgICAgLy8gMHhDOA0KCXZpcnR1YWwgaW50IEdldFNpemUoKSA9IDA7ICAgICAgICAgICAgICAgICAgICAgICAgICAvLyAweEQwDQoJdmlydHVhbCBib29sIElzT2JmdXNjYXRlZCgpID0gMDsgICAgICAgICAgICAgICAgICAgIC8vIDB4RDgNCgl2aXJ0dWFsIHZvaWQgVW5rRTAoYm9vbCB1bmspID0gMDsgICAgICAgICAgICAgICAgICAgLy8gMHhFMA0KCXZpcnR1YWwgaW50IFVua0U4KCkgPSAwOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyAweEU4DQoJdmlydHVhbCBib29sIElzVmFsdWVOdWxsKCkgPSAwOyAgICAgICAgICAgICAgICAgICAgIC8vIDB4RjANCg0KCXVpbnQzMl90IG1fRmxhZ3M7DQoNCglpbmxpbmUgYm9vbCBJc1NlcnZlckF1dGhvcml0YXRpdmUoKSBjb25zdA0KCXsNCgkJcmV0dXJuIChtX0ZsYWdzICYgMHg4MCkgIT0gMDsNCgl9DQoNCglpbmxpbmUgYm9vbCBJc0NvbnRyb2xsZWRCeU5ldHNob3AoKSBjb25zdA0KCXsNCgkJcmV0dXJuIChtX0ZsYWdzICYgMHg4MDAwMDAwKSAhPSAwOw0KCX0NCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihzU3RhdERhdGEpID09IDB4MTApOw0KDQpzdHJ1Y3Qgc1N0YXRNYXANCnsNCgl1aW50MzJfdCBtX0hhc2g7DQoJdWludDMyX3QgbV9Vbms7DQoJc1N0YXREYXRhKiBtX0RhdGE7DQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2Yoc1N0YXRNYXApID09IDB4MTApOw0K
+﻿#pragma once
+
+class sStatData
+{
+public:
+	enum class Type
+	{
+		NONE=0,
+		INT = 1,
+		FLOAT,
+		STRING,
+		_BOOL,
+		UINT8,
+		UINT16,
+		UINT32,
+		UINT64,
+		DATE = 20,
+		POS,
+		TEXTLABEL = 22,
+		PACKED = 23,
+		USERID = 24,
+		PROFILE_SETTING = 25,
+		INT64 = 26
+	};
+
+	// it isn't recommended to call the SetXXX() functions directly, use the natives instead
+	virtual ~sStatData() = default;                     // 0x00
+	virtual void Reset() = 0;                           // 0x08
+	virtual void SetInt(int value) = 0;                 // 0x10
+	virtual void SetInt64(std::int64_t value) = 0;      // 0x18
+	virtual void SetFloat(float value) = 0;             // 0x20
+	virtual void SetBool(bool value) = 0;               // 0x28
+	virtual void SetUInt8(std::uint8_t value) = 0;      // 0x30
+	virtual void SetUInt16(std::uint16_t value) = 0;    // 0x38
+	virtual void SetUInt32(std::uint32_t value) = 0;    // 0x40
+	virtual void SetUInt64(std::uint64_t value) = 0;    // 0x48
+	virtual void SetString(const char* value) = 0;      // 0x50
+	virtual bool SetUserID(const char* value) = 0;      // 0x58
+	virtual int GetInt() = 0;                           // 0x60
+	virtual std::int64_t GetInt64() = 0;                // 0x68
+	virtual float GetFloat() = 0;                       // 0x70
+	virtual bool GetBool() = 0;                         // 0x78
+	virtual std::uint8_t GetUInt8() = 0;                // 0x80
+	virtual std::uint16_t GetUInt16() = 0;              // 0x88
+	virtual std::uint32_t GetUInt32() = 0;              // 0x90
+	virtual std::uint64_t GetUInt64() = 0;              // 0x98
+	virtual const char* GetString() = 0;                // 0xA0
+	virtual bool GetUserID(char* buffer, int size) = 0; // 0xA8
+	virtual bool GetProfileSetting(void* buffer) = 0;   // 0xB0
+	virtual bool IsEqual(std::uint64_t* value) = 0;     // 0xB8
+	virtual Type GetType() = 0;                         // 0xC0
+	virtual const char* GetTypeString() = 0;            // 0xC8
+	virtual int GetSize() = 0;                          // 0xD0
+	virtual bool IsObfuscated() = 0;                    // 0xD8
+	virtual void UnkE0(bool unk) = 0;                   // 0xE0
+	virtual int UnkE8() = 0;                            // 0xE8
+	virtual bool IsValueNull() = 0;                     // 0xF0
+
+	uint32_t m_Flags;
+
+	inline bool IsServerAuthoritative() const
+	{
+		return (m_Flags & 0x80) != 0;
+	}
+
+	inline bool IsControlledByNetshop() const
+	{
+		return (m_Flags & 0x8000000) != 0;
+	}
+};
+static_assert(sizeof(sStatData) == 0x10);
+
+struct sStatMap
+{
+	uint32_t m_Hash;
+	uint32_t m_Unk;
+	sStatData* m_Data;
+};
+static_assert(sizeof(sStatMap) == 0x10);

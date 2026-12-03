@@ -1,1 +1,44 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1NjcmlwdFBhdGNoZXMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCS8vIGZyb20gaHR0cHM6Ly9naXRodWIuY29tL1RDUm9pZC9ZaW1NZW51LUx1YS1SUy1NaXNzaW9ucy8KCWNsYXNzIExTQ0N1c3RvbXNCeXBhc3MgOiBwdWJsaWMgQm9vbENvbW1hbmQKCXsKCQl1c2luZyBCb29sQ29tbWFuZDo6Qm9vbENvbW1hbmQ7CgoJCVNjcmlwdFBhdGNoIG1fQ2FuVXNlVmVoaWNsZVBhdGNoe307CgkJU2NyaXB0UGF0Y2ggbV9CbG9ja01lbnVPcHRpb25QYXRjaHt9OwoKCQl2aXJ0dWFsIHZvaWQgT25FbmFibGUoKSBvdmVycmlkZQoJCXsKCQkJaWYgKCFtX0NhblVzZVZlaGljbGVQYXRjaCkKCQkJewoJCQkJbV9DYW5Vc2VWZWhpY2xlUGF0Y2ggPSBTY3JpcHRQYXRjaGVzOjpBZGRQYXRjaCgiY2FybW9kX3Nob3AiX0osIFNjcmlwdFBvaW50ZXIoIkNhblVzZVZlaGljbGVQYXRjaCIsICIyRCA/ID8gPyA/IDM4ID8gNUQgPyA/ID8gNTYgPyA/IDcxIDJFID8gPyA1RCIpLkFkZCg1KSwgezB4NzIsIDB4MkUsIDB4MDMsIDB4MDF9KTsKCQkJfQoJCQltX0NhblVzZVZlaGljbGVQYXRjaC0+RW5hYmxlKCk7CgoJCQlpZiAoIW1fQmxvY2tNZW51T3B0aW9uUGF0Y2gpCgkJCXsKCQkJCW1fQmxvY2tNZW51T3B0aW9uUGF0Y2ggPSBTY3JpcHRQYXRjaGVzOjpBZGRQYXRjaCgiY2FybW9kX3Nob3AiX0osIFNjcmlwdFBvaW50ZXIoIkJsb2NrTWVudU9wdGlvblBhdGNoIiwgIjJEID8gPyA/ID8gMzggPyA1RCA/ID8gPyA1RCA/ID8gPyA1NiIpLkFkZCg1KSwgezB4NzEsIDB4MkUsIDB4MDEsIDB4MDF9KTsKCQkJfQoJCQltX0Jsb2NrTWVudU9wdGlvblBhdGNoLT5FbmFibGUoKTsKCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkRpc2FibGUoKSBvdmVycmlkZQoJCXsKCQkJaWYgKG1fQ2FuVXNlVmVoaWNsZVBhdGNoKQoJCQl7CgkJCQltX0NhblVzZVZlaGljbGVQYXRjaC0+RGlzYWJsZSgpOwoJCQl9CgoJCQlpZiAobV9CbG9ja01lbnVPcHRpb25QYXRjaCkKCQkJewoJCQkJbV9CbG9ja01lbnVPcHRpb25QYXRjaC0+RGlzYWJsZSgpOwoJCQl9CgkJfQoJfTsKCglzdGF0aWMgTFNDQ3VzdG9tc0J5cGFzcyBfTFNDQ3VzdG9tc0J5cGFzc3sibHNjY3VzdG9tc2J5cGFzcyIsICLnp7vpmaTmlLnovabnjovpmZDliLYiLCAi56e76Zmk5rSb5Zyj6YO95pS56L2m546L55qE6L295YW35pS56KOF6ZmQ5Yi2In07Cn0=
+﻿#include "core/commands/BoolCommand.hpp"
+#include "game/backend/ScriptPatches.hpp"
+
+namespace YimMenu::Features
+{
+	// from https://github.com/TCRoid/YimMenu-Lua-RS-Missions/
+	class LSCCustomsBypass : public BoolCommand
+	{
+		using BoolCommand::BoolCommand;
+
+		ScriptPatch m_CanUseVehiclePatch{};
+		ScriptPatch m_BlockMenuOptionPatch{};
+
+		virtual void OnEnable() override
+		{
+			if (!m_CanUseVehiclePatch)
+			{
+				m_CanUseVehiclePatch = ScriptPatches::AddPatch("carmod_shop"_J, ScriptPointer("CanUseVehiclePatch", "2D ? ? ? ? 38 ? 5D ? ? ? 56 ? ? 71 2E ? ? 5D").Add(5), {0x72, 0x2E, 0x03, 0x01});
+			}
+			m_CanUseVehiclePatch->Enable();
+
+			if (!m_BlockMenuOptionPatch)
+			{
+				m_BlockMenuOptionPatch = ScriptPatches::AddPatch("carmod_shop"_J, ScriptPointer("BlockMenuOptionPatch", "2D ? ? ? ? 38 ? 5D ? ? ? 5D ? ? ? 56").Add(5), {0x71, 0x2E, 0x01, 0x01});
+			}
+			m_BlockMenuOptionPatch->Enable();
+		}
+
+		virtual void OnDisable() override
+		{
+			if (m_CanUseVehiclePatch)
+			{
+				m_CanUseVehiclePatch->Disable();
+			}
+
+			if (m_BlockMenuOptionPatch)
+			{
+				m_BlockMenuOptionPatch->Disable();
+			}
+		}
+	};
+
+	static LSCCustomsBypass _LSCCustomsBypass{"lsccustomsbypass", "移除改车王限制", "移除洛圣都改车王的载具改装限制"};
+}

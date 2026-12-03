@@ -1,1 +1,22 @@
-I2luY2x1ZGUgIkl0ZW1zLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglUYWJCYXJJdGVtOjpUYWJCYXJJdGVtKGNvbnN0IHN0ZDo6c3RyaW5nJiBpZCkgOg0KCQltX0lkKGlkKQ0KCXsNCgl9DQoNCgl2b2lkIFRhYkJhckl0ZW06OkRyYXcoKQ0KCXsNCgkJaWYgKEltR3VpOjpCZWdpblRhYkJhcihtX0lkLmNfc3RyKCkpKQ0KCQl7DQoJCQlmb3IgKGNvbnN0IGF1dG8mIHRhYiA6IG1fVGFicykNCgkJCXsNCgkJCQlpZiAodGFiLT5DYW5EcmF3KCkpDQoJCQkJCXRhYi0+RHJhdygpOw0KCQkJfQ0KCQkJSW1HdWk6OkVuZFRhYkJhcigpOw0KCQl9DQoJfQ0KfQ==
+#include "Items.hpp"
+
+namespace YimMenu
+{
+	TabBarItem::TabBarItem(const std::string& id) :
+		m_Id(id)
+	{
+	}
+
+	void TabBarItem::Draw()
+	{
+		if (ImGui::BeginTabBar(m_Id.c_str()))
+		{
+			for (const auto& tab : m_Tabs)
+			{
+				if (tab->CanDraw())
+					tab->Draw();
+			}
+			ImGui::EndTabBar();
+		}
+	}
+}

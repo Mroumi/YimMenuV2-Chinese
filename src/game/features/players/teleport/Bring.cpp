@@ -1,1 +1,17 @@
-77u/I2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgQnJpbmcgOiBwdWJsaWMgUGxheWVyQ29tbWFuZAoJewoJCXVzaW5nIFBsYXllckNvbW1hbmQ6OlBsYXllckNvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoUGxheWVyIHBsYXllcikgb3ZlcnJpZGUKCQl7CgkJCXBsYXllci5UZWxlcG9ydFRvKFNlbGY6OkdldFBlZCgpLkdldFBvc2l0aW9uKCkpOwoJCX0KCX07CgoJc3RhdGljIEJyaW5nIF9CcmluZ3siYnJpbmciLCAi5Lyg6YCB6L+H5p2lIiwgIuWwhueOqeWutuS8oOmAgeiHs+S9oOi6q+i+uSJ9Owp9
+﻿#include "game/commands/PlayerCommand.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu::Features
+{
+	class Bring : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+
+		virtual void OnCall(Player player) override
+		{
+			player.TeleportTo(Self::GetPed().GetPosition());
+		}
+	};
+
+	static Bring _Bring{"bring", "传送过来", "将玩家传送至你身边"};
+}

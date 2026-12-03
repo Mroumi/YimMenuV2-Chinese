@@ -1,1 +1,21 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiQ29tbWFuZC5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgQ29sb3JDb21tYW5kIDogcHVibGljIENvbW1hbmQNCgl7DQoJcHJvdGVjdGVkOg0KCQl2aXJ0dWFsIHZvaWQgT25DaGFuZ2UoKSB7fTsNCgkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlOw0KDQoJCUltVmVjNCBtX1N0YXRlID0gSW1WZWM0KDEuMGYsIDEuMGYsIDEuMGYsIDEuMGYpOw0KDQoJcHVibGljOg0KCQlDb2xvckNvbW1hbmQoc3RkOjpzdHJpbmcgbmFtZSwgc3RkOjpzdHJpbmcgbGFiZWwsIHN0ZDo6c3RyaW5nIGRlc2NyaXB0aW9uLCBJbVZlYzQgY29sb3IgPSBJbVZlYzQoMS4wZiwgMS4wZiwgMS4wZiwgMS4wZikpOw0KCQlJbVZlYzQgR2V0U3RhdGUoKTsNCgkJdm9pZCBTZXRTdGF0ZShJbVZlYzQgc3RhdGUpOw0KCQl2aXJ0dWFsIHZvaWQgU2F2ZVN0YXRlKG5sb2htYW5uOjpqc29uJiB2YWx1ZSkgb3ZlcnJpZGU7DQoJCXZpcnR1YWwgdm9pZCBMb2FkU3RhdGUobmxvaG1hbm46Ompzb24mIHZhbHVlKSBvdmVycmlkZTsNCgl9Ow0KfQ==
+#pragma once
+#include "Command.hpp"
+
+namespace YimMenu
+{
+	class ColorCommand : public Command
+	{
+	protected:
+		virtual void OnChange() {};
+		virtual void OnCall() override;
+
+		ImVec4 m_State = ImVec4(1.0f, 1.0f, 1.0f, 1.0f);
+
+	public:
+		ColorCommand(std::string name, std::string label, std::string description, ImVec4 color = ImVec4(1.0f, 1.0f, 1.0f, 1.0f));
+		ImVec4 GetState();
+		void SetState(ImVec4 state);
+		virtual void SaveState(nlohmann::json& value) override;
+		virtual void LoadState(nlohmann::json& value) override;
+	};
+}

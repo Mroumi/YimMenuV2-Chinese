@@ -1,1 +1,22 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCmNsYXNzIENQZWRNb3ZlbWVudEdyb3VwRGF0YU5vZGUgOiBDU3luY0RhdGFOb2RlRnJlcXVlbnQNCnsNCnB1YmxpYzoNCglmbG9hdCBtX3VuazsgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyAweEMwIChDVGFza01vdGlvbkluQXV0b21vYmlsZSsweDFFQykNCgl1aW50MzJfdCBtX01vdmVtZW50VGFza0luZGVkOyAgICAgICAgICAvLyAweEM0DQoJdWludDMyX3QgbV9Nb3ZlbWVudFRhc2tTdGFnZTsgICAgICAgICAgLy8gMHhDOA0KCXVpbnQzMl90IG1fTW92ZW1lbnRHcm91cDsgICAgICAgICAgICAgIC8vIDB4Q0MNCgl1aW50MzJfdCBtX092ZXJyaWRkZW5XZWFwb25Hcm91cDsgICAgICAvLyAweEQwDQoJdWludDMyX3QgbV9PdmVycmlkZGVuVW5rR3JvdXA7ICAgICAgICAgLy8gMHhENCAoU0VUX1BFRF9BTFRFUk5BVEVfTU9WRU1FTlRfQU5JTT8pDQoJYm9vbCBtX0lzQ3JvdWNoaW5nOyAgICAgICAgICAgICAgICAgICAgLy8gMHhEOA0KCWJvb2wgbV9Jc1N0ZWFsdGh5OyAgICAgICAgICAgICAgICAgICAgIC8vIDB4RDkNCglib29sIG1fSXNTdHJhZmluZzsgICAgICAgICAgICAgICAgICAgICAvLyAweERBDQoJYm9vbCBtX0lzUmFnZG9sbGluZzsgICAgICAgICAgICAgICAgICAgLy8gMHhEQg0KCWJvb2wgbV9Jc1JhZ2RvbGxDb25zdHJhaW50QW5rbGVBY3RpdmU7IC8vIDB4REMNCglib29sIG1fSXNSYWdkb2xsQ29uc3RyYWludFdyaXN0QWN0aXZlOyAvLyAweEREDQoJY2hhciBtX3BhZDFbMl07ICAgICAgICAgICAgICAgICAgICAgICAgLy8gMHhERQ0KCWNoYXIgbV9UZW5uaXNEYXRhWzB4MjBdOyAgICAgICAgICAgICAgIC8vIDB4RTAgVE9ETw0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKENQZWRNb3ZlbWVudEdyb3VwRGF0YU5vZGUpID09IDB4MTAwKTs=
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CPedMovementGroupDataNode : CSyncDataNodeFrequent
+{
+public:
+	float m_unk;                           // 0xC0 (CTaskMotionInAutomobile+0x1EC)
+	uint32_t m_MovementTaskInded;          // 0xC4
+	uint32_t m_MovementTaskStage;          // 0xC8
+	uint32_t m_MovementGroup;              // 0xCC
+	uint32_t m_OverriddenWeaponGroup;      // 0xD0
+	uint32_t m_OverriddenUnkGroup;         // 0xD4 (SET_PED_ALTERNATE_MOVEMENT_ANIM?)
+	bool m_IsCrouching;                    // 0xD8
+	bool m_IsStealthy;                     // 0xD9
+	bool m_IsStrafing;                     // 0xDA
+	bool m_IsRagdolling;                   // 0xDB
+	bool m_IsRagdollConstraintAnkleActive; // 0xDC
+	bool m_IsRagdollConstraintWristActive; // 0xDD
+	char m_pad1[2];                        // 0xDE
+	char m_TennisData[0x20];               // 0xE0 TODO
+};
+static_assert(sizeof(CPedMovementGroupDataNode) == 0x100);

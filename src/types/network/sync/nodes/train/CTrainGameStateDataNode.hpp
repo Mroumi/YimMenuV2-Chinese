@@ -1,1 +1,28 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCmNsYXNzIENUcmFpbkdhbWVTdGF0ZURhdGFOb2RlIDogQ1N5bmNEYXRhTm9kZUluZnJlcXVlbnQNCnsNCnB1YmxpYzoNCglib29sIG1fSXNFbmdpbmU7ICAgICAgICAgICAgICAgLy8weDAwQzANCglib29sIG1fSXNDYWJvb3NlOyAgICAgICAgICAgICAgLy8weDAwQzENCglib29sIG1fSXNNaXNzaW9uVHJhaW47ICAgICAgICAgLy8weDAwQzINCglib29sIG1fRGlyZWN0aW9uOyAgICAgICAgICAgICAgLy8weDAwQzMNCglib29sIG1fSGFzUGFzc2VuZ2VyQ2FycmlhZ2VzOyAgLy8weDAwQzQNCglib29sIG1fUmVuZGVyRGVyYWlsZWQ7ICAgICAgICAgLy8weDAwQzUNCglib29sIHVua18wMEM2OyAgICAgICAgICAgICAgICAgLy8weDAwQzYNCglib29sIHVua18wMEM3OyAgICAgICAgICAgICAgICAgLy8weDAwQzcNCgl1aW50MTZfdCBtX0VuZ2luZUlkOyAgICAgICAgICAgLy8weDAwQzgNCglpbnQ4X3QgbV9UcmFpbkNvbmZpZ0luZGV4OyAgICAgLy8weDAwQ0ENCglpbnQ4X3QgbV9DYXJyaWFnZUNvbmZpZ0luZGV4OyAgLy8weDAwQ0INCglpbnQ4X3QgbV9UcmFja0lkOyAgICAgICAgICAgICAgLy8weDAwQ0MNCgljaGFyIHBhZF8wMENEWzNdOyAgICAgICAgICAgICAgLy8weDAwQ0QNCglmbG9hdCBtX0Rpc3RhbmNlRnJvbUVuZ2luZTsgICAgLy8weDAwRDANCglmbG9hdCBtX0NydWlzZVNwZWVkOyAgICAgICAgICAgLy8weDAwRDQNCgl1aW50MTZfdCBtX0xpbmtlZFRvQmFja3dhcmRJZDsgLy8weDAwRDgNCgl1aW50MTZfdCBtX0xpbmtlZFRvRm9yd2FyZElkOyAgLy8weDAwREENCgl1aW50MzJfdCBtX1RyYWluU3RhdGU7ICAgICAgICAgLy8weDBEQw0KCWJvb2wgdW5rXzAwRTA7ICAgICAgICAgICAgICAgICAvLzB4MDBFMA0KCWJvb2wgbV9Gb3JjZURvb3JzT3BlbjsgICAgICAgICAvLzB4MEUxDQp9OyAvL1NpemU6IDB4MDBFNA0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ1RyYWluR2FtZVN0YXRlRGF0YU5vZGUpID09IDB4RTgpOw==
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CTrainGameStateDataNode : CSyncDataNodeInfrequent
+{
+public:
+	bool m_IsEngine;               //0x00C0
+	bool m_IsCaboose;              //0x00C1
+	bool m_IsMissionTrain;         //0x00C2
+	bool m_Direction;              //0x00C3
+	bool m_HasPassengerCarriages;  //0x00C4
+	bool m_RenderDerailed;         //0x00C5
+	bool unk_00C6;                 //0x00C6
+	bool unk_00C7;                 //0x00C7
+	uint16_t m_EngineId;           //0x00C8
+	int8_t m_TrainConfigIndex;     //0x00CA
+	int8_t m_CarriageConfigIndex;  //0x00CB
+	int8_t m_TrackId;              //0x00CC
+	char pad_00CD[3];              //0x00CD
+	float m_DistanceFromEngine;    //0x00D0
+	float m_CruiseSpeed;           //0x00D4
+	uint16_t m_LinkedToBackwardId; //0x00D8
+	uint16_t m_LinkedToForwardId;  //0x00DA
+	uint32_t m_TrainState;         //0x0DC
+	bool unk_00E0;                 //0x00E0
+	bool m_ForceDoorsOpen;         //0x0E1
+}; //Size: 0x00E4
+static_assert(sizeof(CTrainGameStateDataNode) == 0xE8);

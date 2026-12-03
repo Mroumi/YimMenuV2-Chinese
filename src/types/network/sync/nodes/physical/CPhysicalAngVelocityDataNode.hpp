@@ -1,1 +1,12 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3N5bmMvQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlLmhwcCINCg0KY2xhc3MgQ1BoeXNpY2FsQW5nVmVsb2NpdHlEYXRhTm9kZSA6IENTeW5jRGF0YU5vZGVGcmVxdWVudA0Kew0KcHVibGljOg0KCWludDMyX3QgbV9BbmdWZWxvY2l0eVg7DQoJaW50MzJfdCBtX0FuZ1ZlbG9jaXR5WTsNCglpbnQzMl90IG1fQW5nVmVsb2NpdHlaOw0KfTsgLy8gMHgwMENDDQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDUGh5c2ljYWxBbmdWZWxvY2l0eURhdGFOb2RlKSA9PSAweEQwKTs=
+#pragma once
+#include <cstdint>
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CPhysicalAngVelocityDataNode : CSyncDataNodeFrequent
+{
+public:
+	int32_t m_AngVelocityX;
+	int32_t m_AngVelocityY;
+	int32_t m_AngVelocityZ;
+}; // 0x00CC
+static_assert(sizeof(CPhysicalAngVelocityDataNode) == 0xD0);

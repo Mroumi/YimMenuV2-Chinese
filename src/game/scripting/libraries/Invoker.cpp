@@ -1,1 +1,150 @@
-I2luY2x1ZGUgImNvcmUvbWVtb3J5L1BvaW50ZXJDYWxjdWxhdG9yLmhwcCINCiNpbmNsdWRlICJjb3JlL3NjcmlwdGluZy9MdWFMaWJyYXJ5LmhwcCINCiNpbmNsdWRlICJjb3JlL3NjcmlwdGluZy9MdWFTY3JpcHQuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVV0aWxzLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9pbnZva2VyL0ludm9rZXIuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudTo6THVhDQp7DQoJY2xhc3MgSW52b2tlciA6IEx1YUxpYnJhcnkNCgl7DQoJCXVzaW5nIEx1YUxpYnJhcnk6Okx1YUxpYnJhcnk7DQoNCgkJc3RhdGljIGludCBHZXRJbnRlZ2VyKGx1YV9TdGF0ZSogc3RhdGUsIGludCBpZHgpDQoJCXsNCgkJCWlmIChsdWFfdHlwZShzdGF0ZSwgaWR4KSA9PSBMVUFfVEJPT0xFQU4pDQoJCQkJcmV0dXJuIHN0YXRpY19jYXN0PGludD4obHVhX3RvYm9vbGVhbihzdGF0ZSwgaWR4KSk7IC8vIHN0YW5kIG9ubHkgY29lcmNlcyBib29scyB3aGVuIGFuIG9wdGlvbiBpcyBlbmFibGVkLCBidXQgSSBmZWVsIHdlIHNob3VsZCBkbyBpdCByZWdhcmRsZXNzDQoJCQllbHNlDQoJCQkJcmV0dXJuIGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCBpZHgpOw0KCQl9DQoNCgkJc3RhdGljIEJPT0wgR2V0Qm9vbGVhbihsdWFfU3RhdGUqIHN0YXRlLCBpbnQgaWR4KQ0KCQl7DQoJCQlpZiAobHVhX3R5cGUoc3RhdGUsIGlkeCkgPT0gTFVBX1ROVU1CRVIpDQoJCQkJcmV0dXJuIHN0YXRpY19jYXN0PEJPT0w+KGx1YV90b2ludGVnZXIoc3RhdGUsIGlkeCkpOyAvLyBjb2VyY2UgaW50cw0KCQkJZWxzZSBpZiAobHVhX3R5cGUoc3RhdGUsIGlkeCkgPT0gTFVBX1RCT09MRUFOKQ0KCQkJCXJldHVybiBzdGF0aWNfY2FzdDxCT09MPihsdWFfdG9ib29sZWFuKHN0YXRlLCBpZHgpKTsNCgkJCWVsc2UNCgkJCQlyZXR1cm4gbHVhTF9hcmdlcnJvcihzdGF0ZSwgaWR4LCAiRXhwZWN0ZWQgYm9vbGVhbiwgZ290IHNvbWV0aGluZyBlbHNlIik7IC8vIGx1YSBjYW4gdGVjaG5pY2FsbHkgY29udmVydCBhbnl0aGluZyBpbnRvIGEgYm9vbGVhbiwgYnV0IGl0J3MgYSBnb29kIGlkZWEgdG8gbm90IGRvIHRoYXQNCgkJfQ0KDQoJCXN0YXRpYyBjb25zdCBjaGFyKiBHZXRTdHJpbmcobHVhX1N0YXRlKiBzdGF0ZSwgaW50IGlkeCkNCgkJew0KCQkJaWYgKGx1YV90eXBlKHN0YXRlLCBpZHgpID09IExVQV9UTklMIHx8IGx1YV90eXBlKHN0YXRlLCBpZHgpID09IExVQV9UTk9ORSkNCgkJCQlyZXR1cm4gbnVsbHB0cjsNCgkJCWVsc2UNCgkJCQlyZXR1cm4gQ2hlY2tTdHJpbmdTYWZlKHN0YXRlLCBpZHgpOw0KCQl9DQoNCgkJLy8gdGhhbmtzIHRvIFN0YW5kIGZvciB0aGUgcGFyYW1ldGVyIHN0cmluZyBpZGVhDQoJCS8vIHdlJ3JlIGFzc3VtaW5nIHRoYXQgb25seSB0cnVzdGVkIGZ1bmN0aW9ucyBjYW4gY2FsbCB0aGlzIGRpcmVjdGx5ICh0aGlzIGFzc3VtcHRpb24gaXMgaW5jb3JyZWN0LCBidXQgd291bGQgZG8gZm9yIG5vdykNCgkJc3RhdGljIGludCBJbnZva2VOYXRpdmUobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJc2l6ZV90IHBhcmFtc19sZW47DQoJCQlhdXRvIGluZGV4ID0gbHVhX3RvaW50ZWdlcihzdGF0ZSwgMSk7DQoJCQljb25zdCBjaGFyKiBwYXJhbWV0ZXJzID0gbHVhX3RvbHN0cmluZyhzdGF0ZSwgMiwgJnBhcmFtc19sZW4pOw0KCQkJYm9vbCBmaXhfdmVjdG9ycyA9IGZhbHNlOw0KCQkJTmF0aXZlSW52b2tlciBpbnZva2VyOw0KCQkJaW50IHZlY3Rvcl9wYXJhbXMgPSAwOw0KCQkJcmFnZTo6ZnZlY3RvcjMqIHZlY3RvcnNfdG9fZml4WzRdOw0KCQkJY2hhciByZXR1cm5fdHlwZTsNCg0KCQkJaW52b2tlci5CZWdpbkNhbGwoKTsNCg0KCQkJZm9yIChpbnQgaSA9IDA7IGkgPCBwYXJhbXNfbGVuOyBpKyspDQoJCQl7DQoJCQkJYXV0byB0eXBlID0gcGFyYW1ldGVyc1tpXTsNCgkJCQlzd2l0Y2ggKHR5cGUpDQoJCQkJew0KCQkJCWNhc2UgJ2knOiAvLyBpbnRlZ2VyDQoJCQkJCWludm9rZXIuUHVzaEFyZzxpbnQ+KEdldEludGVnZXIoc3RhdGUsIDMgKyBpKSk7DQoJCQkJCWJyZWFrOw0KCQkJCWNhc2UgJ2YnOiAvLyBmbG9hdA0KCQkJCQlpbnZva2VyLlB1c2hBcmc8ZmxvYXQ+KGx1YUxfY2hlY2tudW1iZXIoc3RhdGUsIDMgKyBpKSk7DQoJCQkJCWJyZWFrOw0KCQkJCWNhc2UgJ2gnOiAvLyBoYXNoDQoJCQkJCWludm9rZXIuUHVzaEFyZzxzdGQ6OnVpbnQzMl90PihHZXRIYXNoQXJndW1lbnQoc3RhdGUsIDMgKyBpKSk7DQoJCQkJCWJyZWFrOw0KCQkJCWNhc2UgJ2InOiAvLyBib29sZWFuDQoJCQkJCWludm9rZXIuUHVzaEFyZzxzdGQ6OnVpbnQzMl90PihHZXRCb29sZWFuKHN0YXRlLCAzICsgaSkpOw0KCQkJCQlicmVhazsNCgkJCQljYXNlICdzJzogLy8gc3RyaW5nDQoJCQkJCWludm9rZXIuUHVzaEFyZzxjb25zdCBjaGFyKj4oR2V0U3RyaW5nKHN0YXRlLCAzICsgaSkpOw0KCQkJCQlicmVhazsNCgkJCQljYXNlICd2JzogLy8gVmVjdG9yMyogKG5vdCBWZWN0b3IzKQ0KCQkJCXsNCgkJCQkJZml4X3ZlY3RvcnMgPSB0cnVlOw0KCQkJCQlhdXRvJiB2ZWMgPSBHZXRPYmplY3Q8cmFnZTo6ZnZlY3RvcjM+KHN0YXRlLCAzICsgaSk7DQoJCQkJCWF1dG8gc2NyaXB0X3ZlYyA9IHJhZ2U6OnNjclZlY3Rvcih2ZWMpOw0KCQkJCQlpbnZva2VyLlB1c2hBcmc8dm9pZCo+KCZzY3JpcHRfdmVjKTsNCgkJCQkJdmVjdG9yc190b19maXhbdmVjdG9yX3BhcmFtcysrXSA9ICZ2ZWM7DQoJCQkJCWJyZWFrOw0KCQkJCX0NCgkJCQljYXNlICdwJzogLy8gQW55KiDigJQgYWNjZXB0cyBhIGBwb2ludGVyYCB1c2VyZGF0YSBvciBuaWwgKE5VTEwpLg0KCQkJCXsNCgkJCQkJaWYgKGx1YV9pc25vbmVvcm5pbChzdGF0ZSwgMyArIGkpKQ0KCQkJCQl7DQoJCQkJCQlpbnZva2VyLlB1c2hBcmc8dm9pZCo+KG51bGxwdHIpOw0KCQkJCQl9DQoJCQkJCWVsc2UNCgkJCQkJew0KCQkJCQkJYXV0byYgcGMgPSBHZXRPYmplY3Q8UG9pbnRlckNhbGN1bGF0b3I+KHN0YXRlLCAzICsgaSk7DQoJCQkJCQlpbnZva2VyLlB1c2hBcmc8dm9pZCo+KHBjLkFzPHZvaWQqPigpKTsNCgkJCQkJfQ0KCQkJCQlicmVhazsNCgkJCQl9DQoJCQkJY2FzZSAnPSc6IC8vIGRvbmUgKyByZXR1cm4NCgkJCQl7DQoJCQkJCXJldHVybl90eXBlID0gcGFyYW1ldGVyc1tpICsgMV07DQoJCQkJCWdvdG8gZG9uZTsgLy8gY2FuJ3QgYnJlYWs7IG91dCBvZiB0aGUgbG9vcCBmcm9tIGhlcmUNCgkJCQl9DQoJCQkJfQ0KCQkJfQ0KCQlkb25lOg0KCQkJaW52b2tlci5FbmRDYWxsKGluZGV4LCBmYWxzZSk7DQoNCgkJCWlmIChmaXhfdmVjdG9ycykNCgkJCXsNCgkJCQlmb3IgKGludCBpID0gMDsgaSA8IHZlY3Rvcl9wYXJhbXM7IGkrKykNCgkJCQl7DQoJCQkJCSp2ZWN0b3JzX3RvX2ZpeFtpXSA9IGludm9rZXIubV9DYWxsQ29udGV4dC5HZXRTb3VyY2VWZWN0b3IoaSk7DQoJCQkJfQ0KCQkJfQ0KDQoJCQlzd2l0Y2ggKHJldHVybl90eXBlKQ0KCQkJew0KCQkJY2FzZSAnbic6IC8vIG5vdGhpbmcgKFt2XW9pZCBpcyB0YWtlbikNCgkJCQlyZXR1cm4gMDsNCgkJCWNhc2UgJ2knOiAvLyBpbnRlZ2VyDQoJCQljYXNlICdoJzogLy8gaGFzaA0KCQkJCWx1YV9wdXNoaW50ZWdlcihzdGF0ZSwgaW52b2tlci5HZXRSZXR1cm5WYWx1ZTxpbnQ+KCkpOw0KCQkJCXJldHVybiAxOw0KCQkJY2FzZSAnZic6IC8vIGZsb2F0DQoJCQkJbHVhX3B1c2hudW1iZXIoc3RhdGUsIGludm9rZXIuR2V0UmV0dXJuVmFsdWU8ZmxvYXQ+KCkpOw0KCQkJCXJldHVybiAxOw0KCQkJY2FzZSAnYic6IC8vIGJvb2xlYW4NCgkJCQlsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIGludm9rZXIuR2V0UmV0dXJuVmFsdWU8Ym9vbD4oKSk7DQoJCQkJcmV0dXJuIDE7DQoJCQljYXNlICdzJzogLy8gc3RyaW5nDQoJCQkJbHVhX3B1c2hzdHJpbmcoc3RhdGUsIGludm9rZXIuR2V0UmV0dXJuVmFsdWU8Y29uc3QgY2hhcio+KCkpOw0KCQkJCXJldHVybiAxOw0KCQkJY2FzZSAndic6IC8vIFZlY3RvcjMgKG5vdCBWZWN0b3IzKikNCgkJCQlDcmVhdGVPYmplY3Q8cmFnZTo6ZnZlY3RvcjM+KHN0YXRlLCBpbnZva2VyLkdldFJldHVyblZhbHVlPHJhZ2U6OnNjclZlY3Rvcj4oKSk7DQoJCQkJcmV0dXJuIDE7DQoJCQljYXNlICdwJzogLy8gcG9pbnRlciDigJQgcmV0dXJuZWQgYXMgYSBgcG9pbnRlcmAgdXNlcmRhdGEuDQoJCQkJUHVzaE9iamVjdDxQb2ludGVyQ2FsY3VsYXRvcj4oc3RhdGUsIFBvaW50ZXJDYWxjdWxhdG9yKGludm9rZXIuR2V0UmV0dXJuVmFsdWU8dm9pZCo+KCkpKTsNCgkJCQlyZXR1cm4gMTsNCgkJCX0NCg0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQl2aXJ0dWFsIHZvaWQgUmVnaXN0ZXIobHVhX1N0YXRlKiBzdGF0ZSkgb3ZlcnJpZGUNCgkJew0KCQkJbHVhX3B1c2hjZnVuY3Rpb24oc3RhdGUsIEludm9rZU5hdGl2ZSk7DQoJCQlsdWFfc2V0Z2xvYmFsKHN0YXRlLCAiX0kiKTsgLy8gd2UncmUgdHJ5aW5nIHRvIGtlZXAgdGhlIGF1dG8tZ2VuZXJhdGVkIG5hdGl2ZXMgY29kZSBhcyBzaG9ydCBhcyBwb3NzaWJsZSB0byBmaXQgdW5kZXIgNjU1MzUgY2hhcmFjdGVycyBwZXIgbmFtZXNwYWNlDQoJCX0NCgl9Ow0KDQoJSW52b2tlciBfSW52b2tlcjsNCn0=
+#include "core/memory/PointerCalculator.hpp"
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "game/gta/invoker/Invoker.hpp"
+
+namespace YimMenu::Lua
+{
+	class Invoker : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+
+		static int GetInteger(lua_State* state, int idx)
+		{
+			if (lua_type(state, idx) == LUA_TBOOLEAN)
+				return static_cast<int>(lua_toboolean(state, idx)); // stand only coerces bools when an option is enabled, but I feel we should do it regardless
+			else
+				return luaL_checkinteger(state, idx);
+		}
+
+		static BOOL GetBoolean(lua_State* state, int idx)
+		{
+			if (lua_type(state, idx) == LUA_TNUMBER)
+				return static_cast<BOOL>(lua_tointeger(state, idx)); // coerce ints
+			else if (lua_type(state, idx) == LUA_TBOOLEAN)
+				return static_cast<BOOL>(lua_toboolean(state, idx));
+			else
+				return luaL_argerror(state, idx, "Expected boolean, got something else"); // lua can technically convert anything into a boolean, but it's a good idea to not do that
+		}
+
+		static const char* GetString(lua_State* state, int idx)
+		{
+			if (lua_type(state, idx) == LUA_TNIL || lua_type(state, idx) == LUA_TNONE)
+				return nullptr;
+			else
+				return CheckStringSafe(state, idx);
+		}
+
+		// thanks to Stand for the parameter string idea
+		// we're assuming that only trusted functions can call this directly (this assumption is incorrect, but would do for now)
+		static int InvokeNative(lua_State* state)
+		{
+			size_t params_len;
+			auto index = lua_tointeger(state, 1);
+			const char* parameters = lua_tolstring(state, 2, &params_len);
+			bool fix_vectors = false;
+			NativeInvoker invoker;
+			int vector_params = 0;
+			rage::fvector3* vectors_to_fix[4];
+			char return_type;
+
+			invoker.BeginCall();
+
+			for (int i = 0; i < params_len; i++)
+			{
+				auto type = parameters[i];
+				switch (type)
+				{
+				case 'i': // integer
+					invoker.PushArg<int>(GetInteger(state, 3 + i));
+					break;
+				case 'f': // float
+					invoker.PushArg<float>(luaL_checknumber(state, 3 + i));
+					break;
+				case 'h': // hash
+					invoker.PushArg<std::uint32_t>(GetHashArgument(state, 3 + i));
+					break;
+				case 'b': // boolean
+					invoker.PushArg<std::uint32_t>(GetBoolean(state, 3 + i));
+					break;
+				case 's': // string
+					invoker.PushArg<const char*>(GetString(state, 3 + i));
+					break;
+				case 'v': // Vector3* (not Vector3)
+				{
+					fix_vectors = true;
+					auto& vec = GetObject<rage::fvector3>(state, 3 + i);
+					auto script_vec = rage::scrVector(vec);
+					invoker.PushArg<void*>(&script_vec);
+					vectors_to_fix[vector_params++] = &vec;
+					break;
+				}
+				case 'p': // Any* — accepts a `pointer` userdata or nil (NULL).
+				{
+					if (lua_isnoneornil(state, 3 + i))
+					{
+						invoker.PushArg<void*>(nullptr);
+					}
+					else
+					{
+						auto& pc = GetObject<PointerCalculator>(state, 3 + i);
+						invoker.PushArg<void*>(pc.As<void*>());
+					}
+					break;
+				}
+				case '=': // done + return
+				{
+					return_type = parameters[i + 1];
+					goto done; // can't break; out of the loop from here
+				}
+				}
+			}
+		done:
+			invoker.EndCall(index, false);
+
+			if (fix_vectors)
+			{
+				for (int i = 0; i < vector_params; i++)
+				{
+					*vectors_to_fix[i] = invoker.m_CallContext.GetSourceVector(i);
+				}
+			}
+
+			switch (return_type)
+			{
+			case 'n': // nothing ([v]oid is taken)
+				return 0;
+			case 'i': // integer
+			case 'h': // hash
+				lua_pushinteger(state, invoker.GetReturnValue<int>());
+				return 1;
+			case 'f': // float
+				lua_pushnumber(state, invoker.GetReturnValue<float>());
+				return 1;
+			case 'b': // boolean
+				lua_pushboolean(state, invoker.GetReturnValue<bool>());
+				return 1;
+			case 's': // string
+				lua_pushstring(state, invoker.GetReturnValue<const char*>());
+				return 1;
+			case 'v': // Vector3 (not Vector3*)
+				CreateObject<rage::fvector3>(state, invoker.GetReturnValue<rage::scrVector>());
+				return 1;
+			case 'p': // pointer — returned as a `pointer` userdata.
+				PushObject<PointerCalculator>(state, PointerCalculator(invoker.GetReturnValue<void*>()));
+				return 1;
+			}
+
+			return 0;
+		}
+
+		virtual void Register(lua_State* state) override
+		{
+			lua_pushcfunction(state, InvokeNative);
+			lua_setglobal(state, "_I"); // we're trying to keep the auto-generated natives code as short as possible to fit under 65535 characters per namespace
+		}
+	};
+
+	Invoker _Invoker;
+}

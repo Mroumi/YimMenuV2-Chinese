@@ -1,1 +1,31 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9Db21tYW5kLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9QbGF5ZXIuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCWNsYXNzIFBsYXllckNvbW1hbmQ7DQoJY2xhc3MgUGxheWVyQWxsQ29tbWFuZCA6IHB1YmxpYyBDb21tYW5kDQoJew0KCQlQbGF5ZXJDb21tYW5kKiBtX1BsYXllckNvbW1hbmQ7DQoNCglwdWJsaWM6DQoJCVBsYXllckFsbENvbW1hbmQoc3RkOjpzdHJpbmcgbmFtZSwgc3RkOjpzdHJpbmcgbGFiZWwsIHN0ZDo6c3RyaW5nIGRlc2NyaXB0aW9uLCBpbnQgbnVtX2FyZ3MsIFBsYXllckNvbW1hbmQqIHBhcmVudCk7DQoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZTsNCgl9Ow0KDQoJY2xhc3MgUGxheWVyQ29tbWFuZCA6IHB1YmxpYyBDb21tYW5kDQoJew0KCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGU7DQoJCXN0ZDo6dW5pcXVlX3B0cjxQbGF5ZXJBbGxDb21tYW5kPiBtX0FsbENvbW1hbmQ7DQoNCglwcm90ZWN0ZWQ6DQoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoUGxheWVyKSA9IDA7DQoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoY29uc3Qgc3RkOjp2ZWN0b3I8UGxheWVyPiYpOw0KDQoJcHVibGljOg0KCQlQbGF5ZXJDb21tYW5kKHN0ZDo6c3RyaW5nIG5hbWUsIHN0ZDo6c3RyaW5nIGxhYmVsLCBzdGQ6OnN0cmluZyBkZXNjcmlwdGlvbiwgaW50IG51bV9hcmdzID0gMCwgYm9vbCBhbGxfdmVyc2lvbiA9IHRydWUpOw0KCQl2b2lkIENhbGwoUGxheWVyIHRhcmdldCk7DQoJCXZvaWQgQ2FsbChjb25zdCBzdGQ6OnZlY3RvcjxQbGF5ZXI+JiB0YXJnZXRzKTsNCgl9Ow0KfQ==
+#pragma once
+#include "core/commands/Command.hpp"
+#include "game/gta/Player.hpp"
+
+namespace YimMenu
+{
+	class PlayerCommand;
+	class PlayerAllCommand : public Command
+	{
+		PlayerCommand* m_PlayerCommand;
+
+	public:
+		PlayerAllCommand(std::string name, std::string label, std::string description, int num_args, PlayerCommand* parent);
+		virtual void OnCall() override;
+	};
+
+	class PlayerCommand : public Command
+	{
+		virtual void OnCall() override;
+		std::unique_ptr<PlayerAllCommand> m_AllCommand;
+
+	protected:
+		virtual void OnCall(Player) = 0;
+		virtual void OnCall(const std::vector<Player>&);
+
+	public:
+		PlayerCommand(std::string name, std::string label, std::string description, int num_args = 0, bool all_version = true);
+		void Call(Player target);
+		void Call(const std::vector<Player>& targets);
+	};
+}

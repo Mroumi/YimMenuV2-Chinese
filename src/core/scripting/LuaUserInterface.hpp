@@ -1,1 +1,129 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgTHVhU2NyaXB0Ow0KCWNsYXNzIENvbW1hbmQ7DQoJY2xhc3MgU3VibWVudTsNCgljbGFzcyBDYXRlZ29yeTsNCgljbGFzcyBHcm91cDsNCgljbGFzcyBVSUl0ZW07DQp9DQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJc3RydWN0IENhbGxiYWNrQXJnDQoJew0KCQllbnVtIGNsYXNzIEtpbmQNCgkJew0KCQkJTm9uZSwNCgkJCUJvb2wsDQoJCQlJbnQsDQoJCQlOdW1iZXINCgkJfSBraW5kID0gS2luZDo6Tm9uZTsNCg0KCQl1bmlvbg0KCQl7DQoJCQlib29sIGI7DQoJCQlsb25nIGxvbmcgaSA9IDA7IC8vIHdpZGUgZW5vdWdoIGZvciBMdWFKSVQncyA2NC1iaXQgaW50ZWdlcnMgLyBqb2FhdCBoYXNoZXMNCgkJCWRvdWJsZSBuOw0KCQl9Ow0KCX07DQoNCglzdHJ1Y3QgUGVuZGluZ0Nvcm91dGluZQ0KCXsNCgkJaW50IGZ1bmMgPSAtMTsNCgkJQ2FsbGJhY2tBcmcgYXJne307DQoJfTsNCg0KCWNsYXNzIEx1YVVzZXJJbnRlcmZhY2UNCgl7DQoJCUx1YVNjcmlwdCogbV9TY3JpcHQgPSBudWxscHRyOw0KDQoJCXN0ZDo6c3RyaW5nIG1fTWVudU5hbWU7DQoJCXN0ZDo6c3RyaW5nIG1fTWVudUljb247DQoNCgkJc3RkOjp2ZWN0b3I8c3RkOjpzaGFyZWRfcHRyPFN1Ym1lbnU+PiBtX093bmVkU3VibWVudXM7DQoNCgkJc3RkOjp2ZWN0b3I8c3RkOjp1bmlxdWVfcHRyPENvbW1hbmQ+PiBtX093bmVkQ29tbWFuZHM7DQoNCgkJc3RkOjp2ZWN0b3I8c3RkOjpwYWlyPHN0ZDo6c2hhcmVkX3B0cjxTdWJtZW51Piwgc3RkOjpzaGFyZWRfcHRyPENhdGVnb3J5Pj4+IG1fQXR0YWNoZWRDYXRlZ29yaWVzOw0KCQlzdGQ6OnZlY3RvcjxzdGQ6OnBhaXI8c3RkOjpzaGFyZWRfcHRyPENhdGVnb3J5Piwgc3RkOjpzaGFyZWRfcHRyPFVJSXRlbT4+PiBtX0F0dGFjaGVkQ2F0ZWdvcnlJdGVtczsNCgkJc3RkOjp2ZWN0b3I8c3RkOjpwYWlyPHN0ZDo6c2hhcmVkX3B0cjxHcm91cD4sIHN0ZDo6c2hhcmVkX3B0cjxVSUl0ZW0+Pj4gICAgbV9BdHRhY2hlZEdyb3VwSXRlbXM7DQoNCgkJc3RkOjp2ZWN0b3I8c3RkOjpzaGFyZWRfcHRyPEdyb3VwPj4gbV9Pd25lZEdyb3VwczsNCg0KCQlzdGQ6OnZlY3RvcjxpbnQ+IG1fUmVuZGVyQ2FsbGJhY2tzOw0KDQoJCXN0ZDo6dmVjdG9yPGludD4gbV9JbUd1aUNhbGxiYWNrczsNCgkJc3RkOjp2ZWN0b3I8aW50PiBtX0Fsd2F5c0RyYXdJbUd1aUNhbGxiYWNrczsNCgkJc3RkOjphdG9taWM8Ym9vbD4gbV9IYXNJbUd1aUNhbGxiYWNrc3tmYWxzZX07DQoJCXN0ZDo6YXRvbWljPGJvb2w+IG1fSGFzQWx3YXlzRHJhd0ltR3VpQ2FsbGJhY2tze2ZhbHNlfTsNCg0KCQlzdGQ6OnVub3JkZXJlZF9zZXQ8dm9pZCo+IG1fU2NyaXB0QWxsb2NhdGlvbnM7DQoNCgkJc3RkOjptdXRleCBtX1RpY2tGdW5jdGlvbnNMb2NrOw0KCQlzdGQ6OnVub3JkZXJlZF9zZXQ8aW50PiBtX1RpY2tGdW5jdGlvbnM7DQoJCXN0ZDo6ZGVxdWU8UGVuZGluZ0Nvcm91dGluZT4gbV9UaHJvdHRsZWRDb3JvdXRpbmVzOw0KCQlzdGQ6OmNocm9ubzo6c3lzdGVtX2Nsb2NrOjp0aW1lX3BvaW50IG1fTGFzdFRocm90bGxlZENvcm91dGluZVB1c2g7DQoNCgkJYm9vbCBtX1NodXRkb3duQ2FsbGVkID0gZmFsc2U7DQoJCWJvb2wgbV9Nb3VzZU92ZXJyaWRlUmVxdWVzdGVkID0gZmFsc2U7DQoJCWJvb2wgbV9Nb3VzZU92ZXJyaWRlQWN0aXZlID0gZmFsc2U7DQoJCWJvb2wgbV9Nb3VzZU92ZXJyaWRlU3VzcGVuZGVkID0gZmFsc2U7DQoNCgkJdm9pZCBSdW5JbUd1aUNhbGxiYWNrcyhjb25zdCBzdGQ6OnZlY3RvcjxpbnQ+JiBjYWxsYmFja3MpOw0KCQl2b2lkIFVwZGF0ZU1vdXNlT3ZlcnJpZGUoKTsNCg0KCXB1YmxpYzoNCgkJTHVhVXNlckludGVyZmFjZSgpOw0KCQl+THVhVXNlckludGVyZmFjZSgpOw0KDQoJCUx1YVVzZXJJbnRlcmZhY2UoY29uc3QgTHVhVXNlckludGVyZmFjZSYpICAgICAgICAgICAgPSBkZWxldGU7DQoJCUx1YVVzZXJJbnRlcmZhY2UmIG9wZXJhdG9yPShjb25zdCBMdWFVc2VySW50ZXJmYWNlJikgPSBkZWxldGU7DQoNCgkJdm9pZCBJbml0KEx1YVNjcmlwdCogc2NyaXB0KTsNCg0KCQl2b2lkIFNodXRkb3duKCk7DQoNCgkJTHVhU2NyaXB0KiBHZXRTY3JpcHQoKSB7IHJldHVybiBtX1NjcmlwdDsgfQ0KDQoJCXZvaWQgU2V0TWVudU5hbWUoc3RkOjpzdHJpbmdfdmlldyBuYW1lKTsNCgkJdm9pZCBTZXRNZW51SWNvbihzdGQ6OnN0cmluZ192aWV3IGljb24pOw0KCQljb25zdCBzdGQ6OnN0cmluZyYgR2V0TWVudU5hbWUoKSBjb25zdCB7IHJldHVybiBtX01lbnVOYW1lOyB9DQoJCXZvaWQgU2V0TW91c2VPdmVycmlkZShib29sIGVuYWJsZWQpOw0KCQl2b2lkIFN1c3BlbmRNb3VzZU92ZXJyaWRlKGJvb2wgc3VzcGVuZGVkKTsNCg0KCQlzdGQ6OnNoYXJlZF9wdHI8U3VibWVudT4gR2V0T3JDcmVhdGVTdWJtZW51KHN0ZDo6c3RyaW5nX3ZpZXcgbmFtZSk7DQoNCgkJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCgkJVCogT3duQ29tbWFuZChzdGQ6OnVuaXF1ZV9wdHI8VD4mJiBjb21tYW5kKQ0KCQl7DQoJCQlhdXRvKiByYXcgPSBjb21tYW5kLmdldCgpOw0KCQkJbV9Pd25lZENvbW1hbmRzLnB1c2hfYmFjayhzdGQ6Om1vdmUoY29tbWFuZCkpOw0KCQkJcmV0dXJuIHJhdzsNCgkJfQ0KDQoJCXZvaWQgVHJhY2tBdHRhY2hlZENhdGVnb3J5KHN0ZDo6c2hhcmVkX3B0cjxTdWJtZW51PiBwYXJlbnQsIHN0ZDo6c2hhcmVkX3B0cjxDYXRlZ29yeT4gY2F0ZWdvcnkpOw0KCQl2b2lkIFRyYWNrQXR0YWNoZWRDYXRlZ29yeUl0ZW0oc3RkOjpzaGFyZWRfcHRyPENhdGVnb3J5PiBwYXJlbnQsIHN0ZDo6c2hhcmVkX3B0cjxVSUl0ZW0+IGl0ZW0pOw0KCQl2b2lkIFRyYWNrQXR0YWNoZWRHcm91cEl0ZW0oc3RkOjpzaGFyZWRfcHRyPEdyb3VwPiBwYXJlbnQsIHN0ZDo6c2hhcmVkX3B0cjxVSUl0ZW0+IGl0ZW0pOw0KCQl2b2lkIFRyYWNrT3duZWRHcm91cChzdGQ6OnNoYXJlZF9wdHI8R3JvdXA+IGdyb3VwKTsNCgkJdm9pZCBUcmFja1JlbmRlckNhbGxiYWNrKGludCBmdW5jX3JlZik7DQoNCgkJdm9pZCBBZGRJbUd1aUNhbGxiYWNrKGludCBmdW5jX3JlZik7DQoJCXZvaWQgQWRkQWx3YXlzRHJhd0ltR3VpQ2FsbGJhY2soaW50IGZ1bmNfcmVmKTsNCgkJDQoJCXZvaWQgRHJhd0ltR3VpQ2FsbGJhY2tzKCk7DQoJCXZvaWQgRHJhd0Fsd2F5c0RyYXdJbUd1aUNhbGxiYWNrcygpOw0KDQoJCXZvaWQgVHJhY2tTY3JpcHRBbGxvY2F0aW9uKHZvaWQqIHB0cik7DQoJCWJvb2wgUmVsZWFzZVNjcmlwdEFsbG9jYXRpb24odm9pZCogcHRyKTsNCgkJDQoJCXZvaWQgQWRkVGlja0Z1bmN0aW9uKGludCBmdW5jKTsNCgkJdm9pZCBSZW1vdmVUaWNrRnVuY3Rpb24oaW50IGZ1bmMpOw0KCQl2b2lkIFF1ZXVlQ29yb3V0aW5lKGludCBjb3JvLCBib29sIGltbWVkaWF0ZSA9IGZhbHNlLCBDYWxsYmFja0FyZyBhcmcgPSB7fSk7DQoNCgkJLy8gbXVzdCBiZSBjYWxsZWQgZnJvbSB0aGUgbWFpbiB0aHJlYWQNCgkJdm9pZCBUaWNrKCk7DQoJfTsNCn0NCg==
+#pragma once
+
+namespace YimMenu
+{
+	class LuaScript;
+	class Command;
+	class Submenu;
+	class Category;
+	class Group;
+	class UIItem;
+}
+
+namespace YimMenu
+{
+	struct CallbackArg
+	{
+		enum class Kind
+		{
+			None,
+			Bool,
+			Int,
+			Number
+		} kind = Kind::None;
+
+		union
+		{
+			bool b;
+			long long i = 0; // wide enough for LuaJIT's 64-bit integers / joaat hashes
+			double n;
+		};
+	};
+
+	struct PendingCoroutine
+	{
+		int func = -1;
+		CallbackArg arg{};
+	};
+
+	class LuaUserInterface
+	{
+		LuaScript* m_Script = nullptr;
+
+		std::string m_MenuName;
+		std::string m_MenuIcon;
+
+		std::vector<std::shared_ptr<Submenu>> m_OwnedSubmenus;
+
+		std::vector<std::unique_ptr<Command>> m_OwnedCommands;
+
+		std::vector<std::pair<std::shared_ptr<Submenu>, std::shared_ptr<Category>>> m_AttachedCategories;
+		std::vector<std::pair<std::shared_ptr<Category>, std::shared_ptr<UIItem>>> m_AttachedCategoryItems;
+		std::vector<std::pair<std::shared_ptr<Group>, std::shared_ptr<UIItem>>>    m_AttachedGroupItems;
+
+		std::vector<std::shared_ptr<Group>> m_OwnedGroups;
+
+		std::vector<int> m_RenderCallbacks;
+
+		std::vector<int> m_ImGuiCallbacks;
+		std::vector<int> m_AlwaysDrawImGuiCallbacks;
+		std::atomic<bool> m_HasImGuiCallbacks{false};
+		std::atomic<bool> m_HasAlwaysDrawImGuiCallbacks{false};
+
+		std::unordered_set<void*> m_ScriptAllocations;
+
+		std::mutex m_TickFunctionsLock;
+		std::unordered_set<int> m_TickFunctions;
+		std::deque<PendingCoroutine> m_ThrottledCoroutines;
+		std::chrono::system_clock::time_point m_LastThrotlledCoroutinePush;
+
+		bool m_ShutdownCalled = false;
+		bool m_MouseOverrideRequested = false;
+		bool m_MouseOverrideActive = false;
+		bool m_MouseOverrideSuspended = false;
+
+		void RunImGuiCallbacks(const std::vector<int>& callbacks);
+		void UpdateMouseOverride();
+
+	public:
+		LuaUserInterface();
+		~LuaUserInterface();
+
+		LuaUserInterface(const LuaUserInterface&)            = delete;
+		LuaUserInterface& operator=(const LuaUserInterface&) = delete;
+
+		void Init(LuaScript* script);
+
+		void Shutdown();
+
+		LuaScript* GetScript() { return m_Script; }
+
+		void SetMenuName(std::string_view name);
+		void SetMenuIcon(std::string_view icon);
+		const std::string& GetMenuName() const { return m_MenuName; }
+		void SetMouseOverride(bool enabled);
+		void SuspendMouseOverride(bool suspended);
+
+		std::shared_ptr<Submenu> GetOrCreateSubmenu(std::string_view name);
+
+		template<typename T>
+		T* OwnCommand(std::unique_ptr<T>&& command)
+		{
+			auto* raw = command.get();
+			m_OwnedCommands.push_back(std::move(command));
+			return raw;
+		}
+
+		void TrackAttachedCategory(std::shared_ptr<Submenu> parent, std::shared_ptr<Category> category);
+		void TrackAttachedCategoryItem(std::shared_ptr<Category> parent, std::shared_ptr<UIItem> item);
+		void TrackAttachedGroupItem(std::shared_ptr<Group> parent, std::shared_ptr<UIItem> item);
+		void TrackOwnedGroup(std::shared_ptr<Group> group);
+		void TrackRenderCallback(int func_ref);
+
+		void AddImGuiCallback(int func_ref);
+		void AddAlwaysDrawImGuiCallback(int func_ref);
+		
+		void DrawImGuiCallbacks();
+		void DrawAlwaysDrawImGuiCallbacks();
+
+		void TrackScriptAllocation(void* ptr);
+		bool ReleaseScriptAllocation(void* ptr);
+		
+		void AddTickFunction(int func);
+		void RemoveTickFunction(int func);
+		void QueueCoroutine(int coro, bool immediate = false, CallbackArg arg = {});
+
+		// must be called from the main thread
+		void Tick();
+	};
+}

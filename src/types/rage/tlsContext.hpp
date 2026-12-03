@@ -1,1 +1,22 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAic3lzTWVtQWxsb2NhdG9yLmhwcCINCiNpbmNsdWRlIDxpbnRyaW4uaD4NCg0KbmFtZXNwYWNlIHJhZ2UNCnsNCgljbGFzcyBzY3JUaHJlYWQ7DQoJY2xhc3MgdGxzQ29udGV4dA0KCXsNCglwdWJsaWM6DQoJCWNoYXIgbV9QYWQxWzB4N0EwXTsNCgkJcmFnZTo6c2NyVGhyZWFkKiBtX0N1cnJlbnRTY3JpcHRUaHJlYWQ7DQoJCWJvb2wgbV9TY3JpcHRUaHJlYWRBY3RpdmU7DQoNCgkJc3RhdGljIHRsc0NvbnRleHQqIEdldCgpDQoJCXsNCgkJCWNvbnN0ZXhwciBzdGQ6OnVpbnQzMl90IFRsc0luZGV4ID0gMHgwOw0KCQkJcmV0dXJuICpyZWludGVycHJldF9jYXN0PHRsc0NvbnRleHQqKj4oX19yZWFkZ3Nxd29yZCgweDU4KSArIFRsc0luZGV4KTsNCgkJfQ0KCX07DQoJc3RhdGljX2Fzc2VydChzaXplb2YodGxzQ29udGV4dCkgPT0gMHg3QjApOw0KfQ==
+#pragma once
+#include "sysMemAllocator.hpp"
+#include <intrin.h>
+
+namespace rage
+{
+	class scrThread;
+	class tlsContext
+	{
+	public:
+		char m_Pad1[0x7A0];
+		rage::scrThread* m_CurrentScriptThread;
+		bool m_ScriptThreadActive;
+
+		static tlsContext* Get()
+		{
+			constexpr std::uint32_t TlsIndex = 0x0;
+			return *reinterpret_cast<tlsContext**>(__readgsqword(0x58) + TlsIndex);
+		}
+	};
+	static_assert(sizeof(tlsContext) == 0x7B0);
+}

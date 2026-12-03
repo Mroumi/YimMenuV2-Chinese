@@ -1,1 +1,125 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvU2NyaXB0TWdyLmhwcCIKI2luY2x1ZGUgImNvcmUvZnJvbnRlbmQvTm90aWZpY2F0aW9ucy5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2NyaXB0UGF0Y2hlcy5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvTmF0aXZlSG9va3MuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvTmF0aXZlcy5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdExvY2FsLmhwcCIKI2luY2x1ZGUgImdhbWUvcG9pbnRlcnMvUG9pbnRlcnMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCXN0cnVjdCBXQVJEUk9CRV9MQVVOQ0hfREFUQQoJewoJCVNDUl9JTlQgVHlwZTsKCQlTQ1JfVkVDMyBQb3NpdGlvbjsKCQlTQ1JfRkxPQVQgSGVhZGluZzsKCX07CglzdGF0aWNfYXNzZXJ0KHNpemVvZihXQVJEUk9CRV9MQVVOQ0hfREFUQSkgPT0gNSAqIDgpOwoKCXN0YXRpYyBib29sIHN0YXJ0ZWRCeVVze307CglzdGF0aWMgU2NyaXB0UGF0Y2ggc2hvdWxkQ2xlYW51cFdhcmRyb2JlUGF0Y2h7fTsKCXN0YXRpYyBTY3JpcHRQYXRjaCBpc1dhcmRyb2JlT3BlbmVkUGF0Y2h7fTsKCXN0YXRpYyBTY3JpcHRQYXRjaCBkb2VzUGxheWVyT3duSXRlbVBhdGNoe307CglzdGF0aWMgU2NyaXB0UGF0Y2ggaXNJdGVtTG9ja2VkQnlTdGF0UGF0Y2gxe307CglzdGF0aWMgU2NyaXB0UGF0Y2ggaXNJdGVtTG9ja2VkQnlTdGF0UGF0Y2gye307CglzdGF0aWMgU2NyaXB0UGF0Y2ggaXNJdGVtTG9ja2VkQnlTdGF0UGF0Y2gze307CglzdGF0aWMgdm9pZCBHZXREaXN0YW5jZUJldHdlZW5Db29yZHNIb29rKHJhZ2U6OnNjck5hdGl2ZUNhbGxDb250ZXh0KiBjdHgpOwoKCWNsYXNzIE9wZW5XYXJkcm9iZSA6IHB1YmxpYyBDb21tYW5kCgl7CgkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJewoJCQlpZiAoISpQb2ludGVycy5Jc1Nlc3Npb25TdGFydGVkIHx8IFNjcmlwdHM6OklzU2NyaXB0QWN0aXZlKCJ3YXJkcm9iZV9tcCJfSikpCgkJCXsKCQkJCU5vdGlmaWNhdGlvbnM6OlNob3coIldhcmRyb2JlIiwgIk5vdCBzYWZlIHRvIG9wZW4gdGhlIHdhcmRyb2JlIGF0IHRoZSBtb21lbnQuIiwgTm90aWZpY2F0aW9uVHlwZTo6RXJyb3IpOwoJCQkJcmV0dXJuOwoJCQl9CgoJCQlXQVJEUk9CRV9MQVVOQ0hfREFUQSBsYXVuY2hEYXRhOwoJCQlsYXVuY2hEYXRhLlR5cGUgPSA3OwoJCQlsYXVuY2hEYXRhLlBvc2l0aW9uID0gU2VsZjo6R2V0UGVkKCkuR2V0UG9zaXRpb24oKTsKCQkJbGF1bmNoRGF0YS5IZWFkaW5nID0gU2VsZjo6R2V0UGVkKCkuR2V0SGVhZGluZygpOwoJCQlpZiAoIVNjcmlwdHM6OlN0YXJ0U2NyaXB0KCJ3YXJkcm9iZV9tcCJfSiwgZVN0YWNrU2l6ZXM6OlNIT1AsICZsYXVuY2hEYXRhLCBTQ1JfU0laRU9GKGxhdW5jaERhdGEpKSkKCQkJewoJCQkJTm90aWZpY2F0aW9uczo6U2hvdygiV2FyZHJvYmUiLCAiRmFpbGVkIHRvIG9wZW4gdGhlIHdhcmRyb2JlLiIsIE5vdGlmaWNhdGlvblR5cGU6OkVycm9yKTsKCQkJCXJldHVybjsKCQkJfQoKCQkJaWYgKCFzaG91bGRDbGVhbnVwV2FyZHJvYmVQYXRjaCkKCQkJewoJCQkJc2hvdWxkQ2xlYW51cFdhcmRyb2JlUGF0Y2ggPSBTY3JpcHRQYXRjaGVzOjpBZGRQYXRjaCgid2FyZHJvYmVfbXAiX0osIFNjcmlwdFBvaW50ZXIoIlNob3VsZENsZWFudXBXYXJkcm9iZVBhdGNoIiwgIjJDID8gPyA/IDJDID8gPyA/IDA2IDU2ID8gPyAyQyA/ID8gPyA1NiA/ID8gMkMiKSwgezB4NzIsIDB4MkUsIDB4MDUsIDB4MDF9KTsKCQkJfQoJCQlzaG91bGRDbGVhbnVwV2FyZHJvYmVQYXRjaC0+RW5hYmxlKCk7CgoJCQlpZiAoIWlzV2FyZHJvYmVPcGVuZWRQYXRjaCkKCQkJewoJCQkJaXNXYXJkcm9iZU9wZW5lZFBhdGNoID0gU2NyaXB0UGF0Y2hlczo6QWRkUGF0Y2goIndhcmRyb2JlX21wIl9KLCBTY3JpcHRQb2ludGVyKCJJc1dhcmRyb2JlT3BlbmVkUGF0Y2giLCAiNTYgMjIgMDAgNzEiKSwgezB4MkIsIDB4MDAsIDB4MDB9KTsKCQkJfQoJCQlpc1dhcmRyb2JlT3BlbmVkUGF0Y2gtPkVuYWJsZSgpOwoKCQkJaWYgKCFkb2VzUGxheWVyT3duSXRlbVBhdGNoKQoJCQl7CgkJCQlkb2VzUGxheWVyT3duSXRlbVBhdGNoID0gU2NyaXB0UGF0Y2hlczo6QWRkUGF0Y2goIndhcmRyb2JlX21wIl9KLCBTY3JpcHRQb2ludGVyKCJEb2VzUGxheWVyT3duSXRlbVBhdGNoIiwgIjU3IEQyIDAwIDM4IDA4IiksIHsweDU1fSk7CgkJCX0KCQkJZG9lc1BsYXllck93bkl0ZW1QYXRjaC0+RW5hYmxlKCk7CgoJCQlpZiAoIWlzSXRlbUxvY2tlZEJ5U3RhdFBhdGNoMSkKCQkJewoJCQkJaXNJdGVtTG9ja2VkQnlTdGF0UGF0Y2gxID0gU2NyaXB0UGF0Y2hlczo6QWRkUGF0Y2goIndhcmRyb2JlX21wIl9KLCBTY3JpcHRQb2ludGVyKCJJc0l0ZW1Mb2NrZWRCeVN0YXRQYXRjaDEiLCAiMzggMDAgNjUgMDIgRjciKSwgezB4NzEsIDB4MkUsIDB4MDMsIDB4MDF9KTsKCQkJfQoJCQlpc0l0ZW1Mb2NrZWRCeVN0YXRQYXRjaDEtPkVuYWJsZSgpOwoKCQkJaWYgKCFpc0l0ZW1Mb2NrZWRCeVN0YXRQYXRjaDIpCgkJCXsKCQkJCWlzSXRlbUxvY2tlZEJ5U3RhdFBhdGNoMiA9IFNjcmlwdFBhdGNoZXM6OkFkZFBhdGNoKCJ3YXJkcm9iZV9tcCJfSiwgU2NyaXB0UG9pbnRlcigiSXNJdGVtTG9ja2VkQnlTdGF0UGF0Y2gyIiwgIjM4IDAwIDY1IDA0IDkwIDQ0IEIzIDgwIDE1IDAwIENCIEM4IENGIDcyIDBGIDAwIDg3IDgxIDM4IEY2IDFDIDAwIDMxIDQ4IERFIDk0IDE2IDAwIiksIHsweDcyLCAweDJFLCAweDAzLCAweDAxfSk7CgkJCX0KCQkJaXNJdGVtTG9ja2VkQnlTdGF0UGF0Y2gyLT5FbmFibGUoKTsKCgkJCWlmICghaXNJdGVtTG9ja2VkQnlTdGF0UGF0Y2gzKQoJCQl7CgkJCQlpc0l0ZW1Mb2NrZWRCeVN0YXRQYXRjaDMgPSBTY3JpcHRQYXRjaGVzOjpBZGRQYXRjaCgid2FyZHJvYmVfbXAiX0osIFNjcmlwdFBvaW50ZXIoIklzSXRlbUxvY2tlZEJ5U3RhdFBhdGNoMyIsICIzOCAwMCA2NSAwMSAzNCBFRCAyMyA0RSAwMyAwMCIpLCB7MHg3MiwgMHgyRSwgMHgwMywgMHgwMX0pOwoJCQl9CgkJCWlzSXRlbUxvY2tlZEJ5U3RhdFBhdGNoMy0+RW5hYmxlKCk7CgoJCQlzdGF0aWMgYm9vbCBpbml0TmF0aXZlSG9vayA9IFtdIHsKCQkJCU5hdGl2ZUhvb2tzOjpBZGRIb29rKCJ3YXJkcm9iZV9tcCJfSiwgTmF0aXZlSW5kZXg6OkdFVF9ESVNUQU5DRV9CRVRXRUVOX0NPT1JEUywgJkdldERpc3RhbmNlQmV0d2VlbkNvb3Jkc0hvb2spOwoJCQkJcmV0dXJuIHRydWU7CgkJCX0oKTsKCgkJCXN0YXJ0ZWRCeVVzID0gdHJ1ZTsKCQl9Cgl9OwoKCXN0YXRpYyBPcGVuV2FyZHJvYmUgX09wZW5XYXJkcm9iZXsib3BlbndhcmRyb2JlIiwgIuaJk+W8gOiho+afnCIsICLlhYHorrjkvaDov5znqIvorr/pl67ooaPmn5zjgIIifTsKCglzdGF0aWMgdm9pZCBHZXREaXN0YW5jZUJldHdlZW5Db29yZHNIb29rKHJhZ2U6OnNjck5hdGl2ZUNhbGxDb250ZXh0KiBjdHgpCgl7CgkJYXV0byBkaXN0YW5jZSA9IE1JU0M6OkdFVF9ESVNUQU5DRV9CRVRXRUVOX0NPT1JEUyhjdHgtPkdldEFyZzxmbG9hdD4oMCksIGN0eC0+R2V0QXJnPGZsb2F0PigxKSwgY3R4LT5HZXRBcmc8ZmxvYXQ+KDIpLCBjdHgtPkdldEFyZzxmbG9hdD4oMyksIGN0eC0+R2V0QXJnPGZsb2F0Pig0KSwgY3R4LT5HZXRBcmc8ZmxvYXQ+KDUpLCBjdHgtPkdldEFyZzxCT09MPig2KSk7CgoJCWlmIChzdGFydGVkQnlVcykKCQl7CgkJCWlmIChhdXRvIHRocmVhZCA9IFNjcmlwdHM6OkZpbmRTY3JpcHRUaHJlYWQoIndhcmRyb2JlX21wIl9KKSkKCQkJewoJCQkJaWYgKCpTY3JpcHRMb2NhbCh0aHJlYWQsIDE5OCkuQXQoNDYpLkF0KDkpLkFzPGludCo+KCkgPT0gNCkKCQkJCXsKCQkJCQlzaG91bGRDbGVhbnVwV2FyZHJvYmVQYXRjaC0+RGlzYWJsZSgpOwoJCQkJCWlzV2FyZHJvYmVPcGVuZWRQYXRjaC0+RGlzYWJsZSgpOwoJCQkJCWRvZXNQbGF5ZXJPd25JdGVtUGF0Y2gtPkRpc2FibGUoKTsKCQkJCQlpc0l0ZW1Mb2NrZWRCeVN0YXRQYXRjaDEtPkRpc2FibGUoKTsKCQkJCQlpc0l0ZW1Mb2NrZWRCeVN0YXRQYXRjaDItPkRpc2FibGUoKTsKCQkJCQlpc0l0ZW1Mb2NrZWRCeVN0YXRQYXRjaDMtPkRpc2FibGUoKTsKCgkJCQkJc3RhcnRlZEJ5VXMgPSBmYWxzZTsKCQkJCQlkaXN0YW5jZSA9IDk5OTkuZjsKCQkJCX0KCQkJfQoJCX0KCgkJY3R4LT5TZXRSZXR1cm5WYWx1ZTxmbG9hdD4oKGZsb2F0KWRpc3RhbmNlKTsKCX0KfQ==
+﻿#include "core/commands/Command.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "core/frontend/Notifications.hpp"
+#include "game/backend/Self.hpp"
+#include "game/backend/ScriptPatches.hpp"
+#include "game/backend/NativeHooks.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/gta/Scripts.hpp"
+#include "game/gta/ScriptLocal.hpp"
+#include "game/pointers/Pointers.hpp"
+
+namespace YimMenu::Features
+{
+	struct WARDROBE_LAUNCH_DATA
+	{
+		SCR_INT Type;
+		SCR_VEC3 Position;
+		SCR_FLOAT Heading;
+	};
+	static_assert(sizeof(WARDROBE_LAUNCH_DATA) == 5 * 8);
+
+	static bool startedByUs{};
+	static ScriptPatch shouldCleanupWardrobePatch{};
+	static ScriptPatch isWardrobeOpenedPatch{};
+	static ScriptPatch doesPlayerOwnItemPatch{};
+	static ScriptPatch isItemLockedByStatPatch1{};
+	static ScriptPatch isItemLockedByStatPatch2{};
+	static ScriptPatch isItemLockedByStatPatch3{};
+	static void GetDistanceBetweenCoordsHook(rage::scrNativeCallContext* ctx);
+
+	class OpenWardrobe : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			if (!*Pointers.IsSessionStarted || Scripts::IsScriptActive("wardrobe_mp"_J))
+			{
+				Notifications::Show("Wardrobe", "Not safe to open the wardrobe at the moment.", NotificationType::Error);
+				return;
+			}
+
+			WARDROBE_LAUNCH_DATA launchData;
+			launchData.Type = 7;
+			launchData.Position = Self::GetPed().GetPosition();
+			launchData.Heading = Self::GetPed().GetHeading();
+			if (!Scripts::StartScript("wardrobe_mp"_J, eStackSizes::SHOP, &launchData, SCR_SIZEOF(launchData)))
+			{
+				Notifications::Show("Wardrobe", "Failed to open the wardrobe.", NotificationType::Error);
+				return;
+			}
+
+			if (!shouldCleanupWardrobePatch)
+			{
+				shouldCleanupWardrobePatch = ScriptPatches::AddPatch("wardrobe_mp"_J, ScriptPointer("ShouldCleanupWardrobePatch", "2C ? ? ? 2C ? ? ? 06 56 ? ? 2C ? ? ? 56 ? ? 2C"), {0x72, 0x2E, 0x05, 0x01});
+			}
+			shouldCleanupWardrobePatch->Enable();
+
+			if (!isWardrobeOpenedPatch)
+			{
+				isWardrobeOpenedPatch = ScriptPatches::AddPatch("wardrobe_mp"_J, ScriptPointer("IsWardrobeOpenedPatch", "56 22 00 71"), {0x2B, 0x00, 0x00});
+			}
+			isWardrobeOpenedPatch->Enable();
+
+			if (!doesPlayerOwnItemPatch)
+			{
+				doesPlayerOwnItemPatch = ScriptPatches::AddPatch("wardrobe_mp"_J, ScriptPointer("DoesPlayerOwnItemPatch", "57 D2 00 38 08"), {0x55});
+			}
+			doesPlayerOwnItemPatch->Enable();
+
+			if (!isItemLockedByStatPatch1)
+			{
+				isItemLockedByStatPatch1 = ScriptPatches::AddPatch("wardrobe_mp"_J, ScriptPointer("IsItemLockedByStatPatch1", "38 00 65 02 F7"), {0x71, 0x2E, 0x03, 0x01});
+			}
+			isItemLockedByStatPatch1->Enable();
+
+			if (!isItemLockedByStatPatch2)
+			{
+				isItemLockedByStatPatch2 = ScriptPatches::AddPatch("wardrobe_mp"_J, ScriptPointer("IsItemLockedByStatPatch2", "38 00 65 04 90 44 B3 80 15 00 CB C8 CF 72 0F 00 87 81 38 F6 1C 00 31 48 DE 94 16 00"), {0x72, 0x2E, 0x03, 0x01});
+			}
+			isItemLockedByStatPatch2->Enable();
+
+			if (!isItemLockedByStatPatch3)
+			{
+				isItemLockedByStatPatch3 = ScriptPatches::AddPatch("wardrobe_mp"_J, ScriptPointer("IsItemLockedByStatPatch3", "38 00 65 01 34 ED 23 4E 03 00"), {0x72, 0x2E, 0x03, 0x01});
+			}
+			isItemLockedByStatPatch3->Enable();
+
+			static bool initNativeHook = [] {
+				NativeHooks::AddHook("wardrobe_mp"_J, NativeIndex::GET_DISTANCE_BETWEEN_COORDS, &GetDistanceBetweenCoordsHook);
+				return true;
+			}();
+
+			startedByUs = true;
+		}
+	};
+
+	static OpenWardrobe _OpenWardrobe{"openwardrobe", "打开衣柜", "允许你远程访问衣柜。"};
+
+	static void GetDistanceBetweenCoordsHook(rage::scrNativeCallContext* ctx)
+	{
+		auto distance = MISC::GET_DISTANCE_BETWEEN_COORDS(ctx->GetArg<float>(0), ctx->GetArg<float>(1), ctx->GetArg<float>(2), ctx->GetArg<float>(3), ctx->GetArg<float>(4), ctx->GetArg<float>(5), ctx->GetArg<BOOL>(6));
+
+		if (startedByUs)
+		{
+			if (auto thread = Scripts::FindScriptThread("wardrobe_mp"_J))
+			{
+				if (*ScriptLocal(thread, 198).At(46).At(9).As<int*>() == 4)
+				{
+					shouldCleanupWardrobePatch->Disable();
+					isWardrobeOpenedPatch->Disable();
+					doesPlayerOwnItemPatch->Disable();
+					isItemLockedByStatPatch1->Disable();
+					isItemLockedByStatPatch2->Disable();
+					isItemLockedByStatPatch3->Disable();
+
+					startedByUs = false;
+					distance = 9999.f;
+				}
+			}
+		}
+
+		ctx->SetReturnValue<float>((float)distance);
+	}
+}

@@ -1,1 +1,92 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0xvb3BlZENvbW1hbmQuaHBwIgojaW5jbHVkZSAiY29yZS9iYWNrZW5kL0ZpYmVyUG9vbC5ocHAiCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvU2NyaXB0TWdyLmhwcCIKI2luY2x1ZGUgImdhbWUvYmFja2VuZC9TZWxmLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL05hdGl2ZXMuaHBwIgojaW5jbHVkZSAiY29yZS9mcm9udGVuZC9Ob3RpZmljYXRpb25zLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7Cgl2b2lkIFJlc29sdmVaQ29vcmRpbmF0ZShWZWN0b3IzJiB2ZWMpCgl7CgkJY29uc3RleHByIGZsb2F0IG1heF9ncm91bmRfY2hlY2sgPSAxMDAwLmY7CgkJY29uc3RleHByIGludCBtYXhfYXR0ZW1wdHMgPSAyMDsKCQlmbG9hdCBncm91bmRfeiA9IHZlYy56OwoJCWludCBjdXJyZW50X2F0dGVtcHRzID0gMDsKCQlib29sIGZvdW5kX2dyb3VuZCA9IGZhbHNlOwoKCQlkbwoJCXsKCQkJU1RSRUFNSU5HOjpSRVFVRVNUX0NPTExJU0lPTl9BVF9DT09SRCh2ZWMueCwgdmVjLnksIHZlYy56KTsKCgkJCS8vIGZpbmQgZ3JvdW5kIGZpcnN0IGFuZCBpZiBmb3VuZCBzZXQgeiB0byBuZXcgdmFsdWUgYW5kIGJyZWFrCgkJCWlmIChNSVNDOjpHRVRfR1JPVU5EX1pfRk9SXzNEX0NPT1JEKHZlYy54LCB2ZWMueSwgbWF4X2dyb3VuZF9jaGVjaywgJmdyb3VuZF96LCBmYWxzZSwgZmFsc2UpKQoJCQl7CgkJCQl2ZWMueiA9IGdyb3VuZF96ICsgMS4wZjsKCQkJCWZvdW5kX2dyb3VuZCA9IHRydWU7CgkJCQlicmVhazsKCQkJfQoKCQkJaWYgKGN1cnJlbnRfYXR0ZW1wdHMgJSAzID09IDApCgkJCXsKCQkJCWdyb3VuZF96ICs9IDI1LmY7CgkJCX0KCgkJCSsrY3VycmVudF9hdHRlbXB0czsKCQkJU2NyaXB0TWdyOjpZaWVsZCgpOwoJCX0gd2hpbGUgKGN1cnJlbnRfYXR0ZW1wdHMgPCBtYXhfYXR0ZW1wdHMpOwoJCQoJCS8vIHdoZXRoZXIgZ3JvdW5kIHdhcyBmb3VuZCBvciBub3QgY2hlY2sgZm9yIHdhdGVyIGhlaWdodAoJCWZsb2F0IHdhdGVyX2hlaWdodDsKCQlpZiAoV0FURVI6OkdFVF9XQVRFUl9IRUlHSFQodmVjLngsIHZlYy55LCB2ZWMueiwgJndhdGVyX2hlaWdodCkpCgkJewoJCQl2ZWMueiA9IHdhdGVyX2hlaWdodDsKCQkJcmV0dXJuOwoJCX0JCgoJCS8vIGZhbGxiYWNrIHZhbHVlCgkJaWYgKCFmb3VuZF9ncm91bmQpCgkJCXZlYy56ID0gUEFUSDo6R0VUX0FQUFJPWF9IRUlHSFRfRk9SX1BPSU5UKHZlYy54LCB2ZWMueSk7Cgl9CgoJY2xhc3MgVHBUb1dheXBvaW50IDogcHVibGljIENvbW1hbmQKCXsKCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQl7CgkJCWlmIChIVUQ6OklTX1dBWVBPSU5UX0FDVElWRSgpKQoJCQl7CgkJCQlhdXRvIGNvb3JkcyA9IEhVRDo6R0VUX0JMSVBfQ09PUkRTKEhVRDo6R0VUX0NMT1NFU1RfQkxJUF9JTkZPX0lEKEhVRDo6R0VUX1dBWVBPSU5UX0JMSVBfRU5VTV9JRCgpKSk7CgkJCQlSZXNvbHZlWkNvb3JkaW5hdGUoY29vcmRzKTsKCQkJCVNlbGY6OkdldFBlZCgpLlRlbGVwb3J0VG8oY29vcmRzKTsKCQkJfQoJCX0KCX07CgoJY2xhc3MgQXV0b1RwVG9XYXlwb2ludCA6IHB1YmxpYyBMb29wZWRDb21tYW5kCgl7CgkJdXNpbmcgTG9vcGVkQ29tbWFuZDo6TG9vcGVkQ29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uVGljaygpIG92ZXJyaWRlCgkJewoJCQlpZiAoIVNlbGY6OkdldFBlZCgpKQoJCQkJcmV0dXJuOwoKCQkJaWYgKEhVRDo6SVNfV0FZUE9JTlRfQUNUSVZFKCkpCgkJCXsKCQkJCWF1dG8gY29vcmRzID0gSFVEOjpHRVRfQkxJUF9DT09SRFMoSFVEOjpHRVRfQ0xPU0VTVF9CTElQX0lORk9fSUQoSFVEOjpHRVRfV0FZUE9JTlRfQkxJUF9FTlVNX0lEKCkpKTsKCQkJCUZpYmVyUG9vbDo6UHVzaChbY29vcmRzXSB7CgkJCQkJYXV0byBuZXdfY29vcmRze2Nvb3Jkc307CgkJCQkJUmVzb2x2ZVpDb29yZGluYXRlKG5ld19jb29yZHMpOwoJCQkJCVNlbGY6OkdldFBlZCgpLlRlbGVwb3J0VG8obmV3X2Nvb3Jkcyk7CgkJCQl9KTsKCQkJCUhVRDo6U0VUX1dBWVBPSU5UX09GRigpOwoJCQl9CgkJfQoJfTsKCglzdGF0aWMgVHBUb1dheXBvaW50IF9UcFRvV2F5cG9pbnR7InRwdG93YXlwb2ludCIsICLkvKDpgIHliLDlr7zoiKrngrkiLCAi5bCG5L2g5Lyg6YCB5Yiw5a+86Iiq54K5In07CglzdGF0aWMgQXV0b1RwVG9XYXlwb2ludCBfQXV0b1RwVG9XYXlwb2ludHsiYXV0b3RwdG93YXlwb2ludCIsICLoh6rliqjkvKDpgIHliLDlr7zoiKrngrkiLCAi6Ieq5Yqo5bCG5L2g5Lyg6YCB5Yiw5a+86Iiq54K5In07Cn0K
+﻿#include "core/commands/Command.hpp"
+#include "core/commands/LoopedCommand.hpp"
+#include "core/backend/FiberPool.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+#include "core/frontend/Notifications.hpp"
+
+namespace YimMenu::Features
+{
+	void ResolveZCoordinate(Vector3& vec)
+	{
+		constexpr float max_ground_check = 1000.f;
+		constexpr int max_attempts = 20;
+		float ground_z = vec.z;
+		int current_attempts = 0;
+		bool found_ground = false;
+
+		do
+		{
+			STREAMING::REQUEST_COLLISION_AT_COORD(vec.x, vec.y, vec.z);
+
+			// find ground first and if found set z to new value and break
+			if (MISC::GET_GROUND_Z_FOR_3D_COORD(vec.x, vec.y, max_ground_check, &ground_z, false, false))
+			{
+				vec.z = ground_z + 1.0f;
+				found_ground = true;
+				break;
+			}
+
+			if (current_attempts % 3 == 0)
+			{
+				ground_z += 25.f;
+			}
+
+			++current_attempts;
+			ScriptMgr::Yield();
+		} while (current_attempts < max_attempts);
+		
+		// whether ground was found or not check for water height
+		float water_height;
+		if (WATER::GET_WATER_HEIGHT(vec.x, vec.y, vec.z, &water_height))
+		{
+			vec.z = water_height;
+			return;
+		}	
+
+		// fallback value
+		if (!found_ground)
+			vec.z = PATH::GET_APPROX_HEIGHT_FOR_POINT(vec.x, vec.y);
+	}
+
+	class TpToWaypoint : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			if (HUD::IS_WAYPOINT_ACTIVE())
+			{
+				auto coords = HUD::GET_BLIP_COORDS(HUD::GET_CLOSEST_BLIP_INFO_ID(HUD::GET_WAYPOINT_BLIP_ENUM_ID()));
+				ResolveZCoordinate(coords);
+				Self::GetPed().TeleportTo(coords);
+			}
+		}
+	};
+
+	class AutoTpToWaypoint : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			if (!Self::GetPed())
+				return;
+
+			if (HUD::IS_WAYPOINT_ACTIVE())
+			{
+				auto coords = HUD::GET_BLIP_COORDS(HUD::GET_CLOSEST_BLIP_INFO_ID(HUD::GET_WAYPOINT_BLIP_ENUM_ID()));
+				FiberPool::Push([coords] {
+					auto new_coords{coords};
+					ResolveZCoordinate(new_coords);
+					Self::GetPed().TeleportTo(new_coords);
+				});
+				HUD::SET_WAYPOINT_OFF();
+			}
+		}
+	};
+
+	static TpToWaypoint _TpToWaypoint{"tptowaypoint", "传送到导航点", "将你传送到导航点"};
+	static AutoTpToWaypoint _AutoTpToWaypoint{"autotptowaypoint", "自动传送到导航点", "自动将你传送到导航点"};
+}

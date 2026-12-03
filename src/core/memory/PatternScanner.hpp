@@ -1,1 +1,42 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiUGF0dGVybi5ocHAiDQojaW5jbHVkZSAiUG9pbnRlckNhbGN1bGF0b3IuaHBwIg0KDQojaW5jbHVkZSA8ZnVuY3Rpb25hbD4NCiNpbmNsdWRlIDx2ZWN0b3I+DQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgTW9kdWxlOw0KCXVzaW5nIFBhdHRlcm5GdW5jID0gc3RkOjpmdW5jdGlvbjx2b2lkKFBvaW50ZXJDYWxjdWxhdG9yKT47DQoNCgljbGFzcyBQYXR0ZXJuU2Nhbm5lcg0KCXsNCglwcml2YXRlOg0KCQljb25zdCBNb2R1bGUqIG1fTW9kdWxlOw0KCQlzdGQ6OnZlY3RvcjxzdGQ6OnBhaXI8Y29uc3QgSVBhdHRlcm4qLCBQYXR0ZXJuRnVuYz4+IG1fUGF0dGVybnM7DQoNCglwdWJsaWM6DQoJCVBhdHRlcm5TY2FubmVyKGNvbnN0IE1vZHVsZSogbW9kdWxlKTsNCg0KCQl0ZW1wbGF0ZTxTaWduYXR1cmUgUz4NCgkJdm9pZCBBZGQoY29uc3QgUGF0dGVybjxTPiYgcGF0dGVybiwgY29uc3QgUGF0dGVybkZ1bmMmIGZ1bmMpOw0KDQoJCS8vIFJ1bnRpbWUtcGF0dGVybiBvdmVybG9hZCBmb3IgbHVhIHNjcmlwdHMNCgkJaW5saW5lIHZvaWQgQWRkKGNvbnN0IElQYXR0ZXJuJiBwYXR0ZXJuLCBjb25zdCBQYXR0ZXJuRnVuYyYgZnVuYykNCgkJew0KCQkJbV9QYXR0ZXJucy5wdXNoX2JhY2soc3RkOjptYWtlX3BhaXIoJnBhdHRlcm4sIGZ1bmMpKTsNCgkJfQ0KDQoJCWJvb2wgU2NhbigpOw0KDQoJcHJpdmF0ZToNCgkJYm9vbCBTY2FuSW50ZXJuYWwoY29uc3QgSVBhdHRlcm4qIHBhdHRlcm4sIFBhdHRlcm5GdW5jIGZ1bmMpIGNvbnN0Ow0KCX07DQoNCgl0ZW1wbGF0ZTxTaWduYXR1cmUgUz4NCglpbmxpbmUgdm9pZCBQYXR0ZXJuU2Nhbm5lcjo6QWRkKGNvbnN0IFBhdHRlcm48Uz4mIHBhdHRlcm4sIGNvbnN0IFBhdHRlcm5GdW5jJiBmdW5jKQ0KCXsNCgkJbV9QYXR0ZXJucy5wdXNoX2JhY2soc3RkOjptb3ZlKHN0ZDo6bWFrZV9wYWlyKCZwYXR0ZXJuLCBmdW5jKSkpOw0KCX0NCn0NCg==
+#pragma once
+#include "Pattern.hpp"
+#include "PointerCalculator.hpp"
+
+#include <functional>
+#include <vector>
+
+namespace YimMenu
+{
+	class Module;
+	using PatternFunc = std::function<void(PointerCalculator)>;
+
+	class PatternScanner
+	{
+	private:
+		const Module* m_Module;
+		std::vector<std::pair<const IPattern*, PatternFunc>> m_Patterns;
+
+	public:
+		PatternScanner(const Module* module);
+
+		template<Signature S>
+		void Add(const Pattern<S>& pattern, const PatternFunc& func);
+
+		// Runtime-pattern overload for lua scripts
+		inline void Add(const IPattern& pattern, const PatternFunc& func)
+		{
+			m_Patterns.push_back(std::make_pair(&pattern, func));
+		}
+
+		bool Scan();
+
+	private:
+		bool ScanInternal(const IPattern* pattern, PatternFunc func) const;
+	};
+
+	template<Signature S>
+	inline void PatternScanner::Add(const Pattern<S>& pattern, const PatternFunc& func)
+	{
+		m_Patterns.push_back(std::move(std::make_pair(&pattern, func)));
+	}
+}

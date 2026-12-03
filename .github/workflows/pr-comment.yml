@@ -1,1 +1,62 @@
-bmFtZTogQ29tbWVudCBvbiBwdWxsIHJlcXVlc3QNCm9uOg0KICB3b3JrZmxvd19ydW46DQogICAgd29ya2Zsb3dzOiBbJ0NJJ10NCiAgICB0eXBlczogW2NvbXBsZXRlZF0NCmpvYnM6DQogIHByX2NvbW1lbnQ6DQogICAgaWY6IGdpdGh1Yi5ldmVudC53b3JrZmxvd19ydW4uZXZlbnQgPT0gJ3B1bGxfcmVxdWVzdCcgJiYgZ2l0aHViLmV2ZW50LndvcmtmbG93X3J1bi5jb25jbHVzaW9uID09ICdzdWNjZXNzJw0KICAgIHJ1bnMtb246IHVidW50dS1sYXRlc3QNCiAgICBzdGVwczoNCiAgICAgIC0gbmFtZTogR2V0IHRoZSBQUiBudW1iZXINCiAgICAgICAgcnVuOiB8DQogICAgICAgICAgIyBRdWVyeSB0aGUgaXNzdWUgc2VhcmNoIEFQSSB0byBnZXQgdGhlIFBSIGFzc29jaWF0ZWQgd2l0aCBpdA0KICAgICAgICAgIFBSX1JBVz0kKGN1cmwgJ2h0dHBzOi8vYXBpLmdpdGh1Yi5jb20vc2VhcmNoL2lzc3Vlcz9xPSR7eyBnaXRodWIuZXZlbnQud29ya2Zsb3dfcnVuLmhlYWRfY29tbWl0LmlkIH19JykNCiAgICAgICAgICAjIEdldCB0aGUgZXZlbnQgbnVtYmVyIGZyb20gdGhlIHNlYXJjaCByZXN1bHRzLCB3aGljaCB3aWxsIGJlIHRoZSBQUiBudW1iZXINCiAgICAgICAgICAjIEZpbHRlciBieSBQUnMgb25seSBpbiB0aGlzIHJlcG9zaXRvcnksIGFzIGEgUFIgd2l0aCBhbiBpZGVudGljYWwgaGVhZCBjb21taXQgbWF5IGJlIG1hZGUgaW4gYW5vdGhlciByZXBvc2l0b3J5IChlLmcuIGEgZm9yaykNCiAgICAgICAgICAjIEFzc3VtZSB0aGUgMHRoIGluZGV4IGluIHRoZSBhcnJheSBvZiBmb3VuZCBQUnMgaXMgdGhlIGNvcnJlY3Qgb25lIChpdCBzZWVtcyB0byB1c3VhbGx5IGJlIHRoZSBsYXRlc3Qgb25lKQ0KICAgICAgICAgIFBSX05VTT0kKGVjaG8gJFBSX1JBVyB8IGpxICcuaXRlbXMgfCBtYXAoc2VsZWN0KC5yZXBvc2l0b3J5X3VybD09Imh0dHBzOi8vYXBpLmdpdGh1Yi5jb20vcmVwb3MvJHt7IGdpdGh1Yi5yZXBvc2l0b3J5IH19IikpIHwgLlswXS5udW1iZXInKQ0KICAgICAgICAgIGVjaG8gIlBSX05VTT0ke1BSX05VTX0iID4+ICRHSVRIVUJfRU5WDQogICAgICAtIHVzZXM6IGFjdGlvbnMvZ2l0aHViLXNjcmlwdEB2Nw0KICAgICAgICB3aXRoOg0KICAgICAgICAgICMgVGhpcyBzbmlwcGV0IGlzIHB1YmxpYy1kb21haW4sIHRha2VuIGZyb20NCiAgICAgICAgICAjIGh0dHBzOi8vZ2l0aHViLmNvbS9vcHJ5cGluL25pZ2h0bHkubGluay9ibG9iL21hc3Rlci8uZ2l0aHViL3dvcmtmbG93cy9wci1jb21tZW50LnltbA0KICAgICAgICAgICMgYW5kIG1vZGlmaWVkIHRvIGFsbG93IGNvbW1lbnRzIG9uIGV4dGVybmFsIFBScyAob3ByeXBpbi9uaWdodGx5LmxpbmsvcHVsbC8zOCAmICNpc3N1ZWNvbW1lbnQtMTIwMDUwNjcyMSkNCiAgICAgICAgICBzY3JpcHQ6IHwNCiAgICAgICAgICAgIGFzeW5jIGZ1bmN0aW9uIHVwc2VydENvbW1lbnQob3duZXIsIHJlcG8sIGlzc3VlX251bWJlciwgcHVycG9zZSwgYm9keSkgew0KICAgICAgICAgICAgICBjb25zdCB7ZGF0YTogY29tbWVudHN9ID0gYXdhaXQgZ2l0aHViLnJlc3QuaXNzdWVzLmxpc3RDb21tZW50cygNCiAgICAgICAgICAgICAgICB7b3duZXIsIHJlcG8sIGlzc3VlX251bWJlcn0pOw0KDQogICAgICAgICAgICAgIGNvbnN0IG1hcmtlciA9IGA8IS0tIGJvdDogJHtwdXJwb3NlfSAtLT5gOw0KICAgICAgICAgICAgICBib2R5ID0gbWFya2VyICsgIlxuIiArIGJvZHk7DQoNCiAgICAgICAgICAgICAgY29uc3QgZXhpc3RpbmcgPSBjb21tZW50cy5maWx0ZXIoKGMpID0+IGMuYm9keS5pbmNsdWRlcyhtYXJrZXIpKTsNCiAgICAgICAgICAgICAgaWYgKGV4aXN0aW5nLmxlbmd0aCA+IDApIHsNCiAgICAgICAgICAgICAgICBjb25zdCBsYXN0ID0gZXhpc3RpbmdbZXhpc3RpbmcubGVuZ3RoIC0gMV07DQogICAgICAgICAgICAgICAgY29yZS5pbmZvKGBVcGRhdGluZyBjb21tZW50ICR7bGFzdC5pZH1gKTsNCiAgICAgICAgICAgICAgICBhd2FpdCBnaXRodWIucmVzdC5pc3N1ZXMudXBkYXRlQ29tbWVudCh7DQogICAgICAgICAgICAgICAgICBvd25lciwgcmVwbywNCiAgICAgICAgICAgICAgICAgIGJvZHksDQogICAgICAgICAgICAgICAgICBjb21tZW50X2lkOiBsYXN0LmlkLA0KICAgICAgICAgICAgICAgIH0pOw0KICAgICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgIGNvcmUuaW5mbyhgQ3JlYXRpbmcgYSBjb21tZW50IGluIGlzc3VlIC8gUFIgIyR7aXNzdWVfbnVtYmVyfWApOw0KICAgICAgICAgICAgICAgIGF3YWl0IGdpdGh1Yi5yZXN0Lmlzc3Vlcy5jcmVhdGVDb21tZW50KHtpc3N1ZV9udW1iZXIsIGJvZHksIG93bmVyLCByZXBvfSk7DQogICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgY29uc3Qge293bmVyLCByZXBvfSA9IGNvbnRleHQucmVwbzsNCiAgICAgICAgICAgIGNvbnN0IHJ1bl9pZCA9ICcke3tnaXRodWIuZXZlbnQud29ya2Zsb3dfcnVuLmlkfX0nOw0KDQogICAgICAgICAgICBjb25zdCBhcnRpZmFjdHMgPSBhd2FpdCBnaXRodWIucGFnaW5hdGUoDQogICAgICAgICAgICAgIGdpdGh1Yi5yZXN0LmFjdGlvbnMubGlzdFdvcmtmbG93UnVuQXJ0aWZhY3RzLCB7b3duZXIsIHJlcG8sIHJ1bl9pZH0pOw0KICAgICAgICAgICAgaWYgKCFhcnRpZmFjdHMubGVuZ3RoKSB7DQogICAgICAgICAgICAgIHJldHVybiBjb3JlLmVycm9yKGBObyBhcnRpZmFjdHMgZm91bmRgKTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGxldCBib2R5ID0gYERvd25sb2FkIHRoZSBhcnRpZmFjdHMgZm9yIHRoaXMgcHVsbCByZXF1ZXN0OlxuYDsNCiAgICAgICAgICAgIGZvciAoY29uc3QgYXJ0IG9mIGFydGlmYWN0cykgew0KICAgICAgICAgICAgICBib2R5ICs9IGBcbiogWyR7YXJ0Lm5hbWV9LnppcF0oaHR0cHM6Ly9uaWdodGx5LmxpbmsvJHtvd25lcn0vJHtyZXBvfS9hY3Rpb25zL2FydGlmYWN0cy8ke2FydC5pZH0uemlwKWA7DQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIGNvcmUuaW5mbygiUmV2aWV3IHRocmVhZCBtZXNzYWdlIGJvZHk6IiwgYm9keSk7DQogICAgICAgICAgICBhd2FpdCB1cHNlcnRDb21tZW50KG93bmVyLCByZXBvLCAke3sgZW52LlBSX05VTSB9fSwgIm5pZ2h0bHktbGluayIsIGJvZHkpOw==
+name: Comment on pull request
+on:
+  workflow_run:
+    workflows: ['CI']
+    types: [completed]
+jobs:
+  pr_comment:
+    if: github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the PR number
+        run: |
+          # Query the issue search API to get the PR associated with it
+          PR_RAW=$(curl 'https://api.github.com/search/issues?q=${{ github.event.workflow_run.head_commit.id }}')
+          # Get the event number from the search results, which will be the PR number
+          # Filter by PRs only in this repository, as a PR with an identical head commit may be made in another repository (e.g. a fork)
+          # Assume the 0th index in the array of found PRs is the correct one (it seems to usually be the latest one)
+          PR_NUM=$(echo $PR_RAW | jq '.items | map(select(.repository_url=="https://api.github.com/repos/${{ github.repository }}")) | .[0].number')
+          echo "PR_NUM=${PR_NUM}" >> $GITHUB_ENV
+      - uses: actions/github-script@v7
+        with:
+          # This snippet is public-domain, taken from
+          # https://github.com/oprypin/nightly.link/blob/master/.github/workflows/pr-comment.yml
+          # and modified to allow comments on external PRs (oprypin/nightly.link/pull/38 & #issuecomment-1200506721)
+          script: |
+            async function upsertComment(owner, repo, issue_number, purpose, body) {
+              const {data: comments} = await github.rest.issues.listComments(
+                {owner, repo, issue_number});
+
+              const marker = `<!-- bot: ${purpose} -->`;
+              body = marker + "\n" + body;
+
+              const existing = comments.filter((c) => c.body.includes(marker));
+              if (existing.length > 0) {
+                const last = existing[existing.length - 1];
+                core.info(`Updating comment ${last.id}`);
+                await github.rest.issues.updateComment({
+                  owner, repo,
+                  body,
+                  comment_id: last.id,
+                });
+              } else {
+                core.info(`Creating a comment in issue / PR #${issue_number}`);
+                await github.rest.issues.createComment({issue_number, body, owner, repo});
+              }
+            }
+
+            const {owner, repo} = context.repo;
+            const run_id = '${{github.event.workflow_run.id}}';
+
+            const artifacts = await github.paginate(
+              github.rest.actions.listWorkflowRunArtifacts, {owner, repo, run_id});
+            if (!artifacts.length) {
+              return core.error(`No artifacts found`);
+            }
+            let body = `Download the artifacts for this pull request:\n`;
+            for (const art of artifacts) {
+              body += `\n* [${art.name}.zip](https://nightly.link/${owner}/${repo}/actions/artifacts/${art.id}.zip)`;
+            }
+
+            core.info("Review thread message body:", body);
+            await upsertComment(owner, repo, ${{ env.PR_NUM }}, "nightly-link", body);

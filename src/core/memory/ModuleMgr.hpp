@@ -1,1 +1,38 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiTW9kdWxlLmhwcCINCiNpbmNsdWRlICJjb21tb24uaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCXVzaW5nIGpvYWF0X3QgPSBzdGQ6OnVpbnQzMl90Ow0KDQoJY2xhc3MgTW9kdWxlTWdyDQoJew0KCXB1YmxpYzoNCgkJTW9kdWxlTWdyKCkgPSBkZWZhdWx0Ow0KCQl2aXJ0dWFsIH5Nb2R1bGVNZ3IoKSA9IGRlZmF1bHQ7DQoJCU1vZHVsZU1ncihjb25zdCBNb2R1bGVNZ3ImKSA9IGRlbGV0ZTsNCgkJTW9kdWxlTWdyKE1vZHVsZU1nciYmKSBub2V4Y2VwdCA9IGRlbGV0ZTsNCgkJTW9kdWxlTWdyJiBvcGVyYXRvcj0oY29uc3QgTW9kdWxlTWdyJikgPSBkZWxldGU7DQoJCU1vZHVsZU1nciYgb3BlcmF0b3I9KE1vZHVsZU1nciYmKSBub2V4Y2VwdCA9IGRlbGV0ZTsNCg0KCQlNb2R1bGUqIEdldChjb25zdCBzdGQ6OnN0cmluZ192aWV3IG5hbWUpOw0KCQlNb2R1bGUqIEdldChqb2FhdF90IGhhc2gpOw0KDQoJCS8qKg0KCQkgKiBAYnJpZWYgTG9hZHMgdGhlIG1vZHVsZXMgZnJvbSBQRUIgYW5kIGNhY2hlcyB0aGVtLg0KCQkgKiANCgkJICogQHJldHVybiB0cnVlIElmIHRoZSBwZWIgaXMgZm91bmQgYW5kIG1vZHVsZXMgaGF2ZSBiZWVuIGNhY2hlZC4NCgkJICogQHJldHVybiBmYWxzZSBJZiB0aGUgcGViIG9yIHBlYi0+TGRyIHBvaW50ZXIgd2VyZSBpbnZhbGlkLiANCgkJICovDQoJCWJvb2wgTG9hZE1vZHVsZXMoKTsNCgkJc3RkOjp1bm9yZGVyZWRfbXVsdGltYXA8c3RkOjp1aW50MzJfdCwgc3RkOjp1bmlxdWVfcHRyPE1vZHVsZT4+JiBHZXRNb2R1bGVzKCk7DQoJCWJvb2wgSXNNYW51YWxNYXBwZWQoKTsNCg0KCXByaXZhdGU6DQoJCWJvb2wgbV9NYW51YWxNYXBwZWQgPSBmYWxzZTsNCgkJc3RkOjp1bm9yZGVyZWRfbXVsdGltYXA8c3RkOjp1aW50MzJfdCwgc3RkOjp1bmlxdWVfcHRyPE1vZHVsZT4+IG1fQ2FjaGVkTW9kdWxlczsNCgl9Ow0KDQoJaW5saW5lIFlpbU1lbnU6Ok1vZHVsZU1nciBNb2R1bGVNZ3I7DQp9
+#pragma once
+#include "Module.hpp"
+#include "common.hpp"
+
+namespace YimMenu
+{
+	using joaat_t = std::uint32_t;
+
+	class ModuleMgr
+	{
+	public:
+		ModuleMgr() = default;
+		virtual ~ModuleMgr() = default;
+		ModuleMgr(const ModuleMgr&) = delete;
+		ModuleMgr(ModuleMgr&&) noexcept = delete;
+		ModuleMgr& operator=(const ModuleMgr&) = delete;
+		ModuleMgr& operator=(ModuleMgr&&) noexcept = delete;
+
+		Module* Get(const std::string_view name);
+		Module* Get(joaat_t hash);
+
+		/**
+		 * @brief Loads the modules from PEB and caches them.
+		 * 
+		 * @return true If the peb is found and modules have been cached.
+		 * @return false If the peb or peb->Ldr pointer were invalid. 
+		 */
+		bool LoadModules();
+		std::unordered_multimap<std::uint32_t, std::unique_ptr<Module>>& GetModules();
+		bool IsManualMapped();
+
+	private:
+		bool m_ManualMapped = false;
+		std::unordered_multimap<std::uint32_t, std::unique_ptr<Module>> m_CachedModules;
+	};
+
+	inline YimMenu::ModuleMgr ModuleMgr;
+}

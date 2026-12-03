@@ -1,1 +1,20 @@
-77u/I2luY2x1ZGUgIkRlYnVnLmhwcCIKCiNpbmNsdWRlICJEZWJ1Zy9NaXNjLmhwcCIKI2luY2x1ZGUgIkRlYnVnL0dsb2JhbHMuaHBwIgojaW5jbHVkZSAiRGVidWcvTG9jYWxzLmhwcCIKI2luY2x1ZGUgIkRlYnVnL1NjcmlwdHMuaHBwIgojaW5jbHVkZSAiZ2FtZS9mcm9udGVuZC9pdGVtcy9JdGVtcy5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6U3VibWVudXMKewoJRGVidWc6OkRlYnVnKCkgOgoJCSNkZWZpbmUgSUNPTl9GQV9BUlJPV19SSUdIVCAiXHhlZlx4ODRceGEwIgoJICAgIFN1Ym1lbnU6OlN1Ym1lbnUoIuiwg+ivlSIsIElDT05fRkFfQVJST1dfUklHSFQpCgl7CgkJQWRkQ2F0ZWdvcnkoQnVpbGRNaXNjTWVudSgpKTsKCQlBZGRDYXRlZ29yeShCdWlsZEdsb2JhbHNNZW51KCkpOwoJCUFkZENhdGVnb3J5KEJ1aWxkTG9jYWxzTWVudSgpKTsKCQlBZGRDYXRlZ29yeShCdWlsZFNjcmlwdHNNZW51KCkpOwoJfQp9
+﻿#include "Debug.hpp"
+
+#include "Debug/Misc.hpp"
+#include "Debug/Globals.hpp"
+#include "Debug/Locals.hpp"
+#include "Debug/Scripts.hpp"
+#include "game/frontend/items/Items.hpp"
+
+namespace YimMenu::Submenus
+{
+	Debug::Debug() :
+		#define ICON_FA_ARROW_RIGHT "\xef\x84\xa0"
+	    Submenu::Submenu("调试", ICON_FA_ARROW_RIGHT)
+	{
+		AddCategory(BuildMiscMenu());
+		AddCategory(BuildGlobalsMenu());
+		AddCategory(BuildLocalsMenu());
+		AddCategory(BuildScriptsMenu());
+	}
+}

@@ -1,1 +1,35 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0Zsb2F0Q29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvVHVuYWJsZXMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCXN0YXRpYyBGbG9hdENvbW1hbmQgX1JwTXVsdGlwbGllcklucHV0eyJycG11bHRpcGxpZXJpbnB1dCIsICJSUCDlgI3njofovpPlhaUiLCAiUlAg5YCN546H77yIPCAwID0gMCAtPiDml6AgUlDvvIkiLCBzdGQ6Om51bGxvcHQsIHN0ZDo6bnVsbG9wdCwgMX07CgoJY2xhc3MgT3ZlcnJpZGVSUE11bHRpcGxpZXIgOiBwdWJsaWMgTG9vcGVkQ29tbWFuZAoJewoJCXVzaW5nIExvb3BlZENvbW1hbmQ6Okxvb3BlZENvbW1hbmQ7CgoJCVR1bmFibGUgbV9YUE11bHRpcGxpZXJ7IlhQX01VTFRJUExJRVIiX0p9OwoKCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCWF1dG8gc3RhdGUgPSBfUnBNdWx0aXBsaWVySW5wdXQuR2V0U3RhdGUoKTsKCQkJaWYgKHN0YXRlIDwgMCkKCQkJewoJCQkJc3RhdGUgPSAwOwoJCQl9CgoJCQlpZiAobV9YUE11bHRpcGxpZXIuSXNSZWFkeSgpKQoJCQkJbV9YUE11bHRpcGxpZXIuU2V0KHN0YXRlKTsKCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkRpc2FibGUoKSBvdmVycmlkZQoJCXsKCQkJaWYgKG1fWFBNdWx0aXBsaWVyLklzUmVhZHkoKSkKCQkJCW1fWFBNdWx0aXBsaWVyLlNldCgxLjBmKTsKCQl9Cgl9OwoKCXN0YXRpYyBPdmVycmlkZVJQTXVsdGlwbGllciBfT3ZlcnJpZGVSUE11bHRpcGxpZXJ7Im92ZXJyaWRlcnBtdWx0aXBsaWVyIiwgIuimhuebliBSUCDlgI3njociLCAi5bCGIFJQIOS5mOS7pee7meWumuaVsOWAvCJ9Owp9
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "core/commands/FloatCommand.hpp"
+#include "game/backend/Tunables.hpp"
+
+namespace YimMenu::Features
+{
+	static FloatCommand _RpMultiplierInput{"rpmultiplierinput", "RP 倍率输入", "RP 倍率（< 0 = 0 -> 无 RP）", std::nullopt, std::nullopt, 1};
+
+	class OverrideRPMultiplier : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		Tunable m_XPMultiplier{"XP_MULTIPLIER"_J};
+
+		virtual void OnTick() override
+		{
+			auto state = _RpMultiplierInput.GetState();
+			if (state < 0)
+			{
+				state = 0;
+			}
+
+			if (m_XPMultiplier.IsReady())
+				m_XPMultiplier.Set(state);
+		}
+
+		virtual void OnDisable() override
+		{
+			if (m_XPMultiplier.IsReady())
+				m_XPMultiplier.Set(1.0f);
+		}
+	};
+
+	static OverrideRPMultiplier _OverrideRPMultiplier{"overriderpmultiplier", "覆盖 RP 倍率", "将 RP 乘以给定数值"};
+}

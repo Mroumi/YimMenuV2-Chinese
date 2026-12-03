@@ -1,1 +1,41 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9Qb29scy5ocHAiCiNpbmNsdWRlIDxnYW1lL2d0YS9OYXRpdmVzLmhwcD4KI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvRmxvYXRDb21tYW5kLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CglzdGF0aWMgRmxvYXRDb21tYW5kIF9XZWFwb25EYW1hZ2VTY2FsZXsid2VhcG9uZGFtYWdlc2NhbGUiLCAi5q2m5Zmo5Lyk5a6z5YCN546HIiwgIuiuvue9ruatpuWZqO+8iOWQq+i/keaImO+8ieS8pOWus+WAjeeOhyIsIDAuMGYsIDEwLjBmLCAxLjBmfTsKCgljbGFzcyBXZWFwb25EYW1hZ2UgOiBwdWJsaWMgTG9vcGVkQ29tbWFuZAoJewoJCXVzaW5nIExvb3BlZENvbW1hbmQ6Okxvb3BlZENvbW1hbmQ7CgoJCXZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCWZsb2F0IHNjYWxlID0gX1dlYXBvbkRhbWFnZVNjYWxlLkdldFN0YXRlKCk7CgkJCWlmIChzY2FsZSA+IDAuMGYpCgkJCXsKCQkJCUhhc2ggd2VhcG9uOwoJCQkJaWYgKFdFQVBPTjo6R0VUX0NVUlJFTlRfUEVEX1dFQVBPTihTZWxmOjpHZXRQZWQoKS5HZXRIYW5kbGUoKSwgJndlYXBvbiwgMCkpCgkJCQl7CgkJCQkJV0VBUE9OOjpTRVRfV0VBUE9OX0RBTUFHRV9NT0RJRklFUih3ZWFwb24sIHNjYWxlKTsKCQkJCQlXRUFQT046Ol9TRVRfV0VBUE9OX1BFRF9EQU1BR0VfTU9ESUZJRVIoU2VsZjo6R2V0UGVkKCkuR2V0SGFuZGxlKCksIHNjYWxlKTsKCQkJCX0KCQkJfQoJCX0KCgkJdm9pZCBPbkRpc2FibGUoKSBvdmVycmlkZQoJCXsKCQkJSGFzaCB3ZWFwb247CgkJCWlmIChXRUFQT046OkdFVF9DVVJSRU5UX1BFRF9XRUFQT04oU2VsZjo6R2V0UGVkKCkuR2V0SGFuZGxlKCksICZ3ZWFwb24sIDApKQoJCQl7CgkJCQlXRUFQT046OlNFVF9XRUFQT05fREFNQUdFX01PRElGSUVSKHdlYXBvbiwgMS4wZik7CgkJCQlXRUFQT046Ol9TRVRfV0VBUE9OX1BFRF9EQU1BR0VfTU9ESUZJRVIoU2VsZjo6R2V0UGVkKCkuR2V0SGFuZGxlKCksIDEuMGYpOwoJCQl9CgkJfQoJfTsKCglzdGF0aWMgV2VhcG9uRGFtYWdlIF9XZWFwb25EYW1hZ2V7IndlYXBvbmRhbWFnZSIsICLmrablmajkvKTlrrMiLCAi5YWB6K645L+u5pS55L2g55qE5q2m5Zmo5Lyk5a6z6L6T5Ye6In07Cn0=
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Pools.hpp"
+#include <game/gta/Natives.hpp>
+#include "core/commands/FloatCommand.hpp"
+
+namespace YimMenu::Features
+{
+	static FloatCommand _WeaponDamageScale{"weapondamagescale", "武器伤害倍率", "设置武器（含近战）伤害倍率", 0.0f, 10.0f, 1.0f};
+
+	class WeaponDamage : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		void OnTick() override
+		{
+			float scale = _WeaponDamageScale.GetState();
+			if (scale > 0.0f)
+			{
+				Hash weapon;
+				if (WEAPON::GET_CURRENT_PED_WEAPON(Self::GetPed().GetHandle(), &weapon, 0))
+				{
+					WEAPON::SET_WEAPON_DAMAGE_MODIFIER(weapon, scale);
+					WEAPON::_SET_WEAPON_PED_DAMAGE_MODIFIER(Self::GetPed().GetHandle(), scale);
+				}
+			}
+		}
+
+		void OnDisable() override
+		{
+			Hash weapon;
+			if (WEAPON::GET_CURRENT_PED_WEAPON(Self::GetPed().GetHandle(), &weapon, 0))
+			{
+				WEAPON::SET_WEAPON_DAMAGE_MODIFIER(weapon, 1.0f);
+				WEAPON::_SET_WEAPON_PED_DAMAGE_MODIFIER(Self::GetPed().GetHandle(), 1.0f);
+			}
+		}
+	};
+
+	static WeaponDamage _WeaponDamage{"weapondamage", "武器伤害", "允许修改你的武器伤害输出"};
+}

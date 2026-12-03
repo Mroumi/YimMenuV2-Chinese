@@ -1,1 +1,336 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0ludENvbW1hbmQuaHBwIgojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9MaXN0Q29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1N0YXRzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdEdsb2JhbC5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRMb2NhbC5ocHAiCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvU2NyaXB0TWdyLmhwcCIKI2luY2x1ZGUgImdhbWUvYmFja2VuZC9UdW5hYmxlcy5ocHAiCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvRmliZXJQb29sLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgluYW1lc3BhY2UgQ2F5b1Blcmljb0hlaXN0Cgl7CgkJc3RhdGljIEludENvbW1hbmQgX0NheW9QZXJpY29IZWlzdEN1dDF7ImNheW9wZXJpY29oZWlzdGN1dDEiLCAi546p5a62IDEiLCAi546p5a62IDEg5YiG5oiQIiwgc3RkOjpudWxsb3B0LCBzdGQ6Om51bGxvcHQsIDB9OwoJCXN0YXRpYyBJbnRDb21tYW5kIF9DYXlvUGVyaWNvSGVpc3RDdXQyeyJjYXlvcGVyaWNvaGVpc3RjdXQyIiwgIueOqeWutiAyIiwgIueOqeWutiAyIOWIhuaIkCIsIHN0ZDo6bnVsbG9wdCwgc3RkOjpudWxsb3B0LCAwfTsKCQlzdGF0aWMgSW50Q29tbWFuZCBfQ2F5b1Blcmljb0hlaXN0Q3V0M3siY2F5b3Blcmljb2hlaXN0Y3V0MyIsICLnjqnlrrYgMyIsICLnjqnlrrYgMyDliIbmiJAiLCBzdGQ6Om51bGxvcHQsIHN0ZDo6bnVsbG9wdCwgMH07CgkJc3RhdGljIEludENvbW1hbmQgX0NheW9QZXJpY29IZWlzdEN1dDR7ImNheW9wZXJpY29oZWlzdGN1dDQiLCAi546p5a62IDQiLCAi546p5a62IDQg5YiG5oiQIiwgc3RkOjpudWxsb3B0LCBzdGQ6Om51bGxvcHQsIDB9OwoKCQljbGFzcyBTZXRDdXRzIDogcHVibGljIENvbW1hbmQKCQl7CgkJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQkJewoJCQkJYXV0byBiYXNlID0gU2NyaXB0R2xvYmFsKDE5ODA1NzApLkF0KDgzMSkuQXQoNTYpOwoKCQkJCSpiYXNlLkF0KDAsIDEpLkFzPGludCo+KCkgPSBfQ2F5b1Blcmljb0hlaXN0Q3V0MS5HZXRTdGF0ZSgpOwoJCQkJKmJhc2UuQXQoMSwgMSkuQXM8aW50Kj4oKSA9IF9DYXlvUGVyaWNvSGVpc3RDdXQyLkdldFN0YXRlKCk7CgkJCQkqYmFzZS5BdCgyLCAxKS5BczxpbnQqPigpID0gX0NheW9QZXJpY29IZWlzdEN1dDMuR2V0U3RhdGUoKTsKCQkJCSpiYXNlLkF0KDMsIDEpLkFzPGludCo+KCkgPSBfQ2F5b1Blcmljb0hlaXN0Q3V0NC5HZXRTdGF0ZSgpOwoJCQl9CgkJfTsKCgkJY2xhc3MgRm9yY2VSZWFkeSA6IHB1YmxpYyBDb21tYW5kCgkJewoJCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJCXsKCQkJCWF1dG8gYmFzZSA9IFNjcmlwdEdsb2JhbCgxOTczNzYyKTsKCgkJCQlmb3IgKGludCBpID0gMDsgaSA8PSAzOyBpKyspCgkJCQl7CgkJCQkJKmJhc2UuQXQoaSwgMjcpLkF0KDcpLkF0KGksIDEpLkFzPGludCo+KCkgPSAxOwoJCQkJfQoJCQl9CgkJfTsKCgkJc3RhdGljIHN0ZDo6dmVjdG9yPHN0ZDo6cGFpcjxpbnQsIGNvbnN0IGNoYXIqPj4gY2F5b1Blcmljb0hlaXN0RGlmZmljdWx0eSA9IHsKCQkJezEyNjgyMywgIuaZrumAmiJ9LAoJCQl7MTMxMDU1LCAi5Zuw6Zq+In0KCQl9OwoJCXN0YXRpYyBMaXN0Q29tbWFuZCBfQ2F5b1Blcmljb0hlaXN0RGlmZmljdWx0eXsiY2F5b3Blcmljb2hlaXN0ZGlmZmljdWx0eSIsICLpmr7luqYiLCAi5oqi5Yqr6Zq+5bqmIiwgY2F5b1Blcmljb0hlaXN0RGlmZmljdWx0eSwgMTI2ODIzfTsKCgkJc3RhdGljIHN0ZDo6dmVjdG9yPHN0ZDo6cGFpcjxpbnQsIGNvbnN0IGNoYXIqPj4gY2F5b1Blcmljb0hlaXN0UHJpbWFyeVRhcmdldCA9IHsKCQkJezUsICLpu5Hosbnpm5Xlg48ifSwKCQkJezMsICLnsonpkrsifSwKCQkJezQsICLpqazovr7ntKLmlofku7YifSwKCQkJezIsICLkuI3orrDlkI3lgLrliLgifSwKCQkJezEsICLnuqLlrp3nn7Ppobnpk74ifSwKCQkJezAsICLovpvopb/nsbPmiZjpvpnoiIzlhbAifQoJCX07CgkJc3RhdGljIExpc3RDb21tYW5kIF9DYXlvUGVyaWNvSGVpc3RQcmltYXJ5VGFyZ2V0eyJjYXlvcGVyaWNvaGVpc3RwcmltYXJ5dGFyZ2V0IiwgIuS4u+imgeebruaghyIsICLkuLvopoHnm67moIciLCBjYXlvUGVyaWNvSGVpc3RQcmltYXJ5VGFyZ2V0LCA1fTsKCgkJc3RhdGljIHN0ZDo6dmVjdG9yPHN0ZDo6cGFpcjxpbnQsIGNvbnN0IGNoYXIqPj4gY2F5b1Blcmljb0hlaXN0V2VhcG9uID0gewoJCQl7MSwgIuS+teeVpeiAhSJ9LAoJCQl7MiwgIuWFseiwi+iAhSJ9LAoJCQl7MywgIuelnuaequaJiyJ9LAoJCQl7NCwgIuegtOWdj+iAhSJ9LAoJCQl7NSwgIuelnuWwhOaJiyJ9CgkJfTsKCQlzdGF0aWMgTGlzdENvbW1hbmQgX0NheW9QZXJpY29IZWlzdFdlYXBvbnsiY2F5b3Blcmljb2hlaXN0d2VhcG9uIiwgIuatpuWZqCIsICLmrablmajnsbvliKsiLCBjYXlvUGVyaWNvSGVpc3RXZWFwb24sIDF9OwoKCQljbGFzcyBTZXR1cCA6IHB1YmxpYyBDb21tYW5kCgkJewoJCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJCXsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9INENORl9UQVJHRVQiLCBfQ2F5b1Blcmljb0hlaXN0UHJpbWFyeVRhcmdldC5HZXRTdGF0ZSgpKTsgLy8gUHJpbWFyeSB0YXJnZXQKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9INExPT1RfQ0FTSF9JIiwgMTY3MTE2ODApOwoJCQkJU3RhdHM6OlNldEludCgiTVBYX0g0TE9PVF9DQVNIX0lfU0NPUEVEIiwgMTY3MTE2ODApOwoJCQkJU3RhdHM6OlNldEludCgiTVBYX0g0TE9PVF9DQVNIX0MiLCAwKTsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9INExPT1RfQ0FTSF9DX1NDT1BFRCIsIDApOwoJCQkJU3RhdHM6OlNldEludCgiTVBYX0g0TE9PVF9DT0tFX0kiLCAyNTUpOwoJCQkJU3RhdHM6OlNldEludCgiTVBYX0g0TE9PVF9DT0tFX0lfU0NPUEVEIiwgMjU1KTsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9INExPT1RfQ09LRV9DIiwgMCk7CgkJCQlTdGF0czo6U2V0SW50KCJNUFhfSDRMT09UX0NPS0VfQ19TQ09QRUQiLCAwKTsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9INExPT1RfR09MRF9JIiwgMCk7CgkJCQlTdGF0czo6U2V0SW50KCJNUFhfSDRMT09UX0dPTERfSV9TQ09QRUQiLCAwKTsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9INExPT1RfR09MRF9DIiwgMjU1KTsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9INExPT1RfR09MRF9DX1NDT1BFRCIsIDI1NSk7CgkJCQlTdGF0czo6U2V0SW50KCJNUFhfSDRMT09UX1dFRURfSSIsIDY1MjgwKTsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9INExPT1RfV0VFRF9JX1NDT1BFRCIsIDY1MjgwKTsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9INExPT1RfV0VFRF9DIiwgMCk7CgkJCQlTdGF0czo6U2V0SW50KCJNUFhfSDRMT09UX1dFRURfQ19TQ09QRUQiLCAwKTsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9INExPT1RfUEFJTlQiLCAxMjcpOwoJCQkJU3RhdHM6OlNldEludCgiTVBYX0g0TE9PVF9QQUlOVF9TQ09QRUQiLCAxMjcpOwoJCQkJU3RhdHM6OlNldEludCgiTVBYX0g0TE9PVF9DQVNIX1YiLCA4MzI1MCk7CgkJCQlTdGF0czo6U2V0SW50KCJNUFhfSDRMT09UX0NPS0VfViIsIDIwMjUwMCk7CgkJCQlTdGF0czo6U2V0SW50KCJNUFhfSDRMT09UX0dPTERfViIsIDMzMzMzMyk7CgkJCQlTdGF0czo6U2V0SW50KCJNUFhfSDRMT09UX1dFRURfViIsIDEzNTAwMCk7CgkJCQlTdGF0czo6U2V0SW50KCJNUFhfSDRMT09UX1BBSU5UX1YiLCAxODAwMDApOwoJCQkJU3RhdHM6OlNldEludCgiTVBYX0g0X1BST0dSRVNTIiwgX0NheW9QZXJpY29IZWlzdERpZmZpY3VsdHkuR2V0U3RhdGUoKSk7IC8vIERpZmZpY3VsdHkKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9INENORl9CU19HRU4iLCAyNjIxNDMpOwoJCQkJU3RhdHM6OlNldEludCgiTVBYX0g0Q05GX0JTX0VOVFIiLCA2Myk7CgkJCQlTdGF0czo6U2V0SW50KCJNUFhfSDRDTkZfQlNfQUJJTCIsIDYzKTsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9INENORl9XRVBfRElTUlAiLCAzKTsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9INENORl9BUk1fRElTUlAiLCAzKTsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9INENORl9IRUxfRElTUlAiLCAzKTsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9INENORl9BUFBST0FDSCIsIC0xKTsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9INENORl9CT0xUQ1VUIiwgNDQyNCk7CgkJCQlTdGF0czo6U2V0SW50KCJNUFhfSDRDTkZfVU5JRk9STSIsIDUyNTYpOwoJCQkJU3RhdHM6OlNldEludCgiTVBYX0g0Q05GX0dSQVBQRUwiLCA1MTU2KTsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9INF9NSVNTSU9OUyIsIC0xKTsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9INENORl9XRUFQT05TIiwgX0NheW9QZXJpY29IZWlzdFdlYXBvbi5HZXRTdGF0ZSgpKTsgLy8gV2VhcG9uCgkJCQlTdGF0czo6U2V0SW50KCJNUFhfSDRDTkZfVFJPSkFOIiwgNSk7CgkJCQlTdGF0czo6U2V0SW50KCJNUFhfSDRfUExBWVRIUk9VR0hfU1RBVFVTIiwgMTAwKTsKCgkJCQlTY3JpcHRNZ3I6OllpZWxkKDUwMG1zKTsKCgkJCQlpZiAoYXV0byB0aHJlYWQgPSBTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkKCJoZWlzdF9pc2xhbmRfcGxhbm5pbmciX0opKQoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDE1ODApLkFzPGludCo+KCkgPSAyOwoJCQl9CgkJfTsKCgkJc3RhdGljIEludENvbW1hbmQgX0NheW9QZXJpY29IZWlzdFByaW1hcnlUYXJnZXRWYWx1ZXsiY2F5b3Blcmljb2hlaXN0cHJpbWFyeXRhcmdldHZhbHVlIiwgIuS4u+imgeebruagh+S7t+WAvCIsICLmm7TmlrDkuLvopoHnm67moIfku7flgLwiLCBzdGQ6Om51bGxvcHQsIHN0ZDo6bnVsbG9wdCwgMH07CgoJCWNsYXNzIFNldFByaW1hcnlUYXJnZXRWYWx1ZSA6IHB1YmxpYyBDb21tYW5kCgkJewoJCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJCXsKCQkJCWF1dG8gcHJpbWFyeV90YXJnZXQgPSBTdGF0czo6R2V0SW50KCJNUFhfSDRDTkZfVEFSR0VUIik7CgoJCQkJc3dpdGNoIChwcmltYXJ5X3RhcmdldCkKCQkJCXsKCQkJCWNhc2UgMDoKCQkJCXsKCQkJCQlzdGF0aWMgVHVuYWJsZSB0dW5hYmxleyJJSF9QUklNQVJZX1RBUkdFVF9WQUxVRV9URVFVSUxBIl9KfTsKCQkJCQlpZiAodHVuYWJsZS5Jc1JlYWR5KCkpCgkJCQkJCXR1bmFibGUuU2V0KF9DYXlvUGVyaWNvSGVpc3RQcmltYXJ5VGFyZ2V0VmFsdWUuR2V0U3RhdGUoKSk7CgkJCQkJYnJlYWs7CgkJCQl9CgkJCQljYXNlIDE6CgkJCQl7CgkJCQkJc3RhdGljIFR1bmFibGUgdHVuYWJsZXsiSUhfUFJJTUFSWV9UQVJHRVRfVkFMVUVfUEVBUkxfTkVDS0xBQ0UiX0p9OwoJCQkJCWlmICh0dW5hYmxlLklzUmVhZHkoKSkKCQkJCQkJdHVuYWJsZS5TZXQoX0NheW9QZXJpY29IZWlzdFByaW1hcnlUYXJnZXRWYWx1ZS5HZXRTdGF0ZSgpKTsKCQkJCQlicmVhazsKCQkJCX0KCQkJCWNhc2UgMjoKCQkJCXsKCQkJCQlzdGF0aWMgVHVuYWJsZSB0dW5hYmxleyJJSF9QUklNQVJZX1RBUkdFVF9WQUxVRV9CRUFSRVJfQk9ORFMiX0p9OwoJCQkJCWlmICh0dW5hYmxlLklzUmVhZHkoKSkKCQkJCQkJdHVuYWJsZS5TZXQoX0NheW9QZXJpY29IZWlzdFByaW1hcnlUYXJnZXRWYWx1ZS5HZXRTdGF0ZSgpKTsKCQkJCQlicmVhazsKCQkJCX0KCQkJCWNhc2UgMzoKCQkJCXsKCQkJCQlzdGF0aWMgVHVuYWJsZSB0dW5hYmxleyJJSF9QUklNQVJZX1RBUkdFVF9WQUxVRV9QSU5LX0RJQU1PTkQiX0p9OwoJCQkJCWlmICh0dW5hYmxlLklzUmVhZHkoKSkKCQkJCQkJdHVuYWJsZS5TZXQoX0NheW9QZXJpY29IZWlzdFByaW1hcnlUYXJnZXRWYWx1ZS5HZXRTdGF0ZSgpKTsKCQkJCQlicmVhazsKCQkJCX0KCQkJCWNhc2UgNDoKCQkJCXsKCQkJCQlzdGF0aWMgVHVuYWJsZSB0dW5hYmxleyJJSF9QUklNQVJZX1RBUkdFVF9WQUxVRV9NQURSQVpPX0ZJTEVTIl9KfTsKCQkJCQlpZiAodHVuYWJsZS5Jc1JlYWR5KCkpCgkJCQkJCXR1bmFibGUuU2V0KF9DYXlvUGVyaWNvSGVpc3RQcmltYXJ5VGFyZ2V0VmFsdWUuR2V0U3RhdGUoKSk7CgkJCQkJYnJlYWs7CgkJCQl9CgkJCQljYXNlIDU6CgkJCQl7CgkJCQkJc3RhdGljIFR1bmFibGUgdHVuYWJsZXsiSUhfUFJJTUFSWV9UQVJHRVRfVkFMVUVfU0FQUEhJUkVfUEFOVEhFUl9TVEFUVUUiX0p9OwoJCQkJCWlmICh0dW5hYmxlLklzUmVhZHkoKSkKCQkJCQkJdHVuYWJsZS5TZXQoX0NheW9QZXJpY29IZWlzdFByaW1hcnlUYXJnZXRWYWx1ZS5HZXRTdGF0ZSgpKTsKCQkJCQlicmVhazsKCQkJCX0KCQkJCWRlZmF1bHQ6IGJyZWFrOwoJCQkJfQoJCQl9CgkJfTsKCgkJc3RhdGljIEludENvbW1hbmQgX0NheW9QZXJpY29IZWlzdFNlY29uZGFyeVRha2VWYWx1ZXsiY2F5b3Blcmljb2hlaXN0c2Vjb25kYXJ5dGFrZXZhbHVlIiwgIuasoeimgeaUtuebiuS7t+WAvCIsICLmm7TmlrDmrKHopoHmlLbnm4rku7flgLwiLCBzdGQ6Om51bGxvcHQsIHN0ZDo6bnVsbG9wdCwgMH07CgoJCWNsYXNzIFNldFNlY29uZGFyeVRha2VWYWx1ZSA6IHB1YmxpYyBDb21tYW5kCgkJewoJCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJCXsKCQkJCWlmIChhdXRvIHRocmVhZCA9IFNjcmlwdHM6OkZpbmRTY3JpcHRUaHJlYWQoImZtX21pc3Npb25fY29udHJvbGxlcl8yMDIwIl9KKSkKCQkJCQkqU2NyaXB0TG9jYWwodGhyZWFkLCA1OTk4NikuQXQoMTM3NikuQXQoNTMpLkFzPGludCo+KCkgPSBfQ2F5b1Blcmljb0hlaXN0U2Vjb25kYXJ5VGFrZVZhbHVlLkdldFN0YXRlKCk7CgkJCX0KCQl9OwoKCQljbGFzcyBTa2lwSGFja2luZyA6IHB1YmxpYyBDb21tYW5kCgkJewoJCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJCXsKCQkJCWlmIChhdXRvIHRocmVhZCA9IFNjcmlwdHM6OkZpbmRTY3JpcHRUaHJlYWQoImZtX21pc3Npb25fY29udHJvbGxlcl8yMDIwIl9KKSkKCQkJCQkqU2NyaXB0TG9jYWwodGhyZWFkLCAyNjYxOSkuQXM8aW50Kj4oKSA9IDU7CgkJCX0KCQl9OwoKCQljbGFzcyBDdXRTZXdlciA6IHB1YmxpYyBDb21tYW5kCgkJewoJCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJCXsKCQkJCWlmIChhdXRvIHRocmVhZCA9IFNjcmlwdHM6OkZpbmRTY3JpcHRUaHJlYWQoImZtX21pc3Npb25fY29udHJvbGxlcl8yMDIwIl9KKSkKCQkJCQkqU2NyaXB0TG9jYWwodGhyZWFkLCAzMTUxMSkuQXM8aW50Kj4oKSA9IDY7CgkJCX0KCQl9OwoKCQljbGFzcyBDdXRHbGFzcyA6IHB1YmxpYyBDb21tYW5kCgkJewoJCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJCXsKCQkJCWlmIChhdXRvIHRocmVhZCA9IFNjcmlwdHM6OkZpbmRTY3JpcHRUaHJlYWQoImZtX21pc3Npb25fY29udHJvbGxlcl8yMDIwIl9KKSkKCQkJCQkqU2NyaXB0TG9jYWwodGhyZWFkLCAzMjc1MSkuQXQoMykuQXM8ZmxvYXQqPigpID0gMTAwLjBmOwoJCQl9CgkJfTsKCgkJY2xhc3MgVGFrZVByaW1hcnlUYXJnZXQgOiBwdWJsaWMgQ29tbWFuZAoJCXsKCQkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCQl7CgkJCQlpZiAoYXV0byB0aHJlYWQgPSBTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkKCJmbV9taXNzaW9uX2NvbnRyb2xsZXJfMjAyMCJfSikpCgkJCQl7CgkJCQkJYXV0byBwZWQgPSBTZWxmOjpHZXRQZWQoKTsKCgkJCQkJaWYgKCFwZWQpCgkJCQkJCXJldHVybjsKCgkJCQkJYXV0byBwb3MgPSBwZWQuR2V0UG9zaXRpb24oKTsKCQkJCQlhdXRvIGhlYWRpbmcgPSBwZWQuR2V0SGVhZGluZygpOwoJCQkJCWF1dG8gcHJpbWFyeV90YXJnZXQgPSBTdGF0czo6R2V0SW50KCJNUFhfSDRDTkZfVEFSR0VUIik7CgoJCQkJCUZpYmVyUG9vbDo6UHVzaChbJl0gewoJCQkJCQlUQVNLOjpUQVNLX0dPX1NUUkFJR0hUX1RPX0NPT1JEKHBlZC5HZXRIYW5kbGUoKSwgNTAwNi45MTcsIC01NzU1LjkzMSwgMTUuNDg0LCAxLjAsIDMsIDE1LCA1KTsKCgkJCQkJCXN3aXRjaCAocHJpbWFyeV90YXJnZXQpCgkJCQkJCXsKCQkJCQkJY2FzZSAwOgoJCQkJCQljYXNlIDE6CgkJCQkJCWNhc2UgMzoKCQkJCQkJY2FzZSA1OgoJCQkJCQkJKlNjcmlwdExvY2FsKHRocmVhZCwgMzI3NTApLkFzPGludCo+KCkgPSA1OwoJCQkJCQkJKlNjcmlwdExvY2FsKHRocmVhZCwgMzI3NTEpLkFzPGludCo+KCkgPSAzOwoJCQkJCQkJYnJlYWs7CgkJCQkJCWNhc2UgMjoKCQkJCQkJY2FzZSA0OgoJCQkJCQkJKlNjcmlwdExvY2FsKHRocmVhZCwgMzI3MjUpLkFzPGludCo+KCkgPSA3OwoJCQkJCQkJYnJlYWs7CgkJCQkJCWRlZmF1bHQ6IGJyZWFrOwoJCQkJCQl9CgoJCQkJCQlTY3JpcHRNZ3I6OllpZWxkKDQwMDBtcyk7CgoJCQkJCQlUQVNLOjpUQVNLX0dPX1NUUkFJR0hUX1RPX0NPT1JEKHBlZC5HZXRIYW5kbGUoKSwgcG9zLngsIHBvcy55LCBwb3MueiwgMS4wLCAzLCBoZWFkaW5nLCA1KTsKCQkJCQl9KTsKCQkJCX0KCQkJfQoJCX07CgoJCWNsYXNzIFRha2VTZWNvbmRhcnlUYXJnZXQgOiBwdWJsaWMgQ29tbWFuZAoJCXsKCQkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCQl7CgkJCQlpZiAoYXV0byB0aHJlYWQgPSBTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkKCJmbV9taXNzaW9uX2NvbnRyb2xsZXJfMjAyMCJfSikpCgkJCQkJKlNjcmlwdExvY2FsKHRocmVhZCwgMjkzNzMpLkF0KDExKS5BczxpbnQqPigpID0gMzsKCQkJCQlQQUQ6OlNFVF9DT05UUk9MX1ZBTFVFX05FWFRfRlJBTUUoMCwgMjE5LCAxLjApOwoJCQl9CgkJfTsKCgkJY2xhc3MgU29sb01hbnRyYXAgOiBwdWJsaWMgQ29tbWFuZAoJCXsKCQkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCQl7CgkJCQlpZiAoYXV0byB0aHJlYWQgPSBTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkKCJmbV9taXNzaW9uX2NvbnRyb2xsZXJfMjAyMCJfSikpCgkJCQl7CgkJCQkJKlNjcmlwdExvY2FsKHRocmVhZCwgNjkzNzQpLkF0KDAsIDI5MykuQXQoMjM2KS5BczxpbnQqPigpID0gNzsKCQkJCQlTY3JpcHRNZ3I6OllpZWxkKDIwMG1zKTsKCQkJCQkqU2NyaXB0TG9jYWwodGhyZWFkLCAyMTIxNSkuQXM8aW50Kj4oKSA9IDE7CgkJCQl9CgkJCX0KCQl9OwoKCQljbGFzcyBJbnN0YW50RmluaXNoIDogcHVibGljIENvbW1hbmQKCQl7CgkJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQkJewoJCQkJaWYgKGF1dG8gdGhyZWFkID0gU2NyaXB0czo6RmluZFNjcmlwdFRocmVhZCgiZm1fbWlzc2lvbl9jb250cm9sbGVyXzIwMjAiX0opKQoJCQkJewoJCQkJCVNjcmlwdHM6OkZvcmNlU2NyaXB0SG9zdCh0aHJlYWQpOwoJCQkJCVNjcmlwdE1ncjo6WWllbGQoNTAwbXMpOwoKCQkJCQkqU2NyaXB0TG9jYWwodGhyZWFkLCA1NjUwNCkuQXM8aW50Kj4oKSA9IDk7CgkJCQkJKlNjcmlwdExvY2FsKHRocmVhZCwgNTY1MDQpLkF0KDE3NzYpLkF0KDAsIDEpLkFzPGludCo+KCkgPSA1MDsKCQkJCX0KCQkJfQoJCX07CgoJCXN0YXRpYyBTZXRDdXRzIF9DYXlvUGVyaWNvSGVpc3RTZXRDdXRzeyJjYXlvcGVyaWNvaGVpc3RzZXRjdXRzIiwgIuiuvue9ruWIhuaIkCIsICLorr7nva7miqLliqvliIbmiJAifTsKCQlzdGF0aWMgRm9yY2VSZWFkeSBfQ2F5b1Blcmljb0hlaXN0Rm9yY2VSZWFkeXsiY2F5b3Blcmljb2hlaXN0Zm9yY2VyZWFkeSIsICLlvLrliLblh4blpIciLCAi5by65Yi25omA5pyJ546p5a625YeG5aSHIn07CgkJc3RhdGljIFNldHVwIF9DYXlvUGVyaWNvSGVpc3RTZXR1cHsiY2F5b3Blcmljb2hlaXN0c2V0dXAiLCAi5YeG5aSH5Lu75YqhIiwgIuiuvue9ruS9qemHjOenkeWym+aKouWKq+S7u+WKoSJ9OwoJCXN0YXRpYyBTZXRQcmltYXJ5VGFyZ2V0VmFsdWUgX0NheW9QZXJpY29IZWlzdFNldFByaW1hcnlUYXJnZXRWYWx1ZXsiY2F5b3Blcmljb2hlaXN0c2V0cHJpbWFyeXRhcmdldHZhbHVlIiwgIuiuvue9ruS4u+imgeebruagh+S7t+WAvCIsICLmm7TmlrDkuLvopoHnm67moIfku7flgLwifTsKCQlzdGF0aWMgU2V0U2Vjb25kYXJ5VGFrZVZhbHVlIF9DYXlvUGVyaWNvSGVpc3RTZXRTZWNvbmRhcnlUYWtlVmFsdWV7ImNheW9wZXJpY29oZWlzdHNldHNlY29uZGFyeXRha2V2YWx1ZSIsICLorr7nva7mrKHopoHmlLbnm4rku7flgLwiLCAi5pu05paw5qyh6KaB5pS255uK5Lu35YC8In07CgkJc3RhdGljIFNraXBIYWNraW5nIF9DYXlvUGVyaWNvSGVpc3RTa2lwSGFja2luZ3siY2F5b3Blcmljb2hlaXN0c2tpcGhhY2tpbmciLCAi6Lez6L+H6buR5a6iIiwgIui3s+i/h+m7keWuoueOr+iKgiJ9OwoJCXN0YXRpYyBDdXRTZXdlciBfQ2F5b1Blcmljb0hlaXN0Q3V0U2V3ZXJ7ImNheW9wZXJpY29oZWlzdGN1dHNld2VyIiwgIuWIh+WJsuS4i+awtOmBkyIsICLliIflibLkuIvmsLTpgZMifTsKCQlzdGF0aWMgQ3V0R2xhc3MgX0NheW9QZXJpY29IZWlzdEN1dEdsYXNzeyJjYXlvcGVyaWNvaGVpc3RjdXRnbGFzcyIsICLliIflibLnjrvnkoMiLCAi5YiH5Ymy546755KDIn07CgkJc3RhdGljIFNvbG9NYW50cmFwIF9DYXlvUGVyaWNvSGVpc3RTb2xvTWFudHJhcHsiY2F5b3Blcmljb2hlaXN0c29sb21hbnRyYXAiLCAi5Y2V5Lq66Zeo5buKIiwgIui3s+i/h+WIt+WNoeeOr+iKgiJ9OwoJCXN0YXRpYyBUYWtlUHJpbWFyeVRhcmdldCBfQ2F5b1Blcmljb0hlaXN0VGFrZVByaW1hcnlUYXJnZXR7ImNheW9wZXJpY29oZWlzdHRha2VwcmltYXJ5dGFyZ2V0IiwgIuaLv+i1sOS4u+imgeebruaghyIsICLmi7/otbDkuLvopoHnm67moIcifTsKCQlzdGF0aWMgVGFrZVNlY29uZGFyeVRhcmdldCBfQ2F5b1Blcmljb0hlaXN0VGFrZVNlY29uZGFyeVRhcmdldHsiY2F5b3Blcmljb2hlaXN0dGFrZXNlY29uZGFyeXRhcmdldCIsICLmi7/otbDmrKHopoHnm67moIciLCAi5ou/6LWw5qyh6KaB55uu5qCHIn07CgkJc3RhdGljIEluc3RhbnRGaW5pc2ggX0NheW9QZXJpY29IZWlzdEluc3RhbnRGaW5pc2h7ImNheW9wZXJpY29oZWlzdGluc3RhbnRmaW5pc2giLCAi56uL5Y2z5a6M5oiQIiwgIueri+WNs+mAmui/h+aKouWKq+S7u+WKoSJ9OwoJfQp9
+﻿#include "core/commands/Command.hpp"
+#include "core/commands/IntCommand.hpp"
+#include "core/commands/ListCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/gta/Stats.hpp"
+#include "game/gta/ScriptGlobal.hpp"
+#include "game/gta/ScriptLocal.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "game/backend/Tunables.hpp"
+#include "core/backend/FiberPool.hpp"
+
+namespace YimMenu::Features
+{
+	namespace CayoPericoHeist
+	{
+		static IntCommand _CayoPericoHeistCut1{"cayopericoheistcut1", "玩家 1", "玩家 1 分成", std::nullopt, std::nullopt, 0};
+		static IntCommand _CayoPericoHeistCut2{"cayopericoheistcut2", "玩家 2", "玩家 2 分成", std::nullopt, std::nullopt, 0};
+		static IntCommand _CayoPericoHeistCut3{"cayopericoheistcut3", "玩家 3", "玩家 3 分成", std::nullopt, std::nullopt, 0};
+		static IntCommand _CayoPericoHeistCut4{"cayopericoheistcut4", "玩家 4", "玩家 4 分成", std::nullopt, std::nullopt, 0};
+
+		class SetCuts : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				auto base = ScriptGlobal(1980570).At(831).At(56);
+
+				*base.At(0, 1).As<int*>() = _CayoPericoHeistCut1.GetState();
+				*base.At(1, 1).As<int*>() = _CayoPericoHeistCut2.GetState();
+				*base.At(2, 1).As<int*>() = _CayoPericoHeistCut3.GetState();
+				*base.At(3, 1).As<int*>() = _CayoPericoHeistCut4.GetState();
+			}
+		};
+
+		class ForceReady : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				auto base = ScriptGlobal(1973762);
+
+				for (int i = 0; i <= 3; i++)
+				{
+					*base.At(i, 27).At(7).At(i, 1).As<int*>() = 1;
+				}
+			}
+		};
+
+		static std::vector<std::pair<int, const char*>> cayoPericoHeistDifficulty = {
+			{126823, "普通"},
+			{131055, "困难"}
+		};
+		static ListCommand _CayoPericoHeistDifficulty{"cayopericoheistdifficulty", "难度", "抢劫难度", cayoPericoHeistDifficulty, 126823};
+
+		static std::vector<std::pair<int, const char*>> cayoPericoHeistPrimaryTarget = {
+			{5, "黑豹雕像"},
+			{3, "粉钻"},
+			{4, "马达索文件"},
+			{2, "不记名债券"},
+			{1, "红宝石项链"},
+			{0, "辛西米托龙舌兰"}
+		};
+		static ListCommand _CayoPericoHeistPrimaryTarget{"cayopericoheistprimarytarget", "主要目标", "主要目标", cayoPericoHeistPrimaryTarget, 5};
+
+		static std::vector<std::pair<int, const char*>> cayoPericoHeistWeapon = {
+			{1, "侵略者"},
+			{2, "共谋者"},
+			{3, "神枪手"},
+			{4, "破坏者"},
+			{5, "神射手"}
+		};
+		static ListCommand _CayoPericoHeistWeapon{"cayopericoheistweapon", "武器", "武器类别", cayoPericoHeistWeapon, 1};
+
+		class Setup : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				Stats::SetInt("MPX_H4CNF_TARGET", _CayoPericoHeistPrimaryTarget.GetState()); // Primary target
+				Stats::SetInt("MPX_H4LOOT_CASH_I", 16711680);
+				Stats::SetInt("MPX_H4LOOT_CASH_I_SCOPED", 16711680);
+				Stats::SetInt("MPX_H4LOOT_CASH_C", 0);
+				Stats::SetInt("MPX_H4LOOT_CASH_C_SCOPED", 0);
+				Stats::SetInt("MPX_H4LOOT_COKE_I", 255);
+				Stats::SetInt("MPX_H4LOOT_COKE_I_SCOPED", 255);
+				Stats::SetInt("MPX_H4LOOT_COKE_C", 0);
+				Stats::SetInt("MPX_H4LOOT_COKE_C_SCOPED", 0);
+				Stats::SetInt("MPX_H4LOOT_GOLD_I", 0);
+				Stats::SetInt("MPX_H4LOOT_GOLD_I_SCOPED", 0);
+				Stats::SetInt("MPX_H4LOOT_GOLD_C", 255);
+				Stats::SetInt("MPX_H4LOOT_GOLD_C_SCOPED", 255);
+				Stats::SetInt("MPX_H4LOOT_WEED_I", 65280);
+				Stats::SetInt("MPX_H4LOOT_WEED_I_SCOPED", 65280);
+				Stats::SetInt("MPX_H4LOOT_WEED_C", 0);
+				Stats::SetInt("MPX_H4LOOT_WEED_C_SCOPED", 0);
+				Stats::SetInt("MPX_H4LOOT_PAINT", 127);
+				Stats::SetInt("MPX_H4LOOT_PAINT_SCOPED", 127);
+				Stats::SetInt("MPX_H4LOOT_CASH_V", 83250);
+				Stats::SetInt("MPX_H4LOOT_COKE_V", 202500);
+				Stats::SetInt("MPX_H4LOOT_GOLD_V", 333333);
+				Stats::SetInt("MPX_H4LOOT_WEED_V", 135000);
+				Stats::SetInt("MPX_H4LOOT_PAINT_V", 180000);
+				Stats::SetInt("MPX_H4_PROGRESS", _CayoPericoHeistDifficulty.GetState()); // Difficulty
+				Stats::SetInt("MPX_H4CNF_BS_GEN", 262143);
+				Stats::SetInt("MPX_H4CNF_BS_ENTR", 63);
+				Stats::SetInt("MPX_H4CNF_BS_ABIL", 63);
+				Stats::SetInt("MPX_H4CNF_WEP_DISRP", 3);
+				Stats::SetInt("MPX_H4CNF_ARM_DISRP", 3);
+				Stats::SetInt("MPX_H4CNF_HEL_DISRP", 3);
+				Stats::SetInt("MPX_H4CNF_APPROACH", -1);
+				Stats::SetInt("MPX_H4CNF_BOLTCUT", 4424);
+				Stats::SetInt("MPX_H4CNF_UNIFORM", 5256);
+				Stats::SetInt("MPX_H4CNF_GRAPPEL", 5156);
+				Stats::SetInt("MPX_H4_MISSIONS", -1);
+				Stats::SetInt("MPX_H4CNF_WEAPONS", _CayoPericoHeistWeapon.GetState()); // Weapon
+				Stats::SetInt("MPX_H4CNF_TROJAN", 5);
+				Stats::SetInt("MPX_H4_PLAYTHROUGH_STATUS", 100);
+
+				ScriptMgr::Yield(500ms);
+
+				if (auto thread = Scripts::FindScriptThread("heist_island_planning"_J))
+					*ScriptLocal(thread, 1580).As<int*>() = 2;
+			}
+		};
+
+		static IntCommand _CayoPericoHeistPrimaryTargetValue{"cayopericoheistprimarytargetvalue", "主要目标价值", "更新主要目标价值", std::nullopt, std::nullopt, 0};
+
+		class SetPrimaryTargetValue : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				auto primary_target = Stats::GetInt("MPX_H4CNF_TARGET");
+
+				switch (primary_target)
+				{
+				case 0:
+				{
+					static Tunable tunable{"IH_PRIMARY_TARGET_VALUE_TEQUILA"_J};
+					if (tunable.IsReady())
+						tunable.Set(_CayoPericoHeistPrimaryTargetValue.GetState());
+					break;
+				}
+				case 1:
+				{
+					static Tunable tunable{"IH_PRIMARY_TARGET_VALUE_PEARL_NECKLACE"_J};
+					if (tunable.IsReady())
+						tunable.Set(_CayoPericoHeistPrimaryTargetValue.GetState());
+					break;
+				}
+				case 2:
+				{
+					static Tunable tunable{"IH_PRIMARY_TARGET_VALUE_BEARER_BONDS"_J};
+					if (tunable.IsReady())
+						tunable.Set(_CayoPericoHeistPrimaryTargetValue.GetState());
+					break;
+				}
+				case 3:
+				{
+					static Tunable tunable{"IH_PRIMARY_TARGET_VALUE_PINK_DIAMOND"_J};
+					if (tunable.IsReady())
+						tunable.Set(_CayoPericoHeistPrimaryTargetValue.GetState());
+					break;
+				}
+				case 4:
+				{
+					static Tunable tunable{"IH_PRIMARY_TARGET_VALUE_MADRAZO_FILES"_J};
+					if (tunable.IsReady())
+						tunable.Set(_CayoPericoHeistPrimaryTargetValue.GetState());
+					break;
+				}
+				case 5:
+				{
+					static Tunable tunable{"IH_PRIMARY_TARGET_VALUE_SAPPHIRE_PANTHER_STATUE"_J};
+					if (tunable.IsReady())
+						tunable.Set(_CayoPericoHeistPrimaryTargetValue.GetState());
+					break;
+				}
+				default: break;
+				}
+			}
+		};
+
+		static IntCommand _CayoPericoHeistSecondaryTakeValue{"cayopericoheistsecondarytakevalue", "次要收益价值", "更新次要收益价值", std::nullopt, std::nullopt, 0};
+
+		class SetSecondaryTakeValue : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller_2020"_J))
+					*ScriptLocal(thread, 59986).At(1376).At(53).As<int*>() = _CayoPericoHeistSecondaryTakeValue.GetState();
+			}
+		};
+
+		class SkipHacking : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller_2020"_J))
+					*ScriptLocal(thread, 26619).As<int*>() = 5;
+			}
+		};
+
+		class CutSewer : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller_2020"_J))
+					*ScriptLocal(thread, 31511).As<int*>() = 6;
+			}
+		};
+
+		class CutGlass : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller_2020"_J))
+					*ScriptLocal(thread, 32751).At(3).As<float*>() = 100.0f;
+			}
+		};
+
+		class TakePrimaryTarget : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller_2020"_J))
+				{
+					auto ped = Self::GetPed();
+
+					if (!ped)
+						return;
+
+					auto pos = ped.GetPosition();
+					auto heading = ped.GetHeading();
+					auto primary_target = Stats::GetInt("MPX_H4CNF_TARGET");
+
+					FiberPool::Push([&] {
+						TASK::TASK_GO_STRAIGHT_TO_COORD(ped.GetHandle(), 5006.917, -5755.931, 15.484, 1.0, 3, 15, 5);
+
+						switch (primary_target)
+						{
+						case 0:
+						case 1:
+						case 3:
+						case 5:
+							*ScriptLocal(thread, 32750).As<int*>() = 5;
+							*ScriptLocal(thread, 32751).As<int*>() = 3;
+							break;
+						case 2:
+						case 4:
+							*ScriptLocal(thread, 32725).As<int*>() = 7;
+							break;
+						default: break;
+						}
+
+						ScriptMgr::Yield(4000ms);
+
+						TASK::TASK_GO_STRAIGHT_TO_COORD(ped.GetHandle(), pos.x, pos.y, pos.z, 1.0, 3, heading, 5);
+					});
+				}
+			}
+		};
+
+		class TakeSecondaryTarget : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller_2020"_J))
+					*ScriptLocal(thread, 29373).At(11).As<int*>() = 3;
+					PAD::SET_CONTROL_VALUE_NEXT_FRAME(0, 219, 1.0);
+			}
+		};
+
+		class SoloMantrap : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller_2020"_J))
+				{
+					*ScriptLocal(thread, 69374).At(0, 293).At(236).As<int*>() = 7;
+					ScriptMgr::Yield(200ms);
+					*ScriptLocal(thread, 21215).As<int*>() = 1;
+				}
+			}
+		};
+
+		class InstantFinish : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller_2020"_J))
+				{
+					Scripts::ForceScriptHost(thread);
+					ScriptMgr::Yield(500ms);
+
+					*ScriptLocal(thread, 56504).As<int*>() = 9;
+					*ScriptLocal(thread, 56504).At(1776).At(0, 1).As<int*>() = 50;
+				}
+			}
+		};
+
+		static SetCuts _CayoPericoHeistSetCuts{"cayopericoheistsetcuts", "设置分成", "设置抢劫分成"};
+		static ForceReady _CayoPericoHeistForceReady{"cayopericoheistforceready", "强制准备", "强制所有玩家准备"};
+		static Setup _CayoPericoHeistSetup{"cayopericoheistsetup", "准备任务", "设置佩里科岛抢劫任务"};
+		static SetPrimaryTargetValue _CayoPericoHeistSetPrimaryTargetValue{"cayopericoheistsetprimarytargetvalue", "设置主要目标价值", "更新主要目标价值"};
+		static SetSecondaryTakeValue _CayoPericoHeistSetSecondaryTakeValue{"cayopericoheistsetsecondarytakevalue", "设置次要收益价值", "更新次要收益价值"};
+		static SkipHacking _CayoPericoHeistSkipHacking{"cayopericoheistskiphacking", "跳过黑客", "跳过黑客环节"};
+		static CutSewer _CayoPericoHeistCutSewer{"cayopericoheistcutsewer", "切割下水道", "切割下水道"};
+		static CutGlass _CayoPericoHeistCutGlass{"cayopericoheistcutglass", "切割玻璃", "切割玻璃"};
+		static SoloMantrap _CayoPericoHeistSoloMantrap{"cayopericoheistsolomantrap", "单人门廊", "跳过刷卡环节"};
+		static TakePrimaryTarget _CayoPericoHeistTakePrimaryTarget{"cayopericoheisttakeprimarytarget", "拿走主要目标", "拿走主要目标"};
+		static TakeSecondaryTarget _CayoPericoHeistTakeSecondaryTarget{"cayopericoheisttakesecondarytarget", "拿走次要目标", "拿走次要目标"};
+		static InstantFinish _CayoPericoHeistInstantFinish{"cayopericoheistinstantfinish", "立即完成", "立即通过抢劫任务"};
+	}
+}

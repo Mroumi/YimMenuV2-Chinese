@@ -1,1 +1,43 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCnN0cnVjdCBDbGFuRGF0YQ0Kew0KCWludDY0X3QgbV9jbGFuX21lbWJlcl9pZDsgICAgLy8weDAwMDANCglpbnQ2NF90IG1fY2xhbl9pZDsgICAgICAgICAgIC8vMHgwMDA4DQoJaW50MzJfdCBtX2NsYW5fY29sb3I7ICAgICAgICAvLzB4MDAxMA0KCWludDMyX3QgbV9jbGFuX21lbWJlcl9jb3VudDsgLy8weDAwMTQNCglpbnQzMl90IG1fY2xhbl9jcmVhdGVkX3RpbWU7IC8vMHgwMDE4DQoJYm9vbCBtX2lzX3N5c3RlbV9jbGFuOyAgICAgICAvLzB4MDAxQw0KCWJvb2wgbV9pc19jbGFuX29wZW47ICAgICAgICAgLy8weDAwMUQNCgljaGFyIG1fY2xhbl9uYW1lWzI1XTsgICAgICAgIC8vMHgwMDFFDQoJY2hhciBtX2NsYW5fdGFnWzVdOyAgICAgICAgICAvLzB4MDAzNw0KCWNoYXIgbV9jbGFuX21vdHRvWzY1XTsgICAgICAgLy8weDAwM0MNCgljaGFyIHBhZF8wMDdEWzNdOyAgICAgICAgICAgIC8vMHgwMDdEDQoJaW50NjRfdCBtX2NsYW5faWRfMjsgICAgICAgICAvLzB4MDA4MA0KCWNoYXIgbV9jbGFuX3JhbmtfbmFtZVsyNV07ICAgLy8weDAwODgNCgljaGFyIHBhZF8wMEExWzNdOyAgICAgICAgICAgIC8vMHgwMEExDQoJaW50MzJfdCBtX2NsYW5fcmFua19vcmRlcjsgICAvLzB4MDBBNA0KCWludDY0X3QgbV9jbGFuX3JhbmtfZmxhZ3M7ICAgLy8weDAwQTgNCgljaGFyIHVua18wMEIwWzhdOyAgICAgICAgICAgIC8vMHgwMEIwDQp9Ow0KDQpjbGFzcyBDUGxheWVyR2FtZXJEYXRhTm9kZSA6IENTeW5jRGF0YU5vZGVJbmZyZXF1ZW50DQp7DQpwdWJsaWM6DQoJQ2xhbkRhdGEgbV9DYW5EYXRhOyAgICAgICAgICAgICAgIC8vMHgwMEMwDQoJYm9vbCBtX05lZWRDcmV3UmFua1N5c0ZsYWdzOyAgICAgIC8vMHgwMTc4DQoJYm9vbCBtX05lZWRDcmV3UmFua1RpdGxlOyAgICAgICAgIC8vMHgwMTc5DQoJY2hhciBtX0NyZXdSYW5rVGl0bGVbMjVdOyAgICAgICAgIC8vMHgwMTdBDQoJYm9vbCBtX0hhc1N0YXJ0ZWRUcmFuc2l0aW9uOyAgICAgIC8vMHgwMTkzDQoJYm9vbCBtX0hhc1RyYW5zaXRpb25JbmZvOyAgICAgICAgIC8vMHgwMTk0DQoJY2hhciBtX1RyYW5zaXRpb25JbmZvQnVmZmVyWzE2OV07IC8vMHgwMTk1DQoJaW50IG1fUGxheWVyUHJpdmlsZWdlRmxhZ3M7ICAgICAgIC8vMHgwMjQwDQoJdWludDMyX3QgbV9NYXRjaG1ha2luZ0dyb3VwOyAgICAgIC8vMHgwMjQ0DQoJYm9vbCBtX05lZWRNdXRlRGF0YTsgICAgICAgICAgICAgIC8vMHgwMjQ4DQoJaW50MzJfdCBtX011dGVDb3VudDsgICAgICAgICAgICAgIC8vMHgwMjRDDQoJaW50MzJfdCBtX011dGVUYWxrZXJzQ291bnQ7ICAgICAgIC8vMHgwMjUwDQoJdWludDMyX3QgbV91bms7ICAgICAgICAgICAgICAgICAgIC8vMHgwMjU0DQoJaW50MzJfdCBtX0FjY291bnRJZDsgICAgICAgICAgICAgIC8vMHgwMjU4DQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ1BsYXllckdhbWVyRGF0YU5vZGUpID09IDB4MjYwKTs=
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+struct ClanData
+{
+	int64_t m_clan_member_id;    //0x0000
+	int64_t m_clan_id;           //0x0008
+	int32_t m_clan_color;        //0x0010
+	int32_t m_clan_member_count; //0x0014
+	int32_t m_clan_created_time; //0x0018
+	bool m_is_system_clan;       //0x001C
+	bool m_is_clan_open;         //0x001D
+	char m_clan_name[25];        //0x001E
+	char m_clan_tag[5];          //0x0037
+	char m_clan_motto[65];       //0x003C
+	char pad_007D[3];            //0x007D
+	int64_t m_clan_id_2;         //0x0080
+	char m_clan_rank_name[25];   //0x0088
+	char pad_00A1[3];            //0x00A1
+	int32_t m_clan_rank_order;   //0x00A4
+	int64_t m_clan_rank_flags;   //0x00A8
+	char unk_00B0[8];            //0x00B0
+};
+
+class CPlayerGamerDataNode : CSyncDataNodeInfrequent
+{
+public:
+	ClanData m_CanData;               //0x00C0
+	bool m_NeedCrewRankSysFlags;      //0x0178
+	bool m_NeedCrewRankTitle;         //0x0179
+	char m_CrewRankTitle[25];         //0x017A
+	bool m_HasStartedTransition;      //0x0193
+	bool m_HasTransitionInfo;         //0x0194
+	char m_TransitionInfoBuffer[169]; //0x0195
+	int m_PlayerPrivilegeFlags;       //0x0240
+	uint32_t m_MatchmakingGroup;      //0x0244
+	bool m_NeedMuteData;              //0x0248
+	int32_t m_MuteCount;              //0x024C
+	int32_t m_MuteTalkersCount;       //0x0250
+	uint32_t m_unk;                   //0x0254
+	int32_t m_AccountId;              //0x0258
+};
+static_assert(sizeof(CPlayerGamerDataNode) == 0x260);

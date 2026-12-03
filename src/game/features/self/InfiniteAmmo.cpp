@@ -1,1 +1,24 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgSW5maW5pdGVBbW1vIDogcHVibGljIExvb3BlZENvbW1hbmQKCXsKCQl1c2luZyBMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCWlmIChTZWxmOjpHZXRQZWQoKSkKCQkJCVNlbGY6OkdldFBlZCgpLlNldEluZmluaXRlQW1tbyh0cnVlKTsKCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkRpc2FibGUoKSBvdmVycmlkZQoJCXsKCQkJaWYgKFNlbGY6OkdldFBlZCgpKQoJCQkJU2VsZjo6R2V0UGVkKCkuU2V0SW5maW5pdGVBbW1vKGZhbHNlKTsKCQl9Cgl9OwoKCXN0YXRpYyBJbmZpbml0ZUFtbW8gX0luZmluaXRlQW1tb3siaW5maW5pdGVhbW1vIiwgIuaXoOmZkOW8ueiNryIsICLkvaDmsLjov5zkuI3kvJrogJflsL3lvLnoja8ifTsKfQ==
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu::Features
+{
+	class InfiniteAmmo : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			if (Self::GetPed())
+				Self::GetPed().SetInfiniteAmmo(true);
+		}
+
+		virtual void OnDisable() override
+		{
+			if (Self::GetPed())
+				Self::GetPed().SetInfiniteAmmo(false);
+		}
+	};
+
+	static InfiniteAmmo _InfiniteAmmo{"infiniteammo", "无限弹药", "你永远不会耗尽弹药"};
+}

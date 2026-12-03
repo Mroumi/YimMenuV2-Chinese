@@ -1,1 +1,140 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiQmFzZUhvb2suaHBwIg0KI2luY2x1ZGUgImNvcmUvbWVtb3J5L1BvaW50ZXJDYWxjdWxhdG9yLmhwcCINCg0KI2luY2x1ZGUgPE1pbkhvb2suaD4NCiNpbmNsdWRlIDxzdHJpbmdfdmlldz4NCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgl0ZW1wbGF0ZTx0eXBlbmFtZSBUID0gaW50Kj4NCgljbGFzcyBEZXRvdXJIb29rIDogcHVibGljIEJhc2VIb29rDQoJew0KCXByaXZhdGU6DQoJCXZvaWQqIG1fVGFyZ2V0RnVuYzsNCgkJdm9pZCogbV9EZXRvdXJGdW5jOw0KCQl2b2lkKiBtX09yaWdpbmFsRnVuYzsNCg0KCXB1YmxpYzoNCgkJRGV0b3VySG9vayhjb25zdCBzdGQ6OnN0cmluZ192aWV3IG5hbWUsIHZvaWQqIHRhcmdldCwgVCBkZXRvdXIpOw0KCQl2aXJ0dWFsIH5EZXRvdXJIb29rKCk7DQoNCgkJYm9vbCBFbmFibGUoKTsNCgkJYm9vbCBEaXNhYmxlKCk7DQoNCgkJYm9vbCBFbmFibGVOb3coKTsNCgkJYm9vbCBEaXNhYmxlTm93KCk7DQoNCgkJVCBPcmlnaW5hbCgpIGNvbnN0Ow0KDQoJcHJpdmF0ZToNCgkJdm9pZCBPcHRpbWl6ZUhvb2soKTsNCgl9Ow0KDQoJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCglpbmxpbmUgRGV0b3VySG9vazxUPjo6RGV0b3VySG9vayhjb25zdCBzdGQ6OnN0cmluZ192aWV3IG5hbWUsIHZvaWQqIHRhcmdldCwgVCBkZXRvdXIpIDoNCgkgICAgQmFzZUhvb2sobmFtZSksDQoJICAgIG1fVGFyZ2V0RnVuYyh0YXJnZXQpLA0KCSAgICBtX0RldG91ckZ1bmMocmVpbnRlcnByZXRfY2FzdDx2b2lkKj4oZGV0b3VyKSksDQoJICAgIG1fT3JpZ2luYWxGdW5jKG51bGxwdHIpDQoJew0KCQlPcHRpbWl6ZUhvb2soKTsNCg0KCQlpZiAoY29uc3QgYXV0byByZXN1bHQgPSBNSF9DcmVhdGVIb29rKG1fVGFyZ2V0RnVuYywgbV9EZXRvdXJGdW5jLCAmbV9PcmlnaW5hbEZ1bmMpOyByZXN1bHQgIT0gTUhfT0spDQoJCXsNCgkJCUxPR0YoRkFUQUwsICJGYWlsZWQgdG8gY3JlYXRlIGhvb2sge30iLCBuYW1lKTsNCgkJCXRocm93IHN0ZDo6cnVudGltZV9lcnJvcigiRmFpbGVkIHRvIGNyZWF0ZSBob29rISIpOw0KCQl9DQoJfQ0KDQoJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCglpbmxpbmUgRGV0b3VySG9vazxUPjo6fkRldG91ckhvb2soKQ0KCXsNCgkJRGlzYWJsZU5vdygpOw0KCX0NCg0KCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJaW5saW5lIGJvb2wgRGV0b3VySG9vazxUPjo6RW5hYmxlKCkNCgl7DQoJCWlmIChtX0VuYWJsZWQpDQoJCQlyZXR1cm4gZmFsc2U7DQoNCgkJaWYgKGNvbnN0IGF1dG8gcmVzdWx0ID0gTUhfUXVldWVFbmFibGVIb29rKG1fVGFyZ2V0RnVuYyk7IHJlc3VsdCAhPSBNSF9PSykNCgkJew0KCQkJdGhyb3cgc3RkOjpydW50aW1lX2Vycm9yKCJGYWlsZWQgdG8gcXVldWUgaG9vayB0byBiZSBlbmFibGVkLiIpOw0KDQoJCQlyZXR1cm4gZmFsc2U7DQoJCX0NCg0KCQltX0VuYWJsZWQgPSB0cnVlOw0KCQlyZXR1cm4gdHJ1ZTsNCgl9DQoNCgl0ZW1wbGF0ZTx0eXBlbmFtZSBUPg0KCWlubGluZSBib29sIERldG91ckhvb2s8VD46OkRpc2FibGUoKQ0KCXsNCgkJaWYgKCFtX0VuYWJsZWQpDQoJCQlyZXR1cm4gZmFsc2U7DQoNCgkJaWYgKGNvbnN0IGF1dG8gcmVzdWx0ID0gTUhfUXVldWVEaXNhYmxlSG9vayhtX1RhcmdldEZ1bmMpOyByZXN1bHQgIT0gTUhfT0spDQoJCXsNCgkJCXRocm93IHN0ZDo6cnVudGltZV9lcnJvcigiRmFpbGVkIHRvIHF1ZXVlIGhvb2sgdG8gYmUgZGlzYWJsZS4iKTsNCg0KCQkJcmV0dXJuIGZhbHNlOw0KCQl9DQoNCgkJbV9FbmFibGVkID0gZmFsc2U7DQoJCXJldHVybiB0cnVlOw0KCX0NCg0KCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJaW5saW5lIGJvb2wgRGV0b3VySG9vazxUPjo6RW5hYmxlTm93KCkNCgl7DQoJCWlmIChtX0VuYWJsZWQpDQoJCQlyZXR1cm4gZmFsc2U7DQoNCgkJaWYgKGNvbnN0IGF1dG8gcmVzdWx0ID0gTUhfRW5hYmxlSG9vayhtX1RhcmdldEZ1bmMpOyByZXN1bHQgIT0gTUhfT0spDQoJCXsNCgkJCXRocm93IHN0ZDo6cnVudGltZV9lcnJvcigiRmFpbGVkIHRvIGVuYWJsZSBob29rIHJpZ2h0IG5vdy4iKTsNCg0KCQkJcmV0dXJuIGZhbHNlOw0KCQl9DQoNCgkJbV9FbmFibGVkID0gdHJ1ZTsNCgkJcmV0dXJuIHRydWU7DQoJfQ0KDQoJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCglpbmxpbmUgYm9vbCBEZXRvdXJIb29rPFQ+OjpEaXNhYmxlTm93KCkNCgl7DQoJCWlmICghbV9FbmFibGVkKQ0KCQkJcmV0dXJuIGZhbHNlOw0KDQoJCWlmIChjb25zdCBhdXRvIHJlc3VsdCA9IE1IX0Rpc2FibGVIb29rKG1fVGFyZ2V0RnVuYyk7IHJlc3VsdCAhPSBNSF9PSykNCgkJew0KCQkJdGhyb3cgc3RkOjpydW50aW1lX2Vycm9yKCJGYWlsZWQgdG8gZGlzYWJsZSBob29rIHJpZ2h0IG5vdy4iKTsNCg0KCQkJcmV0dXJuIGZhbHNlOw0KCQl9DQoNCgkJbV9FbmFibGVkID0gZmFsc2U7DQoJCXJldHVybiB0cnVlOw0KCX0NCg0KCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJaW5saW5lIFQgRGV0b3VySG9vazxUPjo6T3JpZ2luYWwoKSBjb25zdA0KCXsNCgkJcmV0dXJuIHJlaW50ZXJwcmV0X2Nhc3Q8VD4obV9PcmlnaW5hbEZ1bmMpOw0KCX0NCg0KCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJaW5saW5lIHZvaWQgRGV0b3VySG9vazxUPjo6T3B0aW1pemVIb29rKCkNCgl7DQoJCWF1dG8gcHRyID0gUG9pbnRlckNhbGN1bGF0b3IobV9UYXJnZXRGdW5jKTsNCgkJd2hpbGUgKHB0ci5BczxzdGQ6OnVpbnQ4X3QmPigpID09IDB4RTkpDQoJCXsNCgkJCXB0ciA9IHB0ci5BZGQoMSkuUmlwKCk7DQoJCX0NCgkJbV9UYXJnZXRGdW5jID0gcHRyLkFzPHZvaWQqPigpOw0KCX0NCn0=
+#pragma once
+#include "BaseHook.hpp"
+#include "core/memory/PointerCalculator.hpp"
+
+#include <MinHook.h>
+#include <string_view>
+
+namespace YimMenu
+{
+	template<typename T = int*>
+	class DetourHook : public BaseHook
+	{
+	private:
+		void* m_TargetFunc;
+		void* m_DetourFunc;
+		void* m_OriginalFunc;
+
+	public:
+		DetourHook(const std::string_view name, void* target, T detour);
+		virtual ~DetourHook();
+
+		bool Enable();
+		bool Disable();
+
+		bool EnableNow();
+		bool DisableNow();
+
+		T Original() const;
+
+	private:
+		void OptimizeHook();
+	};
+
+	template<typename T>
+	inline DetourHook<T>::DetourHook(const std::string_view name, void* target, T detour) :
+	    BaseHook(name),
+	    m_TargetFunc(target),
+	    m_DetourFunc(reinterpret_cast<void*>(detour)),
+	    m_OriginalFunc(nullptr)
+	{
+		OptimizeHook();
+
+		if (const auto result = MH_CreateHook(m_TargetFunc, m_DetourFunc, &m_OriginalFunc); result != MH_OK)
+		{
+			LOGF(FATAL, "Failed to create hook {}", name);
+			throw std::runtime_error("Failed to create hook!");
+		}
+	}
+
+	template<typename T>
+	inline DetourHook<T>::~DetourHook()
+	{
+		DisableNow();
+	}
+
+	template<typename T>
+	inline bool DetourHook<T>::Enable()
+	{
+		if (m_Enabled)
+			return false;
+
+		if (const auto result = MH_QueueEnableHook(m_TargetFunc); result != MH_OK)
+		{
+			throw std::runtime_error("Failed to queue hook to be enabled.");
+
+			return false;
+		}
+
+		m_Enabled = true;
+		return true;
+	}
+
+	template<typename T>
+	inline bool DetourHook<T>::Disable()
+	{
+		if (!m_Enabled)
+			return false;
+
+		if (const auto result = MH_QueueDisableHook(m_TargetFunc); result != MH_OK)
+		{
+			throw std::runtime_error("Failed to queue hook to be disable.");
+
+			return false;
+		}
+
+		m_Enabled = false;
+		return true;
+	}
+
+	template<typename T>
+	inline bool DetourHook<T>::EnableNow()
+	{
+		if (m_Enabled)
+			return false;
+
+		if (const auto result = MH_EnableHook(m_TargetFunc); result != MH_OK)
+		{
+			throw std::runtime_error("Failed to enable hook right now.");
+
+			return false;
+		}
+
+		m_Enabled = true;
+		return true;
+	}
+
+	template<typename T>
+	inline bool DetourHook<T>::DisableNow()
+	{
+		if (!m_Enabled)
+			return false;
+
+		if (const auto result = MH_DisableHook(m_TargetFunc); result != MH_OK)
+		{
+			throw std::runtime_error("Failed to disable hook right now.");
+
+			return false;
+		}
+
+		m_Enabled = false;
+		return true;
+	}
+
+	template<typename T>
+	inline T DetourHook<T>::Original() const
+	{
+		return reinterpret_cast<T>(m_OriginalFunc);
+	}
+
+	template<typename T>
+	inline void DetourHook<T>::OptimizeHook()
+	{
+		auto ptr = PointerCalculator(m_TargetFunc);
+		while (ptr.As<std::uint8_t&>() == 0xE9)
+		{
+			ptr = ptr.Add(1).Rip();
+		}
+		m_TargetFunc = ptr.As<void*>();
+	}
+}

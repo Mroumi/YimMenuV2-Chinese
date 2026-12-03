@@ -1,1 +1,20 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlICJybEdhbWVySW5mb0Jhc2UuaHBwIg0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCWNsYXNzIHJsR2FtZXJJbmZvIDogcHVibGljIHJsR2FtZXJJbmZvQmFzZQ0KCXsNCglwdWJsaWM6DQoJCXVpbnQ2NF90IG1fSG9zdFRva2VuOyAvLyAweEMwDQoNCgkJdW5pb24gew0KCQkJcmxHYW1lckhhbmRsZSBtX0dhbWVySGFuZGxlMjsNCgkJCXVpbnQzMl90IG1fUGVlcklkMjsgLy8gbm90IGZvdW5kIGluIGFsbCBpbnN0YW5jZXMgKFRPRE8gSSBkb24ndCB0aGluayBpdCdzIGZvdW5kIGF0IGFsbCBhbnltb3JlKQ0KCQl9OyAvLyAweEM4DQoJCXVpbnQzMl90IG1fUk9TUHJpdmlsZWdlOyAvLyAweEQ4DQoJCWNoYXIgbV9uYW1lWzE3XTsgICAgICAgICAvLyAweERDDQoJfTsNCglzdGF0aWNfYXNzZXJ0KHNpemVvZihybEdhbWVySW5mbykgPT0gMHhGMCk7DQp9
+#pragma once
+
+#include "rlGamerInfoBase.hpp"
+
+namespace rage
+{
+	class rlGamerInfo : public rlGamerInfoBase
+	{
+	public:
+		uint64_t m_HostToken; // 0xC0
+
+		union {
+			rlGamerHandle m_GamerHandle2;
+			uint32_t m_PeerId2; // not found in all instances (TODO I don't think it's found at all anymore)
+		}; // 0xC8
+		uint32_t m_ROSPrivilege; // 0xD8
+		char m_name[17];         // 0xDC
+	};
+	static_assert(sizeof(rlGamerInfo) == 0xF0);
+}

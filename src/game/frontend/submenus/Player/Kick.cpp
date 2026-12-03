@@ -1,1 +1,23 @@
-77u/I2luY2x1ZGUgIlRveGljLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpTdWJtZW51cwp7CglzdGQ6OnNoYXJlZF9wdHI8Q2F0ZWdvcnk+IEJ1aWxkS2lja01lbnUoKQoJewoJCWF1dG8gbWVudSA9IHN0ZDo6bWFrZV9zaGFyZWQ8Q2F0ZWdvcnk+KCLouKLlh7oiKTsKCgkJYXV0byBraWNrcyA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLouKLlh7oiKTsKCQlraWNrcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPFBsYXllckNvbW1hbmRJdGVtPigiaGtpY2siX0opKTsKCQlraWNrcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPFBsYXllckNvbW1hbmRJdGVtPigic2hraWNrIl9KKSk7CgkJa2lja3MtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxQbGF5ZXJDb21tYW5kSXRlbT4oImVuZGtpY2siX0opKTsKCQlraWNrcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPFBsYXllckNvbW1hbmRJdGVtPigibmZraWNrIl9KKSk7CgoJCWF1dG8gb3RoZXIgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi5YW25LuWIik7CgkJb3RoZXItPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxQbGF5ZXJDb21tYW5kSXRlbT4oImJsYWNrc2NyZWVuIl9KKSk7CgoJCW1lbnUtPkFkZEl0ZW0oa2lja3MpOwoJCW1lbnUtPkFkZEl0ZW0ob3RoZXIpOwoKCQlyZXR1cm4gbWVudTsKCX0KfQ==
+﻿#include "Toxic.hpp"
+
+namespace YimMenu::Submenus
+{
+	std::shared_ptr<Category> BuildKickMenu()
+	{
+		auto menu = std::make_shared<Category>("踢出");
+
+		auto kicks = std::make_shared<Group>("踢出");
+		kicks->AddItem(std::make_shared<PlayerCommandItem>("hkick"_J));
+		kicks->AddItem(std::make_shared<PlayerCommandItem>("shkick"_J));
+		kicks->AddItem(std::make_shared<PlayerCommandItem>("endkick"_J));
+		kicks->AddItem(std::make_shared<PlayerCommandItem>("nfkick"_J));
+
+		auto other = std::make_shared<Group>("其他");
+		other->AddItem(std::make_shared<PlayerCommandItem>("blackscreen"_J));
+
+		menu->AddItem(kicks);
+		menu->AddItem(other);
+
+		return menu;
+	}
+}

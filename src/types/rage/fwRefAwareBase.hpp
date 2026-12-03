@@ -1,1 +1,14 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlICJkYXRCYXNlLmhwcCINCiNpbmNsdWRlICJmd1JlZkF3YXJlQmFzZUltcGwuaHBwIg0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KDQoJY2xhc3MgZndSZWZBd2FyZUJhc2UgOiBwdWJsaWMgZndSZWZBd2FyZUJhc2VJbXBsPGRhdEJhc2U+DQoJew0KCX07DQoJc3RhdGljX2Fzc2VydChzaXplb2YoZndSZWZBd2FyZUJhc2UpID09IDB4MTApOw0KDQp9
+#pragma once
+
+#include "datBase.hpp"
+#include "fwRefAwareBaseImpl.hpp"
+
+namespace rage
+{
+
+	class fwRefAwareBase : public fwRefAwareBaseImpl<datBase>
+	{
+	};
+	static_assert(sizeof(fwRefAwareBase) == 0x10);
+
+}

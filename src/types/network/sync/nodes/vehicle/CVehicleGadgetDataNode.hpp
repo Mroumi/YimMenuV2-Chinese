@@ -1,1 +1,33 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQojaW5jbHVkZSAidHlwZXMvcmFnZS92ZWN0b3IuaHBwIg0KDQojaW5jbHVkZSA8Y3N0ZGludD4NCg0KZW51bSBlVmVoaWNsZUdhZGdldFR5cGUgOiB1aW50MzJfdA0Kew0KCUZPUktTLA0KCVNFQVJDSF9MSUdIVCwNCglQSUNLX1VQX1JPUEVfV0lUSF9IT09LLA0KCVBJQ0tfVVBfUk9QRV9XSVRIX01BR05FVCwNCglESUdHRVJfQVJNLA0KCUhBTkRMRVJfRlJBTUUsDQoJQk9NQl9CQVksDQp9Ow0KDQpzdHJ1Y3QgQ1ZlaGljbGVHYWRnZXREYXRhDQp7DQoJZVZlaGljbGVHYWRnZXRUeXBlIG1fVHlwZTsgLy8weDAwMDANCgl1aW50OF90IG1fRGF0YVs5NV07ICAgICAgICAvLzB4MDAwNA0KfTsgLy9TaXplOiAweDY0DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDVmVoaWNsZUdhZGdldERhdGEpID09IDB4NjQpOw0KDQpjbGFzcyBDVmVoaWNsZUdhZGdldERhdGFOb2RlIDogQ1N5bmNEYXRhTm9kZUZyZXF1ZW50DQp7DQpwdWJsaWM6DQoJQ1ZlaGljbGVHYWRnZXREYXRhIG1fR2FkZ2V0RGF0YVsyXTsgLy8weDAwQzANCglyYWdlOjpmdmVjdG9yMyBtX1BhcmVudE9mZnNldDsgICAgICAvLzB4MDE5MA0KCXVpbnQzMl90IG1fR2FkZ2V0Q291bnQ7ICAgICAgICAgICAgIC8vMHgwMUEwDQoJYm9vbCBtX0hhc1BhcmVudE9mZnNldDsgICAgICAgICAgICAgLy8weDAxQTQNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDVmVoaWNsZUdhZGdldERhdGFOb2RlKSA9PSAweDFCMCk7
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+#include "types/rage/vector.hpp"
+
+#include <cstdint>
+
+enum eVehicleGadgetType : uint32_t
+{
+	FORKS,
+	SEARCH_LIGHT,
+	PICK_UP_ROPE_WITH_HOOK,
+	PICK_UP_ROPE_WITH_MAGNET,
+	DIGGER_ARM,
+	HANDLER_FRAME,
+	BOMB_BAY,
+};
+
+struct CVehicleGadgetData
+{
+	eVehicleGadgetType m_Type; //0x0000
+	uint8_t m_Data[95];        //0x0004
+}; //Size: 0x64
+static_assert(sizeof(CVehicleGadgetData) == 0x64);
+
+class CVehicleGadgetDataNode : CSyncDataNodeFrequent
+{
+public:
+	CVehicleGadgetData m_GadgetData[2]; //0x00C0
+	rage::fvector3 m_ParentOffset;      //0x0190
+	uint32_t m_GadgetCount;             //0x01A0
+	bool m_HasParentOffset;             //0x01A4
+};
+static_assert(sizeof(CVehicleGadgetDataNode) == 0x1B0);

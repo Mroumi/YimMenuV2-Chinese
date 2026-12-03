@@ -1,1 +1,88 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS9tZW1vcnkvUG9pbnRlckNhbGN1bGF0b3IuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCWNsYXNzIENhbGxIb29rTWVtb3J5DQoJew0KCQlzdGF0aWMgQ2FsbEhvb2tNZW1vcnkmIEdldEluc3RhbmNlKCkNCgkJew0KCQkJc3RhdGljIENhbGxIb29rTWVtb3J5IGluc3RhbmNlOw0KCQkJcmV0dXJuIGluc3RhbmNlOw0KCQl9DQoNCgkJdm9pZCogQWxsb2NhdGVKdW1wU2VxdWVuY2VJbXBsKHZvaWQqIGZ1bmMpOw0KCQl2b2lkIERlc3Ryb3lJbXBsKCk7DQoNCgkJUG9pbnRlckNhbGN1bGF0b3IgbV9NZW1vcnk7DQoJCWludCBtX09mZnNldDsNCg0KCXB1YmxpYzoNCgkJQ2FsbEhvb2tNZW1vcnkoKTsNCg0KCQlzdGF0aWMgdm9pZCogQWxsb2NhdGVKdW1wU2VxdWVuY2Uodm9pZCogZnVuYykNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkuQWxsb2NhdGVKdW1wU2VxdWVuY2VJbXBsKGZ1bmMpOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgRGVzdHJveSgpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuRGVzdHJveUltcGwoKTsNCgkJfQ0KCX07DQoNCgljbGFzcyBDYWxsU2l0ZUhvb2sNCgl7DQoJcHVibGljOg0KCQljbGFzcyBIb29rDQoJCXsNCgkJCUhvb2soSG9vayYmIHRoYXQpID0gZGVsZXRlOw0KCQkJSG9vayYgb3BlcmF0b3I9KEhvb2smJiB0aGF0KSA9IGRlbGV0ZTsNCgkJCUhvb2soSG9vayBjb25zdCYpID0gZGVsZXRlOw0KCQkJSG9vayYgb3BlcmF0b3I9KEhvb2sgY29uc3QmKSA9IGRlbGV0ZTsNCg0KCQkJdm9pZCogbV9Mb2NhdGlvbjsNCgkJCXZvaWQqIG1fSG9vazsNCgkJCXVpbnQ4X3QgbV9QYXRjaGVkQnl0ZXNbNV07DQoJCQl1aW50OF90IG1fT3JpZ2luYWxCeXRlc1s1XTsNCgkJCXZvaWQqIG1fT3JpZ2luYWxGdW5jdGlvbjsNCgkJCWJvb2wgbV9FbmFibGVkOw0KDQoJCXB1YmxpYzoNCgkJCUhvb2sodm9pZCogbG9jYXRpb24sIHZvaWQqIGhvb2spOw0KDQoJCQl2b2lkIEVuYWJsZSgpOw0KCQkJdm9pZCBEaXNhYmxlKCk7DQoNCgkJCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJCQlUIEdldE9yaWdpbmFsKCkNCgkJCXsNCgkJCQlyZXR1cm4gcmVpbnRlcnByZXRfY2FzdDxUPihtX09yaWdpbmFsRnVuY3Rpb24pOw0KCQkJfQ0KCQl9Ow0KDQoJCXN0YXRpYyBzdGQ6OnNoYXJlZF9wdHI8SG9vaz4gQWRkSG9vayh2b2lkKiBsb2NhdGlvbiwgdm9pZCogaG9vaykNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkuQWRkSG9va0ltcGwobG9jYXRpb24sIGhvb2spOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgRGVzdHJveSgpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuRGVzdHJveUltcGwoKTsNCgkJfQ0KDQoJcHJpdmF0ZToNCgkJc3RhdGljIENhbGxTaXRlSG9vayYgR2V0SW5zdGFuY2UoKQ0KCQl7DQoJCQlzdGF0aWMgQ2FsbFNpdGVIb29rIEluc3RhbmNlOw0KCQkJcmV0dXJuIEluc3RhbmNlOw0KCQl9DQoNCgkJc3RkOjpzaGFyZWRfcHRyPEhvb2s+IEFkZEhvb2tJbXBsKHZvaWQqIGxvY2F0aW9uLCB2b2lkKiBob29rKTsNCgkJdm9pZCBEZXN0cm95SW1wbCgpOw0KDQoJCXN0YXRpYyBpbmxpbmUgc3RkOjp2ZWN0b3I8c3RkOjpzaGFyZWRfcHRyPEhvb2s+PiBtX0hvb2tzOw0KCX07DQoNCgl1c2luZyBDYWxsSG9vayA9IHN0ZDo6c2hhcmVkX3B0cjxDYWxsU2l0ZUhvb2s6Okhvb2s+Ow0KfQ==
+#pragma once
+#include "core/memory/PointerCalculator.hpp"
+
+namespace YimMenu
+{
+	class CallHookMemory
+	{
+		static CallHookMemory& GetInstance()
+		{
+			static CallHookMemory instance;
+			return instance;
+		}
+
+		void* AllocateJumpSequenceImpl(void* func);
+		void DestroyImpl();
+
+		PointerCalculator m_Memory;
+		int m_Offset;
+
+	public:
+		CallHookMemory();
+
+		static void* AllocateJumpSequence(void* func)
+		{
+			return GetInstance().AllocateJumpSequenceImpl(func);
+		}
+
+		static void Destroy()
+		{
+			GetInstance().DestroyImpl();
+		}
+	};
+
+	class CallSiteHook
+	{
+	public:
+		class Hook
+		{
+			Hook(Hook&& that) = delete;
+			Hook& operator=(Hook&& that) = delete;
+			Hook(Hook const&) = delete;
+			Hook& operator=(Hook const&) = delete;
+
+			void* m_Location;
+			void* m_Hook;
+			uint8_t m_PatchedBytes[5];
+			uint8_t m_OriginalBytes[5];
+			void* m_OriginalFunction;
+			bool m_Enabled;
+
+		public:
+			Hook(void* location, void* hook);
+
+			void Enable();
+			void Disable();
+
+			template<typename T>
+			T GetOriginal()
+			{
+				return reinterpret_cast<T>(m_OriginalFunction);
+			}
+		};
+
+		static std::shared_ptr<Hook> AddHook(void* location, void* hook)
+		{
+			return GetInstance().AddHookImpl(location, hook);
+		}
+
+		static void Destroy()
+		{
+			GetInstance().DestroyImpl();
+		}
+
+	private:
+		static CallSiteHook& GetInstance()
+		{
+			static CallSiteHook Instance;
+			return Instance;
+		}
+
+		std::shared_ptr<Hook> AddHookImpl(void* location, void* hook);
+		void DestroyImpl();
+
+		static inline std::vector<std::shared_ptr<Hook>> m_Hooks;
+	};
+
+	using CallHook = std::shared_ptr<CallSiteHook::Hook>;
+}

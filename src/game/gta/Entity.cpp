@@ -1,1 +1,531 @@
-I2luY2x1ZGUgIkVudGl0eS5ocHAiDQoNCiNpbmNsdWRlICJOYXRpdmVzLmhwcCINCiNpbmNsdWRlICJjb3JlL3V0aWwvSm9hYXQuaHBwIg0KI2luY2x1ZGUgImNvcmUvYmFja2VuZC9TY3JpcHRNZ3IuaHBwIg0KI2luY2x1ZGUgImdhbWUvcG9pbnRlcnMvUG9pbnRlcnMuaHBwIg0KI2luY2x1ZGUgInR5cGVzL3JhZ2UvdGxzQ29udGV4dC5ocHAiDQojaW5jbHVkZSAidHlwZXMvZW50aXR5L0NEeW5hbWljRW50aXR5LmhwcCINCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL25ldE9iamVjdC5ocHAiDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9DTmV0d29ya1BsYXllck1nci5ocHAiDQojaW5jbHVkZSAiZ2FtZS9ndGEvU2NyaXB0cy5ocHAiDQojaW5jbHVkZSAidHlwZXMvcGVkL0NQZWRGYWN0b3J5LmhwcCINCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL25ldE9iamVjdE1nckJhc2UuaHBwIg0KI2luY2x1ZGUgImdhbWUvYmFja2VuZC9TZWxmLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9QYWNrZXQuaHBwIg0KDQpuYW1lc3BhY2UNCnsNCglpbnQgR2V0TmV4dFRva2VuVmFsdWUoaW50IHByZXZfdG9rZW4pDQoJew0KCQlmb3IgKGludCBpID0gMDsgaSA8IDB4MUY7IGkrKykNCgkJew0KCQkJaWYgKChpIDw8IDI3KSAtIChwcmV2X3Rva2VuIDw8IDI3KSA+IDApDQoJCQkJcmV0dXJuIGk7DQoJCX0NCg0KCQlyZXR1cm4gMDsNCgl9DQp9DQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJdm9pZCBFbnRpdHk6OlBvcHVsYXRlUG9pbnRlcigpDQoJew0KCQltX1BvaW50ZXIgPSBQb2ludGVycy5IYW5kbGVUb1B0cihtX0hhbmRsZSk7DQoJfQ0KDQoJdm9pZCBFbnRpdHk6OlBvcHVsYXRlSGFuZGxlKCkNCgl7DQoJCWlmIChtX1BvaW50ZXIpDQoJCQltX0hhbmRsZSA9IFBvaW50ZXJzLlB0clRvSGFuZGxlKG1fUG9pbnRlcik7DQoJfQ0KDQoJdm9pZCBFbnRpdHk6OkFzc2VydFZhbGlkKHN0ZDo6c3RyaW5nX3ZpZXcgZnVuY3Rpb25fbmFtZSkNCgl7DQoJCWlmICghSXNWYWxpZCgpKQ0KCQl7DQoJCQlMT0coV0FSTklORykgPDwgIklzVmFsaWQoKSBhc3NlcnRpb24gZmFpbGVkIGZvciAiIDw8IGZ1bmN0aW9uX25hbWU7DQoJCX0NCgl9DQoNCgl2b2lkIEVudGl0eTo6QXNzZXJ0Q29udHJvbChzdGQ6OnN0cmluZ192aWV3IGZ1bmN0aW9uX25hbWUpDQoJew0KCQlpZiAoIUlzVmFsaWQoKSkNCgkJCXJldHVybjsNCg0KCQlpZiAoIUhhc0NvbnRyb2woKSkNCgkJew0KCQkJTE9HKFdBUk5JTkcpIDw8ICJIYXNDb250cm9sKCkgYXNzZXJ0aW9uIGZhaWxlZCBmb3IgIiA8PCBmdW5jdGlvbl9uYW1lOw0KCQl9DQoJfQ0KDQoJdm9pZCBFbnRpdHk6OkFzc2VydFNjcmlwdENvbnRleHQoc3RkOjpzdHJpbmdfdmlldyBmdW5jdGlvbl9uYW1lKQ0KCXsNCgkJaWYgKCFyYWdlOjp0bHNDb250ZXh0OjpHZXQoKS0+bV9TY3JpcHRUaHJlYWRBY3RpdmUpDQoJCXsNCgkJCUxPRyhXQVJOSU5HKSA8PCAiU2NyaXB0IHRocmVhZCBub3QgYWN0aXZlIGZvciAiIDw8IGZ1bmN0aW9uX25hbWU7DQoJCX0NCgl9DQoNCglib29sIEVudGl0eTo6SXNWYWxpZCgpDQoJew0KCQlpZiAobV9IYW5kbGUpDQoJCQlyZXR1cm4gRU5USVRZOjpET0VTX0VOVElUWV9FWElTVChtX0hhbmRsZSk7DQoNCgkJaWYgKG1fUG9pbnRlcikNCgkJew0KCQkJcmV0dXJuIFBvaW50ZXJzLlB0clRvSGFuZGxlKG1fUG9pbnRlcikgIT0gMDsNCgkJfQ0KDQoJCXJldHVybiBmYWxzZTsNCgl9DQoNCglib29sIEVudGl0eTo6SXNQZWQoKQ0KCXsNCgkJRU5USVRZX0FTU0VSVF9WQUxJRCgpOw0KDQoJCWlmIChhdXRvIHB0ciA9IEdldFBvaW50ZXI8cmFnZTo6ZndFbnRpdHkqPigpKQ0KCQkJcmV0dXJuIHB0ci0+SXNQZWQoKTsNCgkJcmV0dXJuIGZhbHNlOw0KCX0NCg0KCWJvb2wgRW50aXR5OjpJc1ZlaGljbGUoKQ0KCXsNCgkJRU5USVRZX0FTU0VSVF9WQUxJRCgpOw0KDQoJCWlmIChhdXRvIHB0ciA9IEdldFBvaW50ZXI8cmFnZTo6ZndFbnRpdHkqPigpKQ0KCQkJcmV0dXJuIHB0ci0+SXNWZWhpY2xlKCk7DQoJCXJldHVybiBmYWxzZTsNCgl9DQoNCglib29sIEVudGl0eTo6SXNPYmplY3QoKQ0KCXsNCgkJRU5USVRZX0FTU0VSVF9WQUxJRCgpOw0KDQoJCWlmIChhdXRvIHB0ciA9IEdldFBvaW50ZXI8cmFnZTo6ZndFbnRpdHkqPigpKQ0KCQkJcmV0dXJuIHB0ci0+SXNPYmplY3QoKTsNCgkJcmV0dXJuIGZhbHNlOw0KCX0NCg0KCWJvb2wgRW50aXR5OjpJc1BsYXllcigpDQoJew0KCQlFTlRJVFlfQVNTRVJUX1ZBTElEKCk7DQoJCXJldHVybiBQRUQ6OklTX1BFRF9BX1BMQVlFUihHZXRIYW5kbGUoKSk7DQoJfQ0KDQoNCglib29sIEVudGl0eTo6SXNNaXNzaW9uRW50aXR5KCkNCgl7DQoJCUVOVElUWV9BU1NFUlRfVkFMSUQoKTsNCgkJcmV0dXJuIEVOVElUWTo6SVNfRU5USVRZX0FfTUlTU0lPTl9FTlRJVFkoR2V0SGFuZGxlKCkpOyAvLyBUT0RPOiBkZXRlY3QgbW9yZSBtaXNzaW9uIHN0YXRlcw0KCX0NCg0KCUhhc2ggRW50aXR5OjpHZXRNb2RlbCgpDQoJew0KCQlFTlRJVFlfQVNTRVJUX1ZBTElEKCk7DQoJCXJldHVybiBFTlRJVFk6OkdFVF9FTlRJVFlfTU9ERUwoR2V0SGFuZGxlKCkpOw0KCX0NCg0KCXJhZ2U6OmZ2ZWN0b3IzIEVudGl0eTo6R2V0UG9zaXRpb24oKQ0KCXsNCgkJRU5USVRZX0FTU0VSVF9WQUxJRCgpOw0KCQlpZiAoIW1fSGFuZGxlICYmIG1fUG9pbnRlcikNCgkJCXJldHVybiAqcmVpbnRlcnByZXRfY2FzdDxyYWdlOjpmdmVjdG9yMyo+KCZHZXRQb2ludGVyPHJhZ2U6OmZ3RW50aXR5Kj4oKS0+bV9UcmFuc2Zvcm0ucm93c1szXSk7DQoJCXJldHVybiBFTlRJVFk6OkdFVF9FTlRJVFlfQ09PUkRTKEdldEhhbmRsZSgpLCBmYWxzZSk7DQoJfQ0KDQoJdm9pZCBFbnRpdHk6OlNldFBvc2l0aW9uKHJhZ2U6OmZ2ZWN0b3IzIHBvc2l0aW9uKQ0KCXsNCgkJRU5USVRZX0FTU0VSVF9WQUxJRCgpOw0KCQlFTlRJVFlfQVNTRVJUX0NPTlRST0woKTsNCgkJRU5USVRZX0FTU0VSVF9TQ1JJUFRfQ09OVEVYVCgpOw0KCQlFTlRJVFk6OlNFVF9FTlRJVFlfQ09PUkRTX05PX09GRlNFVChHZXRIYW5kbGUoKSwgcG9zaXRpb24ueCwgcG9zaXRpb24ueSwgcG9zaXRpb24ueiwgdHJ1ZSwgdHJ1ZSwgdHJ1ZSk7DQoJfQ0KDQoJcmFnZTo6ZnZlY3RvcjMgRW50aXR5OjpHZXRSb3RhdGlvbihpbnQgb3JkZXIpDQoJew0KCQlFTlRJVFlfQVNTRVJUX1ZBTElEKCk7DQoJCXJldHVybiBFTlRJVFk6OkdFVF9FTlRJVFlfUk9UQVRJT04oR2V0SGFuZGxlKCksIG9yZGVyKTsNCgl9DQoNCgl2b2lkIEVudGl0eTo6U2V0Um90YXRpb24ocmFnZTo6ZnZlY3RvcjMgcm90YXRpb24sIGludCBvcmRlcikNCgl7DQoJCUVOVElUWV9BU1NFUlRfVkFMSUQoKTsNCgkJRU5USVRZX0FTU0VSVF9DT05UUk9MKCk7DQoJCUVOVElUWTo6U0VUX0VOVElUWV9ST1RBVElPTihHZXRIYW5kbGUoKSwgcm90YXRpb24ueCwgcm90YXRpb24ueSwgcm90YXRpb24ueiwgb3JkZXIsIGZhbHNlKTsNCgl9DQoNCglyYWdlOjpmdmVjdG9yMyBFbnRpdHk6OkdldFZlbG9jaXR5KCkNCgl7DQoJCUVOVElUWV9BU1NFUlRfVkFMSUQoKTsNCgkJcmV0dXJuIEVOVElUWTo6R0VUX0VOVElUWV9WRUxPQ0lUWShHZXRIYW5kbGUoKSk7DQoJfQ0KDQoJdm9pZCBFbnRpdHk6OlNldFZlbG9jaXR5KHJhZ2U6OmZ2ZWN0b3IzIHZlbCkNCgl7DQoJCUVOVElUWV9BU1NFUlRfVkFMSUQoKTsNCgkJRU5USVRZX0FTU0VSVF9DT05UUk9MKCk7DQoJCUVOVElUWTo6U0VUX0VOVElUWV9WRUxPQ0lUWShHZXRIYW5kbGUoKSwgdmVsLngsIHZlbC55LCB2ZWwueik7DQoJfQ0KDQoJZmxvYXQgRW50aXR5OjpHZXRIZWFkaW5nKCkNCgl7DQoJCUVOVElUWV9BU1NFUlRfVkFMSUQoKTsNCgkJcmV0dXJuIEVOVElUWTo6R0VUX0VOVElUWV9IRUFESU5HKEdldEhhbmRsZSgpKTsNCgl9DQoNCgl2b2lkIEVudGl0eTo6U2V0SGVhZGluZyhmbG9hdCBoZWFkaW5nKQ0KCXsNCgkJRU5USVRZX0FTU0VSVF9WQUxJRCgpOw0KCQlFTlRJVFlfQVNTRVJUX0NPTlRST0woKTsNCgkJRU5USVRZOjpTRVRfRU5USVRZX0hFQURJTkcoR2V0SGFuZGxlKCksIGhlYWRpbmcpOw0KCX0NCg0KCWZsb2F0IEVudGl0eTo6R2V0U3BlZWQoKQ0KCXsNCgkJRU5USVRZX0FTU0VSVF9WQUxJRCgpOw0KCQlyZXR1cm4gRU5USVRZOjpHRVRfRU5USVRZX1NQRUVEKEdldEhhbmRsZSgpKTsNCgl9DQoNCgl2b2lkIEVudGl0eTo6U2V0Q29sbGlzaW9uKGJvb2wgZW5hYmxlZCkNCgl7DQoJCUVOVElUWV9BU1NFUlRfVkFMSUQoKTsNCgkJRU5USVRZX0FTU0VSVF9DT05UUk9MKCk7DQoJCUVOVElUWTo6U0VUX0VOVElUWV9DT0xMSVNJT04oR2V0SGFuZGxlKCksIGVuYWJsZWQsIHRydWUpOw0KCX0NCg0KCXZvaWQgRW50aXR5OjpTZXRGcm96ZW4oYm9vbCBlbmFibGVkKQ0KCXsNCgkJRU5USVRZX0FTU0VSVF9WQUxJRCgpOw0KCQlFTlRJVFlfQVNTRVJUX0NPTlRST0woKTsNCgkJRU5USVRZOjpGUkVFWkVfRU5USVRZX1BPU0lUSU9OKEdldEhhbmRsZSgpLCBlbmFibGVkKTsNCgl9DQoNCgl2b2lkIEVudGl0eTo6RGVsZXRlKCkNCgl7DQoJCUVOVElUWV9BU1NFUlRfVkFMSUQoKTsNCg0KCQlpZiAoIUlzVmFsaWQoKSkNCgkJCXJldHVybjsNCg0KCQlpZiAoSXNOZXR3b3JrZWQoKSkNCgkJew0KCQkJYXV0byBuZXQgPSBHZXRQb2ludGVyPENEeW5hbWljRW50aXR5Kj4oKS0+bV9OZXRPYmplY3Q7DQoJCQlEZWxldGVOZXR3b3JrKG5ldCk7DQoJCX0NCgkJZWxzZQ0KCQl7DQoJCQkvLyBUT0RPOiBjYWxsIGRlbGV0ZSBmdW5jdGlvbnMgZGlyZWN0bHkNCgkJCWlmICghRU5USVRZOjpJU19FTlRJVFlfQV9NSVNTSU9OX0VOVElUWShHZXRIYW5kbGUoKSkpDQoJCQkJRU5USVRZOjpTRVRfRU5USVRZX0FTX01JU1NJT05fRU5USVRZKEdldEhhbmRsZSgpLCB0cnVlLCB0cnVlKTsNCgkJCWF1dG8gaG5kID0gR2V0SGFuZGxlKCk7DQoJCQlFTlRJVFk6OkRFTEVURV9FTlRJVFkoJmhuZCk7DQoJCX0NCgl9DQoNCgl2b2lkIEVudGl0eTo6RGVsZXRlTmV0d29yayhzdGQ6OnVpbnQxNl90IG5ldHdvcmtfaWQsIHN0ZDo6dWludDMyX3Qgb3duZXJzaGlwX3Rva2VuLCBib29sIGxvY2FsLCBQbGF5ZXIqIGZvcl9wbGF5ZXIpDQoJew0KCQljaGFyIGJ1ZlsweDIwMF17fTsNCgkJcmFnZTo6ZGF0Qml0QnVmZmVyIHJlbW92ZV9idWYoYnVmLCBzaXplb2YoYnVmKSk7DQoJCWludCBtc2dzX3dyaXR0ZW4gPSAwOw0KDQoJCWlmIChvd25lcnNoaXBfdG9rZW4gPT0gLTEpDQoJCXsNCgkJCXJlbW92ZV9idWYuV3JpdGU8c3RkOjp1aW50MTZfdD4obmV0d29ya19pZCwgMTMpOw0KCQkJcmVtb3ZlX2J1Zi5Xcml0ZTxpbnQ+KEdldE5leHRUb2tlblZhbHVlKG93bmVyc2hpcF90b2tlbiksIDUpOw0KCQkJbXNnc193cml0dGVuKys7DQoJCX0NCgkJZWxzZQ0KCQl7DQoJCQkvLyB0cnkgYWxsIHRva2VucyBpZiB3ZSBkb24ndCBrbm93IGl0DQoJCQlmb3IgKGludCBpID0gMDsgaSA8IDB4MUY7IGkrKykNCgkJCXsNCgkJCQlyZW1vdmVfYnVmLldyaXRlPHN0ZDo6dWludDE2X3Q+KG5ldHdvcmtfaWQsIDEzKTsNCgkJCQlyZW1vdmVfYnVmLldyaXRlPGludD4oaSwgNSk7DQoJCQkJbXNnc193cml0dGVuKys7DQoJCQl9DQoJCX0NCg0KCQlQYWNrZXQgcGFjazsNCgkJcGFjay5Xcml0ZU1lc3NhZ2VIZWFkZXIocmFnZTo6bmV0TWVzc2FnZTo6VHlwZTo6UGFja2VkUmVsaWFibGVzKTsNCgkJcGFjay5HZXRCdWZmZXIoKS5Xcml0ZTxpbnQ+KDQsIDQpOyAvLyByZW1vdmUNCgkJcGFjay5HZXRCdWZmZXIoKS5Xcml0ZShtc2dzX3dyaXR0ZW4sIDUpOw0KCQlwYWNrLkdldEJ1ZmZlcigpLldyaXRlKHJlbW92ZV9idWYubV9CaXRzUmVhZCwgMTMpOw0KCQlwYWNrLkdldEJ1ZmZlcigpLldyaXRlQXJyYXkoYnVmLCByZW1vdmVfYnVmLm1fQml0c1JlYWQpOw0KDQoJCWlmIChmb3JfcGxheWVyKQ0KCQl7DQoJCQlpZiAoZm9yX3BsYXllci0+SXNWYWxpZCgpKQ0KCQkJCXBhY2suU2VuZChmb3JfcGxheWVyLT5HZXRNZXNzYWdlSWQoKSk7DQoJCX0NCgkJZWxzZQ0KCQl7DQoJCQlmb3IgKGludCBpID0gMDsgaSA8IDMyOyBpKyspDQoJCQkJaWYgKGF1dG8gcGxheWVyID0gKCpQb2ludGVycy5OZXR3b3JrUGxheWVyTWdyKS0+bV9QbGF5ZXJzW2ldOyBwbGF5ZXIgJiYgcGxheWVyLT5Jc1BoeXNpY2FsKCkgJiYgIXBsYXllci0+SXNMb2NhbCgpKQ0KCQkJCQlwYWNrLlNlbmQocGxheWVyLT5tX01lc3NhZ2VJZCk7DQoJCX0NCg0KCQlpZiAobG9jYWwpDQoJCQlpZiAoYXV0byBvYmplY3QgPSBQb2ludGVycy5HZXROZXRPYmplY3RCeUlkKG5ldHdvcmtfaWQpKQ0KCQkJCSgqUG9pbnRlcnMuTmV0d29ya09iamVjdE1nciktPlVucmVnaXN0ZXJOZXR3b3JrT2JqZWN0KG9iamVjdCwgOCwgdHJ1ZSwgdHJ1ZSk7DQoJfQ0KDQoJdm9pZCBFbnRpdHk6OkRlbGV0ZU5ldHdvcmsocmFnZTo6bmV0T2JqZWN0KiBvYmplY3QsIGJvb2wgbG9jYWwsIFBsYXllciogZm9yX3BsYXllcikNCgl7DQoJCURlbGV0ZU5ldHdvcmsob2JqZWN0LT5tX09iamVjdElkLCBvYmplY3QtPm1fT3duZXJzaGlwVG9rZW4sIGxvY2FsLCBmb3JfcGxheWVyKTsNCgl9DQoNCglib29sIEVudGl0eTo6SXNOZXR3b3JrZWQoKQ0KCXsNCgkJcmV0dXJuIEdldE5ldHdvcmtPYmplY3QoKSAhPSBudWxscHRyOw0KCX0NCg0KCWJvb2wgRW50aXR5OjpJc1JlbW90ZSgpDQoJew0KCQlpZiAoIUlzTmV0d29ya2VkKCkpDQoJCQlyZXR1cm4gZmFsc2U7DQoNCgkJcmV0dXJuIEdldE5ldHdvcmtPYmplY3QoKS0+bV9Jc1JlbW90ZTsNCgl9DQoNCglyYWdlOjpuZXRPYmplY3QqIEVudGl0eTo6R2V0TmV0d29ya09iamVjdCgpDQoJew0KCQlpZiAoIUlzVmFsaWQoKSkNCgkJCXJldHVybiBudWxscHRyOw0KDQoJCXJldHVybiBHZXRQb2ludGVyPENEeW5hbWljRW50aXR5Kj4oKS0+bV9OZXRPYmplY3Q7DQoJfQ0KDQoJaW50IEVudGl0eTo6R2V0T3duZXIoKQ0KCXsNCgkJaWYgKCFJc05ldHdvcmtlZCgpKQ0KCQkJcmV0dXJuIC0xOw0KDQoJCXJldHVybiBHZXROZXR3b3JrT2JqZWN0KCktPm1fT3duZXJJZDsNCgl9DQoNCglzdGQ6OnVpbnQxNl90IEVudGl0eTo6R2V0TmV0d29ya09iamVjdElkKCkNCgl7DQoJCUVOVElUWV9BU1NFUlRfVkFMSUQoKTsNCgkJaWYgKCFJc05ldHdvcmtlZCgpKQ0KCQkJcmV0dXJuIDA7DQoNCgkJcmV0dXJuIEdldE5ldHdvcmtPYmplY3QoKS0+bV9PYmplY3RJZDsNCgl9DQoNCgl2b2lkIEVudGl0eTo6UHJldmVudE1pZ3JhdGlvbigpDQoJew0KCQlFTlRJVFlfQVNTRVJUX1ZBTElEKCk7DQoJCUVOVElUWV9BU1NFUlRfQ09OVFJPTCgpOw0KDQoJCWlmICghKlBvaW50ZXJzLklzU2Vzc2lvblN0YXJ0ZWQpDQoJCQlyZXR1cm47DQoNCgkJaWYgKCFJc05ldHdvcmtlZCgpIHx8ICFORVRXT1JLOjpORVRXT1JLX0hBU19FTlRJVFlfQkVFTl9SRUdJU1RFUkVEX1dJVEhfVEhJU19USFJFQUQoR2V0SGFuZGxlKCkpKQ0KCQl7DQojaWZkZWYgRU5USVRZX0RFQlVHDQoJCQlMT0dGKFdBUk5JTkcsICJQcmV2ZW50TWlncmF0aW9uKCk6IGVudGl0eSBpcyBub3QgbmV0d29ya2VkISIpOw0KI2VuZGlmDQoJCQlyZXR1cm47DQoJCX0NCg0KCQlORVRXT1JLOjpORVRXT1JLX0RJU0FCTEVfUFJPWElNSVRZX01JR1JBVElPTihORVRXT1JLOjpQRURfVE9fTkVUKEdldEhhbmRsZSgpKSk7DQoJfQ0KDQoJdm9pZCBFbnRpdHk6OkZvcmNlQ29udHJvbCgpDQoJew0KCQlFTlRJVFlfQVNTRVJUX1ZBTElEKCk7DQoNCgkJaWYgKCFJc05ldHdvcmtlZCgpIHx8IEhhc0NvbnRyb2woKSkNCgkJCXJldHVybjsNCg0KCQkoKlBvaW50ZXJzLk5ldHdvcmtPYmplY3RNZ3IpLT5DaGFuZ2VPd25lcihHZXROZXR3b3JrT2JqZWN0KCksIFNlbGY6OkdldFBsYXllcigpLkdldEhhbmRsZSgpLCAwKTsNCgl9DQoNCglib29sIEVudGl0eTo6UmVxdWVzdENvbnRyb2woaW50IHRpbWVvdXQpDQoJew0KCQlFTlRJVFlfQVNTRVJUX1ZBTElEKCk7DQoJCUVOVElUWV9BU1NFUlRfU0NSSVBUX0NPTlRFWFQoKTsNCg0KCQlpZiAoIUlzTmV0d29ya2VkKCkgfHwgSGFzQ29udHJvbCgpKQ0KCQkJcmV0dXJuIHRydWU7DQoNCgkJZm9yIChpbnQgaSA9IDA7IGkgPCAodGltZW91dCArIDEpOyBpKyspDQoJCXsNCgkJCWlmICghSXNWYWxpZCgpIHx8ICEqUG9pbnRlcnMuSXNTZXNzaW9uU3RhcnRlZCkNCgkJCQlyZXR1cm4gZmFsc2U7DQoNCgkJCWlmIChIYXNDb250cm9sKCkpDQoJCQkJcmV0dXJuIHRydWU7DQoNCgkJCVBvaW50ZXJzLlJlcXVlc3RDb250cm9sKEdldE5ldHdvcmtPYmplY3QoKSk7DQoJCQlpZiAodGltZW91dCkNCgkJCQlTY3JpcHRNZ3I6OllpZWxkKCk7DQoJCX0NCg0KCQlyZXR1cm4gSGFzQ29udHJvbCgpOw0KCX0NCg0KCXZvaWQgRW50aXR5OjpGb3JjZVN5bmMoUGxheWVyKiBmb3JfcGxheWVyKQ0KCXsNCgkJRU5USVRZX0FTU0VSVF9WQUxJRCgpOw0KCQlFTlRJVFlfQVNTRVJUX0NPTlRST0woKTsNCgkJRU5USVRZX0FTU0VSVF9TQ1JJUFRfQ09OVEVYVCgpOw0KDQoJCWlmICghSXNOZXR3b3JrZWQoKSkNCgkJCXJldHVybjsNCg0KCQljaGFyIGRhdGFbMHg0MDBdOw0KCQlhdXRvIG5ldCA9IEdldE5ldHdvcmtPYmplY3QoKTsNCgkJZm9yIChpbnQgaSA9IDA7IGkgPCAzMjsgaSsrKQ0KCQl7DQoJCQlpZiAoKCpQb2ludGVycy5OZXR3b3JrUGxheWVyTWdyKS0+bV9QbGF5ZXJzW2ldDQoJCQkgICAgJiYgKCpQb2ludGVycy5OZXR3b3JrUGxheWVyTWdyKS0+bV9QbGF5ZXJzW2ldICE9ICgqUG9pbnRlcnMuTmV0d29ya1BsYXllck1nciktPm1fTG9jYWxQbGF5ZXINCgkJCSAgICAmJiAoIWZvcl9wbGF5ZXIgfHwgIWZvcl9wbGF5ZXItPklzVmFsaWQoKSB8fCBmb3JfcGxheWVyLT5HZXRJZCgpID09IGkpKQ0KCQkJew0KCQkJCXJhZ2U6OmRhdEJpdEJ1ZmZlciBidWZmZXIoZGF0YSwgc2l6ZW9mKGRhdGEpKTsNCgkJCQkoKlBvaW50ZXJzLk5ldHdvcmtPYmplY3RNZ3IpLT5QYWNrQ2xvbmVDcmVhdGUobmV0LCAoKlBvaW50ZXJzLk5ldHdvcmtQbGF5ZXJNZ3IpLT5tX1BsYXllcnNbaV0sICZidWZmZXIpOw0KCQkJfQ0KCQl9DQoJfQ0KDQoJYm9vbCBFbnRpdHk6Okhhc0NvbnRyb2woKQ0KCXsNCgkJcmV0dXJuIE5FVFdPUks6Ok5FVFdPUktfSEFTX0NPTlRST0xfT0ZfRU5USVRZKEdldEhhbmRsZSgpKTsNCgl9DQoNCglib29sIEVudGl0eTo6SXNJbnZpbmNpYmxlKCkNCgl7DQoJCS8vIFRPRE8gdGhpcyBpcyBiYWQhDQoJCUVOVElUWV9BU1NFUlRfVkFMSUQoKTsNCgkJcmV0dXJuICFFTlRJVFk6OkdFVF9FTlRJVFlfQ0FOX0JFX0RBTUFHRUQoR2V0SGFuZGxlKCkpOw0KCX0NCg0KCXZvaWQgRW50aXR5OjpTZXRJbnZpbmNpYmxlKGJvb2wgc3RhdHVzKQ0KCXsNCgkJRU5USVRZX0FTU0VSVF9WQUxJRCgpOw0KCQlFTlRJVFlfQVNTRVJUX0NPTlRST0woKTsNCgkJRU5USVRZOjpTRVRfRU5USVRZX0lOVklOQ0lCTEUoR2V0SGFuZGxlKCksIHN0YXR1cywgdHJ1ZSk7DQoJfQ0KDQoJYm9vbCBFbnRpdHk6OklzRGVhZCgpDQoJew0KCQlFTlRJVFlfQVNTRVJUX1ZBTElEKCk7DQoJCXJldHVybiBFTlRJVFk6OklTX0VOVElUWV9ERUFEKEdldEhhbmRsZSgpLCB0cnVlKTsNCgl9DQoNCgl2b2lkIEVudGl0eTo6S2lsbCgpDQoJew0KCQlFTlRJVFlfQVNTRVJUX1ZBTElEKCk7DQoNCgkJaWYgKEhhc0NvbnRyb2woKSkNCgkJew0KCQkJRU5USVRZOjpTRVRfRU5USVRZX0hFQUxUSChHZXRIYW5kbGUoKSwgMCwgUExBWUVSOjpQTEFZRVJfUEVEX0lEKCksIDApOw0KCQl9DQoJCWVsc2UNCgkJew0KCQkJYXV0byBwdHIgPSBHZXRQb2ludGVyPENFbnRpdHkqPigpOw0KCQkJYXV0byBsb2NhbCA9IHJlaW50ZXJwcmV0X2Nhc3Q8Q0VudGl0eSo+KCgqUG9pbnRlcnMuUGVkRmFjdG9yeSktPm1fTG9jYWxQZWQpOw0KCQkJYXV0byBwb3MgPSBHZXRQb3NpdGlvbigpOw0KCQkJc3RkOjp1aW50MzJfdCB3ZWFwb24gPSAiV0VBUE9OX0VYUExPU0lPTiJfSjsNCg0KCQkJaWYgKCFwdHIgfHwgIWxvY2FsKQ0KCQkJCXJldHVybjsNCg0KCQkJUG9pbnRlcnMuVHJpZ2dlcldlYXBvbkRhbWFnZUV2ZW50KGxvY2FsLCBwdHIsICZwb3MsIDAsIHRydWUsIHdlYXBvbiwgOTk5OS45ZiwgMiwgMCwgKDEgPDwgNCkgfCAweDgwMDAwLCAwLCAwLCAwLCBmYWxzZSwgZmFsc2UsIHRydWUsIHRydWUsIG51bGxwdHIpOw0KCQl9DQoJfQ0KDQoJaW50IEVudGl0eTo6R2V0SGVhbHRoKCkNCgl7DQoJCUVOVElUWV9BU1NFUlRfVkFMSUQoKTsNCgkJcmV0dXJuIEVOVElUWTo6R0VUX0VOVElUWV9IRUFMVEgoR2V0SGFuZGxlKCkpOw0KCX0NCg0KCXZvaWQgRW50aXR5OjpTZXRIZWFsdGgoaW50IGhlYWx0aCkNCgl7DQoJCUVOVElUWV9BU1NFUlRfVkFMSUQoKTsNCgkJRU5USVRZX0FTU0VSVF9DT05UUk9MKCk7DQoJCUVOVElUWTo6U0VUX0VOVElUWV9IRUFMVEgoR2V0SGFuZGxlKCksIGhlYWx0aCwgMCwgMCk7DQoJfQ0KDQoJaW50IEVudGl0eTo6R2V0TWF4SGVhbHRoKCkNCgl7DQoJCUVOVElUWV9BU1NFUlRfVkFMSUQoKTsNCgkJcmV0dXJuIEVOVElUWTo6R0VUX0VOVElUWV9NQVhfSEVBTFRIKEdldEhhbmRsZSgpKTsNCgl9DQoNCglib29sIEVudGl0eTo6SXNWaXNpYmxlKCkNCgl7DQoJCUVOVElUWV9BU1NFUlRfVkFMSUQoKTsNCgkJcmV0dXJuIEVOVElUWTo6SVNfRU5USVRZX1ZJU0lCTEUoR2V0SGFuZGxlKCkpOw0KCX0NCg0KCXZvaWQgRW50aXR5OjpTZXRWaXNpYmxlKGJvb2wgc3RhdHVzKQ0KCXsNCgkJRU5USVRZX0FTU0VSVF9WQUxJRCgpOw0KCQlFTlRJVFlfQVNTRVJUX0NPTlRST0woKTsNCgkJRU5USVRZOjpTRVRfRU5USVRZX1ZJU0lCTEUoR2V0SGFuZGxlKCksIHN0YXR1cywgdHJ1ZSk7DQoJfQ0KDQoJaW50IEVudGl0eTo6R2V0QWxwaGEoKQ0KCXsNCgkJRU5USVRZX0FTU0VSVF9WQUxJRCgpOw0KCQlyZXR1cm4gRU5USVRZOjpHRVRfRU5USVRZX0FMUEhBKEdldEhhbmRsZSgpKTsNCgl9DQoNCgl2b2lkIEVudGl0eTo6U2V0QWxwaGEoaW50IGFscGhhKQ0KCXsNCgkJRU5USVRZX0FTU0VSVF9WQUxJRCgpOw0KCQlFTlRJVFlfQVNTRVJUX0NPTlRST0woKTsgLy8gZG9lc24ndCBtYXR0ZXIgYW55d2F5IGJlY2F1c2UgYWxwaGEgY2hhbmdlcyBhcmUgbm90IG5ldHdvcmtlZA0KCQlFTlRJVFk6OlNFVF9FTlRJVFlfQUxQSEEoR2V0SGFuZGxlKCksIGFscGhhLCBmYWxzZSk7DQoJfQ0KDQoJdm9pZCBFbnRpdHk6OlJlc2V0QWxwaGEoKQ0KCXsNCgkJRU5USVRZX0FTU0VSVF9WQUxJRCgpOw0KCQlFTlRJVFlfQVNTRVJUX0NPTlRST0woKTsgLy8gZG9lc24ndCBtYXR0ZXIgYW55d2F5IGJlY2F1c2UgYWxwaGEgY2hhbmdlcyBhcmUgbm90IG5ldHdvcmtlZA0KCQlFTlRJVFk6OlJFU0VUX0VOVElUWV9BTFBIQShHZXRIYW5kbGUoKSk7DQoJfQ0KDQoJYm9vbCBFbnRpdHk6Okhhc0ludGVyaW9yKCkNCgl7DQoJCUVOVElUWV9BU1NFUlRfVkFMSUQoKTsNCgkJcmV0dXJuIElOVEVSSU9SOjpHRVRfSU5URVJJT1JfRlJPTV9FTlRJVFkoR2V0SGFuZGxlKCkpICE9IDA7DQoJfQ0KDQoJdm9pZCBFbnRpdHk6OkV4cGxvZGUoRXhwbG9zaW9uVHlwZSBleHBsb3Npb24sIGZsb2F0IGRhbWFnZSwgYm9vbCBpc192aXNpYmxlLCBib29sIGlzX2F1ZGlibGUsIGZsb2F0IGNhbWVyYV9zaGFrZSkNCgl7DQoJCUVOVElUWV9BU1NFUlRfVkFMSUQoKTsNCgkJRU5USVRZX0FTU0VSVF9TQ1JJUFRfQ09OVEVYVCgpOw0KDQoJCWlmICghSXNWYWxpZCgpKQ0KCQkJcmV0dXJuOw0KDQoJCWF1dG8gcG9zID0gR2V0UG9zaXRpb24oKTsNCgkJU2NyaXB0czo6UnVuV2l0aFNwb29mZWRUaHJlYWROYW1lKCJhbV9tcF9vcmJpdGFsX2Nhbm5vbiJfSiwgWyZdIHsNCgkJCS8vIGFkZF9vd25lZF9leHBsb3Npb24gaXMgbW9yZSBvciBsZXNzIHVzZWxlc3Mgbm93DQoJCQlGSVJFOjpBRERfRVhQTE9TSU9OKHBvcy54LCBwb3MueSwgcG9zLnosIHN0YXRpY19jYXN0PGludD4oZXhwbG9zaW9uKSwgZGFtYWdlLCBpc19hdWRpYmxlLCAhaXNfdmlzaWJsZSwgY2FtZXJhX3NoYWtlLCBkYW1hZ2UgPT0gMC4wZik7DQoJCX0pOw0KCX0NCg0KCWJvb2wgRW50aXR5OjpvcGVyYXRvcj09KGNvbnN0IEVudGl0eSYgb3RoZXIpDQoJew0KCQlpZiAobV9IYW5kbGUgIT0gMCAmJiBvdGhlci5tX0hhbmRsZSAhPSAwKQ0KCQkJcmV0dXJuIG1fSGFuZGxlID09IG90aGVyLm1fSGFuZGxlOw0KDQoJCWlmIChtX1BvaW50ZXIgIT0gbnVsbHB0ciAmJiBvdGhlci5tX1BvaW50ZXIgIT0gbnVsbHB0cikNCgkJCXJldHVybiBtX1BvaW50ZXIgPT0gb3RoZXIubV9Qb2ludGVyOw0KDQoJCWlmIChvdGhlci5tX1BvaW50ZXIgIT0gbnVsbHB0cikNCgkJCWlmIChhdXRvIHB0ciA9IEdldFBvaW50ZXI8dm9pZCo+KCkpDQoJCQkJcmV0dXJuIHB0ciA9PSBvdGhlci5tX1BvaW50ZXI7DQoNCgkJaWYgKG90aGVyLm1fSGFuZGxlICE9IDApDQoJCQlpZiAoYXV0byBoYW5kbGUgPSBHZXRIYW5kbGUoKTsgaGFuZGxlICE9IDApDQoJCQkJcmV0dXJuIGhhbmRsZSA9PSBvdGhlci5tX0hhbmRsZTsNCg0KCQlyZXR1cm4gZmFsc2U7DQoJfQ0KfQ==
+#include "Entity.hpp"
+
+#include "Natives.hpp"
+#include "core/util/Joaat.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/rage/tlsContext.hpp"
+#include "types/entity/CDynamicEntity.hpp"
+#include "types/network/netObject.hpp"
+#include "types/network/CNetworkPlayerMgr.hpp"
+#include "game/gta/Scripts.hpp"
+#include "types/ped/CPedFactory.hpp"
+#include "types/network/netObjectMgrBase.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Packet.hpp"
+
+namespace
+{
+	int GetNextTokenValue(int prev_token)
+	{
+		for (int i = 0; i < 0x1F; i++)
+		{
+			if ((i << 27) - (prev_token << 27) > 0)
+				return i;
+		}
+
+		return 0;
+	}
+}
+
+namespace YimMenu
+{
+	void Entity::PopulatePointer()
+	{
+		m_Pointer = Pointers.HandleToPtr(m_Handle);
+	}
+
+	void Entity::PopulateHandle()
+	{
+		if (m_Pointer)
+			m_Handle = Pointers.PtrToHandle(m_Pointer);
+	}
+
+	void Entity::AssertValid(std::string_view function_name)
+	{
+		if (!IsValid())
+		{
+			LOG(WARNING) << "IsValid() assertion failed for " << function_name;
+		}
+	}
+
+	void Entity::AssertControl(std::string_view function_name)
+	{
+		if (!IsValid())
+			return;
+
+		if (!HasControl())
+		{
+			LOG(WARNING) << "HasControl() assertion failed for " << function_name;
+		}
+	}
+
+	void Entity::AssertScriptContext(std::string_view function_name)
+	{
+		if (!rage::tlsContext::Get()->m_ScriptThreadActive)
+		{
+			LOG(WARNING) << "Script thread not active for " << function_name;
+		}
+	}
+
+	bool Entity::IsValid()
+	{
+		if (m_Handle)
+			return ENTITY::DOES_ENTITY_EXIST(m_Handle);
+
+		if (m_Pointer)
+		{
+			return Pointers.PtrToHandle(m_Pointer) != 0;
+		}
+
+		return false;
+	}
+
+	bool Entity::IsPed()
+	{
+		ENTITY_ASSERT_VALID();
+
+		if (auto ptr = GetPointer<rage::fwEntity*>())
+			return ptr->IsPed();
+		return false;
+	}
+
+	bool Entity::IsVehicle()
+	{
+		ENTITY_ASSERT_VALID();
+
+		if (auto ptr = GetPointer<rage::fwEntity*>())
+			return ptr->IsVehicle();
+		return false;
+	}
+
+	bool Entity::IsObject()
+	{
+		ENTITY_ASSERT_VALID();
+
+		if (auto ptr = GetPointer<rage::fwEntity*>())
+			return ptr->IsObject();
+		return false;
+	}
+
+	bool Entity::IsPlayer()
+	{
+		ENTITY_ASSERT_VALID();
+		return PED::IS_PED_A_PLAYER(GetHandle());
+	}
+
+
+	bool Entity::IsMissionEntity()
+	{
+		ENTITY_ASSERT_VALID();
+		return ENTITY::IS_ENTITY_A_MISSION_ENTITY(GetHandle()); // TODO: detect more mission states
+	}
+
+	Hash Entity::GetModel()
+	{
+		ENTITY_ASSERT_VALID();
+		return ENTITY::GET_ENTITY_MODEL(GetHandle());
+	}
+
+	rage::fvector3 Entity::GetPosition()
+	{
+		ENTITY_ASSERT_VALID();
+		if (!m_Handle && m_Pointer)
+			return *reinterpret_cast<rage::fvector3*>(&GetPointer<rage::fwEntity*>()->m_Transform.rows[3]);
+		return ENTITY::GET_ENTITY_COORDS(GetHandle(), false);
+	}
+
+	void Entity::SetPosition(rage::fvector3 position)
+	{
+		ENTITY_ASSERT_VALID();
+		ENTITY_ASSERT_CONTROL();
+		ENTITY_ASSERT_SCRIPT_CONTEXT();
+		ENTITY::SET_ENTITY_COORDS_NO_OFFSET(GetHandle(), position.x, position.y, position.z, true, true, true);
+	}
+
+	rage::fvector3 Entity::GetRotation(int order)
+	{
+		ENTITY_ASSERT_VALID();
+		return ENTITY::GET_ENTITY_ROTATION(GetHandle(), order);
+	}
+
+	void Entity::SetRotation(rage::fvector3 rotation, int order)
+	{
+		ENTITY_ASSERT_VALID();
+		ENTITY_ASSERT_CONTROL();
+		ENTITY::SET_ENTITY_ROTATION(GetHandle(), rotation.x, rotation.y, rotation.z, order, false);
+	}
+
+	rage::fvector3 Entity::GetVelocity()
+	{
+		ENTITY_ASSERT_VALID();
+		return ENTITY::GET_ENTITY_VELOCITY(GetHandle());
+	}
+
+	void Entity::SetVelocity(rage::fvector3 vel)
+	{
+		ENTITY_ASSERT_VALID();
+		ENTITY_ASSERT_CONTROL();
+		ENTITY::SET_ENTITY_VELOCITY(GetHandle(), vel.x, vel.y, vel.z);
+	}
+
+	float Entity::GetHeading()
+	{
+		ENTITY_ASSERT_VALID();
+		return ENTITY::GET_ENTITY_HEADING(GetHandle());
+	}
+
+	void Entity::SetHeading(float heading)
+	{
+		ENTITY_ASSERT_VALID();
+		ENTITY_ASSERT_CONTROL();
+		ENTITY::SET_ENTITY_HEADING(GetHandle(), heading);
+	}
+
+	float Entity::GetSpeed()
+	{
+		ENTITY_ASSERT_VALID();
+		return ENTITY::GET_ENTITY_SPEED(GetHandle());
+	}
+
+	void Entity::SetCollision(bool enabled)
+	{
+		ENTITY_ASSERT_VALID();
+		ENTITY_ASSERT_CONTROL();
+		ENTITY::SET_ENTITY_COLLISION(GetHandle(), enabled, true);
+	}
+
+	void Entity::SetFrozen(bool enabled)
+	{
+		ENTITY_ASSERT_VALID();
+		ENTITY_ASSERT_CONTROL();
+		ENTITY::FREEZE_ENTITY_POSITION(GetHandle(), enabled);
+	}
+
+	void Entity::Delete()
+	{
+		ENTITY_ASSERT_VALID();
+
+		if (!IsValid())
+			return;
+
+		if (IsNetworked())
+		{
+			auto net = GetPointer<CDynamicEntity*>()->m_NetObject;
+			DeleteNetwork(net);
+		}
+		else
+		{
+			// TODO: call delete functions directly
+			if (!ENTITY::IS_ENTITY_A_MISSION_ENTITY(GetHandle()))
+				ENTITY::SET_ENTITY_AS_MISSION_ENTITY(GetHandle(), true, true);
+			auto hnd = GetHandle();
+			ENTITY::DELETE_ENTITY(&hnd);
+		}
+	}
+
+	void Entity::DeleteNetwork(std::uint16_t network_id, std::uint32_t ownership_token, bool local, Player* for_player)
+	{
+		char buf[0x200]{};
+		rage::datBitBuffer remove_buf(buf, sizeof(buf));
+		int msgs_written = 0;
+
+		if (ownership_token == -1)
+		{
+			remove_buf.Write<std::uint16_t>(network_id, 13);
+			remove_buf.Write<int>(GetNextTokenValue(ownership_token), 5);
+			msgs_written++;
+		}
+		else
+		{
+			// try all tokens if we don't know it
+			for (int i = 0; i < 0x1F; i++)
+			{
+				remove_buf.Write<std::uint16_t>(network_id, 13);
+				remove_buf.Write<int>(i, 5);
+				msgs_written++;
+			}
+		}
+
+		Packet pack;
+		pack.WriteMessageHeader(rage::netMessage::Type::PackedReliables);
+		pack.GetBuffer().Write<int>(4, 4); // remove
+		pack.GetBuffer().Write(msgs_written, 5);
+		pack.GetBuffer().Write(remove_buf.m_BitsRead, 13);
+		pack.GetBuffer().WriteArray(buf, remove_buf.m_BitsRead);
+
+		if (for_player)
+		{
+			if (for_player->IsValid())
+				pack.Send(for_player->GetMessageId());
+		}
+		else
+		{
+			for (int i = 0; i < 32; i++)
+				if (auto player = (*Pointers.NetworkPlayerMgr)->m_Players[i]; player && player->IsPhysical() && !player->IsLocal())
+					pack.Send(player->m_MessageId);
+		}
+
+		if (local)
+			if (auto object = Pointers.GetNetObjectById(network_id))
+				(*Pointers.NetworkObjectMgr)->UnregisterNetworkObject(object, 8, true, true);
+	}
+
+	void Entity::DeleteNetwork(rage::netObject* object, bool local, Player* for_player)
+	{
+		DeleteNetwork(object->m_ObjectId, object->m_OwnershipToken, local, for_player);
+	}
+
+	bool Entity::IsNetworked()
+	{
+		return GetNetworkObject() != nullptr;
+	}
+
+	bool Entity::IsRemote()
+	{
+		if (!IsNetworked())
+			return false;
+
+		return GetNetworkObject()->m_IsRemote;
+	}
+
+	rage::netObject* Entity::GetNetworkObject()
+	{
+		if (!IsValid())
+			return nullptr;
+
+		return GetPointer<CDynamicEntity*>()->m_NetObject;
+	}
+
+	int Entity::GetOwner()
+	{
+		if (!IsNetworked())
+			return -1;
+
+		return GetNetworkObject()->m_OwnerId;
+	}
+
+	std::uint16_t Entity::GetNetworkObjectId()
+	{
+		ENTITY_ASSERT_VALID();
+		if (!IsNetworked())
+			return 0;
+
+		return GetNetworkObject()->m_ObjectId;
+	}
+
+	void Entity::PreventMigration()
+	{
+		ENTITY_ASSERT_VALID();
+		ENTITY_ASSERT_CONTROL();
+
+		if (!*Pointers.IsSessionStarted)
+			return;
+
+		if (!IsNetworked() || !NETWORK::NETWORK_HAS_ENTITY_BEEN_REGISTERED_WITH_THIS_THREAD(GetHandle()))
+		{
+#ifdef ENTITY_DEBUG
+			LOGF(WARNING, "PreventMigration(): entity is not networked!");
+#endif
+			return;
+		}
+
+		NETWORK::NETWORK_DISABLE_PROXIMITY_MIGRATION(NETWORK::PED_TO_NET(GetHandle()));
+	}
+
+	void Entity::ForceControl()
+	{
+		ENTITY_ASSERT_VALID();
+
+		if (!IsNetworked() || HasControl())
+			return;
+
+		(*Pointers.NetworkObjectMgr)->ChangeOwner(GetNetworkObject(), Self::GetPlayer().GetHandle(), 0);
+	}
+
+	bool Entity::RequestControl(int timeout)
+	{
+		ENTITY_ASSERT_VALID();
+		ENTITY_ASSERT_SCRIPT_CONTEXT();
+
+		if (!IsNetworked() || HasControl())
+			return true;
+
+		for (int i = 0; i < (timeout + 1); i++)
+		{
+			if (!IsValid() || !*Pointers.IsSessionStarted)
+				return false;
+
+			if (HasControl())
+				return true;
+
+			Pointers.RequestControl(GetNetworkObject());
+			if (timeout)
+				ScriptMgr::Yield();
+		}
+
+		return HasControl();
+	}
+
+	void Entity::ForceSync(Player* for_player)
+	{
+		ENTITY_ASSERT_VALID();
+		ENTITY_ASSERT_CONTROL();
+		ENTITY_ASSERT_SCRIPT_CONTEXT();
+
+		if (!IsNetworked())
+			return;
+
+		char data[0x400];
+		auto net = GetNetworkObject();
+		for (int i = 0; i < 32; i++)
+		{
+			if ((*Pointers.NetworkPlayerMgr)->m_Players[i]
+			    && (*Pointers.NetworkPlayerMgr)->m_Players[i] != (*Pointers.NetworkPlayerMgr)->m_LocalPlayer
+			    && (!for_player || !for_player->IsValid() || for_player->GetId() == i))
+			{
+				rage::datBitBuffer buffer(data, sizeof(data));
+				(*Pointers.NetworkObjectMgr)->PackCloneCreate(net, (*Pointers.NetworkPlayerMgr)->m_Players[i], &buffer);
+			}
+		}
+	}
+
+	bool Entity::HasControl()
+	{
+		return NETWORK::NETWORK_HAS_CONTROL_OF_ENTITY(GetHandle());
+	}
+
+	bool Entity::IsInvincible()
+	{
+		// TODO this is bad!
+		ENTITY_ASSERT_VALID();
+		return !ENTITY::GET_ENTITY_CAN_BE_DAMAGED(GetHandle());
+	}
+
+	void Entity::SetInvincible(bool status)
+	{
+		ENTITY_ASSERT_VALID();
+		ENTITY_ASSERT_CONTROL();
+		ENTITY::SET_ENTITY_INVINCIBLE(GetHandle(), status, true);
+	}
+
+	bool Entity::IsDead()
+	{
+		ENTITY_ASSERT_VALID();
+		return ENTITY::IS_ENTITY_DEAD(GetHandle(), true);
+	}
+
+	void Entity::Kill()
+	{
+		ENTITY_ASSERT_VALID();
+
+		if (HasControl())
+		{
+			ENTITY::SET_ENTITY_HEALTH(GetHandle(), 0, PLAYER::PLAYER_PED_ID(), 0);
+		}
+		else
+		{
+			auto ptr = GetPointer<CEntity*>();
+			auto local = reinterpret_cast<CEntity*>((*Pointers.PedFactory)->m_LocalPed);
+			auto pos = GetPosition();
+			std::uint32_t weapon = "WEAPON_EXPLOSION"_J;
+
+			if (!ptr || !local)
+				return;
+
+			Pointers.TriggerWeaponDamageEvent(local, ptr, &pos, 0, true, weapon, 9999.9f, 2, 0, (1 << 4) | 0x80000, 0, 0, 0, false, false, true, true, nullptr);
+		}
+	}
+
+	int Entity::GetHealth()
+	{
+		ENTITY_ASSERT_VALID();
+		return ENTITY::GET_ENTITY_HEALTH(GetHandle());
+	}
+
+	void Entity::SetHealth(int health)
+	{
+		ENTITY_ASSERT_VALID();
+		ENTITY_ASSERT_CONTROL();
+		ENTITY::SET_ENTITY_HEALTH(GetHandle(), health, 0, 0);
+	}
+
+	int Entity::GetMaxHealth()
+	{
+		ENTITY_ASSERT_VALID();
+		return ENTITY::GET_ENTITY_MAX_HEALTH(GetHandle());
+	}
+
+	bool Entity::IsVisible()
+	{
+		ENTITY_ASSERT_VALID();
+		return ENTITY::IS_ENTITY_VISIBLE(GetHandle());
+	}
+
+	void Entity::SetVisible(bool status)
+	{
+		ENTITY_ASSERT_VALID();
+		ENTITY_ASSERT_CONTROL();
+		ENTITY::SET_ENTITY_VISIBLE(GetHandle(), status, true);
+	}
+
+	int Entity::GetAlpha()
+	{
+		ENTITY_ASSERT_VALID();
+		return ENTITY::GET_ENTITY_ALPHA(GetHandle());
+	}
+
+	void Entity::SetAlpha(int alpha)
+	{
+		ENTITY_ASSERT_VALID();
+		ENTITY_ASSERT_CONTROL(); // doesn't matter anyway because alpha changes are not networked
+		ENTITY::SET_ENTITY_ALPHA(GetHandle(), alpha, false);
+	}
+
+	void Entity::ResetAlpha()
+	{
+		ENTITY_ASSERT_VALID();
+		ENTITY_ASSERT_CONTROL(); // doesn't matter anyway because alpha changes are not networked
+		ENTITY::RESET_ENTITY_ALPHA(GetHandle());
+	}
+
+	bool Entity::HasInterior()
+	{
+		ENTITY_ASSERT_VALID();
+		return INTERIOR::GET_INTERIOR_FROM_ENTITY(GetHandle()) != 0;
+	}
+
+	void Entity::Explode(ExplosionType explosion, float damage, bool is_visible, bool is_audible, float camera_shake)
+	{
+		ENTITY_ASSERT_VALID();
+		ENTITY_ASSERT_SCRIPT_CONTEXT();
+
+		if (!IsValid())
+			return;
+
+		auto pos = GetPosition();
+		Scripts::RunWithSpoofedThreadName("am_mp_orbital_cannon"_J, [&] {
+			// add_owned_explosion is more or less useless now
+			FIRE::ADD_EXPLOSION(pos.x, pos.y, pos.z, static_cast<int>(explosion), damage, is_audible, !is_visible, camera_shake, damage == 0.0f);
+		});
+	}
+
+	bool Entity::operator==(const Entity& other)
+	{
+		if (m_Handle != 0 && other.m_Handle != 0)
+			return m_Handle == other.m_Handle;
+
+		if (m_Pointer != nullptr && other.m_Pointer != nullptr)
+			return m_Pointer == other.m_Pointer;
+
+		if (other.m_Pointer != nullptr)
+			if (auto ptr = GetPointer<void*>())
+				return ptr == other.m_Pointer;
+
+		if (other.m_Handle != 0)
+			if (auto handle = GetHandle(); handle != 0)
+				return handle == other.m_Handle;
+
+		return false;
+	}
+}

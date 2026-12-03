@@ -1,1 +1,135 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0xpc3RDb21tYW5kLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2NyaXB0UGF0Y2hlcy5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CglzdGF0aWMgc3RkOjp2ZWN0b3I8c3RkOjpwYWlyPGludCwgY29uc3QgY2hhcio+PiBnX1dlYXRoZXJUeXBlcyA9IHsKCSAgICB7MCwgIuaZtOaclyJ9LAoJICAgIHsxLCAi6Ziz5YWJ5piO5aqaIn0sCgkgICAgezIsICLlpJrkupEifSwKCSAgICB7MywgIumYtOWkqSJ9LAoJICAgIHs0LCAi6Zuo5aSpIn0sCgkgICAgezUsICLovazmmbQifSwKCSAgICB7NiwgIumbt+mbqCJ9LAoJICAgIHs3LCAi6Zu+6Zy+In0sCgkgICAgezgsICLlpKfpm74ifSwKCSAgICB7OSwgIuWco+ivniJ9LAoJICAgIHsxMCwgIumbqiJ9LAoJICAgIHsxMSwgIuWwj+mbqiJ9LAoJICAgIHsxMiwgIuaatOmjjumbqiJ9LAoJICAgIHsxMywgIuS4h+Wco+iKgiJ9LAoJICAgIHsxNCwgIuS4reaApyJ9LAoJICAgIHsxNSwgIuS4h+Wco+iKgumbqCJ9LAoJICAgIHsxNiwgIuS4h+Wco+iKgumbqiJ9LAoJfTsKCgljb25zdGV4cHIgc3RkOjphcnJheSBnX1dlYXRoZXJDb2RlcyA9IHsKCSAgICAiQ0xFQVIiLAoJICAgICJFWFRSQVNVTk5ZIiwKCSAgICAiQ0xPVURTIiwKCSAgICAiT1ZFUkNBU1QiLAoJICAgICJSQUlOIiwKCSAgICAiQ0xFQVJJTkciLAoJICAgICJUSFVOREVSIiwKCSAgICAiU01PRyIsCgkgICAgIkZPR0dZIiwKCSAgICAiWE1BUyIsCgkgICAgIlNOT1ciLAoJICAgICJTTk9XTElHSFQiLAoJICAgICJCTElaWkFSRCIsCgkgICAgIkhBTExPV0VFTiIsCgkgICAgIk5FVVRSQUwiLAoJICAgICJSQUlOX0hBTExPV0VFTiIsCgkgICAgIlNOT1dfSEFMTE9XRUVOIiwKCX07CgoJc3RhdGljIExpc3RDb21tYW5kIF9XZWF0aGVyeyJ3ZWF0aGVyIiwgIuWkqeawlCIsICLopoHorr7nva7miJblvLrliLbnmoTlpKnmsJTjgILms6jmhI/ov5nmmK/mnKzlnLDmlYjmnpzvvIzlhbbku5bnjqnlrrbnnIvkuI3liLAiLCBnX1dlYXRoZXJUeXBlcywgMH07CgoJY2xhc3MgU2V0V2VhdGhlciA6IHB1YmxpYyBDb21tYW5kCgl7CgkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJewoJCQlNSVNDOjpTRVRfV0VBVEhFUl9UWVBFX1BFUlNJU1QoZ19XZWF0aGVyQ29kZXNbX1dlYXRoZXIuR2V0U3RhdGUoKV0pOwoJCX0KCX07CglzdGF0aWMgU2V0V2VhdGhlciBfU2V0V2VhdGhlcnsic2V0d2VhdGhlciIsICLorr7nva7lpKnmsJQiLCAi6K6+572u5oyH5a6a5aSp5rCU44CC5rOo5oSP5q2k5pWI5p6c5LuF5pys5Zyw5Y+v6KeB77yM5YW25LuW546p5a6255yL5LiN5YiwIn07CgoJY2xhc3MgRm9yY2VXZWF0aGVyIDogcHVibGljIExvb3BlZENvbW1hbmQKCXsKCQl1c2luZyBMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kOwoKCQlTY3JpcHRQYXRjaCBtX1Nob3BDb250cm9sbGVyV2VhdGhlclBhdGNoe307CgkJYm9vbCBtX1Nub3dFbmFibGVke307CgoJCXZvaWQgRW5hYmxlU25vdygpCgkJewoJCQlpZiAoIW1fU25vd0VuYWJsZWQpCgkJCXsKCQkJCVNUUkVBTUlORzo6UkVRVUVTVF9OQU1FRF9QVEZYX0FTU0VUKCJjb3JlX3Nub3ciKTsKCgkJCQkvLyBUT0RPOiB0aGlzIG5hdGl2ZSBvY2Nhc2lvbmFsbHkgY2F1c2VzIGNyYXNoZXMKCQkJCWlmIChBVURJTzo6UkVRVUVTVF9TQ1JJUFRfQVVESU9fQkFOSygiU05PV19GT09UU1RFUFMiLCBmYWxzZSwgLTEpICYmIFNUUkVBTUlORzo6SEFTX05BTUVEX1BURlhfQVNTRVRfTE9BREVEKCJjb3JlX3Nub3ciKSkKCQkJCXsKCQkJCQlHUkFQSElDUzo6VVNFX1NOT1dfRk9PVF9WRlhfV0hFTl9VTlNIRUxURVJFRCh0cnVlKTsKCQkJCQlHUkFQSElDUzo6VVNFX1NOT1dfV0hFRUxfVkZYX1dIRU5fVU5TSEVMVEVSRUQodHJ1ZSk7CgkJCQkJR1JBUEhJQ1M6Ol9GT1JDRV9BTExPV19TTk9XX0ZPT1RfVkZYX09OX0lDRSh0cnVlKTsKCQkJCQlHUkFQSElDUzo6X0ZPUkNFX0dST1VORF9TTk9XX1BBU1ModHJ1ZSk7CgoJCQkJCW1fU25vd0VuYWJsZWQgPSB0cnVlOwoJCQkJfQoJCQl9CgkJfQoKCQl2b2lkIERpc2FibGVTbm93KCkKCQl7CgkJCWlmIChtX1Nub3dFbmFibGVkKQoJCQl7CgkJCQlHUkFQSElDUzo6VVNFX1NOT1dfRk9PVF9WRlhfV0hFTl9VTlNIRUxURVJFRChmYWxzZSk7CgkJCQlHUkFQSElDUzo6VVNFX1NOT1dfV0hFRUxfVkZYX1dIRU5fVU5TSEVMVEVSRUQoZmFsc2UpOwoJCQkJR1JBUEhJQ1M6Ol9GT1JDRV9BTExPV19TTk9XX0ZPT1RfVkZYX09OX0lDRShmYWxzZSk7CgkJCQlHUkFQSElDUzo6X0ZPUkNFX0dST1VORF9TTk9XX1BBU1MoZmFsc2UpOwoJCQkJU1RSRUFNSU5HOjpSRU1PVkVfTkFNRURfUFRGWF9BU1NFVCgiY29yZV9zbm93Iik7CgkJCQlBVURJTzo6UkVMRUFTRV9OQU1FRF9TQ1JJUFRfQVVESU9fQkFOSygiU05PV19GT09UU1RFUFMiKTsKCgkJCQltX1Nub3dFbmFibGVkID0gZmFsc2U7CgkJCX0KCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkVuYWJsZSgpIG92ZXJyaWRlCgkJewoJCQkvLyBlbnN1cmUgc2hvcCBjb250cm9sbGVyIGNhbid0IGNvbnRyb2wgdGhlIHdlYXRoZXIKCQkJaWYgKCFtX1Nob3BDb250cm9sbGVyV2VhdGhlclBhdGNoKQoJCQl7CgkJCQltX1Nob3BDb250cm9sbGVyV2VhdGhlclBhdGNoID0gU2NyaXB0UGF0Y2hlczo6QWRkUGF0Y2goInNob3BfY29udHJvbGxlciJfSiwgU2NyaXB0UG9pbnRlcigiU2hvcENvbnRyb2xsZXJXZWF0aGVyUGF0Y2giLCAiMkQgMDAgMDcgMDAgMDAgNzEgMzkgMDIgNzEiKS5BZGQoNSksIHsweDJFLCAweDAwLCAweDAwfSk7CgkJCX0KCQkJbV9TaG9wQ29udHJvbGxlcldlYXRoZXJQYXRjaC0+RW5hYmxlKCk7CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCWF1dG8gd2VhdGhlciA9IF9XZWF0aGVyLkdldFN0YXRlKCk7CgkJCU1JU0M6OlNFVF9PVkVSUklERV9XRUFUSEVSKGdfV2VhdGhlckNvZGVzW3dlYXRoZXJdKTsKCQkJaWYgKHdlYXRoZXIgPT0gOSB8fCB3ZWF0aGVyID09IDE2KQoJCQkJRW5hYmxlU25vdygpOwoJCQllbHNlCgkJCQlEaXNhYmxlU25vdygpOwoJCX0KCgkJdmlydHVhbCB2b2lkIE9uRGlzYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlpZiAobV9TaG9wQ29udHJvbGxlcldlYXRoZXJQYXRjaCkKCQkJewoJCQkJbV9TaG9wQ29udHJvbGxlcldlYXRoZXJQYXRjaC0+RGlzYWJsZSgpOwoJCQl9CgkJCURpc2FibGVTbm93KCk7CgkJCU1JU0M6OkNMRUFSX09WRVJSSURFX1dFQVRIRVIoKTsKCQl9Cgl9OwoKCXN0YXRpYyBGb3JjZVdlYXRoZXIgX0ZvcmNlV2VhdGhlcnsiZm9yY2V3ZWF0aGVyIiwgIuW8uuWItuWkqeawlCIsICLlvLrliLbmjIflrprlpKnmsJTjgILms6jmhI/mraTmlYjmnpzku4XmnKzlnLDlj6/op4HvvIzlhbbku5bnjqnlrrbnnIvkuI3liLAifTsKfQ==
+﻿#include "core/commands/Command.hpp"
+#include "core/commands/ListCommand.hpp"
+#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/ScriptPatches.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Features
+{
+	static std::vector<std::pair<int, const char*>> g_WeatherTypes = {
+	    {0, "晴朗"},
+	    {1, "阳光明媚"},
+	    {2, "多云"},
+	    {3, "阴天"},
+	    {4, "雨天"},
+	    {5, "转晴"},
+	    {6, "雷雨"},
+	    {7, "雾霾"},
+	    {8, "大雾"},
+	    {9, "圣诞"},
+	    {10, "雪"},
+	    {11, "小雪"},
+	    {12, "暴风雪"},
+	    {13, "万圣节"},
+	    {14, "中性"},
+	    {15, "万圣节雨"},
+	    {16, "万圣节雪"},
+	};
+
+	constexpr std::array g_WeatherCodes = {
+	    "CLEAR",
+	    "EXTRASUNNY",
+	    "CLOUDS",
+	    "OVERCAST",
+	    "RAIN",
+	    "CLEARING",
+	    "THUNDER",
+	    "SMOG",
+	    "FOGGY",
+	    "XMAS",
+	    "SNOW",
+	    "SNOWLIGHT",
+	    "BLIZZARD",
+	    "HALLOWEEN",
+	    "NEUTRAL",
+	    "RAIN_HALLOWEEN",
+	    "SNOW_HALLOWEEN",
+	};
+
+	static ListCommand _Weather{"weather", "天气", "要设置或强制的天气。注意这是本地效果，其他玩家看不到", g_WeatherTypes, 0};
+
+	class SetWeather : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			MISC::SET_WEATHER_TYPE_PERSIST(g_WeatherCodes[_Weather.GetState()]);
+		}
+	};
+	static SetWeather _SetWeather{"setweather", "设置天气", "设置指定天气。注意此效果仅本地可见，其他玩家看不到"};
+
+	class ForceWeather : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		ScriptPatch m_ShopControllerWeatherPatch{};
+		bool m_SnowEnabled{};
+
+		void EnableSnow()
+		{
+			if (!m_SnowEnabled)
+			{
+				STREAMING::REQUEST_NAMED_PTFX_ASSET("core_snow");
+
+				// TODO: this native occasionally causes crashes
+				if (AUDIO::REQUEST_SCRIPT_AUDIO_BANK("SNOW_FOOTSTEPS", false, -1) && STREAMING::HAS_NAMED_PTFX_ASSET_LOADED("core_snow"))
+				{
+					GRAPHICS::USE_SNOW_FOOT_VFX_WHEN_UNSHELTERED(true);
+					GRAPHICS::USE_SNOW_WHEEL_VFX_WHEN_UNSHELTERED(true);
+					GRAPHICS::_FORCE_ALLOW_SNOW_FOOT_VFX_ON_ICE(true);
+					GRAPHICS::_FORCE_GROUND_SNOW_PASS(true);
+
+					m_SnowEnabled = true;
+				}
+			}
+		}
+
+		void DisableSnow()
+		{
+			if (m_SnowEnabled)
+			{
+				GRAPHICS::USE_SNOW_FOOT_VFX_WHEN_UNSHELTERED(false);
+				GRAPHICS::USE_SNOW_WHEEL_VFX_WHEN_UNSHELTERED(false);
+				GRAPHICS::_FORCE_ALLOW_SNOW_FOOT_VFX_ON_ICE(false);
+				GRAPHICS::_FORCE_GROUND_SNOW_PASS(false);
+				STREAMING::REMOVE_NAMED_PTFX_ASSET("core_snow");
+				AUDIO::RELEASE_NAMED_SCRIPT_AUDIO_BANK("SNOW_FOOTSTEPS");
+
+				m_SnowEnabled = false;
+			}
+		}
+
+		virtual void OnEnable() override
+		{
+			// ensure shop controller can't control the weather
+			if (!m_ShopControllerWeatherPatch)
+			{
+				m_ShopControllerWeatherPatch = ScriptPatches::AddPatch("shop_controller"_J, ScriptPointer("ShopControllerWeatherPatch", "2D 00 07 00 00 71 39 02 71").Add(5), {0x2E, 0x00, 0x00});
+			}
+			m_ShopControllerWeatherPatch->Enable();
+		}
+
+		virtual void OnTick() override
+		{
+			auto weather = _Weather.GetState();
+			MISC::SET_OVERRIDE_WEATHER(g_WeatherCodes[weather]);
+			if (weather == 9 || weather == 16)
+				EnableSnow();
+			else
+				DisableSnow();
+		}
+
+		virtual void OnDisable() override
+		{
+			if (m_ShopControllerWeatherPatch)
+			{
+				m_ShopControllerWeatherPatch->Disable();
+			}
+			DisableSnow();
+			MISC::CLEAR_OVERRIDE_WEATHER();
+		}
+	};
+
+	static ForceWeather _ForceWeather{"forceweather", "强制天气", "强制指定天气。注意此效果仅本地可见，其他玩家看不到"};
+}

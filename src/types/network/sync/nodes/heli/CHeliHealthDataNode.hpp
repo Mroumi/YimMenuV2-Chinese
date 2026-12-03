@@ -1,1 +1,26 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL25vZGVzL3BoeXNpY2FsL0NQaHlzaWNhbEhlYWx0aERhdGFOb2RlLmhwcCINCg0KI2luY2x1ZGUgPGNzdGRpbnQ+DQoNCmNsYXNzIENIZWxpSGVhbHRoRGF0YU5vZGUgOiBDUGh5c2ljYWxIZWFsdGhEYXRhTm9kZSAvLyBpbnRlbnRpb25hbGx5IHByaXZhdGUgc2luY2UgdGhlIHBoeXNpY2FsIGhlYWx0aCBub2RlIGZpZWxkcyBhcmVuJ3Qgc2VyaWFsaXplZA0Kew0KcHVibGljOg0KCXZvaWQqIG1fQ29tbW9uRGF0YU9wc1ZGVDsgIC8vMHgwMEUwIE5vZGVDb21tb25EYXRhT3BlcmF0aW9ucw0KCXZvaWQqIG1fQ29tbW9uRGF0YU9wc05vZGU7IC8vMHgwMEU4DQoNCgl1aW50MzJfdCBtX01haW5Sb3RvckhlYWx0aDsgICAgICAgICAgLy8weDAwRjANCgl1aW50MzJfdCBtX1JlYXJSb3RvckhlYWx0aDsgICAgICAgICAgLy8weDAwRjQNCglib29sIG1fQ2FuVGFpbEJvb21CcmVha09mZjsgICAgICAgICAgLy8weDAwRjgNCglib29sIG1fSXNUYWlsQm9vbUJyb2tlbjsgICAgICAgICAgICAgLy8weDAwRjkNCglib29sIG1fVW5rOyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAwRkENCglib29sIG1fRGlzYWJsZUV4cGxvZGVGcm9tQm9keURhbWFnZTsgLy8weDAwRkINCgl1aW50MzJfdCBtX0JvZHlIZWFsdGg7ICAgICAgICAgICAgICAgLy8weDAwRkMNCgl1aW50MzJfdCBtX1BldHJvbFRhbmtIZWFsdGg7ICAgICAgICAgLy8weDAxMDANCgl1aW50MzJfdCBtX0VuZ2luZUhlYWx0aDsgICAgICAgICAgICAgLy8weDAxMDQNCglmbG9hdCBtX1Vua0RlZm9ybWF0aW9uTGV2ZWw7ICAgICAgICAgLy8weDAxMDgNCglmbG9hdCBtX1VuazJEZWZvcm1hdGlvbkxldmVsOyAgICAgICAgLy8weDAxMEMNCglmbG9hdCBtX1VuazNEZWZvcm1hdGlvbkxldmVsOyAgICAgICAgLy8weDAxMTANCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDSGVsaUhlYWx0aERhdGFOb2RlKSA9PSAweDExOCk7
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+#include "types/network/sync/nodes/physical/CPhysicalHealthDataNode.hpp"
+
+#include <cstdint>
+
+class CHeliHealthDataNode : CPhysicalHealthDataNode // intentionally private since the physical health node fields aren't serialized
+{
+public:
+	void* m_CommonDataOpsVFT;  //0x00E0 NodeCommonDataOperations
+	void* m_CommonDataOpsNode; //0x00E8
+
+	uint32_t m_MainRotorHealth;          //0x00F0
+	uint32_t m_RearRotorHealth;          //0x00F4
+	bool m_CanTailBoomBreakOff;          //0x00F8
+	bool m_IsTailBoomBroken;             //0x00F9
+	bool m_Unk;                          //0x00FA
+	bool m_DisableExplodeFromBodyDamage; //0x00FB
+	uint32_t m_BodyHealth;               //0x00FC
+	uint32_t m_PetrolTankHealth;         //0x0100
+	uint32_t m_EngineHealth;             //0x0104
+	float m_UnkDeformationLevel;         //0x0108
+	float m_Unk2DeformationLevel;        //0x010C
+	float m_Unk3DeformationLevel;        //0x0110
+};
+static_assert(sizeof(CHeliHealthDataNode) == 0x118);

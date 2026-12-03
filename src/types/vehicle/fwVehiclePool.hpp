@@ -1,1 +1,30 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3MgZndWZWhpY2xlUG9vbA0KCXsNCglwdWJsaWM6DQoJCXZpcnR1YWwgfmZ3VmVoaWNsZVBvb2woKSA9IDA7DQoNCgkJdm9pZCoqIG1fUG9vbEFkZHJlc3M7DQoJCXN0ZDo6dWludDMyX3QgbV9TaXplOw0KCQljaGFyIF9QYWRkaW5nMlszNl07DQoJCXN0ZDo6dWludDMyX3QqIG1fQml0QXJyYXk7DQoJCWNoYXIgX1BhZGRpbmczWzQwXTsNCgkJc3RkOjp1aW50MzJfdCBtX0l0ZW1Db3VudDsNCg0KCQlpbmxpbmUgYm9vbCBJc1ZhbGlkKGludCBpKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gKG1fQml0QXJyYXlbaSA+PiA1XSA+PiAoaSAmIDB4MUYpKSAmIDE7DQoJCX0NCg0KCQlpbmxpbmUgdm9pZCogR2V0QXQoaW50IGkpIGNvbnN0DQoJCXsNCgkJCWlmIChJc1ZhbGlkKGkpKQ0KCQkJCXJldHVybiBtX1Bvb2xBZGRyZXNzW2ldOw0KDQoJCQlyZXR1cm4gbnVsbHB0cjsNCgkJfQ0KCX07DQp9
+#pragma once
+
+namespace rage
+{
+	class fwVehiclePool
+	{
+	public:
+		virtual ~fwVehiclePool() = 0;
+
+		void** m_PoolAddress;
+		std::uint32_t m_Size;
+		char _Padding2[36];
+		std::uint32_t* m_BitArray;
+		char _Padding3[40];
+		std::uint32_t m_ItemCount;
+
+		inline bool IsValid(int i) const
+		{
+			return (m_BitArray[i >> 5] >> (i & 0x1F)) & 1;
+		}
+
+		inline void* GetAt(int i) const
+		{
+			if (IsValid(i))
+				return m_PoolAddress[i];
+
+			return nullptr;
+		}
+	};
+}

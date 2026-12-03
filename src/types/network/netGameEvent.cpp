@@ -1,1 +1,255 @@
-I2luY2x1ZGUgIm5ldEdhbWVFdmVudC5ocHAiDQojaW5jbHVkZSAidHlwZXMvZngvRXhwbG9zaW9uVHlwZS5ocHAiDQojaW5jbHVkZSAidHlwZXMvcmFnZS9kYXRCaXRCdWZmZXIuaHBwIg0KDQpib29sIENTY3JpcHRlZEdhbWVFdmVudDo6RGVzZXJpYWxpemUocmFnZTo6ZGF0Qml0QnVmZmVyJiBidWZmZXIpDQp7DQoJbV9BcmdzU2l6ZSA9IGJ1ZmZlci5SZWFkPHVpbnQzMl90PigzMik7DQoNCglpZiAobV9BcmdzU2l6ZSA+IHNpemVvZihtX0FyZ3MpKQ0KCQlyZXR1cm4gZmFsc2U7DQoNCglidWZmZXIuUmVhZEFycmF5Qnl0ZXMobV9BcmdzLCBtX0FyZ3NTaXplKTsNCglyZXR1cm4gdHJ1ZTsNCn0NCg0Kdm9pZCBDTmV0d29ya0luY3JlbWVudFN0YXRFdmVudDo6RGVzZXJpYWxpemUocmFnZTo6ZGF0Qml0QnVmZmVyJiBidWZmZXIpDQp7DQoJbV9TdGF0ID0gYnVmZmVyLlJlYWQ8dWludDMyX3Q+KDMyKTsNCgltX0Ftb3VudCA9IGJ1ZmZlci5SZWFkPHVpbnQzMl90PigzMiwgdHJ1ZSk7DQp9DQoNCnZvaWQgQ0Rvb3JCcmVha0V2ZW50OjpEZXNlcmlhbGl6ZShyYWdlOjpkYXRCaXRCdWZmZXImIGJ1ZmZlcikNCnsNCgltX1ZlaGljbGVJZCA9IGJ1ZmZlci5SZWFkPHVpbnQxNl90PigxMyk7DQoJbV9Eb29ySWQgPSBidWZmZXIuUmVhZDx1aW50OF90PigzKTsNCn0NCg0Kdm9pZCBDUGxheVNvdW5kRXZlbnQ6OkRlc2VyaWFsaXplKHJhZ2U6OmRhdEJpdEJ1ZmZlciYgYnVmZmVyKQ0Kew0KCW1fSXNFbnRpdHkgPSBidWZmZXIuUmVhZDxib29sPigxKTsNCg0KCWlmIChtX0lzRW50aXR5KQ0KCXsNCgkJbV9FbnRpdHlJZCA9IGJ1ZmZlci5SZWFkPHVpbnQxNl90PigxMyk7DQoJfQ0KCWVsc2UNCgl7DQoJCW1fUG9zaXRpb24gPSBidWZmZXIuUmVhZFBvc2l0aW9uKDE5KTsNCgl9DQoNCglib29sIGhhc19yZWYgPSBidWZmZXIuUmVhZDxib29sPigxKTsNCglpZiAoaGFzX3JlZikNCgl7DQoJCW1fUmVmSGFzaCA9IGJ1ZmZlci5SZWFkPHVpbnQzMl90PigzMik7DQoJfQ0KCWVsc2UNCgl7DQoJCW1fUmVmSGFzaCA9IDA7DQoJfQ0KDQoJbV9Tb3VuZEhhc2ggPSBidWZmZXIuUmVhZDx1aW50MzJfdD4oMzIpOw0KCW1fU291bmRJZCA9IGJ1ZmZlci5SZWFkPHVpbnQ4X3Q+KDgpOw0KDQoJYm9vbCBoYXNfc2NyaXB0X2hhc2ggPSBidWZmZXIuUmVhZDxib29sPigxKTsNCglpZiAoaGFzX3NjcmlwdF9oYXNoKQ0KCXsNCgkJbV9TY3JpcHRJZC5EZXNlcmlhbGl6ZShidWZmZXIpOw0KCX0NCgllbHNlDQoJew0KCQltX1NjcmlwdElkLm1fSGFzaCA9IDA7DQoJfQ0KfQ0KDQp2b2lkIENXZWFwb25EYW1hZ2VFdmVudDo6RGVzZXJpYWxpemUocmFnZTo6ZGF0Qml0QnVmZmVyJiBidWZmZXIpDQp7DQoJbV9EYW1hZ2VUeXBlID0gYnVmZmVyLlJlYWQ8dWludDhfdD4oMik7DQoJbV9XZWFwb25UeXBlID0gYnVmZmVyLlJlYWQ8dWludDMyX3Q+KDMyKTsNCgltX092ZXJyaWRlRGVmYXVsdERhbWFnZSA9IGJ1ZmZlci5SZWFkPGJvb2w+KDEpOw0KCW1fSGl0RW50aXR5V2VhcG9uID0gYnVmZmVyLlJlYWQ8Ym9vbD4oMSk7DQoJbV9IaXRXZWFwb25BbW1vQXR0YWNobWVudCA9IGJ1ZmZlci5SZWFkPGJvb2w+KDEpOw0KCW1fU2lsZW5jZWQgPSBidWZmZXIuUmVhZDxib29sPigxKTsNCgltX0RhbWFnZUZsYWdzID0gYnVmZmVyLlJlYWQ8dWludDMyX3Q+KDI1KTsNCg0KCWJvb2wgaGFzQWN0aW9uUmVzdWx0ID0gYnVmZmVyLlJlYWQ8Ym9vbD4oMSk7DQoJaWYgKGhhc0FjdGlvblJlc3VsdCkNCgl7DQoJCW1fQWN0aW9uUmVzdWx0TmFtZSA9IGJ1ZmZlci5SZWFkPHVpbnQzMl90PigzMik7DQoJCW1fQWN0aW9uUmVzdWx0SWQgPSBidWZmZXIuUmVhZDx1aW50MTZfdD4oMTYpOw0KCQltXzB4NkMNCgkJCT0gYnVmZmVyLlJlYWQ8dWludDMyX3Q+KDMyKTsNCgl9DQoNCglpZiAobV9PdmVycmlkZURlZmF1bHREYW1hZ2UpDQoJew0KCQltX1dlYXBvbkRhbWFnZSA9IGJ1ZmZlci5SZWFkPHVpbnQzMl90PigxNyk7DQoJfQ0KCWVsc2UNCgl7DQoJCW1fV2VhcG9uRGFtYWdlID0gMDsNCgl9DQoNCglib29sIF9mOTIgPSBidWZmZXIuUmVhZDx1aW50OF90PigxKTsNCglpZiAoX2Y5MikNCgl7DQoJCW1fMHg1Qw0KCQkJPSBidWZmZXIuUmVhZDx1aW50OF90Pig1KTsNCgl9DQoNCgltX0lzTmV0VGFyZ2V0UG9zID0gYnVmZmVyLlJlYWQ8dWludDhfdD4oMSk7DQoNCglpZiAobV9Jc05ldFRhcmdldFBvcykNCgl7DQoJCW1fTG9jYWxQb3MueCA9IGJ1ZmZlci5SZWFkU2lnbmVkRmxvYXQoMTYsIDkwLmYpOw0KCQltX0xvY2FsUG9zLnkgPSBidWZmZXIuUmVhZFNpZ25lZEZsb2F0KDE2LCA5MC5mKTsNCgkJbV9Mb2NhbFBvcy56ID0gYnVmZmVyLlJlYWRTaWduZWRGbG9hdCgxNiwgOTAuZik7DQoJfQ0KDQoJaWYgKG1fRGFtYWdlVHlwZSA9PSAzKQ0KCXsNCgkJbV9EYW1hZ2VUaW1lID0gYnVmZmVyLlJlYWQ8dWludDMyX3Q+KDMyKTsNCgkJbV9XaWxsS2lsbCA9IGJ1ZmZlci5SZWFkPGJvb2w+KDEpOw0KDQoJCWlmIChoYXNBY3Rpb25SZXN1bHQpDQoJCXsNCgkJCW1fSGl0R2xvYmFsSWQgPSBidWZmZXIuUmVhZDx1aW50MTZfdD4oMTMpOw0KCQl9DQoJCWVsc2UNCgkJew0KCQkJbV9IaXRHbG9iYWxJZCA9IDA7DQoJCX0NCg0KCQlib29sIGYxMTIgPSBidWZmZXIuUmVhZDxib29sPigxKTsNCgkJaWYgKGYxMTIpDQoJCXsNCgkJCW1fMHg3NA0KCQkJCT0gYnVmZmVyLlJlYWQ8dWludDE2X3Q+KDE2KTsNCgkJfQ0KCQllbHNlDQoJCXsNCgkJCW1fMHg3NA0KCQkJCT0gYnVmZmVyLlJlYWQ8dWludDE2X3Q+KDExKTsNCgkJfQ0KCX0NCgllbHNlDQoJew0KCQltX1BhcmVudEdsb2JhbElkID0gYnVmZmVyLlJlYWQ8dWludDE2X3Q+KDEzKTsNCgkJbV9IaXRHbG9iYWxJZCA9IGJ1ZmZlci5SZWFkPHVpbnQxNl90PigxMyk7DQoJfQ0KDQoJaWYgKG1fRGFtYWdlVHlwZSA8IDIpDQoJew0KCQltX0xvY2FsUG9zLnggPSBidWZmZXIuUmVhZFNpZ25lZEZsb2F0KDE2LCA5MC5mKTsNCgkJbV9Mb2NhbFBvcy55ID0gYnVmZmVyLlJlYWRTaWduZWRGbG9hdCgxNiwgOTAuZik7DQoJCW1fTG9jYWxQb3MueiA9IGJ1ZmZlci5SZWFkU2lnbmVkRmxvYXQoMTYsIDkwLmYpOw0KDQoJCWlmIChtX0RhbWFnZVR5cGUgPT0gMSkNCgkJew0KCQkJYm9vbCBoYXNWZWhpY2xlRGF0YSA9IGJ1ZmZlci5SZWFkPGJvb2w+KDEpOw0KDQoJCQlpZiAoaGFzVmVoaWNsZURhdGEpDQoJCQl7DQoJCQkJbV9UeXJlSW5kZXggPSBidWZmZXIuUmVhZDx1aW50OF90Pig0KTsNCgkJCQltX1N1c3BlbnNpb25JbmRleCA9IGJ1ZmZlci5SZWFkPHVpbnQ4X3Q+KDQpOw0KCQkJfQ0KCQl9DQoJfQ0KCWVsc2UNCgl7DQoJCW1fSGl0Q29tcG9uZW50ID0gYnVmZmVyLlJlYWQ8aW50Pig1KTsNCgl9DQoNCgltXzB4ODkNCgkJPSBidWZmZXIuUmVhZDxib29sPigxKTsNCgkJbV9IYXNJbXBhY3REaXIgPSBidWZmZXIuUmVhZDxib29sPigxKTsNCg0KCQlpZiAobV9IYXNJbXBhY3REaXIpDQoJCXsNCgkJCW1fSW1wYWN0RGlyLnggPSBidWZmZXIuUmVhZFNpZ25lZEZsb2F0KDE2LCA2LjI4MzE4NTVmKTsNCgkJCW1fSW1wYWN0RGlyLnkgPSBidWZmZXIuUmVhZFNpZ25lZEZsb2F0KDE2LCA2LjI4MzE4NTVmKTsNCgkJCW1fSW1wYWN0RGlyLnogPSBidWZmZXIuUmVhZFNpZ25lZEZsb2F0KDE2LCA2LjI4MzE4NTVmKTsNCgkJfQ0KfQ0KDQp2b2lkIENBY3RpdmF0ZVZlaGljbGVTcGVjaWFsQWJpbGl0eUV2ZW50OjpEZXNlcmlhbGl6ZShyYWdlOjpkYXRCaXRCdWZmZXImIGJ1ZmZlcikNCnsNCgltX1ZlaGljbGVJZCA9IGJ1ZmZlci5SZWFkPHVpbnQxNl90PigxMyk7DQoJbV9BYmlsaXR5VHlwZSA9IGJ1ZmZlci5SZWFkPHVpbnQzMl90PigzKTsNCn0NCg0Kdm9pZCBDRXhwbG9zaW9uRXZlbnQ6OkRlc2VyaWFsaXplKHJhZ2U6OmRhdEJpdEJ1ZmZlciYgYnVmZmVyKQ0Kew0KCW1fMHhCQQ0KCQk9IGJ1ZmZlci5SZWFkPHVpbnQxNl90PigxNik7DQoJCW1fVGFyZ2V0RW50aXR5ID0gYnVmZmVyLlJlYWQ8dWludDE2X3Q+KDEzKTsNCgkJbV9Pd25lck5ldElkID0gYnVmZmVyLlJlYWQ8dWludDE2X3Q+KDEzKTsNCgkJbV9VbmtOZXRJZCA9IGJ1ZmZlci5SZWFkPHVpbnQxNl90PigxMyk7DQoJCW1fRXhwbG9zaW9uVHlwZSA9IGJ1ZmZlci5SZWFkPEV4cGxvc2lvblR5cGU+KDgsIHRydWUpOw0KCQltX0RhbWFnZVNjYWxlID0gYnVmZmVyLlJlYWRGbG9hdCg4LCAxLjBmKTsNCgkJbV9Qb3NpdGlvbiA9IGJ1ZmZlci5SZWFkUG9zaXRpb24oMjIpOw0KCQltXzB4RjINCgkJCT0gYnVmZmVyLlJlYWQ8Ym9vbD4oMSk7DQoJCQltXzB4NjgNCgkJCQk9IGJ1ZmZlci5SZWFkPHVpbnQzMl90PigxNik7DQoJCQkJbV9DYW1lcmFTaGFrZSA9IGJ1ZmZlci5SZWFkU2lnbmVkRmxvYXQoOCwgMS4wZik7DQoJCQkJbV9Jc0F1ZGlibGUgPSBidWZmZXIuUmVhZDxib29sPigxKTsNCgkJCQltXzB4QkQNCgkJCQkJPSBidWZmZXIuUmVhZDxib29sPigxKTsNCgkJCQkJbV9Jc0ludmlzaWJsZSA9IGJ1ZmZlci5SZWFkPGJvb2w+KDEpOw0KCQkJCQltXzB4N0UNCgkJCQkJCT0gYnVmZmVyLlJlYWQ8Ym9vbD4oMSk7DQoJCQkJCQltX0FkZE93bmVkRXhwbG9zaW9uID0gYnVmZmVyLlJlYWQ8Ym9vbD4oMSk7DQoJCQkJCQltXzB4RjENCgkJCQkJCQk9IGJ1ZmZlci5SZWFkPGJvb2w+KDEpOw0KCQkJCQkJCW1fSGFzVGFyZ2V0RW50MiA9IGJ1ZmZlci5SZWFkPGJvb2w+KDEpOw0KCQkJCQkJCW1fVGFyZ2V0RW50MiA9IGJ1ZmZlci5SZWFkPHVpbnQxNl90PigxMyk7DQoJCQkJCQkJbV8weDgwDQoJCQkJCQkJCT0gYnVmZmVyLlJlYWRWZWN0b3IzKDE2LCAxLjFmKTsNCgkJCQkJCQkJbV8weEJFDQoJCQkJCQkJCQk9IGJ1ZmZlci5SZWFkPGJvb2w+KDEpOw0KCQkJCQkJCQkJbV8weEJGDQoJCQkJCQkJCQkJPSBidWZmZXIuUmVhZDxib29sPigxKTsNCgkJCQkJCQkJCQltXzB4QTQNCgkJCQkJCQkJCQkJPSBidWZmZXIuUmVhZDx1aW50MzJfdD4oMzIpOw0KCQkJCQkJCQkJCQltX0ludGVyaW9ySW5kZXggPSBidWZmZXIuUmVhZDx1aW50MzJfdD4oMzIpOw0KDQoJCQkJCQkJCQkJCWlmIChtXzB4RjIpDQoJCQkJCQkJCQkJCXsNCgkJCQkJCQkJCQkJCW1fUG9zaXRpb25VbmsgPSBidWZmZXIuUmVhZFBvc2l0aW9uKDMxKTsNCgkJCQkJCQkJCQkJfQ0KDQoJCQkJCQkJCQkJCW1fMHhGMA0KCQkJCQkJCQkJCQkJPSBidWZmZXIuUmVhZDxib29sPigxKTsNCg0KCQkJCQkJCQkJCQkJaWYgKG1fQWRkT3duZWRFeHBsb3Npb24pDQoJCQkJCQkJCQkJCQl7DQoJCQkJCQkJCQkJCQkJbV9TY3JpcHRIYXNoID0gYnVmZmVyLlJlYWQ8dWludDMyX3Q+KDMyKTsNCgkJCQkJCQkJCQkJCQltX1Byb2dyYW1Db3VudGVyID0gYnVmZmVyLlJlYWQ8dWludDMyX3Q+KDMyKTsNCgkJCQkJCQkJCQkJCX0NCg0KCQkJCQkJCQkJCQkJaWYgKG1fMHhGMCkNCgkJCQkJCQkJCQkJCXsNCgkJCQkJCQkJCQkJCQltXzB4REENCgkJCQkJCQkJCQkJCQkJPSBidWZmZXIuUmVhZDx1aW50MTZfdD4oMTYpOw0KDQoJCQkJCQkJCQkJCQkJCWlmIChtXzB4QkYpDQoJCQkJCQkJCQkJCQkJCXsNCgkJCQkJCQkJCQkJCQkJCW1fMHhEOA0KCQkJCQkJCQkJCQkJCQkJCT0gYnVmZmVyLlJlYWQ8dWludDhfdD4oOCk7DQoJCQkJCQkJCQkJCQkJCX0NCgkJCQkJCQkJCQkJCX0NCn0NCg0Kdm9pZCBDVXBkYXRlRnhuRXZlbnQ6OkRlc2VyaWFsaXplKHJhZ2U6OmRhdEJpdEJ1ZmZlciYgYnVmZmVyKQ0Kew0KCW1fMHgzMA0KCQk9IGJ1ZmZlci5SZWFkPHVpbnQzMl90PigzMik7DQoJCW1fMHgzNA0KCQkJPSBidWZmZXIuUmVhZDx1aW50MzJfdD4oMzIpOw0KfQ0KDQp2b2lkIENSYWdkb2xsUmVxdWVzdEV2ZW50OjpEZXNlcmlhbGl6ZShyYWdlOjpkYXRCaXRCdWZmZXImIGJ1ZmZlcikNCnsNCgltX1BlZFRvUmFnZG9sbCA9IGJ1ZmZlci5SZWFkPHVpbnQxNl90PigxMyk7DQp9DQo=
+#include "netGameEvent.hpp"
+#include "types/fx/ExplosionType.hpp"
+#include "types/rage/datBitBuffer.hpp"
+
+bool CScriptedGameEvent::Deserialize(rage::datBitBuffer& buffer)
+{
+	m_ArgsSize = buffer.Read<uint32_t>(32);
+
+	if (m_ArgsSize > sizeof(m_Args))
+		return false;
+
+	buffer.ReadArrayBytes(m_Args, m_ArgsSize);
+	return true;
+}
+
+void CNetworkIncrementStatEvent::Deserialize(rage::datBitBuffer& buffer)
+{
+	m_Stat = buffer.Read<uint32_t>(32);
+	m_Amount = buffer.Read<uint32_t>(32, true);
+}
+
+void CDoorBreakEvent::Deserialize(rage::datBitBuffer& buffer)
+{
+	m_VehicleId = buffer.Read<uint16_t>(13);
+	m_DoorId = buffer.Read<uint8_t>(3);
+}
+
+void CPlaySoundEvent::Deserialize(rage::datBitBuffer& buffer)
+{
+	m_IsEntity = buffer.Read<bool>(1);
+
+	if (m_IsEntity)
+	{
+		m_EntityId = buffer.Read<uint16_t>(13);
+	}
+	else
+	{
+		m_Position = buffer.ReadPosition(19);
+	}
+
+	bool has_ref = buffer.Read<bool>(1);
+	if (has_ref)
+	{
+		m_RefHash = buffer.Read<uint32_t>(32);
+	}
+	else
+	{
+		m_RefHash = 0;
+	}
+
+	m_SoundHash = buffer.Read<uint32_t>(32);
+	m_SoundId = buffer.Read<uint8_t>(8);
+
+	bool has_script_hash = buffer.Read<bool>(1);
+	if (has_script_hash)
+	{
+		m_ScriptId.Deserialize(buffer);
+	}
+	else
+	{
+		m_ScriptId.m_Hash = 0;
+	}
+}
+
+void CWeaponDamageEvent::Deserialize(rage::datBitBuffer& buffer)
+{
+	m_DamageType = buffer.Read<uint8_t>(2);
+	m_WeaponType = buffer.Read<uint32_t>(32);
+	m_OverrideDefaultDamage = buffer.Read<bool>(1);
+	m_HitEntityWeapon = buffer.Read<bool>(1);
+	m_HitWeaponAmmoAttachment = buffer.Read<bool>(1);
+	m_Silenced = buffer.Read<bool>(1);
+	m_DamageFlags = buffer.Read<uint32_t>(25);
+
+	bool hasActionResult = buffer.Read<bool>(1);
+	if (hasActionResult)
+	{
+		m_ActionResultName = buffer.Read<uint32_t>(32);
+		m_ActionResultId = buffer.Read<uint16_t>(16);
+		m_0x6C
+			= buffer.Read<uint32_t>(32);
+	}
+
+	if (m_OverrideDefaultDamage)
+	{
+		m_WeaponDamage = buffer.Read<uint32_t>(17);
+	}
+	else
+	{
+		m_WeaponDamage = 0;
+	}
+
+	bool _f92 = buffer.Read<uint8_t>(1);
+	if (_f92)
+	{
+		m_0x5C
+			= buffer.Read<uint8_t>(5);
+	}
+
+	m_IsNetTargetPos = buffer.Read<uint8_t>(1);
+
+	if (m_IsNetTargetPos)
+	{
+		m_LocalPos.x = buffer.ReadSignedFloat(16, 90.f);
+		m_LocalPos.y = buffer.ReadSignedFloat(16, 90.f);
+		m_LocalPos.z = buffer.ReadSignedFloat(16, 90.f);
+	}
+
+	if (m_DamageType == 3)
+	{
+		m_DamageTime = buffer.Read<uint32_t>(32);
+		m_WillKill = buffer.Read<bool>(1);
+
+		if (hasActionResult)
+		{
+			m_HitGlobalId = buffer.Read<uint16_t>(13);
+		}
+		else
+		{
+			m_HitGlobalId = 0;
+		}
+
+		bool f112 = buffer.Read<bool>(1);
+		if (f112)
+		{
+			m_0x74
+				= buffer.Read<uint16_t>(16);
+		}
+		else
+		{
+			m_0x74
+				= buffer.Read<uint16_t>(11);
+		}
+	}
+	else
+	{
+		m_ParentGlobalId = buffer.Read<uint16_t>(13);
+		m_HitGlobalId = buffer.Read<uint16_t>(13);
+	}
+
+	if (m_DamageType < 2)
+	{
+		m_LocalPos.x = buffer.ReadSignedFloat(16, 90.f);
+		m_LocalPos.y = buffer.ReadSignedFloat(16, 90.f);
+		m_LocalPos.z = buffer.ReadSignedFloat(16, 90.f);
+
+		if (m_DamageType == 1)
+		{
+			bool hasVehicleData = buffer.Read<bool>(1);
+
+			if (hasVehicleData)
+			{
+				m_TyreIndex = buffer.Read<uint8_t>(4);
+				m_SuspensionIndex = buffer.Read<uint8_t>(4);
+			}
+		}
+	}
+	else
+	{
+		m_HitComponent = buffer.Read<int>(5);
+	}
+
+	m_0x89
+		= buffer.Read<bool>(1);
+		m_HasImpactDir = buffer.Read<bool>(1);
+
+		if (m_HasImpactDir)
+		{
+			m_ImpactDir.x = buffer.ReadSignedFloat(16, 6.2831855f);
+			m_ImpactDir.y = buffer.ReadSignedFloat(16, 6.2831855f);
+			m_ImpactDir.z = buffer.ReadSignedFloat(16, 6.2831855f);
+		}
+}
+
+void CActivateVehicleSpecialAbilityEvent::Deserialize(rage::datBitBuffer& buffer)
+{
+	m_VehicleId = buffer.Read<uint16_t>(13);
+	m_AbilityType = buffer.Read<uint32_t>(3);
+}
+
+void CExplosionEvent::Deserialize(rage::datBitBuffer& buffer)
+{
+	m_0xBA
+		= buffer.Read<uint16_t>(16);
+		m_TargetEntity = buffer.Read<uint16_t>(13);
+		m_OwnerNetId = buffer.Read<uint16_t>(13);
+		m_UnkNetId = buffer.Read<uint16_t>(13);
+		m_ExplosionType = buffer.Read<ExplosionType>(8, true);
+		m_DamageScale = buffer.ReadFloat(8, 1.0f);
+		m_Position = buffer.ReadPosition(22);
+		m_0xF2
+			= buffer.Read<bool>(1);
+			m_0x68
+				= buffer.Read<uint32_t>(16);
+				m_CameraShake = buffer.ReadSignedFloat(8, 1.0f);
+				m_IsAudible = buffer.Read<bool>(1);
+				m_0xBD
+					= buffer.Read<bool>(1);
+					m_IsInvisible = buffer.Read<bool>(1);
+					m_0x7E
+						= buffer.Read<bool>(1);
+						m_AddOwnedExplosion = buffer.Read<bool>(1);
+						m_0xF1
+							= buffer.Read<bool>(1);
+							m_HasTargetEnt2 = buffer.Read<bool>(1);
+							m_TargetEnt2 = buffer.Read<uint16_t>(13);
+							m_0x80
+								= buffer.ReadVector3(16, 1.1f);
+								m_0xBE
+									= buffer.Read<bool>(1);
+									m_0xBF
+										= buffer.Read<bool>(1);
+										m_0xA4
+											= buffer.Read<uint32_t>(32);
+											m_InteriorIndex = buffer.Read<uint32_t>(32);
+
+											if (m_0xF2)
+											{
+												m_PositionUnk = buffer.ReadPosition(31);
+											}
+
+											m_0xF0
+												= buffer.Read<bool>(1);
+
+												if (m_AddOwnedExplosion)
+												{
+													m_ScriptHash = buffer.Read<uint32_t>(32);
+													m_ProgramCounter = buffer.Read<uint32_t>(32);
+												}
+
+												if (m_0xF0)
+												{
+													m_0xDA
+														= buffer.Read<uint16_t>(16);
+
+														if (m_0xBF)
+														{
+															m_0xD8
+																= buffer.Read<uint8_t>(8);
+														}
+												}
+}
+
+void CUpdateFxnEvent::Deserialize(rage::datBitBuffer& buffer)
+{
+	m_0x30
+		= buffer.Read<uint32_t>(32);
+		m_0x34
+			= buffer.Read<uint32_t>(32);
+}
+
+void CRagdollRequestEvent::Deserialize(rage::datBitBuffer& buffer)
+{
+	m_PedToRagdoll = buffer.Read<uint16_t>(13);
+}

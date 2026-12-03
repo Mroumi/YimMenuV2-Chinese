@@ -1,1 +1,235 @@
-77u/I2luY2x1ZGUgIkN1c3RvbU1hdGNobWFraW5nLmhwcCIKI2luY2x1ZGUgImNvcmUvdXRpbC9Kb2FhdC5ocHAiCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL01hdGNobWFraW5nSWQuaHBwIgojaW5jbHVkZSAidHlwZXMvbmV0d29yay9ybFNlc3Npb25EZXRhaWwuaHBwIgojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9Cb29sQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0ludENvbW1hbmQuaHBwIgojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9MaXN0Q29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2hvb2tzL0hvb2tzLmhwcCIKI2luY2x1ZGUgImNvcmUvaG9va2luZy9EZXRvdXJIb29rLmhwcCIKI2luY2x1ZGUgImNvcmUvYmFja2VuZC9GaWJlclBvb2wuaHBwIgojaW5jbHVkZSAiY29yZS9iYWNrZW5kL1NjcmlwdE1nci5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJc3RhdGljIHN0ZDo6dmVjdG9yPHN0ZDo6cGFpcjxpbnQsIGNvbnN0IGNoYXIqPj4gZ19SZWdpb25Db2RlcyA9IHsKCSAgICB7MCwgIueLrOiBlOS9kyJ9LAoJICAgIHsxLCAi5Y2X576OIn0sCgkgICAgezIsICLnvo7lm73kuJzpg6gifSwKCSAgICB7MywgIuasp+a0siJ9LAoJICAgIHs0LCAi5Lit5Zu9In0sCgkgICAgezUsICLmvrPlpKfliKnkupoifSwKCSAgICB7NiwgIue+juWbveilv+mDqCJ9LAoJICAgIHs3LCAi5pel5pysIn0sCgkgICAgezgsICLmnKrnn6UifSwKCX07CgoJc3RhdGljIHN0ZDo6dmVjdG9yPHN0ZDo6cGFpcjxpbnQsIGNvbnN0IGNoYXIqPj4gZ19MYW5ndWFnZVR5cGVzID0gewoJICAgIHswLCAi6Iux6K+tIn0sCgkgICAgezEsICLms5Xor60ifSwKCSAgICB7MiwgIuW+t+ivrSJ9LAoJICAgIHszLCAi5oSP5aSn5Yip6K+tIn0sCgkgICAgezQsICLopb/nj63niZnor63vvIjopb/nj63niZnvvIkifSwKCSAgICB7NSwgIuiRoeiQhOeJmeivre+8iOW3tOilv++8iSJ9LAoJICAgIHs2LCAi5rOi5YWw6K+tIn0sCgkgICAgezcsICLkv4Tor60ifSwKCSAgICB7OCwgIumfqeivrSJ9LAoJICAgIHs5LCAi57mB5L2T5Lit5paHIn0sCgkgICAgezEwLCAi5pel6K+tIn0sCgkgICAgezExLCAi6KW/54+t54mZ6K+t77yI5aKo6KW/5ZOl77yJIn0sCgkgICAgezEyLCAi566A5L2T5Lit5paHIn0sCgl9OwoKCUJvb2xDb21tYW5kIF9TcG9vZlJlZ2lvblR5cGV7CgkgICAgIm1tc3Bvb2ZyZWdpb250eXBlIiwgIuS8quijheWcsOWMuuexu+WeiyIsICLkvKroo4XmiJjlsYDnmoTlnLDljLrnsbvlnosifTsKCUxpc3RDb21tYW5kIF9SZWdpb25UeXBlewoJICAgICJtbXJlZ2lvbnR5cGUiLCAi5Zyw5Yy657G75Z6LIiwgIuimgeWwhuaImOWxgOS8quijheaIkOeahOWcsOWMuiIsCgkJZ19SZWdpb25Db2Rlc307CgoJQm9vbENvbW1hbmQgX1Nwb29mTGFuZ3VhZ2V7CgkgICAgIm1tc3Bvb2ZsYW5ndWFnZSIsICLkvKroo4Xor63oqIAiLCAi5Lyq6KOF5oiY5bGA6K+t6KiAIn07CglMaXN0Q29tbWFuZCBfTGFuZ3VhZ2V7CgkgICAgIm1tbGFuZ3VhZ2UiLCAi6K+t6KiAIiwgIuimgeWwhuaImOWxgOS8quijheaIkOeahOivreiogCIsCgkgICAgZ19MYW5ndWFnZVR5cGVzfTsKCglCb29sQ29tbWFuZCBfU3Bvb2ZQbGF5ZXJDb3VudHsKCSAgICAibW1zcG9vZnBsYXllcmNvdW50IiwgIuS8quijheeOqeWutuaVsOmHjyIsICLkvKroo4XmiJjlsYDnjqnlrrbmlbDph48ifTsKCUludENvbW1hbmQgX1BsYXllckNvdW50ewoJICAgICJtbXBsYXllcmNvdW50IiwgIueOqeWutuaVsOmHjyIsICLopoHlsIbmiJjlsYDkvKroo4XmiJDnmoTnjqnlrrbmlbDph48iLAoJICAgIDEsCgkgICAgMzIsCgkgICAgMjV9OwoKCUJvb2xDb21tYW5kIF9NdWx0aXBsZXhTZXNzaW9uewoJICAgICJtbW11bHRpcGxleHNlc3Npb24iLCAi5aSa6Lev5aSN55So5oiY5bGAIiwgIumAmui/h+aJmOeuoeWkmuS4quWunuS+i+iuqeS9oOeahOaImOWxgOWvueWFtuS7lueOqeWutuabtOWPr+ingeOAgumrmOaVsOWAvOWPr+iDveiuqeS9oOeahOaImOWxgOeerOmXtOeIhua7oeOAgumjjumZqeiHqui0nyJ9OwoJSW50Q29tbWFuZCBfTXVsdGlwbGV4Q291bnR7CgkgICAgIm1tbXVsdGlwbGV4c2Vzc2lvbmNvdW50IiwgIuWkmui3r+WkjeeUqOaImOWxgOaVsOmHjyIsICLkuLrljLnphY3lrqPkvKDnmoTmiJjlsYDmlbDph48iLAoJICAgIDIsCgkgICAgNywKCSAgICA1fTsKfQoKbmFtZXNwYWNlIFlpbU1lbnUKewoJc3RhdGljIHN0ZDo6dWludDMyX3QgR2V0SWRIYXNoKE1hdGNobWFraW5nSWQqIGlkKQoJewoJCXJldHVybiBKb2FhdChpZC0+bV9kYXRhMSk7Cgl9CgoJc3RhdGljIHZvaWQgUGF0Y2hNYXRjaG1ha2luZ0F0dHJzKE1hdGNobWFraW5nQXR0cmlidXRlcyogYXR0cnMpCgl7CgkJaWYgKEZlYXR1cmVzOjpfU3Bvb2ZSZWdpb25UeXBlLkdldFN0YXRlKCkpCgkJewoJCQlhdHRycy0+bV9QYXJhbVZhbHVlc1s0XSA9IEZlYXR1cmVzOjpfUmVnaW9uVHlwZS5HZXRTdGF0ZSgpOwoJCX0KCgkJaWYgKEZlYXR1cmVzOjpfU3Bvb2ZMYW5ndWFnZS5HZXRTdGF0ZSgpKQoJCXsKCQkJYXR0cnMtPm1fUGFyYW1WYWx1ZXNbM10gPSBGZWF0dXJlczo6X0xhbmd1YWdlLkdldFN0YXRlKCk7CgkJfQoKCQlpZiAoRmVhdHVyZXM6Ol9TcG9vZlBsYXllckNvdW50LkdldFN0YXRlKCkpCgkJewoJCQlhdHRycy0+bV9QYXJhbVZhbHVlc1syXSA9IEZlYXR1cmVzOjpfUGxheWVyQ291bnQuR2V0U3RhdGUoKTsKCQl9Cgl9CgoJQ3VzdG9tTWF0Y2htYWtpbmc6OkN1c3RvbU1hdGNobWFraW5nKCkKCXsKCgl9CgoJYm9vbCBDdXN0b21NYXRjaG1ha2luZzo6T25BZHZlcnRpc2VJbXBsKGludCYgbnVtX3Nsb3RzLCBpbnQmIGF2YWlsYWJsZV9zbG90cywgcmFnZTo6cmxTZXNzaW9uSW5mbyogaW5mbywgTWF0Y2htYWtpbmdBdHRyaWJ1dGVzKiBhdHRycywgTWF0Y2htYWtpbmdJZCogaWQsIHJhZ2U6OnJsVGFza1N0YXR1cyogc3RhdHVzKQoJewoJCVBhdGNoTWF0Y2htYWtpbmdBdHRycyhhdHRycyk7CgoJCWlmICghRmVhdHVyZXM6Ol9NdWx0aXBsZXhTZXNzaW9uLkdldFN0YXRlKCkpCgkJCXJldHVybiB0cnVlOyAvLyBsZXQgdGhlIGRlZmF1bHQgZ2FtZSBjb2RlIHJ1bgoKCQlpZiAoc3RhdHVzLT5tX1N0YXR1cykKCQkJcmV0dXJuIGZhbHNlOwoKCQlzdGF0dXMtPm1fU3RhdHVzID0gMTsgLy8gc2V0IHRhc2sgaW4gcHJvZ3Jlc3MKCgkJYXV0byBudW1fc2xvdHNfY29weSA9IG51bV9zbG90czsKCQlhdXRvIGF2YWlsYWJsZV9zbG90c19jb3B5ID0gYXZhaWxhYmxlX3Nsb3RzOwoJCUZpYmVyUG9vbDo6UHVzaChbdGhpcywgbnVtX3Nsb3RzX2NvcHksIGF2YWlsYWJsZV9zbG90c19jb3B5LCBpbmZvLCBhdHRycywgaWQsIHN0YXR1c10gewoJCQlyYWdlOjpybFRhc2tTdGF0dXMgZmlyc3RfYWR2ZXJ0X3N0YXR1czsKCQkJaWYgKCFCYXNlSG9vazo6R2V0PEhvb2tzOjpNYXRjaG1ha2luZzo6TWF0Y2htYWtpbmdBZHZlcnRpc2UsIERldG91ckhvb2s8ZGVjbHR5cGUoJkhvb2tzOjpNYXRjaG1ha2luZzo6TWF0Y2htYWtpbmdBZHZlcnRpc2UpPj4oKS0+T3JpZ2luYWwoKSgwLCBudW1fc2xvdHNfY29weSwgYXZhaWxhYmxlX3Nsb3RzX2NvcHksIGF0dHJzLCAtMSwgaW5mbywgaWQsICZmaXJzdF9hZHZlcnRfc3RhdHVzKSkKCQkJewoJCQkJTE9HRihXQVJOSU5HLCAiT25BZHZlcnRpc2VJbXBsKCk6IE1hdGNobWFraW5nQWR2ZXJ0aXNlIHJldHVybmVkIGZhbHNlIGZvciB0aGUgaW5pdGlhbCBhZHZlcnRpc2VtZW50Iik7CgkJCQlzdGF0dXMtPm1fU3RhdHVzID0gMjsKCQkJCXJldHVybjsKCQkJfQoKCQkJd2hpbGUgKGZpcnN0X2FkdmVydF9zdGF0dXMubV9TdGF0dXMgPT0gMSkKCQkJCVNjcmlwdE1ncjo6WWllbGQoKTsKCgkJCWlmIChmaXJzdF9hZHZlcnRfc3RhdHVzLm1fU3RhdHVzID09IDIpCgkJCXsKCQkJCUxPR0YoV0FSTklORywgIk9uQWR2ZXJ0aXNlSW1wbCgpOiBNYXRjaG1ha2luZ0FkdmVydGlzZSBmYWlsZWQgZm9yIHRoZSBpbml0aWFsIGFkdmVydGlzZW1lbnQgd2l0aCBjb2RlIHt9Iiwgc3RhdHVzLT5tX0Vycm9yQ29kZSk7CgkJCQlzdGF0dXMtPm1fU3RhdHVzID0gMjsKCQkJCXJldHVybjsKCQkJfQoKCQkJYXV0byBpZF9oYXNoID0gR2V0SWRIYXNoKGlkKTsKCgkJCW1fTXVsdGlwbGV4ZWRTZXNzaW9ucy5lbXBsYWNlKGlkX2hhc2gsIHN0ZDo6dmVjdG9yPE1hdGNobWFraW5nSWQ+e30pOwoJCQkKCQkJLy8gY3JlYXRlIHRoZSBtdWx0aXBsZXhlZCBzZXNzaW9ucwoJCQlmb3IgKGludCBpID0gMDsgaSA8IEZlYXR1cmVzOjpfTXVsdGlwbGV4Q291bnQuR2V0U3RhdGUoKSAtIDE7IGkrKykKCQkJewoJCQkJRmliZXJQb29sOjpQdXNoKFt0aGlzLCBudW1fc2xvdHNfY29weSwgYXZhaWxhYmxlX3Nsb3RzX2NvcHksIGluZm8sIGF0dHJzLCBzdGF0dXMsIGlkX2hhc2gsIGldIHsKCQkJCQlyYWdlOjpybFRhc2tTdGF0dXMgYWRkaXRpb25hbF9hZHZlcnRfc3RhdHVzOwoJCQkJCU1hdGNobWFraW5nSWQgYWRkaXRpb25hbF9pZDsKCgkJCQkJaWYgKCFCYXNlSG9vazo6R2V0PEhvb2tzOjpNYXRjaG1ha2luZzo6TWF0Y2htYWtpbmdBZHZlcnRpc2UsIERldG91ckhvb2s8ZGVjbHR5cGUoJkhvb2tzOjpNYXRjaG1ha2luZzo6TWF0Y2htYWtpbmdBZHZlcnRpc2UpPj4oKS0+T3JpZ2luYWwoKSgwLCBudW1fc2xvdHNfY29weSwgYXZhaWxhYmxlX3Nsb3RzX2NvcHksIGF0dHJzLCAtMSwgaW5mbywgJmFkZGl0aW9uYWxfaWQsICZhZGRpdGlvbmFsX2FkdmVydF9zdGF0dXMpKQoJCQkJCXsKCQkJCQkJTE9HRihXQVJOSU5HLCAiT25BZHZlcnRpc2VJbXBsKCk6IE1hdGNobWFraW5nQWR2ZXJ0aXNlIHJldHVybmVkIGZhbHNlIGZvciBhZGRpdGlvbmFsIGFkdmVydGlzZW1lbnQge30iLCBpKTsKCQkJCQkJcmV0dXJuOwoJCQkJCX0KCgkJCQkJd2hpbGUgKGFkZGl0aW9uYWxfYWR2ZXJ0X3N0YXR1cy5tX1N0YXR1cyA9PSAxKQoJCQkJCQlTY3JpcHRNZ3I6OllpZWxkKCk7CgoJCQkJCWlmIChhZGRpdGlvbmFsX2FkdmVydF9zdGF0dXMubV9TdGF0dXMgPT0gMikKCQkJCQl7CgkJCQkJCUxPR0YoV0FSTklORywgIk9uQWR2ZXJ0aXNlSW1wbCgpOiBNYXRjaG1ha2luZ0FkdmVydGlzZSBmYWlsZWQgZm9yIHRoZSBhZGRpdGlvbmFsIGFkdmVydGlzZW1lbnQge30gd2l0aCBjb2RlIHt9IiwgaSwgc3RhdHVzLT5tX0Vycm9yQ29kZSk7CgkJCQkJCXJldHVybjsKCQkJCQl9CgoJCQkJCWlmIChhdXRvIGl0ID0gbV9NdWx0aXBsZXhlZFNlc3Npb25zLmZpbmQoaWRfaGFzaCk7IGl0ICE9IG1fTXVsdGlwbGV4ZWRTZXNzaW9ucy5lbmQoKSkKCQkJCQkJaXQtPnNlY29uZC5wdXNoX2JhY2soYWRkaXRpb25hbF9pZCk7CgkJCQl9KTsKCQkJfQoKCQkJc3RhdHVzLT5tX1N0YXR1cyA9IDM7IC8vIHNpZ25hbCBzdWNjZXNzIHRvIGdhbWUKCQl9KTsKCgkJcmV0dXJuIGZhbHNlOyAvLyB3ZSdyZSBoYW5kbGluZyB0aGUgcmVxdWVzdCBub3cKCX0KCgl2b2lkIEN1c3RvbU1hdGNobWFraW5nOjpPblVwZGF0ZUltcGwoaW50JiBudW1fc2xvdHMsIGludCYgYXZhaWxhYmxlX3Nsb3RzLCByYWdlOjpybFNlc3Npb25JbmZvKiBpbmZvLCBNYXRjaG1ha2luZ0F0dHJpYnV0ZXMqIGF0dHJzLCBNYXRjaG1ha2luZ0lkKiBpZCkKCXsKCQlQYXRjaE1hdGNobWFraW5nQXR0cnMoYXR0cnMpOwoJCWF1dG8gaGFzaCA9IEdldElkSGFzaChpZCk7CgoJCS8vIGNoZWNrIGlmIHRoZSBnYW1lIGlzIHRyeWluZyB0byB1cGRhdGUgYSBzZXNzaW9uIHdlJ3ZlIG11bHRpcGxleGVkCgkJaWYgKGF1dG8gaXQgPSBtX011bHRpcGxleGVkU2Vzc2lvbnMuZmluZChoYXNoKTsgaXQgIT0gbV9NdWx0aXBsZXhlZFNlc3Npb25zLmVuZCgpKQoJCXsKCQkJZm9yIChhdXRvJiBzZXNzaW9uIDogaXQtPnNlY29uZCkKCQkJewoJCQkJYXV0byBudW1fc2xvdHNfY29weSA9IG51bV9zbG90czsKCQkJCWF1dG8gYXZhaWxhYmxlX3Nsb3RzX2NvcHkgPSBhdmFpbGFibGVfc2xvdHM7CgkJCQlGaWJlclBvb2w6OlB1c2goW3Nlc3Npb24sIG51bV9zbG90c19jb3B5LCBhdmFpbGFibGVfc2xvdHNfY29weSwgaW5mbywgYXR0cnNdKCkgewoJCQkJCWF1dG8gc2Vzc2lvbl9jb3B5ID0gc2Vzc2lvbjsgLy8gdGhlIGNvbXBpbGVyIGRvZXNuJ3QgbGlrZSBpdCBpZiBJIHVzZSBzZXNzaW9uIGRpcmVjdGx5CgkJCQkJQmFzZUhvb2s6OkdldDxIb29rczo6TWF0Y2htYWtpbmc6Ok1hdGNobWFraW5nVXBkYXRlLCBEZXRvdXJIb29rPGRlY2x0eXBlKCZIb29rczo6TWF0Y2htYWtpbmc6Ok1hdGNobWFraW5nVXBkYXRlKT4+KCktPk9yaWdpbmFsKCkoMCwgJnNlc3Npb25fY29weSwgbnVtX3Nsb3RzX2NvcHksIGF2YWlsYWJsZV9zbG90c19jb3B5LCBpbmZvLCBhdHRycywgbnVsbHB0cik7IC8vIGxpZmUncyB0b28gc2hvcnQgdG8gY2hlY2sgdGhlIHRhc2sgcmVzdWx0CgkJCQl9KTsKCQkJfQoJCX0KCX0KCglib29sIEN1c3RvbU1hdGNobWFraW5nOjpPblVuYWR2ZXJ0aXNlSW1wbChNYXRjaG1ha2luZ0lkKiBpZCkKCXsKCQlhdXRvIGhhc2ggPSBHZXRJZEhhc2goaWQpOwoKCQkvLyAxKSBkZXN0cm95aW5nIGhvc3Qgc2Vzc2lvbgoJCWlmIChhdXRvIGl0ID0gbV9NdWx0aXBsZXhlZFNlc3Npb25zLmZpbmQoaGFzaCk7IGl0ICE9IG1fTXVsdGlwbGV4ZWRTZXNzaW9ucy5lbmQoKSkKCQl7CgkJCWZvciAoYXV0byYgc2Vzc2lvbiA6IGl0LT5zZWNvbmQpCgkJCXsKCQkJCUZpYmVyUG9vbDo6UHVzaChbc2Vzc2lvbl0oKSB7CgkJCQkJYXV0byBzZXNzaW9uX2NvcHkgPSBzZXNzaW9uOyAvLyB0aGUgY29tcGlsZXIgZG9lc24ndCBsaWtlIGl0IGlmIEkgdXNlIHNlc3Npb24gZGlyZWN0bHkKCQkJCQlCYXNlSG9vazo6R2V0PEhvb2tzOjpNYXRjaG1ha2luZzo6TWF0Y2htYWtpbmdVbmFkdmVydGlzZSwgRGV0b3VySG9vazxkZWNsdHlwZSgmSG9va3M6Ok1hdGNobWFraW5nOjpNYXRjaG1ha2luZ1VuYWR2ZXJ0aXNlKT4+KCktPk9yaWdpbmFsKCkoMCwgJnNlc3Npb25fY29weSwgbnVsbHB0cik7CgkJCQl9KTsKCQkJfQoKCQkJcmV0dXJuIHRydWU7IC8vIHdlJ3ZlIGRlc3Ryb3llZCB0aGUgbXVsdGlwbGV4ZWQgc2Vzc2lvbnMsIGxldCB0aGUgZ2FtZSBkZXN0cm95IHRoZSBtYWluIHNlc3Npb24KCQl9CgoJCS8vIG9yIDIpIGdhbWUgdHJpZXMgdG8gdW5hZHZlcnRpc2UgbXVsdGlwbGV4ZWQgc2Vzc2lvbnMgZXZlcnkgZmV3IHNlY29uZHMKCQlmb3IgKGF1dG8mIFtfLCBtdWx0aXBsZXhdIDogbV9NdWx0aXBsZXhlZFNlc3Npb25zKQoJCXsKCQkJZm9yIChhdXRvJiBzZXNzaW9uIDogbXVsdGlwbGV4KQoJCQl7CgkJCQlpZiAoR2V0SWRIYXNoKCZzZXNzaW9uKSA9PSBoYXNoKQoJCQkJewoJCQkJCXJldHVybiBmYWxzZTsgLy8gZG9uJ3QgbGV0IHRoZSBnYW1lIGRlc3Ryb3kgb3VyIHNlc3Npb25zCgkJCQl9CgkJCX0KCQl9CgoJCXJldHVybiB0cnVlOyAKCX0KCgl2b2lkIEN1c3RvbU1hdGNobWFraW5nOjpPblNlbmRTZXNzaW9uRGV0YWlsUmVzcG9uc2VJbXBsKHJhZ2U6OnJsU2Vzc2lvbkRldGFpbE1zZyogbWVzc2FnZSkKCXsKCQlQYXRjaE1hdGNobWFraW5nQXR0cnMoJm1lc3NhZ2UtPm1fRGV0YWlsLm1fU2Vzc2lvbkNvbmZpZy5tX01hdGNobWFraW5nQXR0cmlidXRlcyk7CgoJCWlmIChGZWF0dXJlczo6X1Nwb29mUGxheWVyQ291bnQuR2V0U3RhdGUoKSkKCQl7CgkJCW1lc3NhZ2UtPm1fRGV0YWlsLm1fUGxheWVyQ291bnQgPSBGZWF0dXJlczo6X1BsYXllckNvdW50LkdldFN0YXRlKCk7CgkJCW1lc3NhZ2UtPm1fRGV0YWlsLm1fU3BlY3RhdG9yQ291bnQgPSAwOwoJCX0KCX0KfQ==
+﻿#include "CustomMatchmaking.hpp"
+#include "core/util/Joaat.hpp"
+#include "types/network/MatchmakingId.hpp"
+#include "types/network/rlSessionDetail.hpp"
+#include "core/commands/BoolCommand.hpp"
+#include "core/commands/IntCommand.hpp"
+#include "core/commands/ListCommand.hpp"
+#include "game/hooks/Hooks.hpp"
+#include "core/hooking/DetourHook.hpp"
+#include "core/backend/FiberPool.hpp"
+#include "core/backend/ScriptMgr.hpp"
+
+namespace YimMenu::Features
+{
+	static std::vector<std::pair<int, const char*>> g_RegionCodes = {
+	    {0, "独联体"},
+	    {1, "南美"},
+	    {2, "美国东部"},
+	    {3, "欧洲"},
+	    {4, "中国"},
+	    {5, "澳大利亚"},
+	    {6, "美国西部"},
+	    {7, "日本"},
+	    {8, "未知"},
+	};
+
+	static std::vector<std::pair<int, const char*>> g_LanguageTypes = {
+	    {0, "英语"},
+	    {1, "法语"},
+	    {2, "德语"},
+	    {3, "意大利语"},
+	    {4, "西班牙语（西班牙）"},
+	    {5, "葡萄牙语（巴西）"},
+	    {6, "波兰语"},
+	    {7, "俄语"},
+	    {8, "韩语"},
+	    {9, "繁体中文"},
+	    {10, "日语"},
+	    {11, "西班牙语（墨西哥）"},
+	    {12, "简体中文"},
+	};
+
+	BoolCommand _SpoofRegionType{
+	    "mmspoofregiontype", "伪装地区类型", "伪装战局的地区类型"};
+	ListCommand _RegionType{
+	    "mmregiontype", "地区类型", "要将战局伪装成的地区",
+		g_RegionCodes};
+
+	BoolCommand _SpoofLanguage{
+	    "mmspooflanguage", "伪装语言", "伪装战局语言"};
+	ListCommand _Language{
+	    "mmlanguage", "语言", "要将战局伪装成的语言",
+	    g_LanguageTypes};
+
+	BoolCommand _SpoofPlayerCount{
+	    "mmspoofplayercount", "伪装玩家数量", "伪装战局玩家数量"};
+	IntCommand _PlayerCount{
+	    "mmplayercount", "玩家数量", "要将战局伪装成的玩家数量",
+	    1,
+	    32,
+	    25};
+
+	BoolCommand _MultiplexSession{
+	    "mmmultiplexsession", "多路复用战局", "通过托管多个实例让你的战局对其他玩家更可见。高数值可能让你的战局瞬间爆满。风险自负"};
+	IntCommand _MultiplexCount{
+	    "mmmultiplexsessioncount", "多路复用战局数量", "为匹配宣传的战局数量",
+	    2,
+	    7,
+	    5};
+}
+
+namespace YimMenu
+{
+	static std::uint32_t GetIdHash(MatchmakingId* id)
+	{
+		return Joaat(id->m_data1);
+	}
+
+	static void PatchMatchmakingAttrs(MatchmakingAttributes* attrs)
+	{
+		if (Features::_SpoofRegionType.GetState())
+		{
+			attrs->m_ParamValues[4] = Features::_RegionType.GetState();
+		}
+
+		if (Features::_SpoofLanguage.GetState())
+		{
+			attrs->m_ParamValues[3] = Features::_Language.GetState();
+		}
+
+		if (Features::_SpoofPlayerCount.GetState())
+		{
+			attrs->m_ParamValues[2] = Features::_PlayerCount.GetState();
+		}
+	}
+
+	CustomMatchmaking::CustomMatchmaking()
+	{
+
+	}
+
+	bool CustomMatchmaking::OnAdvertiseImpl(int& num_slots, int& available_slots, rage::rlSessionInfo* info, MatchmakingAttributes* attrs, MatchmakingId* id, rage::rlTaskStatus* status)
+	{
+		PatchMatchmakingAttrs(attrs);
+
+		if (!Features::_MultiplexSession.GetState())
+			return true; // let the default game code run
+
+		if (status->m_Status)
+			return false;
+
+		status->m_Status = 1; // set task in progress
+
+		auto num_slots_copy = num_slots;
+		auto available_slots_copy = available_slots;
+		FiberPool::Push([this, num_slots_copy, available_slots_copy, info, attrs, id, status] {
+			rage::rlTaskStatus first_advert_status;
+			if (!BaseHook::Get<Hooks::Matchmaking::MatchmakingAdvertise, DetourHook<decltype(&Hooks::Matchmaking::MatchmakingAdvertise)>>()->Original()(0, num_slots_copy, available_slots_copy, attrs, -1, info, id, &first_advert_status))
+			{
+				LOGF(WARNING, "OnAdvertiseImpl(): MatchmakingAdvertise returned false for the initial advertisement");
+				status->m_Status = 2;
+				return;
+			}
+
+			while (first_advert_status.m_Status == 1)
+				ScriptMgr::Yield();
+
+			if (first_advert_status.m_Status == 2)
+			{
+				LOGF(WARNING, "OnAdvertiseImpl(): MatchmakingAdvertise failed for the initial advertisement with code {}", status->m_ErrorCode);
+				status->m_Status = 2;
+				return;
+			}
+
+			auto id_hash = GetIdHash(id);
+
+			m_MultiplexedSessions.emplace(id_hash, std::vector<MatchmakingId>{});
+			
+			// create the multiplexed sessions
+			for (int i = 0; i < Features::_MultiplexCount.GetState() - 1; i++)
+			{
+				FiberPool::Push([this, num_slots_copy, available_slots_copy, info, attrs, status, id_hash, i] {
+					rage::rlTaskStatus additional_advert_status;
+					MatchmakingId additional_id;
+
+					if (!BaseHook::Get<Hooks::Matchmaking::MatchmakingAdvertise, DetourHook<decltype(&Hooks::Matchmaking::MatchmakingAdvertise)>>()->Original()(0, num_slots_copy, available_slots_copy, attrs, -1, info, &additional_id, &additional_advert_status))
+					{
+						LOGF(WARNING, "OnAdvertiseImpl(): MatchmakingAdvertise returned false for additional advertisement {}", i);
+						return;
+					}
+
+					while (additional_advert_status.m_Status == 1)
+						ScriptMgr::Yield();
+
+					if (additional_advert_status.m_Status == 2)
+					{
+						LOGF(WARNING, "OnAdvertiseImpl(): MatchmakingAdvertise failed for the additional advertisement {} with code {}", i, status->m_ErrorCode);
+						return;
+					}
+
+					if (auto it = m_MultiplexedSessions.find(id_hash); it != m_MultiplexedSessions.end())
+						it->second.push_back(additional_id);
+				});
+			}
+
+			status->m_Status = 3; // signal success to game
+		});
+
+		return false; // we're handling the request now
+	}
+
+	void CustomMatchmaking::OnUpdateImpl(int& num_slots, int& available_slots, rage::rlSessionInfo* info, MatchmakingAttributes* attrs, MatchmakingId* id)
+	{
+		PatchMatchmakingAttrs(attrs);
+		auto hash = GetIdHash(id);
+
+		// check if the game is trying to update a session we've multiplexed
+		if (auto it = m_MultiplexedSessions.find(hash); it != m_MultiplexedSessions.end())
+		{
+			for (auto& session : it->second)
+			{
+				auto num_slots_copy = num_slots;
+				auto available_slots_copy = available_slots;
+				FiberPool::Push([session, num_slots_copy, available_slots_copy, info, attrs]() {
+					auto session_copy = session; // the compiler doesn't like it if I use session directly
+					BaseHook::Get<Hooks::Matchmaking::MatchmakingUpdate, DetourHook<decltype(&Hooks::Matchmaking::MatchmakingUpdate)>>()->Original()(0, &session_copy, num_slots_copy, available_slots_copy, info, attrs, nullptr); // life's too short to check the task result
+				});
+			}
+		}
+	}
+
+	bool CustomMatchmaking::OnUnadvertiseImpl(MatchmakingId* id)
+	{
+		auto hash = GetIdHash(id);
+
+		// 1) destroying host session
+		if (auto it = m_MultiplexedSessions.find(hash); it != m_MultiplexedSessions.end())
+		{
+			for (auto& session : it->second)
+			{
+				FiberPool::Push([session]() {
+					auto session_copy = session; // the compiler doesn't like it if I use session directly
+					BaseHook::Get<Hooks::Matchmaking::MatchmakingUnadvertise, DetourHook<decltype(&Hooks::Matchmaking::MatchmakingUnadvertise)>>()->Original()(0, &session_copy, nullptr);
+				});
+			}
+
+			return true; // we've destroyed the multiplexed sessions, let the game destroy the main session
+		}
+
+		// or 2) game tries to unadvertise multiplexed sessions every few seconds
+		for (auto& [_, multiplex] : m_MultiplexedSessions)
+		{
+			for (auto& session : multiplex)
+			{
+				if (GetIdHash(&session) == hash)
+				{
+					return false; // don't let the game destroy our sessions
+				}
+			}
+		}
+
+		return true; 
+	}
+
+	void CustomMatchmaking::OnSendSessionDetailResponseImpl(rage::rlSessionDetailMsg* message)
+	{
+		PatchMatchmakingAttrs(&message->m_Detail.m_SessionConfig.m_MatchmakingAttributes);
+
+		if (Features::_SpoofPlayerCount.GetState())
+		{
+			message->m_Detail.m_PlayerCount = Features::_PlayerCount.GetState();
+			message->m_Detail.m_SpectatorCount = 0;
+		}
+	}
+}

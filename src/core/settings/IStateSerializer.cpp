@@ -1,1 +1,13 @@
-I2luY2x1ZGUgIklTdGF0ZVNlcmlhbGl6ZXIuaHBwIg0KDQojaW5jbHVkZSAiU2V0dGluZ3MuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCUlTdGF0ZVNlcmlhbGl6ZXI6OklTdGF0ZVNlcmlhbGl6ZXIoY29uc3Qgc3RkOjpzdHJpbmcmIG5hbWUpIDoNCgkgICAgbV9TZXJDb21wb25lbnROYW1lKG5hbWUpLA0KCSAgICBtX0lzRGlydHkoZmFsc2UpDQoJew0KCQlTZXR0aW5nczo6QWRkQ29tcG9uZW50KHRoaXMpOw0KCX0NCn0=
+#include "IStateSerializer.hpp"
+
+#include "Settings.hpp"
+
+namespace YimMenu
+{
+	IStateSerializer::IStateSerializer(const std::string& name) :
+	    m_SerComponentName(name),
+	    m_IsDirty(false)
+	{
+		Settings::AddComponent(this);
+	}
+}

@@ -1,1 +1,133 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlICJpbWd1aS5oIg0KI2luY2x1ZGUgImltZ3VpX3RvZ2dsZS5ocHAiDQojaW5jbHVkZSAiaW1ndWlfdG9nZ2xlX3BhbGV0dGUuaHBwIg0KDQojaWZuZGVmIElNR1VJX0RFRklORV9NQVRIX09QRVJBVE9SUw0KCSNkZWZpbmUgSU1HVUlfREVGSU5FX01BVEhfT1BFUkFUT1JTDQojZW5kaWYgLy8gSU1HVUlfREVGSU5FX01BVEhfT1BFUkFUT1JTDQojaW5jbHVkZSAiaW1ndWlfaW50ZXJuYWwuaCINCg0KY2xhc3MgSW1HdWlUb2dnbGVSZW5kZXJlcg0Kew0KcHVibGljOg0KCUltR3VpVG9nZ2xlUmVuZGVyZXIoKTsNCglJbUd1aVRvZ2dsZVJlbmRlcmVyKGNvbnN0IGNoYXIqIGxhYmVsLCBib29sKiB2YWx1ZSwgY29uc3QgSW1HdWlUb2dnbGVDb25maWcmIHVzZXJfY29uZmlnKTsNCgl2b2lkIFNldENvbmZpZyhjb25zdCBjaGFyKiBsYWJlbCwgYm9vbCogdmFsdWUsIGNvbnN0IEltR3VpVG9nZ2xlQ29uZmlnJiB1c2VyX2NvbmZpZyk7DQoJYm9vbCBSZW5kZXIoKTsNCg0KcHJpdmF0ZToNCgkvLyB0b2dnbGUgc3RhdGUgJiBjb250ZXh0DQoJSW1HdWlUb2dnbGVDb25maWcgX2NvbmZpZzsNCglJbUd1aVRvZ2dsZVN0YXRlQ29uZmlnIF9zdGF0ZTsNCglJbUd1aVRvZ2dsZVBhbGV0dGUgX3BhbGV0dGU7DQoNCglib29sIF9pc01peGVkVmFsdWU7DQoJYm9vbCBfaXNIb3ZlcmVkOw0KCWJvb2wgX2lzTGFzdEFjdGl2ZTsNCglmbG9hdCBfbGFzdEFjdGl2ZVRpbWVyOw0KCWZsb2F0IF9hbmltYXRpb25QZXJjZW50Ow0KDQoJLy8gaW1ndWkgc3BlY2lmaWMgY29udGV4dA0KCWNvbnN0IEltR3VpQ29udGV4dCogZzsNCgljb25zdCBJbUd1aVN0eWxlKiBfc3R5bGU7DQoJSW1EcmF3TGlzdCogX2RyYXdMaXN0Ow0KCUltR3VpSUQgX2lkOw0KDQoJLy8gcmF3IHVpIHZhbHVlICYgbGFiZWwNCgljb25zdCBjaGFyKiBfbGFiZWw7DQoJYm9vbCogX3ZhbHVlOw0KDQoJLy8gY2FsY3VsYXRlZCB2YWx1ZXMNCglJbVJlY3QgX2JvdW5kaW5nQm94Ow0KCUltVmVjNCBfY29sb3JBMTF5R2x5cGhPZmY7DQoJSW1WZWM0IF9jb2xvckExMXlHbHlwaE9uOw0KDQoJLy8gaW5saW5lIGFjY2Vzc29ycw0KCWlubGluZSBmbG9hdCBHZXRXaWR0aCgpIGNvbnN0DQoJew0KCQlyZXR1cm4gX2JvdW5kaW5nQm94LkdldFdpZHRoKCk7DQoJfQ0KCWlubGluZSBmbG9hdCBHZXRIZWlnaHQoKSBjb25zdA0KCXsNCgkJcmV0dXJuIF9ib3VuZGluZ0JveC5HZXRIZWlnaHQoKTsNCgl9DQoJaW5saW5lIEltVmVjMiBHZXRQb3NpdGlvbigpIGNvbnN0DQoJew0KCQlyZXR1cm4gX2JvdW5kaW5nQm94Lk1pbjsNCgl9DQoJaW5saW5lIEltVmVjMiBHZXRUb2dnbGVTaXplKCkgY29uc3QNCgl7DQoJCXJldHVybiBfYm91bmRpbmdCb3guR2V0U2l6ZSgpOw0KCX0NCglpbmxpbmUgYm9vbCBJc0FuaW1hdGVkKCkgY29uc3QNCgl7DQoJCXJldHVybiAoX2NvbmZpZy5GbGFncyAmIEltR3VpVG9nZ2xlRmxhZ3NfQW5pbWF0ZWQpICE9IDAgJiYgX2NvbmZpZy5BbmltYXRpb25EdXJhdGlvbiA+IDA7DQoJfQ0KCWlubGluZSBib29sIEhhc0JvcmRlcmVkRnJhbWUoKSBjb25zdA0KCXsNCgkJcmV0dXJuIChfY29uZmlnLkZsYWdzICYgSW1HdWlUb2dnbGVGbGFnc19Cb3JkZXJlZEZyYW1lKSAhPSAwICYmIF9zdGF0ZS5GcmFtZUJvcmRlclRoaWNrbmVzcyA+IDA7DQoJfQ0KCWlubGluZSBib29sIEhhc1NoYWRvd2VkRnJhbWUoKSBjb25zdA0KCXsNCgkJcmV0dXJuIChfY29uZmlnLkZsYWdzICYgSW1HdWlUb2dnbGVGbGFnc19TaGFkb3dlZEtub2IpICE9IDAgJiYgX3N0YXRlLkZyYW1lU2hhZG93VGhpY2tuZXNzID4gMDsNCgl9DQoJaW5saW5lIGJvb2wgSGFzQm9yZGVyZWRLbm9iKCkgY29uc3QNCgl7DQoJCXJldHVybiAoX2NvbmZpZy5GbGFncyAmIEltR3VpVG9nZ2xlRmxhZ3NfQm9yZGVyZWRLbm9iKSAhPSAwICYmIF9zdGF0ZS5Lbm9iQm9yZGVyVGhpY2tuZXNzID4gMDsNCgl9DQoJaW5saW5lIGJvb2wgSGFzU2hhZG93ZWRLbm9iKCkgY29uc3QNCgl7DQoJCXJldHVybiAoX2NvbmZpZy5GbGFncyAmIEltR3VpVG9nZ2xlRmxhZ3NfU2hhZG93ZWRLbm9iKSAhPSAwICYmIF9zdGF0ZS5Lbm9iU2hhZG93VGhpY2tuZXNzID4gMDsNCgl9DQoJaW5saW5lIGJvb2wgSGFzQTExeUdseXBocygpIGNvbnN0DQoJew0KCQlyZXR1cm4gKF9jb25maWcuRmxhZ3MgJiBJbUd1aVRvZ2dsZUZsYWdzX0ExMXkpICE9IDA7DQoJfQ0KCWlubGluZSBib29sIEhhc0NpcmNsZUtub2IoKSBjb25zdA0KCXsNCgkJcmV0dXJuIF9jb25maWcuS25vYlJvdW5kaW5nID49IDEuMGY7DQoJfQ0KCWlubGluZSBib29sIEhhc1JlY3RhbmdsZUtub2IoKSBjb25zdA0KCXsNCgkJcmV0dXJuIF9jb25maWcuS25vYlJvdW5kaW5nIDwgMS4wZjsNCgl9DQoNCgkvLyBiZWhhdmlvcg0KCXZvaWQgVmFsaWRhdGVDb25maWcoKTsNCglib29sIFRvZ2dsZUJlaGF2aW9yKGNvbnN0IEltUmVjdCYgaW50ZXJhY3Rpb25fYm91bmRpbmdfYm94KTsNCg0KCS8vIGRyYXdpbmcgLSBnZW5lcmFsDQoJdm9pZCBEcmF3VG9nZ2xlKCk7DQoNCgkvLyBkcmF3aW5nIC0gZnJhbWUNCgl2b2lkIERyYXdGcmFtZShJbVUzMiBjb2xvcl9mcmFtZSk7DQoNCgkvLyBkcmF3aW5nIGExMXkNCgl2b2lkIERyYXdBMTF5RG90KGNvbnN0IEltVmVjMiYgcG9zLCBJbVUzMiBjb2xvcik7DQoJdm9pZCBEcmF3QTExeUdseXBoKEltVmVjMiBwb3MsIEltVTMyIGNvbG9yLCBib29sIHN0YXRlLCBmbG9hdCByYWRpdXMsIGZsb2F0IHRoaWNrbmVzcyk7DQoJdm9pZCBEcmF3QTExeUxhYmVsKEltVmVjMiBwb3MsIEltVTMyIGNvbG9yLCBjb25zdCBjaGFyKiBsYWJlbCk7DQoJdm9pZCBEcmF3QTExeUZyYW1lT3ZlcmxheShmbG9hdCBrbm9iX3JhZGl1cywgYm9vbCBzdGF0ZSk7DQoJdm9pZCBEcmF3QTExeUZyYW1lT3ZlcmxheXMoZmxvYXQga25vYl9yYWRpdXMpOw0KDQoJLy8gZHJhd2luZyAtIGtub2INCgl2b2lkIERyYXdDaXJjbGVLbm9iKGZsb2F0IHJhZGl1cywgSW1VMzIgY29sb3Jfa25vYik7DQoJdm9pZCBEcmF3UmVjdGFuZ2xlS25vYihmbG9hdCByYWRpdXMsIEltVTMyIGNvbG9yX2tub2IpOw0KDQoJLy8gZHJhd2luZyAtIGxhYmVsDQoJdm9pZCBEcmF3TGFiZWwoZmxvYXQgeF9vZmZzZXQpOw0KDQoJLy8gc3RhdGUgdXBkYXRpbmcNCgl2b2lkIFVwZGF0ZUFuaW1hdGlvblBlcmNlbnQoKTsNCgl2b2lkIFVwZGF0ZVN0YXRlQ29uZmlnKCk7DQoJdm9pZCBVcGRhdGVQYWxldHRlKCk7DQoNCgkvLyBoZWxwZXJzDQoJSW1WZWMyIENhbGN1bGF0ZUtub2JDZW50ZXIoZmxvYXQgcmFkaXVzLCBmbG9hdCBhbmltYXRpb25fcGVyY2VudCwgY29uc3QgSW1WZWMyJiBvZmZzZXQgPSBJbVZlYzIoKSkgY29uc3Q7DQoJSW1SZWN0IENhbGN1bGF0ZUtub2JCb3VuZHMoZmxvYXQgcmFkaXVzLCBmbG9hdCBhbmltYXRpb25fcGVyY2VudCwgY29uc3QgSW1WZWMyJiBvZmZzZXQgPSBJbVZlYzIoKSkgY29uc3Q7DQoJdm9pZCBEcmF3UmVjdEJvcmRlcihJbVJlY3QgYm91bmRzLCBJbVUzMiBjb2xvcl9ib3JkZXIsIGZsb2F0IHJvdW5kaW5nLCBmbG9hdCB0aGlja25lc3MpOw0KCXZvaWQgRHJhd0NpcmNsZUJvcmRlcihjb25zdCBJbVZlYzImIGNlbnRlciwgZmxvYXQgcmFkaXVzLCBJbVUzMiBjb2xvcl9ib3JkZXIsIGZsb2F0IHRoaWNrbmVzcyk7DQoJdm9pZCBEcmF3UmVjdFNoYWRvdyhJbVJlY3QgYm91bmRzLCBJbVUzMiBjb2xvcl9zaGFkb3csIGZsb2F0IHJvdW5kaW5nLCBmbG9hdCB0aGlja25lc3MpOw0KCXZvaWQgRHJhd0NpcmNsZVNoYWRvdyhjb25zdCBJbVZlYzImIGNlbnRlciwgZmxvYXQgcmFkaXVzLCBJbVUzMiBjb2xvcl9zaGFkb3csIGZsb2F0IHRoaWNrbmVzcyk7DQp9Ow0K
+#pragma once
+
+#include "imgui.h"
+#include "imgui_toggle.hpp"
+#include "imgui_toggle_palette.hpp"
+
+#ifndef IMGUI_DEFINE_MATH_OPERATORS
+	#define IMGUI_DEFINE_MATH_OPERATORS
+#endif // IMGUI_DEFINE_MATH_OPERATORS
+#include "imgui_internal.h"
+
+class ImGuiToggleRenderer
+{
+public:
+	ImGuiToggleRenderer();
+	ImGuiToggleRenderer(const char* label, bool* value, const ImGuiToggleConfig& user_config);
+	void SetConfig(const char* label, bool* value, const ImGuiToggleConfig& user_config);
+	bool Render();
+
+private:
+	// toggle state & context
+	ImGuiToggleConfig _config;
+	ImGuiToggleStateConfig _state;
+	ImGuiTogglePalette _palette;
+
+	bool _isMixedValue;
+	bool _isHovered;
+	bool _isLastActive;
+	float _lastActiveTimer;
+	float _animationPercent;
+
+	// imgui specific context
+	const ImGuiContext* g;
+	const ImGuiStyle* _style;
+	ImDrawList* _drawList;
+	ImGuiID _id;
+
+	// raw ui value & label
+	const char* _label;
+	bool* _value;
+
+	// calculated values
+	ImRect _boundingBox;
+	ImVec4 _colorA11yGlyphOff;
+	ImVec4 _colorA11yGlyphOn;
+
+	// inline accessors
+	inline float GetWidth() const
+	{
+		return _boundingBox.GetWidth();
+	}
+	inline float GetHeight() const
+	{
+		return _boundingBox.GetHeight();
+	}
+	inline ImVec2 GetPosition() const
+	{
+		return _boundingBox.Min;
+	}
+	inline ImVec2 GetToggleSize() const
+	{
+		return _boundingBox.GetSize();
+	}
+	inline bool IsAnimated() const
+	{
+		return (_config.Flags & ImGuiToggleFlags_Animated) != 0 && _config.AnimationDuration > 0;
+	}
+	inline bool HasBorderedFrame() const
+	{
+		return (_config.Flags & ImGuiToggleFlags_BorderedFrame) != 0 && _state.FrameBorderThickness > 0;
+	}
+	inline bool HasShadowedFrame() const
+	{
+		return (_config.Flags & ImGuiToggleFlags_ShadowedKnob) != 0 && _state.FrameShadowThickness > 0;
+	}
+	inline bool HasBorderedKnob() const
+	{
+		return (_config.Flags & ImGuiToggleFlags_BorderedKnob) != 0 && _state.KnobBorderThickness > 0;
+	}
+	inline bool HasShadowedKnob() const
+	{
+		return (_config.Flags & ImGuiToggleFlags_ShadowedKnob) != 0 && _state.KnobShadowThickness > 0;
+	}
+	inline bool HasA11yGlyphs() const
+	{
+		return (_config.Flags & ImGuiToggleFlags_A11y) != 0;
+	}
+	inline bool HasCircleKnob() const
+	{
+		return _config.KnobRounding >= 1.0f;
+	}
+	inline bool HasRectangleKnob() const
+	{
+		return _config.KnobRounding < 1.0f;
+	}
+
+	// behavior
+	void ValidateConfig();
+	bool ToggleBehavior(const ImRect& interaction_bounding_box);
+
+	// drawing - general
+	void DrawToggle();
+
+	// drawing - frame
+	void DrawFrame(ImU32 color_frame);
+
+	// drawing a11y
+	void DrawA11yDot(const ImVec2& pos, ImU32 color);
+	void DrawA11yGlyph(ImVec2 pos, ImU32 color, bool state, float radius, float thickness);
+	void DrawA11yLabel(ImVec2 pos, ImU32 color, const char* label);
+	void DrawA11yFrameOverlay(float knob_radius, bool state);
+	void DrawA11yFrameOverlays(float knob_radius);
+
+	// drawing - knob
+	void DrawCircleKnob(float radius, ImU32 color_knob);
+	void DrawRectangleKnob(float radius, ImU32 color_knob);
+
+	// drawing - label
+	void DrawLabel(float x_offset);
+
+	// state updating
+	void UpdateAnimationPercent();
+	void UpdateStateConfig();
+	void UpdatePalette();
+
+	// helpers
+	ImVec2 CalculateKnobCenter(float radius, float animation_percent, const ImVec2& offset = ImVec2()) const;
+	ImRect CalculateKnobBounds(float radius, float animation_percent, const ImVec2& offset = ImVec2()) const;
+	void DrawRectBorder(ImRect bounds, ImU32 color_border, float rounding, float thickness);
+	void DrawCircleBorder(const ImVec2& center, float radius, ImU32 color_border, float thickness);
+	void DrawRectShadow(ImRect bounds, ImU32 color_shadow, float rounding, float thickness);
+	void DrawCircleShadow(const ImVec2& center, float radius, ImU32 color_shadow, float thickness);
+};

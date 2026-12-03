@@ -1,1 +1,10 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCnN0cnVjdCBDRW50aXR5U2NyaXB0R2FtZVN0YXRlRGF0YU5vZGUgOiBDU3luY0RhdGFOb2RlSW5mcmVxdWVudA0Kew0KCWJvb2wgbV9GaXhlZDsgICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMEMwDQoJYm9vbCBtX1VzZXNDb2xsaXNpb247ICAgICAgICAgICAgICAgLy8weDAwQzENCglib29sIG1fQ29tcGxldGVseURpc2FibGVkQ29sbGlzaW9uOyAvLzB4MDBDMg0KfTsgLy9TaXplOiAweDAwQzMNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKENFbnRpdHlTY3JpcHRHYW1lU3RhdGVEYXRhTm9kZSkgPT0gMHhDOCk7
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+struct CEntityScriptGameStateDataNode : CSyncDataNodeInfrequent
+{
+	bool m_Fixed;                       //0x00C0
+	bool m_UsesCollision;               //0x00C1
+	bool m_CompletelyDisabledCollision; //0x00C2
+}; //Size: 0x00C3
+static_assert(sizeof(CEntityScriptGameStateDataNode) == 0xC8);

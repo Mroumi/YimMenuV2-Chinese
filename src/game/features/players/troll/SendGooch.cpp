@@ -1,1 +1,32 @@
-77u/I2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvU2NyaXB0TWdyLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdHMuaHBwIgojaW5jbHVkZSAidHlwZXMvc2NyaXB0L1NjcmlwdEV2ZW50LmhwcCIKI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9nbG9iYWxzL0dTQkRfUmFuZG9tRXZlbnRzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBTZW5kR29vY2ggOiBwdWJsaWMgUGxheWVyQ29tbWFuZAoJewoJCXVzaW5nIFBsYXllckNvbW1hbmQ6OlBsYXllckNvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoUGxheWVyIHBsYXllcikgb3ZlcnJpZGUKCQl7CgkJCVNjcmlwdHM6OkZvcmNlU2NyaXB0SG9zdChTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkKCJmcmVlbW9kZSJfSikpOwoKCQkJaWYgKGF1dG8gR1NCRFJhbmRvbUV2ZW50cyA9IEdTQkRfUmFuZG9tRXZlbnRzOjpHZXQoKSkKCQkJewoJCQkJU0NSSVBUX0VWRU5UX1JFUVVFU1RfUkFORE9NX0VWRU5UIGRhdGE7CgkJCQlkYXRhLkZNTUNUeXBlID0gMzEwOwoJCQkJZGF0YS5QbGF5ZXJzVG9TZW5kID0gMTsKCQkJCWRhdGEuU2VuZCgpOwoKCQkJCVNjcmlwdE1ncjo6WWllbGQoKTsKCgkJCQlHU0JEUmFuZG9tRXZlbnRzLT5UYXJnZXREYXRhLlhNQVNNdWdnZXJUYXJnZXQgPSBwbGF5ZXIuR2V0SWQoKTsKCQkJfQoJCX0KCX07CgoJc3RhdGljIFNlbmRHb29jaCBfU2VuZEdvb2NoeyJzZW5kZ29vY2giLCAi5Y+R6YCB5Y+k5aWHIiwgIuWQkeaMh+WumueOqeWutuWPkemAgeWPpOWlh+OAgiJ9Owp9
+﻿#include "game/commands/PlayerCommand.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "game/gta/Scripts.hpp"
+#include "types/script/ScriptEvent.hpp"
+#include "types/script/globals/GSBD_RandomEvents.hpp"
+
+namespace YimMenu::Features
+{
+	class SendGooch : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+
+		virtual void OnCall(Player player) override
+		{
+			Scripts::ForceScriptHost(Scripts::FindScriptThread("freemode"_J));
+
+			if (auto GSBDRandomEvents = GSBD_RandomEvents::Get())
+			{
+				SCRIPT_EVENT_REQUEST_RANDOM_EVENT data;
+				data.FMMCType = 310;
+				data.PlayersToSend = 1;
+				data.Send();
+
+				ScriptMgr::Yield();
+
+				GSBDRandomEvents->TargetData.XMASMuggerTarget = player.GetId();
+			}
+		}
+	};
+
+	static SendGooch _SendGooch{"sendgooch", "发送古奇", "向指定玩家发送古奇。"};
+}

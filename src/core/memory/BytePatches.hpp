@@ -1,1 +1,79 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlIDxtZW1vcnk+DQojaW5jbHVkZSA8c3Bhbj4NCiNpbmNsdWRlIDx2ZWN0b3I+DQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgQnl0ZVBhdGNoZXMNCgl7DQoJcHVibGljOg0KCQljbGFzcyBQYXRjaA0KCQl7DQoJCQl2b2lkKiBtX0FkZHJlc3M7DQoJCQlzdGQ6OnVuaXF1ZV9wdHI8dWludDhfdFtdPiBtX1ZhbHVlOw0KCQkJc3RkOjp1bmlxdWVfcHRyPHVpbnQ4X3RbXT4gbV9PcmlnaW5hbEJ5dGVzOw0KCQkJc3RkOjpzaXplX3QgbV9TaXplOw0KCQkJYm9vbCBtX0FwcGxpZWQ7DQoNCgkJcHVibGljOg0KCQkJdGVtcGxhdGU8dHlwZW5hbWUgVEFkZHI+DQoJCQlQYXRjaChUQWRkciBhZGRyZXNzLCBzdGQ6OnJlbW92ZV9wb2ludGVyX3Q8c3RkOjpyZW1vdmVfcmVmZXJlbmNlX3Q8VEFkZHI+PiB2YWx1ZSkgOg0KCQkJICAgIG1fQWRkcmVzcyhhZGRyZXNzKSwNCgkJCSAgICBtX0FwcGxpZWQoZmFsc2UpDQoJCQl7DQoJCQkJbV9TaXplID0gc2l6ZW9mKHN0ZDo6cmVtb3ZlX3BvaW50ZXJfdDxzdGQ6OnJlbW92ZV9yZWZlcmVuY2VfdDxUQWRkcj4+KTsNCgkJCQltX09yaWdpbmFsQnl0ZXMgPSBzdGQ6Om1ha2VfdW5pcXVlPHVpbnQ4X3RbXT4obV9TaXplKTsNCgkJCQltX1ZhbHVlID0gc3RkOjptYWtlX3VuaXF1ZTx1aW50OF90W10+KG1fU2l6ZSk7DQoNCgkJCQltZW1jcHkobV9PcmlnaW5hbEJ5dGVzLmdldCgpLCBtX0FkZHJlc3MsIG1fU2l6ZSk7DQoJCQkJbWVtY3B5KG1fVmFsdWUuZ2V0KCksICZ2YWx1ZSwgbV9TaXplKTsNCgkJCX0NCg0KCQkJUGF0Y2godm9pZCogYWRkcmVzcywgc3RkOjpzcGFuPHN0ZDo6dWludDhfdCBjb25zdD4gY29uc3QgdmFsdWVzKSA6DQoJCQkgICAgbV9BZGRyZXNzKGFkZHJlc3MpLA0KCQkJICAgIG1fQXBwbGllZChmYWxzZSkNCgkJCXsNCgkJCQltX1NpemUgPSB2YWx1ZXMuc2l6ZSgpOw0KDQoJCQkJbV9PcmlnaW5hbEJ5dGVzID0gc3RkOjptYWtlX3VuaXF1ZTx1aW50OF90W10+KG1fU2l6ZSk7DQoJCQkJbWVtY3B5KG1fT3JpZ2luYWxCeXRlcy5nZXQoKSwgbV9BZGRyZXNzLCBtX1NpemUpOw0KDQoJCQkJbV9WYWx1ZSA9IHN0ZDo6bWFrZV91bmlxdWU8dWludDhfdFtdPihtX1NpemUpOw0KCQkJCWZvciAoc2l6ZV90IGkgPSAwOyBpIDwgbV9TaXplOyBpKyspDQoJCQkJCW1fVmFsdWVbaV0gPSB2YWx1ZXNbaV07DQoJCQl9DQoNCgkJCX5QYXRjaCgpOw0KDQoJCQl2b2lkIEFwcGx5KCk7DQoJCQl2b2lkIFJlc3RvcmUoKTsNCg0KCQkJZnJpZW5kIGJvb2wgb3BlcmF0b3I9PShjb25zdCBzdGQ6OnNoYXJlZF9wdHI8UGF0Y2g+JiBhLCBjb25zdCBQYXRjaCogYik7DQoJCX07DQoNCglwcml2YXRlOg0KCQlzdGF0aWMgaW5saW5lIHN0ZDo6dmVjdG9yPHN0ZDo6c2hhcmVkX3B0cjxQYXRjaD4+IG1fUGF0Y2hlc3t9Ow0KCQlzdGF0aWMgaW5saW5lIHN0ZDo6bXV0ZXggbV9NdXRleDsNCg0KCXB1YmxpYzoNCgkJdGVtcGxhdGU8dHlwZW5hbWUgVEFkZHI+DQoJCXN0YXRpYyBzdGQ6OnNoYXJlZF9wdHI8UGF0Y2g+IEFkZChUQWRkciBhZGRyZXNzLCBzdGQ6OnJlbW92ZV9wb2ludGVyX3Q8c3RkOjpyZW1vdmVfcmVmZXJlbmNlX3Q8VEFkZHI+PiB2YWx1ZSkNCgkJew0KCQkJc3RkOjpsb2NrX2d1YXJkIGxvY2sobV9NdXRleCk7DQoJCQlyZXR1cm4gbV9QYXRjaGVzLmVtcGxhY2VfYmFjayhzdGQ6Om1ha2Vfc2hhcmVkPFBhdGNoPihhZGRyZXNzLCB2YWx1ZSkpOw0KCQl9DQoNCgkJc3RhdGljIHN0ZDo6c2hhcmVkX3B0cjxQYXRjaD4gQWRkKHZvaWQqIGFkZHJlc3MsIHN0ZDo6c3BhbjxzdGQ6OnVpbnQ4X3QgY29uc3Q+IGNvbnN0IHZhbHVlcykNCgkJew0KCQkJc3RkOjpsb2NrX2d1YXJkIGxvY2sobV9NdXRleCk7DQoJCQlyZXR1cm4gbV9QYXRjaGVzLmVtcGxhY2VfYmFjayhzdGQ6Om1ha2Vfc2hhcmVkPFBhdGNoPihhZGRyZXNzLCB2YWx1ZXMpKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIFJlbW92ZShzdGQ6OnNoYXJlZF9wdHI8UGF0Y2g+JiBwYXRjaCk7IC8vIGRvIHdlIG5lZWQgdGhpcz8NCgkJc3RhdGljIHZvaWQgUmVzdG9yZUFsbCgpOw0KCX07DQoNCgl1c2luZyBCeXRlUGF0Y2ggPSBzdGQ6OnNoYXJlZF9wdHI8Qnl0ZVBhdGNoZXM6OlBhdGNoPjsNCn0=
+#pragma once
+
+#include <memory>
+#include <span>
+#include <vector>
+
+namespace YimMenu
+{
+	class BytePatches
+	{
+	public:
+		class Patch
+		{
+			void* m_Address;
+			std::unique_ptr<uint8_t[]> m_Value;
+			std::unique_ptr<uint8_t[]> m_OriginalBytes;
+			std::size_t m_Size;
+			bool m_Applied;
+
+		public:
+			template<typename TAddr>
+			Patch(TAddr address, std::remove_pointer_t<std::remove_reference_t<TAddr>> value) :
+			    m_Address(address),
+			    m_Applied(false)
+			{
+				m_Size = sizeof(std::remove_pointer_t<std::remove_reference_t<TAddr>>);
+				m_OriginalBytes = std::make_unique<uint8_t[]>(m_Size);
+				m_Value = std::make_unique<uint8_t[]>(m_Size);
+
+				memcpy(m_OriginalBytes.get(), m_Address, m_Size);
+				memcpy(m_Value.get(), &value, m_Size);
+			}
+
+			Patch(void* address, std::span<std::uint8_t const> const values) :
+			    m_Address(address),
+			    m_Applied(false)
+			{
+				m_Size = values.size();
+
+				m_OriginalBytes = std::make_unique<uint8_t[]>(m_Size);
+				memcpy(m_OriginalBytes.get(), m_Address, m_Size);
+
+				m_Value = std::make_unique<uint8_t[]>(m_Size);
+				for (size_t i = 0; i < m_Size; i++)
+					m_Value[i] = values[i];
+			}
+
+			~Patch();
+
+			void Apply();
+			void Restore();
+
+			friend bool operator==(const std::shared_ptr<Patch>& a, const Patch* b);
+		};
+
+	private:
+		static inline std::vector<std::shared_ptr<Patch>> m_Patches{};
+		static inline std::mutex m_Mutex;
+
+	public:
+		template<typename TAddr>
+		static std::shared_ptr<Patch> Add(TAddr address, std::remove_pointer_t<std::remove_reference_t<TAddr>> value)
+		{
+			std::lock_guard lock(m_Mutex);
+			return m_Patches.emplace_back(std::make_shared<Patch>(address, value));
+		}
+
+		static std::shared_ptr<Patch> Add(void* address, std::span<std::uint8_t const> const values)
+		{
+			std::lock_guard lock(m_Mutex);
+			return m_Patches.emplace_back(std::make_shared<Patch>(address, values));
+		}
+
+		static void Remove(std::shared_ptr<Patch>& patch); // do we need this?
+		static void RestoreAll();
+	};
+
+	using BytePatch = std::shared_ptr<BytePatches::Patch>;
+}

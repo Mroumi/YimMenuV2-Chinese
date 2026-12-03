@@ -1,1 +1,10 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJc3RydWN0IHJsVGFza1N0YXR1cw0KCXsNCgkJaW50IG1fU3RhdHVzID0gMDsNCgkJaW50IG1fRXJyb3JDb2RlID0gMDsNCgl9Ow0KfQ==
+#pragma once
+
+namespace rage
+{
+	struct rlTaskStatus
+	{
+		int m_Status = 0;
+		int m_ErrorCode = 0;
+	};
+}

@@ -1,1 +1,16 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS91dGlsL0pvYWF0LmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgkvLyBQcmVmZXJhYmx5LCBhbGwgaXRlbXMgc2hvdWxkIGJlIHNhdmVkIGluIGEgZ2xvYmFsIGluc3RhbmNlIHRvIG1ha2UgVUkgZWxlbWVudHMgc2VhcmNoYWJsZQ0KCWNsYXNzIFVJSXRlbQ0KCXsNCglwdWJsaWM6DQoJCXZpcnR1YWwgdm9pZCBEcmF3KCkgPSAwOw0KCQl2aXJ0dWFsIGJvb2wgQ2FuRHJhdygpDQoJCXsNCgkJCXJldHVybiB0cnVlOw0KCQl9DQoJfTsNCn0=
+#pragma once
+#include "core/util/Joaat.hpp"
+
+namespace YimMenu
+{
+	// Preferably, all items should be saved in a global instance to make UI elements searchable
+	class UIItem
+	{
+	public:
+		virtual void Draw() = 0;
+		virtual bool CanDraw()
+		{
+			return true;
+		}
+	};
+}

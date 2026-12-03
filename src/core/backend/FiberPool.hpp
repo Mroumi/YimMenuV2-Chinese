@@ -1,1 +1,47 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgRmliZXJQb29sDQoJew0KCQlGaWJlclBvb2woKSA9IGRlZmF1bHQ7DQoNCglwdWJsaWM6DQoJCUZpYmVyUG9vbChjb25zdCBGaWJlclBvb2wmKSA9IGRlbGV0ZTsNCgkJRmliZXJQb29sKEZpYmVyUG9vbCYmKSBub2V4Y2VwdCA9IGRlbGV0ZTsNCgkJRmliZXJQb29sJiBvcGVyYXRvcj0oY29uc3QgRmliZXJQb29sJikgPSBkZWxldGU7DQoJCUZpYmVyUG9vbCYgb3BlcmF0b3I9KEZpYmVyUG9vbCYmKSBub2V4Y2VwdCA9IGRlbGV0ZTsNCgkJdmlydHVhbCB+RmliZXJQb29sKCkgPSBkZWZhdWx0Ow0KDQoJCXN0YXRpYyB2b2lkIEluaXQoaW50IG51bV9maWJlcnMpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuSW5pdEltcGwobnVtX2ZpYmVycyk7DQoJCX0NCg0KCQlzdGF0aWMgdm9pZCBEZXN0cm95KCkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5EZXN0cm95SW1wbCgpOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgUHVzaChzdGQ6OmZ1bmN0aW9uPHZvaWQoKT4gY2FsbGJhY2spDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuUHVzaEltcGwoY2FsbGJhY2spOw0KCQl9DQoNCglwcml2YXRlOg0KCQlzdGQ6OnJlY3Vyc2l2ZV9tdXRleCBtX011dGV4e307DQoJCXN0ZDo6c3RhY2s8c3RkOjpmdW5jdGlvbjx2b2lkKCk+PiBtX0pvYnN7fTsNCg0KCQl2b2lkIEluaXRJbXBsKGludCBudW1fZmliZXJzKTsNCgkJdm9pZCBEZXN0cm95SW1wbCgpOw0KCQl2b2lkIFB1c2hJbXBsKHN0ZDo6ZnVuY3Rpb248dm9pZCgpPiBjYWxsYmFjayk7DQoJCXZvaWQgVGljaygpOw0KCQlzdGF0aWMgdm9pZCBTY3JpcHRFbnRyeSgpOw0KDQoJCXN0YXRpYyBGaWJlclBvb2wmIEdldEluc3RhbmNlKCkNCgkJew0KCQkJc3RhdGljIEZpYmVyUG9vbCBpe307DQoJCQlyZXR1cm4gaTsNCgkJfQ0KCX07DQp9
+#pragma once
+
+namespace YimMenu
+{
+	class FiberPool
+	{
+		FiberPool() = default;
+
+	public:
+		FiberPool(const FiberPool&) = delete;
+		FiberPool(FiberPool&&) noexcept = delete;
+		FiberPool& operator=(const FiberPool&) = delete;
+		FiberPool& operator=(FiberPool&&) noexcept = delete;
+		virtual ~FiberPool() = default;
+
+		static void Init(int num_fibers)
+		{
+			GetInstance().InitImpl(num_fibers);
+		}
+
+		static void Destroy()
+		{
+			GetInstance().DestroyImpl();
+		}
+
+		static void Push(std::function<void()> callback)
+		{
+			GetInstance().PushImpl(callback);
+		}
+
+	private:
+		std::recursive_mutex m_Mutex{};
+		std::stack<std::function<void()>> m_Jobs{};
+
+		void InitImpl(int num_fibers);
+		void DestroyImpl();
+		void PushImpl(std::function<void()> callback);
+		void Tick();
+		static void ScriptEntry();
+
+		static FiberPool& GetInstance()
+		{
+			static FiberPool i{};
+			return i;
+		}
+	};
+}

@@ -1,1 +1,51 @@
-I2luY2x1ZGUgIkZpYmVyUG9vbC5ocHAiDQoNCiNpbmNsdWRlICJTY3JpcHRNZ3IuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCXZvaWQgRmliZXJQb29sOjpJbml0SW1wbChpbnQgbnVtX2ZpYmVycykNCgl7DQoJCWZvciAoc3RkOjpzaXplX3QgaSA9IDA7IGkgPCBudW1fZmliZXJzOyArK2kpDQoJCXsNCgkJCVNjcmlwdE1ncjo6QWRkU2NyaXB0KHN0ZDo6bWFrZV91bmlxdWU8U2NyaXB0PigmU2NyaXB0RW50cnkpKTsNCgkJfQ0KCX0NCg0KCXZvaWQgRmliZXJQb29sOjpEZXN0cm95SW1wbCgpDQoJew0KCQlzdGQ6OmxvY2tfZ3VhcmQgbG9jayhtX011dGV4KTsNCg0KCQl3aGlsZSAoIW1fSm9icy5lbXB0eSgpKQ0KCQkJbV9Kb2JzLnBvcCgpOw0KCX0NCg0KCXZvaWQgRmliZXJQb29sOjpQdXNoSW1wbChzdGQ6OmZ1bmN0aW9uPHZvaWQoKT4gY2FsbGJhY2spDQoJew0KCQlzdGQ6OmxvY2tfZ3VhcmQgbG9jayhtX011dGV4KTsNCgkJbV9Kb2JzLnB1c2goc3RkOjptb3ZlKGNhbGxiYWNrKSk7DQoJfQ0KDQoJdm9pZCBGaWJlclBvb2w6OlRpY2soKQ0KCXsNCgkJc3RkOjp1bmlxdWVfbG9jayBsb2NrKG1fTXV0ZXgpOw0KDQoJCWlmICghbV9Kb2JzLmVtcHR5KCkpDQoJCXsNCgkJCWF1dG8gam9iID0gc3RkOjptb3ZlKG1fSm9icy50b3AoKSk7DQoJCQltX0pvYnMucG9wKCk7DQoJCQlsb2NrLnVubG9jaygpOw0KDQoJCQlzdGQ6Omludm9rZShzdGQ6Om1vdmUoam9iKSk7DQoJCX0NCgl9DQoNCgl2b2lkIEZpYmVyUG9vbDo6U2NyaXB0RW50cnkoKQ0KCXsNCgkJd2hpbGUgKGdfUnVubmluZykNCgkJew0KCQkJRmliZXJQb29sOjpHZXRJbnN0YW5jZSgpLlRpY2soKTsNCgkJCVNjcmlwdE1ncjo6WWllbGQoKTsNCgkJfQ0KCX0NCn0=
+#include "FiberPool.hpp"
+
+#include "ScriptMgr.hpp"
+
+namespace YimMenu
+{
+	void FiberPool::InitImpl(int num_fibers)
+	{
+		for (std::size_t i = 0; i < num_fibers; ++i)
+		{
+			ScriptMgr::AddScript(std::make_unique<Script>(&ScriptEntry));
+		}
+	}
+
+	void FiberPool::DestroyImpl()
+	{
+		std::lock_guard lock(m_Mutex);
+
+		while (!m_Jobs.empty())
+			m_Jobs.pop();
+	}
+
+	void FiberPool::PushImpl(std::function<void()> callback)
+	{
+		std::lock_guard lock(m_Mutex);
+		m_Jobs.push(std::move(callback));
+	}
+
+	void FiberPool::Tick()
+	{
+		std::unique_lock lock(m_Mutex);
+
+		if (!m_Jobs.empty())
+		{
+			auto job = std::move(m_Jobs.top());
+			m_Jobs.pop();
+			lock.unlock();
+
+			std::invoke(std::move(job));
+		}
+	}
+
+	void FiberPool::ScriptEntry()
+	{
+		while (g_Running)
+		{
+			FiberPool::GetInstance().Tick();
+			ScriptMgr::Yield();
+		}
+	}
+}

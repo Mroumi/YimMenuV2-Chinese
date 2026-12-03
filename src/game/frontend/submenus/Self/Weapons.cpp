@@ -1,1 +1,254 @@
-77u/I2luY2x1ZGUgIldlYXBvbnMuaHBwIgojaW5jbHVkZSAiY29yZS9iYWNrZW5kL0ZpYmVyUG9vbC5ocHAiCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvU2NyaXB0TWdyLmhwcCIKI2luY2x1ZGUgImdhbWUvYmFja2VuZC9TZWxmLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL2RhdGEvV2VhcG9ucy5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdHMuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvU2NyaXB0RnVuY3Rpb24uaHBwIgojaW5jbHVkZSAidHlwZXMvc2NyaXB0L3NjclRocmVhZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0NvbW1hbmRzLmhwcCIKI2luY2x1ZGUgImdhbWUvZmVhdHVyZXMvc2VsZi9DdXN0b21XZWFwb24uaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OlN1Ym1lbnVzCnsKCXN0cnVjdCBXZWFwb25EaXNwbGF5Cgl7CgkJc3RkOjpzdHJpbmcgbmFtZTsKCQlzdGQ6OnN0cmluZyBkZXNjOwoJCWpvYWF0X3QgaGFzaDsKCX07CgoJc3RhdGljIHZvaWQgRmV0Y2hXZWFwb25TdGF0cyhqb2FhdF90IHdlYXBvbkhhc2gsIGludCYga2lsbHMsIGludCYgZGVhdGhzLCBmbG9hdCYga2QsIGludCYgaGVhZHNob3RzLCBpbnQmIGFjY3VyYWN5KQoJewoJCXVpbnQ2NF90IGdhcmJhZ2VbNF17fTsKCQlpZiAoYXV0byBpZCA9IFNjcmlwdHM6OlN0YXJ0U2NyaXB0KCJtcF93ZWFwb25zIl9KLCBlU3RhY2tTaXplczo6UEFVU0VfTUVOVV9TQ1JJUFQsICZnYXJiYWdlLCA0KSkKCQl7CgkJCWlmIChhdXRvIHRocmVhZCA9IFNjcmlwdHM6OkZpbmRTY3JpcHRUaHJlYWRCeUlEKGlkKSkKCQkJewoJCQkJdGhyZWFkLT5tX0NvbnRleHQubV9TdGF0ZSA9IHJhZ2U6OnNjclRocmVhZDo6U3RhdGU6OlBBVVNFRDsKCgkJCQlzdGF0aWMgU2NyaXB0RnVuY3Rpb24gZ2V0V2VhcG9uS2lsbHMoIm1wX3dlYXBvbnMiX0osIFNjcmlwdFBvaW50ZXIoIkdldFdlYXBvbktpbGxzIiwgIjVEID8gPyA/IDM5IDBGIDM4IDAwIikuQWRkKDEpLlJpcCgpKTsKCQkJCXN0YXRpYyBTY3JpcHRGdW5jdGlvbiBnZXRXZWFwb25EZWF0aHMoIm1wX3dlYXBvbnMiX0osIFNjcmlwdFBvaW50ZXIoIkdldFdlYXBvbkRlYXRocyIsICI1RCA/ID8gPyAzOSAxMCIpLkFkZCgxKS5SaXAoKSk7CgkJCQlzdGF0aWMgU2NyaXB0RnVuY3Rpb24gZ2V0V2VhcG9uS0RSYXRpbygibXBfd2VhcG9ucyJfSiwgU2NyaXB0UG9pbnRlcigiR2V0V2VhcG9uS0RSYXRpbyIsICI1RCA/ID8gPyAzOSAxMiIpLkFkZCgxKS5SaXAoKSk7CgkJCQlzdGF0aWMgU2NyaXB0RnVuY3Rpb24gZ2V0V2VhcG9uSGVhZHNob3RzKCJtcF93ZWFwb25zIl9KLCBTY3JpcHRQb2ludGVyKCJHZXRXZWFwb25IZWFkc2hvdHMiLCAiNUQgPyA/ID8gMzkgMTEiKS5BZGQoMSkuUmlwKCkpOwoJCQkJc3RhdGljIFNjcmlwdEZ1bmN0aW9uIGdldFdlYXBvbkFjY3VyYWN5KCJtcF93ZWFwb25zIl9KLCBTY3JpcHRQb2ludGVyKCJHZXRXZWFwb25BY2N1cmFjeSIsICIyRCAwMSAwOSAwMCAwMCIpKTsKCgkJCQlraWxscyAgICAgPSBnZXRXZWFwb25LaWxscy5DYWxsPGludD4od2VhcG9uSGFzaCwgLTEpOwoJCQkJZGVhdGhzICAgID0gZ2V0V2VhcG9uRGVhdGhzLkNhbGw8aW50Pih3ZWFwb25IYXNoLCAtMSk7CgkJCQlrZCAgICAgICAgPSBnZXRXZWFwb25LRFJhdGlvLkNhbGw8ZmxvYXQ+KHdlYXBvbkhhc2gsIC0xKTsKCQkJCWhlYWRzaG90cyA9IGdldFdlYXBvbkhlYWRzaG90cy5DYWxsPGludD4od2VhcG9uSGFzaCwgLTEpOwoJCQkJYWNjdXJhY3kgID0gc3RhdGljX2Nhc3Q8aW50PihnZXRXZWFwb25BY2N1cmFjeS5DYWxsPGZsb2F0Pih3ZWFwb25IYXNoKSk7CgoJCQkJdGhyZWFkLT5LaWxsKCk7CgkJCQl0aHJlYWQtPm1fQ29udGV4dC5tX1N0YXRlID0gcmFnZTo6c2NyVGhyZWFkOjpTdGF0ZTo6S0lMTEVEOwoJCQl9CgkJfQoJfQoKCXN0YXRpYyB2b2lkIFJlbmRlckFtbXVOYXRpb25NZW51KCkKCXsKCQlzdGF0aWMgc3RkOjp2ZWN0b3I8V2VhcG9uRGlzcGxheT4gd2VhcG9uRGlzcGxheXM7CgkJc3RhdGljIHN0ZDo6c3RyaW5nIHNlbGVjdGVkV2VhcG9ueyJTZWxlY3QifTsKCQlzdGF0aWMgam9hYXRfdCBzZWxlY3RlZFdlYXBvbkhhc2h7fTsKCQlzdGF0aWMgY2hhciBzZWFyY2hXZWFwb25bNjRdOwoKCQlzdGF0aWMgaW50IGtpbGxze307CgkJc3RhdGljIGludCBkZWF0aHN7fTsKCQlzdGF0aWMgZmxvYXQga2RSYXRpb3t9OwoJCXN0YXRpYyBpbnQgaGVhZHNob3Rze307CgkJc3RhdGljIGludCBhY2N1cmFjeXt9OwoKCQlzdGF0aWMgYm9vbCBpbml0ID0gW10gewoJCQlGaWJlclBvb2w6OlB1c2goW10gewoJCQkJd2hpbGUgKFNjcmlwdHM6OklzU2NyaXB0QWN0aXZlKCJzdGFydHVwIl9KKSkKCQkJCQlTY3JpcHRNZ3I6OllpZWxkKCk7CgoJCQkJdWludDY0X3QgZ2FyYmFnZVs0XXt9OwoJCQkJaWYgKGF1dG8gaWQgPSBTY3JpcHRzOjpTdGFydFNjcmlwdCgibXBfd2VhcG9ucyJfSiwgZVN0YWNrU2l6ZXM6OlBBVVNFX01FTlVfU0NSSVBULCAmZ2FyYmFnZSwgNCkpCgkJCQl7CgkJCQkJaWYgKGF1dG8gdGhyZWFkID0gU2NyaXB0czo6RmluZFNjcmlwdFRocmVhZEJ5SUQoaWQpKQoJCQkJCXsKCQkJCQkJdGhyZWFkLT5tX0NvbnRleHQubV9TdGF0ZSA9IHJhZ2U6OnNjclRocmVhZDo6U3RhdGU6OlBBVVNFRDsKCgkJCQkJCWZvciAoY29uc3QgYXV0byYgd2VhcCA6IGdfV2VhcG9uSGFzaGVzKQoJCQkJCQl7CgkJCQkJCQlzdGF0aWMgU2NyaXB0RnVuY3Rpb24gZ2V0V2VhcG9uTmFtZUxhYmVsKCJtcF93ZWFwb25zIl9KLCBTY3JpcHRQb2ludGVyKCJHZXRXZWFwb25OYW1lTGFiZWwiLCAiMkQgMDIgMkIgMDAgMDAiKSk7CgkJCQkJCQlzdGF0aWMgU2NyaXB0RnVuY3Rpb24gZ2V0V2VhcG9uRGVzY0xhYmVsKCJtcF93ZWFwb25zIl9KLCBTY3JpcHRQb2ludGVyKCJHZXRXZWFwb25EZXNjTGFiZWwiLCAiMkQgMDIgQTAgMDAgMDAiKSk7CgoJCQkJCQkJc3RkOjpzdHJpbmcgbmFtZUd4dCA9IGdldFdlYXBvbk5hbWVMYWJlbC5DYWxsPGNvbnN0IGNoYXIqPih3ZWFwLCBmYWxzZSk7IC8vIHNlY29uZCBhcmcgaXMgZm9yIHVwcGVyY2FzZQoJCQkJCQkJc3RkOjpzdHJpbmcgZGVzY0d4dCA9IGdldFdlYXBvbkRlc2NMYWJlbC5DYWxsPGNvbnN0IGNoYXIqPih3ZWFwLCBmYWxzZSk7CgoJCQkJCQkJc3RkOjpzdHJpbmcgbmFtZURpc3BsYXkgPSBIVUQ6OkdFVF9GSUxFTkFNRV9GT1JfQVVESU9fQ09OVkVSU0FUSU9OKG5hbWVHeHQuY19zdHIoKSk7CgkJCQkJCQlzdGQ6OnN0cmluZyBkZXNjRGlzcGxheSA9IEhVRDo6R0VUX0ZJTEVOQU1FX0ZPUl9BVURJT19DT05WRVJTQVRJT04oZGVzY0d4dC5jX3N0cigpKTsKCgkJCQkJCQl3ZWFwb25EaXNwbGF5cy5wdXNoX2JhY2soeygobmFtZURpc3BsYXkuZW1wdHkoKSB8fCBuYW1lRGlzcGxheSA9PSAiTlVMTCIgfHwgbmFtZURpc3BsYXkgPT0gIkludmFsaWQiKSA/ICIiIDogbmFtZURpc3BsYXkpLCAoKGRlc2NEaXNwbGF5LmVtcHR5KCkgfHwgZGVzY0Rpc3BsYXkgPT0gIk5VTEwiIHx8IGRlc2NEaXNwbGF5ID09ICJJbnZhbGlkIikgPyAiIiA6IGRlc2NEaXNwbGF5KSwgd2VhcH0pOwoJCQkJCQl9CgoJCQkJCQl0aHJlYWQtPktpbGwoKTsKCQkJCQkJdGhyZWFkLT5tX0NvbnRleHQubV9TdGF0ZSA9IHJhZ2U6OnNjclRocmVhZDo6U3RhdGU6OktJTExFRDsKCQkJCQl9CgkJCQl9CgkJCX0pOwoJCQlyZXR1cm4gdHJ1ZTsKCQl9KCk7CgoJCUltR3VpOjpCZWdpbkNvbWJvKCJXZWFwb25zIiwgc2VsZWN0ZWRXZWFwb24uY19zdHIoKSk7CgkJaWYgKEltR3VpOjpJc0l0ZW1BY3RpdmUoKSAmJiAhSW1HdWk6OklzUG9wdXBPcGVuKCIjI3dlYXBvbnNwb3B1cCIpKQoJCXsKCQkJSW1HdWk6Ok9wZW5Qb3B1cCgiIyN3ZWFwb25zcG9wdXAiKTsKCQkJbWVtc2V0KHNlYXJjaFdlYXBvbiwgMCwgc2l6ZW9mKHNlYXJjaFdlYXBvbikpOwoJCX0KCQlpZiAoSW1HdWk6OkJlZ2luUG9wdXAoIiMjd2VhcG9uc3BvcHVwIiwgSW1HdWlXaW5kb3dGbGFnc19Ob1Jlc2l6ZSB8IEltR3VpV2luZG93RmxhZ3NfTm9Nb3ZlKSkKCQl7CgkJCUltR3VpOjpUZXh0KCJTZWFyY2g6Iik7CgkJCUltR3VpOjpTYW1lTGluZSgpOwoJCQlJbUd1aTo6U2V0TmV4dEl0ZW1XaWR0aCgyNTAuZik7CgkJCUltR3VpOjpJbnB1dFRleHQoIiMjc2VhcmNod2VhcG9uIiwgc2VhcmNoV2VhcG9uLCBzaXplb2Yoc2VhcmNoV2VhcG9uKSk7CgoJCQlzdGQ6OnN0cmluZyBzZWFyY2hMb3dlciA9IHNlYXJjaFdlYXBvbjsKCQkJc3RkOjp0cmFuc2Zvcm0oc2VhcmNoTG93ZXIuYmVnaW4oKSwgc2VhcmNoTG93ZXIuZW5kKCksIHNlYXJjaExvd2VyLmJlZ2luKCksIDo6dG9sb3dlcik7CgkJCWZvciAoY29uc3QgYXV0byYgd2VhcCA6IHdlYXBvbkRpc3BsYXlzKQoJCQl7CgkJCQlpZiAod2VhcC5uYW1lLmVtcHR5KCkpCgkJCQkJY29udGludWU7CgoJCQkJc3RkOjpzdHJpbmcgd2VhcG9uTG93ZXIgPSB3ZWFwLm5hbWU7CgkJCQlzdGQ6OnRyYW5zZm9ybSh3ZWFwb25Mb3dlci5iZWdpbigpLCB3ZWFwb25Mb3dlci5lbmQoKSwgd2VhcG9uTG93ZXIuYmVnaW4oKSwgOjp0b2xvd2VyKTsKCgkJCQlpZiAod2VhcG9uTG93ZXIuZmluZChzZWFyY2hMb3dlcikgIT0gc3RkOjpzdHJpbmc6Om5wb3MpCgkJCQl7CgkJCQkJSW1HdWk6OlB1c2hJRCh3ZWFwLmhhc2gpOwoJCQkJCWlmIChJbUd1aTo6U2VsZWN0YWJsZSh3ZWFwLm5hbWUuY19zdHIoKSkpCgkJCQkJewoJCQkJCQlGaWJlclBvb2w6OlB1c2goW3dlYXBdIHsKCQkJCQkJCXNlbGVjdGVkV2VhcG9uID0gd2VhcC5uYW1lOwoJCQkJCQkJc2VsZWN0ZWRXZWFwb25IYXNoID0gd2VhcC5oYXNoOwoJCQkJCQkJRmV0Y2hXZWFwb25TdGF0cyhzZWxlY3RlZFdlYXBvbkhhc2gsIGtpbGxzLCBkZWF0aHMsIGtkUmF0aW8sIGhlYWRzaG90cywgYWNjdXJhY3kpOwoJCQkJCQl9KTsKCQkJCQl9CgkJCQkJSW1HdWk6OlBvcElEKCk7CgkJCQkJaWYgKEltR3VpOjpJc0l0ZW1Ib3ZlcmVkKCkgJiYgIXdlYXAuZGVzYy5lbXB0eSgpKQoJCQkJCXsKCQkJCQkJSW1HdWk6OkJlZ2luVG9vbHRpcCgpOwoJCQkJCQlJbUd1aTo6UHVzaFRleHRXcmFwUG9zKEltR3VpOjpHZXRGb250U2l6ZSgpICogMzUpOwoJCQkJCQlJbUd1aTo6VGV4dFVuZm9ybWF0dGVkKHdlYXAuZGVzYy5jX3N0cigpKTsKCQkJCQkJSW1HdWk6OlBvcFRleHRXcmFwUG9zKCk7CgkJCQkJCUltR3VpOjpFbmRUb29sdGlwKCk7CgkJCQkJfQoJCQkJfQoJCQl9CgkJCUltR3VpOjpFbmRQb3B1cCgpOwoJCX0KCgkJaWYgKEltR3VpOjpCdXR0b24oIue7meS6iOatpuWZqCIpKQoJCXsKCQkJRmliZXJQb29sOjpQdXNoKFtdIHsKCQkJCVNlbGY6OkdldFBlZCgpLkdpdmVXZWFwb24oc2VsZWN0ZWRXZWFwb25IYXNoLCB0cnVlKTsKCQkJfSk7CgkJfQoJCUltR3VpOjpTYW1lTGluZSgpOwoJCWlmIChJbUd1aTo6QnV0dG9uKCLnp7vpmaTmrablmagiKSkKCQl7CgkJCUZpYmVyUG9vbDo6UHVzaChbXSB7CgkJCQlTZWxmOjpHZXRQZWQoKS5SZW1vdmVXZWFwb24oc2VsZWN0ZWRXZWFwb25IYXNoKTsKCQkJfSk7CgkJfQoKCQlpZiAoKlBvaW50ZXJzLklzU2Vzc2lvblN0YXJ0ZWQgJiYgc2VsZWN0ZWRXZWFwb25IYXNoICE9IDApCgkJewoJCQlJbUd1aTo6VGV4dCgiS2lsbHMgV2l0aDogJWQiLCBraWxscyk7CgkJCUltR3VpOjpUZXh0KCJEZWF0aHMgQnk6ICVkIiwgZGVhdGhzKTsKCQkJSW1HdWk6OlRleHQoIksvRCBSYXRpbzogJS4yZiIsIGtkUmF0aW8pOwoJCQlJbUd1aTo6VGV4dCgiSGVhZHNob3RzOiAlZCIsIGhlYWRzaG90cyk7CgkJCUltR3VpOjpUZXh0KCJBY2N1cmFjeTogJWQlJSIsIGFjY3VyYWN5KTsKCQl9Cgl9CgoJc3RhdGljIHN0ZDo6c2hhcmVkX3B0cjxHcm91cD4gUmVuZGVyQ3VzdG9tV2VhcG9uc01lbnUoKQoJewoJCWF1dG8gY3VzdG9tV2VhcG9uc0dyb3VwID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuiHquWumuS5ieatpuWZqCIpOwoKCQlhdXRvIGN1dG9tV2VhcG9uVHlwZXMgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigiIiwgMSk7CgkJYXV0byBjdXN0b21XZWFwb25zID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIiIpOwoJCWF1dG8gcGFpbnRHdW5Hcm91cCA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCIiKTsKCgkJYXV0byBjbWQgPSBDb21tYW5kczo6R2V0Q29tbWFuZDxMaXN0Q29tbWFuZD4oImN1c3RvbXdlYXBvbnR5cGUiX0opOwoJCQoJCWF1dG8gaXNHcmF2aXR5R3VuRW5hYmxlZCA9IFtjbWRdIHsKCQkJcmV0dXJuIHN0YXRpY19jYXN0PEZlYXR1cmVzOjpDdXN0b21XZWFwb25zPihjbWQtPkdldFN0YXRlKCkpID09IEZlYXR1cmVzOjpDdXN0b21XZWFwb25zOjpHUkFWSVRZX0dVTjsKCQl9OwoKCQlhdXRvIGlzVmVoaWNsZUd1bkVuYWJsZWQgPSBbY21kXSB7CgkJCXJldHVybiBzdGF0aWNfY2FzdDxGZWF0dXJlczo6Q3VzdG9tV2VhcG9ucz4oY21kLT5HZXRTdGF0ZSgpKSA9PSBGZWF0dXJlczo6Q3VzdG9tV2VhcG9uczo6VkVISUNMRV9HVU47CgkJfTsKCgkJYXV0byBpc1BhaW50R3VuRW5hYmxlZCA9IFtjbWRdIHsKCQkJcmV0dXJuIHN0YXRpY19jYXN0PEZlYXR1cmVzOjpDdXN0b21XZWFwb25zPihjbWQtPkdldFN0YXRlKCkpID09IEZlYXR1cmVzOjpDdXN0b21XZWFwb25zOjpQQUlOVF9HVU47CgkJfTsKCgkJY3V0b21XZWFwb25UeXBlcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPExpc3RDb21tYW5kSXRlbT4oImN1c3RvbXdlYXBvbnR5cGUiX0opKTsKCQljdXRvbVdlYXBvblR5cGVzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29uZGl0aW9uYWxJdGVtPihpc0dyYXZpdHlHdW5FbmFibGVkLCBzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImdyYXZpdHlndW5sYXVuY2hvbnJlbGVhc2UiX0opKSk7CgkJY3V0b21XZWFwb25UeXBlcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbmRpdGlvbmFsSXRlbT4oaXNWZWhpY2xlR3VuRW5hYmxlZCwgc3RkOjptYWtlX3NoYXJlZDxTdHJpbmdDb21tYW5kSXRlbT4oInZlaGljbGVndW5tb2RlbCJfSikpKTsKCQljdXRvbVdlYXBvblR5cGVzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29uZGl0aW9uYWxJdGVtPihpc1BhaW50R3VuRW5hYmxlZCwgc3RkOjptYWtlX3NoYXJlZDxDb25kaXRpb25hbEl0ZW0+KCJwYWludGd1bnJhaW5ib3djb2xvcmVuYWJsZWQiX0osIHN0ZDo6bWFrZV9zaGFyZWQ8Q29sb3JDb21tYW5kSXRlbT4oInBhaW50Z3VuY29sb3IiX0opLCB0cnVlKSkpOwoKCQlwYWludEd1bkdyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigicGFpbnRndW5yYWluYm93Y29sb3JlbmFibGVkIl9KKSk7CgkJcGFpbnRHdW5Hcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbmRpdGlvbmFsSXRlbT4oInBhaW50Z3VucmFpbmJvd2NvbG9yZW5hYmxlZCJfSiwgc3RkOjptYWtlX3NoYXJlZDxMaXN0Q29tbWFuZEl0ZW0+KCJwYWludGd1bnJhaW5ib3djb2xvcnN0eWxlIl9KKSkpOwoJCXBhaW50R3VuR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb25kaXRpb25hbEl0ZW0+KCJwYWludGd1bnJhaW5ib3djb2xvcmVuYWJsZWQiX0osIHN0ZDo6bWFrZV9zaGFyZWQ8SW50Q29tbWFuZEl0ZW0+KCJwYWludGd1bnJhaW5ib3djb2xvcnNwZWVkIl9KKSkpOwoKCQljdXN0b21XZWFwb25zLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiY3VzdG9td2VhcG9uZW5hYmxlZG9ud2VhcG9ub3V0Il9KKSk7CgkJY3VzdG9tV2VhcG9ucy0+QWRkSXRlbShzdGQ6Om1vdmUoY3V0b21XZWFwb25UeXBlcykpOwoJCWN1c3RvbVdlYXBvbnMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb25kaXRpb25hbEl0ZW0+KGlzUGFpbnRHdW5FbmFibGVkLCBzdGQ6Om1vdmUocGFpbnRHdW5Hcm91cCkpKTsKCgkJY3VzdG9tV2VhcG9uc0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiY3VzdG9td2VhcG9uIl9KKSk7CgkJY3VzdG9tV2VhcG9uc0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29uZGl0aW9uYWxJdGVtPigiY3VzdG9td2VhcG9uIl9KLCBzdGQ6Om1vdmUoY3VzdG9tV2VhcG9ucykpKTsKCgkJcmV0dXJuIGN1c3RvbVdlYXBvbnNHcm91cDsKCX0KCglzdGQ6OnNoYXJlZF9wdHI8Q2F0ZWdvcnk+IEJ1aWxkV2VhcG9uc01lbnUoKQoJewoJCWF1dG8gd2VhcG9ucyA9IHN0ZDo6bWFrZV9zaGFyZWQ8Q2F0ZWdvcnk+KCLmrablmagiKTsKCgkJYXV0byB3ZWFwb25zR2xvYmFsc0dyb3VwID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuWFqOWxgCIsIDEyKTsKCQlhdXRvIHdlYXBvbnNUb29sc0dyb3VwID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuW3peWFtyIsIDEpOwoJCWF1dG8gd2VhcG9uc0FtbXVOYXRpb25Hcm91cCA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLlhpvngavllYblupciKTsKCQlhdXRvIHdlYXBvbnNBaW1ib3RHcm91cCA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLoh6rnnoQiLCAxKTsKCgkJd2VhcG9uc0dsb2JhbHNHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImluZmluaXRlYW1tbyJfSikpOwoJCXdlYXBvbnNHbG9iYWxzR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJpbmZpbml0ZWNsaXAiX0opKTsKCQl3ZWFwb25zR2xvYmFsc0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigicmFwaWRmaXJlIl9KKSk7CgkJd2VhcG9uc0dsb2JhbHNHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImluZmluaXRlcGFyYWNodXRlcyJfSikpOwoJCXdlYXBvbnNHbG9iYWxzR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJFeHBsb3NpdmVBbW1vIl9KKSk7CgkJd2VhcG9uc0dsb2JhbHNHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbmRpdGlvbmFsSXRlbT4oIkV4cGxvc2l2ZUFtbW8iX0osIHN0ZDo6bWFrZV9zaGFyZWQ8TGlzdENvbW1hbmRJdGVtPigic2VsZWN0ZWRleHBsb3Npb24iX0opKSk7CgkJd2VhcG9uc0dsb2JhbHNHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbmRpdGlvbmFsSXRlbT4oIkV4cGxvc2l2ZUFtbW8iX0osIHN0ZDo6bWFrZV9zaGFyZWQ8RmxvYXRDb21tYW5kSXRlbT4oImV4cGxvc2lvbmRhbWFnZSJfSiwgc3RkOjpudWxsb3B0LCBmYWxzZSkpKTsKCQl3ZWFwb25zR2xvYmFsc0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29uZGl0aW9uYWxJdGVtPigiRXhwbG9zaXZlQW1tbyJfSiwgc3RkOjptYWtlX3NoYXJlZDxGbG9hdENvbW1hbmRJdGVtPigiZXhwbG9zaW9uY2FtZXJhc2hha2UiX0osIHN0ZDo6bnVsbG9wdCwgZmFsc2UpKSk7CgkJd2VhcG9uc0dsb2JhbHNHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oIndlYXBvbmRhbWFnZSJfSikpOwoJCXdlYXBvbnNHbG9iYWxzR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb25kaXRpb25hbEl0ZW0+KCJ3ZWFwb25kYW1hZ2UiX0osIHN0ZDo6bWFrZV9zaGFyZWQ8RmxvYXRDb21tYW5kSXRlbT4oIndlYXBvbmRhbWFnZXNjYWxlIl9KLCBzdGQ6Om51bGxvcHQsIGZhbHNlKSkpOwoJCXdlYXBvbnNHbG9iYWxzR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJtZWxlZWRhbWFnZSJfSikpOwoJCXdlYXBvbnNHbG9iYWxzR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb25kaXRpb25hbEl0ZW0+KCJtZWxlZWRhbWFnZSJfSiwgc3RkOjptYWtlX3NoYXJlZDxGbG9hdENvbW1hbmRJdGVtPigibWVsZWVkYW1hZ2VzY2FsZSJfSiwgc3RkOjpudWxsb3B0LCBmYWxzZSkpKTsKCQl3ZWFwb25zR2xvYmFsc0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiZXhwbG9zaW9ucmFkaXVzIl9KKSk7CgkJd2VhcG9uc0dsb2JhbHNHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbmRpdGlvbmFsSXRlbT4oImV4cGxvc2lvbnJhZGl1cyJfSiwgc3RkOjptYWtlX3NoYXJlZDxGbG9hdENvbW1hbmRJdGVtPigiZXhwbG9zaW9ucmFkaXVzc2NhbGUiX0osIHN0ZDo6bnVsbG9wdCwgZmFsc2UpKSk7CgoKCQl3ZWFwb25zVG9vbHNHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiZ2l2ZWFsbHdlYXBvbnMiX0opKTsKCQl3ZWFwb25zVG9vbHNHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiZ2l2ZW1heGFtbW8iX0opKTsKCQl3ZWFwb25zVG9vbHNHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigib3Blbmd1bmxvY2tlciJfSikpOwoKCQl3ZWFwb25zQW1tdU5hdGlvbkdyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8SW1HdWlJdGVtPihbXSB7CgkJCVJlbmRlckFtbXVOYXRpb25NZW51KCk7CgkJfSkpOwoKCQl3ZWFwb25zQWltYm90R3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJhaW1ib3QiX0opKTsKCQl3ZWFwb25zQWltYm90R3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb25kaXRpb25hbEl0ZW0+KCJhaW1ib3QiX0osIHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiYWltYm90YWltZm9yaGVhZCJfSikpKTsKCQl3ZWFwb25zQWltYm90R3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb25kaXRpb25hbEl0ZW0+KCJhaW1ib3QiX0osIHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiYWltYm90dGFyZ2V0ZHJpdmVycyJfSikpKTsKCQl3ZWFwb25zQWltYm90R3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb25kaXRpb25hbEl0ZW0+KCJhaW1ib3QiX0osIHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiYWltYm90cmVsZWFzZWRlYWRwZWQiX0opKSk7CgoJCXdlYXBvbnMtPkFkZEl0ZW0od2VhcG9uc0dsb2JhbHNHcm91cCk7CgkJd2VhcG9ucy0+QWRkSXRlbSh3ZWFwb25zVG9vbHNHcm91cCk7CgkJd2VhcG9ucy0+QWRkSXRlbSh3ZWFwb25zQW1tdU5hdGlvbkdyb3VwKTsKCQl3ZWFwb25zLT5BZGRJdGVtKHdlYXBvbnNBaW1ib3RHcm91cCk7CgkJd2VhcG9ucy0+QWRkSXRlbShSZW5kZXJDdXN0b21XZWFwb25zTWVudSgpKTsKCQlyZXR1cm4gd2VhcG9uczsKCX0KfQ==
+﻿#include "Weapons.hpp"
+#include "core/backend/FiberPool.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/data/Weapons.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/gta/Scripts.hpp"
+#include "game/gta/ScriptFunction.hpp"
+#include "types/script/scrThread.hpp"
+#include "core/commands/Commands.hpp"
+#include "game/features/self/CustomWeapon.hpp"
+
+namespace YimMenu::Submenus
+{
+	struct WeaponDisplay
+	{
+		std::string name;
+		std::string desc;
+		joaat_t hash;
+	};
+
+	static void FetchWeaponStats(joaat_t weaponHash, int& kills, int& deaths, float& kd, int& headshots, int& accuracy)
+	{
+		uint64_t garbage[4]{};
+		if (auto id = Scripts::StartScript("mp_weapons"_J, eStackSizes::PAUSE_MENU_SCRIPT, &garbage, 4))
+		{
+			if (auto thread = Scripts::FindScriptThreadByID(id))
+			{
+				thread->m_Context.m_State = rage::scrThread::State::PAUSED;
+
+				static ScriptFunction getWeaponKills("mp_weapons"_J, ScriptPointer("GetWeaponKills", "5D ? ? ? 39 0F 38 00").Add(1).Rip());
+				static ScriptFunction getWeaponDeaths("mp_weapons"_J, ScriptPointer("GetWeaponDeaths", "5D ? ? ? 39 10").Add(1).Rip());
+				static ScriptFunction getWeaponKDRatio("mp_weapons"_J, ScriptPointer("GetWeaponKDRatio", "5D ? ? ? 39 12").Add(1).Rip());
+				static ScriptFunction getWeaponHeadshots("mp_weapons"_J, ScriptPointer("GetWeaponHeadshots", "5D ? ? ? 39 11").Add(1).Rip());
+				static ScriptFunction getWeaponAccuracy("mp_weapons"_J, ScriptPointer("GetWeaponAccuracy", "2D 01 09 00 00"));
+
+				kills     = getWeaponKills.Call<int>(weaponHash, -1);
+				deaths    = getWeaponDeaths.Call<int>(weaponHash, -1);
+				kd        = getWeaponKDRatio.Call<float>(weaponHash, -1);
+				headshots = getWeaponHeadshots.Call<int>(weaponHash, -1);
+				accuracy  = static_cast<int>(getWeaponAccuracy.Call<float>(weaponHash));
+
+				thread->Kill();
+				thread->m_Context.m_State = rage::scrThread::State::KILLED;
+			}
+		}
+	}
+
+	static void RenderAmmuNationMenu()
+	{
+		static std::vector<WeaponDisplay> weaponDisplays;
+		static std::string selectedWeapon{"Select"};
+		static joaat_t selectedWeaponHash{};
+		static char searchWeapon[64];
+
+		static int kills{};
+		static int deaths{};
+		static float kdRatio{};
+		static int headshots{};
+		static int accuracy{};
+
+		static bool init = [] {
+			FiberPool::Push([] {
+				while (Scripts::IsScriptActive("startup"_J))
+					ScriptMgr::Yield();
+
+				uint64_t garbage[4]{};
+				if (auto id = Scripts::StartScript("mp_weapons"_J, eStackSizes::PAUSE_MENU_SCRIPT, &garbage, 4))
+				{
+					if (auto thread = Scripts::FindScriptThreadByID(id))
+					{
+						thread->m_Context.m_State = rage::scrThread::State::PAUSED;
+
+						for (const auto& weap : g_WeaponHashes)
+						{
+							static ScriptFunction getWeaponNameLabel("mp_weapons"_J, ScriptPointer("GetWeaponNameLabel", "2D 02 2B 00 00"));
+							static ScriptFunction getWeaponDescLabel("mp_weapons"_J, ScriptPointer("GetWeaponDescLabel", "2D 02 A0 00 00"));
+
+							std::string nameGxt = getWeaponNameLabel.Call<const char*>(weap, false); // second arg is for uppercase
+							std::string descGxt = getWeaponDescLabel.Call<const char*>(weap, false);
+
+							std::string nameDisplay = HUD::GET_FILENAME_FOR_AUDIO_CONVERSATION(nameGxt.c_str());
+							std::string descDisplay = HUD::GET_FILENAME_FOR_AUDIO_CONVERSATION(descGxt.c_str());
+
+							weaponDisplays.push_back({((nameDisplay.empty() || nameDisplay == "NULL" || nameDisplay == "Invalid") ? "" : nameDisplay), ((descDisplay.empty() || descDisplay == "NULL" || descDisplay == "Invalid") ? "" : descDisplay), weap});
+						}
+
+						thread->Kill();
+						thread->m_Context.m_State = rage::scrThread::State::KILLED;
+					}
+				}
+			});
+			return true;
+		}();
+
+		ImGui::BeginCombo("Weapons", selectedWeapon.c_str());
+		if (ImGui::IsItemActive() && !ImGui::IsPopupOpen("##weaponspopup"))
+		{
+			ImGui::OpenPopup("##weaponspopup");
+			memset(searchWeapon, 0, sizeof(searchWeapon));
+		}
+		if (ImGui::BeginPopup("##weaponspopup", ImGuiWindowFlags_NoResize | ImGuiWindowFlags_NoMove))
+		{
+			ImGui::Text("Search:");
+			ImGui::SameLine();
+			ImGui::SetNextItemWidth(250.f);
+			ImGui::InputText("##searchweapon", searchWeapon, sizeof(searchWeapon));
+
+			std::string searchLower = searchWeapon;
+			std::transform(searchLower.begin(), searchLower.end(), searchLower.begin(), ::tolower);
+			for (const auto& weap : weaponDisplays)
+			{
+				if (weap.name.empty())
+					continue;
+
+				std::string weaponLower = weap.name;
+				std::transform(weaponLower.begin(), weaponLower.end(), weaponLower.begin(), ::tolower);
+
+				if (weaponLower.find(searchLower) != std::string::npos)
+				{
+					ImGui::PushID(weap.hash);
+					if (ImGui::Selectable(weap.name.c_str()))
+					{
+						FiberPool::Push([weap] {
+							selectedWeapon = weap.name;
+							selectedWeaponHash = weap.hash;
+							FetchWeaponStats(selectedWeaponHash, kills, deaths, kdRatio, headshots, accuracy);
+						});
+					}
+					ImGui::PopID();
+					if (ImGui::IsItemHovered() && !weap.desc.empty())
+					{
+						ImGui::BeginTooltip();
+						ImGui::PushTextWrapPos(ImGui::GetFontSize() * 35);
+						ImGui::TextUnformatted(weap.desc.c_str());
+						ImGui::PopTextWrapPos();
+						ImGui::EndTooltip();
+					}
+				}
+			}
+			ImGui::EndPopup();
+		}
+
+		if (ImGui::Button("给予武器"))
+		{
+			FiberPool::Push([] {
+				Self::GetPed().GiveWeapon(selectedWeaponHash, true);
+			});
+		}
+		ImGui::SameLine();
+		if (ImGui::Button("移除武器"))
+		{
+			FiberPool::Push([] {
+				Self::GetPed().RemoveWeapon(selectedWeaponHash);
+			});
+		}
+
+		if (*Pointers.IsSessionStarted && selectedWeaponHash != 0)
+		{
+			ImGui::Text("Kills With: %d", kills);
+			ImGui::Text("Deaths By: %d", deaths);
+			ImGui::Text("K/D Ratio: %.2f", kdRatio);
+			ImGui::Text("Headshots: %d", headshots);
+			ImGui::Text("Accuracy: %d%%", accuracy);
+		}
+	}
+
+	static std::shared_ptr<Group> RenderCustomWeaponsMenu()
+	{
+		auto customWeaponsGroup = std::make_shared<Group>("自定义武器");
+
+		auto cutomWeaponTypes = std::make_shared<Group>("", 1);
+		auto customWeapons = std::make_shared<Group>("");
+		auto paintGunGroup = std::make_shared<Group>("");
+
+		auto cmd = Commands::GetCommand<ListCommand>("customweapontype"_J);
+		
+		auto isGravityGunEnabled = [cmd] {
+			return static_cast<Features::CustomWeapons>(cmd->GetState()) == Features::CustomWeapons::GRAVITY_GUN;
+		};
+
+		auto isVehicleGunEnabled = [cmd] {
+			return static_cast<Features::CustomWeapons>(cmd->GetState()) == Features::CustomWeapons::VEHICLE_GUN;
+		};
+
+		auto isPaintGunEnabled = [cmd] {
+			return static_cast<Features::CustomWeapons>(cmd->GetState()) == Features::CustomWeapons::PAINT_GUN;
+		};
+
+		cutomWeaponTypes->AddItem(std::make_shared<ListCommandItem>("customweapontype"_J));
+		cutomWeaponTypes->AddItem(std::make_shared<ConditionalItem>(isGravityGunEnabled, std::make_shared<BoolCommandItem>("gravitygunlaunchonrelease"_J)));
+		cutomWeaponTypes->AddItem(std::make_shared<ConditionalItem>(isVehicleGunEnabled, std::make_shared<StringCommandItem>("vehiclegunmodel"_J)));
+		cutomWeaponTypes->AddItem(std::make_shared<ConditionalItem>(isPaintGunEnabled, std::make_shared<ConditionalItem>("paintgunrainbowcolorenabled"_J, std::make_shared<ColorCommandItem>("paintguncolor"_J), true)));
+
+		paintGunGroup->AddItem(std::make_shared<BoolCommandItem>("paintgunrainbowcolorenabled"_J));
+		paintGunGroup->AddItem(std::make_shared<ConditionalItem>("paintgunrainbowcolorenabled"_J, std::make_shared<ListCommandItem>("paintgunrainbowcolorstyle"_J)));
+		paintGunGroup->AddItem(std::make_shared<ConditionalItem>("paintgunrainbowcolorenabled"_J, std::make_shared<IntCommandItem>("paintgunrainbowcolorspeed"_J)));
+
+		customWeapons->AddItem(std::make_shared<BoolCommandItem>("customweaponenabledonweaponout"_J));
+		customWeapons->AddItem(std::move(cutomWeaponTypes));
+		customWeapons->AddItem(std::make_shared<ConditionalItem>(isPaintGunEnabled, std::move(paintGunGroup)));
+
+		customWeaponsGroup->AddItem(std::make_shared<BoolCommandItem>("customweapon"_J));
+		customWeaponsGroup->AddItem(std::make_shared<ConditionalItem>("customweapon"_J, std::move(customWeapons)));
+
+		return customWeaponsGroup;
+	}
+
+	std::shared_ptr<Category> BuildWeaponsMenu()
+	{
+		auto weapons = std::make_shared<Category>("武器");
+
+		auto weaponsGlobalsGroup = std::make_shared<Group>("全局", 12);
+		auto weaponsToolsGroup = std::make_shared<Group>("工具", 1);
+		auto weaponsAmmuNationGroup = std::make_shared<Group>("军火商店");
+		auto weaponsAimbotGroup = std::make_shared<Group>("自瞄", 1);
+
+		weaponsGlobalsGroup->AddItem(std::make_shared<BoolCommandItem>("infiniteammo"_J));
+		weaponsGlobalsGroup->AddItem(std::make_shared<BoolCommandItem>("infiniteclip"_J));
+		weaponsGlobalsGroup->AddItem(std::make_shared<BoolCommandItem>("rapidfire"_J));
+		weaponsGlobalsGroup->AddItem(std::make_shared<BoolCommandItem>("infiniteparachutes"_J));
+		weaponsGlobalsGroup->AddItem(std::make_shared<BoolCommandItem>("ExplosiveAmmo"_J));
+		weaponsGlobalsGroup->AddItem(std::make_shared<ConditionalItem>("ExplosiveAmmo"_J, std::make_shared<ListCommandItem>("selectedexplosion"_J)));
+		weaponsGlobalsGroup->AddItem(std::make_shared<ConditionalItem>("ExplosiveAmmo"_J, std::make_shared<FloatCommandItem>("explosiondamage"_J, std::nullopt, false)));
+		weaponsGlobalsGroup->AddItem(std::make_shared<ConditionalItem>("ExplosiveAmmo"_J, std::make_shared<FloatCommandItem>("explosioncamerashake"_J, std::nullopt, false)));
+		weaponsGlobalsGroup->AddItem(std::make_shared<BoolCommandItem>("weapondamage"_J));
+		weaponsGlobalsGroup->AddItem(std::make_shared<ConditionalItem>("weapondamage"_J, std::make_shared<FloatCommandItem>("weapondamagescale"_J, std::nullopt, false)));
+		weaponsGlobalsGroup->AddItem(std::make_shared<BoolCommandItem>("meleedamage"_J));
+		weaponsGlobalsGroup->AddItem(std::make_shared<ConditionalItem>("meleedamage"_J, std::make_shared<FloatCommandItem>("meleedamagescale"_J, std::nullopt, false)));
+		weaponsGlobalsGroup->AddItem(std::make_shared<BoolCommandItem>("explosionradius"_J));
+		weaponsGlobalsGroup->AddItem(std::make_shared<ConditionalItem>("explosionradius"_J, std::make_shared<FloatCommandItem>("explosionradiusscale"_J, std::nullopt, false)));
+
+
+		weaponsToolsGroup->AddItem(std::make_shared<CommandItem>("giveallweapons"_J));
+		weaponsToolsGroup->AddItem(std::make_shared<CommandItem>("givemaxammo"_J));
+		weaponsToolsGroup->AddItem(std::make_shared<CommandItem>("opengunlocker"_J));
+
+		weaponsAmmuNationGroup->AddItem(std::make_shared<ImGuiItem>([] {
+			RenderAmmuNationMenu();
+		}));
+
+		weaponsAimbotGroup->AddItem(std::make_shared<BoolCommandItem>("aimbot"_J));
+		weaponsAimbotGroup->AddItem(std::make_shared<ConditionalItem>("aimbot"_J, std::make_shared<BoolCommandItem>("aimbotaimforhead"_J)));
+		weaponsAimbotGroup->AddItem(std::make_shared<ConditionalItem>("aimbot"_J, std::make_shared<BoolCommandItem>("aimbottargetdrivers"_J)));
+		weaponsAimbotGroup->AddItem(std::make_shared<ConditionalItem>("aimbot"_J, std::make_shared<BoolCommandItem>("aimbotreleasedeadped"_J)));
+
+		weapons->AddItem(weaponsGlobalsGroup);
+		weapons->AddItem(weaponsToolsGroup);
+		weapons->AddItem(weaponsAmmuNationGroup);
+		weapons->AddItem(weaponsAimbotGroup);
+		weapons->AddItem(RenderCustomWeaponsMenu());
+		return weapons;
+	}
+}

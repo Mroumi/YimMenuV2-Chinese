@@ -1,1 +1,57 @@
-I2luY2x1ZGUgIkZpbGVNZ3IuaHBwIg0KI2luY2x1ZGUgIkZpbGUuaHBwIg0KI2luY2x1ZGUgIkZvbGRlci5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJdm9pZCBGaWxlTWdyOjpJbml0KGNvbnN0IHN0ZDo6ZmlsZXN5c3RlbTo6cGF0aCYgcm9vdEZvbGRlcikNCgl7DQoJCUdldEluc3RhbmNlKCkuSW5pdEltcGwocm9vdEZvbGRlcik7DQoJfQ0KDQoJdm9pZCBGaWxlTWdyOjpJbml0SW1wbChjb25zdCBzdGQ6OmZpbGVzeXN0ZW06OnBhdGgmIHJvb3RGb2xkZXIpDQoJew0KCQltX1Jvb3RGb2xkZXIgPSByb290Rm9sZGVyOw0KDQoJCUNyZWF0ZUZvbGRlcklmTm90RXhpc3RzKG1fUm9vdEZvbGRlcik7DQoJfQ0KDQoJY29uc3Qgc3RkOjpmaWxlc3lzdGVtOjpwYXRoJiBGaWxlTWdyOjpDcmVhdGVGb2xkZXJJZk5vdEV4aXN0cyhjb25zdCBzdGQ6OmZpbGVzeXN0ZW06OnBhdGgmIGZvbGRlcikNCgl7DQoJCWJvb2wgY3JlYXRlX3BhdGggPSAhZXhpc3RzKGZvbGRlcik7DQoNCgkJaWYgKCFjcmVhdGVfcGF0aCAmJiAhaXNfZGlyZWN0b3J5KGZvbGRlcikpDQoJCXsNCgkJCXN0ZDo6ZmlsZXN5c3RlbTo6cmVtb3ZlKGZvbGRlcik7DQoJCQljcmVhdGVfcGF0aCA9IHRydWU7DQoJCX0NCgkJaWYgKGNyZWF0ZV9wYXRoKQ0KCQkJY3JlYXRlX2RpcmVjdG9yaWVzKGZvbGRlcik7DQoNCgkJcmV0dXJuIGZvbGRlcjsNCgl9DQoNCgljb25zdCBzdGQ6OmZpbGVzeXN0ZW06OnBhdGgmIEZpbGVNZ3I6OkVuc3VyZUZpbGVDYW5CZUNyZWF0ZWQoY29uc3Qgc3RkOjpmaWxlc3lzdGVtOjpwYXRoJiBmaWxlKQ0KCXsNCgkJcmV0dXJuIEZpbGVNZ3I6OkNyZWF0ZUZvbGRlcklmTm90RXhpc3RzKGZpbGUucGFyZW50X3BhdGgoKSk7DQoJfQ0KDQoJRmlsZSBGaWxlTWdyOjpHZXRQcm9qZWN0RmlsZUltcGwoY29uc3Qgc3RkOjpmaWxlc3lzdGVtOjpwYXRoJiBmaWxlKSBjb25zdA0KCXsNCgkJaWYgKGZpbGUuaXNfYWJzb2x1dGUoKSkNCgkJCXRocm93IHN0ZDo6aW52YWxpZF9hcmd1bWVudCgiRmlsZU1ncjo6R2V0UHJvamVjdEZpbGUgZXhwZWN0cyBhIHJlbGF0aXZlIHBhdGguIik7DQoNCgkJYXV0byBwcm9qRmlsZSA9IEZpbGUobV9Sb290Rm9sZGVyIC8gZmlsZSk7DQoJCUVuc3VyZUZpbGVDYW5CZUNyZWF0ZWQobV9Sb290Rm9sZGVyIC8gZmlsZSk7DQoNCgkJcmV0dXJuIHByb2pGaWxlOw0KCX0NCg0KCUZvbGRlciBGaWxlTWdyOjpHZXRQcm9qZWN0Rm9sZGVySW1wbChjb25zdCBzdGQ6OmZpbGVzeXN0ZW06OnBhdGgmIGZvbGRlcikgY29uc3QNCgl7DQoJCWlmIChmb2xkZXIuaXNfYWJzb2x1dGUoKSkNCgkJCXRocm93IHN0ZDo6aW52YWxpZF9hcmd1bWVudCgiRmlsZU1ncjo6R2V0UHJvamVjdEZvbGRlciBleHBlY3RzIGEgcmVsYXRpdmUgcGF0aC4iKTsNCg0KCQlyZXR1cm4gQ3JlYXRlRm9sZGVySWZOb3RFeGlzdHMobV9Sb290Rm9sZGVyIC8gZm9sZGVyKTsNCgl9DQp9
+#include "FileMgr.hpp"
+#include "File.hpp"
+#include "Folder.hpp"
+
+namespace YimMenu
+{
+	void FileMgr::Init(const std::filesystem::path& rootFolder)
+	{
+		GetInstance().InitImpl(rootFolder);
+	}
+
+	void FileMgr::InitImpl(const std::filesystem::path& rootFolder)
+	{
+		m_RootFolder = rootFolder;
+
+		CreateFolderIfNotExists(m_RootFolder);
+	}
+
+	const std::filesystem::path& FileMgr::CreateFolderIfNotExists(const std::filesystem::path& folder)
+	{
+		bool create_path = !exists(folder);
+
+		if (!create_path && !is_directory(folder))
+		{
+			std::filesystem::remove(folder);
+			create_path = true;
+		}
+		if (create_path)
+			create_directories(folder);
+
+		return folder;
+	}
+
+	const std::filesystem::path& FileMgr::EnsureFileCanBeCreated(const std::filesystem::path& file)
+	{
+		return FileMgr::CreateFolderIfNotExists(file.parent_path());
+	}
+
+	File FileMgr::GetProjectFileImpl(const std::filesystem::path& file) const
+	{
+		if (file.is_absolute())
+			throw std::invalid_argument("FileMgr::GetProjectFile expects a relative path.");
+
+		auto projFile = File(m_RootFolder / file);
+		EnsureFileCanBeCreated(m_RootFolder / file);
+
+		return projFile;
+	}
+
+	Folder FileMgr::GetProjectFolderImpl(const std::filesystem::path& folder) const
+	{
+		if (folder.is_absolute())
+			throw std::invalid_argument("FileMgr::GetProjectFolder expects a relative path.");
+
+		return CreateFolderIfNotExists(m_RootFolder / folder);
+	}
+}

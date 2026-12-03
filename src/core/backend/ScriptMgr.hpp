@@ -1,1 +1,79 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgU2NyaXB0DQoJew0KCXB1YmxpYzoNCgkJc3RkOjpmdW5jdGlvbjx2b2lkKCk+IG1fQ2FsbGJhY2s7DQoJCWJvb2wgbV9Eb25lOw0KCQlIQU5ETEUgbV9DaGlsZEZpYmVyOw0KCQlIQU5ETEUgbV9NYWluRmliZXI7DQoJCXN0ZDo6b3B0aW9uYWw8c3RkOjpjaHJvbm86OmhpZ2hfcmVzb2x1dGlvbl9jbG9jazo6dGltZV9wb2ludD4gbV9XYWtlVGltZTsNCg0KCXB1YmxpYzoNCgkJZXhwbGljaXQgU2NyaXB0KHN0ZDo6ZnVuY3Rpb248dm9pZCgpPiBjYWxsYmFjayk7DQoJCX5TY3JpcHQoKTsNCg0KCQl2b2lkIFRpY2soKTsNCgkJdm9pZCBZaWVsZChzdGQ6Om9wdGlvbmFsPHN0ZDo6Y2hyb25vOjpoaWdoX3Jlc29sdXRpb25fY2xvY2s6OmR1cmF0aW9uPiB0aW1lID0gc3RkOjpudWxsb3B0KTsNCgl9Ow0KDQoJY2xhc3MgU2NyaXB0TWdyDQoJew0KCXByaXZhdGU6DQoJCVNjcmlwdE1ncigpIHt9Ow0KDQoJcHVibGljOg0KCQl2aXJ0dWFsIH5TY3JpcHRNZ3IoKQ0KCQl7DQoJCQlEZXN0cm95SW1wbCgpOw0KCQl9Ow0KDQoJCVNjcmlwdE1ncihjb25zdCBTY3JpcHRNZ3ImKSA9IGRlbGV0ZTsNCgkJU2NyaXB0TWdyKFNjcmlwdE1nciYmKSBub2V4Y2VwdCA9IGRlbGV0ZTsNCgkJU2NyaXB0TWdyJiBvcGVyYXRvcj0oY29uc3QgU2NyaXB0TWdyJikgPSBkZWxldGU7DQoJCVNjcmlwdE1nciYgb3BlcmF0b3I9KFNjcmlwdE1nciYmKSBub2V4Y2VwdCA9IGRlbGV0ZTsNCg0KCQlzdGF0aWMgdm9pZCBJbml0KCkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5Jbml0SW1wbCgpOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgRGVzdHJveSgpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuRGVzdHJveUltcGwoKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIFRpY2soKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLlRpY2tJbXBsKCk7DQoJCX0NCg0KCQlzdGF0aWMgdm9pZCBZaWVsZChzdGQ6Om9wdGlvbmFsPHN0ZDo6Y2hyb25vOjpoaWdoX3Jlc29sdXRpb25fY2xvY2s6OmR1cmF0aW9uPiB0aW1lID0gc3RkOjpudWxsb3B0KQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLllpZWxkSW1wbCh0aW1lKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIEFkZFNjcmlwdChzdGQ6OnVuaXF1ZV9wdHI8U2NyaXB0PiBzY3JpcHQpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuQWRkU2NyaXB0SW1wbChzdGQ6Om1vdmUoc2NyaXB0KSk7DQoJCX0NCg0KCXByaXZhdGU6DQoJCXN0ZDo6bXV0ZXggbV9NdXRleDsNCgkJc3RkOjp2ZWN0b3I8c3RkOjp1bmlxdWVfcHRyPFNjcmlwdD4+IG1fU2NyaXB0czsNCg0KCQl2b2lkIEluaXRJbXBsKCk7DQoJCXZvaWQgRGVzdHJveUltcGwoKTsNCgkJdm9pZCBUaWNrSW1wbCgpOw0KCQl2b2lkIFlpZWxkSW1wbChzdGQ6Om9wdGlvbmFsPHN0ZDo6Y2hyb25vOjpoaWdoX3Jlc29sdXRpb25fY2xvY2s6OmR1cmF0aW9uPiB0aW1lID0gc3RkOjpudWxsb3B0KTsNCgkJdm9pZCBBZGRTY3JpcHRJbXBsKHN0ZDo6dW5pcXVlX3B0cjxTY3JpcHQ+IHNjcmlwdCk7DQoNCgkJc3RhdGljIFNjcmlwdE1nciYgR2V0SW5zdGFuY2UoKQ0KCQl7DQoJCQlzdGF0aWMgU2NyaXB0TWdyIGl7fTsNCgkJCXJldHVybiBpOw0KCQl9DQoJfTsNCn0=
+#pragma once
+
+namespace YimMenu
+{
+	class Script
+	{
+	public:
+		std::function<void()> m_Callback;
+		bool m_Done;
+		HANDLE m_ChildFiber;
+		HANDLE m_MainFiber;
+		std::optional<std::chrono::high_resolution_clock::time_point> m_WakeTime;
+
+	public:
+		explicit Script(std::function<void()> callback);
+		~Script();
+
+		void Tick();
+		void Yield(std::optional<std::chrono::high_resolution_clock::duration> time = std::nullopt);
+	};
+
+	class ScriptMgr
+	{
+	private:
+		ScriptMgr() {};
+
+	public:
+		virtual ~ScriptMgr()
+		{
+			DestroyImpl();
+		};
+
+		ScriptMgr(const ScriptMgr&) = delete;
+		ScriptMgr(ScriptMgr&&) noexcept = delete;
+		ScriptMgr& operator=(const ScriptMgr&) = delete;
+		ScriptMgr& operator=(ScriptMgr&&) noexcept = delete;
+
+		static void Init()
+		{
+			GetInstance().InitImpl();
+		}
+
+		static void Destroy()
+		{
+			GetInstance().DestroyImpl();
+		}
+
+		static void Tick()
+		{
+			GetInstance().TickImpl();
+		}
+
+		static void Yield(std::optional<std::chrono::high_resolution_clock::duration> time = std::nullopt)
+		{
+			GetInstance().YieldImpl(time);
+		}
+
+		static void AddScript(std::unique_ptr<Script> script)
+		{
+			GetInstance().AddScriptImpl(std::move(script));
+		}
+
+	private:
+		std::mutex m_Mutex;
+		std::vector<std::unique_ptr<Script>> m_Scripts;
+
+		void InitImpl();
+		void DestroyImpl();
+		void TickImpl();
+		void YieldImpl(std::optional<std::chrono::high_resolution_clock::duration> time = std::nullopt);
+		void AddScriptImpl(std::unique_ptr<Script> script);
+
+		static ScriptMgr& GetInstance()
+		{
+			static ScriptMgr i{};
+			return i;
+		}
+	};
+}

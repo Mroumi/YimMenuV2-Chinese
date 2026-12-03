@@ -1,1 +1,193 @@
-I3ByYWdtYSBvbmNlDQoNCmNsYXNzIENOZXRHYW1lUGxheWVyOw0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCWNsYXNzIG5ldEFycmF5SGFuZGxlckJhc2U7DQoJY2xhc3MgbmV0QXJyYXlJZGVudGlmZXJCYXNlOw0KCWNsYXNzIG5ldFBsYXllcjsNCgljbGFzcyBkYXRCaXRCdWZmZXI7DQp9DQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3MgbmV0U3luY0RhdGFVbml0X0R5bmFtaWMNCgl7DQoJcHVibGljOg0KCQl2aXJ0dWFsIH5uZXRTeW5jRGF0YVVuaXRfRHluYW1pYygpID0gZGVmYXVsdDsgLy8gMHgwMA0KDQoJCXZpcnR1YWwgdm9pZCBfMHgwOCgpID0gMDsNCgkJdmlydHVhbCB2b2lkIF8weDEwKCkgPSAwOw0KCQl2aXJ0dWFsIHZvaWQgU2V0RGF0YUNvdW50ZXIoaW50IGluZGV4LCB1aW50MTZfdCBjb3VudGVyKSA9IDA7IC8vIDB4MTgNCgkJdmlydHVhbCB2b2lkIFJlc2V0RGF0YUNvdW50ZXIoaW50IGluZGV4KSA9IDA7ICAgICAgICAgICAgICAgICAvLyAweDIwDQoNCgkJLy8gLi4uDQoNCgkJaW50IG1fUGxheWVyTmVlZEFjazsgICAvLyAweDA4DQoJCWludCBtX1BsYXllcnNOZWVkU3luYzsgLy8gMHgwQw0KCX07DQoNCgljbGFzcyBuZXRTeW5jRGF0YV9EeW5hbWljDQoJew0KCXB1YmxpYzoNCgkJdmlydHVhbCB+bmV0U3luY0RhdGFfRHluYW1pYygpID0gZGVmYXVsdDsgLy8gMHgwMA0KDQoJCXZpcnR1YWwgcmFnZTo6ZGF0Qml0QnVmZmVyKiBfMHgwOCgpID0gMDsNCgkJdmlydHVhbCByYWdlOjpkYXRCaXRCdWZmZXIqIF8weDEwKCkgPSAwOw0KCQl2aXJ0dWFsIGludCBHZXROdW1QbGF5ZXJzKCkgPSAwOyAvLyAweDE4DQoJCXZpcnR1YWwgaW50IF8weDIwKCkgPSAwOw0KCQl2aXJ0dWFsIHZvaWQgXzB4MjgoKSA9IDA7DQoJCXZpcnR1YWwgbmV0U3luY0RhdGFVbml0X0R5bmFtaWMqIEdldFN5bmNVbml0Rm9yRWxlbWVudCh1aW50MzJfdCBlbGVtZW50KSA9IDA7IC8vIDB4MzANCg0KCQkvLyAuLi4NCgl9Ow0KDQoJc3RydWN0IG5ldFN5bmNFbGVtZW50DQoJew0KCQlzdGQ6OnVpbnQzMl90IG1fRGF0YVs0XTsNCgl9Ow0KCXN0YXRpY19hc3NlcnQoc2l6ZW9mKG5ldFN5bmNFbGVtZW50KSA9PSAweDEwKTsNCg0KCWNsYXNzIG5ldEFycmF5SGFuZGxlckJhc2UNCgl7DQoJcHVibGljOg0KCQl2aXJ0dWFsIH5uZXRBcnJheUhhbmRsZXJCYXNlKCkgPSBkZWZhdWx0OyAvLyAweDAwDQoNCgkJdmlydHVhbCB2b2lkIF8weDA4KCkgPSAwOw0KDQoJCXZpcnR1YWwgdm9pZCBfMHgxMCgpID0gMDsNCg0KCQl2aXJ0dWFsIHZvaWQgXzB4MTgoKSA9IDA7DQoNCgkJdmlydHVhbCB2b2lkIF8weDIwKCkgPSAwOw0KDQoJCXZpcnR1YWwgdm9pZCBfMHgyOCgpID0gMDsNCg0KCQl2aXJ0dWFsIHZvaWQgXzB4MzAoKSA9IDA7DQoNCgkJdmlydHVhbCB2b2lkIF8weDM4KCkgPSAwOw0KDQoJCXZpcnR1YWwgdm9pZCBfMHg0MCgpID0gMDsNCg0KCQl2aXJ0dWFsIGludCBfMHg0OChDTmV0R2FtZVBsYXllciogcGxheWVyLCBpbnQgbWF4X3NpemUsIHVpbnQzMl90KiBhMywgdWludDMyX3QqIGE0KSA9IDA7DQoNCgkJdmlydHVhbCBpbnQgR2V0U2l6ZShDTmV0R2FtZVBsYXllciogcGxheWVyLCBpbnQgbWF4X3NpemUsIHVpbnQzMl90IGVsZW1lbnQpID0gMDsgLy8gMHg1MA0KDQoJCXZpcnR1YWwgaW50IFBhY2tBcnJheURhdGEoQ05ldEdhbWVQbGF5ZXIqIHBsYXllciwgcmFnZTo6ZGF0Qml0QnVmZmVyKiBiaXRfYnVmZmVyLCB1aW50MTZfdCBjb3VudGVyLCB1aW50MzJfdCogZWxlbV9zdGFydCwgYm9vbCBzaWxlbnQpID0gMDsgLy8gMHg1OA0KDQoJCXZpcnR1YWwgdm9pZCBfMHg2MCgpID0gMDsNCg0KCQl2aXJ0dWFsIGJvb2wgU2hvdWxkTm90U2VuZERhdGFUb1BsYXllcihDTmV0R2FtZVBsYXllciogcGxheWVyKSA9IDA7DQoNCgkJdmlydHVhbCB2b2lkIF8weDcwKCkgPSAwOw0KDQoJCXZpcnR1YWwgYm9vbCBDYW5TZW5kVXBkYXRlKENOZXRHYW1lUGxheWVyKiBwbGF5ZXIpID0gMDsgLy8gMHg3OA0KDQoJCXZpcnR1YWwgdm9pZCBfMHg4MCgpID0gMDsNCg0KCQl2aXJ0dWFsIHZvaWQgXzB4ODgoaW50KSA9IDA7DQoNCgkJdmlydHVhbCBuZXRBcnJheUlkZW50aWZlckJhc2UqIEdldElkZW50aWZpZXIoKSA9IDA7IC8vIDB4OTANCg0KCQl2aXJ0dWFsIG5ldEFycmF5SWRlbnRpZmVyQmFzZSogXzB4OTgoKSA9IDA7IC8vIHNhbWUgYXMgZ2V0X2lkZW50aWZpZXINCg0KCQl2aXJ0dWFsIHZvaWQgXzB4QTAoKSA9IDA7DQoNCgkJdmlydHVhbCBib29sIENhblZlcmlmeUFycmF5RGF0YSgpID0gMDsgLy8gMHhBOA0KDQoJCXZpcnR1YWwgdm9pZCBfMHhCMCgpID0gMDsNCg0KCQl2aXJ0dWFsIHZvaWQgXzB4QjgoKSA9IDA7DQoNCgkJdmlydHVhbCB2b2lkIFNob3VsZFN5bmNFbGVtZW50KHVpbnQzMl90IGVsZW1lbnQpID0gMDsgLy8gMHhDMA0KDQoJCXZpcnR1YWwgdm9pZCBfMHhDOCgpID0gMDsNCg0KCQl2aXJ0dWFsIHZvaWQgXzB4RDAoKSA9IDA7DQoNCgkJdmlydHVhbCBib29sIEFyZUFsbEVsZW1lbnRzSW5TY29wZSgpID0gMDsgLy8gMHhEOA0KDQoJCXZpcnR1YWwgdm9pZCBfMHhFMCgpID0gMDsNCg0KCQl2aXJ0dWFsIHZvaWQgVmVyaWZ5QXJyYXlEYXRhKCkgPSAwOyAvLyAweEU4DQoNCgkJdmlydHVhbCB2b2lkIFZlcmlmeUFycmF5RGF0YUFjayhDTmV0R2FtZVBsYXllciogcGxheWVyLCBpbnQgY2hlY2tzdW0pID0gMDsNCg0KCQl2aXJ0dWFsIGNoYXIqIEdldERlYnVnTmFtZSgpID0gMDsgLy8gMHhGOA0KDQoJCXZpcnR1YWwgYm9vbCBJc0xvY2FsUGxheWVyT3duZXJPZkFycmF5KCkgPSAwOyAvLyAweDEwMA0KDQoJCXZpcnR1YWwgQ05ldEdhbWVQbGF5ZXIqIEdldE93bmVyT2ZBcnJheSgpID0gMDsgLy8gMHgxMDgNCg0KCQl2aXJ0dWFsIHZvaWQgXzB4MTEwKCkgPSAwOw0KDQoJCXZpcnR1YWwgdWludDMyX3QgR2V0QXJyYXlDaGVja3N1bSgpID0gMDsNCg0KCQl2aXJ0dWFsIGludCBfMHgxMjAoKSA9IDA7IC8vIGdldHMgYXJyYXkgc2l6ZSBmb3IgaGFzaGluZw0KDQoJCXZpcnR1YWwgbmV0U3luY0RhdGFfRHluYW1pYyogR2V0RHluYW1pY1N5bmNEYXRhKCkgPSAwOw0KDQoJCXZpcnR1YWwgbmV0U3luY0RhdGFfRHluYW1pYyogR2V0RHluYW1pY1N5bmNEYXRhMigpID0gMDsgLy8gMHgxMzANCg0KCQl2aXJ0dWFsIHZvaWQgXzB4MTM4KCkgPSAwOw0KDQoJCXZpcnR1YWwgYm9vbCBJc0VsZW1lbnRJblNjb3BlKHVpbnQzMl90IGVsZW1lbnQsIENOZXRHYW1lUGxheWVyKiBwbGF5ZXIpID0gMDsgLy8gMHgxNDANCg0KCQl2aXJ0dWFsIGludCBSZWNpZXZlckluZGV4RnJvbVBsYXllcihDTmV0R2FtZVBsYXllciopID0gMDsgLy8gMHgxNDgNCg0KCQl2aXJ0dWFsIHZvaWQgXzB4MTUwKCkgPSAwOw0KDQoJCXZpcnR1YWwgdm9pZCBfMHgxNTgoKSA9IDA7DQoNCgkJLy8gcGFzdGVkIGZyb20gZml2ZW0NCgkJdmlydHVhbCBib29sIElzRWxlbWVudEVtcHR5KHVpbnQzMl90IGVsZW1lbnQpID0gMDsgLy8gMHgxNjANCg0KCQl2aXJ0dWFsIHZvaWQgU2V0RWxlbWVudEVtcHR5KHVpbnQzMl90IGVsZW1lbnQpID0gMDsgLy8gMHgxNjgNCg0KCQl2aXJ0dWFsIHZvaWQgV3JpdGVFbGVtZW50SW5kZXgocmFnZTo6ZGF0Qml0QnVmZmVyJiBidWZmZXIsIHVpbnQzMl90IGVsZW1lbnQpID0gMDsgLy8gMHgxNzANCg0KCQl2aXJ0dWFsIHZvaWQgUmVhZEVsZW1lbnRJbmRleChyYWdlOjpkYXRCaXRCdWZmZXImIGJ1ZmZlciwgdWludDMyX3QmIGVsZW1lbnQpID0gMDsgLy8gMHgxNzgNCg0KCQl2aXJ0dWFsIGJvb2wgSXNWYWxpZEluZGV4KHVpbnQzMl90KSA9IDA7IC8vIDB4MTgwDQoNCgkJdmlydHVhbCB2b2lkIFJlY2FsY3VsYXRlRGlydHlFbGVtZW50cygpID0gMDsgLy8gMHgxODgNCg0KCQl2aXJ0dWFsIHZvaWQgUmVzZXRFbGVtZW50U3luY0RhdGEodWludDMyX3QgZWxlbWVudCkgPSAwOyAvLyAweDE5MA0KDQoJCXZpcnR1YWwgdm9pZCBEb1Bvc3RSZWFkUHJvY2Vzc2luZygpID0gMDsgLy8gMHgxOTgNCg0KCQl2aXJ0dWFsIHZvaWQgRG9Qb3N0RWxlbWVudFJlYWRQcm9jZXNzaW5nKHVpbnQzMl90IGVsZW1lbnQpID0gMDsgLy8gMHgxQTANCg0KCQl2aXJ0dWFsIGJvb2wgQ2FuQXBwbHlFbGVtZW50RGF0YSh1aW50MzJfdCBlbGVtZW50LCBjb25zdCByYWdlOjpuZXRQbGF5ZXImIHNlbmRlciwgYm9vbCBmb3JjZSkgPSAwOyAvLyAweDFBOA0KDQoJCXZpcnR1YWwgdm9pZCBFeHRyYWN0RGF0YUZvclNlcmlhbGl6aW5nKHVpbnQzMl90IGVsZW0pID0gMDsgLy8gMHgxQjANCg0KCQl2aXJ0dWFsIHZvaWQgV3JpdGVFbGVtZW50KHJhZ2U6OmRhdEJpdEJ1ZmZlciYgYnVmZmVyLCB1aW50MzJfdCBlbGVtLCB2b2lkKiBsb2dnZXIpID0gMDsgLy8gMHgxQjgNCg0KCQl2aXJ0dWFsIHZvaWQgUmVhZEVsZW1lbnQocmFnZTo6ZGF0Qml0QnVmZmVyJiBidWZmZXIsIHVpbnQzMl90IGVsZW0sIHZvaWQqIGxvZ2dlcikgPSAwOyAvLyAweDFDMA0KDQoJCXZpcnR1YWwgdm9pZCBMb2dFbGVtZW50KHVpbnQzMl90IGVsZW0sIHZvaWQqIGxvZ2dlcikgPSAwOyAvLyAweDFDOA0KDQoJCXZpcnR1YWwgdWludDMyX3QgR2V0Q3VycmVudEVsZW1lbnRTaXplSW5CaXRzKHVpbnQzMl90IGVsZW0pID0gMDsgLy8gMHgxRDANCg0KCQl2aXJ0dWFsIHZvaWQgQXBwbHlFbGVtZW50RGF0YSh1aW50MzJfdCBlbGVtZW50LCBjb25zdCByYWdlOjpuZXRQbGF5ZXImIHNlbmRlcikgPSAwOyAvLyAweDFEOA0KDQoJCXZpcnR1YWwgdm9pZCBfMHgxRTAoKSA9IDA7DQoNCgkJdmlydHVhbCB2b2lkIF8weDFFOChib29sKSA9IDA7DQoNCgkJdm9pZCogbV9Tb21ldGhpbmc7ICAgICAgICAgICAvLyAweDgNCgkJbmV0QXJyYXlIYW5kbGVyQmFzZSogbV9OZXh0OyAvLyAweDEwDQoJCXVpbnQ4X3QgX21fcGFkWzB4NENdOyAgICAgICAgLy8gMHgxOA0KCQl1aW50MzJfdCBtX0hhc2g7ICAgICAgICAgICAgIC8vIDB4NjQ/DQoJCXVpbnQ4X3QgX21fcGFkMlsweDhDXTsgICAgICAgLy8gMHg2OD8NCgkJdWludDE2X3QgbV9BcnJheUluZGV4OyAgICAgICAvLyAweEY0DQoJCXVpbnQxNl90IG1fTWF4RWxlbWVudHM7ICAgICAgLy8gMHhGNg0KCQl1aW50OF90IG1fTnVtRWxlbWVudHM7ICAgICAgIC8vIDB4RjgNCgkJdWludDhfdCBtX0VsZW1lbnRTaXplOyAgICAgICAvLyAweEY5DQoJCXVpbnQ4X3QgbV9FbGVtZW50U2l6ZTI7ICAgICAgLy8gMHhGQQ0KCQl1aW50OF90IF9tX3BhZDNbMTNdOyAgICAgICAgIC8vIDB4RkINCgl9Ow0KCXN0YXRpY19hc3NlcnQoc2l6ZW9mKG5ldEFycmF5SGFuZGxlckJhc2UpID09IDB4MTA4KTsNCn0=
+#pragma once
+
+class CNetGamePlayer;
+
+namespace rage
+{
+	class netArrayHandlerBase;
+	class netArrayIdentiferBase;
+	class netPlayer;
+	class datBitBuffer;
+}
+
+namespace rage
+{
+	class netSyncDataUnit_Dynamic
+	{
+	public:
+		virtual ~netSyncDataUnit_Dynamic() = default; // 0x00
+
+		virtual void _0x08() = 0;
+		virtual void _0x10() = 0;
+		virtual void SetDataCounter(int index, uint16_t counter) = 0; // 0x18
+		virtual void ResetDataCounter(int index) = 0;                 // 0x20
+
+		// ...
+
+		int m_PlayerNeedAck;   // 0x08
+		int m_PlayersNeedSync; // 0x0C
+	};
+
+	class netSyncData_Dynamic
+	{
+	public:
+		virtual ~netSyncData_Dynamic() = default; // 0x00
+
+		virtual rage::datBitBuffer* _0x08() = 0;
+		virtual rage::datBitBuffer* _0x10() = 0;
+		virtual int GetNumPlayers() = 0; // 0x18
+		virtual int _0x20() = 0;
+		virtual void _0x28() = 0;
+		virtual netSyncDataUnit_Dynamic* GetSyncUnitForElement(uint32_t element) = 0; // 0x30
+
+		// ...
+	};
+
+	struct netSyncElement
+	{
+		std::uint32_t m_Data[4];
+	};
+	static_assert(sizeof(netSyncElement) == 0x10);
+
+	class netArrayHandlerBase
+	{
+	public:
+		virtual ~netArrayHandlerBase() = default; // 0x00
+
+		virtual void _0x08() = 0;
+
+		virtual void _0x10() = 0;
+
+		virtual void _0x18() = 0;
+
+		virtual void _0x20() = 0;
+
+		virtual void _0x28() = 0;
+
+		virtual void _0x30() = 0;
+
+		virtual void _0x38() = 0;
+
+		virtual void _0x40() = 0;
+
+		virtual int _0x48(CNetGamePlayer* player, int max_size, uint32_t* a3, uint32_t* a4) = 0;
+
+		virtual int GetSize(CNetGamePlayer* player, int max_size, uint32_t element) = 0; // 0x50
+
+		virtual int PackArrayData(CNetGamePlayer* player, rage::datBitBuffer* bit_buffer, uint16_t counter, uint32_t* elem_start, bool silent) = 0; // 0x58
+
+		virtual void _0x60() = 0;
+
+		virtual bool ShouldNotSendDataToPlayer(CNetGamePlayer* player) = 0;
+
+		virtual void _0x70() = 0;
+
+		virtual bool CanSendUpdate(CNetGamePlayer* player) = 0; // 0x78
+
+		virtual void _0x80() = 0;
+
+		virtual void _0x88(int) = 0;
+
+		virtual netArrayIdentiferBase* GetIdentifier() = 0; // 0x90
+
+		virtual netArrayIdentiferBase* _0x98() = 0; // same as get_identifier
+
+		virtual void _0xA0() = 0;
+
+		virtual bool CanVerifyArrayData() = 0; // 0xA8
+
+		virtual void _0xB0() = 0;
+
+		virtual void _0xB8() = 0;
+
+		virtual void ShouldSyncElement(uint32_t element) = 0; // 0xC0
+
+		virtual void _0xC8() = 0;
+
+		virtual void _0xD0() = 0;
+
+		virtual bool AreAllElementsInScope() = 0; // 0xD8
+
+		virtual void _0xE0() = 0;
+
+		virtual void VerifyArrayData() = 0; // 0xE8
+
+		virtual void VerifyArrayDataAck(CNetGamePlayer* player, int checksum) = 0;
+
+		virtual char* GetDebugName() = 0; // 0xF8
+
+		virtual bool IsLocalPlayerOwnerOfArray() = 0; // 0x100
+
+		virtual CNetGamePlayer* GetOwnerOfArray() = 0; // 0x108
+
+		virtual void _0x110() = 0;
+
+		virtual uint32_t GetArrayChecksum() = 0;
+
+		virtual int _0x120() = 0; // gets array size for hashing
+
+		virtual netSyncData_Dynamic* GetDynamicSyncData() = 0;
+
+		virtual netSyncData_Dynamic* GetDynamicSyncData2() = 0; // 0x130
+
+		virtual void _0x138() = 0;
+
+		virtual bool IsElementInScope(uint32_t element, CNetGamePlayer* player) = 0; // 0x140
+
+		virtual int RecieverIndexFromPlayer(CNetGamePlayer*) = 0; // 0x148
+
+		virtual void _0x150() = 0;
+
+		virtual void _0x158() = 0;
+
+		// pasted from fivem
+		virtual bool IsElementEmpty(uint32_t element) = 0; // 0x160
+
+		virtual void SetElementEmpty(uint32_t element) = 0; // 0x168
+
+		virtual void WriteElementIndex(rage::datBitBuffer& buffer, uint32_t element) = 0; // 0x170
+
+		virtual void ReadElementIndex(rage::datBitBuffer& buffer, uint32_t& element) = 0; // 0x178
+
+		virtual bool IsValidIndex(uint32_t) = 0; // 0x180
+
+		virtual void RecalculateDirtyElements() = 0; // 0x188
+
+		virtual void ResetElementSyncData(uint32_t element) = 0; // 0x190
+
+		virtual void DoPostReadProcessing() = 0; // 0x198
+
+		virtual void DoPostElementReadProcessing(uint32_t element) = 0; // 0x1A0
+
+		virtual bool CanApplyElementData(uint32_t element, const rage::netPlayer& sender, bool force) = 0; // 0x1A8
+
+		virtual void ExtractDataForSerializing(uint32_t elem) = 0; // 0x1B0
+
+		virtual void WriteElement(rage::datBitBuffer& buffer, uint32_t elem, void* logger) = 0; // 0x1B8
+
+		virtual void ReadElement(rage::datBitBuffer& buffer, uint32_t elem, void* logger) = 0; // 0x1C0
+
+		virtual void LogElement(uint32_t elem, void* logger) = 0; // 0x1C8
+
+		virtual uint32_t GetCurrentElementSizeInBits(uint32_t elem) = 0; // 0x1D0
+
+		virtual void ApplyElementData(uint32_t element, const rage::netPlayer& sender) = 0; // 0x1D8
+
+		virtual void _0x1E0() = 0;
+
+		virtual void _0x1E8(bool) = 0;
+
+		void* m_Something;           // 0x8
+		netArrayHandlerBase* m_Next; // 0x10
+		uint8_t _m_pad[0x4C];        // 0x18
+		uint32_t m_Hash;             // 0x64?
+		uint8_t _m_pad2[0x8C];       // 0x68?
+		uint16_t m_ArrayIndex;       // 0xF4
+		uint16_t m_MaxElements;      // 0xF6
+		uint8_t m_NumElements;       // 0xF8
+		uint8_t m_ElementSize;       // 0xF9
+		uint8_t m_ElementSize2;      // 0xFA
+		uint8_t _m_pad3[13];         // 0xFB
+	};
+	static_assert(sizeof(netArrayHandlerBase) == 0x108);
+}

@@ -1,1 +1,38 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlIDxjc3RkaW50Pg0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCWNsYXNzIGRhdEJpdEJ1ZmZlcjsNCgljbGFzcyBuZXRTeW5jVHJlZTsNCg0KCWNsYXNzIG5ldFN5bmNOb2RlQmFzZQ0KCXsNCglwdWJsaWM6DQoJCXZpcnR1YWwgfm5ldFN5bmNOb2RlQmFzZSgpID0gZGVmYXVsdDsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gMHgwMA0KCQl2aXJ0dWFsIGJvb2wgSXNEYXRhTm9kZSgpID0gMDsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MDgNCgkJdmlydHVhbCBib29sIElzUGFyZW50Tm9kZSgpID0gMDsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyAweDEwDQoJCXZpcnR1YWwgdm9pZCBNb3ZlQ29tbW9uRGF0YU9wc1ZGVCgpID0gMDsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gMHgxOA0KCQl2aXJ0dWFsIHZvaWQgQ2xlYXJDaGlsZHJlbigpID0gMDsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MjANCgkJdmlydHVhbCB2b2lkIF8weDI4KHZvaWQqLCB2b2lkKiwgdm9pZCosIGludCogb3V0X2NvdW50KSA9IDA7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyAweDI4DQoJCXZpcnR1YWwgYm9vbCBTZXJpYWxpemUoaW50IGZsYWdzLCBpbnQgZmxhZ3MyLCB2b2lkKiwgcmFnZTo6ZGF0Qml0QnVmZmVyKiBidWZmZXIsIGludCwgdm9pZCosIGJvb2wsIGludCosIGludCogbnVtX3NlcmlhbGl6ZWQpID0gMDsgLy8gMHgzMA0KCQl2aXJ0dWFsIGJvb2wgRGVzZXJpYWxpemUoaW50IGZsYWdzLCBpbnQgZmxhZ3MyLCByYWdlOjpkYXRCaXRCdWZmZXIqIGJ1ZmZlciwgdm9pZCopID0gMDsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MzgNCgkJdmlydHVhbCBpbnQgQ2FsY3VsYXRlU2l6ZShpbnQgZmxhZ3MsIGludCBmbGFnczIsIHZvaWQqKSA9IDA7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyAweDQwDQoJCXZpcnR1YWwgaW50IENhbGN1bGF0ZVNpemUyKGludCBmbGFncywgaW50IGZsYWdzMiwgYm9vbCkgPSAwOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gMHg0OA0KDQoJCW5ldFN5bmNOb2RlQmFzZSogbV9OZXh0U2libGluZzsgLy8weDAwMDgNCgkJbmV0U3luY05vZGVCYXNlKiBtX1ByZXZTaWJsaW5nOyAvLzB4MDAxMA0KCQluZXRTeW5jVHJlZSogbV9Sb290OyAgICAgICAgICAgIC8vMHgwMDE4DQoJCW5ldFN5bmNOb2RlQmFzZSogbV9QYXJlbnQ7ICAgICAgLy8weDAwMjANCg0KCQl1aW50MzJfdCBtX0ZsYWdzMTsgLy8weDAwMjgNCgkJdWludDMyX3QgbV9GbGFnczI7IC8vMHgwMDJDDQoJCXVpbnQzMl90IG1fRmxhZ3MzOyAvLzB4MDAzMA0KDQoJCXVpbnQzMl90IG1fUGFkMjsgLy8weDAwMzQNCg0KCQluZXRTeW5jTm9kZUJhc2UqIG1fRmlyc3RDaGlsZDsgLy8weDAwMzgNCgl9OyAvL1NpemU6IDB4MDA0MA0KCXN0YXRpY19hc3NlcnQoc2l6ZW9mKG5ldFN5bmNOb2RlQmFzZSkgPT0gMHg0MCk7DQp9
+#pragma once
+
+#include <cstdint>
+
+namespace rage
+{
+	class datBitBuffer;
+	class netSyncTree;
+
+	class netSyncNodeBase
+	{
+	public:
+		virtual ~netSyncNodeBase() = default;                                                                                              // 0x00
+		virtual bool IsDataNode() = 0;                                                                                                     // 0x08
+		virtual bool IsParentNode() = 0;                                                                                                   // 0x10
+		virtual void MoveCommonDataOpsVFT() = 0;                                                                                           // 0x18
+		virtual void ClearChildren() = 0;                                                                                                  // 0x20
+		virtual void _0x28(void*, void*, void*, int* out_count) = 0;                                                                       // 0x28
+		virtual bool Serialize(int flags, int flags2, void*, rage::datBitBuffer* buffer, int, void*, bool, int*, int* num_serialized) = 0; // 0x30
+		virtual bool Deserialize(int flags, int flags2, rage::datBitBuffer* buffer, void*) = 0;                                            // 0x38
+		virtual int CalculateSize(int flags, int flags2, void*) = 0;                                                                       // 0x40
+		virtual int CalculateSize2(int flags, int flags2, bool) = 0;                                                                       // 0x48
+
+		netSyncNodeBase* m_NextSibling; //0x0008
+		netSyncNodeBase* m_PrevSibling; //0x0010
+		netSyncTree* m_Root;            //0x0018
+		netSyncNodeBase* m_Parent;      //0x0020
+
+		uint32_t m_Flags1; //0x0028
+		uint32_t m_Flags2; //0x002C
+		uint32_t m_Flags3; //0x0030
+
+		uint32_t m_Pad2; //0x0034
+
+		netSyncNodeBase* m_FirstChild; //0x0038
+	}; //Size: 0x0040
+	static_assert(sizeof(netSyncNodeBase) == 0x40);
+}

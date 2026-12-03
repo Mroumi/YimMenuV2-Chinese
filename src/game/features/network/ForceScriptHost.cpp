@@ -1,1 +1,25 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdHMuaHBwIgojaW5jbHVkZSAiZ2FtZS9wb2ludGVycy9Qb2ludGVycy5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgRm9yY2VTY3JpcHRIb3N0IDogcHVibGljIExvb3BlZENvbW1hbmQKCXsKCQl1c2luZyBMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCWlmICghKlBvaW50ZXJzLklzU2Vzc2lvblN0YXJ0ZWQgfHwgU0NSSVBUOjpHRVRfTlVNQkVSX09GX1RIUkVBRFNfUlVOTklOR19USEVfU0NSSVBUX1dJVEhfVEhJU19IQVNIKCJtYWludHJhbnNpdGlvbiJfSikgPiAwKQoJCQkJcmV0dXJuOwoKCQkJaWYgKGF1dG8gZnJlZW1vZGUgPSBTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkKCJmcmVlbW9kZSJfSikpCgkJCXsKCQkJCVNjcmlwdHM6OkZvcmNlU2NyaXB0SG9zdChmcmVlbW9kZSk7CgkJCX0KCQl9Cgl9OwoKCXN0YXRpYyBGb3JjZVNjcmlwdEhvc3QgX0ZvcmNlU2NyaXB0SG9zdHsiZm9yY2VzY3JpcHRob3N0IiwgIuW8uuWItuiEmuacrOaIv+S4uyIsICLlvLrliLbkvaDmiJDkuLroh6rnlLHmqKHlvI/ohJrmnKzmiL/kuLvjgILms6jmhI/ov5nlj6/og73kvJrnoLTlnY/mn5Dkupvku7vliqHjgIIifTsKfQ==
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/gta/Scripts.hpp"
+#include "game/pointers/Pointers.hpp"
+
+namespace YimMenu::Features
+{
+	class ForceScriptHost : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			if (!*Pointers.IsSessionStarted || SCRIPT::GET_NUMBER_OF_THREADS_RUNNING_THE_SCRIPT_WITH_THIS_HASH("maintransition"_J) > 0)
+				return;
+
+			if (auto freemode = Scripts::FindScriptThread("freemode"_J))
+			{
+				Scripts::ForceScriptHost(freemode);
+			}
+		}
+	};
+
+	static ForceScriptHost _ForceScriptHost{"forcescripthost", "强制脚本房主", "强制你成为自由模式脚本房主。注意这可能会破坏某些任务。"};
+}

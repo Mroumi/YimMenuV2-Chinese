@@ -1,1 +1,15 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiQm9vbENvbW1hbmQuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCWNsYXNzIExvb3BlZENvbW1hbmQgOiBwdWJsaWMgQm9vbENvbW1hbmQNCgl7DQoJcHJvdGVjdGVkOg0KCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgPSAwOw0KDQoJcHVibGljOg0KCQlMb29wZWRDb21tYW5kKHN0ZDo6c3RyaW5nIG5hbWUsIHN0ZDo6c3RyaW5nIGxhYmVsLCBzdGQ6OnN0cmluZyBkZXNjcmlwdGlvbik7DQoJCXZvaWQgVGljaygpOw0KCX07DQp9
+#pragma once
+#include "BoolCommand.hpp"
+
+namespace YimMenu
+{
+	class LoopedCommand : public BoolCommand
+	{
+	protected:
+		virtual void OnTick() = 0;
+
+	public:
+		LoopedCommand(std::string name, std::string label, std::string description);
+		void Tick();
+	};
+}

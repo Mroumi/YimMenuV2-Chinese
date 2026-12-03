@@ -1,1 +1,62 @@
-I2luY2x1ZGUgImNvcmUvaG9va2luZy9EZXRvdXJIb29rLmhwcCINCiNpbmNsdWRlICJnYW1lL2hvb2tzL0hvb2tzLmhwcCINCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCINCiNpbmNsdWRlICJjb3JlL21lbW9yeS9Nb2R1bGVNZ3IuaHBwIg0KI2luY2x1ZGUgImNvcmUvbWVtb3J5L1BvaW50ZXJDYWxjdWxhdG9yLmhwcCINCiNpbmNsdWRlICJjb3JlL3V0aWwvSm9hYXQuaHBwIg0KDQojaW5jbHVkZSA8aW50cmluLmg+DQoNCm5hbWVzcGFjZSBZaW1NZW51OjpIb29rcw0Kew0KCXN0YXRpYyBib29sIElzQWRkcmVzc0luR2FtZU1lbW9yeSh2b2lkKiBhZGRyKQ0KCXsNCgkJYXV0byBhc19pbnQgPSByZWludGVycHJldF9jYXN0PHVpbnRwdHJfdD4oYWRkcik7DQoJCXN0YXRpYyBhdXRvIG1vZHVsZSA9IE1vZHVsZU1nci5HZXQoIkdUQTVfRW5oYW5jZWQuZXhlIl9KKTsgLy8gdGhpcyBzaG91bGQgYWx3YXlzIHN1Y2NlZWQNCg0KCQlyZXR1cm4gYXNfaW50ID49IG1vZHVsZS0+QmFzZSgpICYmIGFzX2ludCA8PSBtb2R1bGUtPkVuZCgpOw0KCX0NCg0KCXN0YXRpYyBib29sIElzUG90ZW50aWFsQXJ4YW5DYWxsYmFjayh2b2lkKiBhZGRyKQ0KCXsNCgkJaWYgKCFhZGRyIHx8ICFJc0FkZHJlc3NJbkdhbWVNZW1vcnkoYWRkcikpDQoJCQlyZXR1cm4gZmFsc2U7DQoNCgkJYXV0byBhc19ieXRlcyA9IHJlaW50ZXJwcmV0X2Nhc3Q8c3RkOjp1aW50OF90Kj4oYWRkcik7DQoNCgkJaWYgKGFzX2J5dGVzWzBdICE9IDB4RTkpDQoJCQlyZXR1cm4gZmFsc2U7DQoNCgkJYXV0byBqbXBfYWRkciA9IFBvaW50ZXJDYWxjdWxhdG9yKGFkZHIpLkFkZCgxKS5SaXAoKS5Bczx2b2lkKj4oKTsNCg0KCQlpZiAoIUlzQWRkcmVzc0luR2FtZU1lbW9yeShqbXBfYWRkcikpDQoJCQlyZXR1cm4gZmFsc2U7DQoNCgkJcmV0dXJuIHRydWU7IC8vIGxpa2VseSwgeWVzDQoJfQ0KDQoJdm9pZCBBbnRpY2hlYXQ6OlF1ZXVlRGVwZW5kZW5jeShfX2ludDY0IGExKQ0KCXsNCgkJYXV0byBmMSA9ICpyZWludGVycHJldF9jYXN0PHZvaWQqKj4oYTEgKyAweDYwKTsNCgkJYXV0byBmMiA9ICpyZWludGVycHJldF9jYXN0PHZvaWQqKj4oYTEgKyAweDEwMCk7DQoJCWF1dG8gZjMgPSAqcmVpbnRlcnByZXRfY2FzdDx2b2lkKio+KGExICsgMHgxQTApOw0KDQoJCWlmICghZjEpDQoJCQlyZXR1cm4gQmFzZUhvb2s6OkdldDxBbnRpY2hlYXQ6OlF1ZXVlRGVwZW5kZW5jeSwgRGV0b3VySG9vazxkZWNsdHlwZSgmQW50aWNoZWF0OjpRdWV1ZURlcGVuZGVuY3kpPj4oKS0+T3JpZ2luYWwoKShhMSk7DQoNCgkJaWYgKGYxID09IFBvaW50ZXJzLlNpZ1NjYW5NZW1vcnkpDQoJCXsNCgkJCUxPR0YoV0FSTklORywgIlF1ZXVlRGVwZW5kZW5jeTogQmxvY2tlZCB0aGUgc2lnIHNjYW5uZXIgZGVwZW5kZW5jeSBmcm9tIGJlaW5nIHF1ZXVlZCIpOw0KCQkJcmV0dXJuOw0KCQl9DQoNCgkJaW50IGFyeF9zY29yZSA9IChpbnQpSXNQb3RlbnRpYWxBcnhhbkNhbGxiYWNrKGYxKSArIChpbnQpSXNQb3RlbnRpYWxBcnhhbkNhbGxiYWNrKGYyKSArIChpbnQpSXNQb3RlbnRpYWxBcnhhbkNhbGxiYWNrKGYzKTsNCg0KCQlpZiAoYXJ4X3Njb3JlID49IDIpDQoJCXsNCgkJCXJldHVybjsNCgkJfQ0KDQoJCUJhc2VIb29rOjpHZXQ8QW50aWNoZWF0OjpRdWV1ZURlcGVuZGVuY3ksIERldG91ckhvb2s8ZGVjbHR5cGUoJkFudGljaGVhdDo6UXVldWVEZXBlbmRlbmN5KT4+KCktPk9yaWdpbmFsKCkoYTEpOw0KCX0NCn0=
+#include "core/hooking/DetourHook.hpp"
+#include "game/hooks/Hooks.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "core/memory/ModuleMgr.hpp"
+#include "core/memory/PointerCalculator.hpp"
+#include "core/util/Joaat.hpp"
+
+#include <intrin.h>
+
+namespace YimMenu::Hooks
+{
+	static bool IsAddressInGameMemory(void* addr)
+	{
+		auto as_int = reinterpret_cast<uintptr_t>(addr);
+		static auto module = ModuleMgr.Get("GTA5_Enhanced.exe"_J); // this should always succeed
+
+		return as_int >= module->Base() && as_int <= module->End();
+	}
+
+	static bool IsPotentialArxanCallback(void* addr)
+	{
+		if (!addr || !IsAddressInGameMemory(addr))
+			return false;
+
+		auto as_bytes = reinterpret_cast<std::uint8_t*>(addr);
+
+		if (as_bytes[0] != 0xE9)
+			return false;
+
+		auto jmp_addr = PointerCalculator(addr).Add(1).Rip().As<void*>();
+
+		if (!IsAddressInGameMemory(jmp_addr))
+			return false;
+
+		return true; // likely, yes
+	}
+
+	void Anticheat::QueueDependency(__int64 a1)
+	{
+		auto f1 = *reinterpret_cast<void**>(a1 + 0x60);
+		auto f2 = *reinterpret_cast<void**>(a1 + 0x100);
+		auto f3 = *reinterpret_cast<void**>(a1 + 0x1A0);
+
+		if (!f1)
+			return BaseHook::Get<Anticheat::QueueDependency, DetourHook<decltype(&Anticheat::QueueDependency)>>()->Original()(a1);
+
+		if (f1 == Pointers.SigScanMemory)
+		{
+			LOGF(WARNING, "QueueDependency: Blocked the sig scanner dependency from being queued");
+			return;
+		}
+
+		int arx_score = (int)IsPotentialArxanCallback(f1) + (int)IsPotentialArxanCallback(f2) + (int)IsPotentialArxanCallback(f3);
+
+		if (arx_score >= 2)
+		{
+			return;
+		}
+
+		BaseHook::Get<Anticheat::QueueDependency, DetourHook<decltype(&Anticheat::QueueDependency)>>()->Original()(a1);
+	}
+}

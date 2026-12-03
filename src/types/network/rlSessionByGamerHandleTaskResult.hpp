@@ -1,1 +1,13 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAicmxHYW1lckhhbmRsZS5ocHAiDQojaW5jbHVkZSAicmxTZXNzaW9uSW5mby5ocHAiDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3MgcmxTZXNzaW9uQnlHYW1lclRhc2tSZXN1bHQNCgl7DQoJcHVibGljOg0KCQlybEdhbWVySGFuZGxlIG1fR2FtZXJIYW5kbGV7MH07DQoJCXJsU2Vzc2lvbkluZm8gbV9TZXNzaW9uSW5mb3t9Ow0KCX07DQp9
+#pragma once
+#include "rlGamerHandle.hpp"
+#include "rlSessionInfo.hpp"
+
+namespace rage
+{
+	class rlSessionByGamerTaskResult
+	{
+	public:
+		rlGamerHandle m_GamerHandle{0};
+		rlSessionInfo m_SessionInfo{};
+	};
+}

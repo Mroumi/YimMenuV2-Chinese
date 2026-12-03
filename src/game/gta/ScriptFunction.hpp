@@ -1,1 +1,48 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS91dGlsL0pvYWF0LmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRQb2ludGVyLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgljbGFzcyBTY3JpcHRGdW5jdGlvbg0KCXsNCgkJam9hYXRfdCBtX1NjcmlwdDsNCgkJU2NyaXB0UG9pbnRlciBtX1BvaW50ZXI7DQoJCXN0ZDo6dWludDMyX3QgbV9QYzsNCg0KCQl0ZW1wbGF0ZTx0eXBlbmFtZSBBcmc+DQoJCXN0YXRpYyB2b2lkIFB1c2hBcmcoc3RkOjp1aW50NjRfdCogc3RhY2ssIHN0ZDo6dWludDMyX3QmIHN0YWNrUHRyLCBBcmcmJiB2YWx1ZSkNCgkJew0KCQkJKnJlaW50ZXJwcmV0X2Nhc3Q8c3RkOjpyZW1vdmVfY3ZfdDxzdGQ6OnJlbW92ZV9yZWZlcmVuY2VfdDxBcmc+Pio+KHJlaW50ZXJwcmV0X2Nhc3Q8c3RkOjp1aW50NjRfdCo+KHN0YWNrKSArIChzdGFja1B0cisrKSkgPSBzdGQ6OmZvcndhcmQ8QXJnPih2YWx1ZSk7DQoJCX0NCg0KCQl2b2lkIENhbGxJbXBsKGNvbnN0IHN0ZDo6dmVjdG9yPHVpbnQ2NF90PiYgYXJncywgdm9pZCogcmV0dXJuVmFsdWUgPSAwLCBzdGQ6OnVpbnQzMl90IHJldHVyblNpemUgPSAwKTsNCg0KCXB1YmxpYzoNCgkJU2NyaXB0RnVuY3Rpb24oY29uc3Qgam9hYXRfdCBzY3JpcHQsIFNjcmlwdFBvaW50ZXIgcHRyKTsNCg0KCQl0ZW1wbGF0ZTx0eXBlbmFtZSBSZXQsIHR5cGVuYW1lLi4uIEFyZ3M+DQoJCVJldCBDYWxsKEFyZ3MuLi4gYXJncykNCgkJew0KCQkJc3RkOjp1aW50MzJfdCBpbmRleHt9Ow0KCQkJc3RkOjp2ZWN0b3I8c3RkOjp1aW50NjRfdD4gcGFyYW1zKHNpemVvZi4uLihBcmdzKSk7DQoJCQkoUHVzaEFyZyhwYXJhbXMuZGF0YSgpLCBpbmRleCwgc3RkOjpmb3J3YXJkPEFyZ3M+KGFyZ3MpKSwgLi4uKTsNCgkJCWlmIGNvbnN0ZXhwciAoIXN0ZDo6aXNfc2FtZV92PFJldCwgdm9pZD4pDQoJCQl7DQoJCQkJUmV0IHJldHVyblZhbHVlOw0KCQkJCUNhbGxJbXBsKHBhcmFtcywgJnJldHVyblZhbHVlLCBzaXplb2YocmV0dXJuVmFsdWUpKTsNCgkJCQlyZXR1cm4gcmV0dXJuVmFsdWU7DQoJCQl9DQoJCQllbHNlDQoJCQl7DQoJCQkJQ2FsbEltcGwocGFyYW1zKTsNCgkJCX0NCgkJfQ0KCQkNCgkJLy9mb3IgTHVhIGJpbmRpbmcNCgkJdm9pZCBJbnZva2UoY29uc3Qgc3RkOjp2ZWN0b3I8c3RkOjp1aW50NjRfdD4mIGFyZ3MsIHZvaWQqIHJldHVyblZhbHVlID0gbnVsbHB0ciwgc3RkOjp1aW50MzJfdCByZXR1cm5TaXplID0gMCkNCgkJew0KCQkJQ2FsbEltcGwoYXJncywgcmV0dXJuVmFsdWUsIHJldHVyblNpemUpOw0KCQl9DQoJfTsNCn0=
+#pragma once
+#include "core/util/Joaat.hpp"
+#include "game/gta/ScriptPointer.hpp"
+
+namespace YimMenu
+{
+	class ScriptFunction
+	{
+		joaat_t m_Script;
+		ScriptPointer m_Pointer;
+		std::uint32_t m_Pc;
+
+		template<typename Arg>
+		static void PushArg(std::uint64_t* stack, std::uint32_t& stackPtr, Arg&& value)
+		{
+			*reinterpret_cast<std::remove_cv_t<std::remove_reference_t<Arg>>*>(reinterpret_cast<std::uint64_t*>(stack) + (stackPtr++)) = std::forward<Arg>(value);
+		}
+
+		void CallImpl(const std::vector<uint64_t>& args, void* returnValue = 0, std::uint32_t returnSize = 0);
+
+	public:
+		ScriptFunction(const joaat_t script, ScriptPointer ptr);
+
+		template<typename Ret, typename... Args>
+		Ret Call(Args... args)
+		{
+			std::uint32_t index{};
+			std::vector<std::uint64_t> params(sizeof...(Args));
+			(PushArg(params.data(), index, std::forward<Args>(args)), ...);
+			if constexpr (!std::is_same_v<Ret, void>)
+			{
+				Ret returnValue;
+				CallImpl(params, &returnValue, sizeof(returnValue));
+				return returnValue;
+			}
+			else
+			{
+				CallImpl(params);
+			}
+		}
+		
+		//for Lua binding
+		void Invoke(const std::vector<std::uint64_t>& args, void* returnValue = nullptr, std::uint32_t returnSize = 0)
+		{
+			CallImpl(args, returnValue, returnSize);
+		}
+	};
+}

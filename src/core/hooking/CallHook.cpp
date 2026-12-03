@@ -1,1 +1,100 @@
-I2luY2x1ZGUgIkNhbGxIb29rLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglDYWxsSG9va01lbW9yeTo6Q2FsbEhvb2tNZW1vcnkoKSA6DQoJICAgIG1fTWVtb3J5KG51bGxwdHIpLA0KCSAgICBtX09mZnNldCgwKQ0KCXsNCgkJdWludDhfdCogYmFzZSA9IHN0YXRpY19jYXN0PHVpbnQ4X3QqPihzdGF0aWNfY2FzdDx2b2lkKj4oR2V0TW9kdWxlSGFuZGxlKDApKSk7DQoJCXVpbnQ4X3QqIGxpbWl0ID0gYmFzZSArIElOVDMyX01BWCAtIDEwMjQ7DQoNCgkJZm9yICh1aW50OF90KiBhZGRyID0gYmFzZTsgYWRkciA8IGxpbWl0OyBhZGRyICs9IDB4MTAwMDApDQoJCXsNCgkJCWlmIChtX01lbW9yeSA9IFZpcnR1YWxBbGxvYyhhZGRyLCAxMDI0LCBNRU1fQ09NTUlUIHwgTUVNX1JFU0VSVkUsIFBBR0VfRVhFQ1VURV9SRUFEV1JJVEUpKQ0KCQkJew0KCQkJCUxPR0YoVkVSQk9TRSwgIkFsbG9jYXRlZCBjYWxsIGhvb2sgbWVtb3J5IGF0IHt9LiBCYXNlOiB7fS4iLCBtX01lbW9yeS5Bczx2b2lkKj4oKSwgc3RhdGljX2Nhc3Q8dm9pZCo+KGJhc2UpKTsNCgkJCQlicmVhazsNCgkJCX0NCgkJfQ0KDQoJCWlmICghbV9NZW1vcnkpDQoJCXsNCgkJCUxPRyhGQVRBTCkgPDwgIkZhaWxlZCB0byBhbGxvY2F0ZSBjYWxsIGhvb2sgbWVtb3J5ISI7DQoJCX0NCgl9DQoNCgl2b2lkKiBDYWxsSG9va01lbW9yeTo6QWxsb2NhdGVKdW1wU2VxdWVuY2VJbXBsKHZvaWQqIGZ1bmMpDQoJew0KCQltX09mZnNldCA9IG1fT2Zmc2V0ICsgKCgxNiAtIChtX09mZnNldCAlIDE2KSkgJSAxNik7DQoNCgkJKm1fTWVtb3J5LkFkZChtX09mZnNldCkuQXM8aW50MTZfdCo+KCkgPSAweEI4NDg7DQoJCSptX01lbW9yeS5BZGQobV9PZmZzZXQpLkFkZCgyKS5Bczx2b2lkKio+KCkgPSBmdW5jOw0KCQkqbV9NZW1vcnkuQWRkKG1fT2Zmc2V0KS5BZGQoMTApLkFzPGludDE2X3QqPigpID0gMHhFMEZGOw0KDQoJCW1fT2Zmc2V0ICs9IDEyOw0KDQoJCXJldHVybiBtX01lbW9yeS5BZGQobV9PZmZzZXQpLlN1YigxMikuQXM8dm9pZCo+KCk7DQoJfQ0KDQoJdm9pZCBDYWxsSG9va01lbW9yeTo6RGVzdHJveUltcGwoKQ0KCXsNCgkJVmlydHVhbEZyZWUobV9NZW1vcnkuQXM8dm9pZCo+KCksIDAsIE1FTV9SRUxFQVNFKTsNCgl9DQoNCglDYWxsU2l0ZUhvb2s6Okhvb2s6Okhvb2sodm9pZCogbG9jYXRpb24sIHZvaWQqIGhvb2spIDoNCgkgICAgbV9Mb2NhdGlvbihsb2NhdGlvbiksDQoJICAgIG1fSG9vayhob29rKSwNCgkgICAgbV9FbmFibGVkKGZhbHNlKQ0KCXsNCgkJYXV0byBzZXEgPSBDYWxsSG9va01lbW9yeTo6QWxsb2NhdGVKdW1wU2VxdWVuY2UoaG9vayk7DQoJCW1fUGF0Y2hlZEJ5dGVzWzBdID0gMHhFODsNCgkJKihpbnQzMl90KikmbV9QYXRjaGVkQnl0ZXNbMV0gPSAoaW50MzJfdCkoKHVpbnQ2NF90KXNlcSAtICh1aW50NjRfdClsb2NhdGlvbiAtIDUpOw0KCQltZW1jcHkobV9PcmlnaW5hbEJ5dGVzLCBsb2NhdGlvbiwgNSk7DQoJCW1fT3JpZ2luYWxGdW5jdGlvbiA9IFBvaW50ZXJDYWxjdWxhdG9yKGxvY2F0aW9uKS5BZGQoMSkuUmlwKCkuQXM8dm9pZCo+KCk7DQoJfQ0KDQoJdm9pZCBDYWxsU2l0ZUhvb2s6Okhvb2s6OkVuYWJsZSgpDQoJew0KCQlpZiAoIW1fRW5hYmxlZCkNCgkJew0KCQkJRFdPUkQgb2xkUHJvdGVjdCwgdGVtcDsNCgkJCVZpcnR1YWxQcm90ZWN0KG1fTG9jYXRpb24sIDUsIFBBR0VfRVhFQ1VURV9SRUFEV1JJVEUsICZvbGRQcm90ZWN0KTsNCgkJCW1lbWNweShtX0xvY2F0aW9uLCBtX1BhdGNoZWRCeXRlcywgNSk7DQoJCQlWaXJ0dWFsUHJvdGVjdChtX0xvY2F0aW9uLCA1LCBvbGRQcm90ZWN0LCAmdGVtcCk7DQoJCQltX0VuYWJsZWQgPSB0cnVlOw0KCQl9DQoJfQ0KDQoJdm9pZCBDYWxsU2l0ZUhvb2s6Okhvb2s6OkRpc2FibGUoKQ0KCXsNCgkJaWYgKG1fRW5hYmxlZCkNCgkJew0KCQkJRFdPUkQgb2xkUHJvdGVjdCwgdGVtcDsNCgkJCVZpcnR1YWxQcm90ZWN0KG1fTG9jYXRpb24sIDUsIFBBR0VfRVhFQ1VURV9SRUFEV1JJVEUsICZvbGRQcm90ZWN0KTsNCgkJCW1lbWNweShtX0xvY2F0aW9uLCBtX09yaWdpbmFsQnl0ZXMsIDUpOw0KCQkJVmlydHVhbFByb3RlY3QobV9Mb2NhdGlvbiwgNSwgb2xkUHJvdGVjdCwgJnRlbXApOw0KCQkJbV9FbmFibGVkID0gZmFsc2U7DQoJCX0NCgl9DQoNCglzdGQ6OnNoYXJlZF9wdHI8Q2FsbFNpdGVIb29rOjpIb29rPiBDYWxsU2l0ZUhvb2s6OkFkZEhvb2tJbXBsKHZvaWQqIGxvY2F0aW9uLCB2b2lkKiBob29rKQ0KCXsNCgkJYXV0byBob29rUHRyID0gc3RkOjptYWtlX3NoYXJlZDxIb29rPihsb2NhdGlvbiwgaG9vayk7DQoNCgkJbV9Ib29rcy5wdXNoX2JhY2soaG9va1B0cik7DQoJCXJldHVybiBob29rUHRyOw0KCX0NCg0KCXZvaWQgQ2FsbFNpdGVIb29rOjpEZXN0cm95SW1wbCgpDQoJew0KCQlmb3IgKGF1dG8mIGhvb2sgOiBtX0hvb2tzKQ0KCQl7DQoJCQlpZiAoaG9vaykNCgkJCQlob29rLT5EaXNhYmxlKCk7DQoJCX0NCg0KCQltX0hvb2tzLmNsZWFyKCk7DQoJCUNhbGxIb29rTWVtb3J5OjpEZXN0cm95KCk7DQoJfQ0KfQ==
+#include "CallHook.hpp"
+
+namespace YimMenu
+{
+	CallHookMemory::CallHookMemory() :
+	    m_Memory(nullptr),
+	    m_Offset(0)
+	{
+		uint8_t* base = static_cast<uint8_t*>(static_cast<void*>(GetModuleHandle(0)));
+		uint8_t* limit = base + INT32_MAX - 1024;
+
+		for (uint8_t* addr = base; addr < limit; addr += 0x10000)
+		{
+			if (m_Memory = VirtualAlloc(addr, 1024, MEM_COMMIT | MEM_RESERVE, PAGE_EXECUTE_READWRITE))
+			{
+				LOGF(VERBOSE, "Allocated call hook memory at {}. Base: {}.", m_Memory.As<void*>(), static_cast<void*>(base));
+				break;
+			}
+		}
+
+		if (!m_Memory)
+		{
+			LOG(FATAL) << "Failed to allocate call hook memory!";
+		}
+	}
+
+	void* CallHookMemory::AllocateJumpSequenceImpl(void* func)
+	{
+		m_Offset = m_Offset + ((16 - (m_Offset % 16)) % 16);
+
+		*m_Memory.Add(m_Offset).As<int16_t*>() = 0xB848;
+		*m_Memory.Add(m_Offset).Add(2).As<void**>() = func;
+		*m_Memory.Add(m_Offset).Add(10).As<int16_t*>() = 0xE0FF;
+
+		m_Offset += 12;
+
+		return m_Memory.Add(m_Offset).Sub(12).As<void*>();
+	}
+
+	void CallHookMemory::DestroyImpl()
+	{
+		VirtualFree(m_Memory.As<void*>(), 0, MEM_RELEASE);
+	}
+
+	CallSiteHook::Hook::Hook(void* location, void* hook) :
+	    m_Location(location),
+	    m_Hook(hook),
+	    m_Enabled(false)
+	{
+		auto seq = CallHookMemory::AllocateJumpSequence(hook);
+		m_PatchedBytes[0] = 0xE8;
+		*(int32_t*)&m_PatchedBytes[1] = (int32_t)((uint64_t)seq - (uint64_t)location - 5);
+		memcpy(m_OriginalBytes, location, 5);
+		m_OriginalFunction = PointerCalculator(location).Add(1).Rip().As<void*>();
+	}
+
+	void CallSiteHook::Hook::Enable()
+	{
+		if (!m_Enabled)
+		{
+			DWORD oldProtect, temp;
+			VirtualProtect(m_Location, 5, PAGE_EXECUTE_READWRITE, &oldProtect);
+			memcpy(m_Location, m_PatchedBytes, 5);
+			VirtualProtect(m_Location, 5, oldProtect, &temp);
+			m_Enabled = true;
+		}
+	}
+
+	void CallSiteHook::Hook::Disable()
+	{
+		if (m_Enabled)
+		{
+			DWORD oldProtect, temp;
+			VirtualProtect(m_Location, 5, PAGE_EXECUTE_READWRITE, &oldProtect);
+			memcpy(m_Location, m_OriginalBytes, 5);
+			VirtualProtect(m_Location, 5, oldProtect, &temp);
+			m_Enabled = false;
+		}
+	}
+
+	std::shared_ptr<CallSiteHook::Hook> CallSiteHook::AddHookImpl(void* location, void* hook)
+	{
+		auto hookPtr = std::make_shared<Hook>(location, hook);
+
+		m_Hooks.push_back(hookPtr);
+		return hookPtr;
+	}
+
+	void CallSiteHook::DestroyImpl()
+	{
+		for (auto& hook : m_Hooks)
+		{
+			if (hook)
+				hook->Disable();
+		}
+
+		m_Hooks.clear();
+		CallHookMemory::Destroy();
+	}
+}

@@ -1,1 +1,19 @@
-I2luY2x1ZGUgIkJhc2VPYmouaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCUJhc2VPYmo6OkJhc2VPYmooY29uc3Qgc3RkOjpmaWxlc3lzdGVtOjpwYXRoJiBwYXRoKSA6DQoJICAgIG1fUGF0aChwYXRoKQ0KCXsNCgl9DQoNCglbW25vZGlzY2FyZF1dIGJvb2wgQmFzZU9iajo6RXhpc3RzKCkgY29uc3QNCgl7DQoJCXJldHVybiBleGlzdHMobV9QYXRoKTsNCgl9DQoNCgljb25zdCBzdGQ6OmZpbGVzeXN0ZW06OnBhdGgmIEJhc2VPYmo6OlBhdGgoKSBjb25zdA0KCXsNCgkJcmV0dXJuIG1fUGF0aDsNCgl9DQp9
+#include "BaseObj.hpp"
+
+namespace YimMenu
+{
+	BaseObj::BaseObj(const std::filesystem::path& path) :
+	    m_Path(path)
+	{
+	}
+
+	[[nodiscard]] bool BaseObj::Exists() const
+	{
+		return exists(m_Path);
+	}
+
+	const std::filesystem::path& BaseObj::Path() const
+	{
+		return m_Path;
+	}
+}

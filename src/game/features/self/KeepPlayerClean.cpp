@@ -1,1 +1,20 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgS2VlcFBsYXllckNsZWFuIDogcHVibGljIExvb3BlZENvbW1hbmQKCXsKCQl1c2luZyBMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCWlmICghU2VsZjo6R2V0UGVkKCkpCgkJCQlyZXR1cm47CgoJCQlTZWxmOjpHZXRQZWQoKS5DbGVhckRhbWFnZSgpOwoJCX0KCX07CgoJc3RhdGljIEtlZXBQbGF5ZXJDbGVhbiBfS2VlcFBsYXllckNsZWFueyJrZWVwcGxheWVyY2xlYW4iLCAi5L+d5oyB546p5a625riF5rSBIiwgIuS/neaMgeeOqeWutuS4jeWPl+ihgOi/ueOAgeaxoeWeouOAgeawtOa4jeW9seWTjeOAgiJ9Owp9
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu::Features
+{
+	class KeepPlayerClean : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			if (!Self::GetPed())
+				return;
+
+			Self::GetPed().ClearDamage();
+		}
+	};
+
+	static KeepPlayerClean _KeepPlayerClean{"keepplayerclean", "保持玩家清洁", "保持玩家不受血迹、污垢、水渍影响。"};
+}

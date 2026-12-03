@@ -1,1 +1,10 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCmNsYXNzIENQZWRPcmllbnRhdGlvbkRhdGFOb2RlIDogQ1N5bmNEYXRhTm9kZUZyZXF1ZW50DQp7DQpwdWJsaWM6DQoJZmxvYXQgbV9IZWFkaW5nOyAgICAgICAgLy8weDAwQzANCglmbG9hdCBtX0Rlc2lyZWRIZWFkaW5nOyAvLzB4MDBDNA0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKENQZWRPcmllbnRhdGlvbkRhdGFOb2RlKSA9PSAweEM4KTs=
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CPedOrientationDataNode : CSyncDataNodeFrequent
+{
+public:
+	float m_Heading;        //0x00C0
+	float m_DesiredHeading; //0x00C4
+};
+static_assert(sizeof(CPedOrientationDataNode) == 0xC8);

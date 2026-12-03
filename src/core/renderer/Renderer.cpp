@@ -1,1 +1,411 @@
-I2luY2x1ZGUgIlJlbmRlcmVyLmhwcCINCiNpbmNsdWRlICJEM0QxMkhvb2suaHBwIg0KI2luY2x1ZGUgImNvcmUvZnJvbnRlbmQvbWFuYWdlci9zdHlsZXMvVGhlbWVzLmhwcCINCiNpbmNsdWRlICJnYW1lL2Zyb250ZW5kL01lbnUuaHBwIg0KI2luY2x1ZGUgPGJhY2tlbmRzL2ltZ3VpX2ltcGxfZHgxMi5oPg0KI2luY2x1ZGUgPGJhY2tlbmRzL2ltZ3VpX2ltcGxfd2luMzIuaD4NCiNpbmNsdWRlIDxpbWd1aS5oPg0KDQpleHRlcm4gSU1HVUlfSU1QTF9BUEkgTFJFU1VMVCBJbUd1aV9JbXBsV2luMzJfV25kUHJvY0hhbmRsZXIoSFdORCwgVUlOVCwgV1BBUkFNLCBMUEFSQU0pOw0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KICAgIHZvaWQgUmVuZGVyZXI6OkluaXRJbXBsKCkNCiAgICB7DQogICAgICAgIEQzRDEySG9vazo6T25QcmVzZW50KFt0aGlzXSB7DQogICAgICAgICAgICBpZiAoIW1fSW5pdGlhbGl6ZWQpDQogICAgICAgICAgICB7DQogICAgICAgICAgICAgICAgaWYgKCFJbml0SW50ZXJuYWwoKSkNCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuOw0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICBSZW5kZXIoKTsNCiAgICAgICAgfSk7DQoNCiAgICAgICAgRDNEMTJIb29rOjpPblJlc2l6ZUJ1ZmZlcnMoW3RoaXNdIHsNCiAgICAgICAgICAgIFJlc2l6ZSgpOw0KICAgICAgICB9KTsNCg0KICAgICAgICBEM0QxMkhvb2s6Ok9uRGV2aWNlUmVzZXQoW3RoaXNdIHsNCgkJCURlc3Ryb3koKTsNCiAgICAgICAgfSk7DQogICAgfQ0KDQogICAgYm9vbCBSZW5kZXJlcjo6SW5pdEludGVybmFsKCkNCiAgICB7DQogICAgICAgIGF1dG8gc3dhcENoYWluID0gRDNEMTJIb29rOjpHZXRTd2FwQ2hhaW4oKTsNCiAgICAgICAgYXV0byBxdWV1ZSA9IEQzRDEySG9vazo6R2V0Q29tbWFuZFF1ZXVlKCk7DQogICAgICAgIGF1dG8gd2luZG93ID0gRDNEMTJIb29rOjpHZXRXaW5kb3coKTsNCiAgICAgICAgaWYgKCFzd2FwQ2hhaW4gfHwgIXF1ZXVlIHx8ICF3aW5kb3cpDQogICAgICAgIHsNCgkJCS8vTE9HRihGQVRBTCwgIkludmFsaWQgRDNEMTJIb29rIGRhdGEuIik7DQogICAgICAgICAgICByZXR1cm4gZmFsc2U7DQogICAgICAgIH0NCg0KICAgICAgICBEWEdJX1NXQVBfQ0hBSU5fREVTQyBkZXNje307DQogICAgICAgIENvbVB0cjxJRDNEMTJEZXZpY2U+IGRldmljZXt9Ow0KICAgICAgICBpZiAoRkFJTEVEKHN3YXBDaGFpbi0+R2V0RGVzYygmZGVzYykpIHx8IEZBSUxFRChzd2FwQ2hhaW4tPkdldERldmljZShJSURfUFBWX0FSR1MoJmRldmljZSkpKSkNCiAgICAgICAgICAgIHJldHVybiBmYWxzZTsNCg0KICAgICAgICBVSU5UIGJ1ZmZlckNvdW50ID0gZGVzYy5CdWZmZXJDb3VudCA+IDAgPyBkZXNjLkJ1ZmZlckNvdW50IDogMzsNCg0KICAgICAgICBtX0RldmljZSA9IGRldmljZTsNCiAgICAgICAgbV9RdWV1ZSA9IHF1ZXVlOw0KICAgICAgICBtX1J0dkZvcm1hdCA9IGRlc2MuQnVmZmVyRGVzYy5Gb3JtYXQ7DQoNCiAgICAgICAgaWYgKCFDcmVhdGVEZXZpY2VPYmplY3RzKGRldmljZS5HZXQoKSwgYnVmZmVyQ291bnQpKQ0KICAgICAgICB7DQogICAgICAgICAgICBMT0dGKEZBVEFMLCAiRmFpbGVkIHRvIGNyZWF0ZSBkZXZpY2Ugb2JqZWN0cy4iKTsNCiAgICAgICAgICAgIFJlbGVhc2VEZXZpY2VPYmplY3RzKCk7DQogICAgICAgICAgICByZXR1cm4gZmFsc2U7DQogICAgICAgIH0NCg0KICAgICAgICBDcmVhdGVSZW5kZXJUYXJnZXRzKHN3YXBDaGFpbik7DQoNCiAgICAgICAgSW1HdWk6OkNyZWF0ZUNvbnRleHQoKTsNCg0KICAgICAgICBJbUd1aUlPJiBpbyA9IEltR3VpOjpHZXRJTygpOw0KICAgICAgICBpby5Db25maWdGbGFncyB8PSBJbUd1aUNvbmZpZ0ZsYWdzX05hdkVuYWJsZUtleWJvYXJkOw0KICAgICAgICBJbUd1aTo6U3R5bGVDb2xvcnNEYXJrKCk7DQoNCiAgICAgICAgSW1HdWlfSW1wbFdpbjMyX0luaXQod2luZG93KTsNCg0KICAgICAgICBJbUd1aV9JbXBsRFgxMl9Jbml0SW5mbyBpbml0SW5mb3t9Ow0KICAgICAgICBpbml0SW5mby5EZXZpY2UgPSBkZXZpY2UuR2V0KCk7DQogICAgICAgIGluaXRJbmZvLkNvbW1hbmRRdWV1ZSA9IHF1ZXVlOw0KICAgICAgICBpbml0SW5mby5OdW1GcmFtZXNJbkZsaWdodCA9IHN0YXRpY19jYXN0PGludD4oYnVmZmVyQ291bnQpOw0KICAgICAgICBpbml0SW5mby5SVFZGb3JtYXQgPSBtX1J0dkZvcm1hdCAhPSBEWEdJX0ZPUk1BVF9VTktOT1dOID8gbV9SdHZGb3JtYXQgOiBEWEdJX0ZPUk1BVF9SOEc4QjhBOF9VTk9STTsNCiAgICAgICAgaW5pdEluZm8uRFNWRm9ybWF0ID0gRFhHSV9GT1JNQVRfVU5LTk9XTjsNCiAgICAgICAgaW5pdEluZm8uU3J2RGVzY3JpcHRvckhlYXAgPSBtX1NydkhlYXAuR2V0KCk7DQogICAgICAgIGluaXRJbmZvLlVzZXJEYXRhID0gJm1fU3J2QWxsb2NhdG9yOw0KICAgICAgICBpbml0SW5mby5TcnZEZXNjcmlwdG9yQWxsb2NGbiA9IFtdKEltR3VpX0ltcGxEWDEyX0luaXRJbmZvKiBpbmZvLCBEM0QxMl9DUFVfREVTQ1JJUFRPUl9IQU5ETEUqIG91dENwdSwgRDNEMTJfR1BVX0RFU0NSSVBUT1JfSEFORExFKiBvdXRHcHUpIHsNCiAgICAgICAgICAgIHN0YXRpY19jYXN0PFNydkhlYXBBbGxvY2F0b3IqPihpbmZvLT5Vc2VyRGF0YSktPkFsbG9jKG91dENwdSwgb3V0R3B1KTsNCiAgICAgICAgfTsNCiAgICAgICAgaW5pdEluZm8uU3J2RGVzY3JpcHRvckZyZWVGbiA9IFtdKEltR3VpX0ltcGxEWDEyX0luaXRJbmZvKiBpbmZvLCBEM0QxMl9DUFVfREVTQ1JJUFRPUl9IQU5ETEUgY3B1LCBEM0QxMl9HUFVfREVTQ1JJUFRPUl9IQU5ETEUgZ3B1KSB7DQogICAgICAgICAgICBzdGF0aWNfY2FzdDxTcnZIZWFwQWxsb2NhdG9yKj4oaW5mby0+VXNlckRhdGEpLT5GcmVlKGNwdSwgZ3B1KTsNCiAgICAgICAgfTsNCg0KICAgICAgICBpZiAoIUltR3VpX0ltcGxEWDEyX0luaXQoJmluaXRJbmZvKSkNCiAgICAgICAgew0KICAgICAgICAgICAgTE9HRihGQVRBTCwgIkltR3VpX0ltcGxEWDEyX0luaXQgZmFpbGVkLiIpOw0KDQogICAgICAgICAgICBJbUd1aV9JbXBsV2luMzJfU2h1dGRvd24oKTsNCiAgICAgICAgICAgIEltR3VpOjpEZXN0cm95Q29udGV4dCgpOw0KDQogICAgICAgICAgICBSZWxlYXNlUmVuZGVyVGFyZ2V0cygpOw0KICAgICAgICAgICAgUmVsZWFzZURldmljZU9iamVjdHMoKTsNCiAgICAgICAgICAgIHJldHVybiBmYWxzZTsNCiAgICAgICAgfQ0KDQogICAgICAgIE1lbnU6OlNldHVwRm9udHMoKTsNCiAgICAgICAgU2V0dXBTdHlsZSgpOw0KICAgICAgICBHVUk6OlRvZ2dsZU1vdXNlKCk7DQoNCiAgICAgICAgew0KICAgICAgICAgICAgc3RkOjpzY29wZWRfbG9jayBsb2Nre21fV25kUHJvY011dGV4fTsNCiAgICAgICAgICAgIG1fSW5pdGlhbGl6ZWQgPSB0cnVlOw0KICAgICAgICB9DQoNCiAgICAgICAgTE9HRihJTkZPLCAiUmVuZGVyZXIgaW5pdGlhbGl6ZWQuIik7DQogICAgICAgIHJldHVybiB0cnVlOw0KICAgIH0NCg0KICAgIHZvaWQgUmVuZGVyZXI6OkRlc3Ryb3lJbXBsKCkNCiAgICB7DQogICAgICAgIGlmIChtX0luaXRpYWxpemVkIHx8IG1fRGV2aWNlT2JqZWN0c1ZhbGlkKQ0KICAgICAgICB7DQogICAgICAgICAgICBib29sIHdhc0luaXRpYWxpemVkID0gbV9Jbml0aWFsaXplZDsNCg0KICAgICAgICAgICAgLy8gd2FpdHMgZm9yIHRoZSBHUFUgb24gb3VyIG93biBxdWV1ZSBiZWZvcmUgYW55dGhpbmcgYmVsb3cgaXMgZnJlZWQNCiAgICAgICAgICAgIFJlbGVhc2VSZW5kZXJUYXJnZXRzKCk7DQoNCiAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgICBzdGQ6OnNjb3BlZF9sb2NrIGxvY2t7bV9XbmRQcm9jTXV0ZXh9Ow0KDQogICAgICAgICAgICAgICAgbV9Jbml0aWFsaXplZCA9IGZhbHNlOw0KDQogICAgICAgICAgICAgICAgaWYgKHdhc0luaXRpYWxpemVkKQ0KICAgICAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgICAgICAgSW1HdWlfSW1wbERYMTJfU2h1dGRvd24oKTsNCiAgICAgICAgICAgICAgICAgICAgSW1HdWlfSW1wbFdpbjMyX1NodXRkb3duKCk7DQogICAgICAgICAgICAgICAgICAgIEltR3VpOjpEZXN0cm95Q29udGV4dCgpOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgUmVsZWFzZURldmljZU9iamVjdHMoKTsNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHZvaWQgUmVuZGVyZXI6OlJlbmRlcigpDQogICAgew0KICAgICAgICBhdXRvIHN3YXBDaGFpbiA9IEQzRDEySG9vazo6R2V0U3dhcENoYWluKCk7DQogICAgICAgIGlmICghc3dhcENoYWluIHx8ICFtX1F1ZXVlIHx8ICFtX0RldmljZSkNCiAgICAgICAgICAgIHJldHVybjsNCg0KICAgICAgICBpZiAoRkFJTEVEKG1fRGV2aWNlLT5HZXREZXZpY2VSZW1vdmVkUmVhc29uKCkpKQ0KICAgICAgICAgICAgcmV0dXJuOw0KDQogICAgICAgIGlmICghbV9TYWZlVG9SZW5kZXIpDQogICAgICAgICAgICByZXR1cm47DQoNCiAgICAgICAgY29uc3QgVUlOVCBpbmRleCA9IHN3YXBDaGFpbi0+R2V0Q3VycmVudEJhY2tCdWZmZXJJbmRleCgpOw0KICAgICAgICBpZiAoaW5kZXggPj0gbV9GcmFtZUNvbnRleHRzLnNpemUoKSB8fCBpbmRleCA+PSBtX0JhY2tCdWZmZXJzLnNpemUoKSB8fCBpbmRleCA+PSBtX1J0dkhhbmRsZXMuc2l6ZSgpKQ0KICAgICAgICAgICAgcmV0dXJuOw0KDQogICAgICAgIC8vIGlmIGEgcmVzaXplIGhhcHBlbmVkLCBvdXIgY2FjaGVkIGJhY2tidWZmZXIgcmVzb3VyY2VzIGFyZSBzdGFsZSwgcmVmcmVzaCB0aGVtDQogICAgICAgIHsNCiAgICAgICAgICAgIENvbVB0cjxJRDNEMTJSZXNvdXJjZT4gY3VycmVudEF0SW5kZXh7fTsNCiAgICAgICAgICAgIGlmIChtX0JhY2tCdWZmZXJzW2luZGV4XSA9PSBudWxscHRyIHx8IChTVUNDRUVERUQoc3dhcENoYWluLT5HZXRCdWZmZXIoaW5kZXgsIElJRF9QUFZfQVJHUygmY3VycmVudEF0SW5kZXgpKSkgJiYgY3VycmVudEF0SW5kZXguR2V0KCkgIT0gbV9CYWNrQnVmZmVyc1tpbmRleF0uR2V0KCkpKQ0KICAgICAgICAgICAgICAgIENyZWF0ZVJlbmRlclRhcmdldHMoc3dhcENoYWluKTsNCiAgICAgICAgfQ0KDQogICAgICAgIGlmICghbV9CYWNrQnVmZmVyc1tpbmRleF0pDQogICAgICAgICAgICByZXR1cm47DQoNCiAgICAgICAgaWYgKG1fRm9udHNVcGRhdGVkKQ0KICAgICAgICB7DQogICAgICAgICAgICBXYWl0Rm9yR3B1KDIwMDApOw0KICAgICAgICAgICAgSW1HdWlfSW1wbERYMTJfSW52YWxpZGF0ZURldmljZU9iamVjdHMoKTsNCiAgICAgICAgICAgIEltR3VpX0ltcGxEWDEyX0NyZWF0ZURldmljZU9iamVjdHMoKTsNCiAgICAgICAgICAgIG1fRm9udHNVcGRhdGVkID0gZmFsc2U7DQogICAgICAgIH0NCg0KICAgICAgICBhdXRvJiBmcmFtZSA9IG1fRnJhbWVDb250ZXh0c1tpbmRleF07DQoNCiAgICAgICAgLy8gd2FpdCBmb3IgdGhlIEdQVSB0byBiZSBkb25lIHdpdGggdGhpcyBmcmFtZSBjb250ZXh0J3MgYWxsb2NhdG9yIGJlZm9yZSByZXVzaW5nIGl0DQogICAgICAgIGlmIChtX0ZlbmNlLT5HZXRDb21wbGV0ZWRWYWx1ZSgpIDwgZnJhbWUuRmVuY2VWYWx1ZSkNCiAgICAgICAgew0KICAgICAgICAgICAgaWYgKEZBSUxFRChtX0ZlbmNlLT5TZXRFdmVudE9uQ29tcGxldGlvbihmcmFtZS5GZW5jZVZhbHVlLCBtX0ZlbmNlRXZlbnQpKSB8fCBXYWl0Rm9yU2luZ2xlT2JqZWN0KG1fRmVuY2VFdmVudCwgNTAwMCkgIT0gV0FJVF9PQkpFQ1RfMCkNCiAgICAgICAgICAgICAgICByZXR1cm47DQogICAgICAgIH0NCg0KICAgICAgICBpZiAoRkFJTEVEKGZyYW1lLkFsbG9jYXRvci0+UmVzZXQoKSkpDQogICAgICAgICAgICByZXR1cm47DQoNCiAgICAgICAgaWYgKEZBSUxFRChtX0NvbW1hbmRMaXN0LT5SZXNldChmcmFtZS5BbGxvY2F0b3IuR2V0KCksIG51bGxwdHIpKSkNCiAgICAgICAgICAgIHJldHVybjsNCg0KICAgICAgICBEM0QxMl9SRVNPVVJDRV9CQVJSSUVSIHRvUnR7fTsNCiAgICAgICAgdG9SdC5UeXBlID0gRDNEMTJfUkVTT1VSQ0VfQkFSUklFUl9UWVBFX1RSQU5TSVRJT047DQogICAgICAgIHRvUnQuVHJhbnNpdGlvbi5wUmVzb3VyY2UgPSBtX0JhY2tCdWZmZXJzW2luZGV4XS5HZXQoKTsNCiAgICAgICAgdG9SdC5UcmFuc2l0aW9uLlN0YXRlQmVmb3JlID0gRDNEMTJfUkVTT1VSQ0VfU1RBVEVfUFJFU0VOVDsNCiAgICAgICAgdG9SdC5UcmFuc2l0aW9uLlN0YXRlQWZ0ZXIgPSBEM0QxMl9SRVNPVVJDRV9TVEFURV9SRU5ERVJfVEFSR0VUOw0KICAgICAgICB0b1J0LlRyYW5zaXRpb24uU3VicmVzb3VyY2UgPSBEM0QxMl9SRVNPVVJDRV9CQVJSSUVSX0FMTF9TVUJSRVNPVVJDRVM7DQogICAgICAgIG1fQ29tbWFuZExpc3QtPlJlc291cmNlQmFycmllcigxLCAmdG9SdCk7DQoNCiAgICAgICAgbV9Db21tYW5kTGlzdC0+T01TZXRSZW5kZXJUYXJnZXRzKDEsICZtX1J0dkhhbmRsZXNbaW5kZXhdLCBGQUxTRSwgbnVsbHB0cik7DQogICAgICAgIElEM0QxMkRlc2NyaXB0b3JIZWFwKiBoZWFwc1tdID0ge21fU3J2SGVhcC5HZXQoKX07DQogICAgICAgIG1fQ29tbWFuZExpc3QtPlNldERlc2NyaXB0b3JIZWFwcygxLCBoZWFwcyk7DQoNCgkJR1VJOjpUb2dnbGVNb3VzZSgpOw0KICAgICAgICBJbUd1aV9JbXBsRFgxMl9OZXdGcmFtZSgpOw0KICAgICAgICBJbUd1aV9JbXBsV2luMzJfTmV3RnJhbWUoKTsNCiAgICAgICAgSW1HdWk6Ok5ld0ZyYW1lKCk7DQoNCiAgICAgICAgZm9yIChjb25zdCBhdXRvJiBjYWxsYmFjayA6IG1fUmVuZGVyZXJDYWxsYmFja3MgfCBzdGQ6OnZpZXdzOjp2YWx1ZXMpDQogICAgICAgICAgICBjYWxsYmFjaygpOw0KDQogICAgICAgIEltR3VpOjpSZW5kZXIoKTsNCg0KICAgICAgICBJbUd1aV9JbXBsRFgxMl9SZW5kZXJEcmF3RGF0YShJbUd1aTo6R2V0RHJhd0RhdGEoKSwgbV9Db21tYW5kTGlzdC5HZXQoKSk7DQoNCiAgICAgICAgRDNEMTJfUkVTT1VSQ0VfQkFSUklFUiB0b1ByZXNlbnR7fTsNCiAgICAgICAgdG9QcmVzZW50LlR5cGUgPSBEM0QxMl9SRVNPVVJDRV9CQVJSSUVSX1RZUEVfVFJBTlNJVElPTjsNCiAgICAgICAgdG9QcmVzZW50LlRyYW5zaXRpb24ucFJlc291cmNlID0gbV9CYWNrQnVmZmVyc1tpbmRleF0uR2V0KCk7DQogICAgICAgIHRvUHJlc2VudC5UcmFuc2l0aW9uLlN0YXRlQmVmb3JlID0gRDNEMTJfUkVTT1VSQ0VfU1RBVEVfUkVOREVSX1RBUkdFVDsNCiAgICAgICAgdG9QcmVzZW50LlRyYW5zaXRpb24uU3RhdGVBZnRlciA9IEQzRDEyX1JFU09VUkNFX1NUQVRFX1BSRVNFTlQ7DQogICAgICAgIHRvUHJlc2VudC5UcmFuc2l0aW9uLlN1YnJlc291cmNlID0gRDNEMTJfUkVTT1VSQ0VfQkFSUklFUl9BTExfU1VCUkVTT1VSQ0VTOw0KICAgICAgICBtX0NvbW1hbmRMaXN0LT5SZXNvdXJjZUJhcnJpZXIoMSwgJnRvUHJlc2VudCk7DQoNCiAgICAgICAgLy8gbmV2ZXIgc3VibWl0IGEgbGlzdCB0aGF0IGZhaWxlZCB0byByZWNvcmQNCiAgICAgICAgaWYgKEZBSUxFRChtX0NvbW1hbmRMaXN0LT5DbG9zZSgpKSkNCiAgICAgICAgICAgIHJldHVybjsNCg0KICAgICAgICBJRDNEMTJDb21tYW5kTGlzdCogbGlzdHNbXSA9IHttX0NvbW1hbmRMaXN0LkdldCgpfTsNCiAgICAgICAgbV9RdWV1ZS0+RXhlY3V0ZUNvbW1hbmRMaXN0cygxLCBsaXN0cyk7DQoNCiAgICAgICAgY29uc3QgVUlOVDY0IHZhbHVlID0gbV9GZW5jZVZhbHVlICsgMTsNCiAgICAgICAgaWYgKFNVQ0NFRURFRChtX1F1ZXVlLT5TaWduYWwobV9GZW5jZS5HZXQoKSwgdmFsdWUpKSkNCiAgICAgICAgew0KICAgICAgICAgICAgbV9GZW5jZVZhbHVlID0gdmFsdWU7DQogICAgICAgICAgICBmcmFtZS5GZW5jZVZhbHVlID0gdmFsdWU7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICB2b2lkIFJlbmRlcmVyOjpSZXNpemUoKQ0KICAgIHsNCiAgICAgICAgaWYgKCFtX0luaXRpYWxpemVkKQ0KICAgICAgICAgICAgcmV0dXJuOw0KDQogICAgICAgIFJlbGVhc2VSZW5kZXJUYXJnZXRzKCk7DQogICAgfQ0KDQogICAgYm9vbCBSZW5kZXJlcjo6Q3JlYXRlRGV2aWNlT2JqZWN0cyhJRDNEMTJEZXZpY2UqIGRldmljZSwgVUlOVCBidWZmZXJDb3VudCkNCiAgICB7DQogICAgICAgIG1fQnVmZmVyQ291bnQgPSBidWZmZXJDb3VudDsNCg0KICAgICAgICBEM0QxMl9ERVNDUklQVE9SX0hFQVBfREVTQyBydHZEZXNje307DQogICAgICAgIHJ0dkRlc2MuVHlwZSA9IEQzRDEyX0RFU0NSSVBUT1JfSEVBUF9UWVBFX1JUVjsNCiAgICAgICAgcnR2RGVzYy5OdW1EZXNjcmlwdG9ycyA9IGJ1ZmZlckNvdW50Ow0KICAgICAgICBydHZEZXNjLkZsYWdzID0gRDNEMTJfREVTQ1JJUFRPUl9IRUFQX0ZMQUdfTk9ORTsNCg0KICAgICAgICBpZiAoRkFJTEVEKGRldmljZS0+Q3JlYXRlRGVzY3JpcHRvckhlYXAoJnJ0dkRlc2MsIElJRF9QUFZfQVJHUygmbV9SdHZIZWFwKSkpKQ0KICAgICAgICAgICAgcmV0dXJuIGZhbHNlOw0KDQogICAgICAgIEQzRDEyX0RFU0NSSVBUT1JfSEVBUF9ERVNDIHNydkRlc2N7fTsNCiAgICAgICAgc3J2RGVzYy5UeXBlID0gRDNEMTJfREVTQ1JJUFRPUl9IRUFQX1RZUEVfQ0JWX1NSVl9VQVY7DQogICAgICAgIHNydkRlc2MuTnVtRGVzY3JpcHRvcnMgPSA2NDsNCiAgICAgICAgc3J2RGVzYy5GbGFncyA9IEQzRDEyX0RFU0NSSVBUT1JfSEVBUF9GTEFHX1NIQURFUl9WSVNJQkxFOw0KDQogICAgICAgIGlmIChGQUlMRUQoZGV2aWNlLT5DcmVhdGVEZXNjcmlwdG9ySGVhcCgmc3J2RGVzYywgSUlEX1BQVl9BUkdTKCZtX1NydkhlYXApKSkpDQogICAgICAgICAgICByZXR1cm4gZmFsc2U7DQoNCiAgICAgICAgbV9TcnZBbGxvY2F0b3IuSW5pdChkZXZpY2UsIG1fU3J2SGVhcC5HZXQoKSk7DQoNCiAgICAgICAgYXV0byBydHZJbmNyZW1lbnQgPSBkZXZpY2UtPkdldERlc2NyaXB0b3JIYW5kbGVJbmNyZW1lbnRTaXplKEQzRDEyX0RFU0NSSVBUT1JfSEVBUF9UWVBFX1JUVik7DQogICAgICAgIGF1dG8gcnR2U3RhcnQgPSBtX1J0dkhlYXAtPkdldENQVURlc2NyaXB0b3JIYW5kbGVGb3JIZWFwU3RhcnQoKTsNCg0KICAgICAgICBtX0ZyYW1lQ29udGV4dHMuY2xlYXIoKTsNCiAgICAgICAgbV9SdHZIYW5kbGVzLmNsZWFyKCk7DQogICAgICAgIG1fQmFja0J1ZmZlcnMuY2xlYXIoKTsNCiAgICAgICAgbV9GcmFtZUNvbnRleHRzLnJlc2l6ZShidWZmZXJDb3VudCk7DQogICAgICAgIG1fUnR2SGFuZGxlcy5yZXNpemUoYnVmZmVyQ291bnQpOw0KICAgICAgICBtX0JhY2tCdWZmZXJzLnJlc2l6ZShidWZmZXJDb3VudCk7DQoNCiAgICAgICAgZm9yIChVSU5UIGkgPSAwOyBpIDwgYnVmZmVyQ291bnQ7IGkrKykNCiAgICAgICAgew0KICAgICAgICAgICAgaWYgKEZBSUxFRChkZXZpY2UtPkNyZWF0ZUNvbW1hbmRBbGxvY2F0b3IoRDNEMTJfQ09NTUFORF9MSVNUX1RZUEVfRElSRUNULCBJSURfUFBWX0FSR1MoJm1fRnJhbWVDb250ZXh0c1tpXS5BbGxvY2F0b3IpKSkpDQogICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlOw0KDQogICAgICAgICAgICBtX1J0dkhhbmRsZXNbaV0gPSB7cnR2U3RhcnQucHRyICsgc3RhdGljX2Nhc3Q8U0laRV9UPihpKSAqIHJ0dkluY3JlbWVudH07DQogICAgICAgIH0NCg0KICAgICAgICBpZiAoRkFJTEVEKGRldmljZS0+Q3JlYXRlQ29tbWFuZExpc3QoMCwgRDNEMTJfQ09NTUFORF9MSVNUX1RZUEVfRElSRUNULCBtX0ZyYW1lQ29udGV4dHNbMF0uQWxsb2NhdG9yLkdldCgpLCBudWxscHRyLCBJSURfUFBWX0FSR1MoJm1fQ29tbWFuZExpc3QpKSkpDQogICAgICAgICAgICByZXR1cm4gZmFsc2U7DQoNCiAgICAgICAgbV9Db21tYW5kTGlzdC0+Q2xvc2UoKTsNCg0KICAgICAgICBpZiAoRkFJTEVEKGRldmljZS0+Q3JlYXRlRmVuY2UoMCwgRDNEMTJfRkVOQ0VfRkxBR19OT05FLCBJSURfUFBWX0FSR1MoJm1fRmVuY2UpKSkpDQogICAgICAgICAgICByZXR1cm4gZmFsc2U7DQoNCiAgICAgICAgbV9GZW5jZVZhbHVlID0gMDsNCiAgICAgICAgbV9GZW5jZUV2ZW50ID0gQ3JlYXRlRXZlbnRBKG51bGxwdHIsIEZBTFNFLCBGQUxTRSwgbnVsbHB0cik7DQogICAgICAgIGlmICghbV9GZW5jZUV2ZW50KQ0KICAgICAgICAgICAgcmV0dXJuIGZhbHNlOw0KDQogICAgICAgIG1fRGV2aWNlT2JqZWN0c1ZhbGlkID0gdHJ1ZTsNCiAgICAgICAgcmV0dXJuIHRydWU7DQogICAgfQ0KDQogICAgdm9pZCBSZW5kZXJlcjo6UmVsZWFzZURldmljZU9iamVjdHMoKQ0KICAgIHsNCiAgICAgICAgaWYgKG1fRmVuY2VFdmVudCkNCiAgICAgICAgew0KICAgICAgICAgICAgQ2xvc2VIYW5kbGUobV9GZW5jZUV2ZW50KTsNCiAgICAgICAgICAgIG1fRmVuY2VFdmVudCA9IG51bGxwdHI7DQogICAgICAgIH0NCg0KICAgICAgICBtX0ZyYW1lQ29udGV4dHMuY2xlYXIoKTsNCiAgICAgICAgbV9CYWNrQnVmZmVycy5jbGVhcigpOw0KICAgICAgICBtX1J0dkhhbmRsZXMuY2xlYXIoKTsNCiAgICAgICAgbV9Db21tYW5kTGlzdC5SZXNldCgpOw0KICAgICAgICBtX0ZlbmNlLlJlc2V0KCk7DQogICAgICAgIG1fUnR2SGVhcC5SZXNldCgpOw0KICAgICAgICBtX1NydkhlYXAuUmVzZXQoKTsNCiAgICAgICAgbV9RdWV1ZS5SZXNldCgpOw0KICAgICAgICBtX0RldmljZS5SZXNldCgpOw0KDQogICAgICAgIG1fRmVuY2VWYWx1ZSA9IDA7DQogICAgICAgIG1fQnVmZmVyQ291bnQgPSAwOw0KICAgICAgICBtX0RldmljZU9iamVjdHNWYWxpZCA9IGZhbHNlOw0KICAgIH0NCg0KICAgIHZvaWQgUmVuZGVyZXI6OkNyZWF0ZVJlbmRlclRhcmdldHMoSURYR0lTd2FwQ2hhaW4zKiBzd2FwQ2hhaW4pDQogICAgew0KICAgICAgICBDb21QdHI8SUQzRDEyRGV2aWNlPiBvd25pbmdEZXZpY2V7fTsNCiAgICAgICAgaWYgKEZBSUxFRChzd2FwQ2hhaW4tPkdldERldmljZShJSURfUFBWX0FSR1MoJm93bmluZ0RldmljZSkpKSkNCiAgICAgICAgICAgIHJldHVybjsNCg0KICAgICAgICBmb3IgKFVJTlQgaSA9IDA7IGkgPCBtX0J1ZmZlckNvdW50ICYmIGkgPCBtX0JhY2tCdWZmZXJzLnNpemUoKTsgKytpKQ0KICAgICAgICB7DQogICAgICAgICAgICBpZiAoRkFJTEVEKHN3YXBDaGFpbi0+R2V0QnVmZmVyKGksIElJRF9QUFZfQVJHUygmbV9CYWNrQnVmZmVyc1tpXSkpKSkNCiAgICAgICAgICAgICAgICBjb250aW51ZTsNCg0KICAgICAgICAgICAgb3duaW5nRGV2aWNlLT5DcmVhdGVSZW5kZXJUYXJnZXRWaWV3KG1fQmFja0J1ZmZlcnNbaV0uR2V0KCksIG51bGxwdHIsIG1fUnR2SGFuZGxlc1tpXSk7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICB2b2lkIFJlbmRlcmVyOjpXYWl0Rm9yR3B1KERXT1JEIHRpbWVvdXRNcykNCiAgICB7DQogICAgICAgIGlmICghbV9GZW5jZSB8fCAhbV9GZW5jZUV2ZW50IHx8ICFtX1F1ZXVlKQ0KICAgICAgICAgICAgcmV0dXJuOw0KDQogICAgICAgIGNvbnN0IFVJTlQ2NCB2YWx1ZSA9IG1fRmVuY2VWYWx1ZSArIDE7DQogICAgICAgIGlmIChGQUlMRUQobV9RdWV1ZS0+U2lnbmFsKG1fRmVuY2UuR2V0KCksIHZhbHVlKSkpDQogICAgICAgICAgICByZXR1cm47DQoNCiAgICAgICAgbV9GZW5jZVZhbHVlID0gdmFsdWU7DQoNCiAgICAgICAgaWYgKG1fRmVuY2UtPkdldENvbXBsZXRlZFZhbHVlKCkgPCB2YWx1ZSkNCiAgICAgICAgew0KICAgICAgICAgICAgaWYgKFNVQ0NFRURFRChtX0ZlbmNlLT5TZXRFdmVudE9uQ29tcGxldGlvbih2YWx1ZSwgbV9GZW5jZUV2ZW50KSkpDQogICAgICAgICAgICAgICAgV2FpdEZvclNpbmdsZU9iamVjdChtX0ZlbmNlRXZlbnQsIHRpbWVvdXRNcyk7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICB2b2lkIFJlbmRlcmVyOjpSZWxlYXNlUmVuZGVyVGFyZ2V0cygpDQogICAgew0KICAgICAgICBXYWl0Rm9yR3B1KDIwMDApOw0KDQogICAgICAgIGZvciAoYXV0byYgYmIgOiBtX0JhY2tCdWZmZXJzKQ0KICAgICAgICAgICAgYmIuUmVzZXQoKTsNCiAgICB9DQoNCiAgICB2b2lkIFJlbmRlcmVyOjpXbmRQcm9jKEhXTkQgaHduZCwgVUlOVCBtc2csIFdQQVJBTSB3cGFyYW0sIExQQVJBTSBscGFyYW0pDQogICAgew0KICAgICAgICBzdGQ6OnNjb3BlZF9sb2NrIGxvY2t7R2V0SW5zdGFuY2UoKS5tX1duZFByb2NNdXRleH07DQoNCiAgICAgICAgaWYgKCFHZXRJbnN0YW5jZSgpLm1fSW5pdGlhbGl6ZWQpDQogICAgICAgICAgICByZXR1cm47DQoNCiAgICAgICAgZm9yIChjb25zdCBhdXRvJiBjYWxsYmFjayA6IEdldEluc3RhbmNlKCkubV9XaW5kb3dQcm9jZWR1cmVDYWxsYmFja3MpDQogICAgICAgICAgICBjYWxsYmFjayhod25kLCBtc2csIHdwYXJhbSwgbHBhcmFtKTsNCg0KICAgICAgICBJbUd1aV9JbXBsV2luMzJfV25kUHJvY0hhbmRsZXIoaHduZCwgbXNnLCB3cGFyYW0sIGxwYXJhbSk7DQogICAgfQ0KDQogICAgdm9pZCBSZW5kZXJlcjo6U3J2SGVhcEFsbG9jYXRvcjo6SW5pdChJRDNEMTJEZXZpY2UqIGRldmljZSwgSUQzRDEyRGVzY3JpcHRvckhlYXAqIHNydkhlYXApDQogICAgew0KICAgICAgICBEZXNjcmlwdG9yU2l6ZSA9IGRldmljZS0+R2V0RGVzY3JpcHRvckhhbmRsZUluY3JlbWVudFNpemUoRDNEMTJfREVTQ1JJUFRPUl9IRUFQX1RZUEVfQ0JWX1NSVl9VQVYpOw0KICAgICAgICBIZWFwU3RhcnRDcHUgPSBzcnZIZWFwLT5HZXRDUFVEZXNjcmlwdG9ySGFuZGxlRm9ySGVhcFN0YXJ0KCk7DQogICAgICAgIEhlYXBTdGFydEdwdSA9IHNydkhlYXAtPkdldEdQVURlc2NyaXB0b3JIYW5kbGVGb3JIZWFwU3RhcnQoKTsNCg0KICAgICAgICBGcmVlSW5kaWNlcy5jbGVhcigpOw0KICAgICAgICBGcmVlSW5kaWNlcy5yZXNlcnZlKDY0KTsNCiAgICAgICAgZm9yIChpbnQgaSA9IDY0IC0gMTsgaSA+PSAwOyAtLWkpDQogICAgICAgICAgICBGcmVlSW5kaWNlcy5wdXNoX2JhY2soaSk7DQogICAgfQ0KDQogICAgdm9pZCBSZW5kZXJlcjo6U3J2SGVhcEFsbG9jYXRvcjo6QWxsb2MoRDNEMTJfQ1BVX0RFU0NSSVBUT1JfSEFORExFKiBvdXRDcHUsIEQzRDEyX0dQVV9ERVNDUklQVE9SX0hBTkRMRSogb3V0R3B1KQ0KICAgIHsNCiAgICAgICAgaWYgKEZyZWVJbmRpY2VzLmVtcHR5KCkpDQogICAgICAgIHsNCiAgICAgICAgICAgIExPR0YoRkFUQUwsICJTUlYgaGVhcCBleGhhdXN0ZWQuIik7DQogICAgICAgICAgICAqb3V0Q3B1ID0gSGVhcFN0YXJ0Q3B1Ow0KICAgICAgICAgICAgKm91dEdwdSA9IEhlYXBTdGFydEdwdTsNCiAgICAgICAgICAgIHJldHVybjsNCiAgICAgICAgfQ0KDQogICAgICAgIGludCBpbmRleCA9IEZyZWVJbmRpY2VzLmJhY2soKTsNCiAgICAgICAgRnJlZUluZGljZXMucG9wX2JhY2soKTsNCg0KICAgICAgICBvdXRDcHUtPnB0ciA9IEhlYXBTdGFydENwdS5wdHIgKyBzdGF0aWNfY2FzdDxTSVpFX1Q+KGluZGV4KSAqIERlc2NyaXB0b3JTaXplOw0KICAgICAgICBvdXRHcHUtPnB0ciA9IEhlYXBTdGFydEdwdS5wdHIgKyBzdGF0aWNfY2FzdDxVSU5UNjQ+KGluZGV4KSAqIERlc2NyaXB0b3JTaXplOw0KICAgIH0NCg0KICAgIHZvaWQgUmVuZGVyZXI6OlNydkhlYXBBbGxvY2F0b3I6OkZyZWUoRDNEMTJfQ1BVX0RFU0NSSVBUT1JfSEFORExFIGNwdSwgRDNEMTJfR1BVX0RFU0NSSVBUT1JfSEFORExFIGdwdSkNCiAgICB7DQogICAgICAgIGludCBpbmRleCA9IHN0YXRpY19jYXN0PGludD4oKGNwdS5wdHIgLSBIZWFwU3RhcnRDcHUucHRyKSAvIERlc2NyaXB0b3JTaXplKTsNCiAgICAgICAgRnJlZUluZGljZXMucHVzaF9iYWNrKGluZGV4KTsNCiAgICB9DQp9DQo=
+#include "Renderer.hpp"
+#include "D3D12Hook.hpp"
+#include "core/frontend/manager/styles/Themes.hpp"
+#include "game/frontend/Menu.hpp"
+#include <backends/imgui_impl_dx12.h>
+#include <backends/imgui_impl_win32.h>
+#include <imgui.h>
+
+extern IMGUI_IMPL_API LRESULT ImGui_ImplWin32_WndProcHandler(HWND, UINT, WPARAM, LPARAM);
+
+namespace YimMenu
+{
+    void Renderer::InitImpl()
+    {
+        D3D12Hook::OnPresent([this] {
+            if (!m_Initialized)
+            {
+                if (!InitInternal())
+                    return;
+            }
+
+            Render();
+        });
+
+        D3D12Hook::OnResizeBuffers([this] {
+            Resize();
+        });
+
+        D3D12Hook::OnDeviceReset([this] {
+			Destroy();
+        });
+    }
+
+    bool Renderer::InitInternal()
+    {
+        auto swapChain = D3D12Hook::GetSwapChain();
+        auto queue = D3D12Hook::GetCommandQueue();
+        auto window = D3D12Hook::GetWindow();
+        if (!swapChain || !queue || !window)
+        {
+			//LOGF(FATAL, "Invalid D3D12Hook data.");
+            return false;
+        }
+
+        DXGI_SWAP_CHAIN_DESC desc{};
+        ComPtr<ID3D12Device> device{};
+        if (FAILED(swapChain->GetDesc(&desc)) || FAILED(swapChain->GetDevice(IID_PPV_ARGS(&device))))
+            return false;
+
+        UINT bufferCount = desc.BufferCount > 0 ? desc.BufferCount : 3;
+
+        m_Device = device;
+        m_Queue = queue;
+        m_RtvFormat = desc.BufferDesc.Format;
+
+        if (!CreateDeviceObjects(device.Get(), bufferCount))
+        {
+            LOGF(FATAL, "Failed to create device objects.");
+            ReleaseDeviceObjects();
+            return false;
+        }
+
+        CreateRenderTargets(swapChain);
+
+        ImGui::CreateContext();
+
+        ImGuiIO& io = ImGui::GetIO();
+        io.ConfigFlags |= ImGuiConfigFlags_NavEnableKeyboard;
+        ImGui::StyleColorsDark();
+
+        ImGui_ImplWin32_Init(window);
+
+        ImGui_ImplDX12_InitInfo initInfo{};
+        initInfo.Device = device.Get();
+        initInfo.CommandQueue = queue;
+        initInfo.NumFramesInFlight = static_cast<int>(bufferCount);
+        initInfo.RTVFormat = m_RtvFormat != DXGI_FORMAT_UNKNOWN ? m_RtvFormat : DXGI_FORMAT_R8G8B8A8_UNORM;
+        initInfo.DSVFormat = DXGI_FORMAT_UNKNOWN;
+        initInfo.SrvDescriptorHeap = m_SrvHeap.Get();
+        initInfo.UserData = &m_SrvAllocator;
+        initInfo.SrvDescriptorAllocFn = [](ImGui_ImplDX12_InitInfo* info, D3D12_CPU_DESCRIPTOR_HANDLE* outCpu, D3D12_GPU_DESCRIPTOR_HANDLE* outGpu) {
+            static_cast<SrvHeapAllocator*>(info->UserData)->Alloc(outCpu, outGpu);
+        };
+        initInfo.SrvDescriptorFreeFn = [](ImGui_ImplDX12_InitInfo* info, D3D12_CPU_DESCRIPTOR_HANDLE cpu, D3D12_GPU_DESCRIPTOR_HANDLE gpu) {
+            static_cast<SrvHeapAllocator*>(info->UserData)->Free(cpu, gpu);
+        };
+
+        if (!ImGui_ImplDX12_Init(&initInfo))
+        {
+            LOGF(FATAL, "ImGui_ImplDX12_Init failed.");
+
+            ImGui_ImplWin32_Shutdown();
+            ImGui::DestroyContext();
+
+            ReleaseRenderTargets();
+            ReleaseDeviceObjects();
+            return false;
+        }
+
+        Menu::SetupFonts();
+        SetupStyle();
+        GUI::ToggleMouse();
+
+        {
+            std::scoped_lock lock{m_WndProcMutex};
+            m_Initialized = true;
+        }
+
+        LOGF(INFO, "Renderer initialized.");
+        return true;
+    }
+
+    void Renderer::DestroyImpl()
+    {
+        if (m_Initialized || m_DeviceObjectsValid)
+        {
+            bool wasInitialized = m_Initialized;
+
+            // waits for the GPU on our own queue before anything below is freed
+            ReleaseRenderTargets();
+
+            {
+                std::scoped_lock lock{m_WndProcMutex};
+
+                m_Initialized = false;
+
+                if (wasInitialized)
+                {
+                    ImGui_ImplDX12_Shutdown();
+                    ImGui_ImplWin32_Shutdown();
+                    ImGui::DestroyContext();
+                }
+            }
+
+            ReleaseDeviceObjects();
+        }
+    }
+
+    void Renderer::Render()
+    {
+        auto swapChain = D3D12Hook::GetSwapChain();
+        if (!swapChain || !m_Queue || !m_Device)
+            return;
+
+        if (FAILED(m_Device->GetDeviceRemovedReason()))
+            return;
+
+        if (!m_SafeToRender)
+            return;
+
+        const UINT index = swapChain->GetCurrentBackBufferIndex();
+        if (index >= m_FrameContexts.size() || index >= m_BackBuffers.size() || index >= m_RtvHandles.size())
+            return;
+
+        // if a resize happened, our cached backbuffer resources are stale, refresh them
+        {
+            ComPtr<ID3D12Resource> currentAtIndex{};
+            if (m_BackBuffers[index] == nullptr || (SUCCEEDED(swapChain->GetBuffer(index, IID_PPV_ARGS(&currentAtIndex))) && currentAtIndex.Get() != m_BackBuffers[index].Get()))
+                CreateRenderTargets(swapChain);
+        }
+
+        if (!m_BackBuffers[index])
+            return;
+
+        if (m_FontsUpdated)
+        {
+            WaitForGpu(2000);
+            ImGui_ImplDX12_InvalidateDeviceObjects();
+            ImGui_ImplDX12_CreateDeviceObjects();
+            m_FontsUpdated = false;
+        }
+
+        auto& frame = m_FrameContexts[index];
+
+        // wait for the GPU to be done with this frame context's allocator before reusing it
+        if (m_Fence->GetCompletedValue() < frame.FenceValue)
+        {
+            if (FAILED(m_Fence->SetEventOnCompletion(frame.FenceValue, m_FenceEvent)) || WaitForSingleObject(m_FenceEvent, 5000) != WAIT_OBJECT_0)
+                return;
+        }
+
+        if (FAILED(frame.Allocator->Reset()))
+            return;
+
+        if (FAILED(m_CommandList->Reset(frame.Allocator.Get(), nullptr)))
+            return;
+
+        D3D12_RESOURCE_BARRIER toRt{};
+        toRt.Type = D3D12_RESOURCE_BARRIER_TYPE_TRANSITION;
+        toRt.Transition.pResource = m_BackBuffers[index].Get();
+        toRt.Transition.StateBefore = D3D12_RESOURCE_STATE_PRESENT;
+        toRt.Transition.StateAfter = D3D12_RESOURCE_STATE_RENDER_TARGET;
+        toRt.Transition.Subresource = D3D12_RESOURCE_BARRIER_ALL_SUBRESOURCES;
+        m_CommandList->ResourceBarrier(1, &toRt);
+
+        m_CommandList->OMSetRenderTargets(1, &m_RtvHandles[index], FALSE, nullptr);
+        ID3D12DescriptorHeap* heaps[] = {m_SrvHeap.Get()};
+        m_CommandList->SetDescriptorHeaps(1, heaps);
+
+		GUI::ToggleMouse();
+        ImGui_ImplDX12_NewFrame();
+        ImGui_ImplWin32_NewFrame();
+        ImGui::NewFrame();
+
+        for (const auto& callback : m_RendererCallbacks | std::views::values)
+            callback();
+
+        ImGui::Render();
+
+        ImGui_ImplDX12_RenderDrawData(ImGui::GetDrawData(), m_CommandList.Get());
+
+        D3D12_RESOURCE_BARRIER toPresent{};
+        toPresent.Type = D3D12_RESOURCE_BARRIER_TYPE_TRANSITION;
+        toPresent.Transition.pResource = m_BackBuffers[index].Get();
+        toPresent.Transition.StateBefore = D3D12_RESOURCE_STATE_RENDER_TARGET;
+        toPresent.Transition.StateAfter = D3D12_RESOURCE_STATE_PRESENT;
+        toPresent.Transition.Subresource = D3D12_RESOURCE_BARRIER_ALL_SUBRESOURCES;
+        m_CommandList->ResourceBarrier(1, &toPresent);
+
+        // never submit a list that failed to record
+        if (FAILED(m_CommandList->Close()))
+            return;
+
+        ID3D12CommandList* lists[] = {m_CommandList.Get()};
+        m_Queue->ExecuteCommandLists(1, lists);
+
+        const UINT64 value = m_FenceValue + 1;
+        if (SUCCEEDED(m_Queue->Signal(m_Fence.Get(), value)))
+        {
+            m_FenceValue = value;
+            frame.FenceValue = value;
+        }
+    }
+
+    void Renderer::Resize()
+    {
+        if (!m_Initialized)
+            return;
+
+        ReleaseRenderTargets();
+    }
+
+    bool Renderer::CreateDeviceObjects(ID3D12Device* device, UINT bufferCount)
+    {
+        m_BufferCount = bufferCount;
+
+        D3D12_DESCRIPTOR_HEAP_DESC rtvDesc{};
+        rtvDesc.Type = D3D12_DESCRIPTOR_HEAP_TYPE_RTV;
+        rtvDesc.NumDescriptors = bufferCount;
+        rtvDesc.Flags = D3D12_DESCRIPTOR_HEAP_FLAG_NONE;
+
+        if (FAILED(device->CreateDescriptorHeap(&rtvDesc, IID_PPV_ARGS(&m_RtvHeap))))
+            return false;
+
+        D3D12_DESCRIPTOR_HEAP_DESC srvDesc{};
+        srvDesc.Type = D3D12_DESCRIPTOR_HEAP_TYPE_CBV_SRV_UAV;
+        srvDesc.NumDescriptors = 64;
+        srvDesc.Flags = D3D12_DESCRIPTOR_HEAP_FLAG_SHADER_VISIBLE;
+
+        if (FAILED(device->CreateDescriptorHeap(&srvDesc, IID_PPV_ARGS(&m_SrvHeap))))
+            return false;
+
+        m_SrvAllocator.Init(device, m_SrvHeap.Get());
+
+        auto rtvIncrement = device->GetDescriptorHandleIncrementSize(D3D12_DESCRIPTOR_HEAP_TYPE_RTV);
+        auto rtvStart = m_RtvHeap->GetCPUDescriptorHandleForHeapStart();
+
+        m_FrameContexts.clear();
+        m_RtvHandles.clear();
+        m_BackBuffers.clear();
+        m_FrameContexts.resize(bufferCount);
+        m_RtvHandles.resize(bufferCount);
+        m_BackBuffers.resize(bufferCount);
+
+        for (UINT i = 0; i < bufferCount; i++)
+        {
+            if (FAILED(device->CreateCommandAllocator(D3D12_COMMAND_LIST_TYPE_DIRECT, IID_PPV_ARGS(&m_FrameContexts[i].Allocator))))
+                return false;
+
+            m_RtvHandles[i] = {rtvStart.ptr + static_cast<SIZE_T>(i) * rtvIncrement};
+        }
+
+        if (FAILED(device->CreateCommandList(0, D3D12_COMMAND_LIST_TYPE_DIRECT, m_FrameContexts[0].Allocator.Get(), nullptr, IID_PPV_ARGS(&m_CommandList))))
+            return false;
+
+        m_CommandList->Close();
+
+        if (FAILED(device->CreateFence(0, D3D12_FENCE_FLAG_NONE, IID_PPV_ARGS(&m_Fence))))
+            return false;
+
+        m_FenceValue = 0;
+        m_FenceEvent = CreateEventA(nullptr, FALSE, FALSE, nullptr);
+        if (!m_FenceEvent)
+            return false;
+
+        m_DeviceObjectsValid = true;
+        return true;
+    }
+
+    void Renderer::ReleaseDeviceObjects()
+    {
+        if (m_FenceEvent)
+        {
+            CloseHandle(m_FenceEvent);
+            m_FenceEvent = nullptr;
+        }
+
+        m_FrameContexts.clear();
+        m_BackBuffers.clear();
+        m_RtvHandles.clear();
+        m_CommandList.Reset();
+        m_Fence.Reset();
+        m_RtvHeap.Reset();
+        m_SrvHeap.Reset();
+        m_Queue.Reset();
+        m_Device.Reset();
+
+        m_FenceValue = 0;
+        m_BufferCount = 0;
+        m_DeviceObjectsValid = false;
+    }
+
+    void Renderer::CreateRenderTargets(IDXGISwapChain3* swapChain)
+    {
+        ComPtr<ID3D12Device> owningDevice{};
+        if (FAILED(swapChain->GetDevice(IID_PPV_ARGS(&owningDevice))))
+            return;
+
+        for (UINT i = 0; i < m_BufferCount && i < m_BackBuffers.size(); ++i)
+        {
+            if (FAILED(swapChain->GetBuffer(i, IID_PPV_ARGS(&m_BackBuffers[i]))))
+                continue;
+
+            owningDevice->CreateRenderTargetView(m_BackBuffers[i].Get(), nullptr, m_RtvHandles[i]);
+        }
+    }
+
+    void Renderer::WaitForGpu(DWORD timeoutMs)
+    {
+        if (!m_Fence || !m_FenceEvent || !m_Queue)
+            return;
+
+        const UINT64 value = m_FenceValue + 1;
+        if (FAILED(m_Queue->Signal(m_Fence.Get(), value)))
+            return;
+
+        m_FenceValue = value;
+
+        if (m_Fence->GetCompletedValue() < value)
+        {
+            if (SUCCEEDED(m_Fence->SetEventOnCompletion(value, m_FenceEvent)))
+                WaitForSingleObject(m_FenceEvent, timeoutMs);
+        }
+    }
+
+    void Renderer::ReleaseRenderTargets()
+    {
+        WaitForGpu(2000);
+
+        for (auto& bb : m_BackBuffers)
+            bb.Reset();
+    }
+
+    void Renderer::WndProc(HWND hwnd, UINT msg, WPARAM wparam, LPARAM lparam)
+    {
+        std::scoped_lock lock{GetInstance().m_WndProcMutex};
+
+        if (!GetInstance().m_Initialized)
+            return;
+
+        for (const auto& callback : GetInstance().m_WindowProcedureCallbacks)
+            callback(hwnd, msg, wparam, lparam);
+
+        ImGui_ImplWin32_WndProcHandler(hwnd, msg, wparam, lparam);
+    }
+
+    void Renderer::SrvHeapAllocator::Init(ID3D12Device* device, ID3D12DescriptorHeap* srvHeap)
+    {
+        DescriptorSize = device->GetDescriptorHandleIncrementSize(D3D12_DESCRIPTOR_HEAP_TYPE_CBV_SRV_UAV);
+        HeapStartCpu = srvHeap->GetCPUDescriptorHandleForHeapStart();
+        HeapStartGpu = srvHeap->GetGPUDescriptorHandleForHeapStart();
+
+        FreeIndices.clear();
+        FreeIndices.reserve(64);
+        for (int i = 64 - 1; i >= 0; --i)
+            FreeIndices.push_back(i);
+    }
+
+    void Renderer::SrvHeapAllocator::Alloc(D3D12_CPU_DESCRIPTOR_HANDLE* outCpu, D3D12_GPU_DESCRIPTOR_HANDLE* outGpu)
+    {
+        if (FreeIndices.empty())
+        {
+            LOGF(FATAL, "SRV heap exhausted.");
+            *outCpu = HeapStartCpu;
+            *outGpu = HeapStartGpu;
+            return;
+        }
+
+        int index = FreeIndices.back();
+        FreeIndices.pop_back();
+
+        outCpu->ptr = HeapStartCpu.ptr + static_cast<SIZE_T>(index) * DescriptorSize;
+        outGpu->ptr = HeapStartGpu.ptr + static_cast<UINT64>(index) * DescriptorSize;
+    }
+
+    void Renderer::SrvHeapAllocator::Free(D3D12_CPU_DESCRIPTOR_HANDLE cpu, D3D12_GPU_DESCRIPTOR_HANDLE gpu)
+    {
+        int index = static_cast<int>((cpu.ptr - HeapStartCpu.ptr) / DescriptorSize);
+        FreeIndices.push_back(index);
+    }
+}

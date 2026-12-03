@@ -1,1 +1,89 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL3V0aWwvTWF0aC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKI2luY2x1ZGUgImdhbWUvZnJvbnRlbmQvR1VJLmhwcCIKI2luY2x1ZGUgInR5cGVzL3BhZC9Db250cm9sbGVySW5wdXRzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBSYXBpZEZpcmUgOiBwdWJsaWMgTG9vcGVkQ29tbWFuZAoJewoJCXVzaW5nIExvb3BlZENvbW1hbmQ6Okxvb3BlZENvbW1hbmQ7CgoJCWNvbnN0IHN0ZDo6c2l6ZV90IG1fVGlja1JhdGUgPSA1dTsKCQlzdGQ6OnNpemVfdCBtX0N1cnJlbnRUaWNrID0gMDsKCgkJYm9vbCBDYW5TaG9vdCgpCgkJewoJCQlib29sIHJlc3VsdCA9IChtX0N1cnJlbnRUaWNrID09IDApOwoJCQltX0N1cnJlbnRUaWNrID0gKG1fQ3VycmVudFRpY2sgKyAxKSAlIG1fVGlja1JhdGU7CgkJCXJldHVybiByZXN1bHQ7CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCWlmICghSFVEOjpJU19QQVVTRV9NRU5VX0FDVElWRSgpICYmICFHVUk6OklzT3BlbigpICYmIFNlbGY6OkdldFBlZCgpICYmICFTZWxmOjpHZXRQZWQoKS5Jc0RlYWQoKSkKCQkJewoJCQkJaWYgKFBBRDo6SVNfRElTQUJMRURfQ09OVFJPTF9QUkVTU0VEKDAsIChpbnQpQ29udHJvbGxlcklucHV0czo6SU5QVVRfQVRUQUNLKSAmJiBDYW5TaG9vdCgpKQoJCQkJewoJCQkJCWNvbnN0IGF1dG8gd2VhcG9uX2VudGl0eSA9IFdFQVBPTjo6R0VUX0NVUlJFTlRfUEVEX1dFQVBPTl9FTlRJVFlfSU5ERVgoU2VsZjo6R2V0UGVkKCkuR2V0SGFuZGxlKCksIDApOwoJCQkJCWlmICghd2VhcG9uX2VudGl0eSkKCQkJCQkJcmV0dXJuOwoKCQkJCQlWZWN0b3IzIGRpbV9taW47CgkJCQkJVmVjdG9yMyBkaW1fbWF4OwoJCQkJCU1JU0M6OkdFVF9NT0RFTF9ESU1FTlNJT05TKEVOVElUWTo6R0VUX0VOVElUWV9NT0RFTCh3ZWFwb25fZW50aXR5KSwgJmRpbV9taW4sICZkaW1fbWF4KTsKCgkJCQkJY29uc3QgYXV0byBkaW1lbnNpb25zID0gKGRpbV9tYXggLSBkaW1fbWluKSAqIDAuNWY7CgkJCQkJY29uc3QgYXV0byB3ZWFwb25fcG9zaXRpb24gPQoJCQkJCSAgICBFTlRJVFk6OkdFVF9PRkZTRVRfRlJPTV9FTlRJVFlfSU5fV09STERfQ09PUkRTKHdlYXBvbl9lbnRpdHksIGRpbWVuc2lvbnMueCwgMCwgZGltZW5zaW9ucy56ICogMC4zZik7CgoJCQkJCWF1dG8gY2FtZXJhX2RpcmVjdGlvbiA9IE1hdGg6OlJvdGF0aW9uVG9EaXJlY3Rpb24oQ0FNRVJBOjpHRVRfR0FNRVBMQVlfQ0FNX1JPVCgwKSk7CgkJCQkJYXV0byBjYW1lcmFfcG9zaXRpb24gPSBDQU1FUkE6OkdFVF9HQU1FUExBWV9DQU1fQ09PUkQoKSArIGNhbWVyYV9kaXJlY3Rpb247CgoJCQkJCVZlY3RvcjMgZW5kID0gY2FtZXJhX3Bvc2l0aW9uICsgY2FtZXJhX2RpcmVjdGlvbiAqIDIwMDAuMDsKCgkJCQkJY29uc3QgYXV0byByYXljYXN0X2hhbmRsZSA9CgkJCQkJICAgIFNIQVBFVEVTVDo6U1RBUlRfRVhQRU5TSVZFX1NZTkNIUk9OT1VTX1NIQVBFX1RFU1RfTE9TX1BST0JFKGNhbWVyYV9wb3NpdGlvbi54LAoJCQkJCSAgICAgICAgY2FtZXJhX3Bvc2l0aW9uLnksCgkJCQkJICAgICAgICBjYW1lcmFfcG9zaXRpb24ueiwKCQkJCQkgICAgICAgIGVuZC54LAoJCQkJCSAgICAgICAgZW5kLnksCgkJCQkJICAgICAgICBlbmQueiwKCQkJCQkgICAgICAgIC0xLAoJCQkJCSAgICAgICAgMCwKCQkJCQkgICAgICAgIDcpOwoJCQkJCUJPT0wgZGlkX3JheWNhc3RfaGl0e0ZBTFNFfTsKCQkJCQlWZWN0b3IzIHJheWNhc3RfaGl0X3Bvc2l0aW9ue307CgkJCQkJVmVjdG9yMyByYXljYXN0X3N1cmZhY2Vfbm9ybWFsX2hpdF9wb3NpdGlvbnt9OwoJCQkJCWludCByYXljYXN0X2hpdF9lbnRpdHl7fTsKCQkJCQlTSEFQRVRFU1Q6OkdFVF9TSEFQRV9URVNUX1JFU1VMVChyYXljYXN0X2hhbmRsZSwgJmRpZF9yYXljYXN0X2hpdCwgJnJheWNhc3RfaGl0X3Bvc2l0aW9uLCAmcmF5Y2FzdF9zdXJmYWNlX25vcm1hbF9oaXRfcG9zaXRpb24sICZyYXljYXN0X2hpdF9lbnRpdHkpOwoJCQkJCWlmIChkaWRfcmF5Y2FzdF9oaXQpCgkJCQkJewoJCQkJCQllbmQgPSByYXljYXN0X2hpdF9wb3NpdGlvbjsKCQkJCQl9CgoJCQkJCUhhc2ggd2VhcG9uX2hhc2ggPSBTZWxmOjpHZXRQZWQoKS5HZXRDdXJyZW50V2VhcG9uKCk7CgoJCQkJCU1JU0M6OlNIT09UX1NJTkdMRV9CVUxMRVRfQkVUV0VFTl9DT09SRFMoCgkJCQkJICAgIHdlYXBvbl9wb3NpdGlvbi54LAoJCQkJCSAgICB3ZWFwb25fcG9zaXRpb24ueSwKCQkJCQkgICAgd2VhcG9uX3Bvc2l0aW9uLnosCgkJCQkJICAgIGVuZC54LAoJCQkJCSAgICBlbmQueSwKCQkJCQkgICAgZW5kLnosCgkJCQkJICAgIFdFQVBPTjo6R0VUX1dFQVBPTl9EQU1BR0Uod2VhcG9uX2hhc2gsIDApLAoJCQkJCSAgICB0cnVlLAoJCQkJCSAgICB3ZWFwb25faGFzaCwKCQkJCQkgICAgU2VsZjo6R2V0UGVkKCkuR2V0SGFuZGxlKCksCgkJCQkJICAgIHRydWUsCgkJCQkJICAgIGZhbHNlLAoJCQkJCSAgICAtMS4wKTsKCQkJCX0KCQkJfQoJCX0KCX07CgoJc3RhdGljIFJhcGlkRmlyZSBfUmFwaWRGaXJleyJyYXBpZGZpcmUiLCAi5b+r6YCf5bCE5Ye7IiwgIuWkp+W5heaPkOWNh+atpuWZqOeahOWwhOmAnyJ9Owp9
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "core/util/Math.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/frontend/GUI.hpp"
+#include "types/pad/ControllerInputs.hpp"
+
+namespace YimMenu::Features
+{
+	class RapidFire : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		const std::size_t m_TickRate = 5u;
+		std::size_t m_CurrentTick = 0;
+
+		bool CanShoot()
+		{
+			bool result = (m_CurrentTick == 0);
+			m_CurrentTick = (m_CurrentTick + 1) % m_TickRate;
+			return result;
+		}
+
+		virtual void OnTick() override
+		{
+			if (!HUD::IS_PAUSE_MENU_ACTIVE() && !GUI::IsOpen() && Self::GetPed() && !Self::GetPed().IsDead())
+			{
+				if (PAD::IS_DISABLED_CONTROL_PRESSED(0, (int)ControllerInputs::INPUT_ATTACK) && CanShoot())
+				{
+					const auto weapon_entity = WEAPON::GET_CURRENT_PED_WEAPON_ENTITY_INDEX(Self::GetPed().GetHandle(), 0);
+					if (!weapon_entity)
+						return;
+
+					Vector3 dim_min;
+					Vector3 dim_max;
+					MISC::GET_MODEL_DIMENSIONS(ENTITY::GET_ENTITY_MODEL(weapon_entity), &dim_min, &dim_max);
+
+					const auto dimensions = (dim_max - dim_min) * 0.5f;
+					const auto weapon_position =
+					    ENTITY::GET_OFFSET_FROM_ENTITY_IN_WORLD_COORDS(weapon_entity, dimensions.x, 0, dimensions.z * 0.3f);
+
+					auto camera_direction = Math::RotationToDirection(CAMERA::GET_GAMEPLAY_CAM_ROT(0));
+					auto camera_position = CAMERA::GET_GAMEPLAY_CAM_COORD() + camera_direction;
+
+					Vector3 end = camera_position + camera_direction * 2000.0;
+
+					const auto raycast_handle =
+					    SHAPETEST::START_EXPENSIVE_SYNCHRONOUS_SHAPE_TEST_LOS_PROBE(camera_position.x,
+					        camera_position.y,
+					        camera_position.z,
+					        end.x,
+					        end.y,
+					        end.z,
+					        -1,
+					        0,
+					        7);
+					BOOL did_raycast_hit{FALSE};
+					Vector3 raycast_hit_position{};
+					Vector3 raycast_surface_normal_hit_position{};
+					int raycast_hit_entity{};
+					SHAPETEST::GET_SHAPE_TEST_RESULT(raycast_handle, &did_raycast_hit, &raycast_hit_position, &raycast_surface_normal_hit_position, &raycast_hit_entity);
+					if (did_raycast_hit)
+					{
+						end = raycast_hit_position;
+					}
+
+					Hash weapon_hash = Self::GetPed().GetCurrentWeapon();
+
+					MISC::SHOOT_SINGLE_BULLET_BETWEEN_COORDS(
+					    weapon_position.x,
+					    weapon_position.y,
+					    weapon_position.z,
+					    end.x,
+					    end.y,
+					    end.z,
+					    WEAPON::GET_WEAPON_DAMAGE(weapon_hash, 0),
+					    true,
+					    weapon_hash,
+					    Self::GetPed().GetHandle(),
+					    true,
+					    false,
+					    -1.0);
+				}
+			}
+		}
+	};
+
+	static RapidFire _RapidFire{"rapidfire", "快速射击", "大幅提升武器的射速"};
+}

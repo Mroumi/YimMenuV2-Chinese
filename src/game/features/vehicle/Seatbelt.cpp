@@ -1,1 +1,35 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKI2luY2x1ZGUgImdhbWUvYmFja2VuZC9TZWxmLmhwcCIKI2luY2x1ZGUgInR5cGVzL3BlZC9QZWRDb25maWdGbGFnLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBTZWF0YmVsdCA6IHB1YmxpYyBMb29wZWRDb21tYW5kCgl7CgkJdXNpbmcgTG9vcGVkQ29tbWFuZDo6TG9vcGVkQ29tbWFuZDsKCgkJc3RhdGljIGNvbnN0ZXhwciBpbnQgVkVISUNMRV9LTk9DS19PRkZfTkVWRVIgPSAxOwoJCXN0YXRpYyBjb25zdGV4cHIgaW50IFZFSElDTEVfS05PQ0tfT0ZGX0RFRkFVTFQgPSAwOwoKCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCWlmIChhdXRvIHBlZCA9IFNlbGY6OkdldFBlZCgpKQoJCQl7CgkJCQlwZWQuU2V0Q29uZmlnRmxhZyhQZWRDb25maWdGbGFnOjpXaWxsRmx5VGhyb3VnaFdpbmRzY3JlZW4sIGZhbHNlKTsKCQkJCVBFRDo6U0VUX1BFRF9DQU5fQkVfS05PQ0tFRF9PRkZfVkVISUNMRShTZWxmOjpHZXRQZWQoKS5HZXRIYW5kbGUoKSwgVkVISUNMRV9LTk9DS19PRkZfTkVWRVIpOwoJCQl9CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25EaXNhYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCWlmIChhdXRvIHBlZCA9IFNlbGY6OkdldFBlZCgpKQoJCQl7CgkJCQlwZWQuU2V0Q29uZmlnRmxhZyhQZWRDb25maWdGbGFnOjpXaWxsRmx5VGhyb3VnaFdpbmRzY3JlZW4sIHRydWUpOwoJCQkJUEVEOjpTRVRfUEVEX0NBTl9CRV9LTk9DS0VEX09GRl9WRUhJQ0xFKFNlbGY6OkdldFBlZCgpLkdldEhhbmRsZSgpLCBWRUhJQ0xFX0tOT0NLX09GRl9ERUZBVUxUKTsKCQkJfQoJCX0KCX07CgoJc3RhdGljIFNlYXRiZWx0IF9TZWF0YmVsdHsic2VhdGJlbHQiLCAi5a6J5YWo5bimIiwgIumYsuatouS9oOS7jui9veWFt+S4reaRlOWHuuOAgiJ9Owp9Ow==
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/backend/Self.hpp"
+#include "types/ped/PedConfigFlag.hpp"
+
+namespace YimMenu::Features
+{
+	class Seatbelt : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		static constexpr int VEHICLE_KNOCK_OFF_NEVER = 1;
+		static constexpr int VEHICLE_KNOCK_OFF_DEFAULT = 0;
+
+		virtual void OnTick() override
+		{
+			if (auto ped = Self::GetPed())
+			{
+				ped.SetConfigFlag(PedConfigFlag::WillFlyThroughWindscreen, false);
+				PED::SET_PED_CAN_BE_KNOCKED_OFF_VEHICLE(Self::GetPed().GetHandle(), VEHICLE_KNOCK_OFF_NEVER);
+			}
+		}
+
+		virtual void OnDisable() override
+		{
+			if (auto ped = Self::GetPed())
+			{
+				ped.SetConfigFlag(PedConfigFlag::WillFlyThroughWindscreen, true);
+				PED::SET_PED_CAN_BE_KNOCKED_OFF_VEHICLE(Self::GetPed().GetHandle(), VEHICLE_KNOCK_OFF_DEFAULT);
+			}
+		}
+	};
+
+	static Seatbelt _Seatbelt{"seatbelt", "安全带", "防止你从载具中摔出。"};
+};

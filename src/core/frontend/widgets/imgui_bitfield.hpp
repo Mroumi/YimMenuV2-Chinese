@@ -1,1 +1,72 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSBJbUd1aQ0Kew0KCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJYm9vbCBCaXRmaWVsZChjb25zdCBjaGFyKiBuYW1lLCBUKiBwYXJhbSkNCgl7DQoJCWJvb2wgcmV0ID0gZmFsc2U7DQoJCUltR3VpRGF0YVR5cGUgdHlwZTsNCgkJc2l6ZV90IHNpemUgPSBzaXplb2YoVCk7DQoJCXN0ZDo6c3RyaW5nIGZvcm1hdDsNCgkJaWYgKHNpemUgPT0gMSkNCgkJew0KCQkJdHlwZSA9IEltR3VpRGF0YVR5cGVfVTg7DQoJCQlmb3JtYXQgPSAiJTAyWCI7DQoJCX0NCgkJaWYgKHNpemUgPT0gMikNCgkJew0KCQkJdHlwZSA9IEltR3VpRGF0YVR5cGVfVTE2Ow0KCQkJZm9ybWF0ID0gIiUwNFgiOw0KCQl9DQoJCWlmIChzaXplID09IDQpDQoJCXsNCgkJCXR5cGUgPSBJbUd1aURhdGFUeXBlX1UzMjsNCgkJCWZvcm1hdCA9ICIlMDhYIjsNCgkJfQ0KCQlpZiAoc2l6ZSA9PSA4KQ0KCQl7DQoJCQl0eXBlID0gSW1HdWlEYXRhVHlwZV9VNjQ7DQoJCQlmb3JtYXQgPSAiJXAiOw0KCQl9DQoNCgkJaWYgKEltR3VpOjpJbnB1dFNjYWxhcihuYW1lLCB0eXBlLCBwYXJhbSwgTlVMTCwgTlVMTCwgZm9ybWF0LmNfc3RyKCksIEltR3VpSW5wdXRUZXh0RmxhZ3NfQ2hhcnNIZXhhZGVjaW1hbCkpDQoJCQlyZXQgPSB0cnVlOw0KCQlzaXplX3QgYml0cyA9IChzaXplICogOCkgLSAxVUxMOw0KCQlmb3IgKHNpemVfdCBpID0gYml0czsgaSA8IFNJWkVfTUFYOyBpLS0pDQoJCXsNCgkJCWlmIChpICUgNCA9PSAwKQ0KCQkJCUltR3VpOjpCZWdpbkdyb3VwKCk7DQoJCQlpZiAoKnBhcmFtICYgKDFVTEwgPDwgaSkpDQoJCQl7DQoJCQkJSW1HdWk6OlB1c2hTdHlsZUNvbG9yKEltR3VpQ29sX0J1dHRvbiwgSU1fQ09MMzJfQkxBQ0tfVFJBTlMpOw0KCQkJCUltR3VpOjpQdXNoU3R5bGVDb2xvcihJbUd1aUNvbF9UZXh0LCBJTV9DT0wzMig0MSwgMTM0LCAyMDQsIDI1NSkpOw0KCQkJCWlmIChJbUd1aTo6QnV0dG9uKHN0ZDo6Zm9ybWF0KCIxIyN7fXt9IiwgbmFtZSwgaSkuY19zdHIoKSwgSW1WZWMyKDI1LCAwKSkpDQoJCQkJew0KCQkJCQlyZXQgPSB0cnVlOw0KCQkJCQkqcGFyYW0gXj0gKDFVTEwgPDwgaSk7DQoJCQkJfQ0KCQkJCUltR3VpOjpQb3BTdHlsZUNvbG9yKDIpOw0KCQkJfQ0KCQkJZWxzZQ0KCQkJew0KCQkJCUltR3VpOjpQdXNoU3R5bGVDb2xvcihJbUd1aUNvbF9CdXR0b24sIElNX0NPTDMyX0JMQUNLX1RSQU5TKTsNCgkJCQlpZiAoSW1HdWk6OkJ1dHRvbihzdGQ6OmZvcm1hdCgiMCMje317fSIsIG5hbWUsIGkpLmNfc3RyKCksIEltVmVjMigyNSwgMCkpKQ0KCQkJCXsNCgkJCQkJcmV0ID0gdHJ1ZTsNCgkJCQkJKnBhcmFtIF49ICgxVUxMIDw8IGkpOw0KCQkJCX0NCgkJCQlJbUd1aTo6UG9wU3R5bGVDb2xvcigpOw0KCQkJfQ0KCQkJaWYgKGkgJSA0ID09IDApDQoJCQl7DQoJCQkJSW1HdWk6OlRleHQoIiVsbGQiLCBpKTsNCgkJCQlJbUd1aTo6RW5kR3JvdXAoKTsNCgkJCX0NCgkJCWlmIChpICUgMTYgIT0gMCkNCgkJCQlJbUd1aTo6U2FtZUxpbmUoKTsNCgkJfQ0KDQoJCXJldHVybiByZXQ7DQoJfQ0KfQ==
+#pragma once
+
+namespace ImGui
+{
+	template<typename T>
+	bool Bitfield(const char* name, T* param)
+	{
+		bool ret = false;
+		ImGuiDataType type;
+		size_t size = sizeof(T);
+		std::string format;
+		if (size == 1)
+		{
+			type = ImGuiDataType_U8;
+			format = "%02X";
+		}
+		if (size == 2)
+		{
+			type = ImGuiDataType_U16;
+			format = "%04X";
+		}
+		if (size == 4)
+		{
+			type = ImGuiDataType_U32;
+			format = "%08X";
+		}
+		if (size == 8)
+		{
+			type = ImGuiDataType_U64;
+			format = "%p";
+		}
+
+		if (ImGui::InputScalar(name, type, param, NULL, NULL, format.c_str(), ImGuiInputTextFlags_CharsHexadecimal))
+			ret = true;
+		size_t bits = (size * 8) - 1ULL;
+		for (size_t i = bits; i < SIZE_MAX; i--)
+		{
+			if (i % 4 == 0)
+				ImGui::BeginGroup();
+			if (*param & (1ULL << i))
+			{
+				ImGui::PushStyleColor(ImGuiCol_Button, IM_COL32_BLACK_TRANS);
+				ImGui::PushStyleColor(ImGuiCol_Text, IM_COL32(41, 134, 204, 255));
+				if (ImGui::Button(std::format("1##{}{}", name, i).c_str(), ImVec2(25, 0)))
+				{
+					ret = true;
+					*param ^= (1ULL << i);
+				}
+				ImGui::PopStyleColor(2);
+			}
+			else
+			{
+				ImGui::PushStyleColor(ImGuiCol_Button, IM_COL32_BLACK_TRANS);
+				if (ImGui::Button(std::format("0##{}{}", name, i).c_str(), ImVec2(25, 0)))
+				{
+					ret = true;
+					*param ^= (1ULL << i);
+				}
+				ImGui::PopStyleColor();
+			}
+			if (i % 4 == 0)
+			{
+				ImGui::Text("%lld", i);
+				ImGui::EndGroup();
+			}
+			if (i % 16 != 0)
+				ImGui::SameLine();
+		}
+
+		return ret;
+	}
+}

@@ -1,1 +1,14 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAic2NyaXB0SWQuaHBwIg0KDQpjbGFzcyBDR2FtZVNjcmlwdElkIDogcHVibGljIHJhZ2U6OnNjcmlwdElkDQp7DQpwdWJsaWM6DQoJdm9pZCBEZXNlcmlhbGl6ZShyYWdlOjpkYXRCaXRCdWZmZXImIGJ1ZmZlcik7DQoNCglzdGQ6OmludDMyX3QgbV9UaW1lc3RhbXA7ICAgIC8vIDB4MzANCglzdGQ6OmludDMyX3QgbV9Qb3NpdGlvbkhhc2g7IC8vIDB4MzQNCglzdGQ6OmludDMyX3QgbV9JbnN0YW5jZUlkOyAgIC8vIDB4MzgNCglzdGQ6OmludDMyX3QgbV9VbmlxdWVJZDsgICAgIC8vIDB4M0MNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDR2FtZVNjcmlwdElkKSA9PSAweDQwKTs=
+#pragma once
+#include "scriptId.hpp"
+
+class CGameScriptId : public rage::scriptId
+{
+public:
+	void Deserialize(rage::datBitBuffer& buffer);
+
+	std::int32_t m_Timestamp;    // 0x30
+	std::int32_t m_PositionHash; // 0x34
+	std::int32_t m_InstanceId;   // 0x38
+	std::int32_t m_UniqueId;     // 0x3C
+};
+static_assert(sizeof(CGameScriptId) == 0x40);

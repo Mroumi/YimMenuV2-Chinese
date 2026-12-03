@@ -1,1 +1,145 @@
-77u/I2luY2x1ZGUgImdhbWUvYmFja2VuZC9TZWxmLmhwcCIKI2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0xpc3RDb21tYW5kLmhwcCIKI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9TY3JpcHRFdmVudC5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJc3RhdGljIHN0ZDo6dmVjdG9yPHN0ZDo6cGFpcjxpbnQsIGNvbnN0IGNoYXIqPj4gZ19Qcm9wZXJ0aWVzID0gewoJICAgIHsxLCAiRWNsaXBzZSBUb3dlcnMsIEFwdCAzMSJ9LAoJICAgIHsyLCAiRWNsaXBzZSBUb3dlcnMsIEFwdCA5In0sCgkgICAgezMsICJFY2xpcHNlIFRvd2VycywgQXB0IDQwIn0sCgkgICAgezQsICJFY2xpcHNlIFRvd2VycywgQXB0IDUifSwKCSAgICB7NSwgIjMgQWx0YSBTdCwgQXB0IDEwIn0sCgkgICAgezYsICIzIEFsdGEgU3QsIEFwdCA1NyJ9LAoJICAgIHs3LCAiRGVsIFBlcnJvIEhlaWdodHMsIEFwdCAyMCJ9LAoJICAgIHs4LCAiMTE2MiBQb3dlciBTdCwgQXB0IDMifSwKCSAgICB7OSwgIjA2MDUgU3BhbmlzaCBBdmUsIEFwdCAxIn0sCgkgICAgezEwLCAiMDYwNCBMYXMgTGFndW5hcyBCbHZkLCBBcHQgNCJ9LAoJICAgIHsxMSwgIjAxODQgTWlsdG9uIFJkLCBBcHQgMTMifSwKCSAgICB7MTIsICJUaGUgUm95YWxlLCBBcHQgMTkifSwKCSAgICB7MTMsICIwNTA0IFMgTW8gTWlsdG9uIERyIn0sCgkgICAgezE0LCAiMDExNSBCYXkgQ2l0eSBBdmUsIEFwdCA0NSJ9LAoJICAgIHsxNSwgIjAzMjUgU291dGggUm9ja2ZvcmQgRHIifSwKCSAgICB7MTYsICJEcmVhbSBUb3dlciwgQXB0IDE1In0sCgkgICAgezE3LCAiMjE0MyBMYXMgTGFndW5hcyBCbHZkLCBBcHQgOSJ9LAoJICAgIHsxOCwgIjE1NjEgU2FuIFZpdGFzIFN0LCBBcHQgMiJ9LAoJICAgIHsxOSwgIjAxMTIgUyBSb2NrZm9yZCBEciwgQXB0IDEzIn0sCgkgICAgezIwLCAiMjA1NyBWZXNwdWNjaSBCbHZkLCBBcHQgMSJ9LAoJICAgIHsyMSwgIjAwNjkgQ291Z2FyIEF2ZSwgQXB0IDE5In0sCgkgICAgezIyLCAiMTIzNyBQcm9zcGVyaXR5IFN0LCBBcHQgMjEifSwKCSAgICB7MjMsICIxMTE1IEJsdmQgRGVsIFBlcnJvLCBBcHQgMTgifSwKCSAgICB7MjQsICIwMTIwIE11cnJpZXRhIEhlaWdodHMifSwKCSAgICB7MjUsICJVbml0IDE0IFBvcHVsYXIgU3QifSwKCSAgICB7MjYsICJVbml0IDIgUG9wdWxhciBTdCJ9LAoJICAgIHsyNywgIjMzMSBTdXBwbHkgU3QifSwKCSAgICB7MjgsICJVbml0IDEgT2x5bXBpYyBGd3kifSwKCSAgICB7MjksICIwNzU0IFJveSBMb3dlbnN0ZWluIEJsdmQifSwKCSAgICB7MzAsICIxMiBMaXR0bGUgQmlnaG9ybiBBdmUifSwKCSAgICB7MzEsICJVbml0IDEyNCBQb3B1bGFyIFN0In0sCgkgICAgezMyLCAiMDU1MiBSb3kgTG93ZW5zdGVpbiBCbHZkIn0sCgkgICAgezMzLCAiMDQzMiBEYXZpcyBBdmUifSwKCSAgICB7MzQsICJEZWwgUGVycm8gSGVpZ2h0cywgQXB0IDcifSwKCSAgICB7MzUsICJXZWF6ZWwgUGxhemEsIEFwdCAxMDEifSwKCSAgICB7MzYsICJXZWF6ZWwgUGxhemEsIEFwdCA3MCJ9LAoJICAgIHszNywgIldlYXplbCBQbGF6YSwgQXB0IDI2In0sCgkgICAgezM4LCAiNCBJbnRlZ3JpdHkgV2F5LCBBcHQgMzAifSwKCSAgICB7MzksICI0IEludGVncml0eSBXYXksIEFwdCAzNSJ9LAoJICAgIHs0MCwgIlJpY2hhcmRzIE1hamVzdGljLCBBcHQgNCJ9LAoJICAgIHs0MSwgIlJpY2hhcmRzIE1hamVzdGljLCBBcHQgNTEifSwKCSAgICB7NDIsICJUaW5zZWwgVG93ZXJzLCBBcHQgNDUifSwKCSAgICB7NDMsICJUaW5zZWwgVG93ZXJzLCBBcHQgMjkifSwKCSAgICB7NDQsICIxNDIgUGFsZXRvIEJsdmQifSwKCSAgICB7NDUsICIxIFN0cmF3YmVycnkgQXZlIn0sCgkgICAgezQ2LCAiMTkzMiBHcmFwZXNlZWQgQXZlIn0sCgkgICAgezQ3LCAiMTkyMCBTZW5vcmEgV2F5In0sCgkgICAgezQ4LCAiMjAwMCBHcmVhdCBPY2VhbiBIaWdod2F5In0sCgkgICAgezQ5LCAiMTk3IFJvdXRlIDY4In0sCgkgICAgezUwLCAiODcwIFJvdXRlIDY4IEFwcHJvYWNoIn0sCgkgICAgezUxLCAiMTIwMCBSb3V0ZSA2OCJ9LAoJICAgIHs1MiwgIjg3NTQgUm91dGUgNjgifSwKCSAgICB7NTMsICIxOTA1IERhdmlzIEF2ZSJ9LAoJICAgIHs1NCwgIjE2MjMgU291dGggU2hhbWJsZXMgU3QifSwKCSAgICB7NTUsICI0NTMxIERyeSBEb2NrIFN0In0sCgkgICAgezU2LCAiMTMzNyBFeGNlcHRpb25hbGlzdHMgV2F5In0sCgkgICAgezU3LCAiVW5pdCA3NiBHcmVlbndpY2ggUGFya3dheSJ9LAoJICAgIHs1OCwgIkdhcmFnZSBJbm5vY2VuY2UgQmx2ZCJ9LAoJICAgIHs1OSwgIjYzNCBCbHZkIERlbCBQZXJybyJ9LAoJICAgIHs2MCwgIjA4OTcgTWlycm9yIFBhcmsgQmx2ZCJ9LAoJICAgIHs2MSwgIkVjbGlwc2UgVG93ZXJzLCBBcHQgMyJ9LAoJICAgIHs2MiwgIkRlbCBQZXJybyBIZWlnaHRzLCBBcHQgNCJ9LAoJICAgIHs2MywgIlJpY2hhcmRzIE1hamVzdGljLCBBcHQgMiJ9LAoJICAgIHs2NCwgIlRpbnNlbCBUb3dlcnMsIEFwdCA0MiJ9LAoJICAgIHs2NSwgIjQgSW50ZWdyaXR5IFdheSwgQXB0IDI4In0sCgkgICAgezY2LCAiNCBIYW5nbWFuIEF2ZSJ9LAoJICAgIHs2NywgIjEyIFN1c3RhbmNpYSBSZCJ9LAoJICAgIHs2OCwgIjQ1ODQgUHJvY29waW8gRHIifSwKCSAgICB7NjksICI0NDAxIFByb2NvcGlvIERyIn0sCgkgICAgezcwLCAiMDIzMiBQYWxldG8gQmx2ZCJ9LAoJICAgIHs3MSwgIjE0MCBaYW5jdWRvIEF2ZSJ9LAoJICAgIHs3MiwgIjE4OTMgR3JhcGVzZWVkIEF2ZSJ9LAoJICAgIHs3MywgIjM2NTUgV2lsZCBPYXRzIERyaXZlIn0sCgkgICAgezc0LCAiMjA0NCBOb3J0aCBDb25rZXIgQXZlbnVlIn0sCgkgICAgezc1LCAiMjg2OCBIaWxsY3Jlc3QgQXZlbnVlIn0sCgkgICAgezc2LCAiMjg2MiBIaWxsY3Jlc3QgQXZlbnVlIn0sCgkgICAgezc3LCAiMzY3NyBXaGlzcHltb3VuZCBEcml2ZSJ9LAoJICAgIHs3OCwgIjIxMTcgTWlsdG9uIFJvYWQifSwKCSAgICB7NzksICIyODY2IEhpbGxjcmVzdCBBdmVudWUifSwKCSAgICB7ODAsICIyODc0IEhpbGxjcmVzdCBBdmVudWUifSwKCSAgICB7ODEsICIyMTEzIE1hZCBXYXluZSBUaHVuZGVyIERyaXZlIn0sCgkgICAgezgyLCAiMjA0NSBOb3J0aCBDb25rZXIgQXZlbnVlIn0sCgkgICAgezgzLCAiRWNsaXBzZSBUb3dlcnMsIFBlbnRob3VzZSBTdWl0ZSAxIn0sCgkgICAgezg0LCAiRWNsaXBzZSBUb3dlcnMsIFBlbnRob3VzZSBTdWl0ZSAyIn0sCgkgICAgezg1LCAiRWNsaXBzZSBUb3dlcnMsIFBlbnRob3VzZSBTdWl0ZSAzIn0sCgkgICAgezg2LCAiUHJpdmF0ZSBZYWNodCJ9LAoJICAgIHs4NywgIkxvbWJhbmsgV2VzdCJ9LAoJICAgIHs4OCwgIk1hemUgQmFuayBXZXN0In0sCgkgICAgezg5LCAiQXJjYWRpdXMgQnVzaW5lc3MgQ2VudGVyIn0sCgkgICAgezkwLCAiTWF6ZSBCYW5rIFRvd2VyIn0sCgkgICAgezkxLCAiUmFuY2hvIENsdWJob3VzZSJ9LAoJICAgIHs5MiwgIkRlbCBQZXJybyBCZWFjaCBDbHViaG91c2UifSwKCSAgICB7OTMsICJQaWxsYm94IEhpbGwgQ2x1YmhvdXNlIn0sCgkgICAgezk0LCAiR3JlYXQgQ2hhcGFycmFsIENsdWJob3VzZSJ9LAoJICAgIHs5NSwgIlBhbGV0byBCYXkgQ2x1YmhvdXNlIn0sCgkgICAgezk2LCAiU2FuZHkgU2hvcmVzIENsdWJob3VzZSJ9LAoJICAgIHs5NywgIkxhIE1lc2EgQ2x1YmhvdXNlIn0sCgkgICAgezk4LCAiRG93bnRvd24gVmluZXdvb2QgQ2x1YmhvdXNlIn0sCgkgICAgezk5LCAiSGF3aWNrIENsdWJob3VzZSJ9LAoJICAgIHsxMDAsICJHcmFwZXNlZWQgQ2x1YmhvdXNlIn0sCgkgICAgezEwMSwgIlBhbGV0byBCYXkgQ2x1YmhvdXNlIn0sCgkgICAgezEwMiwgIlZlc3B1Y2NpIEJlYWNoIENsdWJob3VzZSJ9LAoJICAgIHsxMDMsICJPZmZpY2UgR2FyYWdlIDEifSwKCSAgICB7MTA0LCAiT2ZmaWNlIEdhcmFnZSAyIn0sCgkgICAgezEwNSwgIk9mZmljZSBHYXJhZ2UgMyJ9LAoJICAgIHsxMTUsICJWZWhpY2xlIFdhcmVob3VzZSJ9LAoJfTsKCglzdGF0aWMgTGlzdENvbW1hbmQgX1NlbGVjdGVkUHJvcGVydHl7InNlbmR0b3Byb3BlcnR5aW5kZXgiLCAi6YCB5YWl5oi/5Lqn57Si5byVIiwgIuimgeWwhueOqeWutumAgeWFpeeahOaIv+S6p+e0ouW8lSIsIGdfUHJvcGVydGllcywgMX07CgoJY2xhc3MgU2VuZFRvUHJvcGVydHkgOiBwdWJsaWMgUGxheWVyQ29tbWFuZAoJewoJCXVzaW5nIFBsYXllckNvbW1hbmQ6OlBsYXllckNvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoUGxheWVyIHBsYXllcikgb3ZlcnJpZGUKCQl7CgkJCU9uQ2FsbChzdGQ6OnZlY3RvcntwbGF5ZXJ9KTsKCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoY29uc3Qgc3RkOjp2ZWN0b3I8UGxheWVyPiYgcGxheWVycykgb3ZlcnJpZGUKCQl7CgkJCVNDUklQVF9FVkVOVF9TRU5EX1RPX1BST1BFUlRZIG1lc3NhZ2U7CgkJCW1lc3NhZ2UuT3duZXIgPSBTZWxmOjpHZXRQbGF5ZXIoKS5HZXRJZCgpOwoJCQltZXNzYWdlLlByb3BlcnR5SW5kZXggPSBfU2VsZWN0ZWRQcm9wZXJ0eS5HZXRTdGF0ZSgpOwoJCQltZXNzYWdlLlN1YlByb3BlcnlJbmRleCA9IDE7CgkJCW1lc3NhZ2UuTWlzc2lvblBhc3NOb3RpZnkxID0gdHJ1ZTsgLy8gc2tpcHMgc29tZSBjaGVja3MKCQkJbWVzc2FnZS5QQURfMDAwNCA9IC0xOwoJCQltZXNzYWdlLlZhcmlhdGlvbiA9IDE7CgkJCW1lc3NhZ2UuRmxhZ3MgPSAyOyAvLyBza2lwcyBzb21lIG1vcmUgY2hlY2tzCgkJCWZvciAoYXV0byYgcGxheWVyIDogcGxheWVycykKCQkJCW1lc3NhZ2UuU2V0UGxheWVyKHBsYXllci5HZXRJZCgpKTsKCQkJbWVzc2FnZS5TZW5kKCk7CgkJfQoJfTsKCglzdGF0aWMgU2VuZFRvUHJvcGVydHkgX1NlbmRUb1Byb3BlcnR5eyJzZW5kdG9wcm9wZXJ0eSIsICLpgIHlhaXmiL/kuqciLCAi5bCG546p5a626YCB5YWl5omA6YCJ5oi/5LqnIn07Cn0=
+﻿#include "game/backend/Self.hpp"
+#include "game/commands/PlayerCommand.hpp"
+#include "core/commands/ListCommand.hpp"
+#include "types/script/ScriptEvent.hpp"
+
+namespace YimMenu::Features
+{
+	static std::vector<std::pair<int, const char*>> g_Properties = {
+	    {1, "Eclipse Towers, Apt 31"},
+	    {2, "Eclipse Towers, Apt 9"},
+	    {3, "Eclipse Towers, Apt 40"},
+	    {4, "Eclipse Towers, Apt 5"},
+	    {5, "3 Alta St, Apt 10"},
+	    {6, "3 Alta St, Apt 57"},
+	    {7, "Del Perro Heights, Apt 20"},
+	    {8, "1162 Power St, Apt 3"},
+	    {9, "0605 Spanish Ave, Apt 1"},
+	    {10, "0604 Las Lagunas Blvd, Apt 4"},
+	    {11, "0184 Milton Rd, Apt 13"},
+	    {12, "The Royale, Apt 19"},
+	    {13, "0504 S Mo Milton Dr"},
+	    {14, "0115 Bay City Ave, Apt 45"},
+	    {15, "0325 South Rockford Dr"},
+	    {16, "Dream Tower, Apt 15"},
+	    {17, "2143 Las Lagunas Blvd, Apt 9"},
+	    {18, "1561 San Vitas St, Apt 2"},
+	    {19, "0112 S Rockford Dr, Apt 13"},
+	    {20, "2057 Vespucci Blvd, Apt 1"},
+	    {21, "0069 Cougar Ave, Apt 19"},
+	    {22, "1237 Prosperity St, Apt 21"},
+	    {23, "1115 Blvd Del Perro, Apt 18"},
+	    {24, "0120 Murrieta Heights"},
+	    {25, "Unit 14 Popular St"},
+	    {26, "Unit 2 Popular St"},
+	    {27, "331 Supply St"},
+	    {28, "Unit 1 Olympic Fwy"},
+	    {29, "0754 Roy Lowenstein Blvd"},
+	    {30, "12 Little Bighorn Ave"},
+	    {31, "Unit 124 Popular St"},
+	    {32, "0552 Roy Lowenstein Blvd"},
+	    {33, "0432 Davis Ave"},
+	    {34, "Del Perro Heights, Apt 7"},
+	    {35, "Weazel Plaza, Apt 101"},
+	    {36, "Weazel Plaza, Apt 70"},
+	    {37, "Weazel Plaza, Apt 26"},
+	    {38, "4 Integrity Way, Apt 30"},
+	    {39, "4 Integrity Way, Apt 35"},
+	    {40, "Richards Majestic, Apt 4"},
+	    {41, "Richards Majestic, Apt 51"},
+	    {42, "Tinsel Towers, Apt 45"},
+	    {43, "Tinsel Towers, Apt 29"},
+	    {44, "142 Paleto Blvd"},
+	    {45, "1 Strawberry Ave"},
+	    {46, "1932 Grapeseed Ave"},
+	    {47, "1920 Senora Way"},
+	    {48, "2000 Great Ocean Highway"},
+	    {49, "197 Route 68"},
+	    {50, "870 Route 68 Approach"},
+	    {51, "1200 Route 68"},
+	    {52, "8754 Route 68"},
+	    {53, "1905 Davis Ave"},
+	    {54, "1623 South Shambles St"},
+	    {55, "4531 Dry Dock St"},
+	    {56, "1337 Exceptionalists Way"},
+	    {57, "Unit 76 Greenwich Parkway"},
+	    {58, "Garage Innocence Blvd"},
+	    {59, "634 Blvd Del Perro"},
+	    {60, "0897 Mirror Park Blvd"},
+	    {61, "Eclipse Towers, Apt 3"},
+	    {62, "Del Perro Heights, Apt 4"},
+	    {63, "Richards Majestic, Apt 2"},
+	    {64, "Tinsel Towers, Apt 42"},
+	    {65, "4 Integrity Way, Apt 28"},
+	    {66, "4 Hangman Ave"},
+	    {67, "12 Sustancia Rd"},
+	    {68, "4584 Procopio Dr"},
+	    {69, "4401 Procopio Dr"},
+	    {70, "0232 Paleto Blvd"},
+	    {71, "140 Zancudo Ave"},
+	    {72, "1893 Grapeseed Ave"},
+	    {73, "3655 Wild Oats Drive"},
+	    {74, "2044 North Conker Avenue"},
+	    {75, "2868 Hillcrest Avenue"},
+	    {76, "2862 Hillcrest Avenue"},
+	    {77, "3677 Whispymound Drive"},
+	    {78, "2117 Milton Road"},
+	    {79, "2866 Hillcrest Avenue"},
+	    {80, "2874 Hillcrest Avenue"},
+	    {81, "2113 Mad Wayne Thunder Drive"},
+	    {82, "2045 North Conker Avenue"},
+	    {83, "Eclipse Towers, Penthouse Suite 1"},
+	    {84, "Eclipse Towers, Penthouse Suite 2"},
+	    {85, "Eclipse Towers, Penthouse Suite 3"},
+	    {86, "Private Yacht"},
+	    {87, "Lombank West"},
+	    {88, "Maze Bank West"},
+	    {89, "Arcadius Business Center"},
+	    {90, "Maze Bank Tower"},
+	    {91, "Rancho Clubhouse"},
+	    {92, "Del Perro Beach Clubhouse"},
+	    {93, "Pillbox Hill Clubhouse"},
+	    {94, "Great Chaparral Clubhouse"},
+	    {95, "Paleto Bay Clubhouse"},
+	    {96, "Sandy Shores Clubhouse"},
+	    {97, "La Mesa Clubhouse"},
+	    {98, "Downtown Vinewood Clubhouse"},
+	    {99, "Hawick Clubhouse"},
+	    {100, "Grapeseed Clubhouse"},
+	    {101, "Paleto Bay Clubhouse"},
+	    {102, "Vespucci Beach Clubhouse"},
+	    {103, "Office Garage 1"},
+	    {104, "Office Garage 2"},
+	    {105, "Office Garage 3"},
+	    {115, "Vehicle Warehouse"},
+	};
+
+	static ListCommand _SelectedProperty{"sendtopropertyindex", "送入房产索引", "要将玩家送入的房产索引", g_Properties, 1};
+
+	class SendToProperty : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+
+		virtual void OnCall(Player player) override
+		{
+			OnCall(std::vector{player});
+		}
+
+		virtual void OnCall(const std::vector<Player>& players) override
+		{
+			SCRIPT_EVENT_SEND_TO_PROPERTY message;
+			message.Owner = Self::GetPlayer().GetId();
+			message.PropertyIndex = _SelectedProperty.GetState();
+			message.SubProperyIndex = 1;
+			message.MissionPassNotify1 = true; // skips some checks
+			message.PAD_0004 = -1;
+			message.Variation = 1;
+			message.Flags = 2; // skips some more checks
+			for (auto& player : players)
+				message.SetPlayer(player.GetId());
+			message.Send();
+		}
+	};
+
+	static SendToProperty _SendToProperty{"sendtoproperty", "送入房产", "将玩家送入所选房产"};
+}

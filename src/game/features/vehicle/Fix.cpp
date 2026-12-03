@@ -1,1 +1,18 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgUmVwYWlyVmVoaWNsZSA6IHB1YmxpYyBDb21tYW5kCgl7CgkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJewoJCQlpZiAoU2VsZjo6R2V0VmVoaWNsZSgpKQoJCQkJU2VsZjo6R2V0VmVoaWNsZSgpLkZpeCgpOwoJCX0KCX07CgoJc3RhdGljIFJlcGFpclZlaGljbGUgX1JlcGFpclZlaGljbGV7InJlcGFpcnZlaGljbGUiLCAi5L+u5aSN6L295YW3IiwgIuS/ruWkjeW9k+WJjei9veWFt+eahOS7u+S9leaNn+WdjyJ9Owp9
+﻿#include "core/commands/Command.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu::Features
+{
+	class RepairVehicle : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			if (Self::GetVehicle())
+				Self::GetVehicle().Fix();
+		}
+	};
+
+	static RepairVehicle _RepairVehicle{"repairvehicle", "修复载具", "修复当前载具的任何损坏"};
+}

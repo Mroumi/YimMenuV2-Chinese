@@ -1,1 +1,56 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9wb2ludGVycy9Qb2ludGVycy5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgQWltYm90IDogcHVibGljIEJvb2xDb21tYW5kCgl7CgkJdXNpbmcgQm9vbENvbW1hbmQ6OkJvb2xDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25FbmFibGUoKSBvdmVycmlkZQoJCXsKCQkJUG9pbnRlcnMuU2hvdWxkTm90VGFyZ2V0RW50aXR5UGF0Y2gtPkFwcGx5KCk7CgkJCVBvaW50ZXJzLkdldEFzc2lzdGVkQWltVHlwZVBhdGNoLT5BcHBseSgpOwoJCX0KCgkJdmlydHVhbCB2b2lkIE9uRGlzYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlQb2ludGVycy5TaG91bGROb3RUYXJnZXRFbnRpdHlQYXRjaC0+UmVzdG9yZSgpOwoJCQlQb2ludGVycy5HZXRBc3Npc3RlZEFpbVR5cGVQYXRjaC0+UmVzdG9yZSgpOwoJCX0KCX07CgoJY2xhc3MgQWltYm90QWltRm9ySGVhZCA6IEJvb2xDb21tYW5kCgl7CgkJdXNpbmcgQm9vbENvbW1hbmQ6OkJvb2xDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25FbmFibGUoKSBvdmVycmlkZQoJCXsKCQkJUG9pbnRlcnMuR2V0TG9ja09uUG9zUGF0Y2gtPkFwcGx5KCk7CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25EaXNhYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCVBvaW50ZXJzLkdldExvY2tPblBvc1BhdGNoLT5SZXN0b3JlKCk7CgkJfQoJfTsKCgljbGFzcyBBaW1ib3RUYXJnZXREcml2ZXJzIDogQm9vbENvbW1hbmQKCXsKCQl1c2luZyBCb29sQ29tbWFuZDo6Qm9vbENvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkVuYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlQb2ludGVycy5TaG91bGRBbGxvd0RyaXZlckxvY2tPblBhdGNoLT5BcHBseSgpOwoJCX0KCgkJdmlydHVhbCB2b2lkIE9uRGlzYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlQb2ludGVycy5TaG91bGRBbGxvd0RyaXZlckxvY2tPblBhdGNoLT5SZXN0b3JlKCk7CgkJfQoJfTsKCglzdGF0aWMgQWltYm90IF9BaW1ib3R7ImFpbWJvdCIsICLoh6rnnoQiLCAi6Ieq5Yqo6ZSB5a6a5pWM5Lq65ZKM5YW25LuW546p5a62In07CglzdGF0aWMgQWltYm90QWltRm9ySGVhZCBfQWltYm90QWltRm9ySGVhZHsiYWltYm90YWltZm9yaGVhZCIsICLnnoTlh4blpLTpg6giLCAi6ZSB5a6a5pWM5Lq65ZKM5YW25LuW546p5a625pe2556E5YeG5aS06YOoIn07CglzdGF0aWMgQWltYm90VGFyZ2V0RHJpdmVycyBfQWltYm90VGFyZ2V0RHJpdmVyc3siYWltYm90dGFyZ2V0ZHJpdmVycyIsICLnnoTlh4bpqb7pqbblkZgiLCAi5YWB6K646Ieq556E6ZSB5a6a6L295YW35Lit55qE5pWM5Lq65ZKM5YW25LuW546p5a62In07Cn0=
+﻿#include "core/commands/BoolCommand.hpp"
+#include "game/pointers/Pointers.hpp"
+
+namespace YimMenu::Features
+{
+	class Aimbot : public BoolCommand
+	{
+		using BoolCommand::BoolCommand;
+
+		virtual void OnEnable() override
+		{
+			Pointers.ShouldNotTargetEntityPatch->Apply();
+			Pointers.GetAssistedAimTypePatch->Apply();
+		}
+
+		virtual void OnDisable() override
+		{
+			Pointers.ShouldNotTargetEntityPatch->Restore();
+			Pointers.GetAssistedAimTypePatch->Restore();
+		}
+	};
+
+	class AimbotAimForHead : BoolCommand
+	{
+		using BoolCommand::BoolCommand;
+
+		virtual void OnEnable() override
+		{
+			Pointers.GetLockOnPosPatch->Apply();
+		}
+
+		virtual void OnDisable() override
+		{
+			Pointers.GetLockOnPosPatch->Restore();
+		}
+	};
+
+	class AimbotTargetDrivers : BoolCommand
+	{
+		using BoolCommand::BoolCommand;
+
+		virtual void OnEnable() override
+		{
+			Pointers.ShouldAllowDriverLockOnPatch->Apply();
+		}
+
+		virtual void OnDisable() override
+		{
+			Pointers.ShouldAllowDriverLockOnPatch->Restore();
+		}
+	};
+
+	static Aimbot _Aimbot{"aimbot", "自瞄", "自动锁定敌人和其他玩家"};
+	static AimbotAimForHead _AimbotAimForHead{"aimbotaimforhead", "瞄准头部", "锁定敌人和其他玩家时瞄准头部"};
+	static AimbotTargetDrivers _AimbotTargetDrivers{"aimbottargetdrivers", "瞄准驾驶员", "允许自瞄锁定载具中的敌人和其他玩家"};
+}

@@ -1,1 +1,81 @@
-77u/I2luY2x1ZGUgIlNlbGYuaHBwIgoKI2luY2x1ZGUgImNvcmUvdXRpbC9Kb2FhdC5ocHAiCiNpbmNsdWRlICJnYW1lL2Zyb250ZW5kL2l0ZW1zL0l0ZW1zLmhwcCIKI2luY2x1ZGUgIlNlbGYvT3V0Zml0RWRpdG9yLmhwcCIKI2luY2x1ZGUgIlNlbGYvV2VhcG9ucy5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6U3VibWVudXMKewoJU2VsZjo6U2VsZigpIDoKCQkjZGVmaW5lIElDT05fRkFfVVNFUiAiXHhlZlx4ODBceDg3IgoJICAgIFN1Ym1lbnU6OlN1Ym1lbnUoIuiHqui6qyIsIElDT05fRkFfVVNFUikKCXsKCQlhdXRvIG1haW4gPSBzdGQ6Om1ha2Vfc2hhcmVkPENhdGVnb3J5Pigi5Li76I+c5Y2VIik7CgkJYXV0byBnbG9iYWxzR3JvdXAgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi5YWo5bGAIik7CgkJYXV0byBtb3ZlbWVudEdyb3VwID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuenu+WKqCIpOwoJCWF1dG8gdG9vbHNHcm91cCA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLlt6XlhbciLCAyKTsKCQlhdXRvIHNwZWNpYWxBYmlsaXR5R3JvdXAgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi54m55q6K6IO95YqbIik7CgkJYXV0byB3YW50ZWRHcm91cCA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLpgJrnvIkiKTsKCgkJZ2xvYmFsc0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiZ29kbW9kZSJfSikpOwoJCWdsb2JhbHNHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImludmlzIl9KKSk7CgkJZ2xvYmFsc0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29uZGl0aW9uYWxJdGVtPigiaW52aXMiX0osIHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigibG9jYWx2aXMiX0opKSk7CgkJZ2xvYmFsc0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigib3RyIl9KKSk7CgkJZ2xvYmFsc0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigibm9yYWdkb2xsIl9KKSk7CgkJZ2xvYmFsc0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigibm9pZGxla2ljayJfSikpOwoJCWdsb2JhbHNHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oInVubGltaXRlZG94eWdlbiJfSikpOwoJCWdsb2JhbHNHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImZvcm1hdG1vbmV5Il9KKSk7CgkJZ2xvYmFsc0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigibW9iaWxlcmFkaW8iX0opKTsKCQlnbG9iYWxzR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJrZWVwcGxheWVyY2xlYW4iX0opKTsKCQlnbG9iYWxzR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJkaXNhYmxlY3JpdGljYWxoaXRzIl9KKSk7CgoJCXRvb2xzR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oInNraXBjdXRzY2VuZSJfSikpOwoJCXRvb2xzR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oInNraXBjb252ZXJzYXRpb24iX0opKTsKCQl0b29sc0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJzdWljaWRlIl9KKSk7CgkJdG9vbHNHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiaGVhbCJfSikpOwoJCXRvb2xzR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImNsZWFyZGFtYWdlIl9KKSk7CgkJdG9vbHNHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiZmlsbGludmVudG9yeSJfSikpOwoJCXRvb2xzR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oIm9wZW53YXJkcm9iZSJfSikpOwoKCQlhdXRvIGNsZWFyV2FudGVkID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIiIsIDEpOwoJCWNsZWFyV2FudGVkLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29uZGl0aW9uYWxJdGVtPigibmV2ZXJ3YW50ZWQiX0osIHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJjbGVhcndhbnRlZCJfSiksIHRydWUpKTsKCQljbGVhcldhbnRlZC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oIm5ldmVyd2FudGVkIl9KKSk7CgkJYXV0byBzZXRXYW50ZWQgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigiIiwgMSk7CgkJc2V0V2FudGVkLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8SW50Q29tbWFuZEl0ZW0+KCJ3YW50ZWRzbGlkZXIiX0osICLnrYnnuqciKSk7CgkJc2V0V2FudGVkLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29uZGl0aW9uYWxJdGVtPigiZnJlZXpld2FudGVkIl9KLCBzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigic2V0d2FudGVkIl9KKSwgdHJ1ZSkpOwoJCXNldFdhbnRlZC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImZyZWV6ZXdhbnRlZCJfSikpOwoJCXdhbnRlZEdyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29uZGl0aW9uYWxJdGVtPigiZnJlZXpld2FudGVkIl9KLCBjbGVhcldhbnRlZCwgdHJ1ZSkpOwoJCXdhbnRlZEdyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29uZGl0aW9uYWxJdGVtPigibmV2ZXJ3YW50ZWQiX0osIHNldFdhbnRlZCwgdHJ1ZSkpOwoKCQltb3ZlbWVudEdyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigic3RhbmRvbnZlaGljbGVzIl9KKSk7CgkJbW92ZW1lbnRHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImRpc2FibGVhY3Rpb25tb2RlIl9KKSk7CgkJbW92ZW1lbnRHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oInN1cGVycnVuIl9KKSk7CgkJbW92ZW1lbnRHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbmRpdGlvbmFsSXRlbT4oInN1cGVycnVuIl9KLCBzdGQ6Om1ha2Vfc2hhcmVkPEZsb2F0Q29tbWFuZEl0ZW0+KCJtb3ZlcmF0ZW92ZXJyaWRlIl9KLCBzdGQ6Om51bGxvcHQsIGZhbHNlKSkpOwoJCW1vdmVtZW50R3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb25kaXRpb25hbEl0ZW0+KCJzdXBlcnJ1biJfSiwgc3RkOjptYWtlX3NoYXJlZDxGbG9hdENvbW1hbmRJdGVtPigicnVuc3ByaW50c3dpbW11bHRpcGxpZXIiX0osIHN0ZDo6bnVsbG9wdCwgZmFsc2UpKSk7CgkJbW92ZW1lbnRHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oInN1cGVyanVtcCJfSikpOwoJCW1vdmVtZW50R3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJub2NsaXAiX0opKTsKCQltb3ZlbWVudEdyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29uZGl0aW9uYWxJdGVtPigibm9jbGlwIl9KLCBzdGQ6Om1ha2Vfc2hhcmVkPEZsb2F0Q29tbWFuZEl0ZW0+KCJub2NsaXBzcGVlZCJfSikpKTsKCQltb3ZlbWVudEdyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiZnJlZWNhbSJfSikpOwoJCW1vdmVtZW50R3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb25kaXRpb25hbEl0ZW0+KCJmcmVlY2FtIl9KLCBzdGQ6Om1ha2Vfc2hhcmVkPEZsb2F0Q29tbWFuZEl0ZW0+KCJmcmVlY2Ftc3BlZWQiX0opKSk7CgkJbW92ZW1lbnRHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImluZmluaXRlY29tYmF0cm9sbCJfSikpOwoKCQlzcGVjaWFsQWJpbGl0eUdyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiaW5mc3BlY2lhbGFiaWxpdHkiX0opKTsKCQlhdXRvIHNwZWNpYWxJbk1wID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIiIsIDEpOwoJCXNwZWNpYWxJbk1wLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigibXBzcGVjaWFsYWJpbGl0eSJfSiwgIuWcqOWkmuS6uuaooeW8j+WQr+eUqCIpKTsKCQlzcGVjaWFsSW5NcC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbmRpdGlvbmFsSXRlbT4oIm1wc3BlY2lhbGFiaWxpdHkiX0osIHN0ZDo6bWFrZV9zaGFyZWQ8TGlzdENvbW1hbmRJdGVtPigic2Vsc3BlY2lhbGFiaWxpdHkiX0osICIjI3NwZWNpYWxzZWxlY3QiKSkpOwoJCXNwZWNpYWxBYmlsaXR5R3JvdXAtPkFkZEl0ZW0oc3RkOjptb3ZlKHNwZWNpYWxJbk1wKSk7CgoJCW1haW4tPkFkZEl0ZW0oZ2xvYmFsc0dyb3VwKTsKCQltYWluLT5BZGRJdGVtKHRvb2xzR3JvdXApOwoJCW1haW4tPkFkZEl0ZW0oc3BlY2lhbEFiaWxpdHlHcm91cCk7CgkJbWFpbi0+QWRkSXRlbSh3YW50ZWRHcm91cCk7CgkJbWFpbi0+QWRkSXRlbShtb3ZlbWVudEdyb3VwKTsKCQlBZGRDYXRlZ29yeShzdGQ6Om1vdmUobWFpbikpOwoKCQlBZGRDYXRlZ29yeShCdWlsZFdlYXBvbnNNZW51KCkpOwoKCQlhdXRvIG91dGZpdEVkaXRvckNhdGVnb3J5ID0gWWltTWVudTo6Q3JlYXRlT3V0Zml0c01lbnUoKTsKCQlBZGRDYXRlZ29yeShzdGQ6Om1vdmUob3V0Zml0RWRpdG9yQ2F0ZWdvcnkpKTsKCX0KfQ==
+﻿#include "Self.hpp"
+
+#include "core/util/Joaat.hpp"
+#include "game/frontend/items/Items.hpp"
+#include "Self/OutfitEditor.hpp"
+#include "Self/Weapons.hpp"
+
+namespace YimMenu::Submenus
+{
+	Self::Self() :
+		#define ICON_FA_USER "\xef\x80\x87"
+	    Submenu::Submenu("自身", ICON_FA_USER)
+	{
+		auto main = std::make_shared<Category>("主菜单");
+		auto globalsGroup = std::make_shared<Group>("全局");
+		auto movementGroup = std::make_shared<Group>("移动");
+		auto toolsGroup = std::make_shared<Group>("工具", 2);
+		auto specialAbilityGroup = std::make_shared<Group>("特殊能力");
+		auto wantedGroup = std::make_shared<Group>("通缉");
+
+		globalsGroup->AddItem(std::make_shared<BoolCommandItem>("godmode"_J));
+		globalsGroup->AddItem(std::make_shared<BoolCommandItem>("invis"_J));
+		globalsGroup->AddItem(std::make_shared<ConditionalItem>("invis"_J, std::make_shared<BoolCommandItem>("localvis"_J)));
+		globalsGroup->AddItem(std::make_shared<BoolCommandItem>("otr"_J));
+		globalsGroup->AddItem(std::make_shared<BoolCommandItem>("noragdoll"_J));
+		globalsGroup->AddItem(std::make_shared<BoolCommandItem>("noidlekick"_J));
+		globalsGroup->AddItem(std::make_shared<BoolCommandItem>("unlimitedoxygen"_J));
+		globalsGroup->AddItem(std::make_shared<BoolCommandItem>("formatmoney"_J));
+		globalsGroup->AddItem(std::make_shared<BoolCommandItem>("mobileradio"_J));
+		globalsGroup->AddItem(std::make_shared<BoolCommandItem>("keepplayerclean"_J));
+		globalsGroup->AddItem(std::make_shared<BoolCommandItem>("disablecriticalhits"_J));
+
+		toolsGroup->AddItem(std::make_shared<CommandItem>("skipcutscene"_J));
+		toolsGroup->AddItem(std::make_shared<CommandItem>("skipconversation"_J));
+		toolsGroup->AddItem(std::make_shared<CommandItem>("suicide"_J));
+		toolsGroup->AddItem(std::make_shared<CommandItem>("heal"_J));
+		toolsGroup->AddItem(std::make_shared<CommandItem>("cleardamage"_J));
+		toolsGroup->AddItem(std::make_shared<CommandItem>("fillinventory"_J));
+		toolsGroup->AddItem(std::make_shared<CommandItem>("openwardrobe"_J));
+
+		auto clearWanted = std::make_shared<Group>("", 1);
+		clearWanted->AddItem(std::make_shared<ConditionalItem>("neverwanted"_J, std::make_shared<CommandItem>("clearwanted"_J), true));
+		clearWanted->AddItem(std::make_shared<BoolCommandItem>("neverwanted"_J));
+		auto setWanted = std::make_shared<Group>("", 1);
+		setWanted->AddItem(std::make_shared<IntCommandItem>("wantedslider"_J, "等级"));
+		setWanted->AddItem(std::make_shared<ConditionalItem>("freezewanted"_J, std::make_shared<CommandItem>("setwanted"_J), true));
+		setWanted->AddItem(std::make_shared<BoolCommandItem>("freezewanted"_J));
+		wantedGroup->AddItem(std::make_shared<ConditionalItem>("freezewanted"_J, clearWanted, true));
+		wantedGroup->AddItem(std::make_shared<ConditionalItem>("neverwanted"_J, setWanted, true));
+
+		movementGroup->AddItem(std::make_shared<BoolCommandItem>("standonvehicles"_J));
+		movementGroup->AddItem(std::make_shared<BoolCommandItem>("disableactionmode"_J));
+		movementGroup->AddItem(std::make_shared<BoolCommandItem>("superrun"_J));
+		movementGroup->AddItem(std::make_shared<ConditionalItem>("superrun"_J, std::make_shared<FloatCommandItem>("moverateoverride"_J, std::nullopt, false)));
+		movementGroup->AddItem(std::make_shared<ConditionalItem>("superrun"_J, std::make_shared<FloatCommandItem>("runsprintswimmultiplier"_J, std::nullopt, false)));
+		movementGroup->AddItem(std::make_shared<BoolCommandItem>("superjump"_J));
+		movementGroup->AddItem(std::make_shared<BoolCommandItem>("noclip"_J));
+		movementGroup->AddItem(std::make_shared<ConditionalItem>("noclip"_J, std::make_shared<FloatCommandItem>("noclipspeed"_J)));
+		movementGroup->AddItem(std::make_shared<BoolCommandItem>("freecam"_J));
+		movementGroup->AddItem(std::make_shared<ConditionalItem>("freecam"_J, std::make_shared<FloatCommandItem>("freecamspeed"_J)));
+		movementGroup->AddItem(std::make_shared<BoolCommandItem>("infinitecombatroll"_J));
+
+		specialAbilityGroup->AddItem(std::make_shared<BoolCommandItem>("infspecialability"_J));
+		auto specialInMp = std::make_shared<Group>("", 1);
+		specialInMp->AddItem(std::make_shared<BoolCommandItem>("mpspecialability"_J, "在多人模式启用"));
+		specialInMp->AddItem(std::make_shared<ConditionalItem>("mpspecialability"_J, std::make_shared<ListCommandItem>("selspecialability"_J, "##specialselect")));
+		specialAbilityGroup->AddItem(std::move(specialInMp));
+
+		main->AddItem(globalsGroup);
+		main->AddItem(toolsGroup);
+		main->AddItem(specialAbilityGroup);
+		main->AddItem(wantedGroup);
+		main->AddItem(movementGroup);
+		AddCategory(std::move(main));
+
+		AddCategory(BuildWeaponsMenu());
+
+		auto outfitEditorCategory = YimMenu::CreateOutfitsMenu();
+		AddCategory(std::move(outfitEditorCategory));
+	}
+}

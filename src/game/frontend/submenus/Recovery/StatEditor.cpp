@@ -1,1 +1,623 @@
-77u/I2luY2x1ZGUgImNvcmUvYmFja2VuZC9GaWJlclBvb2wuaHBwIgojaW5jbHVkZSAiY29yZS9mcm9udGVuZC93aWRnZXRzL2ltZ3VpX2JpdGZpZWxkLmhwcCIKI2luY2x1ZGUgImdhbWUvYmFja2VuZC9BbnRpY2hlYXRCeXBhc3MuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvTmF0aXZlcy5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9TdGF0cy5ocHAiCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCIKI2luY2x1ZGUgIlN0YXRFZGl0b3IuaHBwIgojaW5jbHVkZSAidHlwZXMvc3RhdHMvQ1N0YXRzTWdyLmhwcCIKI2luY2x1ZGUgPGNoYXJjb252PgoKbmFtZXNwYWNlIFlpbU1lbnU6OlN1Ym1lbnVzCnsKCXN0cnVjdCBTdGF0SW5mbwoJewoJCXN0ZDo6c3RyaW5nIG1fTmFtZTsKCQlzdGQ6OnVpbnQzMl90IG1fTmFtZUhhc2ggPSAwOwoJCWJvb2wgbV9Ob3JtYWxpemVkID0gZmFsc2U7CgkJc1N0YXREYXRhKiBtX0RhdGEgPSBudWxscHRyOwoKCQlib29sIElzVmFsaWQoKSBjb25zdAoJCXsKCQkJcmV0dXJuIG1fRGF0YSAhPSBudWxscHRyOwoJCX0KCX07CgoJc3RydWN0IFBhY2tlZFN0YXRJbmZvCgl7CgkJaW50IG1fSW5kZXg7CgkJYm9vbCBtX0lzQm9vbFN0YXQ7CgkJYm9vbCBtX0lzVmFsaWQ7CgoJCWJvb2wgSXNWYWxpZCgpIGNvbnN0CgkJewoJCQlyZXR1cm4gbV9Jc1ZhbGlkOwoJCX0KCX07CgoJdW5pb24gU3RhdFZhbHVlIHsKCQlmbG9hdCBtX0FzRmxvYXRbM107CgkJaW50IG1fQXNJbnQ7CgkJYm9vbCBtX0FzQm9vbDsKCQlzdGQ6OnVpbnQ2NF90IG1fQXNVNjQ7CgkJY2hhciBtX0FzU3RyaW5nWzIxXTsKCQlEYXRlIG1fRGF0ZTsKCX07CgoJLy8gaHR0cHM6Ly9zdGFja292ZXJmbG93LmNvbS9xdWVzdGlvbnMvNjY4OTcwNjgvY2FuLXRyaW0tb2YtYS1zdHJpbmctYmUtZG9uZS1pbnBsYWNlLXdpdGgtYzIwLXJhbmdlcwoJc3RhdGljIHN0ZDo6c3RyaW5nX3ZpZXcgVHJpbVN0cmluZyhzdGQ6OnN0cmluZ192aWV3IHN0cmluZykKCXsKCQlyZXR1cm4gc3RkOjpzdHJpbmdfdmlld3sKCQkgICAgc3RkOjpyYW5nZXM6OmZpbmRfaWZfbm90KAoJCSAgICAgICAgc3RyaW5nLAoJCSAgICAgICAgW10oYXV0byBjKSB7CgkJCSAgICAgICAgcmV0dXJuIHN0ZDo6aXNzcGFjZShjKTsKCQkgICAgICAgIH0pLAoJCSAgICBzdGQ6OnJhbmdlczo6ZmluZF9pZl9ub3QoCgkJICAgICAgICBzdHJpbmcgfCBzdGQ6OnZpZXdzOjpyZXZlcnNlLAoJCSAgICAgICAgW10oYXV0byBjKSB7CgkJCSAgICAgICAgcmV0dXJuIHN0ZDo6aXNzcGFjZShjKTsKCQkgICAgICAgIH0pLmJhc2UoKX07Cgl9CgoJc3RhdGljIFN0YXRJbmZvIEdldFN0YXRJbmZvKHN0ZDo6c3RyaW5nX3ZpZXcgbmFtZV9zdHIpCgl7CgkJU3RhdEluZm8gbmFtZXt9OwoJCWF1dG8gbGVuID0gbmFtZV9zdHIubGVuZ3RoKCk7CgoJCS8vIG5vdCBzdXJlIHdoeSBwZW9wbGUgZG8gdGhpcwoJCWlmIChsZW4gPiAxICYmIG5hbWVfc3RyWzBdID09ICckJykKCQl7CgkJCWF1dG8gaXQgPSBuYW1lX3N0ci5iZWdpbigpOwoJCQlzdGQ6OmFkdmFuY2UoaXQsIDEpOwoJCQluYW1lX3N0ciA9IHN0ZDo6c3RyaW5nX3ZpZXd7aXQsIG5hbWVfc3RyLmVuZCgpfTsKCQkJbGVuLS07CgkJCW5hbWUubV9Ob3JtYWxpemVkID0gdHJ1ZTsKCQl9CgoJCW5hbWUubV9OYW1lID0gbmFtZV9zdHI7CgoJCWlmIChsZW4gPiAzICYmIHRvbG93ZXIobmFtZV9zdHJbMF0pID09ICdtJyAmJiB0b2xvd2VyKG5hbWVfc3RyWzFdKSA9PSAncCcgJiYgdG9sb3dlcihuYW1lX3N0clsyXSkgPT0gJ3gnKQoJCXsKCQkJaWYgKGF1dG8gbGFzdF9jaGFyID0gUG9pbnRlcnMuU3RhdHNNZ3ItPkdldFN0YXQoIk1QUExZX0xBU1RfTVBfQ0hBUiJfSikpCgkJCXsKCQkJCW5hbWUubV9OYW1lWzJdID0gJzAnICsgbGFzdF9jaGFyLT5HZXRJbnQoKTsKCQkJCW5hbWUubV9Ob3JtYWxpemVkID0gdHJ1ZTsKCQkJfQoJCX0KCgkJbmFtZS5tX05hbWVIYXNoID0gSm9hYXQobmFtZS5tX05hbWUpOwoJCW5hbWUubV9EYXRhID0gUG9pbnRlcnMuU3RhdHNNZ3ItPkdldFN0YXQobmFtZS5tX05hbWVIYXNoKTsKCgkJaWYgKG5hbWUubV9EYXRhID09IG51bGxwdHIgJiYgbGVuID4gMyAmJiAodG9sb3dlcihuYW1lX3N0clswXSkgIT0gJ20nIHx8IHRvbG93ZXIobmFtZV9zdHJbMV0pICE9ICdwJyB8fCAhKHRvbG93ZXIobmFtZV9zdHJbMl0pID09ICcwJyB8fCB0b2xvd2VyKG5hbWVfc3RyWzJdKSA9PSAnMScpKSkKCQl7CgkJCS8vIHN0YXQgbmFtZXMgd2l0aG91dCBhIGNoYXJhY3RlciBwcmVmaXgKCQkJYXV0byBsYXN0X2NoYXIgPSBQb2ludGVycy5TdGF0c01nci0+R2V0U3RhdCgiTVBQTFlfTEFTVF9NUF9DSEFSIl9KKTsKCQkJYXV0byBjaGFyX2luZGV4ID0gbGFzdF9jaGFyID8gbGFzdF9jaGFyLT5HZXRJbnQoKSA6IDA7CgkJCWF1dG8gY2hhcl9wcmVmaXggPSBjaGFyX2luZGV4ID09IDAgPyAiTVAwXyIgOiAiTVAxXyI7CgkJCWF1dG8gbmV3X2hhc2ggPSBKb2FhdChjaGFyX3ByZWZpeCArIG5hbWUubV9OYW1lKTsKCQkJYXV0byBuZXdfc3RhdCA9IFBvaW50ZXJzLlN0YXRzTWdyLT5HZXRTdGF0KG5ld19oYXNoKTsKCgkJCWlmIChuZXdfc3RhdCkKCQkJewoJCQkJbmFtZS5tX05hbWUgPSBjaGFyX3ByZWZpeCArIG5hbWUubV9OYW1lOwoJCQkJbmFtZS5tX05hbWVIYXNoID0gbmV3X2hhc2g7CgkJCQluYW1lLm1fRGF0YSA9IG5ld19zdGF0OwoJCQkJbmFtZS5tX05vcm1hbGl6ZWQgPSB0cnVlOwoJCQl9CgkJfQoKCQlyZXR1cm4gbmFtZTsKCX0KCglzdGF0aWMgdm9pZCBSZWFkU3RhdChzdGQ6OnVpbnQzMl90IGhhc2gsU3RhdFZhbHVlJiB2YWx1ZSwgc1N0YXREYXRhKiBkYXRhKQoJewoJCW1lbXNldCgmdmFsdWUsIDAsIHNpemVvZihTdGF0VmFsdWUpKTsKCgkJc3dpdGNoIChkYXRhLT5HZXRUeXBlKCkpCgkJewoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpfQk9PTDoKCQkJdmFsdWUubV9Bc0Jvb2wgPSBkYXRhLT5HZXRCb29sKCk7CgkJCXJldHVybjsKCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6RkxPQVQ6CgkJCXZhbHVlLm1fQXNGbG9hdFswXSA9IGRhdGEtPkdldEZsb2F0KCk7CgkJCXJldHVybjsKCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6SU5UOgoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpVSU5UMzI6CgkJY2FzZSBzU3RhdERhdGE6OlR5cGU6OlVJTlQxNjoKCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6VUlOVDg6CgkJCXZhbHVlLm1fQXNJbnQgPSBkYXRhLT5HZXRJbnQoKTsKCQkJcmV0dXJuOwoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpJTlQ2NDoKCQkJdmFsdWUubV9Bc1U2NCA9IGRhdGEtPkdldEludDY0KCk7CgkJCXJldHVybjsKCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6VUlOVDY0OgoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpQQUNLRUQ6CgkJCXZhbHVlLm1fQXNVNjQgPSBkYXRhLT5HZXRVSW50NjQoKTsKCQkJcmV0dXJuOwoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpTVFJJTkc6CgkJCXN0cm5jcHkodmFsdWUubV9Bc1N0cmluZywgZGF0YS0+R2V0U3RyaW5nKCksIHNpemVvZih2YWx1ZS5tX0FzU3RyaW5nKSk7CgkJCXJldHVybjsKCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6UE9TOgoJCQlTVEFUUzo6U1RBVF9HRVRfUE9TKGhhc2gsICZ2YWx1ZS5tX0FzRmxvYXRbMF0sICZ2YWx1ZS5tX0FzRmxvYXRbMV0sICZ2YWx1ZS5tX0FzRmxvYXRbMl0sIHRydWUpOwoJCQlyZXR1cm47CgkJY2FzZSBzU3RhdERhdGE6OlR5cGU6OkRBVEU6CgkJCVNUQVRTOjpTVEFUX0dFVF9EQVRFKGhhc2gsICZ2YWx1ZS5tX0RhdGUsIHNpemVvZihEYXRlKSAvIDgsIHRydWUpOwoJCQlyZXR1cm47CgkJY2FzZSBzU3RhdERhdGE6OlR5cGU6OlVTRVJJRDoKCQl7CgkJCWNoYXIgdXNlcl9pZFsyMV17fTsKCQkJZGF0YS0+R2V0VXNlcklEKHVzZXJfaWQsIHNpemVvZih1c2VyX2lkKSk7CgkJCXZhbHVlLm1fQXNVNjQgPSBzdGQ6OnN0cnRvdWxsKHVzZXJfaWQsIG51bGxwdHIsIDEwKTsKCQkJcmV0dXJuOwoJCX0KCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6UFJPRklMRV9TRVRUSU5HOgoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpURVhUTEFCRUw6CgkJZGVmYXVsdDoKCQkJcmV0dXJuOyAvLyBkYXRhIHR5cGUgbm90IHN1cHBvcnRlZAoJCX0KCX0KCglzdGF0aWMgdm9pZCBXcml0ZVN0YXQoc3RkOjp1aW50MzJfdCBoYXNoLCBTdGF0VmFsdWUmIHZhbHVlLCBzU3RhdERhdGEqIGRhdGEpCgl7CgkJc3dpdGNoIChkYXRhLT5HZXRUeXBlKCkpCgkJewoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpfQk9PTDoKCQkJU1RBVFM6OlNUQVRfU0VUX0JPT0woaGFzaCwgdmFsdWUubV9Bc0Jvb2wsIHRydWUpOwoJCQlyZXR1cm47CgkJY2FzZSBzU3RhdERhdGE6OlR5cGU6OkZMT0FUOgoJCQlTVEFUUzo6U1RBVF9TRVRfRkxPQVQoaGFzaCwgdmFsdWUubV9Bc0Zsb2F0WzBdLCB0cnVlKTsKCQkJcmV0dXJuOwoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpJTlQ6CgkJY2FzZSBzU3RhdERhdGE6OlR5cGU6OlVJTlQzMjoKCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6VUlOVDE2OgoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpVSU5UODoKCQkJU1RBVFM6OlNUQVRfU0VUX0lOVChoYXNoLCB2YWx1ZS5tX0FzSW50LCB0cnVlKTsKCQkJcmV0dXJuOwoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpJTlQ2NDoJCQkKCQkJZGF0YS0+U2V0SW50NjQodmFsdWUubV9Bc1U2NCAtIDEpOwoJCQlTVEFUUzo6U1RBVF9JTkNSRU1FTlQoaGFzaCwgc3RhdGljX2Nhc3Q8ZmxvYXQ+KDEpKTsKCQkJcmV0dXJuOwoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpVSU5UNjQ6CgkJCS8vU3RhdHM6OlNldE1hc2tlZEFsbChoYXNoLCB2YWx1ZS5tX0FzVTY0KTsKCQkJLy9UaGlzIGNvZGUgaXMgc2ltcGxlcgoJCQkvL0FmdGVyIHdyaXRpbmcsIHJlc3RhcnRpbmcgd2lsbCByZXN0b3JlIHRoZSBkYXRhCgkJCWRhdGEtPlNldFVJbnQ2NCh2YWx1ZS5tX0FzVTY0IC0gMSk7CgkJCS8vWW91IG5lZWQgdG8gdXNlIFNUQVRTOjpTVEFUX0lOQ1JFTUVOVCB0byBzYXZlIHRoZSBkYXRhIG9uIHRoZSBzZXJ2ZXIuCgkJCVNUQVRTOjpTVEFUX0lOQ1JFTUVOVChoYXNoLCBzdGF0aWNfY2FzdDxmbG9hdD4oMSkpOwoJCQlyZXR1cm47CgkJY2FzZSBzU3RhdERhdGE6OlR5cGU6OlNUUklORzoKCQkJU1RBVFM6OlNUQVRfU0VUX1NUUklORyhoYXNoLCB2YWx1ZS5tX0FzU3RyaW5nLCB0cnVlKTsKCQkJcmV0dXJuOwoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpVU0VSSUQ6CgkJewoJCQlzdGQ6OnN0cmluZyB1c2VyX2lkID0gc3RkOjp0b19zdHJpbmcodmFsdWUubV9Bc1U2NCk7CgkJCVNUQVRTOjpTVEFUX1NFVF9VU0VSX0lEKGhhc2gsIHVzZXJfaWQuY19zdHIoKSwgdHJ1ZSk7CgkJCS8vZGF0YS0+U2V0VXNlcklEKHZhbHVlLm1fQXNTdHJpbmcpOwoJCQlyZXR1cm47CgkJfQoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpQQUNLRUQ6CgkJCS8qZGF0YS0+U2V0VUludDY0KHZhbHVlLm1fQXNVNjQgLSAxKTsKCQkJUGFja2VkIGRhdGEgY2FuJ3QgYmUgd3JpdHRlbiB1c2luZyBTVEFUUzo6U1RBVF9JTkNSRU1FTlQKCQkJU1RBVFM6OlNUQVRfSU5DUkVNRU5UKGhhc2gsIHN0YXRpY19jYXN0PGZsb2F0PigxKSk7Ki8KCQkJU3RhdHM6OlNldE1hc2tlZEFsbChoYXNoLCB2YWx1ZS5tX0FzVTY0KTsKCQkJcmV0dXJuOwoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpQT1M6CgkJCVNUQVRTOjpTVEFUX1NFVF9QT1MoaGFzaCwgdmFsdWUubV9Bc0Zsb2F0WzBdLCB2YWx1ZS5tX0FzRmxvYXRbMV0sIHZhbHVlLm1fQXNGbG9hdFsyXSwgdHJ1ZSk7CgkJCXJldHVybjsKCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6REFURToKCQkJU1RBVFM6OlNUQVRfU0VUX0RBVEUoaGFzaCwgJnZhbHVlLm1fRGF0ZSwgc2l6ZW9mKERhdGUpIC8gOCwgdHJ1ZSk7CgkJCXJldHVybjsKCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6UFJPRklMRV9TRVRUSU5HOgoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpURVhUTEFCRUw6CgkJZGVmYXVsdDoKCQkJcmV0dXJuOyAvLyBkYXRhIHR5cGUgbm90IHN1cHBvcnRlZAoJCX0KCX0KCglzdGF0aWMgYm9vbCBDaGVja0RhdGUoRGF0ZSBkYXRlKQoJewoJCWludCAmeWVhciA9IGRhdGUuWWVhciwgJk1vbnRoID0gZGF0ZS5Nb250aCwgJmRheSA9IGRhdGUuRGF5LCAmSG91ciA9IGRhdGUuSG91ciwgJk1pbnV0ZSA9IGRhdGUuTWludXRlLCAmU2Vjb25kID0gZGF0ZS5TZWNvbmQsICZNaWwgPSBkYXRlLk1pbGxpc2Vjb25kOwoKCQlpbnQgY2hlY2tmZWIgPSAzMCArICgoTW9udGggJSAyKSArIChNb250aCA+PSA4KSkgJSAyOwoJCWNoZWNrZmViID0gY2hlY2tmZWIgLSAoMiAqIChNb250aCA9PSAyKSk7CgkJY2hlY2tmZWIgPSBjaGVja2ZlYiArICgoTW9udGggPT0gMikgJiYgKCh5ZWFyICUgMTAwKSAmJiAoeWVhciAlIDQgPT0gMCkgfHwgKHllYXIgJSA0MDAgPT0gMCkpKTsKCgkJaWYgKHllYXIgPj0gMCAmJiBkYXkgPj0gMCAmJiBkYXkgPD0gY2hlY2tmZWIgJiYgTW9udGggPj0gMCAmJiBNb250aCA8PSAxMiAmJiBIb3VyID49IDAgJiYgSG91ciA8IDI0ICYmIE1pbnV0ZSA+PSAwICYmIE1pbnV0ZSA8IDYwICYmIFNlY29uZCA+PSAwICYmIFNlY29uZCA8IDYwICYmIE1pbCA+PSAwICYmIE1pbCA8IDEwMDApCgkJCXJldHVybiB0cnVlOwoKCQlyZXR1cm4gZmFsc2U7Cgl9CgoJLy8gVE9ETzogZG9uJ3QgY2FsbCBzdGQ6OnN0cmluZ192aWV3OjpkYXRhKCkKCXN0YXRpYyB2b2lkIFdyaXRlU3RhdFdpdGhTdHJpbmdWYWx1ZShzdGQ6OnVpbnQzMl90IGhhc2gsIHN0ZDo6c3RyaW5nX3ZpZXcgdmFsdWUsIHNTdGF0RGF0YSogZGF0YSkKCXsKCQlzd2l0Y2ggKGRhdGEtPkdldFR5cGUoKSkKCQl7CgkJY2FzZSBzU3RhdERhdGE6OlR5cGU6Ol9CT09MOgoJCXsKCQkJYm9vbCBfYm9vbCA9IGZhbHNlOwoJCQlzdGQ6OnN0cmluZyBhc19zdHJpbmcodmFsdWUpOwoJCQlzdGQ6OnRyYW5zZm9ybShhc19zdHJpbmcuYmVnaW4oKSwgYXNfc3RyaW5nLmVuZCgpLCBhc19zdHJpbmcuYmVnaW4oKSwgW10oY2hhciBjKSB7CgkJCQlyZXR1cm4gdG9sb3dlcihjKTsKCQkJfSk7CgoJCQlpZiAoYXNfc3RyaW5nICE9ICJmYWxzZSIgJiYgYXNfc3RyaW5nICE9ICIwIikKCQkJewoJCQkJX2Jvb2wgPSB0cnVlOwoJCQl9CgoJCQlTVEFUUzo6U1RBVF9TRVRfQk9PTChoYXNoLCBfYm9vbCwgdHJ1ZSk7CgkJCXJldHVybjsKCQl9CgkJY2FzZSBzU3RhdERhdGE6OlR5cGU6OkZMT0FUOgoJCXsKCQkJYXV0byBfZmxvYXQgPSBzdGQ6OnN0cnRvZih2YWx1ZS5kYXRhKCksIG51bGxwdHIpOwoJCQlTVEFUUzo6U1RBVF9TRVRfRkxPQVQoaGFzaCwgX2Zsb2F0LCB0cnVlKTsKCQkJcmV0dXJuOwoJCX0KCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6SU5UOgoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpVSU5UMzI6CgkJY2FzZSBzU3RhdERhdGE6OlR5cGU6OlVJTlQxNjoKCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6VUlOVDg6CgkJewoJCQlhdXRvIF9pbnQgPSBzdGQ6OnN0cnRvbCh2YWx1ZS5kYXRhKCksIG51bGxwdHIsIDEwKTsKCQkJU1RBVFM6OlNUQVRfU0VUX0lOVChoYXNoLCBfaW50LCB0cnVlKTsKCQkJcmV0dXJuOwoJCX0KCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6SU5UNjQ6CgkJewoJCQlhdXRvIGludDY0XyA9IHN0ZDo6c3RydG9sbCh2YWx1ZS5kYXRhKCksIG51bGxwdHIsIDEwKTsKCQkJZGF0YS0+U2V0SW50NjQoaW50NjRfLTEpOwoJCQlTVEFUUzo6U1RBVF9JTkNSRU1FTlQoaGFzaCwgc3RhdGljX2Nhc3Q8ZmxvYXQ+KDEpKTsKCQkJcmV0dXJuOwoJCX0KCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6VUlOVDY0OgoJCXsKCQkJYXV0byB1aW50NjRfID0gc3RkOjpzdHJ0b3VsbCh2YWx1ZS5kYXRhKCksIG51bGxwdHIsIDEwKTsKCQkJZGF0YS0+U2V0VUludDY0KHVpbnQ2NF8gLSAxKTsKCQkJU1RBVFM6OlNUQVRfSU5DUkVNRU5UKGhhc2gsIHN0YXRpY19jYXN0PGZsb2F0PigxKSk7CgkJCXJldHVybjsKCQl9CgkJY2FzZSBzU3RhdERhdGE6OlR5cGU6OlNUUklORzoKCQkJU1RBVFM6OlNUQVRfU0VUX1NUUklORyhoYXNoLCB2YWx1ZS5kYXRhKCksIHRydWUpOwoJCQlyZXR1cm47CgkJY2FzZSBzU3RhdERhdGE6OlR5cGU6OlBBQ0tFRDoKCQl7CgkJCWF1dG8gdWludDY0XyA9IHN0ZDo6c3RydG91bGwodmFsdWUuZGF0YSgpLCBudWxscHRyLCAxMCk7CgkJCVN0YXRzOjpTZXRNYXNrZWRBbGwoaGFzaCwgdWludDY0Xyk7CgkJCXJldHVybjsKCQl9CgkJY2FzZSBzU3RhdERhdGE6OlR5cGU6OlVTRVJJRDoKCQkJaWYgKHZhbHVlLmZpbmRfZmlyc3Rfbm90X29mKCIwMTIzNDU2Nzg5IikgPT0gc3RkOjpzdHJpbmc6Om5wb3MgJiYgIXZhbHVlLmVtcHR5KCkpCgkJCQlTVEFUUzo6U1RBVF9TRVRfVVNFUl9JRChoYXNoLCB2YWx1ZS5kYXRhKCksIHRydWUpOwoJCQlyZXR1cm47CgkJY2FzZSBzU3RhdERhdGE6OlR5cGU6OkRBVEU6CgkJewoJCQlzdGQ6OnN0cmluZ3N0cmVhbSBzcyh2YWx1ZS5kYXRhKCkpOwoJCQlzdGQ6OnN0cmluZyB0b2tlbjsKCQkJc3RkOjp2ZWN0b3I8aW50PiBkYXRlOwoJCQlkYXRlLnJlc2VydmUoNyk7CgoJCQl3aGlsZSAoc3RkOjpnZXRsaW5lKHNzLCB0b2tlbiwgJywnKSkKCQkJewoJCQkJdWludDMyX3QgZGF0ZV90b2tlbiA9IDA7CgkJCQlhdXRvIFtwdHIsIGVjXSA9IHN0ZDo6ZnJvbV9jaGFycyh0b2tlbi5jX3N0cigpLCB0b2tlbi5jX3N0cigpICsgdG9rZW4uc2l6ZSgpLCBkYXRlX3Rva2VuKTsKCQkJCWlmIChlYyAhPSBzdGQ6OmVycmMoKSkKCQkJCQlyZXR1cm47CgoJCQkJZGF0ZS5lbXBsYWNlX2JhY2soZGF0ZV90b2tlbik7CgkJCX0KCgkJCWlmIChkYXRlLnNpemUoKSA9PSA3KQoJCQl7CgkJCQlEYXRlIHRlbXB7CgkJCQkgICAgZGF0ZVswXSwgLy8gWWVhcgoJCQkJICAgIGRhdGVbMV0sIC8vIE1vbnRoCgkJCQkgICAgZGF0ZVsyXSwgLy8gRGF5CgkJCQkgICAgZGF0ZVszXSwgLy8gSG91cgoJCQkJICAgIGRhdGVbNF0sIC8vIE1pbnV0ZQoJCQkJICAgIGRhdGVbNV0sIC8vIFNlY29uZAoJCQkJICAgIGRhdGVbNl0gIC8vIE1pbGxpc2Vjb25kCgkJCQl9OwoJCQkJaWYgKENoZWNrRGF0ZSh0ZW1wKSkKCQkJCXsKCQkJCQlTVEFUUzo6U1RBVF9TRVRfREFURShoYXNoLCAmdGVtcCwgc2l6ZW9mKERhdGUpIC8gOCwgdHJ1ZSk7CgkJCQl9CgkJCX0KCQkJcmV0dXJuOwoJCX0KCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6UE9TOgoJCXsKCQkJc3RkOjpzdHJpbmdzdHJlYW0gc3ModmFsdWUuZGF0YSgpKTsKCQkJc3RkOjpzdHJpbmcgdG9rZW47CgkJCXN0ZDo6dmVjdG9yPGZsb2F0PiBwb3M7CgkJCXBvcy5yZXNlcnZlKDMpOwoKCQkJd2hpbGUgKHN0ZDo6Z2V0bGluZShzcywgdG9rZW4sICcsJykpCgkJCXsKCQkJCWZsb2F0IHBvc190b2tlbiA9IDAuMGY7CgkJCQlhdXRvIFtwdHIsIGVjXSA9IHN0ZDo6ZnJvbV9jaGFycyh0b2tlbi5jX3N0cigpLCB0b2tlbi5jX3N0cigpICsgdG9rZW4uc2l6ZSgpLCBwb3NfdG9rZW4pOwoJCQkJaWYgKGVjICE9IHN0ZDo6ZXJyYygpKQoJCQkJCXJldHVybjsKCgkJCQlwb3MuZW1wbGFjZV9iYWNrKHBvc190b2tlbik7CgkJCX0KCQkJaWYgKHBvcy5zaXplKCkgPT0gMykKCQkJewoJCQkJU1RBVFM6OlNUQVRfU0VUX1BPUyhoYXNoLCBwb3NbMF0sIHBvc1sxXSwgcG9zWzJdLCB0cnVlKTsKCQkJfQoJCQlyZXR1cm47CgkJfQoKCQlkZWZhdWx0OgoJCQlyZXR1cm47IC8vIGRhdGEgdHlwZSBub3Qgc3VwcG9ydGVkCgkJfQoJfQoKCXN0YXRpYyBib29sIFJlbmRlclN0YXRFZGl0b3IoU3RhdFZhbHVlJiB2YWx1ZSwgc1N0YXREYXRhKiBkYXRhKQoJewoJCUltR3VpOjpTZXROZXh0SXRlbVdpZHRoKDE1MC5mKTsKCQlzd2l0Y2ggKGRhdGEtPkdldFR5cGUoKSkKCQl7CgkJY2FzZSBzU3RhdERhdGE6OlR5cGU6Ol9CT09MOgoJCQlyZXR1cm4gSW1HdWk6OkNoZWNrYm94KCLlgLwiLCAmdmFsdWUubV9Bc0Jvb2wpOwoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpGTE9BVDoKCQkJcmV0dXJuIEltR3VpOjpJbnB1dEZsb2F0KCJWYWx1ZSIsICZ2YWx1ZS5tX0FzRmxvYXRbMF0pOwoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpJTlQ6CgkJCXJldHVybiBJbUd1aTo6SW5wdXRJbnQoIlZhbHVlIiwgJnZhbHVlLm1fQXNJbnQpOwoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpVSU5UMzI6CgkJCXJldHVybiBJbUd1aTo6SW5wdXRTY2FsYXIoIlZhbHVlIiwgSW1HdWlEYXRhVHlwZV9VMzIsICZ2YWx1ZS5tX0FzSW50KTsKCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6VUlOVDE2OgoJCQlyZXR1cm4gSW1HdWk6OklucHV0U2NhbGFyKCJWYWx1ZSIsIEltR3VpRGF0YVR5cGVfVTE2LCAmdmFsdWUubV9Bc0ludCk7CgkJY2FzZSBzU3RhdERhdGE6OlR5cGU6OlVJTlQ4OgoJCQlyZXR1cm4gSW1HdWk6OklucHV0U2NhbGFyKCJWYWx1ZSIsIEltR3VpRGF0YVR5cGVfVTgsICZ2YWx1ZS5tX0FzSW50KTsKCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6SU5UNjQ6CgkJCXJldHVybiBJbUd1aTo6SW5wdXRTY2FsYXIoIlZhbHVlIiwgSW1HdWlEYXRhVHlwZV9TNjQsICZ2YWx1ZS5tX0FzVTY0KTsKCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6VUlOVDY0OgoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpVU0VSSUQ6CgkJCXJldHVybiBJbUd1aTo6SW5wdXRTY2FsYXIoIlZhbHVlIiwgSW1HdWlEYXRhVHlwZV9VNjQsICZ2YWx1ZS5tX0FzVTY0KTsKCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6U1RSSU5HOgoJCQlyZXR1cm4gSW1HdWk6OklucHV0VGV4dCgi5YC8IiwgdmFsdWUubV9Bc1N0cmluZywgc2l6ZW9mKHZhbHVlLm1fQXNTdHJpbmcpKTsKCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6UEFDS0VEOgoJCQlyZXR1cm4gSW1HdWk6OkJpdGZpZWxkKCJWYWx1ZSIsICZ2YWx1ZS5tX0FzVTY0KTsKCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6UE9TOgoJCQlJbUd1aTo6UHVzaEl0ZW1XaWR0aCg1MC4wZik7CgkJCUltR3VpOjpJbnB1dEZsb2F0KCJYIiwgJnZhbHVlLm1fQXNGbG9hdFswXSk7CgkJCUltR3VpOjpTYW1lTGluZSgpOwoJCQlJbUd1aTo6SW5wdXRGbG9hdCgiWSIsICZ2YWx1ZS5tX0FzRmxvYXRbMV0pOwoJCQlJbUd1aTo6U2FtZUxpbmUoKTsKCQkJSW1HdWk6OklucHV0RmxvYXQoIloiLCAmdmFsdWUubV9Bc0Zsb2F0WzJdKTsKCQkJSW1HdWk6OlBvcEl0ZW1XaWR0aCgpOwoJCQlyZXR1cm4gdHJ1ZTsKCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6REFURToKCQl7CgkJCUltR3VpOjpQdXNoSXRlbVdpZHRoKDYwLjBmKTsKCQkJSW1HdWk6OklucHV0U2NhbGFyKCJZZWFyIiwgSW1HdWlEYXRhVHlwZV9VMzIsICZ2YWx1ZS5tX0RhdGUuWWVhcik7CgkJCUltR3VpOjpTYW1lTGluZSgpOwoJCQlJbUd1aTo6UG9wSXRlbVdpZHRoKCk7CgkJCUltR3VpOjpQdXNoSXRlbVdpZHRoKDUwLjBmKTsKCQkJSW1HdWk6OklucHV0U2NhbGFyKCJNb250aCIsIEltR3VpRGF0YVR5cGVfVTMyLCAmdmFsdWUubV9EYXRlLk1vbnRoKTsKCQkJSW1HdWk6OlNhbWVMaW5lKCk7CgkJCUltR3VpOjpJbnB1dFNjYWxhcigiRGF5IiwgSW1HdWlEYXRhVHlwZV9VMzIsICZ2YWx1ZS5tX0RhdGUuRGF5KTsKCQkJSW1HdWk6OlNhbWVMaW5lKCk7CgkJCUltR3VpOjpJbnB1dFNjYWxhcigiSG91ciIsIEltR3VpRGF0YVR5cGVfVTMyLCAmdmFsdWUubV9EYXRlLkhvdXIpOwoJCQlJbUd1aTo6U2FtZUxpbmUoKTsKCQkJSW1HdWk6OklucHV0U2NhbGFyKCJNaW51dGUiLCBJbUd1aURhdGFUeXBlX1UzMiwgJnZhbHVlLm1fRGF0ZS5NaW51dGUpOwoJCQlJbUd1aTo6U2FtZUxpbmUoKTsKCQkJSW1HdWk6OklucHV0U2NhbGFyKCJTZWNvbmQiLCBJbUd1aURhdGFUeXBlX1UzMiwgJnZhbHVlLm1fRGF0ZS5TZWNvbmQpOwoJCQlJbUd1aTo6U2FtZUxpbmUoKTsKCQkJSW1HdWk6OklucHV0U2NhbGFyKCJNaWxsaXNlY29uZCIsIEltR3VpRGF0YVR5cGVfVTMyLCAmdmFsdWUubV9EYXRlLk1pbGxpc2Vjb25kKTsKCQkJSW1HdWk6OlBvcEl0ZW1XaWR0aCgpOwoJCQlpZiAoQ2hlY2tEYXRlKHZhbHVlLm1fRGF0ZSkpCgkJCQlyZXR1cm4gdHJ1ZTsKCQkJZWxzZQoJCQl7CgkJCQlJbUd1aTo6VGV4dENvbG9yZWQoSW1WZWM0KDAuOTU3ZiwgMC42NDNmLCAwLjM3NmYsIDEuMDBmKSwgIlRoZSBlbnRlcmVkIGRhdGUgb3IgdGltZSBpcyBpbnZhbGlkLCBwbGVhc2UgcmVjaGVjayB0aGUgaW5wdXQgZGF0YS4iKTsKCQkJCXJldHVybiBmYWxzZTsKCQkJfQoJCX0KCQljYXNlIHNTdGF0RGF0YTo6VHlwZTo6UFJPRklMRV9TRVRUSU5HOgoJCWNhc2Ugc1N0YXREYXRhOjpUeXBlOjpURVhUTEFCRUw6CgkJZGVmYXVsdDoKCQkJSW1HdWk6OkJlZ2luRGlzYWJsZWQoKTsKCQkJSW1HdWk6OlRleHQoIuS4jeaUr+aMgeeahOaVsOaNruexu+WeiyIpOwoJCQlJbUd1aTo6RW5kRGlzYWJsZWQoKTsKCQkJcmV0dXJuIGZhbHNlOyAvLyBkYXRhIHR5cGUgbm90IHN1cHBvcnRlZAoJCX0KCX0KCglzdGF0aWMgUGFja2VkU3RhdEluZm8gR2V0UGFja2VkU3RhdEluZm8oaW50IGluZGV4KQoJewoJCVBhY2tlZFN0YXRJbmZvIGluZm97fTsKCQlpbnQgcm93OwoJCWJvb2wgdW5rOwoKCQlpbmZvLm1fSW5kZXggPSBpbmRleDsKCQlQb2ludGVycy5HZXRQYWNrZWRTdGF0RGF0YShpbmRleCwgJnJvdywgJmluZm8ubV9Jc0Jvb2xTdGF0LCAmdW5rKTsKCgkJaWYgKHJvdyAhPSAwIHx8IGluZGV4IDw9IDE5MSkKCQkJaW5mby5tX0lzVmFsaWQgPSB0cnVlOwoKCQlyZXR1cm4gaW5mbzsKCX0KCglzdGF0aWMgdm9pZCBSZWFkUGFja2VkU3RhdChTdGF0VmFsdWUmIHZhbHVlLCBjb25zdCBQYWNrZWRTdGF0SW5mbyYgaW5mbykKCXsKCQlpZiAoaW5mby5tX0lzQm9vbFN0YXQpCgkJCXZhbHVlLm1fQXNCb29sID0gU1RBVFM6OkdFVF9QQUNLRURfU1RBVF9CT09MX0NPREUoaW5mby5tX0luZGV4LCAtMSk7CgkJZWxzZQoJCQl2YWx1ZS5tX0FzSW50ID0gU1RBVFM6OkdFVF9QQUNLRURfU1RBVF9JTlRfQ09ERShpbmZvLm1fSW5kZXgsIC0xKTsKCX0KCglzdGF0aWMgdm9pZCBXcml0ZVBhY2tlZFN0YXQoY29uc3QgU3RhdFZhbHVlJiB2YWx1ZSwgY29uc3QgUGFja2VkU3RhdEluZm8mIGluZm8pCgl7CgkJaWYgKGluZm8ubV9Jc0Jvb2xTdGF0KQoJCQlTVEFUUzo6U0VUX1BBQ0tFRF9TVEFUX0JPT0xfQ09ERShpbmZvLm1fSW5kZXgsIHZhbHVlLm1fQXNCb29sLCAtMSk7CgkJZWxzZQoJCQlTVEFUUzo6U0VUX1BBQ0tFRF9TVEFUX0lOVF9DT0RFKGluZm8ubV9JbmRleCwgdmFsdWUubV9Bc0ludCwgLTEpOwoJfQoKCXN0YXRpYyB2b2lkIFdyaXRlUGFja2VkU3RhdFJhbmdlKGludCBzdGFydCwgaW50IGVuZCwgaW50IHZhbHVlKQoJewoJCWZvciAoaW50IGkgPSBzdGFydDsgaSA8PSBlbmQ7IGkrKykKCQl7CgkJCWF1dG8gaW5mbyA9IEdldFBhY2tlZFN0YXRJbmZvKGkpOwoJCQlpZiAoIWluZm8ubV9Jc1ZhbGlkKQoJCQkJYnJlYWs7IC8vIHRoZSByZXN0IGFyZSBwcm9iYWJseSBub3QgdmFsaWQsIGVpdGhlcgoKCQkJaWYgKGluZm8ubV9Jc0Jvb2xTdGF0KQoJCQkJU1RBVFM6OlNFVF9QQUNLRURfU1RBVF9CT09MX0NPREUoaW5mby5tX0luZGV4LCBzdGF0aWNfY2FzdDxib29sPih2YWx1ZSksIC0xKTsKCQl9Cgl9CgoJc3RhdGljIGJvb2wgUmVuZGVyUGFja2VkU3RhdEVkaXRvcihTdGF0VmFsdWUmIHZhbHVlLCBjb25zdCBQYWNrZWRTdGF0SW5mbyYgaW5mbykKCXsKCQlJbUd1aTo6U2V0TmV4dEl0ZW1XaWR0aCgxNTAuZik7CgkJaWYgKGluZm8ubV9Jc0Jvb2xTdGF0KQoJCQlyZXR1cm4gSW1HdWk6OkNoZWNrYm94KCJWYWx1ZSMjcGFja2VkIiwgJnZhbHVlLm1fQXNCb29sKTsKCQllbHNlCgkJCXJldHVybiBJbUd1aTo6SW5wdXRTY2FsYXIoIlZhbHVlIyNwYWNrZWQiLCBJbUd1aURhdGFUeXBlX1U4LCAmdmFsdWUubV9Bc0ludCk7Cgl9CgoJc3RkOjpzaGFyZWRfcHRyPENhdGVnb3J5PiBCdWlsZFN0YXRFZGl0b3JNZW51KCkKCXsKCQlhdXRvIG1lbnUgPSBzdGQ6Om1ha2Vfc2hhcmVkPENhdGVnb3J5Pigi5bGe5oCn57yW6L6R5ZmoIik7CgkJYXV0byBub3JtYWwgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi5bi46KeEIik7CgkJYXV0byBwYWNrZWQgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi5omT5YyFIik7CgkJYXV0byBwYWNrZWRfcmFuZ2UgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi5omT5YyF6IyD5Zu0Iik7CgkJYXV0byBmcm9tX2NsaXBib2FyZCA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLku47liarotLTmnb8iKTsKCgkJbm9ybWFsLT5BZGRJdGVtKHN0ZDo6bWFrZV91bmlxdWU8SW1HdWlJdGVtPihbXSB7CgkJCWlmICghTmF0aXZlSW52b2tlcjo6QXJlSGFuZGxlcnNDYWNoZWQoKSkKCQkJCXJldHVybiBJbUd1aTo6VGV4dERpc2FibGVkKCJOYXRpdmVzIG5vdCBjYWNoZWQgeWV0Iik7CgoJCQlzdGF0aWMgU3RhdEluZm8gY3VycmVudF9pbmZvOwoJCQlzdGF0aWMgY2hhciBzdGF0X2J1Zls0OF17fTsKCQkJc3RhdGljIFN0YXRWYWx1ZSB2YWx1ZXt9OwoKCQkJSW1HdWk6OlNldE5leHRJdGVtV2lkdGgoMzAwLmYpOwoJCQlpZiAoSW1HdWk6OklucHV0VGV4dCgi5ZCN56ewIiwgc3RhdF9idWYsIHNpemVvZihzdGF0X2J1ZikpKQoJCQl7CgkJCQljdXJyZW50X2luZm8gPSBHZXRTdGF0SW5mbyhzdGF0X2J1Zik7CgkJCQlpZiAoY3VycmVudF9pbmZvLklzVmFsaWQoKSkKCQkJCQlSZWFkU3RhdChjdXJyZW50X2luZm8ubV9OYW1lSGFzaCx2YWx1ZSwgY3VycmVudF9pbmZvLm1fRGF0YSk7CgkJCX0KCgkJCWlmICghY3VycmVudF9pbmZvLklzVmFsaWQoKSkKCQkJCXJldHVybiBJbUd1aTo6VGV4dERpc2FibGVkKCJTdGF0IG5vdCBmb3VuZCIpOwoJCQllbHNlIGlmIChjdXJyZW50X2luZm8ubV9Ob3JtYWxpemVkKQoJCQl7CgkJCQlJbUd1aTo6VGV4dCgiTm9ybWFsaXplZCBuYW1lIHRvOiAlcyIsIGN1cnJlbnRfaW5mby5tX05hbWUuZGF0YSgpKTsKCQkJfQoKCQkJYm9vbCBjYW5fZWRpdCA9IFJlbmRlclN0YXRFZGl0b3IodmFsdWUsIGN1cnJlbnRfaW5mby5tX0RhdGEpOwoKCQkJaWYgKGNhbl9lZGl0KQoJCQkJY2FuX2VkaXQgPSAhY3VycmVudF9pbmZvLm1fRGF0YS0+SXNDb250cm9sbGVkQnlOZXRzaG9wKCk7CQkJCgoJCQlpZiAoSW1HdWk6OkJ1dHRvbigi5Yi35pawIikpCgkJCQlSZWFkU3RhdChjdXJyZW50X2luZm8ubV9OYW1lSGFzaCx2YWx1ZSwgY3VycmVudF9pbmZvLm1fRGF0YSk7CgkJCUltR3VpOjpTYW1lTGluZSgpOwoJCQlJbUd1aTo6QmVnaW5EaXNhYmxlZCghY2FuX2VkaXQpOwoJCQlpZiAoSW1HdWk6OkJ1dHRvbigi5YaZ5YWlIikpCgkJCQlGaWJlclBvb2w6OlB1c2goW10gewoJCQkJCVdyaXRlU3RhdChjdXJyZW50X2luZm8ubV9OYW1lSGFzaCwgdmFsdWUsIGN1cnJlbnRfaW5mby5tX0RhdGEpOwoJCQkJfSk7CgkJCWlmIChJbUd1aTo6SXNNb3VzZUNsaWNrZWQoSW1HdWlNb3VzZUJ1dHRvbl9SaWdodCkgJiYgSW1HdWk6OklzSXRlbUhvdmVyZWQoSW1HdWlIb3ZlcmVkRmxhZ3NfQWxsb3dXaGVuRGlzYWJsZWQpKQoJCQkJRmliZXJQb29sOjpQdXNoKFtdIHsKCQkJCQlXcml0ZVN0YXQoY3VycmVudF9pbmZvLm1fTmFtZUhhc2gsIHZhbHVlLCBjdXJyZW50X2luZm8ubV9EYXRhKTsKCQkJCX0pOwoJCQlpZiAoIWNhbl9lZGl0ICYmIEltR3VpOjpJc0l0ZW1Ib3ZlcmVkKEltR3VpSG92ZXJlZEZsYWdzX0FsbG93V2hlbkRpc2FibGVkKSkKCQkJCUltR3VpOjpTZXRUb29sdGlwKCJUaGlzIHN0YXQgc2hvdWxkIG5vdCBiZSBlZGl0ZWQgYnkgdGhlIGNsaWVudC4gUmlnaHQtY2xpY2sgdG8gZm9yY2UgdGhlIHdyaXRlIGFueXdheSIpOwoJCQlJbUd1aTo6RW5kRGlzYWJsZWQoKTsKCQl9KSk7CgoJCXBhY2tlZC0+QWRkSXRlbShzdGQ6Om1ha2VfdW5pcXVlPEltR3VpSXRlbT4oW10gewoJCQlpZiAoIU5hdGl2ZUludm9rZXI6OkFyZUhhbmRsZXJzQ2FjaGVkKCkpCgkJCQlyZXR1cm4gSW1HdWk6OlRleHREaXNhYmxlZCgiTmF0aXZlcyBub3QgY2FjaGVkIHlldCIpOwoKCQkJLy8gVE9ETzogaW1wcm92ZSBwYWNrZWQgc3RhdCBlZGl0b3IKCQkJc3RhdGljIFBhY2tlZFN0YXRJbmZvIGN1cnJlbnRfaW5mb3swLCBmYWxzZSwgdHJ1ZX07CgkJCXN0YXRpYyBTdGF0VmFsdWUgdmFsdWV7fTsKCgkJCUltR3VpOjpTZXROZXh0SXRlbVdpZHRoKDIwMC5mKTsKCQkJaWYgKEltR3VpOjpJbnB1dEludCgiSW5kZXgiLCAmY3VycmVudF9pbmZvLm1fSW5kZXgpKQoJCQl7CgkJCQljdXJyZW50X2luZm8gPSBHZXRQYWNrZWRTdGF0SW5mbyhjdXJyZW50X2luZm8ubV9JbmRleCk7CgkJCQlpZiAoY3VycmVudF9pbmZvLklzVmFsaWQoKSkKCQkJCQlSZWFkUGFja2VkU3RhdCh2YWx1ZSwgY3VycmVudF9pbmZvKTsKCQkJfQoKCQkJaWYgKCFjdXJyZW50X2luZm8uSXNWYWxpZCgpKQoJCQkJcmV0dXJuIEltR3VpOjpUZXh0RGlzYWJsZWQoIkluZGV4IG5vdCB2YWxpZCIpOwoKCQkJUmVuZGVyUGFja2VkU3RhdEVkaXRvcih2YWx1ZSwgY3VycmVudF9pbmZvKTsKCgkJCWlmIChJbUd1aTo6QnV0dG9uKCJSZWZyZXNoIyNwYWNrZWQiKSkKCQkJCVJlYWRQYWNrZWRTdGF0KHZhbHVlLCBjdXJyZW50X2luZm8pOwoJCQlJbUd1aTo6U2FtZUxpbmUoKTsKCQkJaWYgKEltR3VpOjpCdXR0b24oIldyaXRlIyNwYWNrZWQiKSkKCQkJCUZpYmVyUG9vbDo6UHVzaChbXSB7CgkJCQkJV3JpdGVQYWNrZWRTdGF0KHZhbHVlLCBjdXJyZW50X2luZm8pOwoJCQkJfSk7CgkJfSkpOwoKCQlwYWNrZWRfcmFuZ2UtPkFkZEl0ZW0oc3RkOjptYWtlX3VuaXF1ZTxJbUd1aUl0ZW0+KFtdIHsKCQkJaWYgKCFOYXRpdmVJbnZva2VyOjpBcmVIYW5kbGVyc0NhY2hlZCgpKQoJCQkJcmV0dXJuIEltR3VpOjpUZXh0RGlzYWJsZWQoIk5hdGl2ZXMgbm90IGNhY2hlZCB5ZXQiKTsKCgkJCXN0YXRpYyBpbnQgc3RhcnR7fSwgZW5ke30sIHZhbHVle307CgoJCQlJbUd1aTo6U2V0TmV4dEl0ZW1XaWR0aCgxNTAuZik7CgkJCUltR3VpOjpJbnB1dEludCgiU3RhcnQiLCAmc3RhcnQpOwoJCQlJbUd1aTo6U2FtZUxpbmUoKTsKCQkJSW1HdWk6OlNldE5leHRJdGVtV2lkdGgoMTUwLmYpOwoJCQlJbUd1aTo6SW5wdXRJbnQoIkVuZCIsICZlbmQpOwoJCQlJbUd1aTo6U2V0TmV4dEl0ZW1XaWR0aCgxNTAuZik7CgkJCUltR3VpOjpJbnB1dFNjYWxhcigiVmFsdWUjI3BhY2tlZF9yYW5nZSIsIEltR3VpRGF0YVR5cGVfVTgsICZ2YWx1ZSk7CgkJCUltR3VpOjpTYW1lTGluZSgpOwoJCQlpZiAoSW1HdWk6OkJ1dHRvbigiV3JpdGUjI3BhY2tlZF9yYW5nZSIpKQoJCQkJRmliZXJQb29sOjpQdXNoKFtdIHsKCQkJCQlXcml0ZVBhY2tlZFN0YXRSYW5nZShzdGFydCwgZW5kLCB2YWx1ZSk7CgkJCQl9KTsKCQl9KSk7CgoJCWZyb21fY2xpcGJvYXJkLT5BZGRJdGVtKHN0ZDo6bWFrZV91bmlxdWU8SW1HdWlJdGVtPihbXSB7CgkJCWlmICghTmF0aXZlSW52b2tlcjo6QXJlSGFuZGxlcnNDYWNoZWQoKSkKCQkJCXJldHVybiBJbUd1aTo6VGV4dERpc2FibGVkKCJOYXRpdmVzIG5vdCBjYWNoZWQgeWV0Iik7CgoJCQlpZiAoSW1HdWk6OkJ1dHRvbigi5LuO5Ymq6LS05p2/5Yqg6L29IikpCgkJCXsKCQkJCWF1dG8gY2xpcF90ZXh0ID0gc3RkOjpzdHJpbmcoSW1HdWk6OkdldENsaXBib2FyZFRleHQoKSk7CgkJCQlGaWJlclBvb2w6OlB1c2goW2NsaXBfdGV4dF0gewoJCQkJCWZvciAoYXV0byBsaW5lIDogY2xpcF90ZXh0IHwgc3RkOjpyYW5nZXM6OnZpZXdzOjpzcGxpdCgnXG4nKSkKCQkJCQl7CgkJCQkJCWF1dG8gY29tcG9uZW50cyA9IFRyaW1TdHJpbmcoc3RkOjpzdHJpbmdfdmlld3tsaW5lLmJlZ2luKCksIGxpbmUuZW5kKCl9KSB8IHN0ZDo6cmFuZ2VzOjp2aWV3czo6c3BsaXQoJz0nKSB8IHN0ZDo6cmFuZ2VzOjp0bzxzdGQ6OnZlY3RvcjxzdGQ6OnN0cmluZz4+KCk7CgoJCQkJCQlpZiAoY29tcG9uZW50cy5zaXplKCkgIT0gMikKCQkJCQkJewoJCQkJCQkJTE9HRihXQVJOSU5HLCAiTG9hZCBGcm9tIENsaXBib2FyZDogbGluZSBcInt9XCIgaXMgbWFsZm9ybWVkIiwgc3RkOjpzdHJpbmdfdmlld3tsaW5lLmJlZ2luKCksIGxpbmUuZW5kKCl9KTsKCQkJCQkJCWNvbnRpbnVlOwoJCQkJCQl9CgoJCQkJCQlhdXRvIGluZm8gPSBHZXRTdGF0SW5mbyhUcmltU3RyaW5nKGNvbXBvbmVudHNbMF0pKTsKCQkJCQkJaWYgKCFpbmZvLklzVmFsaWQoKSkKCQkJCQkJewoJCQkJCQkJTE9HRihXQVJOSU5HLCAiTG9hZCBGcm9tIENsaXBib2FyZDogY2Fubm90IGZpbmQgc3RhdCB7fSIsIGNvbXBvbmVudHNbMF0pOwoJCQkJCQkJY29udGludWU7CgkJCQkJCX0KCgkJCQkJCVdyaXRlU3RhdFdpdGhTdHJpbmdWYWx1ZShpbmZvLm1fTmFtZUhhc2gsIFRyaW1TdHJpbmcoY29tcG9uZW50c1sxXSksIGluZm8ubV9EYXRhKTsKCQkJCQl9CgkJCQl9KTsKCQkJfQoJCX0pKTsKCgkJbWVudS0+QWRkSXRlbShzdGQ6Om1vdmUobm9ybWFsKSk7CgkJbWVudS0+QWRkSXRlbShzdGQ6Om1vdmUocGFja2VkKSk7CgkJbWVudS0+QWRkSXRlbShzdGQ6Om1vdmUocGFja2VkX3JhbmdlKSk7CgkJbWVudS0+QWRkSXRlbShzdGQ6Om1vdmUoZnJvbV9jbGlwYm9hcmQpKTsKCQlyZXR1cm4gbWVudTsKCX0KfQ==
+﻿#include "core/backend/FiberPool.hpp"
+#include "core/frontend/widgets/imgui_bitfield.hpp"
+#include "game/backend/AnticheatBypass.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/gta/Stats.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "StatEditor.hpp"
+#include "types/stats/CStatsMgr.hpp"
+#include <charconv>
+
+namespace YimMenu::Submenus
+{
+	struct StatInfo
+	{
+		std::string m_Name;
+		std::uint32_t m_NameHash = 0;
+		bool m_Normalized = false;
+		sStatData* m_Data = nullptr;
+
+		bool IsValid() const
+		{
+			return m_Data != nullptr;
+		}
+	};
+
+	struct PackedStatInfo
+	{
+		int m_Index;
+		bool m_IsBoolStat;
+		bool m_IsValid;
+
+		bool IsValid() const
+		{
+			return m_IsValid;
+		}
+	};
+
+	union StatValue {
+		float m_AsFloat[3];
+		int m_AsInt;
+		bool m_AsBool;
+		std::uint64_t m_AsU64;
+		char m_AsString[21];
+		Date m_Date;
+	};
+
+	// https://stackoverflow.com/questions/66897068/can-trim-of-a-string-be-done-inplace-with-c20-ranges
+	static std::string_view TrimString(std::string_view string)
+	{
+		return std::string_view{
+		    std::ranges::find_if_not(
+		        string,
+		        [](auto c) {
+			        return std::isspace(c);
+		        }),
+		    std::ranges::find_if_not(
+		        string | std::views::reverse,
+		        [](auto c) {
+			        return std::isspace(c);
+		        }).base()};
+	}
+
+	static StatInfo GetStatInfo(std::string_view name_str)
+	{
+		StatInfo name{};
+		auto len = name_str.length();
+
+		// not sure why people do this
+		if (len > 1 && name_str[0] == '$')
+		{
+			auto it = name_str.begin();
+			std::advance(it, 1);
+			name_str = std::string_view{it, name_str.end()};
+			len--;
+			name.m_Normalized = true;
+		}
+
+		name.m_Name = name_str;
+
+		if (len > 3 && tolower(name_str[0]) == 'm' && tolower(name_str[1]) == 'p' && tolower(name_str[2]) == 'x')
+		{
+			if (auto last_char = Pointers.StatsMgr->GetStat("MPPLY_LAST_MP_CHAR"_J))
+			{
+				name.m_Name[2] = '0' + last_char->GetInt();
+				name.m_Normalized = true;
+			}
+		}
+
+		name.m_NameHash = Joaat(name.m_Name);
+		name.m_Data = Pointers.StatsMgr->GetStat(name.m_NameHash);
+
+		if (name.m_Data == nullptr && len > 3 && (tolower(name_str[0]) != 'm' || tolower(name_str[1]) != 'p' || !(tolower(name_str[2]) == '0' || tolower(name_str[2]) == '1')))
+		{
+			// stat names without a character prefix
+			auto last_char = Pointers.StatsMgr->GetStat("MPPLY_LAST_MP_CHAR"_J);
+			auto char_index = last_char ? last_char->GetInt() : 0;
+			auto char_prefix = char_index == 0 ? "MP0_" : "MP1_";
+			auto new_hash = Joaat(char_prefix + name.m_Name);
+			auto new_stat = Pointers.StatsMgr->GetStat(new_hash);
+
+			if (new_stat)
+			{
+				name.m_Name = char_prefix + name.m_Name;
+				name.m_NameHash = new_hash;
+				name.m_Data = new_stat;
+				name.m_Normalized = true;
+			}
+		}
+
+		return name;
+	}
+
+	static void ReadStat(std::uint32_t hash,StatValue& value, sStatData* data)
+	{
+		memset(&value, 0, sizeof(StatValue));
+
+		switch (data->GetType())
+		{
+		case sStatData::Type::_BOOL:
+			value.m_AsBool = data->GetBool();
+			return;
+		case sStatData::Type::FLOAT:
+			value.m_AsFloat[0] = data->GetFloat();
+			return;
+		case sStatData::Type::INT:
+		case sStatData::Type::UINT32:
+		case sStatData::Type::UINT16:
+		case sStatData::Type::UINT8:
+			value.m_AsInt = data->GetInt();
+			return;
+		case sStatData::Type::INT64:
+			value.m_AsU64 = data->GetInt64();
+			return;
+		case sStatData::Type::UINT64:
+		case sStatData::Type::PACKED:
+			value.m_AsU64 = data->GetUInt64();
+			return;
+		case sStatData::Type::STRING:
+			strncpy(value.m_AsString, data->GetString(), sizeof(value.m_AsString));
+			return;
+		case sStatData::Type::POS:
+			STATS::STAT_GET_POS(hash, &value.m_AsFloat[0], &value.m_AsFloat[1], &value.m_AsFloat[2], true);
+			return;
+		case sStatData::Type::DATE:
+			STATS::STAT_GET_DATE(hash, &value.m_Date, sizeof(Date) / 8, true);
+			return;
+		case sStatData::Type::USERID:
+		{
+			char user_id[21]{};
+			data->GetUserID(user_id, sizeof(user_id));
+			value.m_AsU64 = std::strtoull(user_id, nullptr, 10);
+			return;
+		}
+		case sStatData::Type::PROFILE_SETTING:
+		case sStatData::Type::TEXTLABEL:
+		default:
+			return; // data type not supported
+		}
+	}
+
+	static void WriteStat(std::uint32_t hash, StatValue& value, sStatData* data)
+	{
+		switch (data->GetType())
+		{
+		case sStatData::Type::_BOOL:
+			STATS::STAT_SET_BOOL(hash, value.m_AsBool, true);
+			return;
+		case sStatData::Type::FLOAT:
+			STATS::STAT_SET_FLOAT(hash, value.m_AsFloat[0], true);
+			return;
+		case sStatData::Type::INT:
+		case sStatData::Type::UINT32:
+		case sStatData::Type::UINT16:
+		case sStatData::Type::UINT8:
+			STATS::STAT_SET_INT(hash, value.m_AsInt, true);
+			return;
+		case sStatData::Type::INT64:			
+			data->SetInt64(value.m_AsU64 - 1);
+			STATS::STAT_INCREMENT(hash, static_cast<float>(1));
+			return;
+		case sStatData::Type::UINT64:
+			//Stats::SetMaskedAll(hash, value.m_AsU64);
+			//This code is simpler
+			//After writing, restarting will restore the data
+			data->SetUInt64(value.m_AsU64 - 1);
+			//You need to use STATS::STAT_INCREMENT to save the data on the server.
+			STATS::STAT_INCREMENT(hash, static_cast<float>(1));
+			return;
+		case sStatData::Type::STRING:
+			STATS::STAT_SET_STRING(hash, value.m_AsString, true);
+			return;
+		case sStatData::Type::USERID:
+		{
+			std::string user_id = std::to_string(value.m_AsU64);
+			STATS::STAT_SET_USER_ID(hash, user_id.c_str(), true);
+			//data->SetUserID(value.m_AsString);
+			return;
+		}
+		case sStatData::Type::PACKED:
+			/*data->SetUInt64(value.m_AsU64 - 1);
+			Packed data can't be written using STATS::STAT_INCREMENT
+			STATS::STAT_INCREMENT(hash, static_cast<float>(1));*/
+			Stats::SetMaskedAll(hash, value.m_AsU64);
+			return;
+		case sStatData::Type::POS:
+			STATS::STAT_SET_POS(hash, value.m_AsFloat[0], value.m_AsFloat[1], value.m_AsFloat[2], true);
+			return;
+		case sStatData::Type::DATE:
+			STATS::STAT_SET_DATE(hash, &value.m_Date, sizeof(Date) / 8, true);
+			return;
+		case sStatData::Type::PROFILE_SETTING:
+		case sStatData::Type::TEXTLABEL:
+		default:
+			return; // data type not supported
+		}
+	}
+
+	static bool CheckDate(Date date)
+	{
+		int &year = date.Year, &Month = date.Month, &day = date.Day, &Hour = date.Hour, &Minute = date.Minute, &Second = date.Second, &Mil = date.Millisecond;
+
+		int checkfeb = 30 + ((Month % 2) + (Month >= 8)) % 2;
+		checkfeb = checkfeb - (2 * (Month == 2));
+		checkfeb = checkfeb + ((Month == 2) && ((year % 100) && (year % 4 == 0) || (year % 400 == 0)));
+
+		if (year >= 0 && day >= 0 && day <= checkfeb && Month >= 0 && Month <= 12 && Hour >= 0 && Hour < 24 && Minute >= 0 && Minute < 60 && Second >= 0 && Second < 60 && Mil >= 0 && Mil < 1000)
+			return true;
+
+		return false;
+	}
+
+	// TODO: don't call std::string_view::data()
+	static void WriteStatWithStringValue(std::uint32_t hash, std::string_view value, sStatData* data)
+	{
+		switch (data->GetType())
+		{
+		case sStatData::Type::_BOOL:
+		{
+			bool _bool = false;
+			std::string as_string(value);
+			std::transform(as_string.begin(), as_string.end(), as_string.begin(), [](char c) {
+				return tolower(c);
+			});
+
+			if (as_string != "false" && as_string != "0")
+			{
+				_bool = true;
+			}
+
+			STATS::STAT_SET_BOOL(hash, _bool, true);
+			return;
+		}
+		case sStatData::Type::FLOAT:
+		{
+			auto _float = std::strtof(value.data(), nullptr);
+			STATS::STAT_SET_FLOAT(hash, _float, true);
+			return;
+		}
+		case sStatData::Type::INT:
+		case sStatData::Type::UINT32:
+		case sStatData::Type::UINT16:
+		case sStatData::Type::UINT8:
+		{
+			auto _int = std::strtol(value.data(), nullptr, 10);
+			STATS::STAT_SET_INT(hash, _int, true);
+			return;
+		}
+		case sStatData::Type::INT64:
+		{
+			auto int64_ = std::strtoll(value.data(), nullptr, 10);
+			data->SetInt64(int64_-1);
+			STATS::STAT_INCREMENT(hash, static_cast<float>(1));
+			return;
+		}
+		case sStatData::Type::UINT64:
+		{
+			auto uint64_ = std::strtoull(value.data(), nullptr, 10);
+			data->SetUInt64(uint64_ - 1);
+			STATS::STAT_INCREMENT(hash, static_cast<float>(1));
+			return;
+		}
+		case sStatData::Type::STRING:
+			STATS::STAT_SET_STRING(hash, value.data(), true);
+			return;
+		case sStatData::Type::PACKED:
+		{
+			auto uint64_ = std::strtoull(value.data(), nullptr, 10);
+			Stats::SetMaskedAll(hash, uint64_);
+			return;
+		}
+		case sStatData::Type::USERID:
+			if (value.find_first_not_of("0123456789") == std::string::npos && !value.empty())
+				STATS::STAT_SET_USER_ID(hash, value.data(), true);
+			return;
+		case sStatData::Type::DATE:
+		{
+			std::stringstream ss(value.data());
+			std::string token;
+			std::vector<int> date;
+			date.reserve(7);
+
+			while (std::getline(ss, token, ','))
+			{
+				uint32_t date_token = 0;
+				auto [ptr, ec] = std::from_chars(token.c_str(), token.c_str() + token.size(), date_token);
+				if (ec != std::errc())
+					return;
+
+				date.emplace_back(date_token);
+			}
+
+			if (date.size() == 7)
+			{
+				Date temp{
+				    date[0], // Year
+				    date[1], // Month
+				    date[2], // Day
+				    date[3], // Hour
+				    date[4], // Minute
+				    date[5], // Second
+				    date[6]  // Millisecond
+				};
+				if (CheckDate(temp))
+				{
+					STATS::STAT_SET_DATE(hash, &temp, sizeof(Date) / 8, true);
+				}
+			}
+			return;
+		}
+		case sStatData::Type::POS:
+		{
+			std::stringstream ss(value.data());
+			std::string token;
+			std::vector<float> pos;
+			pos.reserve(3);
+
+			while (std::getline(ss, token, ','))
+			{
+				float pos_token = 0.0f;
+				auto [ptr, ec] = std::from_chars(token.c_str(), token.c_str() + token.size(), pos_token);
+				if (ec != std::errc())
+					return;
+
+				pos.emplace_back(pos_token);
+			}
+			if (pos.size() == 3)
+			{
+				STATS::STAT_SET_POS(hash, pos[0], pos[1], pos[2], true);
+			}
+			return;
+		}
+
+		default:
+			return; // data type not supported
+		}
+	}
+
+	static bool RenderStatEditor(StatValue& value, sStatData* data)
+	{
+		ImGui::SetNextItemWidth(150.f);
+		switch (data->GetType())
+		{
+		case sStatData::Type::_BOOL:
+			return ImGui::Checkbox("值", &value.m_AsBool);
+		case sStatData::Type::FLOAT:
+			return ImGui::InputFloat("Value", &value.m_AsFloat[0]);
+		case sStatData::Type::INT:
+			return ImGui::InputInt("Value", &value.m_AsInt);
+		case sStatData::Type::UINT32:
+			return ImGui::InputScalar("Value", ImGuiDataType_U32, &value.m_AsInt);
+		case sStatData::Type::UINT16:
+			return ImGui::InputScalar("Value", ImGuiDataType_U16, &value.m_AsInt);
+		case sStatData::Type::UINT8:
+			return ImGui::InputScalar("Value", ImGuiDataType_U8, &value.m_AsInt);
+		case sStatData::Type::INT64:
+			return ImGui::InputScalar("Value", ImGuiDataType_S64, &value.m_AsU64);
+		case sStatData::Type::UINT64:
+		case sStatData::Type::USERID:
+			return ImGui::InputScalar("Value", ImGuiDataType_U64, &value.m_AsU64);
+		case sStatData::Type::STRING:
+			return ImGui::InputText("值", value.m_AsString, sizeof(value.m_AsString));
+		case sStatData::Type::PACKED:
+			return ImGui::Bitfield("Value", &value.m_AsU64);
+		case sStatData::Type::POS:
+			ImGui::PushItemWidth(50.0f);
+			ImGui::InputFloat("X", &value.m_AsFloat[0]);
+			ImGui::SameLine();
+			ImGui::InputFloat("Y", &value.m_AsFloat[1]);
+			ImGui::SameLine();
+			ImGui::InputFloat("Z", &value.m_AsFloat[2]);
+			ImGui::PopItemWidth();
+			return true;
+		case sStatData::Type::DATE:
+		{
+			ImGui::PushItemWidth(60.0f);
+			ImGui::InputScalar("Year", ImGuiDataType_U32, &value.m_Date.Year);
+			ImGui::SameLine();
+			ImGui::PopItemWidth();
+			ImGui::PushItemWidth(50.0f);
+			ImGui::InputScalar("Month", ImGuiDataType_U32, &value.m_Date.Month);
+			ImGui::SameLine();
+			ImGui::InputScalar("Day", ImGuiDataType_U32, &value.m_Date.Day);
+			ImGui::SameLine();
+			ImGui::InputScalar("Hour", ImGuiDataType_U32, &value.m_Date.Hour);
+			ImGui::SameLine();
+			ImGui::InputScalar("Minute", ImGuiDataType_U32, &value.m_Date.Minute);
+			ImGui::SameLine();
+			ImGui::InputScalar("Second", ImGuiDataType_U32, &value.m_Date.Second);
+			ImGui::SameLine();
+			ImGui::InputScalar("Millisecond", ImGuiDataType_U32, &value.m_Date.Millisecond);
+			ImGui::PopItemWidth();
+			if (CheckDate(value.m_Date))
+				return true;
+			else
+			{
+				ImGui::TextColored(ImVec4(0.957f, 0.643f, 0.376f, 1.00f), "The entered date or time is invalid, please recheck the input data.");
+				return false;
+			}
+		}
+		case sStatData::Type::PROFILE_SETTING:
+		case sStatData::Type::TEXTLABEL:
+		default:
+			ImGui::BeginDisabled();
+			ImGui::Text("不支持的数据类型");
+			ImGui::EndDisabled();
+			return false; // data type not supported
+		}
+	}
+
+	static PackedStatInfo GetPackedStatInfo(int index)
+	{
+		PackedStatInfo info{};
+		int row;
+		bool unk;
+
+		info.m_Index = index;
+		Pointers.GetPackedStatData(index, &row, &info.m_IsBoolStat, &unk);
+
+		if (row != 0 || index <= 191)
+			info.m_IsValid = true;
+
+		return info;
+	}
+
+	static void ReadPackedStat(StatValue& value, const PackedStatInfo& info)
+	{
+		if (info.m_IsBoolStat)
+			value.m_AsBool = STATS::GET_PACKED_STAT_BOOL_CODE(info.m_Index, -1);
+		else
+			value.m_AsInt = STATS::GET_PACKED_STAT_INT_CODE(info.m_Index, -1);
+	}
+
+	static void WritePackedStat(const StatValue& value, const PackedStatInfo& info)
+	{
+		if (info.m_IsBoolStat)
+			STATS::SET_PACKED_STAT_BOOL_CODE(info.m_Index, value.m_AsBool, -1);
+		else
+			STATS::SET_PACKED_STAT_INT_CODE(info.m_Index, value.m_AsInt, -1);
+	}
+
+	static void WritePackedStatRange(int start, int end, int value)
+	{
+		for (int i = start; i <= end; i++)
+		{
+			auto info = GetPackedStatInfo(i);
+			if (!info.m_IsValid)
+				break; // the rest are probably not valid, either
+
+			if (info.m_IsBoolStat)
+				STATS::SET_PACKED_STAT_BOOL_CODE(info.m_Index, static_cast<bool>(value), -1);
+		}
+	}
+
+	static bool RenderPackedStatEditor(StatValue& value, const PackedStatInfo& info)
+	{
+		ImGui::SetNextItemWidth(150.f);
+		if (info.m_IsBoolStat)
+			return ImGui::Checkbox("Value##packed", &value.m_AsBool);
+		else
+			return ImGui::InputScalar("Value##packed", ImGuiDataType_U8, &value.m_AsInt);
+	}
+
+	std::shared_ptr<Category> BuildStatEditorMenu()
+	{
+		auto menu = std::make_shared<Category>("属性编辑器");
+		auto normal = std::make_shared<Group>("常规");
+		auto packed = std::make_shared<Group>("打包");
+		auto packed_range = std::make_shared<Group>("打包范围");
+		auto from_clipboard = std::make_shared<Group>("从剪贴板");
+
+		normal->AddItem(std::make_unique<ImGuiItem>([] {
+			if (!NativeInvoker::AreHandlersCached())
+				return ImGui::TextDisabled("Natives not cached yet");
+
+			static StatInfo current_info;
+			static char stat_buf[48]{};
+			static StatValue value{};
+
+			ImGui::SetNextItemWidth(300.f);
+			if (ImGui::InputText("名称", stat_buf, sizeof(stat_buf)))
+			{
+				current_info = GetStatInfo(stat_buf);
+				if (current_info.IsValid())
+					ReadStat(current_info.m_NameHash,value, current_info.m_Data);
+			}
+
+			if (!current_info.IsValid())
+				return ImGui::TextDisabled("Stat not found");
+			else if (current_info.m_Normalized)
+			{
+				ImGui::Text("Normalized name to: %s", current_info.m_Name.data());
+			}
+
+			bool can_edit = RenderStatEditor(value, current_info.m_Data);
+
+			if (can_edit)
+				can_edit = !current_info.m_Data->IsControlledByNetshop();			
+
+			if (ImGui::Button("刷新"))
+				ReadStat(current_info.m_NameHash,value, current_info.m_Data);
+			ImGui::SameLine();
+			ImGui::BeginDisabled(!can_edit);
+			if (ImGui::Button("写入"))
+				FiberPool::Push([] {
+					WriteStat(current_info.m_NameHash, value, current_info.m_Data);
+				});
+			if (ImGui::IsMouseClicked(ImGuiMouseButton_Right) && ImGui::IsItemHovered(ImGuiHoveredFlags_AllowWhenDisabled))
+				FiberPool::Push([] {
+					WriteStat(current_info.m_NameHash, value, current_info.m_Data);
+				});
+			if (!can_edit && ImGui::IsItemHovered(ImGuiHoveredFlags_AllowWhenDisabled))
+				ImGui::SetTooltip("This stat should not be edited by the client. Right-click to force the write anyway");
+			ImGui::EndDisabled();
+		}));
+
+		packed->AddItem(std::make_unique<ImGuiItem>([] {
+			if (!NativeInvoker::AreHandlersCached())
+				return ImGui::TextDisabled("Natives not cached yet");
+
+			// TODO: improve packed stat editor
+			static PackedStatInfo current_info{0, false, true};
+			static StatValue value{};
+
+			ImGui::SetNextItemWidth(200.f);
+			if (ImGui::InputInt("Index", &current_info.m_Index))
+			{
+				current_info = GetPackedStatInfo(current_info.m_Index);
+				if (current_info.IsValid())
+					ReadPackedStat(value, current_info);
+			}
+
+			if (!current_info.IsValid())
+				return ImGui::TextDisabled("Index not valid");
+
+			RenderPackedStatEditor(value, current_info);
+
+			if (ImGui::Button("Refresh##packed"))
+				ReadPackedStat(value, current_info);
+			ImGui::SameLine();
+			if (ImGui::Button("Write##packed"))
+				FiberPool::Push([] {
+					WritePackedStat(value, current_info);
+				});
+		}));
+
+		packed_range->AddItem(std::make_unique<ImGuiItem>([] {
+			if (!NativeInvoker::AreHandlersCached())
+				return ImGui::TextDisabled("Natives not cached yet");
+
+			static int start{}, end{}, value{};
+
+			ImGui::SetNextItemWidth(150.f);
+			ImGui::InputInt("Start", &start);
+			ImGui::SameLine();
+			ImGui::SetNextItemWidth(150.f);
+			ImGui::InputInt("End", &end);
+			ImGui::SetNextItemWidth(150.f);
+			ImGui::InputScalar("Value##packed_range", ImGuiDataType_U8, &value);
+			ImGui::SameLine();
+			if (ImGui::Button("Write##packed_range"))
+				FiberPool::Push([] {
+					WritePackedStatRange(start, end, value);
+				});
+		}));
+
+		from_clipboard->AddItem(std::make_unique<ImGuiItem>([] {
+			if (!NativeInvoker::AreHandlersCached())
+				return ImGui::TextDisabled("Natives not cached yet");
+
+			if (ImGui::Button("从剪贴板加载"))
+			{
+				auto clip_text = std::string(ImGui::GetClipboardText());
+				FiberPool::Push([clip_text] {
+					for (auto line : clip_text | std::ranges::views::split('\n'))
+					{
+						auto components = TrimString(std::string_view{line.begin(), line.end()}) | std::ranges::views::split('=') | std::ranges::to<std::vector<std::string>>();
+
+						if (components.size() != 2)
+						{
+							LOGF(WARNING, "Load From Clipboard: line \"{}\" is malformed", std::string_view{line.begin(), line.end()});
+							continue;
+						}
+
+						auto info = GetStatInfo(TrimString(components[0]));
+						if (!info.IsValid())
+						{
+							LOGF(WARNING, "Load From Clipboard: cannot find stat {}", components[0]);
+							continue;
+						}
+
+						WriteStatWithStringValue(info.m_NameHash, TrimString(components[1]), info.m_Data);
+					}
+				});
+			}
+		}));
+
+		menu->AddItem(std::move(normal));
+		menu->AddItem(std::move(packed));
+		menu->AddItem(std::move(packed_range));
+		menu->AddItem(std::move(from_clipboard));
+		return menu;
+	}
+}

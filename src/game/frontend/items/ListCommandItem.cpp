@@ -1,1 +1,72 @@
-77u/I2luY2x1ZGUgIkl0ZW1zLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0NvbW1hbmRzLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTGlzdENvbW1hbmQuaHBwIgojaW5jbHVkZSAiY29yZS9mcm9udGVuZC93aWRnZXRzL3RvZ2dsZS9pbWd1aV90b2dnbGUuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnUKewoJTGlzdENvbW1hbmRJdGVtOjpMaXN0Q29tbWFuZEl0ZW0oam9hYXRfdCBpZCwgc3RkOjpvcHRpb25hbDxzdGQ6OnN0cmluZz4gbGFiZWxfb3ZlcnJpZGUpIDoKCSAgICBtX0NvbW1hbmQoQ29tbWFuZHM6OkdldENvbW1hbmQ8TGlzdENvbW1hbmQ+KGlkKSksCgkgICAgbV9MYWJlbE92ZXJyaWRlKGxhYmVsX292ZXJyaWRlKQoJewoJfQoKCXZvaWQgTGlzdENvbW1hbmRJdGVtOjpEcmF3KCkKCXsKCQlpZiAoIW1fQ29tbWFuZCkKCQl7CgkJCUltR3VpOjpUZXh0KCLmnKrnn6XnmoTliJfooajvvIEiKTsKCQkJcmV0dXJuOwoJCX0KCgkJaW50IGN1cnJlbnRfdmFsID0gbV9Db21tYW5kLT5HZXRTdGF0ZSgpOwoJCWF1dG8mIGxpc3QgPSBtX0NvbW1hbmQtPkdldExpc3QoKTsKCQljb25zdCBjaGFyKiBsYXJnZXN0X3N0cmluZyA9ICIiOwoJCXN0ZDo6c2l6ZV90IGxhcmdlc3Rfc3RyaW5nX2xlbiA9IDA7CgoJCWlmICghbV9TZWxlY3RlZEl0ZW0uaGFzX3ZhbHVlKCkgfHwgIW1fSXRlbVdpZHRoLmhhc192YWx1ZSgpKQoJCXsKCQkJZm9yIChhdXRvJiBpdGVtIDogbGlzdCkKCQkJewoJCQkJaWYgKGl0ZW0uZmlyc3QgPT0gY3VycmVudF92YWwpCgkJCQl7CgkJCQkJbV9TZWxlY3RlZEl0ZW0gPSBpdGVtLnNlY29uZDsKCQkJCX0KCgkJCQlpbnQgbGVuZ3RoID0gc3RybGVuKGl0ZW0uc2Vjb25kKTsKCQkJCWlmIChsZW5ndGggPiBsYXJnZXN0X3N0cmluZ19sZW4pCgkJCQl7CgkJCQkJbGFyZ2VzdF9zdHJpbmcgPSBpdGVtLnNlY29uZDsKCQkJCQlsYXJnZXN0X3N0cmluZ19sZW4gPSBsZW5ndGg7CgkJCQl9CgkJCX0KCgkJCWlmICghbV9TZWxlY3RlZEl0ZW0uaGFzX3ZhbHVlKCkpCgkJCQltX1NlbGVjdGVkSXRlbSA9ICIiOwoKCQkJYXV0byBzaXplID0gSW1HdWk6OkNhbGNUZXh0U2l6ZShsYXJnZXN0X3N0cmluZyk7CgkJCW1fSXRlbVdpZHRoID0gc2l6ZS54ICsgNDAuMGY7CgkJfQoKCQlJbUd1aTo6U2V0TmV4dEl0ZW1XaWR0aChtX0l0ZW1XaWR0aC52YWx1ZSgpKTsKCQlpZiAoSW1HdWk6OkJlZ2luQ29tYm8obV9MYWJlbE92ZXJyaWRlLnZhbHVlX29yKG1fQ29tbWFuZC0+R2V0TGFiZWwoKSkuY19zdHIoKSwgbV9TZWxlY3RlZEl0ZW0udmFsdWUoKS5jX3N0cigpKSkKCQl7CgkJCWZvciAoYXV0byYgZWwgOiBsaXN0KQoJCQl7CgkJCQlpZiAoSW1HdWk6OlNlbGVjdGFibGUoZWwuc2Vjb25kLCBlbC5maXJzdCA9PSBjdXJyZW50X3ZhbCkpCgkJCQl7CgkJCQkJY3VycmVudF92YWwgPSBlbC5maXJzdDsKCQkJCQltX0NvbW1hbmQtPlNldFN0YXRlKGVsLmZpcnN0KTsKCQkJCX0KCgkJCQlpZiAoZWwuZmlyc3QgPT0gY3VycmVudF92YWwpCgkJCQl7CgkJCQkJbV9TZWxlY3RlZEl0ZW0gPSBlbC5zZWNvbmQ7IC8vIGp1c3QgaW4gY2FzZQoJCQkJCUltR3VpOjpTZXRJdGVtRGVmYXVsdEZvY3VzKCk7CgkJCQl9CgkJCX0KCQkJSW1HdWk6OkVuZENvbWJvKCk7CgkJfQoJfQp9
+﻿#include "Items.hpp"
+#include "core/commands/Command.hpp"
+#include "core/commands/Commands.hpp"
+#include "core/commands/ListCommand.hpp"
+#include "core/frontend/widgets/toggle/imgui_toggle.hpp"
+
+namespace YimMenu
+{
+	ListCommandItem::ListCommandItem(joaat_t id, std::optional<std::string> label_override) :
+	    m_Command(Commands::GetCommand<ListCommand>(id)),
+	    m_LabelOverride(label_override)
+	{
+	}
+
+	void ListCommandItem::Draw()
+	{
+		if (!m_Command)
+		{
+			ImGui::Text("未知的列表！");
+			return;
+		}
+
+		int current_val = m_Command->GetState();
+		auto& list = m_Command->GetList();
+		const char* largest_string = "";
+		std::size_t largest_string_len = 0;
+
+		if (!m_SelectedItem.has_value() || !m_ItemWidth.has_value())
+		{
+			for (auto& item : list)
+			{
+				if (item.first == current_val)
+				{
+					m_SelectedItem = item.second;
+				}
+
+				int length = strlen(item.second);
+				if (length > largest_string_len)
+				{
+					largest_string = item.second;
+					largest_string_len = length;
+				}
+			}
+
+			if (!m_SelectedItem.has_value())
+				m_SelectedItem = "";
+
+			auto size = ImGui::CalcTextSize(largest_string);
+			m_ItemWidth = size.x + 40.0f;
+		}
+
+		ImGui::SetNextItemWidth(m_ItemWidth.value());
+		if (ImGui::BeginCombo(m_LabelOverride.value_or(m_Command->GetLabel()).c_str(), m_SelectedItem.value().c_str()))
+		{
+			for (auto& el : list)
+			{
+				if (ImGui::Selectable(el.second, el.first == current_val))
+				{
+					current_val = el.first;
+					m_Command->SetState(el.first);
+				}
+
+				if (el.first == current_val)
+				{
+					m_SelectedItem = el.second; // just in case
+					ImGui::SetItemDefaultFocus();
+				}
+			}
+			ImGui::EndCombo();
+		}
+	}
+}

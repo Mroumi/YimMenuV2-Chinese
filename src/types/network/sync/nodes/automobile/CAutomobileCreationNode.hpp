@@ -1,1 +1,10 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCmNsYXNzIENBdXRvbW9iaWxlQ3JlYXRpb25EYXRhTm9kZSA6IENQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZQ0Kew0KcHVibGljOg0KCWJvb2wgbV9BbGxEb29yc0Nsb3NlZDsgIC8vMHgwMEMwDQoJYm9vbCBtX0Rvb3JzQ2xvc2VkWzEwXTsgLy8weDAwQzENCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDQXV0b21vYmlsZUNyZWF0aW9uRGF0YU5vZGUpID09IDB4RDApOw==
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CAutomobileCreationDataNode : CProjectBaseSyncDataNode
+{
+public:
+	bool m_AllDoorsClosed;  //0x00C0
+	bool m_DoorsClosed[10]; //0x00C1
+};
+static_assert(sizeof(CAutomobileCreationDataNode) == 0xD0);

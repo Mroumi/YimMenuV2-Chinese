@@ -1,1 +1,112 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8ZDNkMTIuaD4NCiNpbmNsdWRlIDxkeGdpMV80Lmg+DQojaW5jbHVkZSA8d3JsL2NsaWVudC5oPg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KICAgIGNsYXNzIFJlbmRlcmVyDQogICAgew0KICAgIHB1YmxpYzoNCiAgICAgICAgdXNpbmcgUmVuZGVyZXJDYWxsYmFjayA9IHN0ZDo6ZnVuY3Rpb248dm9pZCgpPjsNCiAgICAgICAgdXNpbmcgV2luZG93UHJvY2VkdXJlQ2FsbGJhY2sgPSBzdGQ6OmZ1bmN0aW9uPHZvaWQoSFdORCwgVUlOVCwgV1BBUkFNLCBMUEFSQU0pPjsNCg0KICAgICAgICBzdGF0aWMgdm9pZCBJbml0KCkNCiAgICAgICAgew0KICAgICAgICAgICAgR2V0SW5zdGFuY2UoKS5Jbml0SW1wbCgpOw0KICAgICAgICB9DQoNCiAgICAgICAgc3RhdGljIHZvaWQgRGVzdHJveSgpDQogICAgICAgIHsNCiAgICAgICAgICAgIEdldEluc3RhbmNlKCkuRGVzdHJveUltcGwoKTsNCiAgICAgICAgfQ0KDQogICAgICAgIHN0YXRpYyB2b2lkIEFkZFJlbmRlcmVyQ2FsbGJhY2soUmVuZGVyZXJDYWxsYmFjayYmIGNhbGxiYWNrLCB1aW50MzJfdCBwcmlvcml0eSkNCiAgICAgICAgew0KICAgICAgICAgICAgR2V0SW5zdGFuY2UoKS5tX1JlbmRlcmVyQ2FsbGJhY2tzLmluc2VydCh7cHJpb3JpdHksIGNhbGxiYWNrfSk7DQogICAgICAgIH0NCg0KICAgICAgICBzdGF0aWMgdm9pZCBBZGRXaW5kb3dQcm9jZWR1cmVDYWxsYmFjayhXaW5kb3dQcm9jZWR1cmVDYWxsYmFjayYmIGNhbGxiYWNrKQ0KICAgICAgICB7DQogICAgICAgICAgICBHZXRJbnN0YW5jZSgpLm1fV2luZG93UHJvY2VkdXJlQ2FsbGJhY2tzLnB1c2hfYmFjayhjYWxsYmFjayk7DQogICAgICAgIH0NCg0KICAgICAgICBzdGF0aWMgYm9vbCBJc0luaXRpYWxpemVkKCkNCiAgICAgICAgew0KICAgICAgICAgICAgcmV0dXJuIEdldEluc3RhbmNlKCkubV9Jbml0aWFsaXplZDsNCiAgICAgICAgfQ0KDQogICAgICAgIHN0YXRpYyB2b2lkIFNldFNhZmVUb1JlbmRlcigpDQogICAgICAgIHsNCiAgICAgICAgICAgIEdldEluc3RhbmNlKCkubV9TYWZlVG9SZW5kZXIgPSB0cnVlOw0KICAgICAgICB9DQoNCiAgICAgICAgc3RhdGljIHZvaWQgU2V0Rm9udHNVcGRhdGVkKCkNCiAgICAgICAgew0KICAgICAgICAgICAgR2V0SW5zdGFuY2UoKS5tX0ZvbnRzVXBkYXRlZCA9IHRydWU7DQogICAgICAgIH0NCg0KICAgICAgICBzdGF0aWMgdm9pZCBXbmRQcm9jKEhXTkQgaHduZCwgVUlOVCBtc2csIFdQQVJBTSB3cGFyYW0sIExQQVJBTSBscGFyYW0pOw0KDQogICAgcHJpdmF0ZToNCiAgICAgICAgdGVtcGxhdGUgPHR5cGVuYW1lIFQ+DQogICAgICAgIHVzaW5nIENvbVB0ciA9IE1pY3Jvc29mdDo6V1JMOjpDb21QdHI8VD47DQoNCiAgICAgICAgc3RydWN0IFNydkhlYXBBbGxvY2F0b3INCiAgICAgICAgew0KICAgICAgICAgICAgdm9pZCBJbml0KElEM0QxMkRldmljZSogZGV2aWNlLCBJRDNEMTJEZXNjcmlwdG9ySGVhcCogaGVhcCk7DQogICAgICAgICAgICB2b2lkIEFsbG9jKEQzRDEyX0NQVV9ERVNDUklQVE9SX0hBTkRMRSogb3V0Q3B1LCBEM0QxMl9HUFVfREVTQ1JJUFRPUl9IQU5ETEUqIG91dEdwdSk7DQogICAgICAgICAgICB2b2lkIEZyZWUoRDNEMTJfQ1BVX0RFU0NSSVBUT1JfSEFORExFIGNwdSwgRDNEMTJfR1BVX0RFU0NSSVBUT1JfSEFORExFIGdwdSk7DQoNCiAgICAgICAgICAgIFVJTlQgRGVzY3JpcHRvclNpemUgPSAwOw0KICAgICAgICAgICAgRDNEMTJfQ1BVX0RFU0NSSVBUT1JfSEFORExFIEhlYXBTdGFydENwdSA9IHt9Ow0KICAgICAgICAgICAgRDNEMTJfR1BVX0RFU0NSSVBUT1JfSEFORExFIEhlYXBTdGFydEdwdSA9IHt9Ow0KICAgICAgICAgICAgc3RkOjp2ZWN0b3I8aW50PiBGcmVlSW5kaWNlcyA9IHt9Ow0KICAgICAgICB9Ow0KDQogICAgICAgIHN0cnVjdCBGcmFtZUNvbnRleHQNCiAgICAgICAgew0KICAgICAgICAgICAgQ29tUHRyPElEM0QxMkNvbW1hbmRBbGxvY2F0b3I+IEFsbG9jYXRvciA9IHt9Ow0KICAgICAgICAgICAgVUlOVDY0IEZlbmNlVmFsdWUgPSAwOw0KICAgICAgICB9Ow0KDQogICAgICAgIHN0YXRpYyBSZW5kZXJlciYgR2V0SW5zdGFuY2UoKQ0KICAgICAgICB7DQogICAgICAgICAgICBzdGF0aWMgUmVuZGVyZXIgaW5zdGFuY2U7DQogICAgICAgICAgICByZXR1cm4gaW5zdGFuY2U7DQogICAgICAgIH0NCg0KICAgICAgICB2b2lkIEluaXRJbXBsKCk7DQogICAgICAgIHZvaWQgRGVzdHJveUltcGwoKTsNCiAgICAgICAgYm9vbCBJbml0SW50ZXJuYWwoKTsNCiAgICAgICAgdm9pZCBSZW5kZXIoKTsNCiAgICAgICAgdm9pZCBSZXNpemUoKTsNCiAgICAgICAgYm9vbCBDcmVhdGVEZXZpY2VPYmplY3RzKElEM0QxMkRldmljZSogZGV2aWNlLCBVSU5UIGJ1ZmZlckNvdW50KTsNCiAgICAgICAgdm9pZCBSZWxlYXNlRGV2aWNlT2JqZWN0cygpOw0KICAgICAgICB2b2lkIENyZWF0ZVJlbmRlclRhcmdldHMoSURYR0lTd2FwQ2hhaW4zKiBzd2FwQ2hhaW4pOw0KICAgICAgICB2b2lkIFJlbGVhc2VSZW5kZXJUYXJnZXRzKCk7DQogICAgICAgIHZvaWQgV2FpdEZvckdwdShEV09SRCB0aW1lb3V0TXMpOw0KDQogICAgICAgIGJvb2wgbV9Jbml0aWFsaXplZCA9IGZhbHNlOw0KICAgICAgICBib29sIG1fRGV2aWNlT2JqZWN0c1ZhbGlkID0gZmFsc2U7DQogICAgICAgIGJvb2wgbV9TYWZlVG9SZW5kZXIgPSBmYWxzZTsNCiAgICAgICAgYm9vbCBtX0ZvbnRzVXBkYXRlZCA9IGZhbHNlOw0KICAgICAgICBzdGQ6OnJlY3Vyc2l2ZV9tdXRleCBtX1duZFByb2NNdXRleCA9IHt9Ow0KICAgICAgICBDb21QdHI8SUQzRDEyRGV2aWNlPiBtX0RldmljZSA9IHt9Ow0KICAgICAgICBDb21QdHI8SUQzRDEyQ29tbWFuZFF1ZXVlPiBtX1F1ZXVlID0ge307DQoJCURYR0lfRk9STUFUIG1fUnR2Rm9ybWF0ID0ge307DQogICAgICAgIENvbVB0cjxJRDNEMTJEZXNjcmlwdG9ySGVhcD4gbV9SdHZIZWFwID0ge307DQogICAgICAgIENvbVB0cjxJRDNEMTJEZXNjcmlwdG9ySGVhcD4gbV9TcnZIZWFwID0ge307DQogICAgICAgIFNydkhlYXBBbGxvY2F0b3IgbV9TcnZBbGxvY2F0b3IgPSB7fTsNCiAgICAgICAgc3RkOjp2ZWN0b3I8RnJhbWVDb250ZXh0PiBtX0ZyYW1lQ29udGV4dHMgPSB7fTsNCiAgICAgICAgc3RkOjp2ZWN0b3I8Q29tUHRyPElEM0QxMlJlc291cmNlPj4gbV9CYWNrQnVmZmVycyA9IHt9Ow0KICAgICAgICBzdGQ6OnZlY3RvcjxEM0QxMl9DUFVfREVTQ1JJUFRPUl9IQU5ETEU+IG1fUnR2SGFuZGxlcyA9IHt9Ow0KICAgICAgICBVSU5UIG1fQnVmZmVyQ291bnQgPSAwOw0KICAgICAgICBDb21QdHI8SUQzRDEyR3JhcGhpY3NDb21tYW5kTGlzdD4gbV9Db21tYW5kTGlzdCA9IHt9Ow0KICAgICAgICBDb21QdHI8SUQzRDEyRmVuY2U+IG1fRmVuY2UgPSB7fTsNCiAgICAgICAgSEFORExFIG1fRmVuY2VFdmVudCA9IG51bGxwdHI7DQogICAgICAgIFVJTlQ2NCBtX0ZlbmNlVmFsdWUgPSAwOw0KICAgICAgICBzdGQ6Om1hcDx1aW50MzJfdCwgUmVuZGVyZXJDYWxsYmFjaz4gbV9SZW5kZXJlckNhbGxiYWNrczsNCiAgICAgICAgc3RkOjp2ZWN0b3I8V2luZG93UHJvY2VkdXJlQ2FsbGJhY2s+IG1fV2luZG93UHJvY2VkdXJlQ2FsbGJhY2tzOw0KICAgIH07DQp9
+#pragma once
+#include <d3d12.h>
+#include <dxgi1_4.h>
+#include <wrl/client.h>
+
+namespace YimMenu
+{
+    class Renderer
+    {
+    public:
+        using RendererCallback = std::function<void()>;
+        using WindowProcedureCallback = std::function<void(HWND, UINT, WPARAM, LPARAM)>;
+
+        static void Init()
+        {
+            GetInstance().InitImpl();
+        }
+
+        static void Destroy()
+        {
+            GetInstance().DestroyImpl();
+        }
+
+        static void AddRendererCallback(RendererCallback&& callback, uint32_t priority)
+        {
+            GetInstance().m_RendererCallbacks.insert({priority, callback});
+        }
+
+        static void AddWindowProcedureCallback(WindowProcedureCallback&& callback)
+        {
+            GetInstance().m_WindowProcedureCallbacks.push_back(callback);
+        }
+
+        static bool IsInitialized()
+        {
+            return GetInstance().m_Initialized;
+        }
+
+        static void SetSafeToRender()
+        {
+            GetInstance().m_SafeToRender = true;
+        }
+
+        static void SetFontsUpdated()
+        {
+            GetInstance().m_FontsUpdated = true;
+        }
+
+        static void WndProc(HWND hwnd, UINT msg, WPARAM wparam, LPARAM lparam);
+
+    private:
+        template <typename T>
+        using ComPtr = Microsoft::WRL::ComPtr<T>;
+
+        struct SrvHeapAllocator
+        {
+            void Init(ID3D12Device* device, ID3D12DescriptorHeap* heap);
+            void Alloc(D3D12_CPU_DESCRIPTOR_HANDLE* outCpu, D3D12_GPU_DESCRIPTOR_HANDLE* outGpu);
+            void Free(D3D12_CPU_DESCRIPTOR_HANDLE cpu, D3D12_GPU_DESCRIPTOR_HANDLE gpu);
+
+            UINT DescriptorSize = 0;
+            D3D12_CPU_DESCRIPTOR_HANDLE HeapStartCpu = {};
+            D3D12_GPU_DESCRIPTOR_HANDLE HeapStartGpu = {};
+            std::vector<int> FreeIndices = {};
+        };
+
+        struct FrameContext
+        {
+            ComPtr<ID3D12CommandAllocator> Allocator = {};
+            UINT64 FenceValue = 0;
+        };
+
+        static Renderer& GetInstance()
+        {
+            static Renderer instance;
+            return instance;
+        }
+
+        void InitImpl();
+        void DestroyImpl();
+        bool InitInternal();
+        void Render();
+        void Resize();
+        bool CreateDeviceObjects(ID3D12Device* device, UINT bufferCount);
+        void ReleaseDeviceObjects();
+        void CreateRenderTargets(IDXGISwapChain3* swapChain);
+        void ReleaseRenderTargets();
+        void WaitForGpu(DWORD timeoutMs);
+
+        bool m_Initialized = false;
+        bool m_DeviceObjectsValid = false;
+        bool m_SafeToRender = false;
+        bool m_FontsUpdated = false;
+        std::recursive_mutex m_WndProcMutex = {};
+        ComPtr<ID3D12Device> m_Device = {};
+        ComPtr<ID3D12CommandQueue> m_Queue = {};
+		DXGI_FORMAT m_RtvFormat = {};
+        ComPtr<ID3D12DescriptorHeap> m_RtvHeap = {};
+        ComPtr<ID3D12DescriptorHeap> m_SrvHeap = {};
+        SrvHeapAllocator m_SrvAllocator = {};
+        std::vector<FrameContext> m_FrameContexts = {};
+        std::vector<ComPtr<ID3D12Resource>> m_BackBuffers = {};
+        std::vector<D3D12_CPU_DESCRIPTOR_HANDLE> m_RtvHandles = {};
+        UINT m_BufferCount = 0;
+        ComPtr<ID3D12GraphicsCommandList> m_CommandList = {};
+        ComPtr<ID3D12Fence> m_Fence = {};
+        HANDLE m_FenceEvent = nullptr;
+        UINT64 m_FenceValue = 0;
+        std::map<uint32_t, RendererCallback> m_RendererCallbacks;
+        std::vector<WindowProcedureCallback> m_WindowProcedureCallbacks;
+    };
+}

@@ -1,1 +1,14 @@
-I2luY2x1ZGUgImNvcmUvbWVtb3J5L01vZHVsZU1nci5ocHAiDQojaW5jbHVkZSAiSm9hYXQuaHBwIg0KDQojaW5jbHVkZSA8b3B0aW9uYWw+DQoNCm5hbWVzcGFjZSBZaW1NZW51IHsNCiAgICBpbmxpbmUgc3RkOjpvcHRpb25hbDxib29sPiBJbldpbmUoKQ0KICAgIHsNCiAgICAgICAgYXV0byBtb2R1bGUgPSBNb2R1bGVNZ3IuR2V0KCJudGRsbC5kbGwiX0opOw0KICAgICAgICBpZiAoIW1vZHVsZSkNCiAgICAgICAgICAgIHJldHVybiBzdGQ6Om51bGxvcHQ7DQogICAgICAgIHJldHVybiBtb2R1bGUtPklzRXhwb3J0ZWQoIndpbmVfZ2V0X3ZlcnNpb24iKTsNCiAgICB9DQp9
+#include "core/memory/ModuleMgr.hpp"
+#include "Joaat.hpp"
+
+#include <optional>
+
+namespace YimMenu {
+    inline std::optional<bool> InWine()
+    {
+        auto module = ModuleMgr.Get("ntdll.dll"_J);
+        if (!module)
+            return std::nullopt;
+        return module->IsExported("wine_get_version");
+    }
+}

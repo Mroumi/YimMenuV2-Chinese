@@ -1,1 +1,61 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9Qb29scy5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgQnJpbmdBbGxPYmpzIDogcHVibGljIENvbW1hbmQKCXsKCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQl7CgkJCWF1dG8gcG9zID0gU2VsZjo6R2V0UGVkKCkuR2V0UG9zaXRpb24oKTsKCQkJZm9yIChhdXRvIG9iaiA6IFBvb2xzOjpHZXRPYmplY3RzKCkpCgkJCXsKCQkJCWlmIChvYmopCgkJCQl7CgkJCQkJb2JqLkZvcmNlQ29udHJvbCgpOwoJCQkJCW9iai5TZXRQb3NpdGlvbihwb3MpOwoJCQkJfQoJCQl9CgkJfQoJfTsKCgljbGFzcyBCcmluZ0FsbFBlZHMgOiBwdWJsaWMgQ29tbWFuZAoJewoJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCXsKCQkJYXV0byBwb3MgPSBTZWxmOjpHZXRQZWQoKS5HZXRQb3NpdGlvbigpOwoJCQlmb3IgKGF1dG8gcGVkIDogUG9vbHM6OkdldFBlZHMoKSkKCQkJewoJCQkJaWYgKCFwZWQuSXNQbGF5ZXIoKSkKCQkJCXsKCQkJCQlwZWQuRm9yY2VDb250cm9sKCk7CgkJCQkJcGVkLlNldFBvc2l0aW9uKHBvcyk7CgkJCQl9CgkJCX0KCQl9Cgl9OwoKCWNsYXNzIEJyaW5nQWxsVmVocyA6IHB1YmxpYyBDb21tYW5kCgl7CgkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJewoJCQlhdXRvIHBvcyA9IFNlbGY6OkdldFBlZCgpLkdldFBvc2l0aW9uKCk7CgkJCWZvciAoYXV0byB2ZWggOiBQb29sczo6R2V0VmVoaWNsZXMoKSkKCQkJewoJCQkJdmVoLkZvcmNlQ29udHJvbCgpOwoJCQkJdmVoLlNldFBvc2l0aW9uKHBvcyk7CgkJCX0KCQl9Cgl9OwoKCXN0YXRpYyBCcmluZ0FsbE9ianMgX0JyaW5nQWxsT2Jqc3siYnJpbmdvYmpzIiwgIuS8oOmAgeaJgOacieeJqeS9kyIsICLlsIbmiYDmnInmuLjmiI/niankvZPkvKDpgIHoh7PkvaDouqvovrkifTsKCXN0YXRpYyBCcmluZ0FsbFBlZHMgX0JyaW5nQWxsUGVkc3siYnJpbmdwZWRzIiwgIuS8oOmAgeaJgOacieihjOS6uiIsICLlsIbmiYDmnInmuLjmiI/ooYzkurrkvKDpgIHoh7PkvaDouqvovrkifTsKCXN0YXRpYyBCcmluZ0FsbFZlaHMgX0JyaW5nQWxsVmVoc3siYnJpbmd2ZWhzIiwgIuS8oOmAgeaJgOaciei9veWFtyIsICLlsIbmiYDmnInmuLjmiI/ovb3lhbfkvKDpgIHoh7PkvaDouqvovrkifTsKfQ==
+﻿#include "core/commands/Command.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Pools.hpp"
+
+namespace YimMenu::Features
+{
+	class BringAllObjs : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			auto pos = Self::GetPed().GetPosition();
+			for (auto obj : Pools::GetObjects())
+			{
+				if (obj)
+				{
+					obj.ForceControl();
+					obj.SetPosition(pos);
+				}
+			}
+		}
+	};
+
+	class BringAllPeds : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			auto pos = Self::GetPed().GetPosition();
+			for (auto ped : Pools::GetPeds())
+			{
+				if (!ped.IsPlayer())
+				{
+					ped.ForceControl();
+					ped.SetPosition(pos);
+				}
+			}
+		}
+	};
+
+	class BringAllVehs : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			auto pos = Self::GetPed().GetPosition();
+			for (auto veh : Pools::GetVehicles())
+			{
+				veh.ForceControl();
+				veh.SetPosition(pos);
+			}
+		}
+	};
+
+	static BringAllObjs _BringAllObjs{"bringobjs", "传送所有物体", "将所有游戏物体传送至你身边"};
+	static BringAllPeds _BringAllPeds{"bringpeds", "传送所有行人", "将所有游戏行人传送至你身边"};
+	static BringAllVehs _BringAllVehs{"bringvehs", "传送所有载具", "将所有游戏载具传送至你身边"};
+}

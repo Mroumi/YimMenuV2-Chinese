@@ -1,1 +1,11 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS9mcm9udGVuZC9tYW5hZ2VyL1VJTWFuYWdlci5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51OjpTdWJtZW51cw0Kew0KCWNsYXNzIFNlbGYgOiBwdWJsaWMgU3VibWVudQ0KCXsNCglwdWJsaWM6DQoJCVNlbGYoKTsNCgl9Ow0KfQ==
+#pragma once
+#include "core/frontend/manager/UIManager.hpp"
+
+namespace YimMenu::Submenus
+{
+	class Self : public Submenu
+	{
+	public:
+		Self();
+	};
+}

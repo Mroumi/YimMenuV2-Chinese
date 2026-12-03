@@ -1,1 +1,33 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L1RpbWVyLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvdHlwZXMuaHBwIg0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCWNsYXNzIHNjclRocmVhZDsNCn0NCg0Kc3RydWN0IFJDQmFuZGl0b1RpbWVUcmlhbERhdGENCnsNCglTQ1JfSU5UIExvY2F0aW9uOyAvLyAwDQoJU0NSX0lOVCBDb3VudGRvd25TdGF0dXM7IC8vIDENCglTQ1JfSU5UIFN0YXR1czsgLy8gMg0KCVNDUl9JTlQgUmVzcGF3blN0YXR1czsgLy8gMw0KCVNDUl9BUlJBWTx1aW50NjRfdCwgMT4gRmxhZ3M7IC8vIDQNCglUSU1FUiBUaW1lcjE7IC8vIDYNCglUSU1FUiBUaW1lcjI7IC8vIDgNCglUSU1FUiBUaW1lcjM7IC8vIDEwDQoJVElNRVIgVGltZXI0OyAvLyAxMg0KCUJMSVBfSU5ERVggVHJpYWxCbGlwSW5kZXg7IC8vIDE0DQoJQkxJUF9JTkRFWCBDaGVja3BvaW50QmxpcEluZGV4OyAvLyAxNQ0KCVNDUl9JTlQgQ2hlY2twb2ludEluZGV4MTsgLy8gMTYNCglTQ1JfSU5UIENoZWNrcG9pbnRJbmRleDI7IC8vIDE3DQoJU0NSX0lOVCBVTktfMTc7IC8vIDE4DQoJU0NSX0lOVCBDaGVja3BvaW50OyAvLyAxOQ0KCVNDUl9JTlQgUGFydGltZTsgLy8gMjANCglTQ1JfSU5UIEJlc3RUaW1lOyAvLyAyMQ0KCXVpbnQ2NF90IFBBRF8wMDIyWzIyXTsgLy8gMjINCg0KCXN0YXRpYyBSQ0JhbmRpdG9UaW1lVHJpYWxEYXRhKiBHZXQocmFnZTo6c2NyVGhyZWFkKiB0aHJlYWQpOw0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKFJDQmFuZGl0b1RpbWVUcmlhbERhdGEpID09IDQ0ICogOCk7
+#pragma once
+#include "types/script/Timer.hpp"
+#include "types/script/types.hpp"
+
+namespace rage
+{
+	class scrThread;
+}
+
+struct RCBanditoTimeTrialData
+{
+	SCR_INT Location; // 0
+	SCR_INT CountdownStatus; // 1
+	SCR_INT Status; // 2
+	SCR_INT RespawnStatus; // 3
+	SCR_ARRAY<uint64_t, 1> Flags; // 4
+	TIMER Timer1; // 6
+	TIMER Timer2; // 8
+	TIMER Timer3; // 10
+	TIMER Timer4; // 12
+	BLIP_INDEX TrialBlipIndex; // 14
+	BLIP_INDEX CheckpointBlipIndex; // 15
+	SCR_INT CheckpointIndex1; // 16
+	SCR_INT CheckpointIndex2; // 17
+	SCR_INT UNK_17; // 18
+	SCR_INT Checkpoint; // 19
+	SCR_INT Partime; // 20
+	SCR_INT BestTime; // 21
+	uint64_t PAD_0022[22]; // 22
+
+	static RCBanditoTimeTrialData* Get(rage::scrThread* thread);
+};
+static_assert(sizeof(RCBanditoTimeTrialData) == 44 * 8);

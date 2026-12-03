@@ -1,1 +1,18 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBTdXBlckp1bXAgOiBwdWJsaWMgTG9vcGVkQ29tbWFuZAoJewoJCXVzaW5nIExvb3BlZENvbW1hbmQ6Okxvb3BlZENvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPblRpY2soKSBvdmVycmlkZQoJCXsKCQkJTUlTQzo6U0VUX1NVUEVSX0pVTVBfVEhJU19GUkFNRShTZWxmOjpHZXRQbGF5ZXIoKS5HZXRJZCgpKTsKCQl9Cgl9OwoKCXN0YXRpYyBTdXBlckp1bXAgX1N1cGVySnVtcHsic3VwZXJqdW1wIiwgIui2hee6p+i3s+i3gyIsICLmr5TlubPml7bot7Plvpfmm7Tpq5gifTsKfQ==
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Features
+{
+	class SuperJump : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			MISC::SET_SUPER_JUMP_THIS_FRAME(Self::GetPlayer().GetId());
+		}
+	};
+
+	static SuperJump _SuperJump{"superjump", "超级跳跃", "比平时跳得更高"};
+}

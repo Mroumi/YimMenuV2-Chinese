@@ -1,1 +1,162 @@
-I2luY2x1ZGUgIk5vdGlmaWNhdGlvbnMuaHBwIg0KDQojaW5jbHVkZSAiY29yZS9sb2dnZXIvTG9nSGVscGVyLmhwcCINCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvRmliZXJQb29sLmhwcCINCiNpbmNsdWRlICJjb3JlL3V0aWwvSm9hYXQuaHBwIg0KDQojaW5jbHVkZSA8bXV0ZXg+DQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoNCglOb3RpZmljYXRpb24gTm90aWZpY2F0aW9uczo6U2hvd0ltcGwoc3RkOjpzdHJpbmcgdGl0bGUsIHN0ZDo6c3RyaW5nIG1lc3NhZ2UsIE5vdGlmaWNhdGlvblR5cGUgdHlwZSwgaW50IGR1cmF0aW9uLCBzdGQ6OmZ1bmN0aW9uPHZvaWQoKT4gY29udGV4dF9mdW5jdGlvbiwgc3RkOjpzdHJpbmcgY29udGV4dF9mdW5jdGlvbl9uYW1lKQ0KCXsNCgkJaWYgKHRpdGxlLmVtcHR5KCkgfHwgbWVzc2FnZS5lbXB0eSgpKQ0KCQkJcmV0dXJuIHt9Ow0KDQoJCWF1dG8gbWVzc2FnZV9pZCA9IEpvYWF0KHRpdGxlICsgbWVzc2FnZSk7DQoNCgkJYXV0byBleGlzdHMgPSBzdGQ6OmZpbmRfaWYobV9Ob3RpZmljYXRpb25zLmJlZ2luKCksIG1fTm90aWZpY2F0aW9ucy5lbmQoKSwgWyZdKGF1dG8mIG5vdGlmaWNhdGlvbikgew0KCQkJcmV0dXJuIG5vdGlmaWNhdGlvbi5zZWNvbmQubV9JZGVudGlmaWVyID09IG1lc3NhZ2VfaWQ7DQoJCX0pOw0KDQoJCWlmIChleGlzdHMgIT0gbV9Ob3RpZmljYXRpb25zLmVuZCgpKQ0KCQl7DQoJCQlleGlzdHMtPnNlY29uZC5tX0NyZWF0ZWRPbiA9IHN0ZDo6Y2hyb25vOjpzeXN0ZW1fY2xvY2s6Om5vdygpOw0KCQkJcmV0dXJuIHt9Ow0KCQl9DQoNCgkJTm90aWZpY2F0aW9uIG5vdGlmaWNhdGlvbnt9Ow0KCQlub3RpZmljYXRpb24ubV9UaXRsZSA9IHRpdGxlOw0KCQlub3RpZmljYXRpb24ubV9NZXNzYWdlID0gbWVzc2FnZTsNCgkJbm90aWZpY2F0aW9uLm1fVHlwZSA9IHR5cGU7DQoJCW5vdGlmaWNhdGlvbi5tX0NyZWF0ZWRPbiA9IHN0ZDo6Y2hyb25vOjpzeXN0ZW1fY2xvY2s6Om5vdygpOw0KCQlub3RpZmljYXRpb24ubV9EdXJhdGlvbiA9IGR1cmF0aW9uOw0KCQlub3RpZmljYXRpb24ubV9JZGVudGlmaWVyID0gbWVzc2FnZV9pZDsNCg0KCQlpZiAoY29udGV4dF9mdW5jdGlvbikNCgkJew0KCQkJbm90aWZpY2F0aW9uLm1fQ29udGV4dEZ1bmMgPSBjb250ZXh0X2Z1bmN0aW9uOw0KCQkJbm90aWZpY2F0aW9uLm1fQ29udGV4dEZ1bmNOYW1lID0gY29udGV4dF9mdW5jdGlvbl9uYW1lLmVtcHR5KCkgPyAiQ29udGV4dCBGdW5jdGlvbiIgOiBjb250ZXh0X2Z1bmN0aW9uX25hbWU7DQoJCX0NCg0KCQlzdGQ6OmxvY2tfZ3VhcmQ8c3RkOjptdXRleD4gbG9jayhtX211dGV4KTsNCgkJYXV0byByZXN1bHQgPSBtX05vdGlmaWNhdGlvbnMuaW5zZXJ0KHN0ZDo6bWFrZV9wYWlyKHRpdGxlICsgbWVzc2FnZSwgbm90aWZpY2F0aW9uKSk7DQoNCgkJcmV0dXJuIG5vdGlmaWNhdGlvbjsNCgl9DQoNCglib29sIE5vdGlmaWNhdGlvbnM6OkVyYXNlSW1wbChOb3RpZmljYXRpb24gbm90aWZpY2F0aW9uKQ0KCXsNCgkJc3RkOjpsb2NrX2d1YXJkPHN0ZDo6bXV0ZXg+IGxvY2sobV9tdXRleCk7DQoJCWZvciAoYXV0byYgW2lkLCBuXSA6IG1fTm90aWZpY2F0aW9ucykNCgkJew0KCQkJaWYgKG4ubV9JZGVudGlmaWVyID09IG5vdGlmaWNhdGlvbi5tX0lkZW50aWZpZXIpDQoJCQl7DQoJCQkJbi5tX0VyYXNpbmcgPSB0cnVlOw0KCQkJCXJldHVybiB0cnVlOw0KCQkJfQ0KCQl9DQoNCgkJcmV0dXJuIGZhbHNlOw0KCX0NCg0KCXN0YXRpYyB2b2lkIERyYXdOb3RpZmljYXRpb24oTm90aWZpY2F0aW9uJiBub3RpZmljYXRpb24sIGludCBwb3NpdGlvbikNCgl7DQoJCWZsb2F0IHlfcG9zID0gcG9zaXRpb24gKiAxMDA7DQoJCWZsb2F0IHhfcG9zID0gMTA7DQoJCUltVmVjMiBjYXJkU2l6ZShtX0NhcmRTaXplWCwgbV9DYXJkU2l6ZVkpOw0KDQoJCUltR3VpOjpTZXROZXh0V2luZG93U2l6ZShjYXJkU2l6ZSwgSW1HdWlDb25kX0Fsd2F5cyk7DQoJCUltR3VpOjpTZXROZXh0V2luZG93UG9zKEltVmVjMih4X3BvcyArIG5vdGlmaWNhdGlvbi5tX0FuaW1hdGlvbk9mZnNldCwgeV9wb3MgKyAxMCksIEltR3VpQ29uZF9BbHdheXMpOw0KDQoJCXN0ZDo6c3RyaW5nIHdpbmRvd1RpdGxlID0gc3RkOjp0b19zdHJpbmcocG9zaXRpb24pOw0KCQlJbUd1aTo6QmVnaW4od2luZG93VGl0bGUuY19zdHIoKSwgbnVsbHB0ciwgSW1HdWlXaW5kb3dGbGFnc19Ob1RpdGxlQmFyIHwgSW1HdWlXaW5kb3dGbGFnc19Ob1Jlc2l6ZSB8IEltR3VpV2luZG93RmxhZ3NfTm9Nb3ZlIHwgSW1HdWlXaW5kb3dGbGFnc19Ob0NvbGxhcHNlIHwgSW1HdWlXaW5kb3dGbGFnc19Ob1NhdmVkU2V0dGluZ3MgfCBJbUd1aVdpbmRvd0ZsYWdzX05vU2Nyb2xsYmFyIHwgSW1HdWlXaW5kb3dGbGFnc19Ob1Njcm9sbFdpdGhNb3VzZSB8IEltR3VpV2luZG93RmxhZ3NfTm9Gb2N1c09uQXBwZWFyaW5nKTsNCg0KCQlhdXRvIHRpbWVFbGFwc2VkID0gKGZsb2F0KXN0ZDo6Y2hyb25vOjpkdXJhdGlvbl9jYXN0PHN0ZDo6Y2hyb25vOjptaWxsaXNlY29uZHM+KHN0ZDo6Y2hyb25vOjpzeXN0ZW1fY2xvY2s6Om5vdygpIC0gbm90aWZpY2F0aW9uLm1fQ3JlYXRlZE9uKS5jb3VudCgpOw0KDQoJCWF1dG8gZGVwbGV0aW9uUHJvZ3Jlc3MgPSAxLjBmIC0gKHRpbWVFbGFwc2VkIC8gKGZsb2F0KW5vdGlmaWNhdGlvbi5tX0R1cmF0aW9uKTsNCg0KCQlJbUd1aTo6UHJvZ3Jlc3NCYXIoZGVwbGV0aW9uUHJvZ3Jlc3MsIEltVmVjMigtMSwgMy41ZiksICIiKTsNCg0KCQkvLyBUT0RPOiBBZGQgaWNvbiBmb3IgdHlwZSBpbnN0ZWFkIG9mIGNvbG9yZWQgdGV4dA0KCQlpZiAobm90aWZpY2F0aW9uLm1fVHlwZSA9PSBOb3RpZmljYXRpb25UeXBlOjpJbmZvKQ0KCQl7DQoJCQlJbUd1aTo6UHVzaFN0eWxlQ29sb3IoSW1HdWlDb2xfVGV4dCwgSW1WZWM0KDEuMGYsIDEuMGYsIDEuMGYsIDEuMGYpKTsNCgkJCUltR3VpOjpUZXh0KCIlcyIsIG5vdGlmaWNhdGlvbi5tX1RpdGxlLmNfc3RyKCkpOw0KCQl9DQoJCWVsc2UgaWYgKG5vdGlmaWNhdGlvbi5tX1R5cGUgPT0gTm90aWZpY2F0aW9uVHlwZTo6U3VjY2VzcykNCgkJew0KCQkJSW1HdWk6OlB1c2hTdHlsZUNvbG9yKEltR3VpQ29sX1RleHQsIEltVmVjNCgwLjBmLCAxLjBmLCAwLjBmLCAxLjBmKSk7DQoJCQlJbUd1aTo6VGV4dCgiJXMiLCBub3RpZmljYXRpb24ubV9UaXRsZS5jX3N0cigpKTsNCgkJfQ0KCQllbHNlIGlmIChub3RpZmljYXRpb24ubV9UeXBlID09IE5vdGlmaWNhdGlvblR5cGU6Oldhcm5pbmcpDQoJCXsNCgkJCUltR3VpOjpQdXNoU3R5bGVDb2xvcihJbUd1aUNvbF9UZXh0LCBJbVZlYzQoMS4wZiwgMC41ZiwgMC4wZiwgMS4wZikpOw0KCQkJSW1HdWk6OlRleHQoIiVzIiwgbm90aWZpY2F0aW9uLm1fVGl0bGUuY19zdHIoKSk7DQoJCX0NCgkJZWxzZSBpZiAobm90aWZpY2F0aW9uLm1fVHlwZSA9PSBOb3RpZmljYXRpb25UeXBlOjpFcnJvcikNCgkJew0KCQkJSW1HdWk6OlB1c2hTdHlsZUNvbG9yKEltR3VpQ29sX1RleHQsIEltVmVjNCgxLjBmLCAwLjBmLCAwLjBmLCAxLjBmKSk7DQoJCQlJbUd1aTo6VGV4dCgiJXMiLCBub3RpZmljYXRpb24ubV9UaXRsZS5jX3N0cigpKTsNCgkJfQ0KDQoJCUltR3VpOjpQb3BTdHlsZUNvbG9yKCk7DQoNCgkJSW1HdWk6OlNlcGFyYXRvcigpOw0KDQoJCUltR3VpOjpUZXh0V3JhcHBlZCgiJXMiLCBub3RpZmljYXRpb24ubV9NZXNzYWdlLmNfc3RyKCkpOw0KDQoJCWlmIChub3RpZmljYXRpb24ubV9Db250ZXh0RnVuYykNCgkJew0KCQkJSW1HdWk6OlNwYWNpbmcoKTsNCgkJCWlmIChJbUd1aTo6U2VsZWN0YWJsZShub3RpZmljYXRpb24ubV9Db250ZXh0RnVuY05hbWUuY19zdHIoKSkpDQoJCQkJRmliZXJQb29sOjpQdXNoKFtub3RpZmljYXRpb25dIHsNCgkJCQkJbm90aWZpY2F0aW9uLm1fQ29udGV4dEZ1bmMoKTsNCgkJCQl9KTsNCgkJfQ0KDQoJCUltR3VpOjpFbmQoKTsNCgl9DQoNCgl2b2lkIE5vdGlmaWNhdGlvbnM6OkRyYXdJbXBsKCkNCgl7DQoJCXN0ZDo6dmVjdG9yPHN0ZDo6c3RyaW5nPiBrZXlzX3RvX2VyYXNlOw0KCQl7DQoJCQlzdGQ6OmxvY2tfZ3VhcmQ8c3RkOjptdXRleD4gbG9jayhtX211dGV4KTsNCgkJCWludCBwb3NpdGlvbiA9IDA7DQoNCgkJCWZvciAoYXV0byYgW2lkLCBub3RpZmljYXRpb25dIDogbV9Ob3RpZmljYXRpb25zKQ0KCQkJew0KCQkJCURyYXdOb3RpZmljYXRpb24obm90aWZpY2F0aW9uLCBwb3NpdGlvbik7DQoNCgkJCQlpZiAoIW5vdGlmaWNhdGlvbi5tX0VyYXNpbmcpDQoJCQkJew0KCQkJCQlpZiAobm90aWZpY2F0aW9uLm1fQW5pbWF0aW9uT2Zmc2V0IDwgMCkNCgkJCQkJCW5vdGlmaWNhdGlvbi5tX0FuaW1hdGlvbk9mZnNldCArPSBtX0NhcmRBbmltYXRpb25TcGVlZDsNCg0KCQkJCQkvL05lZWQgdGhpcyB0byBhY2NvdW50IGZvciBjaGFuZ2VzIGluIGNhcmQgc2l6ZSAoeCBkaW1lbnNpb24pLCBjdXN0b20gaW5jcmVtZW50cyBtaWdodCByZXN1bHQgaW4gb2RkIG51bWJlcnMNCgkJCQkJaWYgKG5vdGlmaWNhdGlvbi5tX0FuaW1hdGlvbk9mZnNldCA+IDApDQoJCQkJCQlub3RpZmljYXRpb24ubV9BbmltYXRpb25PZmZzZXQgPSAwLmY7DQoJCQkJfQ0KCQkJCWVsc2UNCgkJCQl7DQoJCQkJCW5vdGlmaWNhdGlvbi5tX0FuaW1hdGlvbk9mZnNldCAtPSBtX0NhcmRBbmltYXRpb25TcGVlZDsNCgkJCQkJaWYgKG5vdGlmaWNhdGlvbi5tX0FuaW1hdGlvbk9mZnNldCA8PSAtbV9DYXJkU2l6ZVgpDQoJCQkJCQlrZXlzX3RvX2VyYXNlLnB1c2hfYmFjayhpZCk7DQoJCQkJfQ0KDQoNCgkJCQlpZiAoKGZsb2F0KXN0ZDo6Y2hyb25vOjpkdXJhdGlvbl9jYXN0PHN0ZDo6Y2hyb25vOjptaWxsaXNlY29uZHM+KHN0ZDo6Y2hyb25vOjpzeXN0ZW1fY2xvY2s6Om5vdygpIC0gbm90aWZpY2F0aW9uLm1fQ3JlYXRlZE9uKS5jb3VudCgpID49IG5vdGlmaWNhdGlvbi5tX0R1cmF0aW9uKQ0KCQkJCQlrZXlzX3RvX2VyYXNlLnB1c2hfYmFjayhpZCk7DQoNCgkJCQlwb3NpdGlvbisrOw0KCQkJfQ0KCQl9DQoJCXN0ZDo6bG9ja19ndWFyZDxzdGQ6Om11dGV4PiBsb2NrKG1fbXV0ZXgpOw0KCQlmb3IgKGNvbnN0IGF1dG8mIGtleSA6IGtleXNfdG9fZXJhc2UpDQoJCXsNCgkJCW1fTm90aWZpY2F0aW9ucy5lcmFzZShrZXkpOw0KCQl9DQoJfQ0KfQ0K
+#include "Notifications.hpp"
+
+#include "core/logger/LogHelper.hpp"
+#include "core/backend/FiberPool.hpp"
+#include "core/util/Joaat.hpp"
+
+#include <mutex>
+
+namespace YimMenu
+{
+
+	Notification Notifications::ShowImpl(std::string title, std::string message, NotificationType type, int duration, std::function<void()> context_function, std::string context_function_name)
+	{
+		if (title.empty() || message.empty())
+			return {};
+
+		auto message_id = Joaat(title + message);
+
+		auto exists = std::find_if(m_Notifications.begin(), m_Notifications.end(), [&](auto& notification) {
+			return notification.second.m_Identifier == message_id;
+		});
+
+		if (exists != m_Notifications.end())
+		{
+			exists->second.m_CreatedOn = std::chrono::system_clock::now();
+			return {};
+		}
+
+		Notification notification{};
+		notification.m_Title = title;
+		notification.m_Message = message;
+		notification.m_Type = type;
+		notification.m_CreatedOn = std::chrono::system_clock::now();
+		notification.m_Duration = duration;
+		notification.m_Identifier = message_id;
+
+		if (context_function)
+		{
+			notification.m_ContextFunc = context_function;
+			notification.m_ContextFuncName = context_function_name.empty() ? "Context Function" : context_function_name;
+		}
+
+		std::lock_guard<std::mutex> lock(m_mutex);
+		auto result = m_Notifications.insert(std::make_pair(title + message, notification));
+
+		return notification;
+	}
+
+	bool Notifications::EraseImpl(Notification notification)
+	{
+		std::lock_guard<std::mutex> lock(m_mutex);
+		for (auto& [id, n] : m_Notifications)
+		{
+			if (n.m_Identifier == notification.m_Identifier)
+			{
+				n.m_Erasing = true;
+				return true;
+			}
+		}
+
+		return false;
+	}
+
+	static void DrawNotification(Notification& notification, int position)
+	{
+		float y_pos = position * 100;
+		float x_pos = 10;
+		ImVec2 cardSize(m_CardSizeX, m_CardSizeY);
+
+		ImGui::SetNextWindowSize(cardSize, ImGuiCond_Always);
+		ImGui::SetNextWindowPos(ImVec2(x_pos + notification.m_AnimationOffset, y_pos + 10), ImGuiCond_Always);
+
+		std::string windowTitle = std::to_string(position);
+		ImGui::Begin(windowTitle.c_str(), nullptr, ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_NoResize | ImGuiWindowFlags_NoMove | ImGuiWindowFlags_NoCollapse | ImGuiWindowFlags_NoSavedSettings | ImGuiWindowFlags_NoScrollbar | ImGuiWindowFlags_NoScrollWithMouse | ImGuiWindowFlags_NoFocusOnAppearing);
+
+		auto timeElapsed = (float)std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::system_clock::now() - notification.m_CreatedOn).count();
+
+		auto depletionProgress = 1.0f - (timeElapsed / (float)notification.m_Duration);
+
+		ImGui::ProgressBar(depletionProgress, ImVec2(-1, 3.5f), "");
+
+		// TODO: Add icon for type instead of colored text
+		if (notification.m_Type == NotificationType::Info)
+		{
+			ImGui::PushStyleColor(ImGuiCol_Text, ImVec4(1.0f, 1.0f, 1.0f, 1.0f));
+			ImGui::Text("%s", notification.m_Title.c_str());
+		}
+		else if (notification.m_Type == NotificationType::Success)
+		{
+			ImGui::PushStyleColor(ImGuiCol_Text, ImVec4(0.0f, 1.0f, 0.0f, 1.0f));
+			ImGui::Text("%s", notification.m_Title.c_str());
+		}
+		else if (notification.m_Type == NotificationType::Warning)
+		{
+			ImGui::PushStyleColor(ImGuiCol_Text, ImVec4(1.0f, 0.5f, 0.0f, 1.0f));
+			ImGui::Text("%s", notification.m_Title.c_str());
+		}
+		else if (notification.m_Type == NotificationType::Error)
+		{
+			ImGui::PushStyleColor(ImGuiCol_Text, ImVec4(1.0f, 0.0f, 0.0f, 1.0f));
+			ImGui::Text("%s", notification.m_Title.c_str());
+		}
+
+		ImGui::PopStyleColor();
+
+		ImGui::Separator();
+
+		ImGui::TextWrapped("%s", notification.m_Message.c_str());
+
+		if (notification.m_ContextFunc)
+		{
+			ImGui::Spacing();
+			if (ImGui::Selectable(notification.m_ContextFuncName.c_str()))
+				FiberPool::Push([notification] {
+					notification.m_ContextFunc();
+				});
+		}
+
+		ImGui::End();
+	}
+
+	void Notifications::DrawImpl()
+	{
+		std::vector<std::string> keys_to_erase;
+		{
+			std::lock_guard<std::mutex> lock(m_mutex);
+			int position = 0;
+
+			for (auto& [id, notification] : m_Notifications)
+			{
+				DrawNotification(notification, position);
+
+				if (!notification.m_Erasing)
+				{
+					if (notification.m_AnimationOffset < 0)
+						notification.m_AnimationOffset += m_CardAnimationSpeed;
+
+					//Need this to account for changes in card size (x dimension), custom increments might result in odd numbers
+					if (notification.m_AnimationOffset > 0)
+						notification.m_AnimationOffset = 0.f;
+				}
+				else
+				{
+					notification.m_AnimationOffset -= m_CardAnimationSpeed;
+					if (notification.m_AnimationOffset <= -m_CardSizeX)
+						keys_to_erase.push_back(id);
+				}
+
+
+				if ((float)std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::system_clock::now() - notification.m_CreatedOn).count() >= notification.m_Duration)
+					keys_to_erase.push_back(id);
+
+				position++;
+			}
+		}
+		std::lock_guard<std::mutex> lock(m_mutex);
+		for (const auto& key : keys_to_erase)
+		{
+			m_Notifications.erase(key);
+		}
+	}
+}

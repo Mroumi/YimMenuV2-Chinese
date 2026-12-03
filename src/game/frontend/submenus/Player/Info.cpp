@@ -1,1 +1,174 @@
-77u/I2luY2x1ZGUgIkluZm8uaHBwIgoKI2luY2x1ZGUgImNvcmUvZnJvbnRlbmQvTm90aWZpY2F0aW9ucy5ocHAiCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvRmliZXJQb29sLmhwcCIKI2luY2x1ZGUgImdhbWUvYmFja2VuZC9QbGF5ZXJzLmhwcCIKI2luY2x1ZGUgImdhbWUvYmFja2VuZC9TYXZlZFBsYXllcnMuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1NlbGYuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvTmF0aXZlcy5ocHAiCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL0NOZXRHYW1lUGxheWVyLmhwcCIKI2luY2x1ZGUgInR5cGVzL25ldHdvcmsvcmxHYW1lckluZm8uaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OlN1Ym1lbnVzCnsKCXN0YXRpYyBzdGQ6OnN0cmluZyBCdWlsZElQU3RyKGludCBmaWVsZDEsIGludCBmaWVsZDIsIGludCBmaWVsZDMsIGludCBmaWVsZDQpCgl7CgkJc3RkOjpvc3RyaW5nc3RyZWFtIG9zczsKCQlvc3MgPDwgZmllbGQxIDw8ICcuJyA8PCBmaWVsZDIgPDwgJy4nIDw8IGZpZWxkMyA8PCAnLicgPDwgZmllbGQ0OwoJCXJldHVybiBvc3Muc3RyKCk7Cgl9CgoJc3RkOjpzaGFyZWRfcHRyPENhdGVnb3J5PiBCdWlsZEluZm9NZW51KCkKCXsKCQlhdXRvIG1lbnUgPSBzdGQ6Om1ha2Vfc2hhcmVkPENhdGVnb3J5Pigi5L+h5oGvIik7CgoJCWF1dG8gdGVsZXBvcnRHcm91cCA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLkvKDpgIEiKTsKCQlhdXRvIHBsYXllck9wdGlvbnNHcm91cCA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLkv6Hmga8iKTsKCgkJcGxheWVyT3B0aW9uc0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8SW1HdWlJdGVtPihbXSB7CgkJCWlmIChQbGF5ZXJzOjpHZXRTZWxlY3RlZCgpLklzVmFsaWQoKSkKCQkJCUltR3VpOjpUZXh0KCIlcyIsIFBsYXllcnM6OkdldFNlbGVjdGVkKCkuR2V0TmFtZSgpKTsKCQl9KSk7CgkJcGxheWVyT3B0aW9uc0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigic3BlY3RhdGUiX0opKTsKCQlwbGF5ZXJPcHRpb25zR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxJbUd1aUl0ZW0+KFtdIHsKCQkJaWYgKFBsYXllcnM6OkdldFNlbGVjdGVkKCkuSXNWYWxpZCgpKQoJCQl7CgkJCQlJbUd1aTo6VGV4dCgiUmFuazogJWQgKCVkIFJQKSIsIFBsYXllcnM6OkdldFNlbGVjdGVkKCkuR2V0UmFuaygpLCBQbGF5ZXJzOjpHZXRTZWxlY3RlZCgpLkdldFJQKCkpOwoJCQkJSW1HdWk6OlRleHQoIk1vbmV5OiAlZCIsIFBsYXllcnM6OkdldFNlbGVjdGVkKCkuR2V0TW9uZXkoKSk7CgoJCQkJaWYgKFBsYXllcnM6OkdldFNlbGVjdGVkKCkuR2V0UGVkKCkpCgkJCQl7CgkJCQkJYXV0byBoZWFsdGggPSBQbGF5ZXJzOjpHZXRTZWxlY3RlZCgpLkdldFBlZCgpLkdldEhlYWx0aCgpOwoJCQkJCWF1dG8gbWF4SGVhbHRoID0gUGxheWVyczo6R2V0U2VsZWN0ZWQoKS5HZXRQZWQoKS5HZXRNYXhIZWFsdGgoKTsKCQkJCQlzdGQ6OnN0cmluZyBoZWFsdGhTdHIgPSBzdGQ6OmZvcm1hdCgiSFA6IHt9L3t9ICh7Oi4yZn0lKSIsIGhlYWx0aCwgbWF4SGVhbHRoLCAoZmxvYXQpaGVhbHRoIC8gbWF4SGVhbHRoICogMTAwLjBmKTsKCQkJCQlJbUd1aTo6VGV4dCgiJXMiLCBoZWFsdGhTdHIuY19zdHIoKSk7CgoJCQkJCWF1dG8gY29vcmRzID0gUGxheWVyczo6R2V0U2VsZWN0ZWQoKS5HZXRQZWQoKS5HZXRQb3NpdGlvbigpOwoJCQkJCUltR3VpOjpUZXh0KCJDb29yZHM6ICUuMmYsICUuMmYsICUuMmYiLCBjb29yZHMueCwgY29vcmRzLnksIGNvb3Jkcy56KTsKCgkJCQkJYXV0byBkaXN0YW5jZSA9IFBsYXllcnM6OkdldFNlbGVjdGVkKCkuR2V0UGVkKCkuR2V0UG9zaXRpb24oKS5HZXREaXN0YW5jZShTZWxmOjpHZXRQZWQoKS5HZXRQb3NpdGlvbigpKTsKCQkJCQlJbUd1aTo6VGV4dCgiRGlzdGFuY2U6ICUuMmYiLCBkaXN0YW5jZSk7CgkJCQl9CgkJCQllbHNlCgkJCQl7CgkJCQkJSW1HdWk6OlRleHQoIlBlZCBtaXNzaW5nIG9yIGRlbGV0ZWQiKTsKCQkJCX0KCgkJCQlhdXRvIHJpZDEgPSBQbGF5ZXJzOjpHZXRTZWxlY3RlZCgpLkdldFJJRCgpOwoKCQkJCXN0ZDo6c3RyaW5nIHJpZFN0ciA9IHN0ZDo6dG9fc3RyaW5nKHJpZDEpOwoKCQkJCUltR3VpOjpUZXh0KCJSSUQ6Iik7CgkJCQlJbUd1aTo6U2FtZUxpbmUoKTsKCQkJCWlmIChJbUd1aTo6U21hbGxCdXR0b24oc3RkOjp0b19zdHJpbmcocmlkMSkuY19zdHIoKSkpCgkJCQl7CgkJCQkJSW1HdWk6OlNldENsaXBib2FyZFRleHQoc3RkOjp0b19zdHJpbmcocmlkMSkuY19zdHIoKSk7CgkJCQl9CgoJCQkJYXV0byYgcGxhdGZvcm1BY2NvdW50SWQgPSBQbGF5ZXJzOjpHZXRTZWxlY3RlZCgpLkdldEhhbmRsZSgpLT5tX1BsYXRmb3JtQWNjb3VudElkOwoJCQkJc3dpdGNoIChwbGF0Zm9ybUFjY291bnRJZC5tX1BsYXRmb3JtKQoJCQkJewoJCQkJY2FzZSBQbGF0Zm9ybUFjY291bnRJZDo6UExBVEZPUk1fWEJPWDoKCQkJCQlJbUd1aTo6VGV4dCgiWGJveCBVc2VyIElEOiIpOwoJCQkJCUltR3VpOjpTYW1lTGluZSgpOwoJCQkJCWlmIChJbUd1aTo6U21hbGxCdXR0b24oc3RkOjp0b19zdHJpbmcocGxhdGZvcm1BY2NvdW50SWQubV9YYm94VXNlcklkKS5jX3N0cigpKSkKCQkJCQl7CgkJCQkJCUltR3VpOjpTZXRDbGlwYm9hcmRUZXh0KHN0ZDo6dG9fc3RyaW5nKHBsYXRmb3JtQWNjb3VudElkLm1fWGJveFVzZXJJZCkuY19zdHIoKSk7CgkJCQkJfQoJCQkJCWJyZWFrOwoJCQkJY2FzZSBQbGF0Zm9ybUFjY291bnRJZDo6UExBVEZPUk1fU1RFQU06CgkJCQkJSW1HdWk6OlRleHQoIlN0ZWFtIElEOiIpOwoJCQkJCUltR3VpOjpTYW1lTGluZSgpOwoJCQkJCWlmIChJbUd1aTo6U21hbGxCdXR0b24oc3RkOjp0b19zdHJpbmcocGxhdGZvcm1BY2NvdW50SWQubV9TdGVhbUlkKS5jX3N0cigpKSkKCQkJCQl7CgkJCQkJCUltR3VpOjpTZXRDbGlwYm9hcmRUZXh0KHN0ZDo6dG9fc3RyaW5nKHBsYXRmb3JtQWNjb3VudElkLm1fU3RlYW1JZCkuY19zdHIoKSk7CgkJCQkJfQoJCQkJCWJyZWFrOwoJCQkJY2FzZSBQbGF0Zm9ybUFjY291bnRJZDo6UExBVEZPUk1fRVBJQzoKCQkJCQlJbUd1aTo6VGV4dCgiRXBpYyBBY2NvdW50IElEOiIpOwoJCQkJCUltR3VpOjpTYW1lTGluZSgpOwoJCQkJCWlmIChJbUd1aTo6U21hbGxCdXR0b24ocGxhdGZvcm1BY2NvdW50SWQubV9FcGljQWNjb3VudElkKSkKCQkJCQl7CgkJCQkJCUltR3VpOjpTZXRDbGlwYm9hcmRUZXh0KHBsYXRmb3JtQWNjb3VudElkLm1fRXBpY0FjY291bnRJZCk7CgkJCQkJfQoJCQkJCWJyZWFrOwoJCQkJZGVmYXVsdDoKCQkJCQlicmVhazsKCQkJCX0KCgoJCQkJYXV0byBpcCA9IFBsYXllcnM6OkdldFNlbGVjdGVkKCkuR2V0RXh0ZXJuYWxBZGRyZXNzKCk7CgoJCQkJYXV0byBhZGRyMiA9IEJ1aWxkSVBTdHIoaXAubV9JcEFkZHJlc3MubV9GaWVsZDEsIGlwLm1fSXBBZGRyZXNzLm1fRmllbGQyLCBpcC5tX0lwQWRkcmVzcy5tX0ZpZWxkMywgaXAubV9JcEFkZHJlc3MubV9GaWVsZDQpOwoKCQkJCUltR3VpOjpUZXh0KCJJUCBBZGRyZXNzOiIpOwoJCQkJSW1HdWk6OlNhbWVMaW5lKCk7CgkJCQlpZiAoSW1HdWk6OlNtYWxsQnV0dG9uKGFkZHIyLmNfc3RyKCkpKQoJCQkJewoJCQkJCUltR3VpOjpTZXRDbGlwYm9hcmRUZXh0KGFkZHIyLmNfc3RyKCkpOwoJCQkJfQoKCQkJCWlmIChJbUd1aTo6QnV0dG9uKCLmt7vliqDliLDlt7Lkv53lrZgiKSkKCQkJCQlTYXZlZFBsYXllcnM6OkdldFBsYXllckRhdGEoUGxheWVyczo6R2V0U2VsZWN0ZWQoKSk7CgkJCQlJbUd1aTo6U2FtZUxpbmUoKTsKCQkJCWlmIChJbUd1aTo6QnV0dG9uKCLmn6XnnIsgU0Mg6LWE5paZIikpCgkJCQkJRmliZXJQb29sOjpQdXNoKFtdIHsKCQkJCQkJdWludDY0X3QgaGFuZGxlWzEzXTsKCQkJCQkJTkVUV09SSzo6TkVUV09SS19IQU5ETEVfRlJPTV9QTEFZRVIoUGxheWVyczo6R2V0U2VsZWN0ZWQoKS5HZXRJZCgpLCBoYW5kbGUsIHN0ZDo6c2l6ZShoYW5kbGUpKTsKCQkJCQkJTkVUV09SSzo6TkVUV09SS19TSE9XX1BST0ZJTEVfVUkoaGFuZGxlKTsKCQkJCQl9KTsKCQkJCUltR3VpOjpTYW1lTGluZSgpOwoJCQkJaWYgKEltR3VpOjpCdXR0b24oIua3u+WKoOWlveWPiyIpKQoJCQkJCUZpYmVyUG9vbDo6UHVzaChbXSB7CgkJCQkJCXVpbnQ2NF90IGhhbmRsZVsxM107CgkJCQkJCU5FVFdPUks6Ok5FVFdPUktfSEFORExFX0ZST01fUExBWUVSKFBsYXllcnM6OkdldFNlbGVjdGVkKCkuR2V0SWQoKSwgaGFuZGxlLCBzdGQ6OnNpemUoaGFuZGxlKSk7CgkJCQkJCU5FVFdPUks6Ok5FVFdPUktfQUREX0ZSSUVORChoYW5kbGUsICIiKTsKCQkJCQl9KTsKCgkJCQlpZiAoSW1HdWk6OkJ1dHRvbigi5pu05aSa5L+h5oGvIikpCgkJCQkJSW1HdWk6Ok9wZW5Qb3B1cCgiTW9yZSBJbmZvIik7CgoJCQkJSW1HdWk6OlNldE5leHRXaW5kb3dQb3MoSW1WZWMyKEltR3VpOjpHZXRJTygpLkRpc3BsYXlTaXplLnggKiAwLjVmLCBJbUd1aTo6R2V0SU8oKS5EaXNwbGF5U2l6ZS55ICogMC41ZiksIEltR3VpQ29uZF9BbHdheXMsIEltVmVjMigwLjVmLCAwLjVmKSk7CgkJCQlpZiAoSW1HdWk6OkJlZ2luUG9wdXBNb2RhbCgiTW9yZSBJbmZvIiwgbnVsbHB0ciwgSW1HdWlXaW5kb3dGbGFnc19Ob1Jlc2l6ZSB8IEltR3VpV2luZG93RmxhZ3NfTm9Db2xsYXBzZSB8IEltR3VpV2luZG93RmxhZ3NfTW9kYWwgfCBJbUd1aVdpbmRvd0ZsYWdzX0Fsd2F5c0F1dG9SZXNpemUpKQoJCQkJewoJCQkJCUltR3VpOjpUZXh0KCJBdmVyYWdlIExhdGVuY3k6ICUuMmYiLCBQbGF5ZXJzOjpHZXRTZWxlY3RlZCgpLkdldEF2ZXJhZ2VMYXRlbmN5KCkpOwoJCQkJCUltR3VpOjpUZXh0KCJQYWNrZXQgTG9zczogJS4yZiIsIFBsYXllcnM6OkdldFNlbGVjdGVkKCkuR2V0QXZlcmFnZVBhY2tldExvc3MoKSk7CgoJCQkJCUltR3VpOjpTcGFjaW5nKCk7CgoJCQkJCWlmIChJbUd1aTo6QnV0dG9uKCLlhbPpl60iKSB8fCAoKCFJbUd1aTo6SXNXaW5kb3dIb3ZlcmVkKCkgJiYgIUltR3VpOjpJc0FueUl0ZW1Ib3ZlcmVkKCkpICYmIEltR3VpOjpJc01vdXNlQ2xpY2tlZChJbUd1aU1vdXNlQnV0dG9uX0xlZnQpKSkKCQkJCQkJSW1HdWk6OkNsb3NlQ3VycmVudFBvcHVwKCk7CgoJCQkJCUltR3VpOjpFbmRQb3B1cCgpOwoJCQkJfQoJCQl9CgkJCWVsc2UKCQkJewoJCQkJUGxheWVyczo6U2V0U2VsZWN0ZWQoU2VsZjo6R2V0UGxheWVyKCkpOwoJCQkJSW1HdWk6OlRleHQoIuaaguaXoOeOqeWutu+8gSIpOwoJCQl9CgkJfSkpOwoKCQltZW51LT5BZGRJdGVtKHBsYXllck9wdGlvbnNHcm91cCk7CgoJCQoJCWF1dG8gY3VzdG9tUGxheWVyVHAgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigiIiwgMSk7CgkJY3VzdG9tUGxheWVyVHAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxWZWN0b3IzQ29tbWFuZEl0ZW0+KCJwbGF5ZXJ0cGNvb3JkIl9KLCAiIikpOwoJCWN1c3RvbVBsYXllclRwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8UGxheWVyQ29tbWFuZEl0ZW0+KCJ0cHBsYXllcnRvY29vcmQiX0osICLkvKDpgIEiKSk7CgkJYXV0byB0cFRvUHJvcGVydHkgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigiIiwgMSk7CgkJdHBUb1Byb3BlcnR5LT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8TGlzdENvbW1hbmRJdGVtPigic2VuZHRvcHJvcGVydHlpbmRleCJfSiwgIiMjc2VscHJvcGVydHkiKSk7CgkJdHBUb1Byb3BlcnR5LT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8UGxheWVyQ29tbWFuZEl0ZW0+KCJzZW5kdG9wcm9wZXJ0eSJfSikpOwoJCWF1dG8gdHBUb0ludGVyaW9yID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIiIsIDEpOwoJCXRwVG9JbnRlcmlvci0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPExpc3RDb21tYW5kSXRlbT4oInNlbmR0b2ludGVyaW9yaW5kZXgiX0osICIjI3NlbGludGVyaW9yIikpOwoJCXRwVG9JbnRlcmlvci0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPFBsYXllckNvbW1hbmRJdGVtPigic2VuZHRvaW50ZXJpb3IiX0opKTsKCQl0ZWxlcG9ydEdyb3VwLT5BZGRJdGVtKHRwVG9Qcm9wZXJ0eSk7CgkJdGVsZXBvcnRHcm91cC0+QWRkSXRlbSh0cFRvSW50ZXJpb3IpOwoJCXRlbGVwb3J0R3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxQbGF5ZXJDb21tYW5kSXRlbT4oInRwdG9wbGF5ZXIiX0osICLkvKDpgIHliLAiKSk7CgkJdGVsZXBvcnRHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPFBsYXllckNvbW1hbmRJdGVtPigiYnJpbmciX0opKTsKCQl0ZWxlcG9ydEdyb3VwLT5BZGRJdGVtKGN1c3RvbVBsYXllclRwKTsKCgkJbWVudS0+QWRkSXRlbSh0ZWxlcG9ydEdyb3VwKTsKCgkJcmV0dXJuIG1lbnU7Cgl9Cn0=
+﻿#include "Info.hpp"
+
+#include "core/frontend/Notifications.hpp"
+#include "core/backend/FiberPool.hpp"
+#include "game/backend/Players.hpp"
+#include "game/backend/SavedPlayers.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+#include "types/network/CNetGamePlayer.hpp"
+#include "types/network/rlGamerInfo.hpp"
+
+namespace YimMenu::Submenus
+{
+	static std::string BuildIPStr(int field1, int field2, int field3, int field4)
+	{
+		std::ostringstream oss;
+		oss << field1 << '.' << field2 << '.' << field3 << '.' << field4;
+		return oss.str();
+	}
+
+	std::shared_ptr<Category> BuildInfoMenu()
+	{
+		auto menu = std::make_shared<Category>("信息");
+
+		auto teleportGroup = std::make_shared<Group>("传送");
+		auto playerOptionsGroup = std::make_shared<Group>("信息");
+
+		playerOptionsGroup->AddItem(std::make_shared<ImGuiItem>([] {
+			if (Players::GetSelected().IsValid())
+				ImGui::Text("%s", Players::GetSelected().GetName());
+		}));
+		playerOptionsGroup->AddItem(std::make_shared<BoolCommandItem>("spectate"_J));
+		playerOptionsGroup->AddItem(std::make_shared<ImGuiItem>([] {
+			if (Players::GetSelected().IsValid())
+			{
+				ImGui::Text("Rank: %d (%d RP)", Players::GetSelected().GetRank(), Players::GetSelected().GetRP());
+				ImGui::Text("Money: %d", Players::GetSelected().GetMoney());
+
+				if (Players::GetSelected().GetPed())
+				{
+					auto health = Players::GetSelected().GetPed().GetHealth();
+					auto maxHealth = Players::GetSelected().GetPed().GetMaxHealth();
+					std::string healthStr = std::format("HP: {}/{} ({:.2f}%)", health, maxHealth, (float)health / maxHealth * 100.0f);
+					ImGui::Text("%s", healthStr.c_str());
+
+					auto coords = Players::GetSelected().GetPed().GetPosition();
+					ImGui::Text("Coords: %.2f, %.2f, %.2f", coords.x, coords.y, coords.z);
+
+					auto distance = Players::GetSelected().GetPed().GetPosition().GetDistance(Self::GetPed().GetPosition());
+					ImGui::Text("Distance: %.2f", distance);
+				}
+				else
+				{
+					ImGui::Text("Ped missing or deleted");
+				}
+
+				auto rid1 = Players::GetSelected().GetRID();
+
+				std::string ridStr = std::to_string(rid1);
+
+				ImGui::Text("RID:");
+				ImGui::SameLine();
+				if (ImGui::SmallButton(std::to_string(rid1).c_str()))
+				{
+					ImGui::SetClipboardText(std::to_string(rid1).c_str());
+				}
+
+				auto& platformAccountId = Players::GetSelected().GetHandle()->m_PlatformAccountId;
+				switch (platformAccountId.m_Platform)
+				{
+				case PlatformAccountId::PLATFORM_XBOX:
+					ImGui::Text("Xbox User ID:");
+					ImGui::SameLine();
+					if (ImGui::SmallButton(std::to_string(platformAccountId.m_XboxUserId).c_str()))
+					{
+						ImGui::SetClipboardText(std::to_string(platformAccountId.m_XboxUserId).c_str());
+					}
+					break;
+				case PlatformAccountId::PLATFORM_STEAM:
+					ImGui::Text("Steam ID:");
+					ImGui::SameLine();
+					if (ImGui::SmallButton(std::to_string(platformAccountId.m_SteamId).c_str()))
+					{
+						ImGui::SetClipboardText(std::to_string(platformAccountId.m_SteamId).c_str());
+					}
+					break;
+				case PlatformAccountId::PLATFORM_EPIC:
+					ImGui::Text("Epic Account ID:");
+					ImGui::SameLine();
+					if (ImGui::SmallButton(platformAccountId.m_EpicAccountId))
+					{
+						ImGui::SetClipboardText(platformAccountId.m_EpicAccountId);
+					}
+					break;
+				default:
+					break;
+				}
+
+
+				auto ip = Players::GetSelected().GetExternalAddress();
+
+				auto addr2 = BuildIPStr(ip.m_IpAddress.m_Field1, ip.m_IpAddress.m_Field2, ip.m_IpAddress.m_Field3, ip.m_IpAddress.m_Field4);
+
+				ImGui::Text("IP Address:");
+				ImGui::SameLine();
+				if (ImGui::SmallButton(addr2.c_str()))
+				{
+					ImGui::SetClipboardText(addr2.c_str());
+				}
+
+				if (ImGui::Button("添加到已保存"))
+					SavedPlayers::GetPlayerData(Players::GetSelected());
+				ImGui::SameLine();
+				if (ImGui::Button("查看 SC 资料"))
+					FiberPool::Push([] {
+						uint64_t handle[13];
+						NETWORK::NETWORK_HANDLE_FROM_PLAYER(Players::GetSelected().GetId(), handle, std::size(handle));
+						NETWORK::NETWORK_SHOW_PROFILE_UI(handle);
+					});
+				ImGui::SameLine();
+				if (ImGui::Button("添加好友"))
+					FiberPool::Push([] {
+						uint64_t handle[13];
+						NETWORK::NETWORK_HANDLE_FROM_PLAYER(Players::GetSelected().GetId(), handle, std::size(handle));
+						NETWORK::NETWORK_ADD_FRIEND(handle, "");
+					});
+
+				if (ImGui::Button("更多信息"))
+					ImGui::OpenPopup("More Info");
+
+				ImGui::SetNextWindowPos(ImVec2(ImGui::GetIO().DisplaySize.x * 0.5f, ImGui::GetIO().DisplaySize.y * 0.5f), ImGuiCond_Always, ImVec2(0.5f, 0.5f));
+				if (ImGui::BeginPopupModal("More Info", nullptr, ImGuiWindowFlags_NoResize | ImGuiWindowFlags_NoCollapse | ImGuiWindowFlags_Modal | ImGuiWindowFlags_AlwaysAutoResize))
+				{
+					ImGui::Text("Average Latency: %.2f", Players::GetSelected().GetAverageLatency());
+					ImGui::Text("Packet Loss: %.2f", Players::GetSelected().GetAveragePacketLoss());
+
+					ImGui::Spacing();
+
+					if (ImGui::Button("关闭") || ((!ImGui::IsWindowHovered() && !ImGui::IsAnyItemHovered()) && ImGui::IsMouseClicked(ImGuiMouseButton_Left)))
+						ImGui::CloseCurrentPopup();
+
+					ImGui::EndPopup();
+				}
+			}
+			else
+			{
+				Players::SetSelected(Self::GetPlayer());
+				ImGui::Text("暂无玩家！");
+			}
+		}));
+
+		menu->AddItem(playerOptionsGroup);
+
+		
+		auto customPlayerTp = std::make_shared<Group>("", 1);
+		customPlayerTp->AddItem(std::make_shared<Vector3CommandItem>("playertpcoord"_J, ""));
+		customPlayerTp->AddItem(std::make_shared<PlayerCommandItem>("tpplayertocoord"_J, "传送"));
+		auto tpToProperty = std::make_shared<Group>("", 1);
+		tpToProperty->AddItem(std::make_shared<ListCommandItem>("sendtopropertyindex"_J, "##selproperty"));
+		tpToProperty->AddItem(std::make_shared<PlayerCommandItem>("sendtoproperty"_J));
+		auto tpToInterior = std::make_shared<Group>("", 1);
+		tpToInterior->AddItem(std::make_shared<ListCommandItem>("sendtointeriorindex"_J, "##selinterior"));
+		tpToInterior->AddItem(std::make_shared<PlayerCommandItem>("sendtointerior"_J));
+		teleportGroup->AddItem(tpToProperty);
+		teleportGroup->AddItem(tpToInterior);
+		teleportGroup->AddItem(std::make_shared<PlayerCommandItem>("tptoplayer"_J, "传送到"));
+		teleportGroup->AddItem(std::make_shared<PlayerCommandItem>("bring"_J));
+		teleportGroup->AddItem(customPlayerTp);
+
+		menu->AddItem(teleportGroup);
+
+		return menu;
+	}
+}

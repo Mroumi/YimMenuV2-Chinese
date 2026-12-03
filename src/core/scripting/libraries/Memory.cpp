@@ -1,1 +1,143 @@
-I2luY2x1ZGUgImNvcmUvbWVtb3J5L01vZHVsZU1nci5ocHAiDQojaW5jbHVkZSAiY29yZS9tZW1vcnkvUGF0dGVybi5ocHAiDQojaW5jbHVkZSAiY29yZS9tZW1vcnkvUGF0dGVyblNjYW5uZXIuaHBwIg0KI2luY2x1ZGUgImNvcmUvbWVtb3J5L1BvaW50ZXJDYWxjdWxhdG9yLmhwcCINCiNpbmNsdWRlICJjb3JlL3NjcmlwdGluZy9MdWFMaWJyYXJ5LmhwcCINCiNpbmNsdWRlICJjb3JlL3NjcmlwdGluZy9MdWFTY3JpcHQuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVVzZXJJbnRlcmZhY2UuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVV0aWxzLmhwcCINCiNpbmNsdWRlICJjb3JlL3V0aWwvSm9hYXQuaHBwIg0KI2luY2x1ZGUgImdhbWUvcG9pbnRlcnMvUG9pbnRlcnMuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudTo6THVhDQp7DQoJY2xhc3MgUnVudGltZVBhdHRlcm4gOiBwdWJsaWMgSVBhdHRlcm4NCgl7DQoJCXN0ZDo6c3RyaW5nIG1fTmFtZTsNCgkJc3RkOjp2ZWN0b3I8c3RkOjpvcHRpb25hbDxzdGQ6OnVpbnQ4X3Q+PiBtX0J5dGVzOw0KCQlQYXR0ZXJuSGFzaCBtX0hhc2g7DQoNCglwdWJsaWM6DQoJCX5SdW50aW1lUGF0dGVybigpIG5vZXhjZXB0IG92ZXJyaWRlIHt9DQoNCgkJUnVudGltZVBhdHRlcm4oc3RkOjpzdHJpbmdfdmlldyBuYW1lLCBTaW1wbGVQYXR0ZXJuJiYgcGFyc2VkKSA6DQoJCSAgICBtX05hbWUobmFtZSksDQoJCSAgICBtX0J5dGVzKHN0ZDo6bW92ZShwYXJzZWQubV9CeXRlcykpDQoJCXsNCgkJCWZvciAoY29uc3QgYXV0byYgYiA6IG1fQnl0ZXMpDQoJCQkJbV9IYXNoID0gbV9IYXNoLlVwZGF0ZShiLmhhc192YWx1ZSgpID8gc3RhdGljX2Nhc3Q8Y2hhcj4oKmIpIDogJz8nKTsNCgkJCW1fSGFzaCA9IG1fSGFzaC5VcGRhdGUobV9CeXRlcy5zaXplKCkpOw0KCQl9DQoNCgkJY29uc3Qgc3RkOjpzdHJpbmdfdmlldyBOYW1lKCkgY29uc3Qgb3ZlcnJpZGUNCgkJew0KCQkJcmV0dXJuIG1fTmFtZTsNCgkJfQ0KDQoJCXN0ZDo6c3Bhbjxjb25zdCBzdGQ6Om9wdGlvbmFsPHN0ZDo6dWludDhfdD4+IFNpZ25hdHVyZSgpIGNvbnN0IG92ZXJyaWRlDQoJCXsNCgkJCXJldHVybiBtX0J5dGVzOw0KCQl9DQoNCgkJY29uc3QgUGF0dGVybkhhc2ggSGFzaCgpIGNvbnN0IG92ZXJyaWRlDQoJCXsNCgkJCXJldHVybiBtX0hhc2g7DQoJCX0NCgl9Ow0KDQoJY2xhc3MgTWVtb3J5IDogTHVhTGlicmFyeQ0KCXsNCgkJdXNpbmcgTHVhTGlicmFyeTo6THVhTGlicmFyeTsNCg0KCQlzdGF0aWMgaW50IFNjYW5QYXR0ZXJuKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8gc2lnICAgID0gQ2hlY2tTdHJpbmdTYWZlKHN0YXRlLCAxKTsNCgkJCWF1dG8qIGd0YTUgID0gTW9kdWxlTWdyLkdldCgiR1RBNV9FbmhhbmNlZC5leGUiX0opOw0KCQkJaWYgKCFndGE1KQ0KCQkJew0KCQkJCWx1YV9wdXNobmlsKHN0YXRlKTsNCgkJCQlyZXR1cm4gMTsNCgkJCX0NCg0KCQkJUnVudGltZVBhdHRlcm4gcGF0dGVybigibWVtb3J5LnNjYW5fcGF0dGVybiIsIFNpbXBsZVBhdHRlcm4oc2lnKSk7DQoNCgkJCXN0ZDo6b3B0aW9uYWw8UG9pbnRlckNhbGN1bGF0b3I+IGZvdW5kOw0KDQoJCQlQYXR0ZXJuU2Nhbm5lciBzY2FubmVyKGd0YTUpOw0KCQkJc2Nhbm5lci5BZGQocGF0dGVybiwgWyZdKFBvaW50ZXJDYWxjdWxhdG9yIHBjKSB7DQoJCQkJZm91bmQuZW1wbGFjZShwYyk7DQoJCQl9KTsNCgkJCXNjYW5uZXIuU2NhbigpOw0KDQoJCQlpZiAoIWZvdW5kKQ0KCQkJew0KCQkJCWx1YV9wdXNobmlsKHN0YXRlKTsNCgkJCQlyZXR1cm4gMTsNCgkJCX0NCg0KCQkJUHVzaE9iamVjdDxQb2ludGVyQ2FsY3VsYXRvcj4oc3RhdGUsICpmb3VuZCk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgSGFuZGxlVG9QdHIobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJaW50IGhhbmRsZSA9IHN0YXRpY19jYXN0PGludD4obHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDEpKTsNCgkJCXZvaWQqIHB0ciAgPSBQb2ludGVycy5IYW5kbGVUb1B0ciA/IFBvaW50ZXJzLkhhbmRsZVRvUHRyKGhhbmRsZSkgOiBudWxscHRyOw0KCQkJUHVzaE9iamVjdDxQb2ludGVyQ2FsY3VsYXRvcj4oc3RhdGUsIFBvaW50ZXJDYWxjdWxhdG9yKHB0cikpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlzdGF0aWMgaW50IFB0clRvSGFuZGxlKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8mIHBjID0gR2V0T2JqZWN0PFBvaW50ZXJDYWxjdWxhdG9yPihzdGF0ZSwgMSk7DQoJCQlpbnQgaGFuZGxlID0gMDsNCgkJCWlmIChQb2ludGVycy5QdHJUb0hhbmRsZSkNCgkJCQloYW5kbGUgPSBQb2ludGVycy5QdHJUb0hhbmRsZShwYy5Bczx2b2lkKj4oKSk7DQoJCQlsdWFfcHVzaGludGVnZXIoc3RhdGUsIGhhbmRsZSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgQWxsb2NhdGUobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJYXV0byBzaXplID0gc3RhdGljX2Nhc3Q8c3RkOjpzaXplX3Q+KGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAxKSk7DQoJCQlpZiAoc2l6ZSA9PSAwKQ0KCQkJCWx1YUxfYXJnZXJyb3Ioc3RhdGUsIDEsICJhbGxvY2F0aW9uIHNpemUgbXVzdCBiZSA+IDAiKTsNCg0KCQkJdm9pZCogYmxvY2sgPSBzdGQ6OmNhbGxvYygxLCBzaXplKTsNCgkJCWlmICghYmxvY2spDQoJCQkJbHVhTF9lcnJvcihzdGF0ZSwgIm1lbW9yeS5hbGxvY2F0ZTogb3V0IG9mIG1lbW9yeSAocmVxdWVzdGVkICV6dSBieXRlcykiLCBzaXplKTsNCg0KCQkJTHVhU2NyaXB0OjpHZXRTY3JpcHQoc3RhdGUpLkdldFVzZXJJbnRlcmZhY2UoKS5UcmFja1NjcmlwdEFsbG9jYXRpb24oYmxvY2spOw0KCQkJUHVzaE9iamVjdDxQb2ludGVyQ2FsY3VsYXRvcj4oc3RhdGUsIFBvaW50ZXJDYWxjdWxhdG9yKGJsb2NrKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KCQkNCgkJc3RhdGljIGludCBGcmVlKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8mIHBjICAgID0gR2V0T2JqZWN0PFBvaW50ZXJDYWxjdWxhdG9yPihzdGF0ZSwgMSk7DQoJCQl2b2lkKiBibG9jayA9IHBjLkFzPHZvaWQqPigpOw0KCQkJaWYgKCFibG9jaykNCgkJCQlyZXR1cm4gMDsNCg0KCQkJYXV0byYgaWZhY2UgPSBMdWFTY3JpcHQ6OkdldFNjcmlwdChzdGF0ZSkuR2V0VXNlckludGVyZmFjZSgpOw0KCQkJaWYgKCFpZmFjZS5SZWxlYXNlU2NyaXB0QWxsb2NhdGlvbihibG9jaykpDQoJCQkJbHVhTF9lcnJvcihzdGF0ZSwgIm1lbW9yeS5mcmVlOiBwb2ludGVyIHdhcyBub3QgYWxsb2NhdGVkIGJ5IHRoaXMgc2NyaXB0IChvciBhbHJlYWR5IGZyZWVkKSIpOw0KDQoJCQlzdGQ6OmZyZWUoYmxvY2spOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQl2aXJ0dWFsIHZvaWQgUmVnaXN0ZXIobHVhX1N0YXRlKiBzdGF0ZSkgb3ZlcnJpZGUNCgkJew0KCQkJbHVhX25ld3RhYmxlKHN0YXRlKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBTY2FuUGF0dGVybiwgInNjYW5fcGF0dGVybiIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEhhbmRsZVRvUHRyLCAiaGFuZGxlX3RvX3B0ciIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFB0clRvSGFuZGxlLCAicHRyX3RvX2hhbmRsZSIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIEFsbG9jYXRlLCAiYWxsb2NhdGUiKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBGcmVlLCAiZnJlZSIpOw0KCQkJbHVhX3NldGdsb2JhbChzdGF0ZSwgIm1lbW9yeSIpOw0KCQl9DQoJfTsNCg0KCU1lbW9yeSBfTWVtb3J5Ow0KfQ0K
+#include "core/memory/ModuleMgr.hpp"
+#include "core/memory/Pattern.hpp"
+#include "core/memory/PatternScanner.hpp"
+#include "core/memory/PointerCalculator.hpp"
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUserInterface.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "core/util/Joaat.hpp"
+#include "game/pointers/Pointers.hpp"
+
+namespace YimMenu::Lua
+{
+	class RuntimePattern : public IPattern
+	{
+		std::string m_Name;
+		std::vector<std::optional<std::uint8_t>> m_Bytes;
+		PatternHash m_Hash;
+
+	public:
+		~RuntimePattern() noexcept override {}
+
+		RuntimePattern(std::string_view name, SimplePattern&& parsed) :
+		    m_Name(name),
+		    m_Bytes(std::move(parsed.m_Bytes))
+		{
+			for (const auto& b : m_Bytes)
+				m_Hash = m_Hash.Update(b.has_value() ? static_cast<char>(*b) : '?');
+			m_Hash = m_Hash.Update(m_Bytes.size());
+		}
+
+		const std::string_view Name() const override
+		{
+			return m_Name;
+		}
+
+		std::span<const std::optional<std::uint8_t>> Signature() const override
+		{
+			return m_Bytes;
+		}
+
+		const PatternHash Hash() const override
+		{
+			return m_Hash;
+		}
+	};
+
+	class Memory : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+
+		static int ScanPattern(lua_State* state)
+		{
+			auto sig    = CheckStringSafe(state, 1);
+			auto* gta5  = ModuleMgr.Get("GTA5_Enhanced.exe"_J);
+			if (!gta5)
+			{
+				lua_pushnil(state);
+				return 1;
+			}
+
+			RuntimePattern pattern("memory.scan_pattern", SimplePattern(sig));
+
+			std::optional<PointerCalculator> found;
+
+			PatternScanner scanner(gta5);
+			scanner.Add(pattern, [&](PointerCalculator pc) {
+				found.emplace(pc);
+			});
+			scanner.Scan();
+
+			if (!found)
+			{
+				lua_pushnil(state);
+				return 1;
+			}
+
+			PushObject<PointerCalculator>(state, *found);
+			return 1;
+		}
+
+		static int HandleToPtr(lua_State* state)
+		{
+			int handle = static_cast<int>(luaL_checkinteger(state, 1));
+			void* ptr  = Pointers.HandleToPtr ? Pointers.HandleToPtr(handle) : nullptr;
+			PushObject<PointerCalculator>(state, PointerCalculator(ptr));
+			return 1;
+		}
+
+		static int PtrToHandle(lua_State* state)
+		{
+			auto& pc = GetObject<PointerCalculator>(state, 1);
+			int handle = 0;
+			if (Pointers.PtrToHandle)
+				handle = Pointers.PtrToHandle(pc.As<void*>());
+			lua_pushinteger(state, handle);
+			return 1;
+		}
+
+		static int Allocate(lua_State* state)
+		{
+			auto size = static_cast<std::size_t>(luaL_checkinteger(state, 1));
+			if (size == 0)
+				luaL_argerror(state, 1, "allocation size must be > 0");
+
+			void* block = std::calloc(1, size);
+			if (!block)
+				luaL_error(state, "memory.allocate: out of memory (requested %zu bytes)", size);
+
+			LuaScript::GetScript(state).GetUserInterface().TrackScriptAllocation(block);
+			PushObject<PointerCalculator>(state, PointerCalculator(block));
+			return 1;
+		}
+		
+		static int Free(lua_State* state)
+		{
+			auto& pc    = GetObject<PointerCalculator>(state, 1);
+			void* block = pc.As<void*>();
+			if (!block)
+				return 0;
+
+			auto& iface = LuaScript::GetScript(state).GetUserInterface();
+			if (!iface.ReleaseScriptAllocation(block))
+				luaL_error(state, "memory.free: pointer was not allocated by this script (or already freed)");
+
+			std::free(block);
+			return 0;
+		}
+
+		virtual void Register(lua_State* state) override
+		{
+			lua_newtable(state);
+			SetFunction(state, ScanPattern, "scan_pattern");
+			SetFunction(state, HandleToPtr, "handle_to_ptr");
+			SetFunction(state, PtrToHandle, "ptr_to_handle");
+			SetFunction(state, Allocate, "allocate");
+			SetFunction(state, Free, "free");
+			lua_setglobal(state, "memory");
+		}
+	};
+
+	Memory _Memory;
+}

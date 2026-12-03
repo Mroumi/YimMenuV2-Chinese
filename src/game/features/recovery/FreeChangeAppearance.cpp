@@ -1,1 +1,27 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1R1bmFibGVzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgoJY2xhc3MgRnJlZUNoYW5nZUFwcGVhcmFuY2UgOiBwdWJsaWMgQm9vbENvbW1hbmQKCXsKCQl1c2luZyBCb29sQ29tbWFuZDo6Qm9vbENvbW1hbmQ7CgoJCVR1bmFibGUgbV9DaGFyYWN0ZXJBcHBlYXJhbmNlQ2hhcmdleyJDSEFSQUNURVJfQVBQRUFSQU5DRV9DSEFSR0UiX0p9OwoKCQl2aXJ0dWFsIHZvaWQgT25FbmFibGUoKSBvdmVycmlkZQoJCXsKCQkJaWYgKG1fQ2hhcmFjdGVyQXBwZWFyYW5jZUNoYXJnZS5Jc1JlYWR5KCkpCgkJCQltX0NoYXJhY3RlckFwcGVhcmFuY2VDaGFyZ2UuU2V0KDApOwoJCX0KCgkJdmlydHVhbCB2b2lkIE9uRGlzYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlpZiAobV9DaGFyYWN0ZXJBcHBlYXJhbmNlQ2hhcmdlLklzUmVhZHkoKSkKCQkJCW1fQ2hhcmFjdGVyQXBwZWFyYW5jZUNoYXJnZS5TZXQoMTAwMDAwKTsKCQl9Cgl9OwoKCXN0YXRpYyBGcmVlQ2hhbmdlQXBwZWFyYW5jZSBfRnJlZUNoYW5nZUFwcGVhcmFuY2V7ImZyZWVjaGFuZ2VhcHBlYXJhbmNlIiwgIuWFjei0ueabtOaUueWkluingiIsICLlhYHorrjnjqnlrrblhY3otLnmm7TmlLnop5LoibLlpJbop4IifTsKfQ==
+﻿#include "core/commands/BoolCommand.hpp"
+#include "game/backend/Tunables.hpp"
+
+namespace YimMenu::Features
+{
+
+	class FreeChangeAppearance : public BoolCommand
+	{
+		using BoolCommand::BoolCommand;
+
+		Tunable m_CharacterAppearanceCharge{"CHARACTER_APPEARANCE_CHARGE"_J};
+
+		virtual void OnEnable() override
+		{
+			if (m_CharacterAppearanceCharge.IsReady())
+				m_CharacterAppearanceCharge.Set(0);
+		}
+
+		virtual void OnDisable() override
+		{
+			if (m_CharacterAppearanceCharge.IsReady())
+				m_CharacterAppearanceCharge.Set(100000);
+		}
+	};
+
+	static FreeChangeAppearance _FreeChangeAppearance{"freechangeappearance", "免费更改外观", "允许玩家免费更改角色外观"};
+}

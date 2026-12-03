@@ -1,1 +1,80 @@
-I2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YUxpYnJhcnkuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVNjcmlwdC5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhVXRpbHMuaHBwIg0KI2luY2x1ZGUgImNvcmUvdXRpbC9Kb2FhdC5ocHAiDQoNCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okx1YQ0Kew0KCWNsYXNzIFNjcmlwdCA6IEx1YUxpYnJhcnkNCgl7DQoJCXVzaW5nIEx1YUxpYnJhcnk6Okx1YUxpYnJhcnk7DQoNCgkJc3RhdGljIGludCBSdW5JbkNhbGxiYWNrKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8mIHNjcmlwdCA9IEx1YVNjcmlwdDo6R2V0U2NyaXB0KHN0YXRlKTsNCg0KCQkJbHVhTF9jaGVja3R5cGUoc3RhdGUsIDEsIExVQV9URlVOQ1RJT04pOyAvLyB3aWxsIHRocm93IGVycm9yIGlmIGExIGlzbid0IGEgZnVuY3Rpb24uIG5vdCBzdXJlIHdoYXQgaGFwcGVucyBpZiB5b3UgZG9uJ3QgcGFzcyBhbnkgcGFyYW1ldGVycw0KDQoJCQlhdXRvIGZ1bmNfaGFuZGxlID0gbHVhTF9yZWYoc3RhdGUsIExVQV9SRUdJU1RSWUlOREVYKTsNCgkJCXNjcmlwdC5BZGRTY3JpcHRDYWxsYmFjayhmdW5jX2hhbmRsZSk7DQoJCQlsdWFMX3VucmVmKHN0YXRlLCBMVUFfUkVHSVNUUllJTkRFWCwgZnVuY19oYW5kbGUpOw0KDQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgWWllbGQobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJYXV0byYgc2NyaXB0ID0gTHVhU2NyaXB0OjpHZXRTY3JpcHQoc3RhdGUpOw0KDQoJCQlpZiAoIXNjcmlwdC5Jc0luc2lkZVNjcmlwdENhbGxiYWNrKHN0YXRlKSkNCgkJCXsNCgkJCQlsdWFMX2Vycm9yKHN0YXRlLCAiQXR0ZW1wdGluZyB0byB5aWVsZCBvdXRzaWRlIGEgc2NyaXB0IGNhbGxiYWNrIik7DQoJCQl9DQoNCgkJCWF1dG8gdGltZSA9IGx1YV9nZXR0b3Aoc3RhdGUpID49IDEgPyAoaW50KWx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAxKSA6IDA7DQoJCQlzY3JpcHQuWWllbGQoc3RhdGUsIHRpbWUsIGZhbHNlKTsNCgkJCXJldHVybiAtMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgSXNJbnNpZGVSZW5kZXJDYWxsYmFjayhsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIEx1YVNjcmlwdDo6R2V0U2NyaXB0KHN0YXRlKS5Jc0luc2lkZVJlbmRlckNhbGxiYWNrKHN0YXRlKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgSXNJbnNpZGVTY3JpcHRDYWxsYmFjayhsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIEx1YVNjcmlwdDo6R2V0U2NyaXB0KHN0YXRlKS5Jc0luc2lkZVNjcmlwdENhbGxiYWNrKHN0YXRlKSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgUmVxdWlyZUdhbWVCdWlsZChsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlhdXRvIG9ubGluZV92ZXIgPSBDaGVja1N0cmluZ1NhZmUoc3RhdGUsIDEpOw0KCQkJYXV0byBnYW1lX3ZlciA9IGx1YV9pc25vbmVvcm5pbChzdGF0ZSwgMikgPyBQb2ludGVycy5HYW1lVmVyc2lvbiA6IENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMik7DQoNCgkJCWlmIChzdHJjbXAob25saW5lX3ZlciwgUG9pbnRlcnMuT25saW5lVmVyc2lvbikgIT0gMCkNCgkJCQlsdWFMX2Vycm9yKHN0YXRlLCAiSW5jb21wYXRpYmxlIG9ubGluZSB2ZXJzaW9uISBUYXJnZXQgdmVyc2lvbiBpcyAlcywgY3VycmVudCB2ZXJzaW9uIGlzICVzIiwgb25saW5lX3ZlciwgUG9pbnRlcnMuT25saW5lVmVyc2lvbik7DQoNCgkJCWlmIChzdHJjbXAoZ2FtZV92ZXIsIFBvaW50ZXJzLkdhbWVWZXJzaW9uKSAhPSAwKQ0KCQkJCWx1YUxfZXJyb3Ioc3RhdGUsICJJbmNvbXBhdGlibGUgZ2FtZSBidWlsZCEgVGFyZ2V0IGJ1aWxkIGlzICVzLCBjdXJyZW50IGJ1aWxkIGlzICVzIiwgZ2FtZV92ZXIsIFBvaW50ZXJzLkdhbWVWZXJzaW9uKTsNCg0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQl2aXJ0dWFsIHZvaWQgUmVnaXN0ZXIobHVhX1N0YXRlKiBzdGF0ZSkgb3ZlcnJpZGUNCgkJew0KCQkJbHVhX25ld3RhYmxlKHN0YXRlKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBSdW5JbkNhbGxiYWNrLCAicnVuX2luX2NhbGxiYWNrIik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgWWllbGQsICJ5aWVsZCIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIElzSW5zaWRlUmVuZGVyQ2FsbGJhY2ssICJpc19pbnNpZGVfcmVuZGVyX2NhbGxiYWNrIik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgSXNJbnNpZGVTY3JpcHRDYWxsYmFjaywgImlzX2luc2lkZV9zY3JpcHRfY2FsbGJhY2siKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBSZXF1aXJlR2FtZUJ1aWxkLCAicmVxdWlyZV9nYW1lX2J1aWxkIik7DQoJCQlsdWFfc2V0Z2xvYmFsKHN0YXRlLCAic2NyaXB0Iik7DQoJCX0NCgl9Ow0KDQoJU2NyaXB0IF9TY3JpcHQ7DQp9DQo=
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "core/util/Joaat.hpp"
+
+#include "game/pointers/Pointers.hpp"
+
+namespace YimMenu::Lua
+{
+	class Script : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+
+		static int RunInCallback(lua_State* state)
+		{
+			auto& script = LuaScript::GetScript(state);
+
+			luaL_checktype(state, 1, LUA_TFUNCTION); // will throw error if a1 isn't a function. not sure what happens if you don't pass any parameters
+
+			auto func_handle = luaL_ref(state, LUA_REGISTRYINDEX);
+			script.AddScriptCallback(func_handle);
+			luaL_unref(state, LUA_REGISTRYINDEX, func_handle);
+
+			return 0;
+		}
+
+		static int Yield(lua_State* state)
+		{
+			auto& script = LuaScript::GetScript(state);
+
+			if (!script.IsInsideScriptCallback(state))
+			{
+				luaL_error(state, "Attempting to yield outside a script callback");
+			}
+
+			auto time = lua_gettop(state) >= 1 ? (int)luaL_checkinteger(state, 1) : 0;
+			script.Yield(state, time, false);
+			return -1;
+		}
+
+		static int IsInsideRenderCallback(lua_State* state)
+		{
+			lua_pushboolean(state, LuaScript::GetScript(state).IsInsideRenderCallback(state));
+			return 1;
+		}
+
+		static int IsInsideScriptCallback(lua_State* state)
+		{
+			lua_pushboolean(state, LuaScript::GetScript(state).IsInsideScriptCallback(state));
+			return 1;
+		}
+
+		static int RequireGameBuild(lua_State* state)
+		{
+			auto online_ver = CheckStringSafe(state, 1);
+			auto game_ver = lua_isnoneornil(state, 2) ? Pointers.GameVersion : CheckStringSafe(state, 2);
+
+			if (strcmp(online_ver, Pointers.OnlineVersion) != 0)
+				luaL_error(state, "Incompatible online version! Target version is %s, current version is %s", online_ver, Pointers.OnlineVersion);
+
+			if (strcmp(game_ver, Pointers.GameVersion) != 0)
+				luaL_error(state, "Incompatible game build! Target build is %s, current build is %s", game_ver, Pointers.GameVersion);
+
+			return 0;
+		}
+
+		virtual void Register(lua_State* state) override
+		{
+			lua_newtable(state);
+			SetFunction(state, RunInCallback, "run_in_callback");
+			SetFunction(state, Yield, "yield");
+			SetFunction(state, IsInsideRenderCallback, "is_inside_render_callback");
+			SetFunction(state, IsInsideScriptCallback, "is_inside_script_callback");
+			SetFunction(state, RequireGameBuild, "require_game_build");
+			lua_setglobal(state, "script");
+		}
+	};
+
+	Script _Script;
+}

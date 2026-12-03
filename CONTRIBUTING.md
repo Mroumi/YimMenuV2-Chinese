@@ -1,1 +1,18 @@
-IyBZaW1NZW51IENvbnRyaWJ1dGlvbiBHdWlkZSAoV0lQKQ0KDQojIyBJbXBvcnRhbnQhDQoNClBScyBjb250YWluaW5nIEFJLWdlbmVyYXRlZCBjb2RlIHdpbGwgTk9UIEJFIEFDQ0VQVEVEISANCg0KIyMgU3RydWN0dXJlDQoNCi0gYGNvcmUvYCA6IEVzc2VudGlhbCBnZW5lcmFsIGZlYXR1cmVzIGZvciB0aGUgYmFzZQ0KLSBgZ2FtZS9gIDogR2FtZSBzcGVjaWZpYyBpbXBsZW1lbnRlZCB0aGluZ3MNCg0KIyMgR2VuZXJhbCB0aXBzDQoNCi0gVHJ5IHRvIHVzZSBDbGFuZyBpbnN0ZWFkIG9mIE1TVkMgYW5kIGZpeCBhbGwgY29tcGlsZXIgd2FybmluZ3MNCi0gQWxsIG5ldyBmZWF0dXJlcyBzaG91bGQgYmUgaW1wbGVtZW50ZWQgYXMgYENvbW1hbmRgcy4gZ3RhL2ZlYXR1cmVzL3NlbGYvU3VpY2lkZS5jcHAgY29udGFpbnMgYW4gZXhhbXBsZSBvZiBhIG5vcm1hbCBgQ29tbWFuZGAsIGFuZCBndGEvZmVhdHVyZXMvc2VsZi9Hb2Rtb2RlLmNwcCBjb250YWlucyBhIGBMb29wZWRDb21tYW5kYCAoYSBjb21tYW5kIHRoYXQgcnVucyBldmVyeSBmcmFtZSkNCi0gV2hlbiBjb25zdHJ1Y3RpbmcgY29uc3RleHByIGFycmF5cywgbWFrZSBzdXJlIHRvIHVzZSBgc3RkOjp0b19hcnJheWAgaW5zdGVhZCBvZiByZWx5aW5nIG9uIGF1dG9tYXRpYyBkZWR1Y3Rpb24gaW4gb3JkZXIgdG8gcHJldmVudCBpc3N1ZXMgd2hlbiBidWlsZGluZyB3aXRoIENsYW5nDQotIFVzZSBgc3RhdGljX2Nhc3RgIGFuZCBgcmVpbnRlcnByZXRfY2FzdGAgaW5zdGVhZCBvZiBDLXN0eWxlIGNhc3RzDQotIFVzZSBgc3RkOjpzdHJpbmdfdmlld2AgZm9yIGltbXV0YWJsZSBzdHJpbmcgcGFyYW1ldGVycw==
+# YimMenu Contribution Guide (WIP)
+
+## Important!
+
+PRs containing AI-generated code will NOT BE ACCEPTED! 
+
+## Structure
+
+- `core/` : Essential general features for the base
+- `game/` : Game specific implemented things
+
+## General tips
+
+- Try to use Clang instead of MSVC and fix all compiler warnings
+- All new features should be implemented as `Command`s. gta/features/self/Suicide.cpp contains an example of a normal `Command`, and gta/features/self/Godmode.cpp contains a `LoopedCommand` (a command that runs every frame)
+- When constructing constexpr arrays, make sure to use `std::to_array` instead of relying on automatic deduction in order to prevent issues when building with Clang
+- Use `static_cast` and `reinterpret_cast` instead of C-style casts
+- Use `std::string_view` for immutable string parameters

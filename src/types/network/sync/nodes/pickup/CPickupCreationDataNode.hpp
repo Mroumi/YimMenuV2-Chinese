@@ -1,1 +1,24 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L0NHYW1lU2NyaXB0T2JqSW5mby5ocHAiDQoNCmNsYXNzIENQaWNrdXBDcmVhdGlvbkRhdGFOb2RlIDogQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlDQp7DQpwdWJsaWM6DQoJYm9vbCBtX0hhc1BsYWNlbWVudDsgICAgICAgICAgICAgICAgICAgLy8weDAwQzANCgljaGFyIHBhZF8wMEMxWzddOyAgICAgICAgICAgICAgICAgICAgICAvLzB4MDBDMQ0KCUNHYW1lU2NyaXB0T2JqSW5mbyBtX1NjcmlwdE9iamVjdEluZm87IC8vMHgwMEM4DQoJdWludDMyX3QgbV9QaWNrdXBIYXNoOyAgICAgICAgICAgICAgICAgLy8weDAxMTgNCgl1aW50MzJfdCBtX0Ftb3VudDsgICAgICAgICAgICAgICAgICAgICAvLzB4MDExQw0KCXVpbnQzMl90IG1fQ3VzdG9tTW9kZWw7ICAgICAgICAgICAgICAgIC8vMHgwMTIwDQoJdWludDMyX3QgbV9MaWZlVGltZTsgICAgICAgICAgICAgICAgICAgLy8weDAxMjQNCgl1aW50MzJfdCBtX1dlYXBvbkNvbXBvbmVudFsxMl07ICAgICAgICAvLzB4MDEyOA0KCXVpbnQzMl90IG1fTnVtV2VhcG9uQ29tcG9uZW50czsgICAgICAgIC8vMHgwMTU0DQoJdWludDMyX3QgbV9UaW50SW5kZXg7ICAgICAgICAgICAgICAgICAgLy8weDAxNTgNCglib29sIG1fUGxheWVyR2lmdDsgICAgICAgICAgICAgICAgICAgICAvLzB4MDE1Qw0KCWJvb2wgdW5rXzAxNUQ7ICAgICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMTVEDQoJY2hhciBwYWRfMDE1RVs2XTsgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNUUNCgl1aW50MzJfdCB1bmtfMDE2NDsgICAgICAgICAgICAgICAgICAgICAvLzB4MDE2NA0KCWJvb2wgdW5rXzAxNjg7ICAgICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMTY4DQp9OyAvL1NpemU6IDB4MDE3MA0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ1BpY2t1cENyZWF0aW9uRGF0YU5vZGUpID09IDB4MTcwKTs=
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+#include "types/script/CGameScriptObjInfo.hpp"
+
+class CPickupCreationDataNode : CProjectBaseSyncDataNode
+{
+public:
+	bool m_HasPlacement;                   //0x00C0
+	char pad_00C1[7];                      //0x00C1
+	CGameScriptObjInfo m_ScriptObjectInfo; //0x00C8
+	uint32_t m_PickupHash;                 //0x0118
+	uint32_t m_Amount;                     //0x011C
+	uint32_t m_CustomModel;                //0x0120
+	uint32_t m_LifeTime;                   //0x0124
+	uint32_t m_WeaponComponent[12];        //0x0128
+	uint32_t m_NumWeaponComponents;        //0x0154
+	uint32_t m_TintIndex;                  //0x0158
+	bool m_PlayerGift;                     //0x015C
+	bool unk_015D;                         //0x015D
+	char pad_015E[6];                      //0x015E
+	uint32_t unk_0164;                     //0x0164
+	bool unk_0168;                         //0x0168
+}; //Size: 0x0170
+static_assert(sizeof(CPickupCreationDataNode) == 0x170);

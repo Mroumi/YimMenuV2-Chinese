@@ -1,1 +1,48 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8aW9zdHJlYW0+DQojaW5jbHVkZSA8c3RyaW5nPg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCS8vIEZ1bmN0aW9uIHRvIHRyaW0gbGVhZGluZyBhbmQgdHJhaWxpbmcgd2hpdGVzcGFjZSBmcm9tIGEgc3RyaW5nDQoJaW5saW5lIHN0ZDo6c3RyaW5nIFRyaW1TdHJpbmcoc3RkOjpzdHJpbmcmIHN0cikNCgl7DQoJCWF1dG8gc3RhcnQgPSBzdHIuYmVnaW4oKTsNCgkJYXV0byBlbmQgPSBzdHIuZW5kKCk7DQoNCgkJLy8gRmluZCB0aGUgZmlyc3Qgbm9uLXdoaXRlc3BhY2UgY2hhcmFjdGVyIGZyb20gdGhlIHN0YXJ0DQoJCXdoaWxlIChzdGFydCAhPSBlbmQgJiYgc3RkOjppc3NwYWNlKCpzdGFydCkpDQoJCXsNCgkJCSsrc3RhcnQ7DQoJCX0NCg0KCQkvLyBGaW5kIHRoZSBsYXN0IG5vbi13aGl0ZXNwYWNlIGNoYXJhY3RlciBmcm9tIHRoZSBlbmQNCgkJd2hpbGUgKHN0YXJ0ICE9IGVuZCAmJiBzdGQ6Omlzc3BhY2UoKihlbmQgLSAxKSkpDQoJCXsNCgkJCS0tZW5kOw0KCQl9DQoNCgkJcmV0dXJuIHN0ZDo6c3RyaW5nKHN0YXJ0LCBlbmQpOw0KCX0NCg0KCWlubGluZSBzdGQ6OnN0cmluZyBUcmltU3RyaW5nKGNoYXIqIHN0cikNCgl7DQoJCXN0ZDo6c3RyaW5nIHQgPSBzdHI7DQoJCXJldHVybiBUcmltU3RyaW5nKHQpOw0KCX0NCg0KCWlubGluZSB2b2lkIFN0ckNweVNhZmUoY2hhciogZGVzdCwgY29uc3QgY2hhciogc3JjLCBpbnQgZGVzdF9zaXplKQ0KCXsNCgkJYXV0byBsZW4gPSBkZXN0X3NpemUgLSAxOw0KCQlzdHJuY3B5KGRlc3QsIHNyYywgbGVuKTsNCgkJaWYgKHN0cmxlbihzcmMpID4gbGVuKQ0KCQkJZGVzdFtsZW5dID0gJ1wwJzsNCgl9DQoNCglpbmxpbmUgdm9pZCBSZXBsYWNlU3RyaW5nKHN0ZDo6c3RyaW5nJiBzdHIsIGNvbnN0IGNoYXIqIHN0cjEsIGNvbnN0IGNoYXIqIHN0cjIpDQoJew0KCQlzaXplX3QgcG9zID0gMDsNCgkJd2hpbGUgKChwb3MgPSBzdHIuZmluZChzdHIxLCBwb3MpKSAhPSBzdGQ6OnN0cmluZzo6bnBvcykNCgkJCXN0ci5yZXBsYWNlKHBvcywgc3RybGVuKHN0cjEpLCBzdHIyKTsNCgl9DQp9DQo=
+#pragma once
+#include <iostream>
+#include <string>
+
+namespace YimMenu
+{
+	// Function to trim leading and trailing whitespace from a string
+	inline std::string TrimString(std::string& str)
+	{
+		auto start = str.begin();
+		auto end = str.end();
+
+		// Find the first non-whitespace character from the start
+		while (start != end && std::isspace(*start))
+		{
+			++start;
+		}
+
+		// Find the last non-whitespace character from the end
+		while (start != end && std::isspace(*(end - 1)))
+		{
+			--end;
+		}
+
+		return std::string(start, end);
+	}
+
+	inline std::string TrimString(char* str)
+	{
+		std::string t = str;
+		return TrimString(t);
+	}
+
+	inline void StrCpySafe(char* dest, const char* src, int dest_size)
+	{
+		auto len = dest_size - 1;
+		strncpy(dest, src, len);
+		if (strlen(src) > len)
+			dest[len] = '\0';
+	}
+
+	inline void ReplaceString(std::string& str, const char* str1, const char* str2)
+	{
+		size_t pos = 0;
+		while ((pos = str.find(str1, pos)) != std::string::npos)
+			str.replace(pos, strlen(str1), str2);
+	}
+}

@@ -1,1 +1,24 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiQ29tbWFuZC5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgTGlzdENvbW1hbmQgOiBwdWJsaWMgQ29tbWFuZA0KCXsNCglwcm90ZWN0ZWQ6DQoJCXZpcnR1YWwgdm9pZCBPbkNoYW5nZSgpIHt9Ow0KCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGU7DQoJCXZpcnR1YWwgdm9pZCBTYXZlU3RhdGUobmxvaG1hbm46Ompzb24mIHZhbHVlKSBvdmVycmlkZTsNCgkJdmlydHVhbCB2b2lkIExvYWRTdGF0ZShubG9obWFubjo6anNvbiYgdmFsdWUpIG92ZXJyaWRlOw0KDQoJCWludCBtX1N0YXRlID0gMDsNCgkJc3RkOjp2ZWN0b3I8c3RkOjpwYWlyPGludCwgY29uc3QgY2hhcio+PiBtX0xpc3Q7IC8vIG5vdCB2ZXJ5IGVmZmljaWVudCBidXQga2VlcHMgdGhpbmdzIHNvcnRlZA0KDQoJcHVibGljOg0KCQlMaXN0Q29tbWFuZChzdGQ6OnN0cmluZyBuYW1lLCBzdGQ6OnN0cmluZyBsYWJlbCwgc3RkOjpzdHJpbmcgZGVzY3JpcHRpb24sIHN0ZDo6dmVjdG9yPHN0ZDo6cGFpcjxpbnQsIGNvbnN0IGNoYXIqPj4gbGlzdCwgaW50IGRlZl92YWwgPSAwKTsNCgkJaW50IEdldFN0YXRlKCk7DQoJCXZvaWQgU2V0U3RhdGUoaW50IHN0YXRlKTsNCgkJdm9pZCBTZXRMaXN0KHN0ZDo6dmVjdG9yPHN0ZDo6cGFpcjxpbnQsIGNvbnN0IGNoYXIqPj4gbGlzdCk7DQoJCXN0ZDo6dmVjdG9yPHN0ZDo6cGFpcjxpbnQsIGNvbnN0IGNoYXIqPj4mIEdldExpc3QoKTsNCgl9Ow0KfQ==
+#pragma once
+#include "Command.hpp"
+
+namespace YimMenu
+{
+	class ListCommand : public Command
+	{
+	protected:
+		virtual void OnChange() {};
+		virtual void OnCall() override;
+		virtual void SaveState(nlohmann::json& value) override;
+		virtual void LoadState(nlohmann::json& value) override;
+
+		int m_State = 0;
+		std::vector<std::pair<int, const char*>> m_List; // not very efficient but keeps things sorted
+
+	public:
+		ListCommand(std::string name, std::string label, std::string description, std::vector<std::pair<int, const char*>> list, int def_val = 0);
+		int GetState();
+		void SetState(int state);
+		void SetList(std::vector<std::pair<int, const char*>> list);
+		std::vector<std::pair<int, const char*>>& GetList();
+	};
+}

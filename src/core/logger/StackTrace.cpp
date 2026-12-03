@@ -1,1 +1,257 @@
-I2luY2x1ZGUgIlN0YWNrVHJhY2UuaHBwIg0KDQojaW5jbHVkZSA8ZGJnaGVscC5oPg0KI2luY2x1ZGUgPHdpbnRlcm5sLmg+DQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJU3RhY2tUcmFjZTo6U3RhY2tUcmFjZSgpIDoNCgkgICAgbV9GcmFtZVBvaW50ZXJzKDMyKQ0KCXsNCgkJU3ltSW5pdGlhbGl6ZShHZXRDdXJyZW50UHJvY2VzcygpLCBudWxscHRyLCB0cnVlKTsNCgl9DQoNCglTdGFja1RyYWNlOjp+U3RhY2tUcmFjZSgpDQoJew0KCQlTeW1DbGVhbnVwKEdldEN1cnJlbnRQcm9jZXNzKCkpOw0KCX0NCg0KCWNvbnN0IHN0ZDo6dmVjdG9yPHVpbnQ2NF90PiYgU3RhY2tUcmFjZTo6R2V0RnJhbWVQb2ludGVycygpDQoJew0KCQlyZXR1cm4gbV9GcmFtZVBvaW50ZXJzOw0KCX0NCg0KCXZvaWQgU3RhY2tUcmFjZTo6TmV3U3RhY2tUcmFjZShFWENFUFRJT05fUE9JTlRFUlMqIGV4Y2VwdGlvbl9pbmZvKQ0KCXsNCgkJc3RhdGljIHN0ZDo6bXV0ZXggbTsNCgkJc3RkOjpsb2NrX2d1YXJkIGxvY2sobSk7DQoNCgkJbV9FeGNlcHRpb25JbmZvID0gZXhjZXB0aW9uX2luZm87DQoNCgkJQ2xlYXIoKTsNCg0KCQltX0R1bXAgPDwgRXhjZXB0aW9uQ29kZVRvU3RyaW5nKGV4Y2VwdGlvbl9pbmZvLT5FeGNlcHRpb25SZWNvcmQtPkV4Y2VwdGlvbkNvZGUpIDw8ICdcbic7DQoNCgkJRHVtcE1vZHVsZUluZm8oKTsNCgkJRHVtcFJlZ2lzdGVycygpOw0KCQlEdW1wU3RhY2t0cmFjZSgpOw0KCQlEdW1wRXhjZXB0aW9uSW5mbygpOw0KDQoJCW1fRHVtcCA8PCAiXG4tLS0tLS0tLUVuZCBvZiBleGNlcHRpb24tLS0tLS0tLVxuIjsNCgl9DQoNCglzdGQ6OnN0cmluZyBTdGFja1RyYWNlOjpHZXRTdHJpbmcoKSBjb25zdA0KCXsNCgkJcmV0dXJuIG1fRHVtcC5zdHIoKTsNCgl9DQoNCgl2b2lkIFN0YWNrVHJhY2U6OkNsZWFyKCkNCgl7DQoJCW1fRHVtcC5zdHIoIiIpOw0KCQltX0R1bXAuY2xlYXIoKTsNCgl9DQoNCgkvLyBJJ2QgcHJlZmVyIHRvIG1ha2Ugc29tZSBzb3J0IG9mIGdsb2JhbCBpbnN0YW5jZSB0aGF0IGNhY2hlIGFsbCBtb2R1bGVzIG9uY2UgaW5zdGVhZCBvZiBkb2luZyB0aGlzIGV2ZXJ5IHRpbWUNCgl2b2lkIFN0YWNrVHJhY2U6OkR1bXBNb2R1bGVJbmZvKCkNCgl7DQoJCS8vIG1vZHVsZXMgY2FjaGVkIGFscmVhZHkNCgkJaWYgKG1fTW9kdWxlcy5zaXplKCkpDQoJCQlyZXR1cm47DQoNCgkJbV9EdW1wIDw8ICJEdW1waW5nIG1vZHVsZXM6XG4iOw0KDQoJCWNvbnN0IGF1dG8gcGViID0gcmVpbnRlcnByZXRfY2FzdDxQUEVCPihOdEN1cnJlbnRUZWIoKS0+UHJvY2Vzc0Vudmlyb25tZW50QmxvY2spOw0KCQlpZiAoIXBlYikNCgkJCXJldHVybjsNCg0KCQljb25zdCBhdXRvIGxkcl9kYXRhID0gcGViLT5MZHI7DQoJCWlmICghbGRyX2RhdGEpDQoJCQlyZXR1cm47DQoNCgkJY29uc3QgYXV0byBtb2R1bGVfbGlzdCA9ICZsZHJfZGF0YS0+SW5NZW1vcnlPcmRlck1vZHVsZUxpc3Q7DQoJCWF1dG8gbW9kdWxlX2VudHJ5ID0gbW9kdWxlX2xpc3QtPkZsaW5rOw0KCQlmb3IgKDsgbW9kdWxlX2xpc3QgIT0gbW9kdWxlX2VudHJ5OyBtb2R1bGVfZW50cnkgPSBtb2R1bGVfZW50cnktPkZsaW5rKQ0KCQl7DQoJCQljb25zdCBhdXRvIHRhYmxlX2VudHJ5ID0gQ09OVEFJTklOR19SRUNPUkQobW9kdWxlX2VudHJ5LCBMRFJfREFUQV9UQUJMRV9FTlRSWSwgSW5NZW1vcnlPcmRlckxpbmtzKTsNCgkJCWlmICghdGFibGVfZW50cnkpDQoJCQkJY29udGludWU7DQoNCgkJCWlmICh0YWJsZV9lbnRyeS0+RnVsbERsbE5hbWUuQnVmZmVyKQ0KCQkJew0KCQkJCWF1dG8gbW9kX2luZm8gPSBNb2R1bGVJbmZvKHRhYmxlX2VudHJ5LT5GdWxsRGxsTmFtZS5CdWZmZXIsIHRhYmxlX2VudHJ5LT5EbGxCYXNlKTsNCg0KCQkJCW1fRHVtcCA8PCBtb2RfaW5mby5tX05hbWUgPDwgIiBCYXNlIEFkZHJlc3M6ICIgPDwgSEVYKG1vZF9pbmZvLm1fQmFzZSkgPDwgIiBTaXplOiAiIDw8IG1vZF9pbmZvLm1fU2l6ZSA8PCAnXG4nOw0KDQoJCQkJbV9Nb2R1bGVzLmVtcGxhY2VfYmFjayhzdGQ6Om1vdmUobW9kX2luZm8pKTsNCgkJCX0NCgkJfQ0KCX0NCg0KCXZvaWQgU3RhY2tUcmFjZTo6RHVtcFJlZ2lzdGVycygpDQoJew0KCQljb25zdCBhdXRvIGNvbnRleHQgPSBtX0V4Y2VwdGlvbkluZm8tPkNvbnRleHRSZWNvcmQ7DQoNCgkJbV9EdW1wIDw8ICJEdW1waW5nIHJlZ2lzdGVyczpcbiINCgkJICAgICAgIDw8ICJSQVg6ICIgPDwgSEVYKGNvbnRleHQtPlJheCkgPDwgJ1xuJw0KCQkgICAgICAgPDwgIlJDWDogIiA8PCBIRVgoY29udGV4dC0+UmN4KSA8PCAnXG4nDQoJCSAgICAgICA8PCAiUkRYOiAiIDw8IEhFWChjb250ZXh0LT5SZHgpIDw8ICdcbicNCgkJICAgICAgIDw8ICJSQlg6ICIgPDwgSEVYKGNvbnRleHQtPlJieCkgPDwgJ1xuJw0KCQkgICAgICAgPDwgIlJTSTogIiA8PCBIRVgoY29udGV4dC0+UnNpKSA8PCAnXG4nDQoJCSAgICAgICA8PCAiUkRJOiAiIDw8IEhFWChjb250ZXh0LT5SZGkpIDw8ICdcbicNCgkJICAgICAgIDw8ICJSU1A6ICIgPDwgSEVYKGNvbnRleHQtPlJzcCkgPDwgJ1xuJw0KCQkgICAgICAgPDwgIlJCUDogIiA8PCBIRVgoY29udGV4dC0+UmJwKSA8PCAnXG4nDQoJCSAgICAgICA8PCAiUjg6ICAiIDw8IEhFWChjb250ZXh0LT5SOCkgPDwgJ1xuJw0KCQkgICAgICAgPDwgIlI5OiAgIiA8PCBIRVgoY29udGV4dC0+UjkpIDw8ICdcbicNCgkJICAgICAgIDw8ICJSMTA6ICIgPDwgSEVYKGNvbnRleHQtPlIxMCkgPDwgJ1xuJw0KCQkgICAgICAgPDwgIlIxMTogIiA8PCBIRVgoY29udGV4dC0+UjExKSA8PCAnXG4nDQoJCSAgICAgICA8PCAiUjEyOiAiIDw8IEhFWChjb250ZXh0LT5SMTIpIDw8ICdcbicNCgkJICAgICAgIDw8ICJSMTM6ICIgPDwgSEVYKGNvbnRleHQtPlIxMykgPDwgJ1xuJw0KCQkgICAgICAgPDwgIlIxNDogIiA8PCBIRVgoY29udGV4dC0+UjE0KSA8PCAnXG4nDQoJCSAgICAgICA8PCAiUjE1OiAiIDw8IEhFWChjb250ZXh0LT5SMTUpIDw8ICdcbic7DQoJfQ0KDQoJdm9pZCBTdGFja1RyYWNlOjpEdW1wU3RhY2t0cmFjZSgpDQoJew0KCQltX0R1bXAgPDwgIkR1bXBpbmcgc3RhY2t0cmFjZToiOw0KCQlHcmFiU3RhY2t0cmFjZSgpOw0KDQoJCS8vIGFsbG9jIG9uY2UNCgkJY2hhciBidWZmZXJbc2l6ZW9mKFNZTUJPTF9JTkZPKSArIE1BWF9TWU1fTkFNRV07DQoJCWF1dG8gc3ltYm9sID0gcmVpbnRlcnByZXRfY2FzdDxTWU1CT0xfSU5GTyo+KGJ1ZmZlcik7DQoJCXN5bWJvbC0+U2l6ZU9mU3RydWN0ID0gc2l6ZW9mKFNZTUJPTF9JTkZPKTsNCgkJc3ltYm9sLT5NYXhOYW1lTGVuID0gTUFYX1NZTV9OQU1FOw0KDQoJCURXT1JENjQgZGlzcGxhY2VtZW50NjQ7DQoJCURXT1JEIGRpc3BsYWNlbWVudDsNCg0KDQoJCUlNQUdFSExQX0xJTkU2NCBsaW5lOw0KCQlsaW5lLlNpemVPZlN0cnVjdCA9IHNpemVvZihJTUFHRUhMUF9MSU5FNjQpOw0KDQoJCWZvciAoc2l6ZV90IGkgPSAwOyBpIDwgbV9GcmFtZVBvaW50ZXJzLnNpemUoKSAmJiBtX0ZyYW1lUG9pbnRlcnNbaV07ICsraSkNCgkJew0KCQkJY29uc3QgYXV0byBhZGRyID0gbV9GcmFtZVBvaW50ZXJzW2ldOw0KCQkJY29uc3QgYXV0byBtb2R1bGVfaW5mbyA9IEdldE1vZHVsZUJ5QWRkcmVzcyhhZGRyKTsNCg0KCQkJbV9EdW1wIDw8ICJcblsiIDw8IGkgPDwgIl1cdCI7DQoJCQlpZiAoU3ltRnJvbUFkZHIoR2V0Q3VycmVudFByb2Nlc3MoKSwgYWRkciwgJmRpc3BsYWNlbWVudDY0LCBzeW1ib2wpKQ0KCQkJew0KCQkJCWlmIChTeW1HZXRMaW5lRnJvbUFkZHI2NChHZXRDdXJyZW50UHJvY2VzcygpLCBhZGRyLCAmZGlzcGxhY2VtZW50LCAmbGluZSkpDQoJCQkJew0KCQkJCQltX0R1bXAgPDwgbGluZS5GaWxlTmFtZSA8PCAiIEw6ICIgPDwgbGluZS5MaW5lTnVtYmVyIDw8ICcgJyA8PCBzdGQ6OnN0cmluZ192aWV3KHN5bWJvbC0+TmFtZSwgc3ltYm9sLT5OYW1lTGVuKTsNCg0KCQkJCQljb250aW51ZTsNCgkJCQl9DQoNCgkJCQlpZiAobW9kdWxlX2luZm8pDQoJCQkJew0KCQkJCQltX0R1bXAgPDwgbW9kdWxlX2luZm8tPm1fTmFtZSA8PCAnICcgPDwgc3RkOjpzdHJpbmdfdmlldyhzeW1ib2wtPk5hbWUsIHN5bWJvbC0+TmFtZUxlbikgPDwgIiAoIg0KCQkJCQkgICAgICAgPDwgbW9kdWxlX2luZm8tPm1fTmFtZSA8PCAnKycgPDwgSEVYKGFkZHIgLSBtb2R1bGVfaW5mby0+bV9CYXNlKSA8PCAnKSc7DQoNCgkJCQkJY29udGludWU7DQoJCQkJfQ0KDQoJCQkJbV9EdW1wIDw8IEhFWChhZGRyKSA8PCAnICcgPDwgc3RkOjpzdHJpbmdfdmlldyhzeW1ib2wtPk5hbWUsIHN5bWJvbC0+TmFtZUxlbik7DQoNCgkJCQljb250aW51ZTsNCgkJCX0NCg0KCQkJaWYgKG1vZHVsZV9pbmZvKQ0KCQkJew0KCQkJCW1fRHVtcCA8PCBtb2R1bGVfaW5mby0+bV9OYW1lIDw8ICcrJyA8PCBIRVgoYWRkciAtIG1vZHVsZV9pbmZvLT5tX0Jhc2UpIDw8ICcgJyA8PCBIRVgoYWRkcik7DQoNCgkJCQljb250aW51ZTsNCgkJCX0NCg0KCQkJbV9EdW1wIDw8IEhFWChhZGRyKTsNCgkJfQ0KCX0NCg0KCXZvaWQgU3RhY2tUcmFjZTo6RHVtcEV4Y2VwdGlvbkluZm8oKQ0KCXsNCgkJRFdPUkQgZXhjZXB0aW9uX2NvZGUgPSBtX0V4Y2VwdGlvbkluZm8tPkV4Y2VwdGlvblJlY29yZC0+RXhjZXB0aW9uQ29kZTsNCg0KCQljb25zdGV4cHIgRFdPUkQgbXN2Y19leGNlcHRpb25fY29kZSA9IDB4ZTA2ZDczNjM7DQoJCWlmIChleGNlcHRpb25fY29kZSA9PSBtc3ZjX2V4Y2VwdGlvbl9jb2RlKQ0KCQl7DQoJCQltX0R1bXAgPDwgJ1xuJw0KCQkJICAgICAgIDw8IHJlaW50ZXJwcmV0X2Nhc3Q8Y29uc3Qgc3RkOjpleGNlcHRpb24qPihtX0V4Y2VwdGlvbkluZm8tPkV4Y2VwdGlvblJlY29yZC0+RXhjZXB0aW9uSW5mb3JtYXRpb25bMV0pLT53aGF0KCkgPDwgJ1xuJzsNCgkJfQ0KCQllbHNlIGlmIChleGNlcHRpb25fY29kZSA9PSBFWENFUFRJT05fQUNDRVNTX1ZJT0xBVElPTiB8fCBleGNlcHRpb25fY29kZSA9PSBFWENFUFRJT05fSU5fUEFHRV9FUlJPUikNCgkJew0KCQkJY29uc3QgYXV0byBmbGFnID0gbV9FeGNlcHRpb25JbmZvLT5FeGNlcHRpb25SZWNvcmQtPkV4Y2VwdGlvbkluZm9ybWF0aW9uWzBdOw0KCQkJY29uc3QgYXV0byBhZGRyID0gbV9FeGNlcHRpb25JbmZvLT5FeGNlcHRpb25SZWNvcmQtPkV4Y2VwdGlvbkluZm9ybWF0aW9uWzFdOw0KDQoJCQlzd2l0Y2ggKGZsYWcpDQoJCQl7DQoJCQljYXNlIEVYQ0VQVElPTl9SRUFEX0ZBVUxUOg0KCQkJCW1fRHVtcCA8PCAnXG4nDQoJCQkJICAgICAgIDw8ICJBdHRlbXB0ZWQgdG8gcmVhZCBmcm9tICIgPDwgSEVYKGFkZHIpIDw8ICdcbic7DQoJCQkJYnJlYWs7DQoJCQljYXNlIEVYQ0VQVElPTl9XUklURV9GQVVMVDoNCgkJCQltX0R1bXAgPDwgJ1xuJw0KCQkJCSAgICAgICA8PCAiQXR0ZW1wdGVkIHRvIHdyaXRlIHRvICIgPDwgSEVYKGFkZHIpIDw8ICdcbic7DQoJCQkJYnJlYWs7DQoJCQljYXNlIEVYQ0VQVElPTl9FWEVDVVRFX0ZBVUxUOg0KCQkJCW1fRHVtcCA8PCAnXG4nDQoJCQkJICAgICAgIDw8ICJBdHRlbXB0ZWQgdG8gZXhlY3V0ZSBhdCAiIDw8IEhFWChhZGRyKSA8PCAnXG4nOw0KCQkJCWJyZWFrOw0KCQkJZGVmYXVsdDogbV9EdW1wIDw8ICdcbicNCgkJCQkgICAgICAgICAgICA8PCAiSW5hY2Nlc3NpYmxlIGRhdGEgYXQgIiA8PCBIRVgoYWRkcikgPDwgJ1xuJzsNCgkJCX0NCg0KCQkJaWYgKGV4Y2VwdGlvbl9jb2RlID09IEVYQ0VQVElPTl9JTl9QQUdFX0VSUk9SKQ0KCQkJew0KCQkJCW1fRHVtcCA8PCAiTlRTVEFUVVMgY29kZSAiIDw8IEhFWChtX0V4Y2VwdGlvbkluZm8tPkV4Y2VwdGlvblJlY29yZC0+RXhjZXB0aW9uSW5mb3JtYXRpb25bMl0pIDw8ICdcbic7DQoJCQl9DQoJCX0NCgl9DQoNCgl2b2lkIFN0YWNrVHJhY2U6OkdyYWJTdGFja3RyYWNlKCkNCgl7DQoJCUNPTlRFWFQgY29udGV4dCA9ICptX0V4Y2VwdGlvbkluZm8tPkNvbnRleHRSZWNvcmQ7DQoNCgkJU1RBQ0tGUkFNRTY0IGZyYW1le307DQoJCWZyYW1lLkFkZHJQQy5Nb2RlID0gQWRkck1vZGVGbGF0Ow0KCQlmcmFtZS5BZGRyRnJhbWUuTW9kZSA9IEFkZHJNb2RlRmxhdDsNCgkJZnJhbWUuQWRkclN0YWNrLk1vZGUgPSBBZGRyTW9kZUZsYXQ7DQoJCWZyYW1lLkFkZHJQQy5PZmZzZXQgPSBjb250ZXh0LlJpcDsNCgkJZnJhbWUuQWRkckZyYW1lLk9mZnNldCA9IGNvbnRleHQuUmJwOw0KCQlmcmFtZS5BZGRyU3RhY2suT2Zmc2V0ID0gY29udGV4dC5Sc3A7DQoNCgkJZm9yIChzaXplX3QgaSA9IDA7IGkgPCBtX0ZyYW1lUG9pbnRlcnMuc2l6ZSgpOyArK2kpDQoJCXsNCgkJCWlmICghU3RhY2tXYWxrNjQoSU1BR0VfRklMRV9NQUNISU5FX0FNRDY0LCBHZXRDdXJyZW50UHJvY2VzcygpLCBHZXRDdXJyZW50VGhyZWFkKCksICZmcmFtZSwgJmNvbnRleHQsIG51bGxwdHIsIFN5bUZ1bmN0aW9uVGFibGVBY2Nlc3M2NCwgU3ltR2V0TW9kdWxlQmFzZTY0LCBudWxscHRyKSkNCgkJCXsNCgkJCQlicmVhazsNCgkJCX0NCgkJCW1fRnJhbWVQb2ludGVyc1tpXSA9IGZyYW1lLkFkZHJQQy5PZmZzZXQ7DQoJCX0NCgl9DQoNCgljb25zdCBTdGFja1RyYWNlOjpNb2R1bGVJbmZvKiBTdGFja1RyYWNlOjpHZXRNb2R1bGVCeUFkZHJlc3ModWludDY0X3QgYWRkcikgY29uc3QNCgl7DQoJCWZvciAoYXV0byYgbW9kX2luZm8gOiBtX01vZHVsZXMpDQoJCXsNCgkJCWlmIChtb2RfaW5mby5tX0Jhc2UgPCBhZGRyICYmIGFkZHIgPCBtb2RfaW5mby5tX0Jhc2UgKyBtb2RfaW5mby5tX1NpemUpDQoJCQl7DQoJCQkJcmV0dXJuICZtb2RfaW5mbzsNCgkJCX0NCgkJfQ0KCQlyZXR1cm4gbnVsbHB0cjsNCgl9DQoNCglzdGQ6OnN0cmluZyBTdGFja1RyYWNlOjpFeGNlcHRpb25Db2RlVG9TdHJpbmcoY29uc3QgRFdPUkQgY29kZSkNCgl7DQojZGVmaW5lIE1BUF9QQUlSX1NUUklOR0lGWSh4KSBcDQoJeyAgICAgICAgICAgICAgICAgICAgICAgICBcDQoJCXgsICN4ICAgICAgICAgICAgICAgICBcDQoJfQ0KCQlzdGF0aWMgY29uc3Qgc3RkOjptYXA8RFdPUkQsIHN0ZDo6c3RyaW5nPiBleGNlcHRpb25zID0ge01BUF9QQUlSX1NUUklOR0lGWShFWENFUFRJT05fQUNDRVNTX1ZJT0xBVElPTiksIE1BUF9QQUlSX1NUUklOR0lGWShFWENFUFRJT05fQVJSQVlfQk9VTkRTX0VYQ0VFREVEKSwgTUFQX1BBSVJfU1RSSU5HSUZZKEVYQ0VQVElPTl9EQVRBVFlQRV9NSVNBTElHTk1FTlQpLCBNQVBfUEFJUl9TVFJJTkdJRlkoRVhDRVBUSU9OX0ZMVF9ERU5PUk1BTF9PUEVSQU5EKSwgTUFQX1BBSVJfU1RSSU5HSUZZKEVYQ0VQVElPTl9GTFRfRElWSURFX0JZX1pFUk8pLCBNQVBfUEFJUl9TVFJJTkdJRlkoRVhDRVBUSU9OX0ZMVF9JTkVYQUNUX1JFU1VMVCksIE1BUF9QQUlSX1NUUklOR0lGWShFWENFUFRJT05fRkxUX0lORVhBQ1RfUkVTVUxUKSwgTUFQX1BBSVJfU1RSSU5HSUZZKEVYQ0VQVElPTl9GTFRfSU5WQUxJRF9PUEVSQVRJT04pLCBNQVBfUEFJUl9TVFJJTkdJRlkoRVhDRVBUSU9OX0ZMVF9PVkVSRkxPVyksIE1BUF9QQUlSX1NUUklOR0lGWShFWENFUFRJT05fRkxUX1NUQUNLX0NIRUNLKSwgTUFQX1BBSVJfU1RSSU5HSUZZKEVYQ0VQVElPTl9GTFRfVU5ERVJGTE9XKSwgTUFQX1BBSVJfU1RSSU5HSUZZKEVYQ0VQVElPTl9JTExFR0FMX0lOU1RSVUNUSU9OKSwgTUFQX1BBSVJfU1RSSU5HSUZZKEVYQ0VQVElPTl9JTl9QQUdFX0VSUk9SKSwgTUFQX1BBSVJfU1RSSU5HSUZZKEVYQ0VQVElPTl9JTlRfRElWSURFX0JZX1pFUk8pLCBNQVBfUEFJUl9TVFJJTkdJRlkoRVhDRVBUSU9OX0lOVF9PVkVSRkxPVyksIE1BUF9QQUlSX1NUUklOR0lGWShFWENFUFRJT05fSU5WQUxJRF9ESVNQT1NJVElPTiksIE1BUF9QQUlSX1NUUklOR0lGWShFWENFUFRJT05fTk9OQ09OVElOVUFCTEVfRVhDRVBUSU9OKSwgTUFQX1BBSVJfU1RSSU5HSUZZKEVYQ0VQVElPTl9QUklWX0lOU1RSVUNUSU9OKSwgTUFQX1BBSVJfU1RSSU5HSUZZKEVYQ0VQVElPTl9TVEFDS19PVkVSRkxPVyksIE1BUF9QQUlSX1NUUklOR0lGWShFWENFUFRJT05fQlJFQUtQT0lOVCksIE1BUF9QQUlSX1NUUklOR0lGWShFWENFUFRJT05fU0lOR0xFX1NURVApfTsNCg0KCQlpZiAoY29uc3QgYXV0byYgaXQgPSBleGNlcHRpb25zLmZpbmQoY29kZSk7IGl0ICE9IGV4Y2VwdGlvbnMuZW5kKCkpDQoJCQlyZXR1cm4gaXQtPnNlY29uZDsNCg0KCQlyZXR1cm4gIlVOS05PV05fRVhDRVBUSU9OOiBDT0RFOiAiICsgc3RkOjp0b19zdHJpbmcoY29kZSk7DQoJfQ0KfQ==
+#include "StackTrace.hpp"
+
+#include <dbghelp.h>
+#include <winternl.h>
+
+namespace YimMenu
+{
+	StackTrace::StackTrace() :
+	    m_FramePointers(32)
+	{
+		SymInitialize(GetCurrentProcess(), nullptr, true);
+	}
+
+	StackTrace::~StackTrace()
+	{
+		SymCleanup(GetCurrentProcess());
+	}
+
+	const std::vector<uint64_t>& StackTrace::GetFramePointers()
+	{
+		return m_FramePointers;
+	}
+
+	void StackTrace::NewStackTrace(EXCEPTION_POINTERS* exception_info)
+	{
+		static std::mutex m;
+		std::lock_guard lock(m);
+
+		m_ExceptionInfo = exception_info;
+
+		Clear();
+
+		m_Dump << ExceptionCodeToString(exception_info->ExceptionRecord->ExceptionCode) << '\n';
+
+		DumpModuleInfo();
+		DumpRegisters();
+		DumpStacktrace();
+		DumpExceptionInfo();
+
+		m_Dump << "\n--------End of exception--------\n";
+	}
+
+	std::string StackTrace::GetString() const
+	{
+		return m_Dump.str();
+	}
+
+	void StackTrace::Clear()
+	{
+		m_Dump.str("");
+		m_Dump.clear();
+	}
+
+	// I'd prefer to make some sort of global instance that cache all modules once instead of doing this every time
+	void StackTrace::DumpModuleInfo()
+	{
+		// modules cached already
+		if (m_Modules.size())
+			return;
+
+		m_Dump << "Dumping modules:\n";
+
+		const auto peb = reinterpret_cast<PPEB>(NtCurrentTeb()->ProcessEnvironmentBlock);
+		if (!peb)
+			return;
+
+		const auto ldr_data = peb->Ldr;
+		if (!ldr_data)
+			return;
+
+		const auto module_list = &ldr_data->InMemoryOrderModuleList;
+		auto module_entry = module_list->Flink;
+		for (; module_list != module_entry; module_entry = module_entry->Flink)
+		{
+			const auto table_entry = CONTAINING_RECORD(module_entry, LDR_DATA_TABLE_ENTRY, InMemoryOrderLinks);
+			if (!table_entry)
+				continue;
+
+			if (table_entry->FullDllName.Buffer)
+			{
+				auto mod_info = ModuleInfo(table_entry->FullDllName.Buffer, table_entry->DllBase);
+
+				m_Dump << mod_info.m_Name << " Base Address: " << HEX(mod_info.m_Base) << " Size: " << mod_info.m_Size << '\n';
+
+				m_Modules.emplace_back(std::move(mod_info));
+			}
+		}
+	}
+
+	void StackTrace::DumpRegisters()
+	{
+		const auto context = m_ExceptionInfo->ContextRecord;
+
+		m_Dump << "Dumping registers:\n"
+		       << "RAX: " << HEX(context->Rax) << '\n'
+		       << "RCX: " << HEX(context->Rcx) << '\n'
+		       << "RDX: " << HEX(context->Rdx) << '\n'
+		       << "RBX: " << HEX(context->Rbx) << '\n'
+		       << "RSI: " << HEX(context->Rsi) << '\n'
+		       << "RDI: " << HEX(context->Rdi) << '\n'
+		       << "RSP: " << HEX(context->Rsp) << '\n'
+		       << "RBP: " << HEX(context->Rbp) << '\n'
+		       << "R8:  " << HEX(context->R8) << '\n'
+		       << "R9:  " << HEX(context->R9) << '\n'
+		       << "R10: " << HEX(context->R10) << '\n'
+		       << "R11: " << HEX(context->R11) << '\n'
+		       << "R12: " << HEX(context->R12) << '\n'
+		       << "R13: " << HEX(context->R13) << '\n'
+		       << "R14: " << HEX(context->R14) << '\n'
+		       << "R15: " << HEX(context->R15) << '\n';
+	}
+
+	void StackTrace::DumpStacktrace()
+	{
+		m_Dump << "Dumping stacktrace:";
+		GrabStacktrace();
+
+		// alloc once
+		char buffer[sizeof(SYMBOL_INFO) + MAX_SYM_NAME];
+		auto symbol = reinterpret_cast<SYMBOL_INFO*>(buffer);
+		symbol->SizeOfStruct = sizeof(SYMBOL_INFO);
+		symbol->MaxNameLen = MAX_SYM_NAME;
+
+		DWORD64 displacement64;
+		DWORD displacement;
+
+
+		IMAGEHLP_LINE64 line;
+		line.SizeOfStruct = sizeof(IMAGEHLP_LINE64);
+
+		for (size_t i = 0; i < m_FramePointers.size() && m_FramePointers[i]; ++i)
+		{
+			const auto addr = m_FramePointers[i];
+			const auto module_info = GetModuleByAddress(addr);
+
+			m_Dump << "\n[" << i << "]\t";
+			if (SymFromAddr(GetCurrentProcess(), addr, &displacement64, symbol))
+			{
+				if (SymGetLineFromAddr64(GetCurrentProcess(), addr, &displacement, &line))
+				{
+					m_Dump << line.FileName << " L: " << line.LineNumber << ' ' << std::string_view(symbol->Name, symbol->NameLen);
+
+					continue;
+				}
+
+				if (module_info)
+				{
+					m_Dump << module_info->m_Name << ' ' << std::string_view(symbol->Name, symbol->NameLen) << " ("
+					       << module_info->m_Name << '+' << HEX(addr - module_info->m_Base) << ')';
+
+					continue;
+				}
+
+				m_Dump << HEX(addr) << ' ' << std::string_view(symbol->Name, symbol->NameLen);
+
+				continue;
+			}
+
+			if (module_info)
+			{
+				m_Dump << module_info->m_Name << '+' << HEX(addr - module_info->m_Base) << ' ' << HEX(addr);
+
+				continue;
+			}
+
+			m_Dump << HEX(addr);
+		}
+	}
+
+	void StackTrace::DumpExceptionInfo()
+	{
+		DWORD exception_code = m_ExceptionInfo->ExceptionRecord->ExceptionCode;
+
+		constexpr DWORD msvc_exception_code = 0xe06d7363;
+		if (exception_code == msvc_exception_code)
+		{
+			m_Dump << '\n'
+			       << reinterpret_cast<const std::exception*>(m_ExceptionInfo->ExceptionRecord->ExceptionInformation[1])->what() << '\n';
+		}
+		else if (exception_code == EXCEPTION_ACCESS_VIOLATION || exception_code == EXCEPTION_IN_PAGE_ERROR)
+		{
+			const auto flag = m_ExceptionInfo->ExceptionRecord->ExceptionInformation[0];
+			const auto addr = m_ExceptionInfo->ExceptionRecord->ExceptionInformation[1];
+
+			switch (flag)
+			{
+			case EXCEPTION_READ_FAULT:
+				m_Dump << '\n'
+				       << "Attempted to read from " << HEX(addr) << '\n';
+				break;
+			case EXCEPTION_WRITE_FAULT:
+				m_Dump << '\n'
+				       << "Attempted to write to " << HEX(addr) << '\n';
+				break;
+			case EXCEPTION_EXECUTE_FAULT:
+				m_Dump << '\n'
+				       << "Attempted to execute at " << HEX(addr) << '\n';
+				break;
+			default: m_Dump << '\n'
+				            << "Inaccessible data at " << HEX(addr) << '\n';
+			}
+
+			if (exception_code == EXCEPTION_IN_PAGE_ERROR)
+			{
+				m_Dump << "NTSTATUS code " << HEX(m_ExceptionInfo->ExceptionRecord->ExceptionInformation[2]) << '\n';
+			}
+		}
+	}
+
+	void StackTrace::GrabStacktrace()
+	{
+		CONTEXT context = *m_ExceptionInfo->ContextRecord;
+
+		STACKFRAME64 frame{};
+		frame.AddrPC.Mode = AddrModeFlat;
+		frame.AddrFrame.Mode = AddrModeFlat;
+		frame.AddrStack.Mode = AddrModeFlat;
+		frame.AddrPC.Offset = context.Rip;
+		frame.AddrFrame.Offset = context.Rbp;
+		frame.AddrStack.Offset = context.Rsp;
+
+		for (size_t i = 0; i < m_FramePointers.size(); ++i)
+		{
+			if (!StackWalk64(IMAGE_FILE_MACHINE_AMD64, GetCurrentProcess(), GetCurrentThread(), &frame, &context, nullptr, SymFunctionTableAccess64, SymGetModuleBase64, nullptr))
+			{
+				break;
+			}
+			m_FramePointers[i] = frame.AddrPC.Offset;
+		}
+	}
+
+	const StackTrace::ModuleInfo* StackTrace::GetModuleByAddress(uint64_t addr) const
+	{
+		for (auto& mod_info : m_Modules)
+		{
+			if (mod_info.m_Base < addr && addr < mod_info.m_Base + mod_info.m_Size)
+			{
+				return &mod_info;
+			}
+		}
+		return nullptr;
+	}
+
+	std::string StackTrace::ExceptionCodeToString(const DWORD code)
+	{
+#define MAP_PAIR_STRINGIFY(x) \
+	{                         \
+		x, #x                 \
+	}
+		static const std::map<DWORD, std::string> exceptions = {MAP_PAIR_STRINGIFY(EXCEPTION_ACCESS_VIOLATION), MAP_PAIR_STRINGIFY(EXCEPTION_ARRAY_BOUNDS_EXCEEDED), MAP_PAIR_STRINGIFY(EXCEPTION_DATATYPE_MISALIGNMENT), MAP_PAIR_STRINGIFY(EXCEPTION_FLT_DENORMAL_OPERAND), MAP_PAIR_STRINGIFY(EXCEPTION_FLT_DIVIDE_BY_ZERO), MAP_PAIR_STRINGIFY(EXCEPTION_FLT_INEXACT_RESULT), MAP_PAIR_STRINGIFY(EXCEPTION_FLT_INEXACT_RESULT), MAP_PAIR_STRINGIFY(EXCEPTION_FLT_INVALID_OPERATION), MAP_PAIR_STRINGIFY(EXCEPTION_FLT_OVERFLOW), MAP_PAIR_STRINGIFY(EXCEPTION_FLT_STACK_CHECK), MAP_PAIR_STRINGIFY(EXCEPTION_FLT_UNDERFLOW), MAP_PAIR_STRINGIFY(EXCEPTION_ILLEGAL_INSTRUCTION), MAP_PAIR_STRINGIFY(EXCEPTION_IN_PAGE_ERROR), MAP_PAIR_STRINGIFY(EXCEPTION_INT_DIVIDE_BY_ZERO), MAP_PAIR_STRINGIFY(EXCEPTION_INT_OVERFLOW), MAP_PAIR_STRINGIFY(EXCEPTION_INVALID_DISPOSITION), MAP_PAIR_STRINGIFY(EXCEPTION_NONCONTINUABLE_EXCEPTION), MAP_PAIR_STRINGIFY(EXCEPTION_PRIV_INSTRUCTION), MAP_PAIR_STRINGIFY(EXCEPTION_STACK_OVERFLOW), MAP_PAIR_STRINGIFY(EXCEPTION_BREAKPOINT), MAP_PAIR_STRINGIFY(EXCEPTION_SINGLE_STEP)};
+
+		if (const auto& it = exceptions.find(code); it != exceptions.end())
+			return it->second;
+
+		return "UNKNOWN_EXCEPTION: CODE: " + std::to_string(code);
+	}
+}

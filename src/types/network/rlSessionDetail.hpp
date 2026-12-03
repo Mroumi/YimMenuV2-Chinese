@@ -1,1 +1,36 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAicmxTZXNzaW9uQ29uZmlnLmhwcCINCiNpbmNsdWRlICJybEdhbWVySW5mb0Jhc2UuaHBwIg0KI2luY2x1ZGUgInJsU2Vzc2lvbkluZm8uaHBwIg0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCWNsYXNzIHJsU2Vzc2lvbkRldGFpbA0KCXsNCglwdWJsaWM6DQoJCWNsYXNzIHJhZ2U6OnJsR2FtZXJJbmZvQmFzZSBtX0Jhc2VHYW1lckluZm87IC8vIDB4MDANCgkJc3RkOjp1aW50NjRfdCBtX0hvc3RUb2tlbjsgICAgICAgICAgICAgICAgICAgLy8gMHhDMA0KCQljbGFzcyByYWdlOjpybFNlc3Npb25JbmZvIG1fU2Vzc2lvbkluZm87ICAgICAvLyAweEM4DQoJCWNsYXNzIHJhZ2U6OnJsU2Vzc2lvbkNvbmZpZyBtX1Nlc3Npb25Db25maWc7IC8vIDB4MTk4DQoJCXJhZ2U6OnJsR2FtZXJIYW5kbGUgbV9IYW5kbGU7ICAgICAgICAgICAgICAgIC8vIDB4MkM4DQoJCWNoYXIgbV9OYW1lWzB4MTRdOyAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MkQ4DQoJCXVpbnQzMl90IG1fUGxheWVyQ291bnQ7ICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MkVDDQoJCXVpbnQzMl90IG1fU3BlY3RhdG9yQ291bnQ7ICAgICAgICAgICAgICAgICAgIC8vIDB4MkYwDQoJCXVpbnQxNl90IG1fU2Vzc2lvbkRhdGFTdHJ1Y3RTaXplOyAgICAgICAgICAgIC8vIDB4MkY0DQoJCWNoYXIgbV9TZXNzaW9uRGF0YVN0cnVjdFsweDEwMF07ICAgICAgICAgICAgIC8vIDB4MkY2IGxpa2VseSBhIHVuaW9uIG9mIHR3byBzdHJ1Y3RzLCBzaXplcyAweDQ0IGFuZCAweDI4DQoJCXVpbnQxNl90IG1fTWF0Y2htYWtpbmdEYXRhU3RydWN0U2l6ZTsgICAgICAgIC8vIDB4M0Y2DQoJCWNoYXIgbV9NYXRjaG1ha2luZ0RhdGFTdHJ1Y3RbMHg4MF07ICAgICAgICAgIC8vIDB4M0Y4IHN0b3JlcyBtYXRjaG1ha2luZyB0dW5hYmxlIGRhdGE/DQoJfTsgLy9TaXplOiAweDAzQ0ENCglzdGF0aWNfYXNzZXJ0KHNpemVvZihybFNlc3Npb25EZXRhaWwpID09IDB4NDc4KTsNCg0KCWNsYXNzIHJsU2Vzc2lvbkRldGFpbE1zZw0KCXsNCglwdWJsaWM6DQoJCWludCBtX1N0YXR1czsNCgkJaW50IG1fUmVxdWlyZWRWZXJzaW9uOw0KCQlpbnQgbV9SZXF1ZXN0VG9rZW47DQoJCWludCBtX1VuazsNCgkJcmxTZXNzaW9uRGV0YWlsIG1fRGV0YWlsOw0KCX07DQoJc3RhdGljX2Fzc2VydChzaXplb2YocmxTZXNzaW9uRGV0YWlsTXNnKSA9PSAweDQ4OCk7DQp9
+#pragma once
+#include "rlSessionConfig.hpp"
+#include "rlGamerInfoBase.hpp"
+#include "rlSessionInfo.hpp"
+
+namespace rage
+{
+	class rlSessionDetail
+	{
+	public:
+		class rage::rlGamerInfoBase m_BaseGamerInfo; // 0x00
+		std::uint64_t m_HostToken;                   // 0xC0
+		class rage::rlSessionInfo m_SessionInfo;     // 0xC8
+		class rage::rlSessionConfig m_SessionConfig; // 0x198
+		rage::rlGamerHandle m_Handle;                // 0x2C8
+		char m_Name[0x14];                           // 0x2D8
+		uint32_t m_PlayerCount;                      // 0x2EC
+		uint32_t m_SpectatorCount;                   // 0x2F0
+		uint16_t m_SessionDataStructSize;            // 0x2F4
+		char m_SessionDataStruct[0x100];             // 0x2F6 likely a union of two structs, sizes 0x44 and 0x28
+		uint16_t m_MatchmakingDataStructSize;        // 0x3F6
+		char m_MatchmakingDataStruct[0x80];          // 0x3F8 stores matchmaking tunable data?
+	}; //Size: 0x03CA
+	static_assert(sizeof(rlSessionDetail) == 0x478);
+
+	class rlSessionDetailMsg
+	{
+	public:
+		int m_Status;
+		int m_RequiredVersion;
+		int m_RequestToken;
+		int m_Unk;
+		rlSessionDetail m_Detail;
+	};
+	static_assert(sizeof(rlSessionDetailMsg) == 0x488);
+}

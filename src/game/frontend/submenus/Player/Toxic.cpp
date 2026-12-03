@@ -1,1 +1,22 @@
-77u/I2luY2x1ZGUgIlRveGljLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpTdWJtZW51cwp7CglzdGQ6OnNoYXJlZF9wdHI8Q2F0ZWdvcnk+IEJ1aWxkVG94aWNNZW51KCkKCXsKCQlhdXRvIG1lbnUgPSBzdGQ6Om1ha2Vfc2hhcmVkPENhdGVnb3J5Pigi5oG25oSPIik7CgoJCWF1dG8gZGFtYWdlID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuS8pOWusyIsIDEpOwoJCWRhbWFnZS0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPFBsYXllckNvbW1hbmRJdGVtPigia2lsbCJfSikpOwoJCWRhbWFnZS0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPFBsYXllckNvbW1hbmRJdGVtPigia2lsbGV4cGxvaXQiX0opKTsKCQlkYW1hZ2UtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxQbGF5ZXJDb21tYW5kSXRlbT4oImV4cGxvZGUiX0opKTsKCgkJYXV0byBncmllZmluZyA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLmgbbmhI/pqprmibAiKTsKCQlncmllZmluZy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPFBsYXllckNvbW1hbmRJdGVtPigiY2Vva2ljayJfSikpOwoKCQltZW51LT5BZGRJdGVtKGRhbWFnZSk7CgkJbWVudS0+QWRkSXRlbShncmllZmluZyk7CgoJCXJldHVybiBtZW51OwoJfQp9
+﻿#include "Toxic.hpp"
+
+namespace YimMenu::Submenus
+{
+	std::shared_ptr<Category> BuildToxicMenu()
+	{
+		auto menu = std::make_shared<Category>("恶意");
+
+		auto damage = std::make_shared<Group>("伤害", 1);
+		damage->AddItem(std::make_shared<PlayerCommandItem>("kill"_J));
+		damage->AddItem(std::make_shared<PlayerCommandItem>("killexploit"_J));
+		damage->AddItem(std::make_shared<PlayerCommandItem>("explode"_J));
+
+		auto griefing = std::make_shared<Group>("恶意骚扰");
+		griefing->AddItem(std::make_shared<PlayerCommandItem>("ceokick"_J));
+
+		menu->AddItem(damage);
+		menu->AddItem(griefing);
+
+		return menu;
+	}
+}

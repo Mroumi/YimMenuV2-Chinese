@@ -1,1 +1,12 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCmNsYXNzIENQZWRUYXNrU3BlY2lmaWNEYXRhTm9kZSA6IENTeW5jRGF0YU5vZGVGcmVxdWVudA0Kew0KcHVibGljOg0KCXVpbnQzMl90IG1fVGFza0luZGV4OyAgICAgICAgICAvLzB4MDBDMA0KCXVpbnQzMl90IG1fVGFza1R5cGU7ICAgICAgICAgICAvLzB4MDBDNA0KCXVpbnQzMl90IG1fQnVmZmVyU2l6ZTsgICAgICAgICAvLzB4MDBDOA0KCXVpbnQ4X3QgbV9UYXNrRGF0YUJ1ZmZlcls2MDNdOyAvLzB4MDBDQw0KfTsgLy9TaXplOiAweDAzMjgNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKENQZWRUYXNrU3BlY2lmaWNEYXRhTm9kZSkgPT0gMHgzMjgpOw==
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CPedTaskSpecificDataNode : CSyncDataNodeFrequent
+{
+public:
+	uint32_t m_TaskIndex;          //0x00C0
+	uint32_t m_TaskType;           //0x00C4
+	uint32_t m_BufferSize;         //0x00C8
+	uint8_t m_TaskDataBuffer[603]; //0x00CC
+}; //Size: 0x0328
+static_assert(sizeof(CPedTaskSpecificDataNode) == 0x328);

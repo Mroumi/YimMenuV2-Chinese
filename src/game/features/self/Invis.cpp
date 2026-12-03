@@ -1,1 +1,35 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJc3RhdGljIEJvb2xDb21tYW5kIF9Mb2NhbGx5VmlzaWJsZXsibG9jYWx2aXMiLCAi5pys5Zyw5Y+v6KeBIiwgIuWcqOWFtuS7lueOqeWutuecvOS4remakOi6q++8jOS9huiHquW3seacrOWcsOWPr+ingSJ9OwoKCWNsYXNzIEludmlzIDogcHVibGljIExvb3BlZENvbW1hbmQKCXsKCQl1c2luZyBMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCWlmIChTZWxmOjpHZXRQZWQoKSkKCQkJewoJCQkJU2VsZjo6R2V0UGVkKCkuU2V0VmlzaWJsZShmYWxzZSk7CgkJCQlpZiAoX0xvY2FsbHlWaXNpYmxlLkdldFN0YXRlKCkpCgkJCQkJU2VsZjo6R2V0UGxheWVyKCkuU2V0VmlzaWJsZUxvY2FsbHkodHJ1ZSk7CgkJCQllbHNlCgkJCQkJU2VsZjo6R2V0UGxheWVyKCkuU2V0VmlzaWJsZUxvY2FsbHkoZmFsc2UpOwoJCQl9CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25EaXNhYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCWlmIChTZWxmOjpHZXRQZWQoKSkKCQkJewoJCQkJU2VsZjo6R2V0UGVkKCkuU2V0VmlzaWJsZSh0cnVlKTsKCQkJCVNlbGY6OkdldFBsYXllcigpLlNldFZpc2libGVMb2NhbGx5KGZhbHNlKTsKCQkJfQoJCX0KCX07CgoJc3RhdGljIEludmlzIF9JbnZpc3siaW52aXMiLCAi6ZqQ6LqrIiwgIumakOi6qyJ9Owp9
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu::Features
+{
+	static BoolCommand _LocallyVisible{"localvis", "本地可见", "在其他玩家眼中隐身，但自己本地可见"};
+
+	class Invis : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			if (Self::GetPed())
+			{
+				Self::GetPed().SetVisible(false);
+				if (_LocallyVisible.GetState())
+					Self::GetPlayer().SetVisibleLocally(true);
+				else
+					Self::GetPlayer().SetVisibleLocally(false);
+			}
+		}
+
+		virtual void OnDisable() override
+		{
+			if (Self::GetPed())
+			{
+				Self::GetPed().SetVisible(true);
+				Self::GetPlayer().SetVisibleLocally(false);
+			}
+		}
+	};
+
+	static Invis _Invis{"invis", "隐身", "隐身"};
+}

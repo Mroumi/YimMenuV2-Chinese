@@ -1,1 +1,17 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBTa2lwQ3V0c2NlbmUgOiBwdWJsaWMgQ29tbWFuZAoJewoJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCXsKCQkJQ1VUU0NFTkU6OlNUT1BfQ1VUU0NFTkVfSU1NRURJQVRFTFkoKTsKCQl9Cgl9OwoKCXN0YXRpYyBTa2lwQ3V0c2NlbmUgX1NraXBDdXRzY2VuZXsic2tpcGN1dHNjZW5lIiwgIui3s+i/h+i/h+WcuuWKqOeUuyIsICLot7Pov4flvZPliY3mkq3mlL7nmoTku7vkvZXov4flnLrliqjnlLsifTsKfQo=
+﻿#include "core/commands/Command.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Features
+{
+	class SkipCutscene : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			CUTSCENE::STOP_CUTSCENE_IMMEDIATELY();
+		}
+	};
+
+	static SkipCutscene _SkipCutscene{"skipcutscene", "跳过过场动画", "跳过当前播放的任何过场动画"};
+}

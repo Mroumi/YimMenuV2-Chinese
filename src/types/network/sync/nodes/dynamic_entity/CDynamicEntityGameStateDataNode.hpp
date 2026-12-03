@@ -1,1 +1,22 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCiNpbmNsdWRlIDxjc3RkaW50Pg0KDQpzdHJ1Y3QgQ0RlY29yYXRvcg0Kew0KCXVpbnQzMl90IG1fVHlwZTsNCgl1aW50MzJfdCBtX05hbWVIYXNoOw0KCXVpbnQzMl90IG1fVmFsdWU7DQp9Ow0KDQpjbGFzcyBDRHluYW1pY0VudGl0eUdhbWVTdGF0ZURhdGFOb2RlIDogQ1N5bmNEYXRhTm9kZUluZnJlcXVlbnQNCnsNCnB1YmxpYzoNCgl1aW50MzJfdCBtX0ludGVyaW9ySW5kZXg7IC8vMHgwMEMwDQoJYm9vbCB1bmtfMDBDNDsgICAgICAgICAgICAvLzB4MDBDNA0KCWJvb2wgdW5rXzAwQzU7ICAgICAgICAgICAgLy8weDAwQzUNCgl1aW50MzJfdCBtX0RlY29yQ291bnQ7ICAgIC8vMHgwMEM4DQoJQ0RlY29yYXRvciBtX0RlY29yc1sxMV07ICAvLzB4MDBDQw0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKENEeW5hbWljRW50aXR5R2FtZVN0YXRlRGF0YU5vZGUpID09IDB4MTUwKTs=
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+#include <cstdint>
+
+struct CDecorator
+{
+	uint32_t m_Type;
+	uint32_t m_NameHash;
+	uint32_t m_Value;
+};
+
+class CDynamicEntityGameStateDataNode : CSyncDataNodeInfrequent
+{
+public:
+	uint32_t m_InteriorIndex; //0x00C0
+	bool unk_00C4;            //0x00C4
+	bool unk_00C5;            //0x00C5
+	uint32_t m_DecorCount;    //0x00C8
+	CDecorator m_Decors[11];  //0x00CC
+};
+static_assert(sizeof(CDynamicEntityGameStateDataNode) == 0x150);

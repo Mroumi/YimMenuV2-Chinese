@@ -1,1 +1,241 @@
-I2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YUxpYnJhcnkuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVNjcmlwdC5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhVXRpbHMuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0xhdGVudEZ1bmN0aW9uLmhwcCINCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvU2NyaXB0TWdyLmhwcCINCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRzLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9uZXRzaG9wL0NOZXRTaG9wVHJhbnNhY3Rpb24uaHBwIg0KI2luY2x1ZGUgImdhbWUvYmFja2VuZC9BbnRpY2hlYXRCeXBhc3MuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudTo6THVhDQp7DQoJc3RydWN0IEJhc2tldEl0ZW0NCgl7DQoJCXN0ZDo6dWludDMyX3QgbV9QcmltYXJ5SXRlbTsNCgkJc3RkOjp1aW50MzJfdCBtX1NlY29uZGFyeUl0ZW07DQoJCWludCBtX1ZhbHVlOw0KCQlpbnQgbV9TdGF0VmFsdWU7DQoJCWludCBtX1F1YW50aXR5Ow0KCX07DQoNCglzdHJ1Y3QgQmFza2V0VHJhbnNhY3Rpb24NCgl7DQoJCXN0ZDo6dWludDMyX3QgbV9DYXRlZ29yeTsNCgkJc3RkOjp1aW50MzJfdCBtX0FjdGlvbjsNCgkJc3RkOjp2ZWN0b3I8QmFza2V0SXRlbT4gbV9JdGVtczsNCgl9Ow0KDQoJY29uc3Qgc3RkOjp1bm9yZGVyZWRfc2V0PHN0ZDo6dWludDMyX3Q+IEJBTk5FRF9TRVJWSUNFUyA9DQoJew0KCSAgICAgICAgIlNFUlZJQ0VfRUFSTl9ERUJVRyJfSiwNCgkgICAgICAgICJTRVJWSUNFX0VBUk5fSkJPTlVTIl9KLA0KCSAgICAgICAgIlNFUlZJQ0VfRUFSTl9KQk9OVVNfTU9ERUwiX0osDQoJICAgICAgICAiU0VSVklDRV9FQVJOX0pCT05VU19OT19ERUFUSCJfSiwNCgkgICAgICAgICJTRVJWSUNFX0VBUk5fSkJPTlVTX05PX0ZBTEwiX0osDQoJICAgICAgICAiU0VSVklDRV9FQVJOX0pCT05VU19OT1RfU0VFTiJfSiwNCgkgICAgICAgICJTRVJWSUNFX0VBUk5fSkJPTlVTX1NFIl9KLA0KCSAgICAgICAgIlNFUlZJQ0VfRUFSTl9FVk9MVkUiX0osDQoJICAgICAgICAiU0VSVklDRV9FQVJOX0lNUFVMU0UiX0osDQoJfTsNCg0KCXN0YXRpYyBib29sIElzQ2F0ZWdvcnlTZXJ2aWNlKHN0ZDo6dWludDMyX3QgaGFzaCkNCgl7DQoJCXJldHVybiBoYXNoID09ICJDQVRFR09SWV9TRVJWSUNFIl9KIHx8IGhhc2ggPT0gIkNBVEVHT1JZX1NFUlZJQ0VfV0lUSF9MSU1JVCJfSiB8fCBoYXNoID09ICJDQVRFR09SWV9TRVJWSUNFX1dJVEhfVEhSRVNIT0xEIl9KOw0KCX0NCg0KCS8vIGJ1dCBjYW4gYmUgdXNlZCBmb3IgYmFza2V0IGFzIHdlbGwNCglzdGF0aWMgYm9vbCBJc0FjdGlvblNlcnZpY2Uoc3RkOjp1aW50MzJfdCBoYXNoKQ0KCXsNCgkJcmV0dXJuIGhhc2ggPT0gIk5FVF9TSE9QX0FDVElPTl9FQVJOIl9KIHx8IGhhc2ggPT0gIk5FVF9TSE9QX0FDVElPTl9TUEVORCJfSjsNCgl9DQoNCgljbGFzcyBUcmFuc2FjdGlvbnMgOiBMdWFMaWJyYXJ5DQoJew0KCQl1c2luZyBMdWFMaWJyYXJ5OjpMdWFMaWJyYXJ5Ow0KDQoJCXN0YXRpYyBpbnQgQmFza2V0QWRkSXRlbShsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlhdXRvJiB0cmFuc2FjdGlvbiA9IEdldE9iamVjdDxCYXNrZXRUcmFuc2FjdGlvbj4oc3RhdGUsIDEpOw0KDQoJCQlpZiAodHJhbnNhY3Rpb24ubV9JdGVtcy5zaXplKCkgPj0gNzApDQoJCQkJbHVhTF9lcnJvcihzdGF0ZSwgIlRvbyBtYW55IGl0ZW1zIGluIGJhc2tldCIpOw0KDQoJCQlCYXNrZXRJdGVtIGl0ZW17fTsNCgkJCWl0ZW0ubV9QcmltYXJ5SXRlbSA9IEdldEhhc2hBcmd1bWVudChzdGF0ZSwgMik7DQoJCQlpdGVtLm1fU2Vjb25kYXJ5SXRlbSA9IGx1YV9pc25vbmVvcm5pbChzdGF0ZSwgMykgPyAwIDogR2V0SGFzaEFyZ3VtZW50KHN0YXRlLCAzKTsNCgkJCWl0ZW0ubV9WYWx1ZSA9IGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCA0KTsNCgkJCWl0ZW0ubV9TdGF0VmFsdWUgPSBsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgNSk7DQoJCQlpdGVtLm1fUXVhbnRpdHkgPSBsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgNik7DQoNCgkJCXRyYW5zYWN0aW9uLm1fSXRlbXMucHVzaF9iYWNrKGl0ZW0pOw0KDQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgQmFza2V0UnVuKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWludCB0eG5faWQgPSAwOw0KCQkJQ05ldFNob3BUcmFuc2FjdGlvbiogdHhuID0gbnVsbHB0cjsNCg0KCQkJU2NyaXB0czo6UnVuQXNTY3JpcHQoU2NyaXB0czo6RmluZFNjcmlwdFRocmVhZCgic2hvcF9jb250cm9sbGVyIl9KKSwgWyZ0eG5faWQsICZ0eG4sIHN0YXRlXSB7DQoJCQkJYXV0byYgYmFza2V0ID0gR2V0T2JqZWN0PEJhc2tldFRyYW5zYWN0aW9uPihzdGF0ZSwgMSk7DQoNCgkJCQlpZiAoTkVUU0hPUFBJTkc6Ok5FVF9HQU1FU0VSVkVSX0JBU0tFVF9JU19BQ1RJVkUoKSkNCgkJCQkJTkVUU0hPUFBJTkc6Ok5FVF9HQU1FU0VSVkVSX0JBU0tFVF9FTkQoKTsNCg0KCQkJCWlmICghTkVUU0hPUFBJTkc6Ok5FVF9HQU1FU0VSVkVSX0JBU0tFVF9TVEFSVCgmdHhuX2lkLCBiYXNrZXQubV9DYXRlZ29yeSwgYmFza2V0Lm1fQWN0aW9uLCA0KSkNCgkJCQl7DQoJCQkJCU5FVFNIT1BQSU5HOjpORVRfR0FNRVNFUlZFUl9CQVNLRVRfRU5EKCk7DQoJCQkJCXJldHVybjsNCgkJCQl9DQoNCgkJCQlmb3IgKGNvbnN0IGF1dG8mIGl0ZW0gOiBiYXNrZXQubV9JdGVtcykNCgkJCQl7DQoJCQkJCXN0cnVjdCBORVRTSE9QUElOR19CQVNLRVRfSVRFTQ0KCQkJCQl7DQoJCQkJCQlTQ1JfSEFTSCBQcmltYXJ5SGFzaDsNCgkJCQkJCVNDUl9IQVNIIFNlY29uZGFyeUhhc2g7DQoJCQkJCQlTQ1JfSU5UIFZhbHVlOw0KCQkJCQkJU0NSX0lOVCBTdGF0VmFsdWU7DQoJCQkJCX07DQoJCQkJCXN0YXRpY19hc3NlcnQoc2l6ZW9mKE5FVFNIT1BQSU5HX0JBU0tFVF9JVEVNKSA9PSA0ICogOCk7DQoNCgkJCQkJTkVUU0hPUFBJTkdfQkFTS0VUX0lURU0gc2NyX2l0ZW17fTsNCgkJCQkJc2NyX2l0ZW0uUHJpbWFyeUhhc2ggPSBpdGVtLm1fUHJpbWFyeUl0ZW07DQoJCQkJCXNjcl9pdGVtLlNlY29uZGFyeUhhc2ggPSBpdGVtLm1fU2Vjb25kYXJ5SXRlbTsNCgkJCQkJc2NyX2l0ZW0uVmFsdWUgPSBpdGVtLm1fVmFsdWU7DQoJCQkJCXNjcl9pdGVtLlN0YXRWYWx1ZSA9IGl0ZW0ubV9TdGF0VmFsdWU7DQoNCgkJCQkJaWYgKCFORVRTSE9QUElORzo6TkVUX0dBTUVTRVJWRVJfQkFTS0VUX0FERF9JVEVNKCZzY3JfaXRlbSwgaXRlbS5tX1F1YW50aXR5KSkNCgkJCQkJew0KCQkJCQkJTkVUU0hPUFBJTkc6Ok5FVF9HQU1FU0VSVkVSX0JBU0tFVF9FTkQoKTsNCgkJCQkJCXJldHVybjsNCgkJCQkJfQ0KCQkJCX0NCg0KCQkJCWlmICghTkVUU0hPUFBJTkc6Ok5FVF9HQU1FU0VSVkVSX0NIRUNLT1VUX1NUQVJUKHR4bl9pZCkpDQoJCQkJew0KCQkJCQlORVRTSE9QUElORzo6TkVUX0dBTUVTRVJWRVJfQkFTS0VUX0VORCgpOw0KCQkJCQlyZXR1cm47DQoJCQkJfQ0KDQoJCQkJdHhuID0gUG9pbnRlcnMuR2V0QWN0aXZlQmFza2V0KCpQb2ludGVycy5UcmFuc2FjdGlvbk1nciwgJnR4bl9pZCk7DQoJCQl9KTsNCg0KCQkJaWYgKCF0eG4gfHwgIXR4bi0+bV9SdW5uaW5nKQ0KCQkJew0KCQkJCWx1YV9wdXNoYm9vbGVhbihzdGF0ZSwgZmFsc2UpOw0KCQkJCXJldHVybiAxOw0KCQkJfQ0KDQoJCQl3aGlsZSAodHhuLT5tX1N0YXR1cyA9PSAwIHx8IHR4bi0+bV9TdGF0dXMgPT0gMSkNCgkJCQlTY3JpcHRNZ3I6OllpZWxkKCk7DQoNCgkJCWlmICh0eG4tPm1fU3RhdHVzID09IDMpDQoJCQl7DQoJCQkgICAgbHVhX3B1c2hib29sZWFuKHN0YXRlLCB0cnVlKTsNCgkJCSAgICByZXR1cm4gMTsNCgkJCX0NCg0KCQkJbHVhX3B1c2hib29sZWFuKHN0YXRlLCBmYWxzZSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgQ3JlYXRlQmFza2V0KGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8gY2F0ZWdvcnkgPSBHZXRIYXNoQXJndW1lbnQoc3RhdGUsIDEpOw0KCQkJYXV0byBhY3Rpb24gPSBHZXRIYXNoQXJndW1lbnQoc3RhdGUsIDIpOw0KCQkJYXV0byB0cmFuc2FjdGlvbiA9IENyZWF0ZU9iamVjdDxCYXNrZXRUcmFuc2FjdGlvbj4oc3RhdGUpOw0KDQoJCQl0cmFuc2FjdGlvbi0+bV9DYXRlZ29yeSA9IGNhdGVnb3J5Ow0KCQkJdHJhbnNhY3Rpb24tPm1fQWN0aW9uID0gYWN0aW9uOw0KCQkJdHJhbnNhY3Rpb24tPm1fSXRlbXMgPSB7fTsNCg0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQkvLyBmaXJlIGFuZCBmb3JnZXQNCgkJc3RhdGljIGludCBSdW5TZXJ2aWNlKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8gY2F0ZWdvcnkgPSBHZXRIYXNoQXJndW1lbnQoc3RhdGUsIDEpOw0KCQkJYXV0byBhY3Rpb24gPSBHZXRIYXNoQXJndW1lbnQoc3RhdGUsIDIpOw0KCQkJYXV0byBpdGVtID0gR2V0SGFzaEFyZ3VtZW50KHN0YXRlLCAzKTsNCgkJCWF1dG8gdmFsdWUgPSBsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgNCk7DQoNCgkJCS8vIHJ1biBzb21lIGJhc2ljIHNhbml0eSBjaGVja3Mgb24gdGhlIHBhcmFtZXRlcnMNCgkJCWlmIChCQU5ORURfU0VSVklDRVMuY29udGFpbnMoaXRlbSkpDQoJCQkJbHVhTF9lcnJvcihzdGF0ZSwgIlRoaXMgaXRlbSBoYXNoIGlzIG5vdCBhbGxvd2VkIHRvIGF2b2lkIGJhbnMiKTsNCg0KCQkJaWYgKCFJc0NhdGVnb3J5U2VydmljZShjYXRlZ29yeSkpDQoJCQkJbHVhTF9hcmdlcnJvcihzdGF0ZSwgMSwgIkludmFsaWQgY2F0ZWdvcnkiKTsNCg0KCQkJaWYgKCFJc0FjdGlvblNlcnZpY2UoYWN0aW9uKSkNCgkJCQlsdWFMX2FyZ2Vycm9yKHN0YXRlLCAyLCAiSW52YWxpZCBhY3Rpb24iKTsNCg0KCQkJU2NyaXB0czo6UnVuQXNTY3JpcHQoU2NyaXB0czo6RmluZFNjcmlwdFRocmVhZCgic2hvcF9jb250cm9sbGVyIl9KKSwgW2NhdGVnb3J5LCBhY3Rpb24sIGl0ZW0sIHZhbHVlLCBzdGF0ZV0gew0KCQkJCWludCB0eG5faWQ7DQoNCgkJCQlpZiAoTkVUU0hPUFBJTkc6Ok5FVF9HQU1FU0VSVkVSX0JBU0tFVF9JU19BQ1RJVkUoKSkNCgkJCQkJTkVUU0hPUFBJTkc6Ok5FVF9HQU1FU0VSVkVSX0JBU0tFVF9FTkQoKTsNCg0KCQkJCWlmICghTkVUU0hPUFBJTkc6Ok5FVF9HQU1FU0VSVkVSX0JFR0lOX1NFUlZJQ0UoJnR4bl9pZCwgY2F0ZWdvcnksIGl0ZW0sIGFjdGlvbiwgdmFsdWUsIDQpKQ0KCQkJCXsNCgkJCQkJTkVUU0hPUFBJTkc6Ok5FVF9HQU1FU0VSVkVSX0JBU0tFVF9FTkQoKTsNCgkJCQkJbHVhX3B1c2hib29sZWFuKHN0YXRlLCBmYWxzZSk7DQoJCQkJCXJldHVybjsNCgkJCQl9DQoNCgkJCQlpZiAoIU5FVFNIT1BQSU5HOjpORVRfR0FNRVNFUlZFUl9DSEVDS09VVF9TVEFSVCh0eG5faWQpKQ0KCQkJCXsNCgkJCQkJTkVUU0hPUFBJTkc6Ok5FVF9HQU1FU0VSVkVSX0JBU0tFVF9FTkQoKTsNCgkJCQkJbHVhX3B1c2hib29sZWFuKHN0YXRlLCBmYWxzZSk7DQoJCQkJCXJldHVybjsNCgkJCQl9DQoNCgkJCQlsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIHRydWUpOw0KCQkJCXJldHVybjsNCgkJCX0pOw0KDQoJCQlyZXR1cm4gMTsgLy8gdHJ1ZSA9IHN1Y2Nlc3MsIGZhbHNlIGlmIG5vdA0KCQl9DQoNCgkJc3RhdGljIGludCBDYW5Vc2VUcmFuc2FjdGlvbnMobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hib29sZWFuKHN0YXRlLCAhQW50aWNoZWF0QnlwYXNzOjpJc0ZTTFByb3ZpZGluZ0xvY2FsU2F2ZXMoKSAmJiBORVRTSE9QUElORzo6TkVUX0dBTUVTRVJWRVJfQ0FUQUxPR19JU19WQUxJRCgpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBHQyhsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlhdXRvJiBzZWxmID0gR2V0T2JqZWN0PEJhc2tldFRyYW5zYWN0aW9uPihzdGF0ZSwgMSk7DQoJCQlzZWxmLn5CYXNrZXRUcmFuc2FjdGlvbigpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQl2aXJ0dWFsIHZvaWQgUmVnaXN0ZXIobHVhX1N0YXRlKiBzdGF0ZSkgb3ZlcnJpZGUNCgkJew0KCQkJbHVhTF9uZXdtZXRhdGFibGUoc3RhdGUsICJCYXNrZXRUcmFuc2FjdGlvbiIpOw0KCQkJew0KCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBHQywgIl9fZ2MiKTsNCg0KCQkJCWx1YV9uZXd0YWJsZShzdGF0ZSk7DQoJCQkJew0KCQkJCQlTZXRGdW5jdGlvbihzdGF0ZSwgQmFza2V0QWRkSXRlbSwgImFkZF9pdGVtIik7DQoJCQkJCVNldEZ1bmN0aW9uKHN0YXRlLCBMYXRlbnRGdW5jdGlvbjxCYXNrZXRSdW4+LCAicnVuIik7DQoJCQkJfQ0KCQkJCWx1YV9zZXRmaWVsZChzdGF0ZSwgLTIsICJfX2luZGV4Iik7IC8vIHByb3RvdHlwZQ0KCQkJfQ0KCQkJTWV0YXRhYmxlPEJhc2tldFRyYW5zYWN0aW9uPjo6UmVnaXN0ZXIoc3RhdGUpOw0KDQoJCQlsdWFfbmV3dGFibGUoc3RhdGUpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFJ1blNlcnZpY2UsICJydW5fc2VydmljZSIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIENyZWF0ZUJhc2tldCwgImNyZWF0ZV9iYXNrZXQiKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBDYW5Vc2VUcmFuc2FjdGlvbnMsICJjYW5fdXNlX3RyYW5zYWN0aW9ucyIpOw0KCQkJbHVhX3NldGdsb2JhbChzdGF0ZSwgInRyYW5zYWN0aW9ucyIpOw0KCQl9DQoJfTsNCg0KCVRyYW5zYWN0aW9ucyBfVHJhbnNhY3Rpb25zOw0KfQ0K
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "core/scripting/LatentFunction.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/gta/Scripts.hpp"
+#include "types/netshop/CNetShopTransaction.hpp"
+#include "game/backend/AnticheatBypass.hpp"
+
+namespace YimMenu::Lua
+{
+	struct BasketItem
+	{
+		std::uint32_t m_PrimaryItem;
+		std::uint32_t m_SecondaryItem;
+		int m_Value;
+		int m_StatValue;
+		int m_Quantity;
+	};
+
+	struct BasketTransaction
+	{
+		std::uint32_t m_Category;
+		std::uint32_t m_Action;
+		std::vector<BasketItem> m_Items;
+	};
+
+	const std::unordered_set<std::uint32_t> BANNED_SERVICES =
+	{
+	        "SERVICE_EARN_DEBUG"_J,
+	        "SERVICE_EARN_JBONUS"_J,
+	        "SERVICE_EARN_JBONUS_MODEL"_J,
+	        "SERVICE_EARN_JBONUS_NO_DEATH"_J,
+	        "SERVICE_EARN_JBONUS_NO_FALL"_J,
+	        "SERVICE_EARN_JBONUS_NOT_SEEN"_J,
+	        "SERVICE_EARN_JBONUS_SE"_J,
+	        "SERVICE_EARN_EVOLVE"_J,
+	        "SERVICE_EARN_IMPULSE"_J,
+	};
+
+	static bool IsCategoryService(std::uint32_t hash)
+	{
+		return hash == "CATEGORY_SERVICE"_J || hash == "CATEGORY_SERVICE_WITH_LIMIT"_J || hash == "CATEGORY_SERVICE_WITH_THRESHOLD"_J;
+	}
+
+	// but can be used for basket as well
+	static bool IsActionService(std::uint32_t hash)
+	{
+		return hash == "NET_SHOP_ACTION_EARN"_J || hash == "NET_SHOP_ACTION_SPEND"_J;
+	}
+
+	class Transactions : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+
+		static int BasketAddItem(lua_State* state)
+		{
+			auto& transaction = GetObject<BasketTransaction>(state, 1);
+
+			if (transaction.m_Items.size() >= 70)
+				luaL_error(state, "Too many items in basket");
+
+			BasketItem item{};
+			item.m_PrimaryItem = GetHashArgument(state, 2);
+			item.m_SecondaryItem = lua_isnoneornil(state, 3) ? 0 : GetHashArgument(state, 3);
+			item.m_Value = luaL_checkinteger(state, 4);
+			item.m_StatValue = luaL_checkinteger(state, 5);
+			item.m_Quantity = luaL_checkinteger(state, 6);
+
+			transaction.m_Items.push_back(item);
+
+			return 0;
+		}
+
+		static int BasketRun(lua_State* state)
+		{
+			int txn_id = 0;
+			CNetShopTransaction* txn = nullptr;
+
+			Scripts::RunAsScript(Scripts::FindScriptThread("shop_controller"_J), [&txn_id, &txn, state] {
+				auto& basket = GetObject<BasketTransaction>(state, 1);
+
+				if (NETSHOPPING::NET_GAMESERVER_BASKET_IS_ACTIVE())
+					NETSHOPPING::NET_GAMESERVER_BASKET_END();
+
+				if (!NETSHOPPING::NET_GAMESERVER_BASKET_START(&txn_id, basket.m_Category, basket.m_Action, 4))
+				{
+					NETSHOPPING::NET_GAMESERVER_BASKET_END();
+					return;
+				}
+
+				for (const auto& item : basket.m_Items)
+				{
+					struct NETSHOPPING_BASKET_ITEM
+					{
+						SCR_HASH PrimaryHash;
+						SCR_HASH SecondaryHash;
+						SCR_INT Value;
+						SCR_INT StatValue;
+					};
+					static_assert(sizeof(NETSHOPPING_BASKET_ITEM) == 4 * 8);
+
+					NETSHOPPING_BASKET_ITEM scr_item{};
+					scr_item.PrimaryHash = item.m_PrimaryItem;
+					scr_item.SecondaryHash = item.m_SecondaryItem;
+					scr_item.Value = item.m_Value;
+					scr_item.StatValue = item.m_StatValue;
+
+					if (!NETSHOPPING::NET_GAMESERVER_BASKET_ADD_ITEM(&scr_item, item.m_Quantity))
+					{
+						NETSHOPPING::NET_GAMESERVER_BASKET_END();
+						return;
+					}
+				}
+
+				if (!NETSHOPPING::NET_GAMESERVER_CHECKOUT_START(txn_id))
+				{
+					NETSHOPPING::NET_GAMESERVER_BASKET_END();
+					return;
+				}
+
+				txn = Pointers.GetActiveBasket(*Pointers.TransactionMgr, &txn_id);
+			});
+
+			if (!txn || !txn->m_Running)
+			{
+				lua_pushboolean(state, false);
+				return 1;
+			}
+
+			while (txn->m_Status == 0 || txn->m_Status == 1)
+				ScriptMgr::Yield();
+
+			if (txn->m_Status == 3)
+			{
+			    lua_pushboolean(state, true);
+			    return 1;
+			}
+
+			lua_pushboolean(state, false);
+			return 1;
+		}
+
+		static int CreateBasket(lua_State* state)
+		{
+			auto category = GetHashArgument(state, 1);
+			auto action = GetHashArgument(state, 2);
+			auto transaction = CreateObject<BasketTransaction>(state);
+
+			transaction->m_Category = category;
+			transaction->m_Action = action;
+			transaction->m_Items = {};
+
+			return 1;
+		}
+
+		// fire and forget
+		static int RunService(lua_State* state)
+		{
+			auto category = GetHashArgument(state, 1);
+			auto action = GetHashArgument(state, 2);
+			auto item = GetHashArgument(state, 3);
+			auto value = luaL_checkinteger(state, 4);
+
+			// run some basic sanity checks on the parameters
+			if (BANNED_SERVICES.contains(item))
+				luaL_error(state, "This item hash is not allowed to avoid bans");
+
+			if (!IsCategoryService(category))
+				luaL_argerror(state, 1, "Invalid category");
+
+			if (!IsActionService(action))
+				luaL_argerror(state, 2, "Invalid action");
+
+			Scripts::RunAsScript(Scripts::FindScriptThread("shop_controller"_J), [category, action, item, value, state] {
+				int txn_id;
+
+				if (NETSHOPPING::NET_GAMESERVER_BASKET_IS_ACTIVE())
+					NETSHOPPING::NET_GAMESERVER_BASKET_END();
+
+				if (!NETSHOPPING::NET_GAMESERVER_BEGIN_SERVICE(&txn_id, category, item, action, value, 4))
+				{
+					NETSHOPPING::NET_GAMESERVER_BASKET_END();
+					lua_pushboolean(state, false);
+					return;
+				}
+
+				if (!NETSHOPPING::NET_GAMESERVER_CHECKOUT_START(txn_id))
+				{
+					NETSHOPPING::NET_GAMESERVER_BASKET_END();
+					lua_pushboolean(state, false);
+					return;
+				}
+
+				lua_pushboolean(state, true);
+				return;
+			});
+
+			return 1; // true = success, false if not
+		}
+
+		static int CanUseTransactions(lua_State* state)
+		{
+			lua_pushboolean(state, !AnticheatBypass::IsFSLProvidingLocalSaves() && NETSHOPPING::NET_GAMESERVER_CATALOG_IS_VALID());
+			return 1;
+		}
+
+		static int GC(lua_State* state)
+		{
+			auto& self = GetObject<BasketTransaction>(state, 1);
+			self.~BasketTransaction();
+			return 0;
+		}
+
+		virtual void Register(lua_State* state) override
+		{
+			luaL_newmetatable(state, "BasketTransaction");
+			{
+				SetFunction(state, GC, "__gc");
+
+				lua_newtable(state);
+				{
+					SetFunction(state, BasketAddItem, "add_item");
+					SetFunction(state, LatentFunction<BasketRun>, "run");
+				}
+				lua_setfield(state, -2, "__index"); // prototype
+			}
+			Metatable<BasketTransaction>::Register(state);
+
+			lua_newtable(state);
+			SetFunction(state, RunService, "run_service");
+			SetFunction(state, CreateBasket, "create_basket");
+			SetFunction(state, CanUseTransactions, "can_use_transactions");
+			lua_setglobal(state, "transactions");
+		}
+	};
+
+	Transactions _Transactions;
+}

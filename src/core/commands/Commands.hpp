@@ -1,1 +1,97 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS91dGlsL0pvYWF0LmhwcCINCiNpbmNsdWRlICJjb3JlL3NldHRpbmdzL0lTdGF0ZVNlcmlhbGl6ZXIuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCWNsYXNzIENvbW1hbmQ7DQoJY2xhc3MgTG9vcGVkQ29tbWFuZDsNCgljbGFzcyBCb29sQ29tbWFuZDsNCg0KCWNsYXNzIENvbW1hbmRzIDoNCgkgICAgcHJpdmF0ZSBJU3RhdGVTZXJpYWxpemVyDQoJew0KCXByaXZhdGU6DQoJCXN0ZDo6dW5vcmRlcmVkX21hcDxqb2FhdF90LCBDb21tYW5kKj4gbV9Db21tYW5kczsNCgkJc3RkOjp2ZWN0b3I8TG9vcGVkQ29tbWFuZCo+IG1fTG9vcGVkQ29tbWFuZHM7DQoJCXN0ZDo6dmVjdG9yPEJvb2xDb21tYW5kKj4gbV9Cb29sQ29tbWFuZHM7DQoJCUNvbW1hbmRzKCk7DQoNCglwdWJsaWM6DQoJCXN0YXRpYyB2b2lkIEFkZENvbW1hbmQoQ29tbWFuZCogY29tbWFuZCkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5BZGRDb21tYW5kSW1wbChjb21tYW5kKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIEFkZEJvb2xDb21tYW5kKEJvb2xDb21tYW5kKiBjb21tYW5kKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLkFkZEJvb2xDb21tYW5kSW1wbChjb21tYW5kKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIEFkZExvb3BlZENvbW1hbmQoTG9vcGVkQ29tbWFuZCogY29tbWFuZCkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5BZGRMb29wZWRDb21tYW5kSW1wbChjb21tYW5kKTsNCgkJfQ0KCQkNCgkJc3RhdGljIHZvaWQgUmVtb3ZlQ29tbWFuZChDb21tYW5kKiBjb21tYW5kKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLlJlbW92ZUNvbW1hbmRJbXBsKGNvbW1hbmQpOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgUnVuTG9vcGVkQ29tbWFuZHMoKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLlJ1bkxvb3BlZENvbW1hbmRzSW1wbCgpOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgRW5hYmxlQm9vbENvbW1hbmRzKCkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5FbmFibGVCb29sQ29tbWFuZHNJbXBsKCk7DQoJCX0NCg0KCQl0ZW1wbGF0ZTx0eXBlbmFtZSBUID0gQ29tbWFuZD4NCgkJc3RhdGljIFQqIEdldENvbW1hbmQoam9hYXRfdCBoYXNoKQ0KCQl7DQoJCQlyZXR1cm4gcmVpbnRlcnByZXRfY2FzdDxUKj4oR2V0SW5zdGFuY2UoKS5HZXRDb21tYW5kSW1wbChoYXNoKSk7DQoJCX0NCg0KCQlzdGF0aWMgc3RkOjp1bm9yZGVyZWRfbWFwPGpvYWF0X3QsIENvbW1hbmQqPiYgR2V0Q29tbWFuZHMoKQ0KCQl7DQoJCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5tX0NvbW1hbmRzOw0KCQl9Ow0KDQoJCXN0YXRpYyBzdGQ6OnZlY3RvcjxMb29wZWRDb21tYW5kKj4gR2V0TG9vcGVkQ29tbWFuZHMoKQ0KCQl7DQoJCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5tX0xvb3BlZENvbW1hbmRzOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgTWFya0RpcnR5KCkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5NYXJrU3RhdGVEaXJ0eSgpOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgU2h1dGRvd24oKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLlNodXRkb3duSW1wbCgpOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgUnVuU2NyaXB0KCk7DQoNCglwcml2YXRlOg0KCQl2b2lkIEFkZENvbW1hbmRJbXBsKENvbW1hbmQqIGNvbW1hbmQpOw0KCQl2b2lkIEFkZEJvb2xDb21tYW5kSW1wbChCb29sQ29tbWFuZCogY29tbWFuZCk7DQoJCXZvaWQgQWRkTG9vcGVkQ29tbWFuZEltcGwoTG9vcGVkQ29tbWFuZCogY29tbWFuZCk7DQoJCXZvaWQgUmVtb3ZlQ29tbWFuZEltcGwoQ29tbWFuZCogY29tbWFuZCk7DQoJCXZvaWQgRW5hYmxlQm9vbENvbW1hbmRzSW1wbCgpOw0KCQl2b2lkIFJ1bkxvb3BlZENvbW1hbmRzSW1wbCgpOw0KCQlDb21tYW5kKiBHZXRDb21tYW5kSW1wbChqb2FhdF90IGhhc2gpOw0KCQl2aXJ0dWFsIHZvaWQgU2F2ZVN0YXRlSW1wbChubG9obWFubjo6anNvbiYgc3RhdGUpIG92ZXJyaWRlOw0KCQl2aXJ0dWFsIHZvaWQgTG9hZFN0YXRlSW1wbChubG9obWFubjo6anNvbiYgc3RhdGUpIG92ZXJyaWRlOw0KCQl2b2lkIFNodXRkb3duSW1wbCgpOw0KDQoJCXN0YXRpYyBDb21tYW5kcyYgR2V0SW5zdGFuY2UoKQ0KCQl7DQoJCQlzdGF0aWMgQ29tbWFuZHMgaW5zdGFuY2V7fTsNCgkJCXJldHVybiBpbnN0YW5jZTsNCgkJfQ0KCX07DQp9
+#pragma once
+#include "core/util/Joaat.hpp"
+#include "core/settings/IStateSerializer.hpp"
+
+namespace YimMenu
+{
+	class Command;
+	class LoopedCommand;
+	class BoolCommand;
+
+	class Commands :
+	    private IStateSerializer
+	{
+	private:
+		std::unordered_map<joaat_t, Command*> m_Commands;
+		std::vector<LoopedCommand*> m_LoopedCommands;
+		std::vector<BoolCommand*> m_BoolCommands;
+		Commands();
+
+	public:
+		static void AddCommand(Command* command)
+		{
+			GetInstance().AddCommandImpl(command);
+		}
+
+		static void AddBoolCommand(BoolCommand* command)
+		{
+			GetInstance().AddBoolCommandImpl(command);
+		}
+
+		static void AddLoopedCommand(LoopedCommand* command)
+		{
+			GetInstance().AddLoopedCommandImpl(command);
+		}
+		
+		static void RemoveCommand(Command* command)
+		{
+			GetInstance().RemoveCommandImpl(command);
+		}
+
+		static void RunLoopedCommands()
+		{
+			GetInstance().RunLoopedCommandsImpl();
+		}
+
+		static void EnableBoolCommands()
+		{
+			GetInstance().EnableBoolCommandsImpl();
+		}
+
+		template<typename T = Command>
+		static T* GetCommand(joaat_t hash)
+		{
+			return reinterpret_cast<T*>(GetInstance().GetCommandImpl(hash));
+		}
+
+		static std::unordered_map<joaat_t, Command*>& GetCommands()
+		{
+			return GetInstance().m_Commands;
+		};
+
+		static std::vector<LoopedCommand*> GetLoopedCommands()
+		{
+			return GetInstance().m_LoopedCommands;
+		}
+
+		static void MarkDirty()
+		{
+			GetInstance().MarkStateDirty();
+		}
+
+		static void Shutdown()
+		{
+			GetInstance().ShutdownImpl();
+		}
+
+		static void RunScript();
+
+	private:
+		void AddCommandImpl(Command* command);
+		void AddBoolCommandImpl(BoolCommand* command);
+		void AddLoopedCommandImpl(LoopedCommand* command);
+		void RemoveCommandImpl(Command* command);
+		void EnableBoolCommandsImpl();
+		void RunLoopedCommandsImpl();
+		Command* GetCommandImpl(joaat_t hash);
+		virtual void SaveStateImpl(nlohmann::json& state) override;
+		virtual void LoadStateImpl(nlohmann::json& state) override;
+		void ShutdownImpl();
+
+		static Commands& GetInstance()
+		{
+			static Commands instance{};
+			return instance;
+		}
+	};
+}

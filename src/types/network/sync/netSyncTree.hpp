@@ -1,1 +1,24 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAibmV0U3luY05vZGVCYXNlLmhwcCINCg0KbmFtZXNwYWNlIHJhZ2UNCnsNCgljbGFzcyBuZXRTeW5jVHJlZQ0KCXsNCglwdWJsaWM6DQoJCXZpcnR1YWwgfm5ldFN5bmNUcmVlKCkgPSBkZWZhdWx0Ow0KDQoJCWNoYXIgcGFkXzAwMDhbOF07ICAgICAgICAgICAgICAgICAgLy8weDAwMDgNCgkJbmV0U3luY05vZGVCYXNlKiBtX05leHRTeW5jTm9kZTsgICAvLzB4MDAxMA0KCQluZXRTeW5jTm9kZUJhc2UqIG1fTGFzdFN5bmNOb2RlOyAgIC8vMHgwMDE4DQoJCXVpbnQzMl90IG1fQ2hpbGROb2RlQ291bnQ7ICAgICAgICAgLy8weDAwMjANCgkJdWludDMyX3QgbV9VbmtBcnJheUNvdW50OyAgICAgICAgICAvLzB4MDAyNA0KCQljaGFyIHBhZF8wMDI4WzhdOyAgICAgICAgICAgICAgICAgIC8vMHgwMDI4DQoJCW5ldFN5bmNOb2RlQmFzZSogbV9DaGlsZE5vZGVzWzQyXTsgLy8weDAwMzANCgkJdWludDMyX3QgbV9DaGlsZE5vZGVNYXhDb3VudDsgICAgICAvLzB4MDE4MA0KCQluZXRTeW5jTm9kZUJhc2UqIG1fVW5rQXJyYXlbMzJdOyAgIC8vMHgwMTg4DQoJCXVpbnQzMl90IG1fVW5rQXJyYXlNYXhDb3VudDsgICAgICAgLy8weDAyODgNCgkJY2hhciBwYWRfMDI5MFs1NjBdOyAgICAgICAgICAgICAgICAvLzB4MDI5MA0KCX07IC8vU2l6ZTogMHgwMDMwDQoJc3RhdGljX2Fzc2VydChzaXplb2YobmV0U3luY1RyZWUpID09IDB4NEMwKTsNCn0=
+#pragma once
+#include "netSyncNodeBase.hpp"
+
+namespace rage
+{
+	class netSyncTree
+	{
+	public:
+		virtual ~netSyncTree() = default;
+
+		char pad_0008[8];                  //0x0008
+		netSyncNodeBase* m_NextSyncNode;   //0x0010
+		netSyncNodeBase* m_LastSyncNode;   //0x0018
+		uint32_t m_ChildNodeCount;         //0x0020
+		uint32_t m_UnkArrayCount;          //0x0024
+		char pad_0028[8];                  //0x0028
+		netSyncNodeBase* m_ChildNodes[42]; //0x0030
+		uint32_t m_ChildNodeMaxCount;      //0x0180
+		netSyncNodeBase* m_UnkArray[32];   //0x0188
+		uint32_t m_UnkArrayMaxCount;       //0x0288
+		char pad_0290[560];                //0x0290
+	}; //Size: 0x0030
+	static_assert(sizeof(netSyncTree) == 0x4C0);
+}

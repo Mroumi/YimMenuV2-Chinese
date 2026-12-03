@@ -1,1 +1,386 @@
-I2luY2x1ZGUgImNvcmUvYmFja2VuZC9GaWJlclBvb2wuaHBwIg0KI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIg0KI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29sb3JDb21tYW5kLmhwcCINCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0NvbW1hbmRzLmhwcCINCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0Zsb2F0Q29tbWFuZC5ocHAiDQojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9JbnRDb21tYW5kLmhwcCINCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0xpc3RDb21tYW5kLmhwcCINCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL1N0cmluZ0NvbW1hbmQuaHBwIg0KI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvVmVjdG9yM0NvbW1hbmQuaHBwIg0KI2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhQ29tbWFuZHMuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YUxpYnJhcnkuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVNjcmlwdC5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhVXNlckludGVyZmFjZS5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhVXRpbHMuaHBwIg0KI2luY2x1ZGUgImNvcmUvdXRpbC9Kb2FhdC5ocHAiDQojaW5jbHVkZSAiZ2FtZS9mcm9udGVuZC9pdGVtcy9JdGVtcy5ocHAiDQojaW5jbHVkZSAiTHVhQ29tbWFuZEhhbmRsZS5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51OjpMdWENCnsNCglzdGF0aWMgc3RkOjpvcHRpb25hbDxpbnQ+IE9wdGlvbmFsSW50KGx1YV9TdGF0ZSogc3RhdGUsIGludCBpZHgpDQoJew0KCQlpZiAobHVhX2lzbm9uZW9ybmlsKHN0YXRlLCBpZHgpKQ0KCQkJcmV0dXJuIHN0ZDo6bnVsbG9wdDsNCgkJcmV0dXJuIHN0YXRpY19jYXN0PGludD4obHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIGlkeCkpOw0KCX0NCg0KCXN0YXRpYyBzdGQ6Om9wdGlvbmFsPGZsb2F0PiBPcHRpb25hbEZsb2F0KGx1YV9TdGF0ZSogc3RhdGUsIGludCBpZHgpDQoJew0KCQlpZiAobHVhX2lzbm9uZW9ybmlsKHN0YXRlLCBpZHgpKQ0KCQkJcmV0dXJuIHN0ZDo6bnVsbG9wdDsNCgkJcmV0dXJuIHN0YXRpY19jYXN0PGZsb2F0PihsdWFMX2NoZWNrbnVtYmVyKHN0YXRlLCBpZHgpKTsNCgl9DQoNCglzdGF0aWMgdm9pZCBFbnN1cmVOb3REdXBsaWNhdGUobHVhX1N0YXRlKiBzdGF0ZSwgc3RkOjpzdHJpbmdfdmlldyBuYW1lKQ0KCXsNCgkJaWYgKENvbW1hbmRzOjpHZXRDb21tYW5kKEpvYWF0KG5hbWUpKSkNCgkJCWx1YUxfZXJyb3Ioc3RhdGUsICJjb21tYW5kICclcycgYWxyZWFkeSBleGlzdHMiLCBzdGQ6OnN0cmluZyhuYW1lKS5jX3N0cigpKTsNCgl9DQoNCglpbnQgUHVzaENvbW1hbmRIYW5kbGUobHVhX1N0YXRlKiBzdGF0ZSwgam9hYXRfdCBoYXNoLCBMdWFDb21tYW5kSGFuZGxlOjpLaW5kIGtpbmQpDQoJew0KCQl2b2lkKiBkYXRhID0gbHVhX25ld3VzZXJkYXRhKHN0YXRlLCBzaXplb2YoTHVhQ29tbWFuZEhhbmRsZSkpOw0KCQluZXcgKGRhdGEpIEx1YUNvbW1hbmRIYW5kbGV7aGFzaCwga2luZH07DQoJCWx1YV9yYXdnZXRpKHN0YXRlLCBMVUFfUkVHSVNUUllJTkRFWCwgTWV0YXRhYmxlPEx1YUNvbW1hbmRIYW5kbGU+OjpHZXQoKSk7DQoJCWx1YV9zZXRtZXRhdGFibGUoc3RhdGUsIC0yKTsNCgkJcmV0dXJuIDE7DQoJfQ0KDQoJc3RhdGljIGludCBDbWRIYW5kbGVHZXROYW1lKGx1YV9TdGF0ZSogc3RhdGUpDQoJew0KCQlhdXRvJiBoICAgPSBHZXRPYmplY3Q8THVhQ29tbWFuZEhhbmRsZT4oc3RhdGUsIDEpOw0KCQlhdXRvKiBjbWQgPSBDb21tYW5kczo6R2V0Q29tbWFuZChoLmhhc2gpOw0KCQlpZiAoIWNtZCkNCgkJew0KCQkJbHVhX3B1c2huaWwoc3RhdGUpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCgkJY29uc3QgYXV0byYgbmFtZSA9IGNtZC0+R2V0TmFtZSgpOw0KCQlsdWFfcHVzaGxzdHJpbmcoc3RhdGUsIG5hbWUuZGF0YSgpLCBuYW1lLnNpemUoKSk7DQoJCXJldHVybiAxOw0KCX0NCg0KCXN0YXRpYyBpbnQgQ21kSGFuZGxlR2V0RGVzYyhsdWFfU3RhdGUqIHN0YXRlKQ0KCXsNCgkJYXV0byYgaCAgID0gR2V0T2JqZWN0PEx1YUNvbW1hbmRIYW5kbGU+KHN0YXRlLCAxKTsNCgkJYXV0byogY21kID0gQ29tbWFuZHM6OkdldENvbW1hbmQoaC5oYXNoKTsNCgkJaWYgKCFjbWQpDQoJCXsNCgkJCWx1YV9wdXNobmlsKHN0YXRlKTsNCgkJCXJldHVybiAxOw0KCQl9DQoJCWNvbnN0IGF1dG8mIGRlc2MgPSBjbWQtPkdldERlc2NyaXB0aW9uKCk7DQoJCWx1YV9wdXNobHN0cmluZyhzdGF0ZSwgZGVzYy5kYXRhKCksIGRlc2Muc2l6ZSgpKTsNCgkJcmV0dXJuIDE7DQoJfQ0KDQoJc3RhdGljIGludCBDbWRIYW5kbGVDYWxsKGx1YV9TdGF0ZSogc3RhdGUpDQoJew0KCQlhdXRvJiBoICAgPSBHZXRPYmplY3Q8THVhQ29tbWFuZEhhbmRsZT4oc3RhdGUsIDEpOw0KCQlhdXRvKiBjbWQgPSBDb21tYW5kczo6R2V0Q29tbWFuZChoLmhhc2gpOw0KCQlpZiAoY21kKQ0KCQl7DQoJCQlGaWJlclBvb2w6OlB1c2goW2NtZF0gew0KCQkJCWNtZC0+Q2FsbCgpOw0KCQkJfSk7DQoJCX0NCgkJcmV0dXJuIDA7DQoJfQ0KDQoJc3RhdGljIGludCBDbWRIYW5kbGVHZXRWYWx1ZShsdWFfU3RhdGUqIHN0YXRlKQ0KCXsNCgkJYXV0byYgaCA9IEdldE9iamVjdDxMdWFDb21tYW5kSGFuZGxlPihzdGF0ZSwgMSk7DQoJCXN3aXRjaCAoaC5raW5kKQ0KCQl7DQoJCWNhc2UgTHVhQ29tbWFuZEhhbmRsZTo6S2luZDo6T25lU2hvdDoNCgkJCWx1YV9wdXNobmlsKHN0YXRlKTsNCgkJCXJldHVybiAxOw0KCQljYXNlIEx1YUNvbW1hbmRIYW5kbGU6OktpbmQ6OkJvb2w6DQoJCQlpZiAoYXV0byogYyA9IENvbW1hbmRzOjpHZXRDb21tYW5kPEJvb2xDb21tYW5kPihoLmhhc2gpKQ0KCQkJCWx1YV9wdXNoYm9vbGVhbihzdGF0ZSwgYy0+R2V0U3RhdGUoKSk7DQoJCQllbHNlDQoJCQkJbHVhX3B1c2huaWwoc3RhdGUpOw0KCQkJcmV0dXJuIDE7DQoJCWNhc2UgTHVhQ29tbWFuZEhhbmRsZTo6S2luZDo6SW50Og0KCQkJaWYgKGF1dG8qIGMgPSBDb21tYW5kczo6R2V0Q29tbWFuZDxJbnRDb21tYW5kPihoLmhhc2gpKQ0KCQkJCWx1YV9wdXNoaW50ZWdlcihzdGF0ZSwgYy0+R2V0U3RhdGUoKSk7DQoJCQllbHNlDQoJCQkJbHVhX3B1c2huaWwoc3RhdGUpOw0KCQkJcmV0dXJuIDE7DQoJCWNhc2UgTHVhQ29tbWFuZEhhbmRsZTo6S2luZDo6RmxvYXQ6DQoJCQlpZiAoYXV0byogYyA9IENvbW1hbmRzOjpHZXRDb21tYW5kPEZsb2F0Q29tbWFuZD4oaC5oYXNoKSkNCgkJCQlsdWFfcHVzaG51bWJlcihzdGF0ZSwgYy0+R2V0U3RhdGUoKSk7DQoJCQllbHNlDQoJCQkJbHVhX3B1c2huaWwoc3RhdGUpOw0KCQkJcmV0dXJuIDE7DQoJCWNhc2UgTHVhQ29tbWFuZEhhbmRsZTo6S2luZDo6TGlzdDoNCgkJCWlmIChhdXRvKiBjID0gQ29tbWFuZHM6OkdldENvbW1hbmQ8TGlzdENvbW1hbmQ+KGguaGFzaCkpDQoJCQkJbHVhX3B1c2hpbnRlZ2VyKHN0YXRlLCBjLT5HZXRTdGF0ZSgpKTsNCgkJCWVsc2UNCgkJCQlsdWFfcHVzaG5pbChzdGF0ZSk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KCQlsdWFfcHVzaG5pbChzdGF0ZSk7DQoJCXJldHVybiAxOw0KCX0NCg0KCXN0YXRpYyBpbnQgQ21kSGFuZGxlU2V0VmFsdWUobHVhX1N0YXRlKiBzdGF0ZSkNCgl7DQoJCWF1dG8mIGggPSBHZXRPYmplY3Q8THVhQ29tbWFuZEhhbmRsZT4oc3RhdGUsIDEpOw0KCQlzd2l0Y2ggKGgua2luZCkNCgkJew0KCQljYXNlIEx1YUNvbW1hbmRIYW5kbGU6OktpbmQ6Ok9uZVNob3Q6DQoJCQlyZXR1cm4gMDsNCgkJY2FzZSBMdWFDb21tYW5kSGFuZGxlOjpLaW5kOjpCb29sOg0KCQkJaWYgKGF1dG8qIGMgPSBDb21tYW5kczo6R2V0Q29tbWFuZDxCb29sQ29tbWFuZD4oaC5oYXNoKSkNCgkJCQljLT5TZXRTdGF0ZShDaGVja0Jvb2xlYW5TYWZlKHN0YXRlLCAyKSk7DQoJCQlyZXR1cm4gMDsNCgkJY2FzZSBMdWFDb21tYW5kSGFuZGxlOjpLaW5kOjpJbnQ6DQoJCQlpZiAoYXV0byogYyA9IENvbW1hbmRzOjpHZXRDb21tYW5kPEludENvbW1hbmQ+KGguaGFzaCkpDQoJCQkJYy0+U2V0U3RhdGUoc3RhdGljX2Nhc3Q8aW50PihsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgMikpKTsNCgkJCXJldHVybiAwOw0KCQljYXNlIEx1YUNvbW1hbmRIYW5kbGU6OktpbmQ6OkZsb2F0Og0KCQkJaWYgKGF1dG8qIGMgPSBDb21tYW5kczo6R2V0Q29tbWFuZDxGbG9hdENvbW1hbmQ+KGguaGFzaCkpDQoJCQkJYy0+U2V0U3RhdGUoc3RhdGljX2Nhc3Q8ZmxvYXQ+KGx1YUxfY2hlY2tudW1iZXIoc3RhdGUsIDIpKSk7DQoJCQlyZXR1cm4gMDsNCgkJY2FzZSBMdWFDb21tYW5kSGFuZGxlOjpLaW5kOjpMaXN0Og0KCQkJaWYgKGF1dG8qIGMgPSBDb21tYW5kczo6R2V0Q29tbWFuZDxMaXN0Q29tbWFuZD4oaC5oYXNoKSkNCgkJCQljLT5TZXRTdGF0ZShzdGF0aWNfY2FzdDxpbnQ+KGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAyKSkpOw0KCQkJcmV0dXJuIDA7DQoJCX0NCgkJcmV0dXJuIDA7DQoJfQ0KDQoJc3RhdGljIGludCBDbWRIYW5kbGVEcmF3KGx1YV9TdGF0ZSogc3RhdGUpDQoJew0KCQlhdXRvJiBoID0gR2V0T2JqZWN0PEx1YUNvbW1hbmRIYW5kbGU+KHN0YXRlLCAxKTsNCgkJc3dpdGNoIChoLmtpbmQpDQoJCXsNCgkJY2FzZSBMdWFDb21tYW5kSGFuZGxlOjpLaW5kOjpPbmVTaG90Og0KCQkJQ29tbWFuZEl0ZW0oaC5oYXNoKS5EcmF3KCk7DQoJCQlicmVhazsNCgkJY2FzZSBMdWFDb21tYW5kSGFuZGxlOjpLaW5kOjpCb29sOg0KCQkJQm9vbENvbW1hbmRJdGVtKGguaGFzaCkuRHJhdygpOw0KCQkJYnJlYWs7DQoJCWNhc2UgTHVhQ29tbWFuZEhhbmRsZTo6S2luZDo6SW50Og0KCQkJSW50Q29tbWFuZEl0ZW0oaC5oYXNoKS5EcmF3KCk7DQoJCQlicmVhazsNCgkJY2FzZSBMdWFDb21tYW5kSGFuZGxlOjpLaW5kOjpGbG9hdDoNCgkJCUZsb2F0Q29tbWFuZEl0ZW0oaC5oYXNoKS5EcmF3KCk7DQoJCQlicmVhazsNCgkJY2FzZSBMdWFDb21tYW5kSGFuZGxlOjpLaW5kOjpMaXN0Og0KCQkJTGlzdENvbW1hbmRJdGVtKGguaGFzaCkuRHJhdygpOw0KCQkJYnJlYWs7DQoJCX0NCgkJcmV0dXJuIDA7DQoJfQ0KDQoJc3RhdGljIGludCBDbWRBZGRDb21tYW5kKGx1YV9TdGF0ZSogc3RhdGUpDQoJew0KCQlhdXRvJiBpZmFjZSA9IEx1YVNjcmlwdDo6R2V0U2NyaXB0KHN0YXRlKS5HZXRVc2VySW50ZXJmYWNlKCk7DQoJCWF1dG8gbmFtZSAgID0gQ2hlY2tTdHJpbmdTYWZlKHN0YXRlLCAxKTsNCgkJYXV0byBsYWJlbCAgPSBDaGVja1N0cmluZ1NhZmUoc3RhdGUsIDIpOw0KCQlhdXRvIGRlc2MgICA9IENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMyk7DQoJCWludCAgb25fY2FsbCA9IENhcHR1cmVGdW5jdGlvbihzdGF0ZSwgNCwgdHJ1ZSk7DQoNCgkJaWYgKENvbW1hbmRzOjpHZXRDb21tYW5kKEpvYWF0KG5hbWUpKSkNCgkJew0KCQkJbHVhTF91bnJlZihzdGF0ZSwgTFVBX1JFR0lTVFJZSU5ERVgsIG9uX2NhbGwpOw0KCQkJbHVhTF9lcnJvcihzdGF0ZSwgImNvbW1hbmQgJyVzJyBhbHJlYWR5IGV4aXN0cyIsIHN0ZDo6c3RyaW5nKG5hbWUpLmNfc3RyKCkpOw0KCQl9DQoNCgkJYXV0byBjbWQgPSBzdGQ6Om1ha2VfdW5pcXVlPEx1YUNvbW1hbmQ+KCZpZmFjZSwgc3RkOjpzdHJpbmcobmFtZSksIHN0ZDo6c3RyaW5nKGxhYmVsKSwgc3RkOjpzdHJpbmcoZGVzYyksIG9uX2NhbGwpOw0KCQlpZmFjZS5Pd25Db21tYW5kKHN0ZDo6bW92ZShjbWQpKTsNCgkJcmV0dXJuIFB1c2hDb21tYW5kSGFuZGxlKHN0YXRlLCBKb2FhdChuYW1lKSwgTHVhQ29tbWFuZEhhbmRsZTo6S2luZDo6T25lU2hvdCk7DQoJfQ0KDQoJc3RhdGljIGludCBDbWRBZGRCb29sQ29tbWFuZChsdWFfU3RhdGUqIHN0YXRlKQ0KCXsNCgkJYXV0byYgaWZhY2UgPSBMdWFTY3JpcHQ6OkdldFNjcmlwdChzdGF0ZSkuR2V0VXNlckludGVyZmFjZSgpOw0KCQlhdXRvIG5hbWUgICA9IENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMSk7DQoJCWF1dG8gbGFiZWwgID0gQ2hlY2tTdHJpbmdTYWZlKHN0YXRlLCAyKTsNCgkJYXV0byBkZXNjICAgPSBDaGVja1N0cmluZ1NhZmUoc3RhdGUsIDMpOw0KCQlib29sIGRlZiAgICA9IGx1YV9pc25vbmVvcm5pbChzdGF0ZSwgNCkgPyBmYWxzZSA6IENoZWNrQm9vbGVhblNhZmUoc3RhdGUsIDQpOw0KCQlpbnQgIG9uX2VuICA9IENhcHR1cmVGdW5jdGlvbihzdGF0ZSwgNSwgZmFsc2UpOw0KCQlpbnQgIG9uX2RpICA9IENhcHR1cmVGdW5jdGlvbihzdGF0ZSwgNiwgZmFsc2UpOw0KDQoJCUVuc3VyZU5vdER1cGxpY2F0ZShzdGF0ZSwgbmFtZSk7DQoNCgkJYXV0byBjbWQgPSBzdGQ6Om1ha2VfdW5pcXVlPEx1YUJvb2xDb21tYW5kPigmaWZhY2UsIHN0ZDo6c3RyaW5nKG5hbWUpLCBzdGQ6OnN0cmluZyhsYWJlbCksIHN0ZDo6c3RyaW5nKGRlc2MpLCBkZWYsIG9uX2VuLCBvbl9kaSk7DQoJCWlmYWNlLk93bkNvbW1hbmQoc3RkOjptb3ZlKGNtZCkpOw0KCQlyZXR1cm4gUHVzaENvbW1hbmRIYW5kbGUoc3RhdGUsIEpvYWF0KG5hbWUpLCBMdWFDb21tYW5kSGFuZGxlOjpLaW5kOjpCb29sKTsNCgl9DQoNCglzdGF0aWMgaW50IENtZEFkZExvb3BlZENvbW1hbmQobHVhX1N0YXRlKiBzdGF0ZSkNCgl7DQoJCWF1dG8mIGlmYWNlID0gTHVhU2NyaXB0OjpHZXRTY3JpcHQoc3RhdGUpLkdldFVzZXJJbnRlcmZhY2UoKTsNCgkJYXV0byBuYW1lICAgPSBDaGVja1N0cmluZ1NhZmUoc3RhdGUsIDEpOw0KCQlhdXRvIGxhYmVsICA9IENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMik7DQoJCWF1dG8gZGVzYyAgID0gQ2hlY2tTdHJpbmdTYWZlKHN0YXRlLCAzKTsNCgkJaW50ICB0aWNrICAgPSBDYXB0dXJlRnVuY3Rpb24oc3RhdGUsIDQsIHRydWUpOw0KCQlpbnQgIG9uX2VuICA9IENhcHR1cmVGdW5jdGlvbihzdGF0ZSwgNSwgZmFsc2UpOw0KCQlpbnQgIG9uX2RpICA9IENhcHR1cmVGdW5jdGlvbihzdGF0ZSwgNiwgZmFsc2UpOw0KDQoJCUVuc3VyZU5vdER1cGxpY2F0ZShzdGF0ZSwgbmFtZSk7DQoNCgkJYXV0byBjbWQgPSBzdGQ6Om1ha2VfdW5pcXVlPEx1YUxvb3BlZENvbW1hbmQ+KCZpZmFjZSwgc3RkOjpzdHJpbmcobmFtZSksIHN0ZDo6c3RyaW5nKGxhYmVsKSwgc3RkOjpzdHJpbmcoZGVzYyksIHRpY2ssIG9uX2VuLCBvbl9kaSk7DQoJCWlmYWNlLk93bkNvbW1hbmQoc3RkOjptb3ZlKGNtZCkpOw0KCQlyZXR1cm4gUHVzaENvbW1hbmRIYW5kbGUoc3RhdGUsIEpvYWF0KG5hbWUpLCBMdWFDb21tYW5kSGFuZGxlOjpLaW5kOjpCb29sKTsNCgl9DQoNCglzdGF0aWMgaW50IENtZEFkZEludENvbW1hbmQobHVhX1N0YXRlKiBzdGF0ZSkNCgl7DQoJCWF1dG8mIGlmYWNlID0gTHVhU2NyaXB0OjpHZXRTY3JpcHQoc3RhdGUpLkdldFVzZXJJbnRlcmZhY2UoKTsNCgkJYXV0byBuYW1lICAgPSBDaGVja1N0cmluZ1NhZmUoc3RhdGUsIDEpOw0KCQlhdXRvIGxhYmVsICA9IENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMik7DQoJCWF1dG8gZGVzYyAgID0gQ2hlY2tTdHJpbmdTYWZlKHN0YXRlLCAzKTsNCgkJYXV0byB2bWluICAgPSBPcHRpb25hbEludChzdGF0ZSwgNCk7DQoJCWF1dG8gdm1heCAgID0gT3B0aW9uYWxJbnQoc3RhdGUsIDUpOw0KCQlpbnQgIGRlZiAgICA9IGx1YV9pc25vbmVvcm5pbChzdGF0ZSwgNikgPyAwIDogc3RhdGljX2Nhc3Q8aW50PihsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgNikpOw0KCQlpbnQgIG9uX2NoICA9IENhcHR1cmVGdW5jdGlvbihzdGF0ZSwgNywgZmFsc2UpOw0KDQoJCUVuc3VyZU5vdER1cGxpY2F0ZShzdGF0ZSwgbmFtZSk7DQoNCgkJYXV0byBjbWQgPSBzdGQ6Om1ha2VfdW5pcXVlPEx1YUludENvbW1hbmQ+KCZpZmFjZSwgc3RkOjpzdHJpbmcobmFtZSksIHN0ZDo6c3RyaW5nKGxhYmVsKSwgc3RkOjpzdHJpbmcoZGVzYyksIHZtaW4sIHZtYXgsIGRlZiwgb25fY2gpOw0KCQlpZmFjZS5Pd25Db21tYW5kKHN0ZDo6bW92ZShjbWQpKTsNCgkJcmV0dXJuIFB1c2hDb21tYW5kSGFuZGxlKHN0YXRlLCBKb2FhdChuYW1lKSwgTHVhQ29tbWFuZEhhbmRsZTo6S2luZDo6SW50KTsNCgl9DQoNCglzdGF0aWMgaW50IENtZEFkZEZsb2F0Q29tbWFuZChsdWFfU3RhdGUqIHN0YXRlKQ0KCXsNCgkJYXV0byYgaWZhY2UgPSBMdWFTY3JpcHQ6OkdldFNjcmlwdChzdGF0ZSkuR2V0VXNlckludGVyZmFjZSgpOw0KCQlhdXRvIG5hbWUgICA9IENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMSk7DQoJCWF1dG8gbGFiZWwgID0gQ2hlY2tTdHJpbmdTYWZlKHN0YXRlLCAyKTsNCgkJYXV0byBkZXNjICAgPSBDaGVja1N0cmluZ1NhZmUoc3RhdGUsIDMpOw0KCQlhdXRvIHZtaW4gICA9IE9wdGlvbmFsRmxvYXQoc3RhdGUsIDQpOw0KCQlhdXRvIHZtYXggICA9IE9wdGlvbmFsRmxvYXQoc3RhdGUsIDUpOw0KCQlmbG9hdCBkZWYgICA9IGx1YV9pc25vbmVvcm5pbChzdGF0ZSwgNikgPyAwLjBmIDogc3RhdGljX2Nhc3Q8ZmxvYXQ+KGx1YUxfY2hlY2tudW1iZXIoc3RhdGUsIDYpKTsNCgkJaW50ICAgb25fY2ggPSBDYXB0dXJlRnVuY3Rpb24oc3RhdGUsIDcsIGZhbHNlKTsNCg0KCQlFbnN1cmVOb3REdXBsaWNhdGUoc3RhdGUsIG5hbWUpOw0KDQoJCWF1dG8gY21kID0gc3RkOjptYWtlX3VuaXF1ZTxMdWFGbG9hdENvbW1hbmQ+KCZpZmFjZSwgc3RkOjpzdHJpbmcobmFtZSksIHN0ZDo6c3RyaW5nKGxhYmVsKSwgc3RkOjpzdHJpbmcoZGVzYyksIHZtaW4sIHZtYXgsIGRlZiwgb25fY2gpOw0KCQlpZmFjZS5Pd25Db21tYW5kKHN0ZDo6bW92ZShjbWQpKTsNCgkJcmV0dXJuIFB1c2hDb21tYW5kSGFuZGxlKHN0YXRlLCBKb2FhdChuYW1lKSwgTHVhQ29tbWFuZEhhbmRsZTo6S2luZDo6RmxvYXQpOw0KCX0NCg0KCXN0YXRpYyBzdGQ6OnZlY3RvcjxzdGQ6OnBhaXI8aW50LCBzdGQ6OnN0cmluZz4+IFJlYWRMaXN0RW50cmllcyhsdWFfU3RhdGUqIHN0YXRlLCBpbnQgaWR4KQ0KCXsNCgkJbHVhTF9jaGVja3R5cGUoc3RhdGUsIGlkeCwgTFVBX1RUQUJMRSk7DQoNCgkJc3RkOjp2ZWN0b3I8c3RkOjpwYWlyPGludCwgc3RkOjpzdHJpbmc+PiBvdXQ7DQoNCgkJZm9yIChsdWFfSW50ZWdlciBpID0gMTs7ICsraSkNCgkJew0KCQkJbHVhX3Jhd2dldGkoc3RhdGUsIGlkeCwgaSk7DQoJCQlpZiAobHVhX2lzbmlsKHN0YXRlLCAtMSkpDQoJCQl7DQoJCQkJbHVhX3BvcChzdGF0ZSwgMSk7DQoJCQkJYnJlYWs7DQoJCQl9DQoJCQlpZiAobHVhX3R5cGUoc3RhdGUsIC0xKSAhPSBMVUFfVFRBQkxFKQ0KCQkJew0KCQkJCWx1YV9wb3Aoc3RhdGUsIDEpOw0KCQkJCWx1YUxfZXJyb3Ioc3RhdGUsICJsaXN0IGVudHJ5ICMlZCBtdXN0IGJlIGEgeyBrZXksIGxhYmVsIH0gdGFibGUiLCBzdGF0aWNfY2FzdDxpbnQ+KGkpKTsNCgkJCX0NCg0KCQkJbHVhX3Jhd2dldGkoc3RhdGUsIC0xLCAxKTsNCgkJCWludCBrZXkgPSBzdGF0aWNfY2FzdDxpbnQ+KGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAtMSkpOw0KCQkJbHVhX3BvcChzdGF0ZSwgMSk7DQoNCgkJCWx1YV9yYXdnZXRpKHN0YXRlLCAtMSwgMik7DQoJCQlzdGQ6OnNpemVfdCBsZW4gICA9IDA7DQoJCQljb25zdCBjaGFyKiBsYWJlbCA9IGx1YUxfY2hlY2tsc3RyaW5nKHN0YXRlLCAtMSwgJmxlbik7DQoJCQlvdXQuZW1wbGFjZV9iYWNrKGtleSwgc3RkOjpzdHJpbmcobGFiZWwsIGxlbikpOw0KDQoJCQlsdWFfcG9wKHN0YXRlLCAyKTsNCgkJfQ0KDQoJCXJldHVybiBvdXQ7DQoJfQ0KDQoJc3RhdGljIGludCBDbWRHZXRDb21tYW5kKGx1YV9TdGF0ZSogc3RhdGUpDQoJew0KCQlhdXRvIGhhc2ggPSBHZXRIYXNoQXJndW1lbnQoc3RhdGUsIDEpOw0KCQlhdXRvKiBjbWQgPSBDb21tYW5kczo6R2V0Q29tbWFuZChoYXNoKTsNCgkJaWYgKCFjbWQpDQoJCXsNCgkJCWx1YV9wdXNobmlsKHN0YXRlKTsNCgkJCXJldHVybiAxOw0KCQl9DQoJCQ0KCQlpZiAoZHluYW1pY19jYXN0PFBsYXllckNvbW1hbmQqPihjbWQpIHx8IGR5bmFtaWNfY2FzdDxDb2xvckNvbW1hbmQqPihjbWQpDQoJCSAgICB8fCBkeW5hbWljX2Nhc3Q8U3RyaW5nQ29tbWFuZCo+KGNtZCkgfHwgZHluYW1pY19jYXN0PFZlY3RvcjNDb21tYW5kKj4oY21kKSkNCgkJew0KCQkJbHVhX3B1c2huaWwoc3RhdGUpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQlMdWFDb21tYW5kSGFuZGxlOjpLaW5kIGtpbmQ7DQoJCWlmIChkeW5hbWljX2Nhc3Q8TGlzdENvbW1hbmQqPihjbWQpKQ0KCQkJa2luZCA9IEx1YUNvbW1hbmRIYW5kbGU6OktpbmQ6Okxpc3Q7DQoJCWVsc2UgaWYgKGR5bmFtaWNfY2FzdDxJbnRDb21tYW5kKj4oY21kKSkNCgkJCWtpbmQgPSBMdWFDb21tYW5kSGFuZGxlOjpLaW5kOjpJbnQ7DQoJCWVsc2UgaWYgKGR5bmFtaWNfY2FzdDxGbG9hdENvbW1hbmQqPihjbWQpKQ0KCQkJa2luZCA9IEx1YUNvbW1hbmRIYW5kbGU6OktpbmQ6OkZsb2F0Ow0KCQllbHNlIGlmIChkeW5hbWljX2Nhc3Q8Qm9vbENvbW1hbmQqPihjbWQpKQ0KCQkJa2luZCA9IEx1YUNvbW1hbmRIYW5kbGU6OktpbmQ6OkJvb2w7IC8vIGNvdmVycyBMb29wZWRDb21tYW5kIHRvbw0KCQllbHNlDQoJCQlraW5kID0gTHVhQ29tbWFuZEhhbmRsZTo6S2luZDo6T25lU2hvdDsNCg0KCQlyZXR1cm4gUHVzaENvbW1hbmRIYW5kbGUoc3RhdGUsIGhhc2gsIGtpbmQpOw0KCX0NCg0KCXN0YXRpYyBpbnQgQ21kQWRkTGlzdENvbW1hbmQobHVhX1N0YXRlKiBzdGF0ZSkNCgl7DQoJCWF1dG8mIGlmYWNlICA9IEx1YVNjcmlwdDo6R2V0U2NyaXB0KHN0YXRlKS5HZXRVc2VySW50ZXJmYWNlKCk7DQoJCWF1dG8gbmFtZSAgICA9IENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMSk7DQoJCWF1dG8gbGFiZWwgICA9IENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMik7DQoJCWF1dG8gZGVzYyAgICA9IENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMyk7DQoJCWF1dG8gZW50cmllcyA9IFJlYWRMaXN0RW50cmllcyhzdGF0ZSwgNCk7DQoJCWludCAgZGVmICAgICA9IGx1YV9pc25vbmVvcm5pbChzdGF0ZSwgNSkgPyAwIDogc3RhdGljX2Nhc3Q8aW50PihsdWFMX2NoZWNraW50ZWdlcihzdGF0ZSwgNSkpOw0KCQlpbnQgIG9uX2NoICAgPSBDYXB0dXJlRnVuY3Rpb24oc3RhdGUsIDYsIGZhbHNlKTsNCg0KCQlFbnN1cmVOb3REdXBsaWNhdGUoc3RhdGUsIG5hbWUpOw0KDQoJCWF1dG8gY21kID0gc3RkOjptYWtlX3VuaXF1ZTxMdWFMaXN0Q29tbWFuZD4oJmlmYWNlLCBzdGQ6OnN0cmluZyhuYW1lKSwgc3RkOjpzdHJpbmcobGFiZWwpLCBzdGQ6OnN0cmluZyhkZXNjKSwgc3RkOjptb3ZlKGVudHJpZXMpLCBkZWYsIG9uX2NoKTsNCgkJaWZhY2UuT3duQ29tbWFuZChzdGQ6Om1vdmUoY21kKSk7DQoJCXJldHVybiBQdXNoQ29tbWFuZEhhbmRsZShzdGF0ZSwgSm9hYXQobmFtZSksIEx1YUNvbW1hbmRIYW5kbGU6OktpbmQ6Okxpc3QpOw0KCX0NCg0KCWNsYXNzIENvbW1hbmRNZ3IgOiBMdWFMaWJyYXJ5DQoJew0KCQl1c2luZyBMdWFMaWJyYXJ5OjpMdWFMaWJyYXJ5Ow0KDQoJCXZpcnR1YWwgdm9pZCBSZWdpc3RlcihsdWFfU3RhdGUqIHN0YXRlKSBvdmVycmlkZQ0KCQl7DQoJCQlsdWFfbmV3dGFibGUoc3RhdGUpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIENtZEhhbmRsZURyYXcsICJkcmF3Iik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgQ21kSGFuZGxlR2V0VmFsdWUsICJnZXRfdmFsdWUiKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBDbWRIYW5kbGVTZXRWYWx1ZSwgInNldF92YWx1ZSIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIENtZEhhbmRsZUdldE5hbWUsICJnZXRfbmFtZSIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIENtZEhhbmRsZUdldERlc2MsICJnZXRfZGVzYyIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIENtZEhhbmRsZUNhbGwsICJjYWxsIik7DQoNCgkJCWx1YV9uZXd0YWJsZShzdGF0ZSk7DQoJCQlsdWFfcHVzaHZhbHVlKHN0YXRlLCAtMik7DQoJCQlsdWFfc2V0ZmllbGQoc3RhdGUsIC0yLCAiX19pbmRleCIpOw0KCQkJbHVhX3JlbW92ZShzdGF0ZSwgLTIpOw0KCQkJTWV0YXRhYmxlPEx1YUNvbW1hbmRIYW5kbGU+OjpSZWdpc3RlcihzdGF0ZSk7DQoNCgkJCWx1YV9uZXd0YWJsZShzdGF0ZSk7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgQ21kQWRkQ29tbWFuZCwgImFkZF9jb21tYW5kIik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgQ21kQWRkQm9vbENvbW1hbmQsICJhZGRfYm9vbF9jb21tYW5kIik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgQ21kQWRkTG9vcGVkQ29tbWFuZCwgImFkZF9sb29wZWRfY29tbWFuZCIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIENtZEFkZEludENvbW1hbmQsICJhZGRfaW50X2NvbW1hbmQiKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBDbWRBZGRGbG9hdENvbW1hbmQsICJhZGRfZmxvYXRfY29tbWFuZCIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIENtZEFkZExpc3RDb21tYW5kLCAiYWRkX2xpc3RfY29tbWFuZCIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIENtZEdldENvbW1hbmQsICJnZXRfY29tbWFuZCIpOw0KCQkJbHVhX3NldGdsb2JhbChzdGF0ZSwgImNvbW1hbmRtZ3IiKTsNCgkJfQ0KCX07DQoNCglDb21tYW5kTWdyIF9Db21tYW5kTWdyOw0KfQ0K
+#include "core/backend/FiberPool.hpp"
+#include "core/commands/BoolCommand.hpp"
+#include "core/commands/ColorCommand.hpp"
+#include "core/commands/Commands.hpp"
+#include "core/commands/FloatCommand.hpp"
+#include "core/commands/IntCommand.hpp"
+#include "core/commands/ListCommand.hpp"
+#include "core/commands/StringCommand.hpp"
+#include "core/commands/Vector3Command.hpp"
+#include "game/commands/PlayerCommand.hpp"
+#include "core/scripting/LuaCommands.hpp"
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUserInterface.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "core/util/Joaat.hpp"
+#include "game/frontend/items/Items.hpp"
+#include "LuaCommandHandle.hpp"
+
+namespace YimMenu::Lua
+{
+	static std::optional<int> OptionalInt(lua_State* state, int idx)
+	{
+		if (lua_isnoneornil(state, idx))
+			return std::nullopt;
+		return static_cast<int>(luaL_checkinteger(state, idx));
+	}
+
+	static std::optional<float> OptionalFloat(lua_State* state, int idx)
+	{
+		if (lua_isnoneornil(state, idx))
+			return std::nullopt;
+		return static_cast<float>(luaL_checknumber(state, idx));
+	}
+
+	static void EnsureNotDuplicate(lua_State* state, std::string_view name)
+	{
+		if (Commands::GetCommand(Joaat(name)))
+			luaL_error(state, "command '%s' already exists", std::string(name).c_str());
+	}
+
+	int PushCommandHandle(lua_State* state, joaat_t hash, LuaCommandHandle::Kind kind)
+	{
+		void* data = lua_newuserdata(state, sizeof(LuaCommandHandle));
+		new (data) LuaCommandHandle{hash, kind};
+		lua_rawgeti(state, LUA_REGISTRYINDEX, Metatable<LuaCommandHandle>::Get());
+		lua_setmetatable(state, -2);
+		return 1;
+	}
+
+	static int CmdHandleGetName(lua_State* state)
+	{
+		auto& h   = GetObject<LuaCommandHandle>(state, 1);
+		auto* cmd = Commands::GetCommand(h.hash);
+		if (!cmd)
+		{
+			lua_pushnil(state);
+			return 1;
+		}
+		const auto& name = cmd->GetName();
+		lua_pushlstring(state, name.data(), name.size());
+		return 1;
+	}
+
+	static int CmdHandleGetDesc(lua_State* state)
+	{
+		auto& h   = GetObject<LuaCommandHandle>(state, 1);
+		auto* cmd = Commands::GetCommand(h.hash);
+		if (!cmd)
+		{
+			lua_pushnil(state);
+			return 1;
+		}
+		const auto& desc = cmd->GetDescription();
+		lua_pushlstring(state, desc.data(), desc.size());
+		return 1;
+	}
+
+	static int CmdHandleCall(lua_State* state)
+	{
+		auto& h   = GetObject<LuaCommandHandle>(state, 1);
+		auto* cmd = Commands::GetCommand(h.hash);
+		if (cmd)
+		{
+			FiberPool::Push([cmd] {
+				cmd->Call();
+			});
+		}
+		return 0;
+	}
+
+	static int CmdHandleGetValue(lua_State* state)
+	{
+		auto& h = GetObject<LuaCommandHandle>(state, 1);
+		switch (h.kind)
+		{
+		case LuaCommandHandle::Kind::OneShot:
+			lua_pushnil(state);
+			return 1;
+		case LuaCommandHandle::Kind::Bool:
+			if (auto* c = Commands::GetCommand<BoolCommand>(h.hash))
+				lua_pushboolean(state, c->GetState());
+			else
+				lua_pushnil(state);
+			return 1;
+		case LuaCommandHandle::Kind::Int:
+			if (auto* c = Commands::GetCommand<IntCommand>(h.hash))
+				lua_pushinteger(state, c->GetState());
+			else
+				lua_pushnil(state);
+			return 1;
+		case LuaCommandHandle::Kind::Float:
+			if (auto* c = Commands::GetCommand<FloatCommand>(h.hash))
+				lua_pushnumber(state, c->GetState());
+			else
+				lua_pushnil(state);
+			return 1;
+		case LuaCommandHandle::Kind::List:
+			if (auto* c = Commands::GetCommand<ListCommand>(h.hash))
+				lua_pushinteger(state, c->GetState());
+			else
+				lua_pushnil(state);
+			return 1;
+		}
+		lua_pushnil(state);
+		return 1;
+	}
+
+	static int CmdHandleSetValue(lua_State* state)
+	{
+		auto& h = GetObject<LuaCommandHandle>(state, 1);
+		switch (h.kind)
+		{
+		case LuaCommandHandle::Kind::OneShot:
+			return 0;
+		case LuaCommandHandle::Kind::Bool:
+			if (auto* c = Commands::GetCommand<BoolCommand>(h.hash))
+				c->SetState(CheckBooleanSafe(state, 2));
+			return 0;
+		case LuaCommandHandle::Kind::Int:
+			if (auto* c = Commands::GetCommand<IntCommand>(h.hash))
+				c->SetState(static_cast<int>(luaL_checkinteger(state, 2)));
+			return 0;
+		case LuaCommandHandle::Kind::Float:
+			if (auto* c = Commands::GetCommand<FloatCommand>(h.hash))
+				c->SetState(static_cast<float>(luaL_checknumber(state, 2)));
+			return 0;
+		case LuaCommandHandle::Kind::List:
+			if (auto* c = Commands::GetCommand<ListCommand>(h.hash))
+				c->SetState(static_cast<int>(luaL_checkinteger(state, 2)));
+			return 0;
+		}
+		return 0;
+	}
+
+	static int CmdHandleDraw(lua_State* state)
+	{
+		auto& h = GetObject<LuaCommandHandle>(state, 1);
+		switch (h.kind)
+		{
+		case LuaCommandHandle::Kind::OneShot:
+			CommandItem(h.hash).Draw();
+			break;
+		case LuaCommandHandle::Kind::Bool:
+			BoolCommandItem(h.hash).Draw();
+			break;
+		case LuaCommandHandle::Kind::Int:
+			IntCommandItem(h.hash).Draw();
+			break;
+		case LuaCommandHandle::Kind::Float:
+			FloatCommandItem(h.hash).Draw();
+			break;
+		case LuaCommandHandle::Kind::List:
+			ListCommandItem(h.hash).Draw();
+			break;
+		}
+		return 0;
+	}
+
+	static int CmdAddCommand(lua_State* state)
+	{
+		auto& iface = LuaScript::GetScript(state).GetUserInterface();
+		auto name   = CheckStringSafe(state, 1);
+		auto label  = CheckStringSafe(state, 2);
+		auto desc   = CheckStringSafe(state, 3);
+		int  on_call = CaptureFunction(state, 4, true);
+
+		if (Commands::GetCommand(Joaat(name)))
+		{
+			luaL_unref(state, LUA_REGISTRYINDEX, on_call);
+			luaL_error(state, "command '%s' already exists", std::string(name).c_str());
+		}
+
+		auto cmd = std::make_unique<LuaCommand>(&iface, std::string(name), std::string(label), std::string(desc), on_call);
+		iface.OwnCommand(std::move(cmd));
+		return PushCommandHandle(state, Joaat(name), LuaCommandHandle::Kind::OneShot);
+	}
+
+	static int CmdAddBoolCommand(lua_State* state)
+	{
+		auto& iface = LuaScript::GetScript(state).GetUserInterface();
+		auto name   = CheckStringSafe(state, 1);
+		auto label  = CheckStringSafe(state, 2);
+		auto desc   = CheckStringSafe(state, 3);
+		bool def    = lua_isnoneornil(state, 4) ? false : CheckBooleanSafe(state, 4);
+		int  on_en  = CaptureFunction(state, 5, false);
+		int  on_di  = CaptureFunction(state, 6, false);
+
+		EnsureNotDuplicate(state, name);
+
+		auto cmd = std::make_unique<LuaBoolCommand>(&iface, std::string(name), std::string(label), std::string(desc), def, on_en, on_di);
+		iface.OwnCommand(std::move(cmd));
+		return PushCommandHandle(state, Joaat(name), LuaCommandHandle::Kind::Bool);
+	}
+
+	static int CmdAddLoopedCommand(lua_State* state)
+	{
+		auto& iface = LuaScript::GetScript(state).GetUserInterface();
+		auto name   = CheckStringSafe(state, 1);
+		auto label  = CheckStringSafe(state, 2);
+		auto desc   = CheckStringSafe(state, 3);
+		int  tick   = CaptureFunction(state, 4, true);
+		int  on_en  = CaptureFunction(state, 5, false);
+		int  on_di  = CaptureFunction(state, 6, false);
+
+		EnsureNotDuplicate(state, name);
+
+		auto cmd = std::make_unique<LuaLoopedCommand>(&iface, std::string(name), std::string(label), std::string(desc), tick, on_en, on_di);
+		iface.OwnCommand(std::move(cmd));
+		return PushCommandHandle(state, Joaat(name), LuaCommandHandle::Kind::Bool);
+	}
+
+	static int CmdAddIntCommand(lua_State* state)
+	{
+		auto& iface = LuaScript::GetScript(state).GetUserInterface();
+		auto name   = CheckStringSafe(state, 1);
+		auto label  = CheckStringSafe(state, 2);
+		auto desc   = CheckStringSafe(state, 3);
+		auto vmin   = OptionalInt(state, 4);
+		auto vmax   = OptionalInt(state, 5);
+		int  def    = lua_isnoneornil(state, 6) ? 0 : static_cast<int>(luaL_checkinteger(state, 6));
+		int  on_ch  = CaptureFunction(state, 7, false);
+
+		EnsureNotDuplicate(state, name);
+
+		auto cmd = std::make_unique<LuaIntCommand>(&iface, std::string(name), std::string(label), std::string(desc), vmin, vmax, def, on_ch);
+		iface.OwnCommand(std::move(cmd));
+		return PushCommandHandle(state, Joaat(name), LuaCommandHandle::Kind::Int);
+	}
+
+	static int CmdAddFloatCommand(lua_State* state)
+	{
+		auto& iface = LuaScript::GetScript(state).GetUserInterface();
+		auto name   = CheckStringSafe(state, 1);
+		auto label  = CheckStringSafe(state, 2);
+		auto desc   = CheckStringSafe(state, 3);
+		auto vmin   = OptionalFloat(state, 4);
+		auto vmax   = OptionalFloat(state, 5);
+		float def   = lua_isnoneornil(state, 6) ? 0.0f : static_cast<float>(luaL_checknumber(state, 6));
+		int   on_ch = CaptureFunction(state, 7, false);
+
+		EnsureNotDuplicate(state, name);
+
+		auto cmd = std::make_unique<LuaFloatCommand>(&iface, std::string(name), std::string(label), std::string(desc), vmin, vmax, def, on_ch);
+		iface.OwnCommand(std::move(cmd));
+		return PushCommandHandle(state, Joaat(name), LuaCommandHandle::Kind::Float);
+	}
+
+	static std::vector<std::pair<int, std::string>> ReadListEntries(lua_State* state, int idx)
+	{
+		luaL_checktype(state, idx, LUA_TTABLE);
+
+		std::vector<std::pair<int, std::string>> out;
+
+		for (lua_Integer i = 1;; ++i)
+		{
+			lua_rawgeti(state, idx, i);
+			if (lua_isnil(state, -1))
+			{
+				lua_pop(state, 1);
+				break;
+			}
+			if (lua_type(state, -1) != LUA_TTABLE)
+			{
+				lua_pop(state, 1);
+				luaL_error(state, "list entry #%d must be a { key, label } table", static_cast<int>(i));
+			}
+
+			lua_rawgeti(state, -1, 1);
+			int key = static_cast<int>(luaL_checkinteger(state, -1));
+			lua_pop(state, 1);
+
+			lua_rawgeti(state, -1, 2);
+			std::size_t len   = 0;
+			const char* label = luaL_checklstring(state, -1, &len);
+			out.emplace_back(key, std::string(label, len));
+
+			lua_pop(state, 2);
+		}
+
+		return out;
+	}
+
+	static int CmdGetCommand(lua_State* state)
+	{
+		auto hash = GetHashArgument(state, 1);
+		auto* cmd = Commands::GetCommand(hash);
+		if (!cmd)
+		{
+			lua_pushnil(state);
+			return 1;
+		}
+		
+		if (dynamic_cast<PlayerCommand*>(cmd) || dynamic_cast<ColorCommand*>(cmd)
+		    || dynamic_cast<StringCommand*>(cmd) || dynamic_cast<Vector3Command*>(cmd))
+		{
+			lua_pushnil(state);
+			return 1;
+		}
+
+		LuaCommandHandle::Kind kind;
+		if (dynamic_cast<ListCommand*>(cmd))
+			kind = LuaCommandHandle::Kind::List;
+		else if (dynamic_cast<IntCommand*>(cmd))
+			kind = LuaCommandHandle::Kind::Int;
+		else if (dynamic_cast<FloatCommand*>(cmd))
+			kind = LuaCommandHandle::Kind::Float;
+		else if (dynamic_cast<BoolCommand*>(cmd))
+			kind = LuaCommandHandle::Kind::Bool; // covers LoopedCommand too
+		else
+			kind = LuaCommandHandle::Kind::OneShot;
+
+		return PushCommandHandle(state, hash, kind);
+	}
+
+	static int CmdAddListCommand(lua_State* state)
+	{
+		auto& iface  = LuaScript::GetScript(state).GetUserInterface();
+		auto name    = CheckStringSafe(state, 1);
+		auto label   = CheckStringSafe(state, 2);
+		auto desc    = CheckStringSafe(state, 3);
+		auto entries = ReadListEntries(state, 4);
+		int  def     = lua_isnoneornil(state, 5) ? 0 : static_cast<int>(luaL_checkinteger(state, 5));
+		int  on_ch   = CaptureFunction(state, 6, false);
+
+		EnsureNotDuplicate(state, name);
+
+		auto cmd = std::make_unique<LuaListCommand>(&iface, std::string(name), std::string(label), std::string(desc), std::move(entries), def, on_ch);
+		iface.OwnCommand(std::move(cmd));
+		return PushCommandHandle(state, Joaat(name), LuaCommandHandle::Kind::List);
+	}
+
+	class CommandMgr : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+
+		virtual void Register(lua_State* state) override
+		{
+			lua_newtable(state);
+			SetFunction(state, CmdHandleDraw, "draw");
+			SetFunction(state, CmdHandleGetValue, "get_value");
+			SetFunction(state, CmdHandleSetValue, "set_value");
+			SetFunction(state, CmdHandleGetName, "get_name");
+			SetFunction(state, CmdHandleGetDesc, "get_desc");
+			SetFunction(state, CmdHandleCall, "call");
+
+			lua_newtable(state);
+			lua_pushvalue(state, -2);
+			lua_setfield(state, -2, "__index");
+			lua_remove(state, -2);
+			Metatable<LuaCommandHandle>::Register(state);
+
+			lua_newtable(state);
+			SetFunction(state, CmdAddCommand, "add_command");
+			SetFunction(state, CmdAddBoolCommand, "add_bool_command");
+			SetFunction(state, CmdAddLoopedCommand, "add_looped_command");
+			SetFunction(state, CmdAddIntCommand, "add_int_command");
+			SetFunction(state, CmdAddFloatCommand, "add_float_command");
+			SetFunction(state, CmdAddListCommand, "add_list_command");
+			SetFunction(state, CmdGetCommand, "get_command");
+			lua_setglobal(state, "commandmgr");
+		}
+	};
+
+	CommandMgr _CommandMgr;
+}

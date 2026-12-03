@@ -1,1 +1,24 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9Qb29scy5ocHAiCiNpbmNsdWRlIDxnYW1lL2d0YS9OYXRpdmVzLmhwcD4KCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBEaXNhYmxlQ3JpdGljYWxIaXRzIDogcHVibGljIExvb3BlZENvbW1hbmQKCXsKCQl1c2luZyBMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kOwoJCXZpcnR1YWwgdm9pZCBPblRpY2soKSBvdmVycmlkZQoJCXsKCQkJUEVEOjpTRVRfUEVEX1NVRkZFUlNfQ1JJVElDQUxfSElUUyhTZWxmOjpHZXRQZWQoKS5HZXRIYW5kbGUoKSwgRkFMU0UpOwoJCX0KCgkJdmlydHVhbCB2b2lkIE9uRGlzYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlQRUQ6OlNFVF9QRURfU1VGRkVSU19DUklUSUNBTF9ISVRTKFNlbGY6OkdldFBlZCgpLkdldEhhbmRsZSgpLCBUUlVFKTsKCQl9Cgl9OwoKCXN0YXRpYyBEaXNhYmxlQ3JpdGljYWxIaXRzIF9EaXNhYmxlQ3JpdGljYWxIaXRzeyJkaXNhYmxlY3JpdGljYWxoaXRzIiwgIuWFs+mXreaatOWHuyIsICLpgb/lhY3kvaDlj5fliLDmmrTlh7sifTsKCn0=
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Pools.hpp"
+#include <game/gta/Natives.hpp>
+
+namespace YimMenu::Features
+{
+	class DisableCriticalHits : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+		virtual void OnTick() override
+		{
+			PED::SET_PED_SUFFERS_CRITICAL_HITS(Self::GetPed().GetHandle(), FALSE);
+		}
+
+		virtual void OnDisable() override
+		{
+			PED::SET_PED_SUFFERS_CRITICAL_HITS(Self::GetPed().GetHandle(), TRUE);
+		}
+	};
+
+	static DisableCriticalHits _DisableCriticalHits{"disablecriticalhits", "关闭暴击", "避免你受到暴击"};
+
+}

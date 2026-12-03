@@ -1,1 +1,203 @@
-I2luY2x1ZGUgImNvcmUvZmlsZW1nci9GaWxlTWdyLmhwcCINCiNpbmNsdWRlICJjb3JlL3NjcmlwdGluZy9MdWFMaWJyYXJ5LmhwcCINCiNpbmNsdWRlICJjb3JlL3NjcmlwdGluZy9MdWFTY3JpcHQuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVV0aWxzLmhwcCINCg0KI3VuZGVmIERlbGV0ZUZpbGUNCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okx1YQ0Kew0KCW5hbWVzcGFjZSBmcyA9IHN0ZDo6ZmlsZXN5c3RlbTsNCg0KCXN0YXRpYyBjb25zdCBmczo6cGF0aCYgU2NyaXB0c1Jvb3QoKQ0KCXsNCgkJc3RhdGljIGNvbnN0IGZzOjpwYXRoIHJvb3QgPSBbXSB7DQoJCQlzdGQ6OmVycm9yX2NvZGUgZWM7DQoJCQlhdXRvIHAgPSBmczo6d2Vha2x5X2Nhbm9uaWNhbChZaW1NZW51OjpGaWxlTWdyOjpHZXRQcm9qZWN0Rm9sZGVyKCIuL3NjcmlwdHMiKS5QYXRoKCksIGVjKTsNCgkJCXJldHVybiBlYyA/IFlpbU1lbnU6OkZpbGVNZ3I6OkdldFByb2plY3RGb2xkZXIoIi4vc2NyaXB0cyIpLlBhdGgoKSA6IHA7DQoJCX0oKTsNCgkJcmV0dXJuIHJvb3Q7DQoJfQ0KDQoJc3RhdGljIGJvb2wgUmVzb2x2ZUluU2FuZGJveChzdGQ6OnN0cmluZ192aWV3IGlucHV0LCBmczo6cGF0aCYgb3V0KQ0KCXsNCgkJaWYgKGlucHV0LmVtcHR5KCkgfHwgaW5wdXQuZmluZCgnXDAnKSAhPSBzdGQ6OnN0cmluZ192aWV3OjpucG9zIHx8IGlucHV0LmZpbmQoJzonKSAhPSBzdGQ6OnN0cmluZ192aWV3OjpucG9zKQ0KCQkJcmV0dXJuIGZhbHNlOw0KDQoJCWZzOjpwYXRoIHAoc3RkOjpzdHJpbmd7aW5wdXR9KTsNCgkJaWYgKHAuaGFzX3Jvb3RfcGF0aCgpKQ0KCQkJcmV0dXJuIGZhbHNlOw0KCQlzdGQ6OmVycm9yX2NvZGUgZWM7DQoJCWF1dG8gY2Fub24gPSBmczo6d2Vha2x5X2Nhbm9uaWNhbChTY3JpcHRzUm9vdCgpIC8gcCwgZWMpOw0KCQlpZiAoZWMpDQoJCQlyZXR1cm4gZmFsc2U7DQoNCgkJYXV0byByZWwgPSBjYW5vbi5sZXhpY2FsbHlfcmVsYXRpdmUoU2NyaXB0c1Jvb3QoKSk7DQoJCWlmIChyZWwuZW1wdHkoKSB8fCByZWwuaGFzX3Jvb3RfcGF0aCgpIHx8ICpyZWwuYmVnaW4oKSA9PSAiLi4iKQ0KCQkJcmV0dXJuIGZhbHNlOw0KDQoJCW91dCA9IGNhbm9uOw0KCQlyZXR1cm4gdHJ1ZTsNCgl9DQoNCglzdGF0aWMgZnM6OnBhdGggQ2hlY2tTYW5kYm94ZWRQYXRoKGx1YV9TdGF0ZSogc3RhdGUsIGludCBpZHgpDQoJew0KCQlzdGQ6OnNpemVfdCBsZW5ndGggPSAwOw0KCQlhdXRvIHJhdyA9IENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgaWR4LCAmbGVuZ3RoKTsNCgkJZnM6OnBhdGggb3V0Ow0KCQlpZiAoIVJlc29sdmVJblNhbmRib3goc3RkOjpzdHJpbmdfdmlldyhyYXcsIGxlbmd0aCksIG91dCkpDQoJCXsNCgkJCWx1YUxfYXJnZXJyb3Ioc3RhdGUsIGlkeCwgImV4cGVjdGVkIGEgcmVsYXRpdmUgcGF0aCBpbnNpZGUgdGhlIHNjcmlwdHMgZGlyZWN0b3J5Iik7DQoJCQlyZXR1cm4ge307DQoJCX0NCgkJcmV0dXJuIG91dDsNCgl9DQoNCgljbGFzcyBGaWxlTWdyIDogTHVhTGlicmFyeQ0KCXsNCgkJdXNpbmcgTHVhTGlicmFyeTo6THVhTGlicmFyeTsNCg0KCQlzdGF0aWMgaW50IENyZWF0ZURpcihsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlhdXRvIHBhdGggPSBDaGVja1NhbmRib3hlZFBhdGgoc3RhdGUsIDEpOw0KCQkJc3RkOjplcnJvcl9jb2RlIGVjOw0KCQkJZnM6OmNyZWF0ZV9kaXJlY3RvcmllcyhwYXRoLCBlYyk7DQoJCQlsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIGZzOjppc19kaXJlY3RvcnkocGF0aCwgZWMpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBEZWxldGVGaWxlKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8gcGF0aCA9IENoZWNrU2FuZGJveGVkUGF0aChzdGF0ZSwgMSk7DQoJCQlpZiAocGF0aCA9PSBTY3JpcHRzUm9vdCgpKQ0KCQkJCXJldHVybiAwOw0KCQkJc3RkOjplcnJvcl9jb2RlIGVjOw0KCQkJZnM6OnJlbW92ZShwYXRoLCBlYyk7DQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgUmVuYW1lRmlsZShsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlhdXRvIHNvdXJjZSA9IENoZWNrU2FuZGJveGVkUGF0aChzdGF0ZSwgMSk7DQoJCQlhdXRvIGRlc3RpbmF0aW9uID0gQ2hlY2tTYW5kYm94ZWRQYXRoKHN0YXRlLCAyKTsNCgkJCXN0ZDo6ZXJyb3JfY29kZSBlYzsNCgkJCWJvb2wgc3VjY2VzcyA9IGZzOjppc19yZWd1bGFyX2ZpbGUoc291cmNlLCBlYykgJiYgIWVjOw0KCQkJaWYgKHN1Y2Nlc3MgJiYgc291cmNlICE9IGRlc3RpbmF0aW9uKQ0KCQkJCXN1Y2Nlc3MgPSBNb3ZlRmlsZVcoc291cmNlLmNfc3RyKCksIGRlc3RpbmF0aW9uLmNfc3RyKCkpICE9IEZBTFNFOw0KCQkJbHVhX3B1c2hib29sZWFuKHN0YXRlLCBzdWNjZXNzKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBEb2VzRmlsZUV4aXN0KGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8gcGF0aCA9IENoZWNrU2FuZGJveGVkUGF0aChzdGF0ZSwgMSk7DQoJCQlzdGQ6OmVycm9yX2NvZGUgZWM7DQoJCQlsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIGZzOjpleGlzdHMocGF0aCwgZWMpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBGaW5kRmlsZXMobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJYXV0byBwYXRoICAgICAgPSBDaGVja1NhbmRib3hlZFBhdGgoc3RhdGUsIDEpOw0KCQkJYXV0byBleHRfcmF3ICAgPSBzdGQ6OnN0cmluZ3tDaGVja1N0cmluZ1NhZmUoc3RhdGUsIDIpfTsNCgkJCWJvb2wgcmVjdXJzaXZlID0gbHVhX2lzbm9uZW9ybmlsKHN0YXRlLCAzKSA/IGZhbHNlIDogQ2hlY2tCb29sZWFuU2FmZShzdGF0ZSwgMyk7DQoNCgkJCXN0ZDo6c3RyaW5nIGV4dDsNCgkJCWlmICghZXh0X3Jhdy5lbXB0eSgpKQ0KCQkJCWV4dCA9IGV4dF9yYXcuZnJvbnQoKSA9PSAnLicgPyBleHRfcmF3IDogIi4iICsgZXh0X3JhdzsNCg0KCQkJbHVhX25ld3RhYmxlKHN0YXRlKTsNCgkJCXN0ZDo6ZXJyb3JfY29kZSBlYzsNCgkJCWlmICghZnM6OmlzX2RpcmVjdG9yeShwYXRoLCBlYykpDQoJCQkJcmV0dXJuIDE7DQoNCgkJCWludCBpZHggPSAxOw0KCQkJYXV0byBlbWl0ID0gWyZdKGNvbnN0IGZzOjpkaXJlY3RvcnlfZW50cnkmIGVudHJ5KSB7DQoJCQkJaWYgKCFlbnRyeS5pc19yZWd1bGFyX2ZpbGUoZWMpKQ0KCQkJCQlyZXR1cm47DQoJCQkJaWYgKCFleHQuZW1wdHkoKSAmJiBlbnRyeS5wYXRoKCkuZXh0ZW5zaW9uKCkgIT0gZXh0KQ0KCQkJCQlyZXR1cm47DQoJCQkJYXV0byByZWxhdGl2ZSA9IGVudHJ5LnBhdGgoKS5sZXhpY2FsbHlfcmVsYXRpdmUoU2NyaXB0c1Jvb3QoKSkuZ2VuZXJpY19zdHJpbmcoKTsNCgkJCQlmczo6cGF0aCByZXNvbHZlZDsNCgkJCQlpZiAoIVJlc29sdmVJblNhbmRib3gocmVsYXRpdmUsIHJlc29sdmVkKSkNCgkJCQkJcmV0dXJuOw0KCQkJCWx1YV9wdXNobHN0cmluZyhzdGF0ZSwgcmVsYXRpdmUuZGF0YSgpLCByZWxhdGl2ZS5zaXplKCkpOw0KCQkJCWx1YV9yYXdzZXRpKHN0YXRlLCAtMiwgaWR4KyspOw0KCQkJfTsNCg0KCQkJaWYgKHJlY3Vyc2l2ZSkNCgkJCXsNCgkJCQlmb3IgKGZzOjpyZWN1cnNpdmVfZGlyZWN0b3J5X2l0ZXJhdG9yIGVudHJ5KHBhdGgsIGZzOjpkaXJlY3Rvcnlfb3B0aW9uczo6c2tpcF9wZXJtaXNzaW9uX2RlbmllZCwgZWMpLCBlbmQ7IGVudHJ5ICE9IGVuZDsgZW50cnkuaW5jcmVtZW50KGVjKSkNCgkJCQl7DQoJCQkJCWlmIChlbnRyeS0+aXNfZGlyZWN0b3J5KGVjKSkNCgkJCQkJew0KCQkJCQkJYXV0byBkaXJlY3RvcnkgPSBmczo6Y2Fub25pY2FsKGVudHJ5LT5wYXRoKCksIGVjKTsNCgkJCQkJCWlmIChlYyB8fCBkaXJlY3RvcnkgIT0gZW50cnktPnBhdGgoKSkNCgkJCQkJCQllbnRyeS5kaXNhYmxlX3JlY3Vyc2lvbl9wZW5kaW5nKCk7DQoJCQkJCX0NCgkJCQkJZWxzZQ0KCQkJCQl7DQoJCQkJCQllbWl0KCplbnRyeSk7DQoJCQkJCX0NCgkJCQl9DQoJCQl9DQoJCQllbHNlDQoJCQkJZm9yIChmczo6ZGlyZWN0b3J5X2l0ZXJhdG9yIGVudHJ5KHBhdGgsIGZzOjpkaXJlY3Rvcnlfb3B0aW9uczo6c2tpcF9wZXJtaXNzaW9uX2RlbmllZCwgZWMpLCBlbmQ7IGVudHJ5ICE9IGVuZDsgZW50cnkuaW5jcmVtZW50KGVjKSkNCgkJCQkJZW1pdCgqZW50cnkpOw0KDQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgUmVhZEZpbGVDb250ZW50KGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8gcGF0aCA9IENoZWNrU2FuZGJveGVkUGF0aChzdGF0ZSwgMSk7DQoNCgkJCXN0ZDo6aWZzdHJlYW0gaW4ocGF0aCwgc3RkOjppb3M6OmJpbmFyeSk7DQoJCQlpZiAoIWluLmlzX29wZW4oKSkNCgkJCXsNCgkJCQlsdWFfcHVzaGxzdHJpbmcoc3RhdGUsICIiLCAwKTsNCgkJCQlyZXR1cm4gMTsNCgkJCX0NCg0KCQkJc3RkOjpzdHJpbmcgY29udGVudCgoc3RkOjppc3RyZWFtYnVmX2l0ZXJhdG9yPGNoYXI+KGluKSksIHN0ZDo6aXN0cmVhbWJ1Zl9pdGVyYXRvcjxjaGFyPigpKTsNCgkJCWx1YV9wdXNobHN0cmluZyhzdGF0ZSwgY29udGVudC5kYXRhKCksIGNvbnRlbnQuc2l6ZSgpKTsNCgkJCXJldHVybiAxOw0KCQl9DQoNCgkJc3RhdGljIGludCBXcml0ZUZpbGVDb250ZW50KGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8gcGF0aCA9IENoZWNrU2FuZGJveGVkUGF0aChzdGF0ZSwgMSk7DQoNCgkJCXN0ZDo6c2l6ZV90IGxlbiA9IDA7DQoJCQlhdXRvIGJvZHkgICAgICAgPSBDaGVja1N0cmluZ1NhZmUoc3RhdGUsIDIsICZsZW4pOw0KCQkJYm9vbCBhcHBlbmQgICAgID0gbHVhX2lzbm9uZW9ybmlsKHN0YXRlLCAzKSA/IGZhbHNlIDogQ2hlY2tCb29sZWFuU2FmZShzdGF0ZSwgMyk7DQoNCgkJCWF1dG8gbW9kZSA9IHN0ZDo6aW9zOjpiaW5hcnkgfCAoYXBwZW5kID8gc3RkOjppb3M6OmFwcCA6IHN0ZDo6aW9zOjp0cnVuYyk7DQoJCQlzdGQ6Om9mc3RyZWFtIG91dChwYXRoLCBtb2RlKTsNCgkJCWlmICghb3V0LmlzX29wZW4oKSkNCgkJCXsNCgkJCQlsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIGZhbHNlKTsNCgkJCQlyZXR1cm4gMTsNCgkJCX0NCg0KCQkJb3V0LndyaXRlKGJvZHksIHN0YXRpY19jYXN0PHN0ZDo6c3RyZWFtc2l6ZT4obGVuKSk7DQoJCQlsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIHN0YXRpY19jYXN0PGJvb2w+KG91dCkpOw0KCQkJcmV0dXJuIDE7DQoJCX0NCg0KCQl2aXJ0dWFsIHZvaWQgUmVnaXN0ZXIobHVhX1N0YXRlKiBzdGF0ZSkgb3ZlcnJpZGUNCgkJew0KCQkJbHVhX25ld3RhYmxlKHN0YXRlKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBDcmVhdGVEaXIsICJDcmVhdGVEaXIiKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBEZWxldGVGaWxlLCAiRGVsZXRlRmlsZSIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFJlbmFtZUZpbGUsICJSZW5hbWVGaWxlIik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgRG9lc0ZpbGVFeGlzdCwgIkRvZXNGaWxlRXhpc3QiKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBGaW5kRmlsZXMsICJGaW5kRmlsZXMiKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBSZWFkRmlsZUNvbnRlbnQsICJSZWFkRmlsZUNvbnRlbnQiKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBXcml0ZUZpbGVDb250ZW50LCAiV3JpdGVGaWxlQ29udGVudCIpOw0KCQkJbHVhX3NldGdsb2JhbChzdGF0ZSwgIkZpbGVNZ3IiKTsNCgkJfQ0KCX07DQoNCglGaWxlTWdyIF9GaWxlTWdyOw0KfQ0K
+#include "core/filemgr/FileMgr.hpp"
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+
+#undef DeleteFile
+
+namespace YimMenu::Lua
+{
+	namespace fs = std::filesystem;
+
+	static const fs::path& ScriptsRoot()
+	{
+		static const fs::path root = [] {
+			std::error_code ec;
+			auto p = fs::weakly_canonical(YimMenu::FileMgr::GetProjectFolder("./scripts").Path(), ec);
+			return ec ? YimMenu::FileMgr::GetProjectFolder("./scripts").Path() : p;
+		}();
+		return root;
+	}
+
+	static bool ResolveInSandbox(std::string_view input, fs::path& out)
+	{
+		if (input.empty() || input.find('\0') != std::string_view::npos || input.find(':') != std::string_view::npos)
+			return false;
+
+		fs::path p(std::string{input});
+		if (p.has_root_path())
+			return false;
+		std::error_code ec;
+		auto canon = fs::weakly_canonical(ScriptsRoot() / p, ec);
+		if (ec)
+			return false;
+
+		auto rel = canon.lexically_relative(ScriptsRoot());
+		if (rel.empty() || rel.has_root_path() || *rel.begin() == "..")
+			return false;
+
+		out = canon;
+		return true;
+	}
+
+	static fs::path CheckSandboxedPath(lua_State* state, int idx)
+	{
+		std::size_t length = 0;
+		auto raw = CheckStringSafe(state, idx, &length);
+		fs::path out;
+		if (!ResolveInSandbox(std::string_view(raw, length), out))
+		{
+			luaL_argerror(state, idx, "expected a relative path inside the scripts directory");
+			return {};
+		}
+		return out;
+	}
+
+	class FileMgr : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+
+		static int CreateDir(lua_State* state)
+		{
+			auto path = CheckSandboxedPath(state, 1);
+			std::error_code ec;
+			fs::create_directories(path, ec);
+			lua_pushboolean(state, fs::is_directory(path, ec));
+			return 1;
+		}
+
+		static int DeleteFile(lua_State* state)
+		{
+			auto path = CheckSandboxedPath(state, 1);
+			if (path == ScriptsRoot())
+				return 0;
+			std::error_code ec;
+			fs::remove(path, ec);
+			return 0;
+		}
+
+		static int RenameFile(lua_State* state)
+		{
+			auto source = CheckSandboxedPath(state, 1);
+			auto destination = CheckSandboxedPath(state, 2);
+			std::error_code ec;
+			bool success = fs::is_regular_file(source, ec) && !ec;
+			if (success && source != destination)
+				success = MoveFileW(source.c_str(), destination.c_str()) != FALSE;
+			lua_pushboolean(state, success);
+			return 1;
+		}
+
+		static int DoesFileExist(lua_State* state)
+		{
+			auto path = CheckSandboxedPath(state, 1);
+			std::error_code ec;
+			lua_pushboolean(state, fs::exists(path, ec));
+			return 1;
+		}
+
+		static int FindFiles(lua_State* state)
+		{
+			auto path      = CheckSandboxedPath(state, 1);
+			auto ext_raw   = std::string{CheckStringSafe(state, 2)};
+			bool recursive = lua_isnoneornil(state, 3) ? false : CheckBooleanSafe(state, 3);
+
+			std::string ext;
+			if (!ext_raw.empty())
+				ext = ext_raw.front() == '.' ? ext_raw : "." + ext_raw;
+
+			lua_newtable(state);
+			std::error_code ec;
+			if (!fs::is_directory(path, ec))
+				return 1;
+
+			int idx = 1;
+			auto emit = [&](const fs::directory_entry& entry) {
+				if (!entry.is_regular_file(ec))
+					return;
+				if (!ext.empty() && entry.path().extension() != ext)
+					return;
+				auto relative = entry.path().lexically_relative(ScriptsRoot()).generic_string();
+				fs::path resolved;
+				if (!ResolveInSandbox(relative, resolved))
+					return;
+				lua_pushlstring(state, relative.data(), relative.size());
+				lua_rawseti(state, -2, idx++);
+			};
+
+			if (recursive)
+			{
+				for (fs::recursive_directory_iterator entry(path, fs::directory_options::skip_permission_denied, ec), end; entry != end; entry.increment(ec))
+				{
+					if (entry->is_directory(ec))
+					{
+						auto directory = fs::canonical(entry->path(), ec);
+						if (ec || directory != entry->path())
+							entry.disable_recursion_pending();
+					}
+					else
+					{
+						emit(*entry);
+					}
+				}
+			}
+			else
+				for (fs::directory_iterator entry(path, fs::directory_options::skip_permission_denied, ec), end; entry != end; entry.increment(ec))
+					emit(*entry);
+
+			return 1;
+		}
+
+		static int ReadFileContent(lua_State* state)
+		{
+			auto path = CheckSandboxedPath(state, 1);
+
+			std::ifstream in(path, std::ios::binary);
+			if (!in.is_open())
+			{
+				lua_pushlstring(state, "", 0);
+				return 1;
+			}
+
+			std::string content((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
+			lua_pushlstring(state, content.data(), content.size());
+			return 1;
+		}
+
+		static int WriteFileContent(lua_State* state)
+		{
+			auto path = CheckSandboxedPath(state, 1);
+
+			std::size_t len = 0;
+			auto body       = CheckStringSafe(state, 2, &len);
+			bool append     = lua_isnoneornil(state, 3) ? false : CheckBooleanSafe(state, 3);
+
+			auto mode = std::ios::binary | (append ? std::ios::app : std::ios::trunc);
+			std::ofstream out(path, mode);
+			if (!out.is_open())
+			{
+				lua_pushboolean(state, false);
+				return 1;
+			}
+
+			out.write(body, static_cast<std::streamsize>(len));
+			lua_pushboolean(state, static_cast<bool>(out));
+			return 1;
+		}
+
+		virtual void Register(lua_State* state) override
+		{
+			lua_newtable(state);
+			SetFunction(state, CreateDir, "CreateDir");
+			SetFunction(state, DeleteFile, "DeleteFile");
+			SetFunction(state, RenameFile, "RenameFile");
+			SetFunction(state, DoesFileExist, "DoesFileExist");
+			SetFunction(state, FindFiles, "FindFiles");
+			SetFunction(state, ReadFileContent, "ReadFileContent");
+			SetFunction(state, WriteFileContent, "WriteFileContent");
+			lua_setglobal(state, "FileMgr");
+		}
+	};
+
+	FileMgr _FileMgr;
+}

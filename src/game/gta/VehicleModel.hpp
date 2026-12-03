@@ -1,1 +1,14 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L3R5cGVzLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgljbGFzcyBWZWhpY2xlTW9kZWwNCgl7DQoJcHVibGljOg0KCQlzdGF0aWMgYm9vbCBDaGVja01vZEJsYWNrbGlzdChIYXNoIG1vZGVsLCBpbnQgbW9kX3Nsb3QsIGludCBtb2QpOw0KCQlzdGF0aWMgY29uc3QgY2hhciogR2V0TW9kU2xvdE5hbWUoSGFzaCBtb2RlbCwgaW50IHZlaGljbGUsIGludCBtb2Rfc2xvdCk7DQoJCXN0YXRpYyBzdGQ6OnN0cmluZyBHZXRNb2ROYW1lKEhhc2ggbW9kZWwsIGludCB2ZWhpY2xlLCBpbnQgbW9kX3Nsb3QsIGludCBtb2QsIGludCBtb2RfY291bnQpOw0KCQlzdGF0aWMgYm9vbCBJc0Jlbm55cyhpbnQgdmVoKTsNCgl9Ow0KfQ0K
+#pragma once
+#include "types/script/types.hpp"
+
+namespace YimMenu
+{
+	class VehicleModel
+	{
+	public:
+		static bool CheckModBlacklist(Hash model, int mod_slot, int mod);
+		static const char* GetModSlotName(Hash model, int vehicle, int mod_slot);
+		static std::string GetModName(Hash model, int vehicle, int mod_slot, int mod, int mod_count);
+		static bool IsBennys(int veh);
+	};
+}

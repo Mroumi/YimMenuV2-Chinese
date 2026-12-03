@@ -1,1 +1,45 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAibmV0QWRkcmVzcy5ocHAiDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3MgbmV0RXZlbnQNCgl7DQoJcHVibGljOg0KCQllbnVtIGNsYXNzIFR5cGUNCgkJew0KCQkJQ29ubmVjdGlvblJlcXVlc3RlZCA9IDAsIC8vIHNlZW1zIHRvIGJlIGlkZW50aWNhbCB0byByYWdlOjpuZXRDb25uZWN0aW9uOjpJbkZyYW1lDQoJCQlDb25uZWN0aW9uRXJyb3IgPSAyLA0KCQkJQ29ubmVjdGlvbkNsb3NlZCA9IDMsDQoJCQlGcmFtZVJlY2VpdmVkID0gNCwgLy8gcmFnZTo6bmV0Q29ubmVjdGlvbjo6SW5GcmFtZQ0KCQkJQmFuZHdpZHRoRXhjZWVkZWQgPSA2LA0KCQkJT3V0T2ZNZW1vcnkgPSA3DQoJCX07DQoNCgkJdmlydHVhbCB+bmV0RXZlbnQoKSA9IGRlZmF1bHQ7DQoNCgkJdmlydHVhbCB2b2lkIERlc3Ryb3koKSA9IDA7DQoJCXZpcnR1YWwgVHlwZSBHZXRFdmVudFR5cGUoKSA9IDA7DQoJCXZpcnR1YWwgdWludDMyX3QgXzB4MTgoKSA9IDA7DQoNCgkJc3RkOjp1aW50MzJfdCBtX1RpbWVzdGFtcDsgLy8gMHgwMDA4DQoJCWNoYXIgcGFkXzAwMDhbNTJdOyAgICAgICAgIC8vIDB4MDAwQw0KCQlzdGQ6OnVpbnQzMl90IG1fTXNnSWQ7ICAgICAvLyAweDAwNDANCgkJc3RkOjp1aW50MzJfdCBtX0N4bklkOyAgICAgLy8gMHgwMDQ0DQoJCXJhZ2U6Om5ldEV2ZW50KiBtX1RoaXM7ICAgIC8vIDB4MDA0OA0KCQl1aW50MzJfdCBtX1BlZXJJZDsgICAgICAgICAvLyAweDAwNTANCgkJY2hhciBwYWRfMDA4NFs0XTsgICAgICAgICAgLy8gMHgwMDU0DQoJfTsNCglzdGF0aWNfYXNzZXJ0KHNpemVvZihyYWdlOjpuZXRFdmVudCkgPT0gMHg1OCk7DQoNCgkvLyBvciByYWdlOjpuZXRDb25uZWN0aW9uOjpJbkZyYW1lDQoJY2xhc3MgbmV0RXZlbnRGcmFtZVJlY2VpdmVkIDogcHVibGljIG5ldEV2ZW50DQoJew0KCXB1YmxpYzoNCgkJaW50IG1fU2VjdXJpdHlJZDsgICAgICAgICAgIC8vIDB4MDA1OA0KCQlyYWdlOjpuZXRBZGRyZXNzIG1fQWRkcmVzczsgLy8gMHgwMDYwDQoJCXN0ZDo6dWludDMyX3QgbV9MZW5ndGg7ICAgICAvLyAweDAwODANCgkJdm9pZCogbV9EYXRhOyAgICAgICAgICAgICAgIC8vIDB4MDA4OA0KCX07DQoJc3RhdGljX2Fzc2VydChzaXplb2YobmV0RXZlbnRGcmFtZVJlY2VpdmVkKSA9PSAweDkwKTsNCn0=
+#pragma once
+#include "netAddress.hpp"
+
+namespace rage
+{
+	class netEvent
+	{
+	public:
+		enum class Type
+		{
+			ConnectionRequested = 0, // seems to be identical to rage::netConnection::InFrame
+			ConnectionError = 2,
+			ConnectionClosed = 3,
+			FrameReceived = 4, // rage::netConnection::InFrame
+			BandwidthExceeded = 6,
+			OutOfMemory = 7
+		};
+
+		virtual ~netEvent() = default;
+
+		virtual void Destroy() = 0;
+		virtual Type GetEventType() = 0;
+		virtual uint32_t _0x18() = 0;
+
+		std::uint32_t m_Timestamp; // 0x0008
+		char pad_0008[52];         // 0x000C
+		std::uint32_t m_MsgId;     // 0x0040
+		std::uint32_t m_CxnId;     // 0x0044
+		rage::netEvent* m_This;    // 0x0048
+		uint32_t m_PeerId;         // 0x0050
+		char pad_0084[4];          // 0x0054
+	};
+	static_assert(sizeof(rage::netEvent) == 0x58);
+
+	// or rage::netConnection::InFrame
+	class netEventFrameReceived : public netEvent
+	{
+	public:
+		int m_SecurityId;           // 0x0058
+		rage::netAddress m_Address; // 0x0060
+		std::uint32_t m_Length;     // 0x0080
+		void* m_Data;               // 0x0088
+	};
+	static_assert(sizeof(netEventFrameReceived) == 0x90);
+}

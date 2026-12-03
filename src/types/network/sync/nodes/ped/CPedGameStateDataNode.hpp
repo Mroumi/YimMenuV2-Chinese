@@ -1,1 +1,78 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCiNpbmNsdWRlIDxjc3RkaW50Pg0KDQpjbGFzcyBDUGVkR2FtZVN0YXRlRGF0YU5vZGUgOiBDU3luY0RhdGFOb2RlSW5mcmVxdWVudA0Kew0KcHVibGljOg0KCXVpbnQ4X3QgbV9XZWFwb25Db21wb25lbnRTb21ldGhpbmdbMTJdOyAvLzB4MDBDMA0KCXVpbnQzMl90IG1fV2VhcG9uQ29tcG9uZW50SGFzaFsxMl07ICAgICAvLzB4MDBDQw0KCXVpbnQzMl90IG1fR2FkZ2V0SGFzaFszXTsgICAgICAgICAgICAgICAvLzB4MDBGQw0KCXVpbnQzMl90IHVua18wMTA4OyAgICAgICAgICAgICAgICAgICAgICAvLzB4MDEwOA0KCXVpbnQzMl90IHVua18wMTBDOyAgICAgICAgICAgICAgICAgICAgICAvLzB4MDEwQw0KCXVpbnQzMl90IHVua18wMTEwOyAgICAgICAgICAgICAgICAgICAgICAvLzB4MDExMA0KCWZsb2F0IHVua18wMTE0OyAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDExNA0KCWZsb2F0IHVua18wMTE4OyAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDExOA0KCWZsb2F0IHVua18wMTFDOyAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDExQw0KCWJvb2wgdW5rXzAxMjA7ICAgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDEyMA0KCXVpbnQzMl90IG1fQXJyZXN0U3RhdGU7ICAgICAgICAgICAgICAgICAvLzB4MDEyNA0KCXVpbnQzMl90IG1fRGVhdGhTdGF0ZTsgICAgICAgICAgICAgICAgICAvLzB4MDEyOA0KCXVpbnQzMl90IG1fV2VhcG9uSGFzaDsgICAgICAgICAgICAgICAgICAvLzB4MDEyQw0KCXVpbnQzMl90IG1fTnVtV2VhcG9uQ29tcG9uZW50czsgICAgICAgICAvLzB4MDEzMA0KCXVpbnQzMl90IG1fTnVtRXF1aXBwZWRHYWRnZXRzOyAgICAgICAgICAvLzB4MDEzNA0KCXVpbnQzMl90IG1fVmVoaWNsZVNlYXQ7ICAgICAgICAgICAgICAgICAvLzB4MDEzOA0KCXVpbnQzMl90IG1fQWN0aW9uTW9kZU92ZXJyaWRlOyAgICAgICAgICAvLzB4MDEzQw0KCXVpbnQzMl90IHVua18wMTQwOyAgICAgICAgICAgICAgICAgICAgICAvLzB4MDE0MA0KCXVpbnQxNl90IG1fVmVoaWNsZUlkOyAgICAgICAgICAgICAgICAgICAvLzB4MDE0NA0KCXVpbnQxNl90IG1fTW91bnRJZDsgICAgICAgICAgICAgICAgICAgICAvLzB4MDE0Ng0KCXVpbnQxNl90IG1fQ3VzdG9kaWFuSWQ7ICAgICAgICAgICAgICAgICAvLzB4MDE0OA0KCXVpbnQxNl90IHVua18wMTRBOyAgICAgICAgICAgICAgICAgICAgICAvLzB4MDE0QQ0KCXVpbnQ4X3QgbmV3XzAxNEM7ICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDE0QyAgLS0gYWRkZWQgYjMyNTgNCgl1aW50OF90IG1fVGludEluZGV4OyAgICAgICAgICAgICAgICAgICAgLy8weDAxNEQNCgljaGFyIHBhZF8wMTRFOyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNEUNCgl1aW50OF90IHVua18wMTRGOyAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNEYNCglib29sIG1fSXNIYW5kY3VmZmVkOyAgICAgICAgICAgICAgICAgICAgLy8weDAxNTANCglib29sIG1fQ2FuUGVyZm9ybUFycmVzdDsgICAgICAgICAgICAgICAgLy8weDAxNTENCglib29sIG1fQ2FuUGVyZm9ybVVuY3VmZjsgICAgICAgICAgICAgICAgLy8weDAxNTINCglib29sIG1fQ2FuQmVBcnJlc3RlZDsgICAgICAgICAgICAgICAgICAgLy8weDAxNTMNCglib29sIG1fSXNJbkN1c3RvZHk7ICAgICAgICAgICAgICAgICAgICAgLy8weDAxNTQNCgljaGFyIHBhZF8wMTU1OyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNTUNCglib29sIG1fV2VhcG9uRXhpc3RzOyAgICAgICAgICAgICAgICAgICAgLy8weDAxNTYNCglib29sIG1fV2VhcG9uVmlzaWJsZTsgICAgICAgICAgICAgICAgICAgLy8weDAxNTcNCglib29sIG1fV2VhcG9uSGFzQW1tbzsgICAgICAgICAgICAgICAgICAgLy8weDAxNTgNCglib29sIG1fV2VhcG9uQXR0YWNoTGVmdDsgICAgICAgICAgICAgICAgLy8weDAxNTkNCgljaGFyIHBhZF8wMTVBOyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNUENCglib29sIG1fSW5TZWF0OyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNUINCglib29sIG1fSW5WZWhpY2xlOyAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNUMNCglib29sIG1fT25Nb3VudDsgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNUQNCglib29sIG1fSGFzQ3VzdG9kaWFuT3JBcnJlc3RGbGFnczsgICAgICAgLy8weDAxNUUNCgljaGFyIHBhZF8wMTVGOyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNUYNCglib29sIG1fQWN0aW9uTW9kZUVuYWJsZWQ7ICAgICAgICAgICAgICAgLy8weDAxNjANCglib29sIG1fU3RlYWx0aE1vZGVFbmFibGVkOyAgICAgICAgICAgICAgLy8weDAxNjENCglib29sIHVua18wMTYyOyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNjINCglib29sIHVua18wMTYzOyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNjMNCglib29sIHVua18wMTY0OyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNjQNCglib29sIHVua18wMTY1OyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNjUNCglib29sIHVua18wMTY2OyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNjYNCglib29sIHVua18wMTY3OyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNjcNCglib29sIHVua18wMTY4OyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNjgNCglib29sIHVua18wMTY5OyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNjkNCglib29sIHVua18wMTZBOyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNkENCglib29sIHVua18wMTZCOyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNkINCglib29sIHVua18wMTZDOyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNkMNCglib29sIHVua18wMTZEOyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNkQNCglib29sIHVua18wMTZFOyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNkUNCglib29sIHVua18wMTZGOyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNkYNCglib29sIHVua18wMTcwOyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNzANCglib29sIHVua18wMTcxOyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNzENCglib29sIHVua18wMTcyOyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNzINCglib29sIHVua18wMTczOyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNzMNCglib29sIHVua18wMTc0OyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNzQNCglib29sIHVua18wMTc1OyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNzUNCglib29sIHVua18wMTc2OyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNzYNCglib29sIHVua18wMTc3OyAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNzcNCglib29sIG1fMHgxNzg7ICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNzggLS0gYWRkZWQgYjM0MDcNCglib29sIG1fMHgxNzk7ICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAxNzkgLS0gYWRkZWQgYjM0MDcNCn07IC8vU2l6ZTogMHgwMTgwDQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDUGVkR2FtZVN0YXRlRGF0YU5vZGUpID09IDB4MTgwKTs=
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+#include <cstdint>
+
+class CPedGameStateDataNode : CSyncDataNodeInfrequent
+{
+public:
+	uint8_t m_WeaponComponentSomething[12]; //0x00C0
+	uint32_t m_WeaponComponentHash[12];     //0x00CC
+	uint32_t m_GadgetHash[3];               //0x00FC
+	uint32_t unk_0108;                      //0x0108
+	uint32_t unk_010C;                      //0x010C
+	uint32_t unk_0110;                      //0x0110
+	float unk_0114;                         //0x0114
+	float unk_0118;                         //0x0118
+	float unk_011C;                         //0x011C
+	bool unk_0120;                          //0x0120
+	uint32_t m_ArrestState;                 //0x0124
+	uint32_t m_DeathState;                  //0x0128
+	uint32_t m_WeaponHash;                  //0x012C
+	uint32_t m_NumWeaponComponents;         //0x0130
+	uint32_t m_NumEquippedGadgets;          //0x0134
+	uint32_t m_VehicleSeat;                 //0x0138
+	uint32_t m_ActionModeOverride;          //0x013C
+	uint32_t unk_0140;                      //0x0140
+	uint16_t m_VehicleId;                   //0x0144
+	uint16_t m_MountId;                     //0x0146
+	uint16_t m_CustodianId;                 //0x0148
+	uint16_t unk_014A;                      //0x014A
+	uint8_t new_014C;                       //0x014C  -- added b3258
+	uint8_t m_TintIndex;                    //0x014D
+	char pad_014E;                          //0x014E
+	uint8_t unk_014F;                       //0x014F
+	bool m_IsHandcuffed;                    //0x0150
+	bool m_CanPerformArrest;                //0x0151
+	bool m_CanPerformUncuff;                //0x0152
+	bool m_CanBeArrested;                   //0x0153
+	bool m_IsInCustody;                     //0x0154
+	char pad_0155;                          //0x0155
+	bool m_WeaponExists;                    //0x0156
+	bool m_WeaponVisible;                   //0x0157
+	bool m_WeaponHasAmmo;                   //0x0158
+	bool m_WeaponAttachLeft;                //0x0159
+	char pad_015A;                          //0x015A
+	bool m_InSeat;                          //0x015B
+	bool m_InVehicle;                       //0x015C
+	bool m_OnMount;                         //0x015D
+	bool m_HasCustodianOrArrestFlags;       //0x015E
+	char pad_015F;                          //0x015F
+	bool m_ActionModeEnabled;               //0x0160
+	bool m_StealthModeEnabled;              //0x0161
+	bool unk_0162;                          //0x0162
+	bool unk_0163;                          //0x0163
+	bool unk_0164;                          //0x0164
+	bool unk_0165;                          //0x0165
+	bool unk_0166;                          //0x0166
+	bool unk_0167;                          //0x0167
+	bool unk_0168;                          //0x0168
+	bool unk_0169;                          //0x0169
+	bool unk_016A;                          //0x016A
+	bool unk_016B;                          //0x016B
+	bool unk_016C;                          //0x016C
+	bool unk_016D;                          //0x016D
+	bool unk_016E;                          //0x016E
+	bool unk_016F;                          //0x016F
+	bool unk_0170;                          //0x0170
+	bool unk_0171;                          //0x0171
+	bool unk_0172;                          //0x0172
+	bool unk_0173;                          //0x0173
+	bool unk_0174;                          //0x0174
+	bool unk_0175;                          //0x0175
+	bool unk_0176;                          //0x0176
+	bool unk_0177;                          //0x0177
+	bool m_0x178;                           //0x0178 -- added b3407
+	bool m_0x179;                           //0x0179 -- added b3407
+}; //Size: 0x0180
+static_assert(sizeof(CPedGameStateDataNode) == 0x180);

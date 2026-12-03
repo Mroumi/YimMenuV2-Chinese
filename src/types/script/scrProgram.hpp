@@ -1,1 +1,95 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvcmFnZS9wZ0Jhc2UuaHBwIg0KI2luY2x1ZGUgInNjck5hdGl2ZUhhbmRsZXIuaHBwIg0KDQojaW5jbHVkZSA8Y3N0ZGludD4NCg0KbmFtZXNwYWNlIHJhZ2UNCnsNCgljbGFzcyBzY3JQcm9ncmFtIDogcHVibGljIHBnQmFzZQ0KCXsNCglwdWJsaWM6DQoJCXN0ZDo6dWludDhfdCoqIG1fQ29kZUJsb2NrczsgICAgICAgICAgIC8vIDB4MTANCgkJc3RkOjp1aW50MzJfdCBtX0hhc2g7ICAgICAgICAgICAgICAgICAgLy8gMHgxOA0KCQlzdGQ6OnVpbnQzMl90IG1fQ29kZVNpemU7ICAgICAgICAgICAgICAvLyAweDFDDQoJCXN0ZDo6dWludDMyX3QgbV9BcmdDb3VudDsgICAgICAgICAgICAgIC8vIDB4MjANCgkJc3RkOjp1aW50MzJfdCBtX0xvY2FsQ291bnQ7ICAgICAgICAgICAgLy8gMHgyNA0KCQlzdGQ6OnVpbnQzMl90IG1fR2xvYmFsQ291bnQ7ICAgICAgICAgICAvLyAweDI4DQoJCXN0ZDo6dWludDMyX3QgbV9OYXRpdmVDb3VudDsgICAgICAgICAgIC8vIDB4MkMNCgkJdm9pZCogbV9Mb2NhbERhdGE7ICAgICAgICAgICAgICAgICAgICAgLy8gMHgzMA0KCQl2b2lkKiogbV9HbG9iYWxEYXRhOyAgICAgICAgICAgICAgICAgICAvLyAweDM4DQoJCXNjck5hdGl2ZUhhbmRsZXIqIG1fTmF0aXZlRW50cnlwb2ludHM7IC8vIDB4NDANCgkJc3RkOjp1aW50MzJfdCBtX1Byb2NDb3VudDsgICAgICAgICAgICAgLy8gMHg0OA0KCQljaGFyIHBhZF8wMDRDWzRdOyAgICAgICAgICAgICAgICAgICAgICAvLyAweDRDDQoJCWNvbnN0IGNoYXIqKiBtX1Byb2NOYW1lczsgICAgICAgICAgICAgIC8vIDB4NTANCgkJc3RkOjp1aW50MzJfdCBtX05hbWVIYXNoOyAgICAgICAgICAgICAgLy8gMHg1OA0KCQlzdGQ6OnVpbnQzMl90IG1fUmVmQ291bnQ7ICAgICAgICAgICAgICAvLyAweDVDDQoJCWNvbnN0IGNoYXIqIG1fTmFtZTsgICAgICAgICAgICAgICAgICAgIC8vIDB4NjANCgkJY29uc3QgY2hhcioqIG1fU3RyaW5nc0RhdGE7ICAgICAgICAgICAgLy8gMHg2OA0KCQlzdGQ6OnVpbnQzMl90IG1fU3RyaW5nc0NvdW50OyAgICAgICAgICAvLyAweDcwDQoJCWNoYXIgbV9CcmVha3BvaW50c1sweDBDXTsgICAgICAgICAgICAgIC8vIDB4NzQNCg0KCQlib29sIElzVmFsaWQoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gbV9Db2RlU2l6ZSAhPSAwOw0KCQl9DQoNCgkJc3RkOjp1aW50MzJfdCBHZXROdW1Db2RlUGFnZXMoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gKG1fQ29kZVNpemUgKyAweDNGRkYpID4+IDE0Ow0KCQl9DQoNCgkJc3RkOjp1aW50MzJfdCBHZXRDb2RlUGFnZVNpemUoc3RkOjp1aW50MzJfdCBwYWdlKSBjb25zdA0KCQl7DQoJCQlhdXRvIG51bSA9IEdldE51bUNvZGVQYWdlcygpOw0KCQkJaWYgKHBhZ2UgPCBudW0pDQoJCQl7DQoJCQkJaWYgKHBhZ2UgPT0gbnVtIC0gMSkNCgkJCQkJcmV0dXJuIChtX0NvZGVTaXplICYgMHgzRkZGKTsNCgkJCQlyZXR1cm4gMHg0MDAwOw0KCQkJfQ0KDQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXN0ZDo6dWludDMyX3QgR2V0RnVsbENvZGVTaXplKCkgY29uc3QNCgkJew0KCQkJcmV0dXJuIG1fQ29kZVNpemU7DQoJCX0NCg0KCQlzdGQ6OnVpbnQ4X3QqIEdldENvZGVQYWdlKHN0ZDo6dWludDMyX3QgcGFnZSkgY29uc3QNCgkJew0KCQkJcmV0dXJuIG1fQ29kZUJsb2Nrc1twYWdlXTsNCgkJfQ0KDQoJCXN0ZDo6dWludDhfdCogR2V0Q29kZUFkZHJlc3Moc3RkOjp1aW50MzJfdCBpbmRleCkgY29uc3QNCgkJew0KCQkJaWYgKGluZGV4IDwgbV9Db2RlU2l6ZSkNCgkJCQlyZXR1cm4gJm1fQ29kZUJsb2Nrc1tpbmRleCA+PiAxNF1baW5kZXggJiAweDNGRkZdOw0KDQoJCQlyZXR1cm4gbnVsbHB0cjsNCgkJfQ0KDQoJCWNvbnN0IGNoYXIqIEdldFN0cmluZyhzdGQ6OnVpbnQzMl90IGluZGV4KSBjb25zdA0KCQl7DQoJCQlpZiAoaW5kZXggPCBtX1N0cmluZ3NDb3VudCkNCgkJCQlyZXR1cm4gJm1fU3RyaW5nc0RhdGFbaW5kZXggPj4gMTRdW2luZGV4ICYgMHgzRkZGXTsNCg0KCQkJcmV0dXJuIG51bGxwdHI7DQoJCX0NCg0KCQlzY3JOYXRpdmVIYW5kbGVyKiBHZXRBZGRyZXNzT2ZOYXRpdmVFbnRyeXBvaW50KHNjck5hdGl2ZUhhbmRsZXIgZW50cnlwb2ludCkNCgkJew0KCQkJZm9yIChzdGQ6OnVpbnQzMl90IGkgPSAwOyBpIDwgbV9OYXRpdmVDb3VudDsgKytpKQ0KCQkJew0KCQkJCWlmIChtX05hdGl2ZUVudHJ5cG9pbnRzW2ldID09IGVudHJ5cG9pbnQpDQoJCQkJew0KCQkJCQlyZXR1cm4gbV9OYXRpdmVFbnRyeXBvaW50cyArIGk7DQoJCQkJfQ0KCQkJfQ0KDQoJCQlyZXR1cm4gbnVsbHB0cjsNCgkJfQ0KCX07DQoJc3RhdGljX2Fzc2VydChzaXplb2Yoc2NyUHJvZ3JhbSkgPT0gMHg4MCk7DQp9
+#pragma once
+#include "types/rage/pgBase.hpp"
+#include "scrNativeHandler.hpp"
+
+#include <cstdint>
+
+namespace rage
+{
+	class scrProgram : public pgBase
+	{
+	public:
+		std::uint8_t** m_CodeBlocks;           // 0x10
+		std::uint32_t m_Hash;                  // 0x18
+		std::uint32_t m_CodeSize;              // 0x1C
+		std::uint32_t m_ArgCount;              // 0x20
+		std::uint32_t m_LocalCount;            // 0x24
+		std::uint32_t m_GlobalCount;           // 0x28
+		std::uint32_t m_NativeCount;           // 0x2C
+		void* m_LocalData;                     // 0x30
+		void** m_GlobalData;                   // 0x38
+		scrNativeHandler* m_NativeEntrypoints; // 0x40
+		std::uint32_t m_ProcCount;             // 0x48
+		char pad_004C[4];                      // 0x4C
+		const char** m_ProcNames;              // 0x50
+		std::uint32_t m_NameHash;              // 0x58
+		std::uint32_t m_RefCount;              // 0x5C
+		const char* m_Name;                    // 0x60
+		const char** m_StringsData;            // 0x68
+		std::uint32_t m_StringsCount;          // 0x70
+		char m_Breakpoints[0x0C];              // 0x74
+
+		bool IsValid() const
+		{
+			return m_CodeSize != 0;
+		}
+
+		std::uint32_t GetNumCodePages() const
+		{
+			return (m_CodeSize + 0x3FFF) >> 14;
+		}
+
+		std::uint32_t GetCodePageSize(std::uint32_t page) const
+		{
+			auto num = GetNumCodePages();
+			if (page < num)
+			{
+				if (page == num - 1)
+					return (m_CodeSize & 0x3FFF);
+				return 0x4000;
+			}
+
+			return 0;
+		}
+
+		std::uint32_t GetFullCodeSize() const
+		{
+			return m_CodeSize;
+		}
+
+		std::uint8_t* GetCodePage(std::uint32_t page) const
+		{
+			return m_CodeBlocks[page];
+		}
+
+		std::uint8_t* GetCodeAddress(std::uint32_t index) const
+		{
+			if (index < m_CodeSize)
+				return &m_CodeBlocks[index >> 14][index & 0x3FFF];
+
+			return nullptr;
+		}
+
+		const char* GetString(std::uint32_t index) const
+		{
+			if (index < m_StringsCount)
+				return &m_StringsData[index >> 14][index & 0x3FFF];
+
+			return nullptr;
+		}
+
+		scrNativeHandler* GetAddressOfNativeEntrypoint(scrNativeHandler entrypoint)
+		{
+			for (std::uint32_t i = 0; i < m_NativeCount; ++i)
+			{
+				if (m_NativeEntrypoints[i] == entrypoint)
+				{
+					return m_NativeEntrypoints + i;
+				}
+			}
+
+			return nullptr;
+		}
+	};
+	static_assert(sizeof(scrProgram) == 0x80);
+}

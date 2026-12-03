@@ -1,1 +1,12 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3N5bmMvQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlLmhwcCINCg0KY2xhc3MgQ01pZ3JhdGlvbkRhdGFOb2RlIDogQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlDQp7DQpwdWJsaWM6DQoJdWludDMyX3QgbV9DbG9uZWRTdGF0ZTsgICAgICAgICAgIC8vMHgwMEMwDQoJdWludDMyX3QgbV9DbG9uZWRQbGF5ZXJzVGhhdExlZnQ7IC8vMHgwMEM0DQoJdWludDMyX3QgbV9VbnN5bmNlZE5vZGVzOyAgICAgICAgIC8vMHgwMEM4DQp9OyAvL1NpemU6IDB4MDBDQw0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ01pZ3JhdGlvbkRhdGFOb2RlKSA9PSAweEQwKTs=
+#pragma once
+#include <cstdint>
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CMigrationDataNode : CProjectBaseSyncDataNode
+{
+public:
+	uint32_t m_ClonedState;           //0x00C0
+	uint32_t m_ClonedPlayersThatLeft; //0x00C4
+	uint32_t m_UnsyncedNodes;         //0x00C8
+}; //Size: 0x00CC
+static_assert(sizeof(CMigrationDataNode) == 0xD0);

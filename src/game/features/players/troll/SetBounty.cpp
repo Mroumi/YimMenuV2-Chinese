@@ -1,1 +1,31 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9JbnRDb21tYW5kLmhwcCIKI2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvU2NyaXB0RXZlbnQuaHBwIgojaW5jbHVkZSAidHlwZXMvc2NyaXB0L2dsb2JhbHMvR1NCRF9GTV9FdmVudHMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCXN0YXRpYyBJbnRDb21tYW5kIF9Cb3VudHlBbW91bnR7ImJvdW50eWFtb3VudCIsICLmgqzotY/ph5Hpop0iLCAi6KaB6K6+572u55qE5oKs6LWP6YeR6aKdIiwgMSwgMTAwMDAsIDkwMDB9OwoJc3RhdGljIEJvb2xDb21tYW5kIF9Bbm9ueW1vdXNCb3VudHl7ImFub255bW91c2JvdW50eSIsICLljL/lkI3mgqzotY8iLCAi5bCG5oKs6LWP6K6+572u5Li65Yy/5ZCNIn07CgoJY2xhc3MgU2V0Qm91bnR5IDogcHVibGljIFBsYXllckNvbW1hbmQKCXsKCQl1c2luZyBQbGF5ZXJDb21tYW5kOjpQbGF5ZXJDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKFBsYXllciBwbGF5ZXIpIG92ZXJyaWRlCgkJewoJCQlTQ1JJUFRfRVZFTlRfQk9VTlRZIGJvdW50eTsKCQkJYm91bnR5LlRhcmdldCA9IHBsYXllci5HZXRJZCgpOwoJCQlib3VudHkuRnJvbVBlZCA9IF9Bbm9ueW1vdXNCb3VudHkuR2V0U3RhdGUoKTsKCQkJYm91bnR5LkFtb3VudCA9IF9Cb3VudHlBbW91bnQuR2V0U3RhdGUoKTsKCQkJYm91bnR5LkJvdW50eUZsYWdzID0gMTsKCQkJYm91bnR5LkFudGlSZXBsYXlWYWx1ZTEgPSBHU0JEX0ZNX0V2ZW50czo6R2V0KCktPkFudGlSZXBsYXlWYWx1ZTE7CgkJCWJvdW50eS5BbnRpUmVwbGF5VmFsdWUyID0gR1NCRF9GTV9FdmVudHM6OkdldCgpLT5BbnRpUmVwbGF5VmFsdWUyOwoJCQlib3VudHkuU2V0QWxsUGxheWVycygpOwoJCQlib3VudHkuU2VuZCgpOwoJCX0KCX07CgoJc3RhdGljIFNldEJvdW50eSBfU2V0Qm91bnR5eyJzZXRib3VudHkiLCAi6K6+572u5oKs6LWPIiwgIuS4uueOqeWutuiuvue9ruaMh+WumuaCrOi1jyJ9Owp9
+﻿#include "core/commands/BoolCommand.hpp"
+#include "core/commands/IntCommand.hpp"
+#include "game/commands/PlayerCommand.hpp"
+#include "types/script/ScriptEvent.hpp"
+#include "types/script/globals/GSBD_FM_Events.hpp"
+
+namespace YimMenu::Features
+{
+	static IntCommand _BountyAmount{"bountyamount", "悬赏金额", "要设置的悬赏金额", 1, 10000, 9000};
+	static BoolCommand _AnonymousBounty{"anonymousbounty", "匿名悬赏", "将悬赏设置为匿名"};
+
+	class SetBounty : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+
+		virtual void OnCall(Player player) override
+		{
+			SCRIPT_EVENT_BOUNTY bounty;
+			bounty.Target = player.GetId();
+			bounty.FromPed = _AnonymousBounty.GetState();
+			bounty.Amount = _BountyAmount.GetState();
+			bounty.BountyFlags = 1;
+			bounty.AntiReplayValue1 = GSBD_FM_Events::Get()->AntiReplayValue1;
+			bounty.AntiReplayValue2 = GSBD_FM_Events::Get()->AntiReplayValue2;
+			bounty.SetAllPlayers();
+			bounty.Send();
+		}
+	};
+
+	static SetBounty _SetBounty{"setbounty", "设置悬赏", "为玩家设置指定悬赏"};
+}

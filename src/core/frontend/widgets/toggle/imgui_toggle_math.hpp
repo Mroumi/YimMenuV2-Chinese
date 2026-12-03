@@ -1,1 +1,34 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlICJpbWd1aS5oIg0KDQojaWZuZGVmIElNR1VJX0RFRklORV9NQVRIX09QRVJBVE9SUw0KCSNkZWZpbmUgSU1HVUlfREVGSU5FX01BVEhfT1BFUkFUT1JTDQojZW5kaWYgLy8gSU1HVUlfREVGSU5FX01BVEhfT1BFUkFUT1JTDQojaW5jbHVkZSAiaW1ndWlfaW50ZXJuYWwuaCINCg0KbmFtZXNwYWNlIEltR3VpVG9nZ2xlTWF0aA0Kew0KCS8vIGxlcnAsIGJ1dCBiYWNrd2FyZHMhDQoJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCgljb25zdGV4cHIgaW5saW5lIFQgSW1JbnZMZXJwKFQgYSwgVCBiLCBmbG9hdCB2YWx1ZSkNCgl7DQoJCXJldHVybiAoVCkoKHZhbHVlIC0gYSkgLyAoYiAtIGEpKTsNCgl9DQoNCgkvLyBmbG9hdCBjb21wYXJpc29uIHcvdG9sZXJhbmNlIC0gY2FuJ3QgY29uc3RleHBlciBhcyBJbUZhYnMgaXNuJ3QgY29uc3RleHByLg0KCWlubGluZSBib29sIEltQXBwcm94aW1hdGVseShmbG9hdCBhLCBmbG9hdCBiLCBmbG9hdCB0b2xlcmFuY2UgPSAwLjAwMDFmKQ0KCXsNCgkJcmV0dXJuIEltQWJzKGEgLSBiKSA8IHRvbGVyYW5jZTsNCgl9DQoNCgkvLyBoZWxwZXJzIGZvciBjaGVja2luZyBpZiBhbiBJbVZlYzQgaXMgemVybyBvciBub3QuDQoJY29uc3RleHByIGlubGluZSBib29sIElzWmVybyhjb25zdCBJbVZlYzQmIHYpDQoJew0KCQlyZXR1cm4gdi53ID09IDAgJiYgdi54ID09IDAgJiYgdi55ID09IDAgJiYgdi56ID09IDA7DQoJfQ0KCWNvbnN0ZXhwciBpbmxpbmUgYm9vbCBJc05vblplcm8oY29uc3QgSW1WZWM0JiB2KQ0KCXsNCgkJcmV0dXJuIHYudyAhPSAwIHx8IHYueCAhPSAwIHx8IHYueSAhPSAwIHx8IHYueiAhPSAwOw0KCX0NCn0gLy8gbmFtZXNwYWNlDQo=
+#pragma once
+
+#include "imgui.h"
+
+#ifndef IMGUI_DEFINE_MATH_OPERATORS
+	#define IMGUI_DEFINE_MATH_OPERATORS
+#endif // IMGUI_DEFINE_MATH_OPERATORS
+#include "imgui_internal.h"
+
+namespace ImGuiToggleMath
+{
+	// lerp, but backwards!
+	template<typename T>
+	constexpr inline T ImInvLerp(T a, T b, float value)
+	{
+		return (T)((value - a) / (b - a));
+	}
+
+	// float comparison w/tolerance - can't constexper as ImFabs isn't constexpr.
+	inline bool ImApproximately(float a, float b, float tolerance = 0.0001f)
+	{
+		return ImAbs(a - b) < tolerance;
+	}
+
+	// helpers for checking if an ImVec4 is zero or not.
+	constexpr inline bool IsZero(const ImVec4& v)
+	{
+		return v.w == 0 && v.x == 0 && v.y == 0 && v.z == 0;
+	}
+	constexpr inline bool IsNonZero(const ImVec4& v)
+	{
+		return v.w != 0 || v.x != 0 || v.y != 0 || v.z != 0;
+	}
+} // namespace

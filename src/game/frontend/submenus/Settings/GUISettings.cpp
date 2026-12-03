@@ -1,1 +1,353 @@
-77u/I2luY2x1ZGUgIkdVSVNldHRpbmdzLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29sb3JDb21tYW5kLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0Zsb2F0Q29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2Zyb250ZW5kL21hbmFnZXIvc3R5bGVzL1RoZW1lcy5ocHAiCiNpbmNsdWRlIDxyZWdleD4KCm5hbWVzcGFjZSBZaW1NZW51CnsKCXN0YXRpYyBzdGQ6OnZlY3RvcjxzdGQ6OnVuaXF1ZV9wdHI8Q29sb3JDb21tYW5kPj4gZ19Db2xvckNvbW1hbmRzOwoJc3RhdGljIHN0ZDo6dW5vcmRlcmVkX21hcDxzdGQ6OnN0cmluZywgZmxvYXQ+IGdfUm91bmRpbmdWYWx1ZXM7CglzdGF0aWMgc3RkOjp1bm9yZGVyZWRfbWFwPHN0ZDo6c3RyaW5nLCBzdGQ6OnVuaXF1ZV9wdHI8RmxvYXRDb21tYW5kPj4gZ19GbG9hdENvbW1hbmRzOyAvLyBHbG9iYWwgbWFwIGZvciBhbGwgRmxvYXRDb21tYW5kcwoJc3RhdGljIGJvb2wgZ19Db2xvckluaXQgPSBmYWxzZSwgZ19Sb3VuZGluZ0luaXQgPSBmYWxzZTsKCglzdGF0aWMgY29uc3Qgc3RkOjpzdHJpbmcga1NldHRpbmdzRmlsZSA9IFtdIHsKCQljaGFyKiBwYXRoID0gbnVsbHB0cjsKCQlzaXplX3QgbGVuID0gMDsKCQlfZHVwZW52X3MoJnBhdGgsICZsZW4sICJBUFBEQVRBIik7CgkJc3RkOjpzdHJpbmcgZnVsbCA9IHN0ZDo6c3RyaW5nKHBhdGggPyBwYXRoIDogIiIpICsgIlxcWWltTWVudVYyXFx0aGVtZXMuanNvbiI7CgkJZnJlZShwYXRoKTsKCQlyZXR1cm4gZnVsbDsKCX0oKTsKCglzdGF0aWMgc3RkOjpzdHJpbmcgUHJldHR5UHJpbnRMYWJlbChjb25zdCBzdGQ6OnN0cmluZyYgcmF3KQoJewoJCXN0ZDo6c3RyaW5nIG91dCA9IHJhdzsKCQlpZiAob3V0LnNpemUoKSA+IDIgJiYgb3V0LmNvbXBhcmUob3V0LnNpemUoKSAtIDIsIDIsICJfWCIpID09IDApCgkJCW91dC5yZXBsYWNlKG91dC5zaXplKCkgLSAyLCAyLCAiIEhvcml6b250YWwiKTsKCQllbHNlIGlmIChvdXQuc2l6ZSgpID4gMiAmJiBvdXQuY29tcGFyZShvdXQuc2l6ZSgpIC0gMiwgMiwgIl9ZIikgPT0gMCkKCQkJb3V0LnJlcGxhY2Uob3V0LnNpemUoKSAtIDIsIDIsICIgVmVydGljYWwiKTsKCgkJc3RkOjpzdHJpbmcgc3BhY2VkOwoJCXNwYWNlZC5yZXNlcnZlKG91dC5zaXplKCkgKyAxMCk7CgkJZm9yIChzaXplX3QgaSA9IDA7IGkgPCBvdXQuc2l6ZSgpOyArK2kpCgkJewoJCQlpZiAoaSA+IDAgJiYgaXN1cHBlcihvdXRbaV0pICYmIGlzbG93ZXIob3V0W2kgLSAxXSkpCgkJCQlzcGFjZWQgKz0gJyAnOwoJCQlzcGFjZWQgKz0gb3V0W2ldOwoJCX0KCgkJc3RkOjpyZWdleCB1c2NvcmVfcmUoIl8iKTsKCQlzcGFjZWQgPSBzdGQ6OnJlZ2V4X3JlcGxhY2Uoc3BhY2VkLCB1c2NvcmVfcmUsICIgIik7CgoJCXJldHVybiBzcGFjZWQ7Cgl9CgoJdm9pZCBTeW5jQ29sb3JDb21tYW5kc1RvU3R5bGUoKQoJewoJCWF1dG8mIHN0eWxlID0gSW1HdWk6OkdldFN0eWxlKCk7CgkJZm9yIChpbnQgaSA9IDA7IGkgPCBJbUd1aUNvbF9DT1VOVDsgaSsrKQoJCQlzdHlsZS5Db2xvcnNbaV0gPSBnX0NvbG9yQ29tbWFuZHNbaV0tPkdldFN0YXRlKCk7Cgl9CgoJc3RhdGljIHZvaWQgU3luY1JvdW5kaW5nVG9TdHlsZSgpCgl7CgkJYXV0byYgcyA9IEltR3VpOjpHZXRTdHlsZSgpOwoJCWZvciAoYXV0byYgW2ssIHZdIDogZ19Sb3VuZGluZ1ZhbHVlcykKCQkJaWYgKGsgPT0gIldpbmRvd1JvdW5kaW5nIikKCQkJCXMuV2luZG93Um91bmRpbmcgPSB2OwoJCQllbHNlIGlmIChrID09ICJGcmFtZVJvdW5kaW5nIikKCQkJCXMuRnJhbWVSb3VuZGluZyA9IHY7CgkJCWVsc2UgaWYgKGsgPT0gIkdyYWJSb3VuZGluZyIpCgkJCQlzLkdyYWJSb3VuZGluZyA9IHY7CgkJCWVsc2UgaWYgKGsgPT0gIlNjcm9sbGJhclJvdW5kaW5nIikKCQkJCXMuU2Nyb2xsYmFyUm91bmRpbmcgPSB2OwoJCQllbHNlIGlmIChrID09ICJDaGlsZFJvdW5kaW5nIikKCQkJCXMuQ2hpbGRSb3VuZGluZyA9IHY7CgkJCWVsc2UgaWYgKGsgPT0gIlBvcHVwUm91bmRpbmciKQoJCQkJcy5Qb3B1cFJvdW5kaW5nID0gdjsKCQkJZWxzZSBpZiAoayA9PSAiVGFiUm91bmRpbmciKQoJCQkJcy5UYWJSb3VuZGluZyA9IHY7Cgl9CgoJc3RhdGljIHZvaWQgTG9hZFNldHRpbmdzKCkKCXsKCQlpZiAoIXN0ZDo6ZmlsZXN5c3RlbTo6ZXhpc3RzKGtTZXR0aW5nc0ZpbGUpKQoJCQlyZXR1cm47CgkJc3RkOjppZnN0cmVhbSBmaWxlKGtTZXR0aW5nc0ZpbGUpOwoJCW5sb2htYW5uOjpqc29uIGpzb247CgkJZmlsZSA+PiBqc29uOwoKCQkvLyBMb2FkIGNvbG9ycwoJCWZvciAoaW50IGkgPSAwOyBpIDwgSW1HdWlDb2xfQ09VTlQ7ICsraSkKCQkJaWYgKGF1dG8gaXQgPSBqc29uLmZpbmQoSW1HdWk6OkdldFN0eWxlQ29sb3JOYW1lKGkpKTsgaXQgIT0ganNvbi5lbmQoKSAmJiBpdC0+aXNfYXJyYXkoKSkKCQkJCWdfQ29sb3JDb21tYW5kc1tpXS0+U2V0U3RhdGUoSW1WZWM0KCgqaXQpWzBdLCAoKml0KVsxXSwgKCppdClbMl0sICgqaXQpWzNdKSk7CgoJCS8vIExvYWQgcm91bmRpbmcgdmFsdWVzCgkJZm9yIChjb25zdCBjaGFyKiBrZXkgOiB7IldpbmRvd1JvdW5kaW5nIiwgIkZyYW1lUm91bmRpbmciLCAiR3JhYlJvdW5kaW5nIiwgIlNjcm9sbGJhclJvdW5kaW5nIiwgIkNoaWxkUm91bmRpbmciLCAiUG9wdXBSb3VuZGluZyIsICJUYWJSb3VuZGluZyJ9KQoJCQlpZiAoYXV0byBpdCA9IGpzb24uZmluZChrZXkpOyBpdCAhPSBqc29uLmVuZCgpKQoJCQkJZ19Sb3VuZGluZ1ZhbHVlc1trZXldID0gKml0OwoKCQkvLyBMb2FkIGFsbCBmbG9hdCBjb21tYW5kIHZhbHVlcyAoZXhjZXB0IGNvbG9ycyBhbmQgcm91bmRpbmcsIHdoaWNoIGFyZSBoYW5kbGVkKQoJCWZvciAoYXV0byYgW2tleSwgY21kXSA6IGdfRmxvYXRDb21tYW5kcykKCQl7CgkJCWlmIChhdXRvIGl0ID0ganNvbi5maW5kKGtleSk7IGl0ICE9IGpzb24uZW5kKCkgJiYgaXQtPmlzX251bWJlcigpKQoJCQl7CgkJCQljbWQtPlNldFN0YXRlKGl0LT5nZXQ8ZmxvYXQ+KCkpOwoJCQl9CgkJfQoJfQoKCXN0YXRpYyB2b2lkIFNhdmVTZXR0aW5ncygpCgl7CgkJbmxvaG1hbm46Ompzb24ganNvbjsKCgkJLy8gU2F2ZSBjb2xvcnMKCQlmb3IgKGludCBpID0gMDsgaSA8IEltR3VpQ29sX0NPVU5UOyArK2kpCgkJewoJCQlhdXRvIGMgPSBnX0NvbG9yQ29tbWFuZHNbaV0tPkdldFN0YXRlKCk7CgkJCWpzb25bSW1HdWk6OkdldFN0eWxlQ29sb3JOYW1lKGkpXSA9IHtjLngsIGMueSwgYy56LCBjLnd9OwoJCX0KCgkJLy8gU2F2ZSByb3VuZGluZwoJCWZvciAoYXV0byYgW2ssIHZdIDogZ19Sb3VuZGluZ1ZhbHVlcykKCQkJanNvbltrXSA9IHY7CgoJCS8vIFNhdmUgZmxvYXRzCgkJZm9yIChhdXRvJiBbaywgY21kXSA6IGdfRmxvYXRDb21tYW5kcykKCQkJanNvbltrXSA9IGNtZC0+R2V0U3RhdGUoKTsKCgkJc3RkOjpmaWxlc3lzdGVtOjpjcmVhdGVfZGlyZWN0b3JpZXMoc3RkOjpmaWxlc3lzdGVtOjpwYXRoKGtTZXR0aW5nc0ZpbGUpLnBhcmVudF9wYXRoKCkpOwoJCXN0ZDo6b2ZzdHJlYW0oa1NldHRpbmdzRmlsZSkgPDwganNvbi5kdW1wKDQpOwoJfQoKCXZvaWQgQXBwbHlUaGVtZVRvSW1HdWkoKQoJewoJCWF1dG8mIHN0eWxlID0gSW1HdWk6OkdldFN0eWxlKCk7CgoJCWZvciAoaW50IGkgPSAwOyBpIDwgSW1HdWlDb2xfQ09VTlQ7ICsraSkKCQkJc3R5bGUuQ29sb3JzW2ldID0gZ19Db2xvckNvbW1hbmRzW2ldLT5HZXRTdGF0ZSgpOwoKCQlzdHlsZS5XaW5kb3dSb3VuZGluZyA9IGdfUm91bmRpbmdWYWx1ZXNbIldpbmRvd1JvdW5kaW5nIl07CgkJc3R5bGUuRnJhbWVSb3VuZGluZyA9IGdfUm91bmRpbmdWYWx1ZXNbIkZyYW1lUm91bmRpbmciXTsKCQlzdHlsZS5HcmFiUm91bmRpbmcgPSBnX1JvdW5kaW5nVmFsdWVzWyJHcmFiUm91bmRpbmciXTsKCQlzdHlsZS5TY3JvbGxiYXJSb3VuZGluZyA9IGdfUm91bmRpbmdWYWx1ZXNbIlNjcm9sbGJhclJvdW5kaW5nIl07CgkJc3R5bGUuQ2hpbGRSb3VuZGluZyA9IGdfUm91bmRpbmdWYWx1ZXNbIkNoaWxkUm91bmRpbmciXTsKCQlzdHlsZS5Qb3B1cFJvdW5kaW5nID0gZ19Sb3VuZGluZ1ZhbHVlc1siUG9wdXBSb3VuZGluZyJdOwoJCXN0eWxlLlRhYlJvdW5kaW5nID0gZ19Sb3VuZGluZ1ZhbHVlc1siVGFiUm91bmRpbmciXTsKCX0KCgoJdm9pZCBJbml0aWFsaXplQ29sb3JDb21tYW5kcygpCgl7CgkJaWYgKGdfQ29sb3JJbml0KQoJCQlyZXR1cm47CgkJYXV0byYgc3R5bGUgPSBJbUd1aTo6R2V0U3R5bGUoKTsKCQlmb3IgKGludCBpID0gMDsgaSA8IEltR3VpQ29sX0NPVU5UOyArK2kpCgkJCWdfQ29sb3JDb21tYW5kcy5lbXBsYWNlX2JhY2soc3RkOjptYWtlX3VuaXF1ZTxDb2xvckNvbW1hbmQ+KAoJCQkgICAgIkNvbG9yQ29tbWFuZC4iICsgc3RkOjpzdHJpbmcoSW1HdWk6OkdldFN0eWxlQ29sb3JOYW1lKGkpKSwKCQkJICAgIEltR3VpOjpHZXRTdHlsZUNvbG9yTmFtZShpKSwKCQkJICAgICJFZGl0IGNvbG9yIGZvciAiICsgc3RkOjpzdHJpbmcoSW1HdWk6OkdldFN0eWxlQ29sb3JOYW1lKGkpKSwKCQkJICAgIHN0eWxlLkNvbG9yc1tpXSkpOwoKCQlpZiAoIWdfUm91bmRpbmdJbml0KQoJCXsKCQkJZ19Sb3VuZGluZ0luaXQgPSB0cnVlOwoJCQlnX1JvdW5kaW5nVmFsdWVzID0gewoJCQkgICAgeyJXaW5kb3dSb3VuZGluZyIsIHN0eWxlLldpbmRvd1JvdW5kaW5nfSwKCQkJICAgIHsiRnJhbWVSb3VuZGluZyIsIHN0eWxlLkZyYW1lUm91bmRpbmd9LAoJCQkgICAgeyJHcmFiUm91bmRpbmciLCBzdHlsZS5HcmFiUm91bmRpbmd9LAoJCQkgICAgeyJTY3JvbGxiYXJSb3VuZGluZyIsIHN0eWxlLlNjcm9sbGJhclJvdW5kaW5nfSwKCQkJICAgIHsiQ2hpbGRSb3VuZGluZyIsIHN0eWxlLkNoaWxkUm91bmRpbmd9LAoJCQkgICAgeyJQb3B1cFJvdW5kaW5nIiwgc3R5bGUuUG9wdXBSb3VuZGluZ30sCgkJCSAgICB7IlRhYlJvdW5kaW5nIiwgc3R5bGUuVGFiUm91bmRpbmd9fTsKCQl9CgoJCUxvYWRTZXR0aW5ncygpOwoJCVN5bmNDb2xvckNvbW1hbmRzVG9TdHlsZSgpOwoJCVN5bmNSb3VuZGluZ1RvU3R5bGUoKTsKCQlnX0NvbG9ySW5pdCA9IHRydWU7Cgl9CgoJc3RhdGljIHZvaWQgRHJhd1N0eWxlVmVjMihjb25zdCBjaGFyKiBsYWJlbCwgZmxvYXQmIHgsIGZsb2F0JiB5LCBmbG9hdCBtaW4sIGZsb2F0IG1heCkKCXsKCQlzdGQ6OnN0cmluZyBuYW1lWCA9IHN0ZDo6c3RyaW5nKGxhYmVsKSArICJfWCI7CgkJc3RkOjpzdHJpbmcgbmFtZVkgPSBzdGQ6OnN0cmluZyhsYWJlbCkgKyAiX1kiOwoKCQkvLyBVc2UgZ2xvYmFsIGZsb2F0IGNvbW1hbmRzIG1hcAoJCWlmICghZ19GbG9hdENvbW1hbmRzLmNvdW50KG5hbWVYKSkKCQkJZ19GbG9hdENvbW1hbmRzW25hbWVYXSA9IHN0ZDo6bWFrZV91bmlxdWU8RmxvYXRDb21tYW5kPihuYW1lWC5jX3N0cigpLCBuYW1lWC5jX3N0cigpLCAiQWRqdXN0ICIgKyBuYW1lWCwgbWluLCBtYXgsIHgpOwoJCWlmICghZ19GbG9hdENvbW1hbmRzLmNvdW50KG5hbWVZKSkKCQkJZ19GbG9hdENvbW1hbmRzW25hbWVZXSA9IHN0ZDo6bWFrZV91bmlxdWU8RmxvYXRDb21tYW5kPihuYW1lWS5jX3N0cigpLCBuYW1lWS5jX3N0cigpLCAiQWRqdXN0ICIgKyBuYW1lWSwgbWluLCBtYXgsIHkpOwoKCQlmbG9hdCBuZXdYID0gZ19GbG9hdENvbW1hbmRzW25hbWVYXS0+R2V0U3RhdGUoKTsKCQlmbG9hdCBuZXdZID0gZ19GbG9hdENvbW1hbmRzW25hbWVZXS0+R2V0U3RhdGUoKTsKCgkJYm9vbCBjaGFuZ2VkID0gZmFsc2U7CgkJY2hhbmdlZCB8PSBJbUd1aTo6U2xpZGVyRmxvYXQoUHJldHR5UHJpbnRMYWJlbChuYW1lWCkuY19zdHIoKSwgJm5ld1gsIG1pbiwgbWF4LCAiJS4xZiIpOwoJCWNoYW5nZWQgfD0gSW1HdWk6OlNsaWRlckZsb2F0KFByZXR0eVByaW50TGFiZWwobmFtZVkpLmNfc3RyKCksICZuZXdZLCBtaW4sIG1heCwgIiUuMWYiKTsKCgkJaWYgKGNoYW5nZWQpCgkJewoJCQlnX0Zsb2F0Q29tbWFuZHNbbmFtZVhdLT5TZXRTdGF0ZShuZXdYKTsKCQkJZ19GbG9hdENvbW1hbmRzW25hbWVZXS0+U2V0U3RhdGUobmV3WSk7CgkJCXggPSBuZXdYOwoJCQl5ID0gbmV3WTsKCQkJU2F2ZVNldHRpbmdzKCk7CgkJfQoJfQoKCXN0YXRpYyB2b2lkIERyYXdTdHlsZUZsb2F0KGNvbnN0IGNoYXIqIGxhYmVsLCBmbG9hdCYgdiwgZmxvYXQgbWluLCBmbG9hdCBtYXgpCgl7CgkJc3RkOjpzdHJpbmcgbmFtZShsYWJlbCk7CgoJCWlmICghZ19GbG9hdENvbW1hbmRzLmNvdW50KG5hbWUpKQoJCQlnX0Zsb2F0Q29tbWFuZHNbbmFtZV0gPSBzdGQ6Om1ha2VfdW5pcXVlPEZsb2F0Q29tbWFuZD4obmFtZS5jX3N0cigpLCBuYW1lLmNfc3RyKCksICJBZGp1c3QgIiArIG5hbWUsIG1pbiwgbWF4LCB2KTsKCgkJZmxvYXQgbmV3VmFsID0gZ19GbG9hdENvbW1hbmRzW25hbWVdLT5HZXRTdGF0ZSgpOwoJCWlmIChJbUd1aTo6U2xpZGVyRmxvYXQoUHJldHR5UHJpbnRMYWJlbChuYW1lKS5jX3N0cigpLCAmbmV3VmFsLCBtaW4sIG1heCwgIiUuMWYiKSkKCQl7CgkJCWdfRmxvYXRDb21tYW5kc1tuYW1lXS0+U2V0U3RhdGUobmV3VmFsKTsKCQkJdiA9IG5ld1ZhbDsKCQkJU2F2ZVNldHRpbmdzKCk7CgkJfQoJfQoKCXN0YXRpYyB2b2lkIERyYXdDb2xvcnNUYWIoKQoJewoJCWJvb2wgY2hhbmdlZCA9IGZhbHNlOwoJCUltR3VpOjpUZXh0KCJNb2RpZnkgQ29sb3JzOiIpOwoJCUltR3VpOjpTZXBhcmF0b3IoKTsKCQlmb3IgKGludCBpID0gMDsgaSA8IEltR3VpQ29sX0NPVU5UOyArK2kpCgkJewoJCQlhdXRvJiBjbWQgPSBnX0NvbG9yQ29tbWFuZHNbaV07CgkJCWF1dG8gY29sID0gY21kLT5HZXRTdGF0ZSgpOwoKCQkJaWYgKEltR3VpOjpDb2xvckVkaXQ0KFByZXR0eVByaW50TGFiZWwoSW1HdWk6OkdldFN0eWxlQ29sb3JOYW1lKGkpKS5jX3N0cigpLCAoZmxvYXQqKSZjb2wpKQoJCQl7CgkJCQljbWQtPlNldFN0YXRlKGNvbCk7CgkJCQljaGFuZ2VkID0gdHJ1ZTsKCQkJfQoJCX0KCQlpZiAoY2hhbmdlZCkKCQl7CgkJCVN5bmNDb2xvckNvbW1hbmRzVG9TdHlsZSgpOwoJCQlTYXZlU2V0dGluZ3MoKTsKCQl9Cgl9CgoJc3RhdGljIHZvaWQgRHJhd1JvdW5kaW5nVGFiKCkKCXsKCQlib29sIGNoYW5nZWQgPSBmYWxzZTsKCQlJbUd1aTo6VGV4dCgiQWRqdXN0IFJvdW5kaW5nOiIpOwoJCUltR3VpOjpTZXBhcmF0b3IoKTsKCQlmb3IgKGF1dG8mIFtrLCB2XSA6IGdfUm91bmRpbmdWYWx1ZXMpCgkJCWlmIChJbUd1aTo6U2xpZGVyRmxvYXQoUHJldHR5UHJpbnRMYWJlbChrKS5jX3N0cigpLCAmdiwgMC4wZiwgMjAuMGYsICIlLjFmIikpCgkJCQljaGFuZ2VkID0gdHJ1ZTsKCgkJaWYgKGNoYW5nZWQpCgkJewoJCQlTeW5jUm91bmRpbmdUb1N0eWxlKCk7CgkJCVNhdmVTZXR0aW5ncygpOwoJCX0KCX0KCglzdGF0aWMgdm9pZCBEcmF3TGF5b3V0VGFiKCkKCXsKCQlhdXRvJiBzID0gSW1HdWk6OkdldFN0eWxlKCk7CgkJSW1HdWk6OlRleHQoIkxheW91dCAmIEFsaWdubWVudDoiKTsKCQlJbUd1aTo6U2VwYXJhdG9yKCk7CgkJRHJhd1N0eWxlVmVjMigiV2luZG93UGFkZGluZyIsIHMuV2luZG93UGFkZGluZy54LCBzLldpbmRvd1BhZGRpbmcueSwgMC5mLCAzMi5mKTsKCQlEcmF3U3R5bGVWZWMyKCJJdGVtU3BhY2luZyIsIHMuSXRlbVNwYWNpbmcueCwgcy5JdGVtU3BhY2luZy55LCAwLmYsIDMyLmYpOwoJCURyYXdTdHlsZVZlYzIoIkl0ZW1Jbm5lclNwYWNpbmciLCBzLkl0ZW1Jbm5lclNwYWNpbmcueCwgcy5JdGVtSW5uZXJTcGFjaW5nLnksIDAuZiwgMzIuZik7CgkJRHJhd1N0eWxlVmVjMigiVG91Y2hFeHRyYVBhZGRpbmciLCBzLlRvdWNoRXh0cmFQYWRkaW5nLngsIHMuVG91Y2hFeHRyYVBhZGRpbmcueSwgMC5mLCAzMi5mKTsKCQlEcmF3U3R5bGVWZWMyKCJEaXNwbGF5U2FmZUFyZWFQYWRkaW5nIiwgcy5EaXNwbGF5U2FmZUFyZWFQYWRkaW5nLngsIHMuRGlzcGxheVNhZmVBcmVhUGFkZGluZy55LCAwLmYsIDMyLmYpOwoKCQlEcmF3U3R5bGVGbG9hdCgiSW5kZW50U3BhY2luZyIsIHMuSW5kZW50U3BhY2luZywgMC5mLCA2NC5mKTsKCQlEcmF3U3R5bGVGbG9hdCgiQ29sdW1uc01pblNwYWNpbmciLCBzLkNvbHVtbnNNaW5TcGFjaW5nLCAwLmYsIDY0LmYpOwoKCQlEcmF3U3R5bGVWZWMyKCJXaW5kb3dUaXRsZUFsaWduIiwgcy5XaW5kb3dUaXRsZUFsaWduLngsIHMuV2luZG93VGl0bGVBbGlnbi55LCAwLmYsIDEuZik7CgkJRHJhd1N0eWxlVmVjMigiQnV0dG9uVGV4dEFsaWduIiwgcy5CdXR0b25UZXh0QWxpZ24ueCwgcy5CdXR0b25UZXh0QWxpZ24ueSwgMC5mLCAxLmYpOwoJCURyYXdTdHlsZVZlYzIoIlNlbGVjdGFibGVUZXh0QWxpZ24iLCBzLlNlbGVjdGFibGVUZXh0QWxpZ24ueCwgcy5TZWxlY3RhYmxlVGV4dEFsaWduLnksIDAuZiwgMS5mKTsKCX0KCglzdGF0aWMgdm9pZCBEcmF3Qm9yZGVyVGFiKCkKCXsKCQlhdXRvJiBzID0gSW1HdWk6OkdldFN0eWxlKCk7CgkJSW1HdWk6OlRleHQoIkJvcmRlciBTaXplczoiKTsKCQlJbUd1aTo6U2VwYXJhdG9yKCk7CgkJRHJhd1N0eWxlRmxvYXQoIldpbmRvd0JvcmRlclNpemUiLCBzLldpbmRvd0JvcmRlclNpemUsIDAuZiwgOC5mKTsKCQlEcmF3U3R5bGVGbG9hdCgiRnJhbWVCb3JkZXJTaXplIiwgcy5GcmFtZUJvcmRlclNpemUsIDAuZiwgOC5mKTsKCQlEcmF3U3R5bGVGbG9hdCgiVGFiQm9yZGVyU2l6ZSIsIHMuVGFiQm9yZGVyU2l6ZSwgMC5mLCA4LmYpOwoJCURyYXdTdHlsZUZsb2F0KCJQb3B1cEJvcmRlclNpemUiLCBzLlBvcHVwQm9yZGVyU2l6ZSwgMC5mLCA4LmYpOwoJfQoKCXN0YXRpYyB2b2lkIERyYXdHbG9iYWxUYWIoKQoJewoJCWF1dG8mIHMgPSBJbUd1aTo6R2V0U3R5bGUoKTsKCQlJbUd1aTo6VGV4dCgiR2xvYmFsIFNldHRpbmdzOiIpOwoJCUltR3VpOjpTZXBhcmF0b3IoKTsKCQlEcmF3U3R5bGVGbG9hdCgiR2xvYmFsQWxwaGEiLCBzLkFscGhhLCAwLjFmLCAxLmYpOwoJCURyYXdTdHlsZUZsb2F0KCJEaXNhYmxlZEFscGhhIiwgcy5EaXNhYmxlZEFscGhhLCAwLmYsIDEuZik7CgkJRHJhd1N0eWxlRmxvYXQoIk1vdXNlQ3Vyc29yU2NhbGUiLCBzLk1vdXNlQ3Vyc29yU2NhbGUsIDAuNWYsIDIuZik7CgkJRHJhd1N0eWxlRmxvYXQoIkN1cnZlVGVzc2VsbGF0aW9uVG9sIiwgcy5DdXJ2ZVRlc3NlbGxhdGlvblRvbCwgMC4xZiwgMTAuZik7Cgl9CgoJc3RhdGljIHZvaWQgRHJhd0ZvbnRUYWIoKQoJewoJCUltR3VpSU8mIGlvID0gSW1HdWk6OkdldElPKCk7CgkJc3RhdGljIGZsb2F0IHNjYWxlID0gaW8uRm9udEdsb2JhbFNjYWxlOwoJCUltR3VpOjpUZXh0KCJGb250IENvbmZpZ3VyYXRpb246Iik7CgkJSW1HdWk6OlNlcGFyYXRvcigpOwoJCUltR3VpOjpUZXh0KCJDdXJyZW50IFNjYWxlOiAlLjJmIiwgaW8uRm9udEdsb2JhbFNjYWxlKTsKCQlJbUd1aTo6U2xpZGVyRmxvYXQoIkZvbnQgU2NhbGUiLCAmc2NhbGUsIDAuNWYsIDIuMGYsICIlLjJmIik7CgkJaWYgKEltR3VpOjpCdXR0b24oIuW6lOeUqOWtl+S9k+e8qeaUviIpKQoJCQlpby5Gb250R2xvYmFsU2NhbGUgPSBzY2FsZTsKCX0KCglzdGQ6OnNoYXJlZF9wdHI8Q2F0ZWdvcnk+IERyYXdHVUlTZXR0aW5nc01lbnUoKQoJewoJCUluaXRpYWxpemVDb2xvckNvbW1hbmRzKCk7CgkJYXV0byBpbUd1aUN1c3RvbVN0eWxlID0gc3RkOjptYWtlX3NoYXJlZDxDYXRlZ29yeT4oIuiHquWumuS5iSIpOwoJCWltR3VpQ3VzdG9tU3R5bGUtPkFkZEl0ZW0oc3RkOjptYWtlX3VuaXF1ZTxJbUd1aUl0ZW0+KFtdIHsKCQkJSW1HdWk6OlRleHQoIkltR3VpIOagt+W8j+e8lui+keWZqCIpOwoJCQlJbUd1aTo6U2VwYXJhdG9yKCk7CgkJCWlmIChJbUd1aTo6QmVnaW5UYWJCYXIoIlN0eWxlVGFicyIpKQoJCQl7CgkJCQlpZiAoSW1HdWk6OkJlZ2luVGFiSXRlbSgiQ29sb3JzIikpCgkJCQl7CgkJCQkJRHJhd0NvbG9yc1RhYigpOwoJCQkJCUltR3VpOjpFbmRUYWJJdGVtKCk7CgkJCQl9CgkJCQlpZiAoSW1HdWk6OkJlZ2luVGFiSXRlbSgiUm91bmRpbmciKSkKCQkJCXsKCQkJCQlEcmF3Um91bmRpbmdUYWIoKTsKCQkJCQlJbUd1aTo6RW5kVGFiSXRlbSgpOwoJCQkJfQoJCQkJaWYgKEltR3VpOjpCZWdpblRhYkl0ZW0oIkxheW91dCIpKQoJCQkJewoJCQkJCURyYXdMYXlvdXRUYWIoKTsKCQkJCQlJbUd1aTo6RW5kVGFiSXRlbSgpOwoJCQkJfQoJCQkJaWYgKEltR3VpOjpCZWdpblRhYkl0ZW0oIkJvcmRlciIpKQoJCQkJewoJCQkJCURyYXdCb3JkZXJUYWIoKTsKCQkJCQlJbUd1aTo6RW5kVGFiSXRlbSgpOwoJCQkJfQoJCQkJaWYgKEltR3VpOjpCZWdpblRhYkl0ZW0oIkdsb2JhbCIpKQoJCQkJewoJCQkJCURyYXdHbG9iYWxUYWIoKTsKCQkJCQlJbUd1aTo6RW5kVGFiSXRlbSgpOwoJCQkJfQoJCQkJaWYgKEltR3VpOjpCZWdpblRhYkl0ZW0oIkZvbnRzIikpCgkJCQl7CgkJCQkJRHJhd0ZvbnRUYWIoKTsKCQkJCQlJbUd1aTo6RW5kVGFiSXRlbSgpOwoJCQkJfQoJCQkJSW1HdWk6OkVuZFRhYkJhcigpOwoJCQl9CgkJfSkpOwoJCXJldHVybiBpbUd1aUN1c3RvbVN0eWxlOwoJfQp9Cg==
+﻿#include "GUISettings.hpp"
+#include "core/commands/ColorCommand.hpp"
+#include "core/commands/Command.hpp"
+#include "core/commands/FloatCommand.hpp"
+#include "core/frontend/manager/styles/Themes.hpp"
+#include <regex>
+
+namespace YimMenu
+{
+	static std::vector<std::unique_ptr<ColorCommand>> g_ColorCommands;
+	static std::unordered_map<std::string, float> g_RoundingValues;
+	static std::unordered_map<std::string, std::unique_ptr<FloatCommand>> g_FloatCommands; // Global map for all FloatCommands
+	static bool g_ColorInit = false, g_RoundingInit = false;
+
+	static const std::string kSettingsFile = [] {
+		char* path = nullptr;
+		size_t len = 0;
+		_dupenv_s(&path, &len, "APPDATA");
+		std::string full = std::string(path ? path : "") + "\\YimMenuV2\\themes.json";
+		free(path);
+		return full;
+	}();
+
+	static std::string PrettyPrintLabel(const std::string& raw)
+	{
+		std::string out = raw;
+		if (out.size() > 2 && out.compare(out.size() - 2, 2, "_X") == 0)
+			out.replace(out.size() - 2, 2, " Horizontal");
+		else if (out.size() > 2 && out.compare(out.size() - 2, 2, "_Y") == 0)
+			out.replace(out.size() - 2, 2, " Vertical");
+
+		std::string spaced;
+		spaced.reserve(out.size() + 10);
+		for (size_t i = 0; i < out.size(); ++i)
+		{
+			if (i > 0 && isupper(out[i]) && islower(out[i - 1]))
+				spaced += ' ';
+			spaced += out[i];
+		}
+
+		std::regex uscore_re("_");
+		spaced = std::regex_replace(spaced, uscore_re, " ");
+
+		return spaced;
+	}
+
+	void SyncColorCommandsToStyle()
+	{
+		auto& style = ImGui::GetStyle();
+		for (int i = 0; i < ImGuiCol_COUNT; i++)
+			style.Colors[i] = g_ColorCommands[i]->GetState();
+	}
+
+	static void SyncRoundingToStyle()
+	{
+		auto& s = ImGui::GetStyle();
+		for (auto& [k, v] : g_RoundingValues)
+			if (k == "WindowRounding")
+				s.WindowRounding = v;
+			else if (k == "FrameRounding")
+				s.FrameRounding = v;
+			else if (k == "GrabRounding")
+				s.GrabRounding = v;
+			else if (k == "ScrollbarRounding")
+				s.ScrollbarRounding = v;
+			else if (k == "ChildRounding")
+				s.ChildRounding = v;
+			else if (k == "PopupRounding")
+				s.PopupRounding = v;
+			else if (k == "TabRounding")
+				s.TabRounding = v;
+	}
+
+	static void LoadSettings()
+	{
+		if (!std::filesystem::exists(kSettingsFile))
+			return;
+		std::ifstream file(kSettingsFile);
+		nlohmann::json json;
+		file >> json;
+
+		// Load colors
+		for (int i = 0; i < ImGuiCol_COUNT; ++i)
+			if (auto it = json.find(ImGui::GetStyleColorName(i)); it != json.end() && it->is_array())
+				g_ColorCommands[i]->SetState(ImVec4((*it)[0], (*it)[1], (*it)[2], (*it)[3]));
+
+		// Load rounding values
+		for (const char* key : {"WindowRounding", "FrameRounding", "GrabRounding", "ScrollbarRounding", "ChildRounding", "PopupRounding", "TabRounding"})
+			if (auto it = json.find(key); it != json.end())
+				g_RoundingValues[key] = *it;
+
+		// Load all float command values (except colors and rounding, which are handled)
+		for (auto& [key, cmd] : g_FloatCommands)
+		{
+			if (auto it = json.find(key); it != json.end() && it->is_number())
+			{
+				cmd->SetState(it->get<float>());
+			}
+		}
+	}
+
+	static void SaveSettings()
+	{
+		nlohmann::json json;
+
+		// Save colors
+		for (int i = 0; i < ImGuiCol_COUNT; ++i)
+		{
+			auto c = g_ColorCommands[i]->GetState();
+			json[ImGui::GetStyleColorName(i)] = {c.x, c.y, c.z, c.w};
+		}
+
+		// Save rounding
+		for (auto& [k, v] : g_RoundingValues)
+			json[k] = v;
+
+		// Save floats
+		for (auto& [k, cmd] : g_FloatCommands)
+			json[k] = cmd->GetState();
+
+		std::filesystem::create_directories(std::filesystem::path(kSettingsFile).parent_path());
+		std::ofstream(kSettingsFile) << json.dump(4);
+	}
+
+	void ApplyThemeToImGui()
+	{
+		auto& style = ImGui::GetStyle();
+
+		for (int i = 0; i < ImGuiCol_COUNT; ++i)
+			style.Colors[i] = g_ColorCommands[i]->GetState();
+
+		style.WindowRounding = g_RoundingValues["WindowRounding"];
+		style.FrameRounding = g_RoundingValues["FrameRounding"];
+		style.GrabRounding = g_RoundingValues["GrabRounding"];
+		style.ScrollbarRounding = g_RoundingValues["ScrollbarRounding"];
+		style.ChildRounding = g_RoundingValues["ChildRounding"];
+		style.PopupRounding = g_RoundingValues["PopupRounding"];
+		style.TabRounding = g_RoundingValues["TabRounding"];
+	}
+
+
+	void InitializeColorCommands()
+	{
+		if (g_ColorInit)
+			return;
+		auto& style = ImGui::GetStyle();
+		for (int i = 0; i < ImGuiCol_COUNT; ++i)
+			g_ColorCommands.emplace_back(std::make_unique<ColorCommand>(
+			    "ColorCommand." + std::string(ImGui::GetStyleColorName(i)),
+			    ImGui::GetStyleColorName(i),
+			    "Edit color for " + std::string(ImGui::GetStyleColorName(i)),
+			    style.Colors[i]));
+
+		if (!g_RoundingInit)
+		{
+			g_RoundingInit = true;
+			g_RoundingValues = {
+			    {"WindowRounding", style.WindowRounding},
+			    {"FrameRounding", style.FrameRounding},
+			    {"GrabRounding", style.GrabRounding},
+			    {"ScrollbarRounding", style.ScrollbarRounding},
+			    {"ChildRounding", style.ChildRounding},
+			    {"PopupRounding", style.PopupRounding},
+			    {"TabRounding", style.TabRounding}};
+		}
+
+		LoadSettings();
+		SyncColorCommandsToStyle();
+		SyncRoundingToStyle();
+		g_ColorInit = true;
+	}
+
+	static void DrawStyleVec2(const char* label, float& x, float& y, float min, float max)
+	{
+		std::string nameX = std::string(label) + "_X";
+		std::string nameY = std::string(label) + "_Y";
+
+		// Use global float commands map
+		if (!g_FloatCommands.count(nameX))
+			g_FloatCommands[nameX] = std::make_unique<FloatCommand>(nameX.c_str(), nameX.c_str(), "Adjust " + nameX, min, max, x);
+		if (!g_FloatCommands.count(nameY))
+			g_FloatCommands[nameY] = std::make_unique<FloatCommand>(nameY.c_str(), nameY.c_str(), "Adjust " + nameY, min, max, y);
+
+		float newX = g_FloatCommands[nameX]->GetState();
+		float newY = g_FloatCommands[nameY]->GetState();
+
+		bool changed = false;
+		changed |= ImGui::SliderFloat(PrettyPrintLabel(nameX).c_str(), &newX, min, max, "%.1f");
+		changed |= ImGui::SliderFloat(PrettyPrintLabel(nameY).c_str(), &newY, min, max, "%.1f");
+
+		if (changed)
+		{
+			g_FloatCommands[nameX]->SetState(newX);
+			g_FloatCommands[nameY]->SetState(newY);
+			x = newX;
+			y = newY;
+			SaveSettings();
+		}
+	}
+
+	static void DrawStyleFloat(const char* label, float& v, float min, float max)
+	{
+		std::string name(label);
+
+		if (!g_FloatCommands.count(name))
+			g_FloatCommands[name] = std::make_unique<FloatCommand>(name.c_str(), name.c_str(), "Adjust " + name, min, max, v);
+
+		float newVal = g_FloatCommands[name]->GetState();
+		if (ImGui::SliderFloat(PrettyPrintLabel(name).c_str(), &newVal, min, max, "%.1f"))
+		{
+			g_FloatCommands[name]->SetState(newVal);
+			v = newVal;
+			SaveSettings();
+		}
+	}
+
+	static void DrawColorsTab()
+	{
+		bool changed = false;
+		ImGui::Text("Modify Colors:");
+		ImGui::Separator();
+		for (int i = 0; i < ImGuiCol_COUNT; ++i)
+		{
+			auto& cmd = g_ColorCommands[i];
+			auto col = cmd->GetState();
+
+			if (ImGui::ColorEdit4(PrettyPrintLabel(ImGui::GetStyleColorName(i)).c_str(), (float*)&col))
+			{
+				cmd->SetState(col);
+				changed = true;
+			}
+		}
+		if (changed)
+		{
+			SyncColorCommandsToStyle();
+			SaveSettings();
+		}
+	}
+
+	static void DrawRoundingTab()
+	{
+		bool changed = false;
+		ImGui::Text("Adjust Rounding:");
+		ImGui::Separator();
+		for (auto& [k, v] : g_RoundingValues)
+			if (ImGui::SliderFloat(PrettyPrintLabel(k).c_str(), &v, 0.0f, 20.0f, "%.1f"))
+				changed = true;
+
+		if (changed)
+		{
+			SyncRoundingToStyle();
+			SaveSettings();
+		}
+	}
+
+	static void DrawLayoutTab()
+	{
+		auto& s = ImGui::GetStyle();
+		ImGui::Text("Layout & Alignment:");
+		ImGui::Separator();
+		DrawStyleVec2("WindowPadding", s.WindowPadding.x, s.WindowPadding.y, 0.f, 32.f);
+		DrawStyleVec2("ItemSpacing", s.ItemSpacing.x, s.ItemSpacing.y, 0.f, 32.f);
+		DrawStyleVec2("ItemInnerSpacing", s.ItemInnerSpacing.x, s.ItemInnerSpacing.y, 0.f, 32.f);
+		DrawStyleVec2("TouchExtraPadding", s.TouchExtraPadding.x, s.TouchExtraPadding.y, 0.f, 32.f);
+		DrawStyleVec2("DisplaySafeAreaPadding", s.DisplaySafeAreaPadding.x, s.DisplaySafeAreaPadding.y, 0.f, 32.f);
+
+		DrawStyleFloat("IndentSpacing", s.IndentSpacing, 0.f, 64.f);
+		DrawStyleFloat("ColumnsMinSpacing", s.ColumnsMinSpacing, 0.f, 64.f);
+
+		DrawStyleVec2("WindowTitleAlign", s.WindowTitleAlign.x, s.WindowTitleAlign.y, 0.f, 1.f);
+		DrawStyleVec2("ButtonTextAlign", s.ButtonTextAlign.x, s.ButtonTextAlign.y, 0.f, 1.f);
+		DrawStyleVec2("SelectableTextAlign", s.SelectableTextAlign.x, s.SelectableTextAlign.y, 0.f, 1.f);
+	}
+
+	static void DrawBorderTab()
+	{
+		auto& s = ImGui::GetStyle();
+		ImGui::Text("Border Sizes:");
+		ImGui::Separator();
+		DrawStyleFloat("WindowBorderSize", s.WindowBorderSize, 0.f, 8.f);
+		DrawStyleFloat("FrameBorderSize", s.FrameBorderSize, 0.f, 8.f);
+		DrawStyleFloat("TabBorderSize", s.TabBorderSize, 0.f, 8.f);
+		DrawStyleFloat("PopupBorderSize", s.PopupBorderSize, 0.f, 8.f);
+	}
+
+	static void DrawGlobalTab()
+	{
+		auto& s = ImGui::GetStyle();
+		ImGui::Text("Global Settings:");
+		ImGui::Separator();
+		DrawStyleFloat("GlobalAlpha", s.Alpha, 0.1f, 1.f);
+		DrawStyleFloat("DisabledAlpha", s.DisabledAlpha, 0.f, 1.f);
+		DrawStyleFloat("MouseCursorScale", s.MouseCursorScale, 0.5f, 2.f);
+		DrawStyleFloat("CurveTessellationTol", s.CurveTessellationTol, 0.1f, 10.f);
+	}
+
+	static void DrawFontTab()
+	{
+		ImGuiIO& io = ImGui::GetIO();
+		static float scale = io.FontGlobalScale;
+		ImGui::Text("Font Configuration:");
+		ImGui::Separator();
+		ImGui::Text("Current Scale: %.2f", io.FontGlobalScale);
+		ImGui::SliderFloat("Font Scale", &scale, 0.5f, 2.0f, "%.2f");
+		if (ImGui::Button("应用字体缩放"))
+			io.FontGlobalScale = scale;
+	}
+
+	std::shared_ptr<Category> DrawGUISettingsMenu()
+	{
+		InitializeColorCommands();
+		auto imGuiCustomStyle = std::make_shared<Category>("自定义");
+		imGuiCustomStyle->AddItem(std::make_unique<ImGuiItem>([] {
+			ImGui::Text("ImGui 样式编辑器");
+			ImGui::Separator();
+			if (ImGui::BeginTabBar("StyleTabs"))
+			{
+				if (ImGui::BeginTabItem("Colors"))
+				{
+					DrawColorsTab();
+					ImGui::EndTabItem();
+				}
+				if (ImGui::BeginTabItem("Rounding"))
+				{
+					DrawRoundingTab();
+					ImGui::EndTabItem();
+				}
+				if (ImGui::BeginTabItem("Layout"))
+				{
+					DrawLayoutTab();
+					ImGui::EndTabItem();
+				}
+				if (ImGui::BeginTabItem("Border"))
+				{
+					DrawBorderTab();
+					ImGui::EndTabItem();
+				}
+				if (ImGui::BeginTabItem("Global"))
+				{
+					DrawGlobalTab();
+					ImGui::EndTabItem();
+				}
+				if (ImGui::BeginTabItem("Fonts"))
+				{
+					DrawFontTab();
+					ImGui::EndTabItem();
+				}
+				ImGui::EndTabBar();
+			}
+		}));
+		return imGuiCustomStyle;
+	}
+}

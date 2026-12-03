@@ -1,1 +1,100 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiY29yZS9ob29raW5nL0RldG91ckhvb2suaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL05hdGl2ZUhvb2tzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL05hdGl2ZXMuaHBwIgojaW5jbHVkZSAiZ2FtZS9ob29rcy9Ib29rcy5ocHAiCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCIKI2luY2x1ZGUgInR5cGVzL2dhbWVfZmlsZXMvQ0dhbWVEYXRhSGFzaC5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgRHVtcERhdGFIYXNoIDogcHVibGljIENvbW1hbmQKCXsKCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQl7CgkJCWF1dG8gbG9nID0gTE9HKFZFUkJPU0UpOwoJCQlsb2cgPDwgIkRMQyBIYXNoOiAiCgkJCSAgICA8PCBCYXNlSG9vazo6R2V0PEhvb2tzOjpOZXR3b3JrOjpHZXRETENIYXNoLCBEZXRvdXJIb29rPGRlY2x0eXBlKCZIb29rczo6TmV0d29yazo6R2V0RExDSGFzaCk+PigpLT5PcmlnaW5hbCgpKAoJCQkgICAgICAgICAgICpQb2ludGVycy5ETENNYW5hZ2VyLAoJCQkgICAgICAgICAgIDApCgkJCSAgICA8PCAiXG4iOwoJCQlpZiAoYXV0byBoYXNoZXMgPSBQb2ludGVycy5HYW1lRGF0YUhhc2gpCgkJCXsKCQkJCWxvZyA8PCAidmFsaWRIYXNoZXMgPSB7IiA8PCAiXG4iOwoJCQkJZm9yIChpbnQgaSA9IDA7IGkgPCBoYXNoZXMtPm1fRGF0YS5zaXplKCk7IGkrKykKCQkJCQlsb2cgPDwgaGFzaGVzLT5tX0RhdGFbaV0uZ2V0RGF0YSgpIDw8ICIsIC8vICIgPDwgaSA8PCAiXG4iOwoJCQkJbG9nIDw8ICJ9OyI7CgkJCX0KCQl9Cgl9OwoJc3RhdGljIER1bXBEYXRhSGFzaCBfRHVtcERhdGFIYXNoeyJkdW1wZGF0YWhhc2giLCAi5a+85Ye65pWw5o2u5ZOI5biMIiwgIuWwhuW9k+WJjeaVsOaNruWTiOW4jOi+k+WHuuWIsOaOp+WItuWPsCJ9OwoKCXN0YXRpYyB2b2lkIFBhY2tPcmRlckhvb2socmFnZTo6c2NyTmF0aXZlQ2FsbENvbnRleHQqIGN0eCk7CgljbGFzcyBTcG9vZkRhdGFIYXNoIDogcHVibGljIEJvb2xDb21tYW5kCgl7CgkJdXNpbmcgQm9vbENvbW1hbmQ6OkJvb2xDb21tYW5kOwoKCQlzdGQ6OmFycmF5PHN0ZDo6dWludDMyX3QsIDE2PiBvcmlnSGFzaGVzOwoKCQl2aXJ0dWFsIHZvaWQgT25FbmFibGUoKSBvdmVycmlkZQoJCXsKCQkJTmF0aXZlSG9va3M6OkFkZEhvb2soTmF0aXZlSG9va3M6OkFMTF9TQ1JJUFRTLCBOYXRpdmVJbmRleDo6R0VUX0VWRVJfSEFEX0JBRF9QQUNLX09SREVSLCAmUGFja09yZGVySG9vayk7CgoJCQljb25zdGV4cHIgc3RkOjphcnJheTxzdGQ6OnVpbnQzMl90LCAxNj4gdmFsaWRIYXNoZXMgPSB7CgkJCSAgICAzMDg2ODU3OTQzLCAvLyAwCgkJCSAgICAxMDI5LCAgICAgICAvLyAxCgkJCSAgICA1Nzg5NDIzMjcsICAvLyAyCgkJCSAgICA0NzIsICAgICAgICAvLyAzCgkJCSAgICAwLCAgICAgICAgICAvLyA0CgkJCSAgICAwLCAgICAgICAgICAvLyA1CgkJCSAgICAzNDcxNTg2NTk5LCAvLyA2CgkJCSAgICAwLCAgICAgICAgICAvLyA3CgkJCSAgICAwLCAgICAgICAgICAvLyA4CgkJCSAgICAxNzMxMDk4Nzk1LCAvLyA5CgkJCSAgICAyMzQ0OTMwMTIsICAvLyAxMAoJCQkgICAgMTk5ODcsICAgICAgLy8gMTEKCQkJICAgIDE5NDkzNDc1MzMsIC8vIDEyCgkJCSAgICAzMDcxNDM4MzcsICAvLyAxMwoJCQkgICAgMjczODAzMzc4OSwgLy8gMTQKCQkJICAgIDIwMDI5OTM5MSwgIC8vIDE1CgkJCX07CgkJCWlmIChhdXRvIGhhc2hlcyA9IFBvaW50ZXJzLkdhbWVEYXRhSGFzaCkKCQkJewoJCQkJZm9yIChpbnQgaSA9IDA7IGkgPCBoYXNoZXMtPm1fRGF0YS5zaXplKCk7IGkrKykKCQkJCQlvcmlnSGFzaGVzW2ldID0gaGFzaGVzLT5tX0RhdGFbaV07CgoJCQkJZm9yIChpbnQgaSA9IDA7IGkgPCB2YWxpZEhhc2hlcy5zaXplKCk7IGkrKykKCQkJCQloYXNoZXMtPm1fRGF0YVtpXSA9IHZhbGlkSGFzaGVzW2ldOwoJCQl9CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25EaXNhYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCWlmIChhdXRvIGhhc2hlcyA9IFBvaW50ZXJzLkdhbWVEYXRhSGFzaCkKCQkJewoJCQkJZm9yIChpbnQgaSA9IDA7IGkgPCBvcmlnSGFzaGVzLnNpemUoKTsgaSsrKQoJCQkJCWhhc2hlcy0+bV9EYXRhW2ldID0gb3JpZ0hhc2hlc1tpXTsKCQkJfQoJCX0KCX07CgoJc3RhdGljIFNwb29mRGF0YUhhc2ggX1Nwb29mRGF0YUhhc2h7InNwb29mZGF0YWhhc2giLCAi5Lyq6KOF5pWw5o2u5ZOI5biMIiwgIuWFgeiuuOS9oOWKoOWFpeijheaciSBycGYg5qih57uE77yI5oiW5ri45oiP5pyq5a6M5pW05a6J6KOF77yJ55qE546p5a6244CCIn07CgoJc3RhdGljIHZvaWQgUGFja09yZGVySG9vayhyYWdlOjpzY3JOYXRpdmVDYWxsQ29udGV4dCogY3R4KQoJewoJCXJldHVybiBjdHgtPlNldFJldHVyblZhbHVlKEZBTFNFKTsKCX0KfQoKbmFtZXNwYWNlIFlpbU1lbnU6Okhvb2tzCnsKCXVpbnQzMl90IE5ldHdvcms6OkdldERMQ0hhc2godm9pZCogbWFuYWdlciwgdWludDMyX3Qgc2VlZCkKCXsKCQlpZiAoWWltTWVudTo6RmVhdHVyZXM6Ol9TcG9vZkRhdGFIYXNoLkdldFN0YXRlKCkpCgkJCXJldHVybiAxNjMxNDgwMDAxOwoKCQlyZXR1cm4gQmFzZUhvb2s6OkdldDxOZXR3b3JrOjpHZXRETENIYXNoLCBEZXRvdXJIb29rPGRlY2x0eXBlKCZOZXR3b3JrOjpHZXRETENIYXNoKT4+KCktPk9yaWdpbmFsKCkobWFuYWdlciwgc2VlZCk7Cgl9Cn0=
+﻿#include "core/commands/BoolCommand.hpp"
+#include "core/hooking/DetourHook.hpp"
+#include "game/backend/NativeHooks.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/hooks/Hooks.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/game_files/CGameDataHash.hpp"
+
+namespace YimMenu::Features
+{
+	class DumpDataHash : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			auto log = LOG(VERBOSE);
+			log << "DLC Hash: "
+			    << BaseHook::Get<Hooks::Network::GetDLCHash, DetourHook<decltype(&Hooks::Network::GetDLCHash)>>()->Original()(
+			           *Pointers.DLCManager,
+			           0)
+			    << "\n";
+			if (auto hashes = Pointers.GameDataHash)
+			{
+				log << "validHashes = {" << "\n";
+				for (int i = 0; i < hashes->m_Data.size(); i++)
+					log << hashes->m_Data[i].getData() << ", // " << i << "\n";
+				log << "};";
+			}
+		}
+	};
+	static DumpDataHash _DumpDataHash{"dumpdatahash", "导出数据哈希", "将当前数据哈希输出到控制台"};
+
+	static void PackOrderHook(rage::scrNativeCallContext* ctx);
+	class SpoofDataHash : public BoolCommand
+	{
+		using BoolCommand::BoolCommand;
+
+		std::array<std::uint32_t, 16> origHashes;
+
+		virtual void OnEnable() override
+		{
+			NativeHooks::AddHook(NativeHooks::ALL_SCRIPTS, NativeIndex::GET_EVER_HAD_BAD_PACK_ORDER, &PackOrderHook);
+
+			constexpr std::array<std::uint32_t, 16> validHashes = {
+			    3086857943, // 0
+			    1029,       // 1
+			    578942327,  // 2
+			    472,        // 3
+			    0,          // 4
+			    0,          // 5
+			    3471586599, // 6
+			    0,          // 7
+			    0,          // 8
+			    1731098795, // 9
+			    234493012,  // 10
+			    19987,      // 11
+			    1949347533, // 12
+			    307143837,  // 13
+			    2738033789, // 14
+			    200299391,  // 15
+			};
+			if (auto hashes = Pointers.GameDataHash)
+			{
+				for (int i = 0; i < hashes->m_Data.size(); i++)
+					origHashes[i] = hashes->m_Data[i];
+
+				for (int i = 0; i < validHashes.size(); i++)
+					hashes->m_Data[i] = validHashes[i];
+			}
+		}
+
+		virtual void OnDisable() override
+		{
+			if (auto hashes = Pointers.GameDataHash)
+			{
+				for (int i = 0; i < origHashes.size(); i++)
+					hashes->m_Data[i] = origHashes[i];
+			}
+		}
+	};
+
+	static SpoofDataHash _SpoofDataHash{"spoofdatahash", "伪装数据哈希", "允许你加入装有 rpf 模组（或游戏未完整安装）的玩家。"};
+
+	static void PackOrderHook(rage::scrNativeCallContext* ctx)
+	{
+		return ctx->SetReturnValue(FALSE);
+	}
+}
+
+namespace YimMenu::Hooks
+{
+	uint32_t Network::GetDLCHash(void* manager, uint32_t seed)
+	{
+		if (YimMenu::Features::_SpoofDataHash.GetState())
+			return 1631480001;
+
+		return BaseHook::Get<Network::GetDLCHash, DetourHook<decltype(&Network::GetDLCHash)>>()->Original()(manager, seed);
+	}
+}

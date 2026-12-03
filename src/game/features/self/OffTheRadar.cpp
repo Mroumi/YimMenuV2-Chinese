@@ -1,1 +1,31 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdEdsb2JhbC5ocHAiCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCIKI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9nbG9iYWxzL0dsb2JhbFBsYXllckJELmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBPZmZUaGVSYWRhciA6IHB1YmxpYyBMb29wZWRDb21tYW5kCgl7CgkJdXNpbmcgTG9vcGVkQ29tbWFuZDo6TG9vcGVkQ29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uVGljaygpIG92ZXJyaWRlCgkJewoJCQlpZiAoYXV0byBncGJkID0gR2xvYmFsUGxheWVyQkQ6OkdldCgpOyBncGJkICYmIFNjcmlwdHM6OlNhZmVUb01vZGlmeUZyZWVtb2RlQnJvYWRjYXN0R2xvYmFscygpKQoJCQl7CgkJCQkqU2NyaXB0R2xvYmFsKDI2NzMyNzYpLkF0KDU4KS5BczxpbnQqPigpID0gKlBvaW50ZXJzLk5ldHdvcmtUaW1lOwoJCQkJZ3BiZC0+RW50cmllc1tTZWxmOjpHZXRQbGF5ZXIoKS5HZXRJZCgpXS5PZmZSYWRhckFjdGl2ZSA9IHRydWU7CgkJCX0KCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkRpc2FibGUoKSBvdmVycmlkZQoJCXsKCQkJaWYgKGF1dG8gZ3BiZCA9IEdsb2JhbFBsYXllckJEOjpHZXQoKTsgZ3BiZCAmJiBTY3JpcHRzOjpTYWZlVG9Nb2RpZnlGcmVlbW9kZUJyb2FkY2FzdEdsb2JhbHMoKSkKCQkJCWdwYmQtPkVudHJpZXNbU2VsZjo6R2V0UGxheWVyKCkuR2V0SWQoKV0uT2ZmUmFkYXJBY3RpdmUgPSBmYWxzZTsKCQl9Cgl9OwoKCXN0YXRpYyBPZmZUaGVSYWRhciBfT2ZmVGhlUmFkYXJ7Im90ciIsICLpm7fovr7pmpDouqsiLCAi5Zyo6Zu36L6+5LiK5a+55YW25LuW546p5a626ZqQ6JeP5L2gIn07Cn0=
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Scripts.hpp"
+#include "game/gta/ScriptGlobal.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/script/globals/GlobalPlayerBD.hpp"
+
+namespace YimMenu::Features
+{
+	class OffTheRadar : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			if (auto gpbd = GlobalPlayerBD::Get(); gpbd && Scripts::SafeToModifyFreemodeBroadcastGlobals())
+			{
+				*ScriptGlobal(2673276).At(58).As<int*>() = *Pointers.NetworkTime;
+				gpbd->Entries[Self::GetPlayer().GetId()].OffRadarActive = true;
+			}
+		}
+
+		virtual void OnDisable() override
+		{
+			if (auto gpbd = GlobalPlayerBD::Get(); gpbd && Scripts::SafeToModifyFreemodeBroadcastGlobals())
+				gpbd->Entries[Self::GetPlayer().GetId()].OffRadarActive = false;
+		}
+	};
+
+	static OffTheRadar _OffTheRadar{"otr", "雷达隐身", "在雷达上对其他玩家隐藏你"};
+}

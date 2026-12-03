@@ -1,1 +1,101 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9Qb29scy5ocHAiCiNpbmNsdWRlIDxnYW1lL2d0YS9OYXRpdmVzLmhwcD4KI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvRmxvYXRDb21tYW5kLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CglzdGF0aWMgRmxvYXRDb21tYW5kIF9NZWxlZURhbWFnZVNjYWxlewoJICAgICJtZWxlZWRhbWFnZXNjYWxlIiwgIui/keaImOS8pOWus+WAjeeOhyIsICLorr7nva7ov5HmiJjkvKTlrrPlgI3njociLAoJICAgIDAuMGYsCgkgICAgMTAuMGYsCgkgICAgMS4wZn07CgoJY2xhc3MgTWVsZWVEYW1hZ2UgOiBwdWJsaWMgTG9vcGVkQ29tbWFuZAoJewoJCXVzaW5nIExvb3BlZENvbW1hbmQ6Okxvb3BlZENvbW1hbmQ7CgoJCXZvaWQgYXBwbHlGb3JjZVRvVGFyZ2V0KEhhc2ggdGFyZ2V0LCBmbG9hdCBzY2FsZSkKCQl7CgkJCU5FVFdPUks6Ok5FVFdPUktfUkVRVUVTVF9DT05UUk9MX09GX0VOVElUWSh0YXJnZXQpOwoKCQkJVmVjdG9yMyBmcm9tID0gRU5USVRZOjpHRVRfRU5USVRZX0NPT1JEUyhTZWxmOjpHZXRQZWQoKS5HZXRIYW5kbGUoKSwgdHJ1ZSk7CgkJCVZlY3RvcjMgdG8gPSBFTlRJVFk6OkdFVF9FTlRJVFlfQ09PUkRTKHRhcmdldCwgdHJ1ZSk7CgoJCQlWZWN0b3IzIGRpcmVjdGlvbiA9IHsKCQkJICAgIHRvLnggLSBmcm9tLngsCgkJCSAgICB0by55IC0gZnJvbS55LAoJCQkgICAgMC4wZn07CgoJCQlmbG9hdCBsZW4gPSBzdGQ6OnNxcnQoZGlyZWN0aW9uLnggKiBkaXJlY3Rpb24ueCArIGRpcmVjdGlvbi55ICogZGlyZWN0aW9uLnkpOwoJCQlpZiAobGVuID4gMC4wZikKCQkJewoJCQkJZGlyZWN0aW9uLnggLz0gbGVuOwoJCQkJZGlyZWN0aW9uLnkgLz0gbGVuOwoJCQl9CgoJCQlmbG9hdCBmb3JjZVNjYWxlID0gc2NhbGU7CgkJCWRpcmVjdGlvbi54ICo9IGZvcmNlU2NhbGU7CgkJCWRpcmVjdGlvbi55ICo9IGZvcmNlU2NhbGU7CgoJCQlFTlRJVFk6OkFQUExZX0ZPUkNFX1RPX0VOVElUWSgKCQkJICAgIHRhcmdldCwKCQkJICAgIDAsCgkJCSAgICAwLjBmLAoJCQkgICAgMC4wZiwKCQkJICAgIDE1LjBmLAoJCQkgICAgMCwKCQkJICAgIDAsCgkJCSAgICAwLAoJCQkgICAgMCwKCQkJICAgIHRydWUsCgkJCSAgICBmYWxzZSwKCQkJICAgIHRydWUsCgkJCSAgICBmYWxzZSwKCQkJICAgIHRydWUpOwoKCQkJRU5USVRZOjpBUFBMWV9GT1JDRV9UT19FTlRJVFlfQ0VOVEVSX09GX01BU1MoCgkJCSAgICB0YXJnZXQsCgkJCSAgICAwLAoJCQkgICAgZGlyZWN0aW9uLngsCgkJCSAgICBkaXJlY3Rpb24ueSwKCQkJICAgIC0xLjBmLAoJCQkgICAgdHJ1ZSwKCQkJICAgIGZhbHNlLAoJCQkgICAgdHJ1ZSwKCQkJICAgIHRydWUpOwoJCX0KCgkJdm9pZCBPblRpY2soKSBvdmVycmlkZQoJCXsKCQkJZmxvYXQgc2NhbGUgPSBfTWVsZWVEYW1hZ2VTY2FsZS5HZXRTdGF0ZSgpOwoJCQlpZiAoc2NhbGUgPD0gMC4wZikKCQkJCXJldHVybjsKCgkJCUhhc2ggd2VhcG9uID0gV0VBUE9OOjpHRVRfU0VMRUNURURfUEVEX1dFQVBPTihTZWxmOjpHZXRQZWQoKS5HZXRIYW5kbGUoKSk7CgoJCQlQTEFZRVI6OlNFVF9QTEFZRVJfTUVMRUVfV0VBUE9OX0RBTUFHRV9NT0RJRklFUihTZWxmOjpHZXRQbGF5ZXIoKS5HZXRJZCgpLCBzY2FsZSwgMSk7CgoJCQlIYXNoIHRhcmdldCA9IFBFRDo6R0VUX01FTEVFX1RBUkdFVF9GT1JfUEVEKFNlbGY6OkdldFBlZCgpLkdldEhhbmRsZSgpKTsKCQkJaWYgKHRhcmdldCAhPSAwICYmIEVOVElUWTo6RE9FU19FTlRJVFlfRVhJU1QodGFyZ2V0KSkKCQkJewoJCQkJaWYgKFBFRDo6SVNfUEVEX1BFUkZPUk1JTkdfTUVMRUVfQUNUSU9OKFNlbGY6OkdldFBlZCgpLkdldEhhbmRsZSgpKSkKCQkJCXsKCQkJCQlpZiAoV0VBUE9OOjpIQVNfRU5USVRZX0JFRU5fREFNQUdFRF9CWV9XRUFQT04odGFyZ2V0LCB3ZWFwb24sIDApKQoJCQkJCXsKCQkJCQkJYXBwbHlGb3JjZVRvVGFyZ2V0KHRhcmdldCwgc2NhbGUpOwoJCQkJCX0KCQkJCX0KCQkJfQoJCX0KCQl2b2lkIE9uRGlzYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlQTEFZRVI6OlNFVF9QTEFZRVJfTUVMRUVfV0VBUE9OX0RBTUFHRV9NT0RJRklFUihTZWxmOjpHZXRQbGF5ZXIoKS5HZXRJZCgpLCAxLjBmLCAxKTsKCQl9CgoJfTsKCglzdGF0aWMgTWVsZWVEYW1hZ2UgX01lbGVlRGFtYWdlewoJICAgICJtZWxlZWRhbWFnZSIsICLov5HmiJjkvKTlrrMiLCAi5YWB6K645L+u5pS55L2g55qE6L+R5oiY5Lyk5a6z6L6T5Ye6In07Cn0K
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Pools.hpp"
+#include <game/gta/Natives.hpp>
+#include "core/commands/FloatCommand.hpp"
+
+namespace YimMenu::Features
+{
+	static FloatCommand _MeleeDamageScale{
+	    "meleedamagescale", "近战伤害倍率", "设置近战伤害倍率",
+	    0.0f,
+	    10.0f,
+	    1.0f};
+
+	class MeleeDamage : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		void applyForceToTarget(Hash target, float scale)
+		{
+			NETWORK::NETWORK_REQUEST_CONTROL_OF_ENTITY(target);
+
+			Vector3 from = ENTITY::GET_ENTITY_COORDS(Self::GetPed().GetHandle(), true);
+			Vector3 to = ENTITY::GET_ENTITY_COORDS(target, true);
+
+			Vector3 direction = {
+			    to.x - from.x,
+			    to.y - from.y,
+			    0.0f};
+
+			float len = std::sqrt(direction.x * direction.x + direction.y * direction.y);
+			if (len > 0.0f)
+			{
+				direction.x /= len;
+				direction.y /= len;
+			}
+
+			float forceScale = scale;
+			direction.x *= forceScale;
+			direction.y *= forceScale;
+
+			ENTITY::APPLY_FORCE_TO_ENTITY(
+			    target,
+			    0,
+			    0.0f,
+			    0.0f,
+			    15.0f,
+			    0,
+			    0,
+			    0,
+			    0,
+			    true,
+			    false,
+			    true,
+			    false,
+			    true);
+
+			ENTITY::APPLY_FORCE_TO_ENTITY_CENTER_OF_MASS(
+			    target,
+			    0,
+			    direction.x,
+			    direction.y,
+			    -1.0f,
+			    true,
+			    false,
+			    true,
+			    true);
+		}
+
+		void OnTick() override
+		{
+			float scale = _MeleeDamageScale.GetState();
+			if (scale <= 0.0f)
+				return;
+
+			Hash weapon = WEAPON::GET_SELECTED_PED_WEAPON(Self::GetPed().GetHandle());
+
+			PLAYER::SET_PLAYER_MELEE_WEAPON_DAMAGE_MODIFIER(Self::GetPlayer().GetId(), scale, 1);
+
+			Hash target = PED::GET_MELEE_TARGET_FOR_PED(Self::GetPed().GetHandle());
+			if (target != 0 && ENTITY::DOES_ENTITY_EXIST(target))
+			{
+				if (PED::IS_PED_PERFORMING_MELEE_ACTION(Self::GetPed().GetHandle()))
+				{
+					if (WEAPON::HAS_ENTITY_BEEN_DAMAGED_BY_WEAPON(target, weapon, 0))
+					{
+						applyForceToTarget(target, scale);
+					}
+				}
+			}
+		}
+		void OnDisable() override
+		{
+			PLAYER::SET_PLAYER_MELEE_WEAPON_DAMAGE_MODIFIER(Self::GetPlayer().GetId(), 1.0f, 1);
+		}
+
+	};
+
+	static MeleeDamage _MeleeDamage{
+	    "meleedamage", "近战伤害", "允许修改你的近战伤害输出"};
+}

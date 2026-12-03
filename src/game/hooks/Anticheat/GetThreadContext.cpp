@@ -1,1 +1,15 @@
-I2luY2x1ZGUgImNvcmUvaG9va2luZy9EZXRvdXJIb29rLmhwcCINCiNpbmNsdWRlICJnYW1lL2hvb2tzL0hvb2tzLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okhvb2tzDQp7DQoJQk9PTCBBbnRpY2hlYXQ6OkdldFRocmVhZENvbnRleHQoSEFORExFIGhUaHJlYWQsIExQQ09OVEVYVCBscENvbnRleHQpDQoJew0KCQlhdXRvIHJldCA9IEJhc2VIb29rOjpHZXQ8QW50aWNoZWF0OjpHZXRUaHJlYWRDb250ZXh0LCBEZXRvdXJIb29rPGRlY2x0eXBlKCZBbnRpY2hlYXQ6OkdldFRocmVhZENvbnRleHQpPj4oKS0+T3JpZ2luYWwoKShoVGhyZWFkLCBscENvbnRleHQpOw0KCQlscENvbnRleHQtPkRyMCA9IDA7DQoJCWxwQ29udGV4dC0+RHIxID0gMDsNCgkJbHBDb250ZXh0LT5EcjIgPSAwOw0KCQlscENvbnRleHQtPkRyMyA9IDA7DQoJCXJldHVybiByZXQ7DQoJfQ0KfQ==
+#include "core/hooking/DetourHook.hpp"
+#include "game/hooks/Hooks.hpp"
+
+namespace YimMenu::Hooks
+{
+	BOOL Anticheat::GetThreadContext(HANDLE hThread, LPCONTEXT lpContext)
+	{
+		auto ret = BaseHook::Get<Anticheat::GetThreadContext, DetourHook<decltype(&Anticheat::GetThreadContext)>>()->Original()(hThread, lpContext);
+		lpContext->Dr0 = 0;
+		lpContext->Dr1 = 0;
+		lpContext->Dr2 = 0;
+		lpContext->Dr3 = 0;
+		return ret;
+	}
+}

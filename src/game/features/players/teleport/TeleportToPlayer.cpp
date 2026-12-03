@@ -1,1 +1,18 @@
-77u/I2luY2x1ZGUgImdhbWUvYmFja2VuZC9TZWxmLmhwcCIKI2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgVGVsZXBvcnRUb1BsYXllciA6IHB1YmxpYyBQbGF5ZXJDb21tYW5kCgl7CgkJdXNpbmcgUGxheWVyQ29tbWFuZDo6UGxheWVyQ29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uQ2FsbChQbGF5ZXIgcGxheWVyKSBvdmVycmlkZQoJCXsKCQkJaWYgKGF1dG8gcGVkID0gcGxheWVyLkdldFBlZCgpKQoJCQkJU2VsZjo6R2V0UGVkKCkuVGVsZXBvcnRUbyhwZWQuR2V0UG9zaXRpb24oKSk7CgkJfQoJfTsKCglzdGF0aWMgVGVsZXBvcnRUb1BsYXllciBfVGVsZXBvcnRUb1BsYXllcnsidHB0b3BsYXllciIsICLkvKDpgIHliLDnjqnlrrYiLCAi5bCG5L2g5Lyg6YCB5Yiw5omA6YCJ546p5a62In07Cn0=
+﻿#include "game/backend/Self.hpp"
+#include "game/commands/PlayerCommand.hpp"
+
+namespace YimMenu::Features
+{
+	class TeleportToPlayer : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+
+		virtual void OnCall(Player player) override
+		{
+			if (auto ped = player.GetPed())
+				Self::GetPed().TeleportTo(ped.GetPosition());
+		}
+	};
+
+	static TeleportToPlayer _TeleportToPlayer{"tptoplayer", "传送到玩家", "将你传送到所选玩家"};
+}

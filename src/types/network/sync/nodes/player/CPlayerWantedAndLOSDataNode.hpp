@@ -1,1 +1,28 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9yYWdlL3ZlY3Rvci5ocHAiDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCi8vIHZlcnkgc3VzLCBwcm9iYWJseSBiZXN0IHRvIGRpc2FibGUgdGhpcyBmb3Igbm93DQojaWYgMA0KY2xhc3MgQ1BsYXllcldhbnRlZEFuZExPU0RhdGFOb2RlIDogQ1N5bmNEYXRhTm9kZUluZnJlcXVlbnQNCnsNCnB1YmxpYzoNCglyYWdlOjpmdmVjdG9yMyBtX3dhbnRlZF9wb3NpdGlvbjsgLy8gMHhDMA0KCWludCBtX3RpbWVfaW5fcHJldl9wdXJzdWl0OyAgICAgICAvLyAweENDDQoJcmFnZTo6ZnZlY3RvcjMgbV91bmtfcG9zaXRpb247ICAgIC8vIDB4RDANCglpbnQgbV90aW1lX2luX3B1cnN1aXQ7ICAgICAgICAgICAgLy8gMHhEQw0KCWludCBtX3dhbnRlZF9sZXZlbDsgICAgICAgICAgICAgICAvLyAweEUwDQoJaW50IG1fdW5rX3dhbnRlZF9sZXZlbDsgICAgICAgICAgIC8vIDB4RTQNCglpbnQgbV9jdXJyZW50X3RpbWU7ICAgICAgICAgICAgICAgLy8gMHhFOA0KCWludCBtX3Vua19wbGF5ZXJfYml0c2V0OyAgICAgICAgICAvLyAweEVDDQoJaW50IG1fcHVyc3VpdF9zdGFydF90aW1lOyAgICAgICAgIC8vIDB4RjANCgl1aW50OF90IG1fZmFrZV93YW50ZWRfbGV2ZWw7ICAgICAgLy8gMHhGNA0KCWJvb2wgbV9jb3BzX2NhbnRfc2VlX3BsYXllcjsgICAgICAvLyAweEY1DQoJYm9vbCBtX2lzX2V2YWRpbmc7ICAgICAgICAgICAgICAgIC8vIDB4RjYNCglib29sIG1fcGVuZGluZ193YW50ZWRfbGV2ZWw7ICAgICAgLy8gMHhGNw0KCWJvb2wgbV91bmszOyAgICAgICAgICAgICAgICAgICAgICAvLyAweEY4DQoJdWludDhfdCBtX3Vua19wbGF5ZXJfaW5kZXg7ICAgICAgIC8vIDB4RjkNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDUGxheWVyV2FudGVkQW5kTE9TRGF0YU5vZGUpID09IDB4MTAwKTsNCiNlbmRpZg==
+#pragma once
+#include <cstdint>
+#include "types/rage/vector.hpp"
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+// very sus, probably best to disable this for now
+#if 0
+class CPlayerWantedAndLOSDataNode : CSyncDataNodeInfrequent
+{
+public:
+	rage::fvector3 m_wanted_position; // 0xC0
+	int m_time_in_prev_pursuit;       // 0xCC
+	rage::fvector3 m_unk_position;    // 0xD0
+	int m_time_in_pursuit;            // 0xDC
+	int m_wanted_level;               // 0xE0
+	int m_unk_wanted_level;           // 0xE4
+	int m_current_time;               // 0xE8
+	int m_unk_player_bitset;          // 0xEC
+	int m_pursuit_start_time;         // 0xF0
+	uint8_t m_fake_wanted_level;      // 0xF4
+	bool m_cops_cant_see_player;      // 0xF5
+	bool m_is_evading;                // 0xF6
+	bool m_pending_wanted_level;      // 0xF7
+	bool m_unk3;                      // 0xF8
+	uint8_t m_unk_player_index;       // 0xF9
+};
+static_assert(sizeof(CPlayerWantedAndLOSDataNode) == 0x100);
+#endif

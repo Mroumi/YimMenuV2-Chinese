@@ -1,1 +1,46 @@
-77u/I2luY2x1ZGUgIkNheW9QZXJpY29IZWlzdC5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6U3VibWVudXMKewoJc3RkOjpzaGFyZWRfcHRyPFRhYkl0ZW0+IFJlbmRlckNheW9QZXJpY29IZWlzdE1lbnUoKQoJewoJCWF1dG8gdGFiID0gc3RkOjptYWtlX3NoYXJlZDxUYWJJdGVtPigiQ2F5byBQZXJpY28gSGVpc3QiKTsKCgkJYXV0byBjdXRzID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuWIhuaIkCIsIDIpOwoJCWF1dG8gc2V0dXBzID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuS7u+WKoeWHhuWkhyIpOwoJCWF1dG8gbG9vdHMgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi5oiY5Yip5ZOBIiwgMik7CgkJYXV0byBtaXNjID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuadgumhuSIsIDIpOwoKCQljdXRzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8SW50Q29tbWFuZEl0ZW0+KCJjYXlvcGVyaWNvaGVpc3RjdXQxIl9KKSk7CgkJY3V0cy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEludENvbW1hbmRJdGVtPigiY2F5b3Blcmljb2hlaXN0Y3V0MyJfSikpOwoJCWN1dHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxJbnRDb21tYW5kSXRlbT4oImNheW9wZXJpY29oZWlzdGN1dDIiX0opKTsKCQljdXRzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8SW50Q29tbWFuZEl0ZW0+KCJjYXlvcGVyaWNvaGVpc3RjdXQ0Il9KKSk7CgkJY3V0cy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiY2F5b3Blcmljb2hlaXN0Zm9yY2VyZWFkeSJfSikpOwoJCWN1dHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImNheW9wZXJpY29oZWlzdHNldGN1dHMiX0opKTsKCgkJc2V0dXBzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8TGlzdENvbW1hbmRJdGVtPigiY2F5b3Blcmljb2hlaXN0ZGlmZmljdWx0eSJfSikpOwoJCXNldHVwcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPExpc3RDb21tYW5kSXRlbT4oImNheW9wZXJpY29oZWlzdHByaW1hcnl0YXJnZXQiX0opKTsKCQlzZXR1cHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxMaXN0Q29tbWFuZEl0ZW0+KCJjYXlvcGVyaWNvaGVpc3R3ZWFwb24iX0opKTsKCQlzZXR1cHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImNheW9wZXJpY29oZWlzdHNldHVwIl9KKSk7CgoJCWxvb3RzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8SW50Q29tbWFuZEl0ZW0+KCJjYXlvcGVyaWNvaGVpc3RwcmltYXJ5dGFyZ2V0dmFsdWUiX0opKTsKCQlsb290cy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEludENvbW1hbmRJdGVtPigiY2F5b3Blcmljb2hlaXN0c2Vjb25kYXJ5dGFrZXZhbHVlIl9KKSk7CgkJbG9vdHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImNheW9wZXJpY29oZWlzdHNldHByaW1hcnl0YXJnZXR2YWx1ZSJfSiwgIuiuvue9riMjcHJpbWFyeXRhcmdldHZhbHVlIikpOwoJCWxvb3RzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJjYXlvcGVyaWNvaGVpc3RzZXRzZWNvbmRhcnl0YWtldmFsdWUiX0osICLorr7nva4jI3NlY29uZGFyeXRha2V2YWx1ZSIpKTsKCgkJbWlzYy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiY2F5b3Blcmljb2hlaXN0c2tpcGhhY2tpbmciX0opKTsKCQltaXNjLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJjYXlvcGVyaWNvaGVpc3Rzb2xvbWFudHJhcCJfSikpOwoJCW1pc2MtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImNheW9wZXJpY29oZWlzdGN1dHNld2VyIl9KKSk7CgkJbWlzYy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiY2F5b3Blcmljb2hlaXN0Y3V0Z2xhc3MiX0opKTsKCQltaXNjLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJjYXlvcGVyaWNvaGVpc3R0YWtlcHJpbWFyeXRhcmdldCJfSikpOwoJCW1pc2MtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImNheW9wZXJpY29oZWlzdHRha2VzZWNvbmRhcnl0YXJnZXQiX0opKTsKCQltaXNjLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJjYXlvcGVyaWNvaGVpc3RpbnN0YW50ZmluaXNoIl9KKSk7CgoJCXRhYi0+QWRkSXRlbShjdXRzKTsKCQl0YWItPkFkZEl0ZW0oc2V0dXBzKTsKCQl0YWItPkFkZEl0ZW0obG9vdHMpOwoJCXRhYi0+QWRkSXRlbShtaXNjKTsKCgkJcmV0dXJuIHRhYjsKCX0KfQ==
+﻿#include "CayoPericoHeist.hpp"
+
+namespace YimMenu::Submenus
+{
+	std::shared_ptr<TabItem> RenderCayoPericoHeistMenu()
+	{
+		auto tab = std::make_shared<TabItem>("Cayo Perico Heist");
+
+		auto cuts = std::make_shared<Group>("分成", 2);
+		auto setups = std::make_shared<Group>("任务准备");
+		auto loots = std::make_shared<Group>("战利品", 2);
+		auto misc = std::make_shared<Group>("杂项", 2);
+
+		cuts->AddItem(std::make_shared<IntCommandItem>("cayopericoheistcut1"_J));
+		cuts->AddItem(std::make_shared<IntCommandItem>("cayopericoheistcut3"_J));
+		cuts->AddItem(std::make_shared<IntCommandItem>("cayopericoheistcut2"_J));
+		cuts->AddItem(std::make_shared<IntCommandItem>("cayopericoheistcut4"_J));
+		cuts->AddItem(std::make_shared<CommandItem>("cayopericoheistforceready"_J));
+		cuts->AddItem(std::make_shared<CommandItem>("cayopericoheistsetcuts"_J));
+
+		setups->AddItem(std::make_shared<ListCommandItem>("cayopericoheistdifficulty"_J));
+		setups->AddItem(std::make_shared<ListCommandItem>("cayopericoheistprimarytarget"_J));
+		setups->AddItem(std::make_shared<ListCommandItem>("cayopericoheistweapon"_J));
+		setups->AddItem(std::make_shared<CommandItem>("cayopericoheistsetup"_J));
+
+		loots->AddItem(std::make_shared<IntCommandItem>("cayopericoheistprimarytargetvalue"_J));
+		loots->AddItem(std::make_shared<IntCommandItem>("cayopericoheistsecondarytakevalue"_J));
+		loots->AddItem(std::make_shared<CommandItem>("cayopericoheistsetprimarytargetvalue"_J, "设置##primarytargetvalue"));
+		loots->AddItem(std::make_shared<CommandItem>("cayopericoheistsetsecondarytakevalue"_J, "设置##secondarytakevalue"));
+
+		misc->AddItem(std::make_shared<CommandItem>("cayopericoheistskiphacking"_J));
+		misc->AddItem(std::make_shared<CommandItem>("cayopericoheistsolomantrap"_J));
+		misc->AddItem(std::make_shared<CommandItem>("cayopericoheistcutsewer"_J));
+		misc->AddItem(std::make_shared<CommandItem>("cayopericoheistcutglass"_J));
+		misc->AddItem(std::make_shared<CommandItem>("cayopericoheisttakeprimarytarget"_J));
+		misc->AddItem(std::make_shared<CommandItem>("cayopericoheisttakesecondarytarget"_J));
+		misc->AddItem(std::make_shared<CommandItem>("cayopericoheistinstantfinish"_J));
+
+		tab->AddItem(cuts);
+		tab->AddItem(setups);
+		tab->AddItem(loots);
+		tab->AddItem(misc);
+
+		return tab;
+	}
+}

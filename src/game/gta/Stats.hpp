@@ -1,1 +1,35 @@
-77u/I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS91dGlsL0pvYWF0LmhwcCINCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvdHlwZXMuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudTo6U3RhdHMNCnsNCglleHRlcm4gaW50IEdldENoYXJJbmRleCgpOw0KDQoJZXh0ZXJuIHZvaWQgU2V0SW50KHN0ZDo6c3RyaW5nIHN0YXROYW1lLCBpbnQgdmFsdWUpOw0KCWV4dGVybiB2b2lkIFNldEJvb2woc3RkOjpzdHJpbmcgc3RhdE5hbWUsIGJvb2wgdmFsdWUgPSB0cnVlKTsNCglleHRlcm4gdm9pZCBTZXRGbG9hdChzdGQ6OnN0cmluZyBzdGF0TmFtZSwgZmxvYXQgdmFsdWUpOw0KCWV4dGVybiB2b2lkIFNldERhdGUoc3RkOjpzdHJpbmcgc3RhdE5hbWUsIERhdGUqIHZhbHVlKTsNCglleHRlcm4gdm9pZCBTZXRTdHJpbmcoc3RkOjpzdHJpbmcgc3RhdE5hbWUsIGNvbnN0IGNoYXIqIHZhbHVlKTsNCglleHRlcm4gaW50IEdldEludChzdGQ6OnN0cmluZyBzdGF0TmFtZSk7DQoJZXh0ZXJuIGJvb2wgR2V0Qm9vbChzdGQ6OnN0cmluZyBzdGF0TmFtZSk7DQoJZXh0ZXJuIGZsb2F0IEdldEZsb2F0KHN0ZDo6c3RyaW5nIHN0YXROYW1lKTsNCglleHRlcm4gRGF0ZSBHZXREYXRlKHN0ZDo6c3RyaW5nIHN0YXROYW1lKTsNCglleHRlcm4gY29uc3QgY2hhciogR2V0U3RyaW5nKHN0ZDo6c3RyaW5nIHN0YXROYW1lKTsNCg0KCWV4dGVybiB2b2lkIFNldFBhY2tlZEJvb2woaW50IGluZGV4LCBib29sIHZhbHVlKTsNCglleHRlcm4gdm9pZCBTZXRQYWNrZWRJbnQoaW50IGluZGV4LCBpbnQgdmFsdWUpOw0KCWV4dGVybiBib29sIEdldFBhY2tlZEJvb2woaW50IGluZGV4KTsNCglleHRlcm4gaW50IEdldFBhY2tlZEludChpbnQgaW5kZXgpOw0KDQoJZXh0ZXJuIHZvaWQgU2V0TWFza2VkQm9vbChzdGQ6OnN0cmluZyBzdGF0TmFtZSwgaW50IGJpdEluZGV4LCBib29sIHZhbHVlKTsNCglleHRlcm4gdm9pZCBTZXRNYXNrZWRJbnQoc3RkOjpzdHJpbmcgc3RhdE5hbWUsIGludCBiaXRTdGFydCwgaW50IGJpdFNpemUsIGludCB2YWx1ZSk7DQoJZXh0ZXJuIGJvb2wgR2V0TWFza2VkQm9vbChzdGQ6OnN0cmluZyBzdGF0TmFtZSwgaW50IGJpdEluZGV4KTsNCglleHRlcm4gaW50IEdldE1hc2tlZEludChzdGQ6OnN0cmluZyBzdGF0TmFtZSwgaW50IGJpdEluZGV4LCBpbnQgYml0U2l6ZSk7DQoNCgkvL1lvdSBjYW4gZGlyZWN0bHkgd3JpdGUvcmVhZCBhbGwgcGFja2VkIGludC9ib29sIGFuZCB1aW50NjQgc3RhdGlzdGljcy4NCglleHRlcm4gdm9pZCBTZXRNYXNrZWRBbGwoc3RkOjpzdHJpbmcgc3RhdE5hbWUsIHVpbnQ2NF90IHZhbHVlKTsNCglleHRlcm4gdm9pZCBTZXRNYXNrZWRBbGwoSGFzaCBoYXNoLCB1aW50NjRfdCB2YWx1ZSk7DQoJdWludDY0X3QgR2V0TWFza2VkQWxsKEhhc2ggaGFzaCwgaW50IHBsYXllcmluZGV4PS0xKTsNCgl1aW50NjRfdCBHZXRNYXNrZWRBbGwoc3RkOjpzdHJpbmcgc3RhdE5hbWUsIGludCBwbGF5ZXJpbmRleCA9IC0xKTsNCn0=
+﻿#pragma once
+#include "core/util/Joaat.hpp"
+#include "types/script/types.hpp"
+
+namespace YimMenu::Stats
+{
+	extern int GetCharIndex();
+
+	extern void SetInt(std::string statName, int value);
+	extern void SetBool(std::string statName, bool value = true);
+	extern void SetFloat(std::string statName, float value);
+	extern void SetDate(std::string statName, Date* value);
+	extern void SetString(std::string statName, const char* value);
+	extern int GetInt(std::string statName);
+	extern bool GetBool(std::string statName);
+	extern float GetFloat(std::string statName);
+	extern Date GetDate(std::string statName);
+	extern const char* GetString(std::string statName);
+
+	extern void SetPackedBool(int index, bool value);
+	extern void SetPackedInt(int index, int value);
+	extern bool GetPackedBool(int index);
+	extern int GetPackedInt(int index);
+
+	extern void SetMaskedBool(std::string statName, int bitIndex, bool value);
+	extern void SetMaskedInt(std::string statName, int bitStart, int bitSize, int value);
+	extern bool GetMaskedBool(std::string statName, int bitIndex);
+	extern int GetMaskedInt(std::string statName, int bitIndex, int bitSize);
+
+	//You can directly write/read all packed int/bool and uint64 statistics.
+	extern void SetMaskedAll(std::string statName, uint64_t value);
+	extern void SetMaskedAll(Hash hash, uint64_t value);
+	uint64_t GetMaskedAll(Hash hash, int playerindex=-1);
+	uint64_t GetMaskedAll(std::string statName, int playerindex = -1);
+}

@@ -1,1 +1,27 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9yYWdlL3ZlY3Rvci5ocHAiDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCmNsYXNzIENQaHlzaWNhbEF0dGFjaERhdGFOb2RlIDogQ1N5bmNEYXRhTm9kZUluZnJlcXVlbnQNCnsNCnB1YmxpYzoNCglib29sIG1fSXNBdHRhY2hlZDsgICAgICAgICAgICAgLy8weDAwQzANCglib29sIHVua18wMEMxOyAgICAgICAgICAgICAgICAgLy8weDAwQzENCgl1aW50MTZfdCBtX0F0dGFjaGVkdG87ICAgICAgICAgLy8weDAwQzINCgljaGFyIHBhZF8wMEM0WzEyXTsgICAgICAgICAgICAgLy8weDAwQzQNCglyYWdlOjpmdmVjdG9yMyBtX09mZnNldDsgICAgICAgLy8weDAwRDANCglyYWdlOjpmdmVjdG9yNCBtX09yaWVudGF0aW9uOyAgLy8weDAwRTANCglyYWdlOjpmdmVjdG9yMyBtX1BhcmVudE9mZnNldDsgLy8weDAwRjANCgl1aW50MTZfdCBtX090aGVyQXR0YWNoQm9uZTsgICAgLy8weDAxMDANCgl1aW50MTZfdCBtX0F0dGFjaEJvbmU7ICAgICAgICAgLy8weDAxMDINCgl1aW50MzJfdCBtX0F0dGFjaEZsYWdzOyAgICAgICAgLy8weDAxMDQNCglib29sIG1fQWxsb3dJbml0aWFsU2VwYXJhdGlvbjsgLy8weDAxMDgNCgljaGFyIHBhZF8wMDEwOVszXTsgICAgICAgICAgICAgLy8weDAxMDkNCglmbG9hdCB1bmtfMDEwQzsgICAgICAgICAgICAgICAgLy8weDAxMEMNCglmbG9hdCB1bmtfMDExMDsgICAgICAgICAgICAgICAgLy8weDAxMTANCglib29sIHVua18wMTE0OyAgICAgICAgICAgICAgICAgLy8weDAxMTQNCglib29sIHVua18wMTE1OyAgICAgICAgICAgICAgICAgLy8weDAxMTUNCglib29sIG1fSXNDYXJnb1ZlaGljbGU7ICAgICAgICAgLy8weDAxMTYNCn07IC8vU2l6ZTogMHgwMTIwDQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDUGh5c2ljYWxBdHRhY2hEYXRhTm9kZSkgPT0gMHgxMjApOw==
+#pragma once
+#include <cstdint>
+#include "types/rage/vector.hpp"
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CPhysicalAttachDataNode : CSyncDataNodeInfrequent
+{
+public:
+	bool m_IsAttached;             //0x00C0
+	bool unk_00C1;                 //0x00C1
+	uint16_t m_Attachedto;         //0x00C2
+	char pad_00C4[12];             //0x00C4
+	rage::fvector3 m_Offset;       //0x00D0
+	rage::fvector4 m_Orientation;  //0x00E0
+	rage::fvector3 m_ParentOffset; //0x00F0
+	uint16_t m_OtherAttachBone;    //0x0100
+	uint16_t m_AttachBone;         //0x0102
+	uint32_t m_AttachFlags;        //0x0104
+	bool m_AllowInitialSeparation; //0x0108
+	char pad_00109[3];             //0x0109
+	float unk_010C;                //0x010C
+	float unk_0110;                //0x0110
+	bool unk_0114;                 //0x0114
+	bool unk_0115;                 //0x0115
+	bool m_IsCargoVehicle;         //0x0116
+}; //Size: 0x0120
+static_assert(sizeof(CPhysicalAttachDataNode) == 0x120);

@@ -1,1 +1,51 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS91dGlsL0pvYWF0LmhwcCINCiNpbmNsdWRlICJjb3JlL2ZpbGVtZ3IvQ2FjaGVGaWxlLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCiNwcmFnbWEgcGFjayhwdXNoLCAxKQ0KCXN0cnVjdCBzY3JQb2ludGVyU2F2ZVN0cnVjdA0KCXsNCgkJam9hYXRfdCBtX05hbWVIYXNoOw0KCQlqb2FhdF90IG1fU2NyaXB0SGFzaDsNCgkJc3RkOjp1aW50MzJfdCBtX0FkZHJlc3M7DQoJfTsNCiNwcmFnbWEgcGFjayhwb3ApDQoNCgljbGFzcyBTY3JpcHRQb2ludGVycw0KCXsNCgkJc3RhdGljIFNjcmlwdFBvaW50ZXJzJiBHZXRJbnN0YW5jZSgpDQoJCXsNCgkJCXN0YXRpYyBTY3JpcHRQb2ludGVycyBpbnN0YW5jZTsNCgkJCXJldHVybiBpbnN0YW5jZTsNCgkJfQ0KDQoJCXZvaWQgSW5pdEltcGwoKTsNCgkJdm9pZCBDYWNoZVBvaW50ZXJJbXBsKGpvYWF0X3Qgc2NyaXB0SGFzaCwgam9hYXRfdCBuYW1lSGFzaCwgc3RkOjp1aW50MzJfdCBhZGRyZXNzKTsNCgkJc3RkOjp1aW50MzJfdCBHZXRQb2ludGVySW1wbChqb2FhdF90IHNjcmlwdEhhc2gsIGpvYWF0X3QgbmFtZUhhc2gpOw0KCQl2b2lkIFNhdmUoKTsNCgkJdm9pZCBMb2FkKCk7DQoNCgkJQ2FjaGVGaWxlIG1fQ2FjaGVGaWxlOw0KCQlzdGQ6OnVub3JkZXJlZF9tYXA8am9hYXRfdCwgc3RkOjp1bm9yZGVyZWRfbWFwPGpvYWF0X3QsIHN0ZDo6dWludDMyX3Q+PiBtX1NjcmlwdFBvaW50ZXJze307DQoNCglwdWJsaWM6DQoJCVNjcmlwdFBvaW50ZXJzKCk7DQoNCgkJc3RhdGljIHZvaWQgSW5pdCgpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuSW5pdEltcGwoKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIENhY2hlUG9pbnRlcihqb2FhdF90IHNjcmlwdEhhc2gsIGpvYWF0X3QgbmFtZUhhc2gsIHN0ZDo6dWludDMyX3QgYWRkcmVzcykNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5DYWNoZVBvaW50ZXJJbXBsKHNjcmlwdEhhc2gsIG5hbWVIYXNoLCBhZGRyZXNzKTsNCgkJfQ0KDQoJCXN0YXRpYyBzdGQ6OnVpbnQzMl90IEdldFBvaW50ZXIoam9hYXRfdCBzY3JpcHRIYXNoLCBqb2FhdF90IG5hbWVIYXNoKQ0KCQl7DQoJCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5HZXRQb2ludGVySW1wbChzY3JpcHRIYXNoLCBuYW1lSGFzaCk7DQoJCX0NCgl9Ow0KfQ==
+#pragma once
+#include "core/util/Joaat.hpp"
+#include "core/filemgr/CacheFile.hpp"
+
+namespace YimMenu
+{
+#pragma pack(push, 1)
+	struct scrPointerSaveStruct
+	{
+		joaat_t m_NameHash;
+		joaat_t m_ScriptHash;
+		std::uint32_t m_Address;
+	};
+#pragma pack(pop)
+
+	class ScriptPointers
+	{
+		static ScriptPointers& GetInstance()
+		{
+			static ScriptPointers instance;
+			return instance;
+		}
+
+		void InitImpl();
+		void CachePointerImpl(joaat_t scriptHash, joaat_t nameHash, std::uint32_t address);
+		std::uint32_t GetPointerImpl(joaat_t scriptHash, joaat_t nameHash);
+		void Save();
+		void Load();
+
+		CacheFile m_CacheFile;
+		std::unordered_map<joaat_t, std::unordered_map<joaat_t, std::uint32_t>> m_ScriptPointers{};
+
+	public:
+		ScriptPointers();
+
+		static void Init()
+		{
+			GetInstance().InitImpl();
+		}
+
+		static void CachePointer(joaat_t scriptHash, joaat_t nameHash, std::uint32_t address)
+		{
+			GetInstance().CachePointerImpl(scriptHash, nameHash, address);
+		}
+
+		static std::uint32_t GetPointer(joaat_t scriptHash, joaat_t nameHash)
+		{
+			return GetInstance().GetPointerImpl(scriptHash, nameHash);
+		}
+	};
+}

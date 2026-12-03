@@ -1,1 +1,32 @@
-I2luY2x1ZGUgImNvcmUvaG9va2luZy9EZXRvdXJIb29rLmhwcCINCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0Jvb2xDb21tYW5kLmhwcCINCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0NvbW1hbmRzLmhwcCINCiNpbmNsdWRlICJnYW1lL2hvb2tzL0hvb2tzLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9iYXR0bGV5ZS9DQmF0dGxFeWVQbGF5ZXJNb2RpZnlDb250ZXh0LmhwcCINCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvQW50aWNoZWF0QnlwYXNzLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okhvb2tzDQp7DQoJYm9vbCBBbnRpY2hlYXQ6OkJhdHRsRXllU2VydmVyUHJvY2Vzc1BsYXllckpvaW4oQ0JhdHRsRXllUGxheWVyTW9kaWZ5SW50ZXJmYWNlKiBzZXJ2ZXJfaWZhY2UsIENCYXR0bEV5ZVBsYXllck1vZGlmeUNvbnRleHQqIGNvbnRleHQpDQoJew0KCQlpZiAoIUFudGljaGVhdEJ5cGFzczo6SXNCYXR0bEV5ZVJ1bm5pbmcoKSkNCgkJew0KCQkJaWYgKGNvbnRleHQtPm1fSXNMb2NhbCkNCgkJCXsNCgkJCQlpZiAoTkVUV09SSzo6TkVUV09SS19TRVNTSU9OX0lTX0NMT1NFRF9GUklFTkRTKCkgfHwgTkVUV09SSzo6TkVUV09SS19TRVNTSU9OX0lTX0NMT1NFRF9DUkVXKCkgfHwgTkVUV09SSzo6TkVUV09SS19TRVNTSU9OX0lTX1NPTE8oKSB8fCBORVRXT1JLOjpORVRXT1JLX1NFU1NJT05fSVNfUFJJVkFURSgpKQ0KCQkJCXsNCgkJCQkJcmV0dXJuIHRydWU7DQoJCQkJfQ0KCQkJfQ0KDQoJCQlzdGF0aWMgYXV0byBjaGVhdGVyX3Bvb2wgPSBDb21tYW5kczo6R2V0Q29tbWFuZDxCb29sQ29tbWFuZD4oImNoZWF0ZXJwb29sIl9KKTsNCgkJCWlmIChjaGVhdGVyX3Bvb2wtPkdldFN0YXRlKCkpDQoJCQl7DQoJCQkJcmV0dXJuIHRydWU7DQoJCQl9DQoJCX0NCg0KCQlyZXR1cm4gQmFzZUhvb2s6OkdldDxBbnRpY2hlYXQ6OkJhdHRsRXllU2VydmVyUHJvY2Vzc1BsYXllckpvaW4sIERldG91ckhvb2s8ZGVjbHR5cGUoJkFudGljaGVhdDo6QmF0dGxFeWVTZXJ2ZXJQcm9jZXNzUGxheWVySm9pbik+PigpLT5PcmlnaW5hbCgpKHNlcnZlcl9pZmFjZSwgY29udGV4dCk7DQoJfQ0KfQ==
+#include "core/hooking/DetourHook.hpp"
+#include "core/commands/BoolCommand.hpp"
+#include "core/commands/Commands.hpp"
+#include "game/hooks/Hooks.hpp"
+#include "game/gta/Natives.hpp"
+#include "types/battleye/CBattlEyePlayerModifyContext.hpp"
+#include "game/backend/AnticheatBypass.hpp"
+
+namespace YimMenu::Hooks
+{
+	bool Anticheat::BattlEyeServerProcessPlayerJoin(CBattlEyePlayerModifyInterface* server_iface, CBattlEyePlayerModifyContext* context)
+	{
+		if (!AnticheatBypass::IsBattlEyeRunning())
+		{
+			if (context->m_IsLocal)
+			{
+				if (NETWORK::NETWORK_SESSION_IS_CLOSED_FRIENDS() || NETWORK::NETWORK_SESSION_IS_CLOSED_CREW() || NETWORK::NETWORK_SESSION_IS_SOLO() || NETWORK::NETWORK_SESSION_IS_PRIVATE())
+				{
+					return true;
+				}
+			}
+
+			static auto cheater_pool = Commands::GetCommand<BoolCommand>("cheaterpool"_J);
+			if (cheater_pool->GetState())
+			{
+				return true;
+			}
+		}
+
+		return BaseHook::Get<Anticheat::BattlEyeServerProcessPlayerJoin, DetourHook<decltype(&Anticheat::BattlEyeServerProcessPlayerJoin)>>()->Original()(server_iface, context);
+	}
+}

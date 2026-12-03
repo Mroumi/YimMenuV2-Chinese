@@ -1,1 +1,414 @@
-77u/I2luY2x1ZGUgIlNjcmlwdHMuaHBwIgojaW5jbHVkZSAiY29yZS9iYWNrZW5kL0ZpYmVyUG9vbC5ocHAiCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvU2NyaXB0TWdyLmhwcCIKI2luY2x1ZGUgImNvcmUvZnJvbnRlbmQvTm90aWZpY2F0aW9ucy5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9kYXRhL1NjcmlwdE5hbWVzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL2RhdGEvU3RhY2tTaXplcy5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL05hdGl2ZXMuaHBwIgojaW5jbHVkZSAiZ2FtZS9wb2ludGVycy9Qb2ludGVycy5ocHAiCiNpbmNsdWRlICJ0eXBlcy9yYWdlL2F0QXJyYXkuaHBwIgojaW5jbHVkZSAidHlwZXMvc2NyaXB0L0d0YVRocmVhZC5ocHAiCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvc2NyUHJvZ3JhbS5ocHAiCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvQ0dhbWVTY3JpcHRIYW5kbGVyTmV0Q29tcG9uZW50LmhwcCIKI2luY2x1ZGUgInR5cGVzL25ldHdvcmsvQ05ldEdhbWVQbGF5ZXIuaHBwIgojaW5jbHVkZSAibWlzYy9jcHAvaW1ndWlfc3RkbGliLmgiCgpuYW1lc3BhY2UgWWltTWVudTo6U3VibWVudXMKewoJc3RhdGljIGNvbnN0ZXhwciBzdGQ6OnBhaXI8Y29uc3QgY2hhciosIGludD4gc3RhY2tTaXplc1tdID0gewoJICAgIHsiTUlDUk8iLCBzdGF0aWNfY2FzdDxpbnQ+KGVTdGFja1NpemVzOjpNSUNSTyl9LAoJICAgIHsiTUlOSSIsIHN0YXRpY19jYXN0PGludD4oZVN0YWNrU2l6ZXM6Ok1JTkkpfSwKCSAgICB7IkRFRkFVTFQiLCBzdGF0aWNfY2FzdDxpbnQ+KGVTdGFja1NpemVzOjpERUZBVUxUKX0sCgkgICAgeyJTUEVDSUFMX0FCSUxJVFkiLCBzdGF0aWNfY2FzdDxpbnQ+KGVTdGFja1NpemVzOjpTUEVDSUFMX0FCSUxJVFkpfSwKCSAgICB7IkZSSUVORCIsIHN0YXRpY19jYXN0PGludD4oZVN0YWNrU2l6ZXM6OkZSSUVORCl9LAoJICAgIHsiU0hPUCIsIHN0YXRpY19jYXN0PGludD4oZVN0YWNrU2l6ZXM6OlNIT1ApfSwKCSAgICB7IkNFTExQSE9ORSIsIHN0YXRpY19jYXN0PGludD4oZVN0YWNrU2l6ZXM6OkNFTExQSE9ORSl9LAoJICAgIHsiVkVISUNMRV9TUEFXTiIsIHN0YXRpY19jYXN0PGludD4oZVN0YWNrU2l6ZXM6OlZFSElDTEVfU1BBV04pfSwKCSAgICB7IkNBUl9NT0RfU0hPUCIsIHN0YXRpY19jYXN0PGludD4oZVN0YWNrU2l6ZXM6OkNBUl9NT0RfU0hPUCl9LAoJICAgIHsiUEFVU0VfTUVOVV9TQ1JJUFQiLCBzdGF0aWNfY2FzdDxpbnQ+KGVTdGFja1NpemVzOjpQQVVTRV9NRU5VX1NDUklQVCl9LAoJICAgIHsiQVBQX0lOVEVSTkVUIiwgc3RhdGljX2Nhc3Q8aW50PihlU3RhY2tTaXplczo6QVBQX0lOVEVSTkVUKX0sCgkgICAgeyJNVUxUSVBMQVlFUl9NSVNTSU9OIiwgc3RhdGljX2Nhc3Q8aW50PihlU3RhY2tTaXplczo6TVVMVElQTEFZRVJfTUlTU0lPTil9LAoJICAgIHsiQ09OVEFDVFNfQVBQIiwgc3RhdGljX2Nhc3Q8aW50PihlU3RhY2tTaXplczo6Q09OVEFDVFNfQVBQKX0sCgkgICAgeyJJTlRFUkFDVElPTl9NRU5VIiwgc3RhdGljX2Nhc3Q8aW50PihlU3RhY2tTaXplczo6SU5URVJBQ1RJT05fTUVOVSl9LAoJICAgIHsiU0NSSVBUX1hNTCIsIHN0YXRpY19jYXN0PGludD4oZVN0YWNrU2l6ZXM6OlNDUklQVF9YTUwpfSwKCSAgICB7IlBST1BFUlRZX0lOVCIsIHN0YXRpY19jYXN0PGludD4oZVN0YWNrU2l6ZXM6OlBST1BFUlRZX0lOVCl9LAoJICAgIHsiQUNUSVZJVFlfQ1JFQVRPUl9JTlQiLCBzdGF0aWNfY2FzdDxpbnQ+KGVTdGFja1NpemVzOjpBQ1RJVklUWV9DUkVBVE9SX0lOVCl9LAoJICAgIHsiU01QTF9JTlRFUklPUiIsIHN0YXRpY19jYXN0PGludD4oZVN0YWNrU2l6ZXM6OlNNUExfSU5URVJJT1IpfSwKCSAgICB7IldBUkVIT1VTRSIsIHN0YXRpY19jYXN0PGludD4oZVN0YWNrU2l6ZXM6OldBUkVIT1VTRSl9LAoJICAgIHsiSUVfREVMSVZFUlkiLCBzdGF0aWNfY2FzdDxpbnQ+KGVTdGFja1NpemVzOjpJRV9ERUxJVkVSWSl9LAoJICAgIHsiU0hPUF9DT05UUk9MTEVSIiwgc3RhdGljX2Nhc3Q8aW50PihlU3RhY2tTaXplczo6U0hPUF9DT05UUk9MTEVSKX0sCgkgICAgeyJBTV9NUF9ZQUNIVCIsIHN0YXRpY19jYXN0PGludD4oZVN0YWNrU2l6ZXM6OkFNX01QX1lBQ0hUKX0sCgkgICAgeyJJTkdBTUVIVUQiLCBzdGF0aWNfY2FzdDxpbnQ+KGVTdGFja1NpemVzOjpJTkdBTUVIVUQpfSwKCSAgICB7IlRSQU5TSVRJT04iLCBzdGF0aWNfY2FzdDxpbnQ+KGVTdGFja1NpemVzOjpUUkFOU0lUSU9OKX0sCgkgICAgeyJGTU1DX0xBVU5DSEVSIiwgc3RhdGljX2Nhc3Q8aW50PihlU3RhY2tTaXplczo6Rk1NQ19MQVVOQ0hFUil9LAoJICAgIHsiTVVMVElQTEFZRVJfRlJFRU1PREUiLCBzdGF0aWNfY2FzdDxpbnQ+KGVTdGFja1NpemVzOjpNVUxUSVBMQVlFUl9GUkVFTU9ERSl9LAoJICAgIHsiTUlTU0lPTiIsIHN0YXRpY19jYXN0PGludD4oZVN0YWNrU2l6ZXM6Ok1JU1NJT04pfSwKCSAgICB7Ik1QX0xBVU5DSF9TQ1JJUFQiLCBzdGF0aWNfY2FzdDxpbnQ+KGVTdGFja1NpemVzOjpNUF9MQVVOQ0hfU0NSSVBUKX19OwoKCXN0YXRpYyB2b2lkIFJlbmRlckJ5dGVjb2RlKHJhZ2U6OnNjclByb2dyYW0qIHByb2dyYW0pCgl7CgkJY29uc3RleHByIGludCBieXRlc1BlclJvdyA9IDE2OwoJCWNvbnN0IHN0ZDo6dWludDMyX3QgY29kZVNpemUgPSBwcm9ncmFtLT5HZXRGdWxsQ29kZVNpemUoKTsKCQljb25zdCBzdGQ6OnVpbnQzMl90IHRvdGFsUm93cyA9IChjb2RlU2l6ZSArIGJ5dGVzUGVyUm93IC0gMSkgLyBieXRlc1BlclJvdzsKCgkJc3RhdGljIGJvb2wgc2hvdWxkSnVtcCA9IGZhbHNlOwoJCXN0YXRpYyBmbG9hdCB0YXJnZXRTY3JvbGwgPSAtMS4wZjsKCQlzdGF0aWMgY2hhciBvZmZzZXRJbnB1dFs5XSA9ICIiOwoKCQlJbUd1aTo6U2V0TmV4dEl0ZW1XaWR0aCgxNTApOwoJCUltR3VpOjpJbnB1dFRleHQoIiMjanVtcG9mZnNldCIsIG9mZnNldElucHV0LCBJTV9BUlJBWVNJWkUob2Zmc2V0SW5wdXQpKTsKCQlJbUd1aTo6U2FtZUxpbmUoKTsKCQlpZiAoSW1HdWk6OkJ1dHRvbigi6Lez6L2s5Yiw5YGP56e7IikpCgkJewoJCQljaGFyKiBlbmQgPSBudWxscHRyOwoJCQlzdGQ6OnVpbnQzMl90IG9mZnNldCA9IHN0cnRvdWwob2Zmc2V0SW5wdXQsICZlbmQsIDApOwoJCQlpZiAoZW5kICE9IG9mZnNldElucHV0ICYmIG9mZnNldCA8IGNvZGVTaXplKQoJCQl7CgkJCQlzdGQ6OnVpbnQzMl90IHJvdyA9IG9mZnNldCAvIGJ5dGVzUGVyUm93OwoJCQkJdGFyZ2V0U2Nyb2xsID0gcm93ICogSW1HdWk6OkdldEZyYW1lSGVpZ2h0V2l0aFNwYWNpbmcoKTsKCQkJCXNob3VsZEp1bXAgPSB0cnVlOwoJCQl9CgkJfQoKCQlJbUd1aTo6QmVnaW5DaGlsZCgiIyNieXRlY29kZSIsIEltVmVjMig2MTAsIDQwMCksIEltR3VpQ2hpbGRGbGFnc19Cb3JkZXJzLCBJbUd1aVdpbmRvd0ZsYWdzX0hvcml6b250YWxTY3JvbGxiYXIpOwoKCQlpZiAoc2hvdWxkSnVtcCAmJiB0YXJnZXRTY3JvbGwgPj0gMC4wZikKCQl7CgkJCUltR3VpOjpTZXRTY3JvbGxZKHRhcmdldFNjcm9sbCk7CgkJCXNob3VsZEp1bXAgPSBmYWxzZTsKCQl9CgoJCUltR3VpTGlzdENsaXBwZXIgY2xpcHBlcjsKCQljbGlwcGVyLkJlZ2luKHRvdGFsUm93cyk7CgkJd2hpbGUgKGNsaXBwZXIuU3RlcCgpKQoJCXsKCQkJZm9yIChpbnQgcm93ID0gY2xpcHBlci5EaXNwbGF5U3RhcnQ7IHJvdyA8IGNsaXBwZXIuRGlzcGxheUVuZDsgKytyb3cpCgkJCXsKCQkJCXN0ZDo6dWludDMyX3Qgb2Zmc2V0ID0gcm93ICogYnl0ZXNQZXJSb3c7CgoJCQkJSW1HdWk6OlRleHQoIiUwOFg6ICIsIG9mZnNldCk7CgkJCQlJbUd1aTo6U2FtZUxpbmUoODApOwoKCQkJCWZvciAoaW50IGkgPSAwOyBpIDwgYnl0ZXNQZXJSb3c7ICsraSkKCQkJCXsKCQkJCQlzdGQ6OnVpbnQzMl90IGluZGV4ID0gb2Zmc2V0ICsgaTsKCQkJCQlpZiAoaW5kZXggPj0gY29kZVNpemUpCgkJCQkJCWJyZWFrOwoKCQkJCQlpZiAoYXV0byBieXRlID0gcHJvZ3JhbS0+R2V0Q29kZUFkZHJlc3MoaW5kZXgpKQoJCQkJCXsKCQkJCQkJY2hhciBoZXhTdHJbM107CgkJCQkJCXNucHJpbnRmKGhleFN0ciwgc2l6ZW9mKGhleFN0ciksICIlMDJYIiwgKmJ5dGUpOwoKCQkJCQkJSW1HdWk6OlNldE5leHRJdGVtV2lkdGgoMjQpOwoJCQkJCQlJbUd1aTo6UHVzaElEKGluZGV4KTsKCQkJCQkJaWYgKEltR3VpOjpJbnB1dFRleHQoIiMjYnl0ZSIsIGhleFN0ciwgc2l6ZW9mKGhleFN0ciksIEltR3VpSW5wdXRUZXh0RmxhZ3NfQ2hhcnNIZXhhZGVjaW1hbCB8IEltR3VpSW5wdXRUZXh0RmxhZ3NfRW50ZXJSZXR1cm5zVHJ1ZSkpCgkJCQkJCXsKCQkJCQkJCWNoYXIqIGVuZCA9IG51bGxwdHI7CgkJCQkJCQlzdGQ6OnVpbnQ4X3QgbmV3VmFsID0gc3RhdGljX2Nhc3Q8c3RkOjp1aW50OF90PihzdHJ0b3VsKGhleFN0ciwgJmVuZCwgMTYpKTsKCQkJCQkJCWlmIChlbmQgIT0gaGV4U3RyKQoJCQkJCQkJCSpieXRlID0gbmV3VmFsOyAvLyB0aGlzIHdpbGwgY29uZmxpY3Qgd2l0aCB0aGUgU2NyaXB0UGF0Y2hlcyBjbGFzcywgYnV0IHN0aWxsIHVzZWZ1bCB0byBrZWVwIGZvciBxdWljayB0ZXN0aW5ncwoJCQkJCQl9CgkJCQkJCUltR3VpOjpQb3BJRCgpOwoJCQkJCQlpZiAoSW1HdWk6OklzSXRlbUFjdGl2ZSgpICYmIEltR3VpOjpJc0l0ZW1Ib3ZlcmVkKCkpCgkJCQkJCQlJbUd1aTo6U2V0VG9vbHRpcCgiUHJlc3MgRU5URVIgdG8gd3JpdGUuIik7CgoJCQkJCQlpZiAoaSA8IGJ5dGVzUGVyUm93IC0gMSkKCQkJCQkJCUltR3VpOjpTYW1lTGluZSgpOwoJCQkJCX0KCQkJCX0KCQkJfQoJCX0KCgkJY2xpcHBlci5FbmQoKTsKCQlJbUd1aTo6RW5kQ2hpbGQoKTsKCX0KCglzdGQ6OnNoYXJlZF9wdHI8Q2F0ZWdvcnk+IEJ1aWxkU2NyaXB0c01lbnUoKQoJewoJCWF1dG8gbWVudSA9IHN0ZDo6bWFrZV91bmlxdWU8Q2F0ZWdvcnk+KCLohJrmnKwiKTsKCgkJYXV0byB0YWJCYXIgPSBzdGQ6Om1ha2VfdW5pcXVlPFRhYkJhckl0ZW0+KCJTY3JpcHRzIik7CgkJYXV0byB0aHJlYWRzID0gc3RkOjptYWtlX3VuaXF1ZTxUYWJJdGVtPigiVGhyZWFkcyIpOwoJCWF1dG8gc2NyaXB0ID0gc3RkOjptYWtlX3VuaXF1ZTxUYWJJdGVtPigiU3RhcnQgU2NyaXB0Iik7CgoJCXRocmVhZHMtPkFkZEl0ZW0oc3RkOjptYWtlX3VuaXF1ZTxJbUd1aUl0ZW0+KFtdIHsKCQkJc3RhdGljIHJhZ2U6OnNjclRocmVhZCogY3VyVGhyZWFkID0gbnVsbHB0cjsKCQkJc3RhdGljIHJhZ2U6OnNjclByb2dyYW0qIGN1clByb2dyYW0gPSBudWxscHRyOwoKCQkJaWYgKCFQb2ludGVycy5TY3JpcHRUaHJlYWRzIHx8IFBvaW50ZXJzLlNjcmlwdFRocmVhZHMtPnNpemUoKSA9PSAwKQoJCQl7CgkJCQljdXJUaHJlYWQgPSBudWxscHRyOwoJCQkJY3VyUHJvZ3JhbSA9IG51bGxwdHI7CgkJCQlyZXR1cm4gSW1HdWk6OlRleHREaXNhYmxlZCgiTm9uZSIpOwoJCQl9CgoJCQlpZiAoSW1HdWk6OkJlZ2luQ29tYm8oIlRocmVhZCIsIGN1clRocmVhZCA/IGN1clRocmVhZC0+bV9TY3JpcHROYW1lIDogIihTZWxlY3QpIikpCgkJCXsKCQkJCWZvciAoYXV0byB0aHJlYWQgOiAqUG9pbnRlcnMuU2NyaXB0VGhyZWFkcykKCQkJCXsKCQkJCQlpZiAodGhyZWFkKQoJCQkJCXsKCQkJCQkJaWYgKHRocmVhZC0+bV9Db250ZXh0Lm1fU3RhdGUgPT0gcmFnZTo6c2NyVGhyZWFkOjpTdGF0ZTo6S0lMTEVEIHx8IHRocmVhZC0+bV9Db250ZXh0Lm1fU3RhY2tTaXplID09IDApCgkJCQkJCQljb250aW51ZTsKCgkJCQkJCUltR3VpOjpQdXNoSUQodGhyZWFkLT5tX0NvbnRleHQubV9UaHJlYWRJZCk7CgoJCQkJCQlpZiAoSW1HdWk6OlNlbGVjdGFibGUodGhyZWFkLT5tX1NjcmlwdE5hbWUsIGN1clRocmVhZCA9PSB0aHJlYWQpKQoJCQkJCQl7CgkJCQkJCQljdXJUaHJlYWQgPSB0aHJlYWQ7CgkJCQkJCQljdXJQcm9ncmFtID0gU2NyaXB0czo6RmluZFNjcmlwdFByb2dyYW0odGhyZWFkLT5tX1NjcmlwdEhhc2gpOwoJCQkJCQl9CgoJCQkJCQlpZiAoY3VyVGhyZWFkID09IHRocmVhZCkKCQkJCQkJCUltR3VpOjpTZXRJdGVtRGVmYXVsdEZvY3VzKCk7CgoJCQkJCQlJbUd1aTo6UG9wSUQoKTsKCQkJCQl9CgkJCQl9CgoJCQkJSW1HdWk6OkVuZENvbWJvKCk7CgkJCX0KCgkJCWlmICghY3VyVGhyZWFkIHx8ICFjdXJQcm9ncmFtIHx8ICFjdXJQcm9ncmFtLT5Jc1ZhbGlkKCkgfHwgY3VyUHJvZ3JhbS0+bV9SZWZDb3VudCA9PSAwKQoJCQl7CgkJCQljdXJUaHJlYWQgPSBudWxscHRyOwoJCQkJY3VyUHJvZ3JhbSA9IG51bGxwdHI7CgkJCQlyZXR1cm47CgkJCX0KCgkJCUltR3VpOjpDb21ibygiU3RhdGUiLCAoaW50KikmY3VyVGhyZWFkLT5tX0NvbnRleHQubV9TdGF0ZSwgIklkbGVcMFJ1bm5pbmdcMEtpbGxlZFwwUGF1c2VkXDBVbms0XDAiKTsKCgkJCWlmIChjdXJUaHJlYWQtPm1fQ29udGV4dC5tX1N0YXRlID09IHJhZ2U6OnNjclRocmVhZDo6U3RhdGU6OktJTExFRCkKCQkJewoJCQkJSW1HdWk6OlRleHQoIkV4aXQgUmVhc29uOiAlcyIsIGN1clRocmVhZC0+bV9FcnJvck1lc3NhZ2UpOwoJCQl9CgkJCWVsc2UKCQkJewoJCQkJaWYgKEltR3VpOjpCdXR0b24oIktpbGwiKSkKCQkJCXsKCQkJCQljdXJUaHJlYWQtPktpbGwoKTsKCQkJCQljdXJUaHJlYWQtPm1fQ29udGV4dC5tX1N0YXRlID0gcmFnZTo6c2NyVGhyZWFkOjpTdGF0ZTo6S0lMTEVEOwoJCQkJfQoJCQkJSW1HdWk6OlNhbWVMaW5lKCk7CgkJCQlpZiAoSW1HdWk6OkJ1dHRvbigi6K6w5b2V5qCH562+IikpCgkJCQl7CgkJCQkJRmliZXJQb29sOjpQdXNoKFtdIHsKCQkJCQkJZm9yIChpbnQgaSA9IDA7IGkgPCBjdXJQcm9ncmFtLT5tX1N0cmluZ3NDb3VudDsgaSsrKQoJCQkJCQl7CgkJCQkJCQlpZiAoYXV0byBzdHIgPSBjdXJQcm9ncmFtLT5HZXRTdHJpbmcoaSkpCgkJCQkJCQl7CgkJCQkJCQkJaWYgKEhVRDo6RE9FU19URVhUX0xBQkVMX0VYSVNUKHN0cikpCgkJCQkJCQkJewoJCQkJCQkJCQlMT0dGKElORk8sICJ7fSAtIHt9ICgweHs6WH0pOiB7fSIsIGksIHN0ciwgSm9hYXQoc3RyKSwgSFVEOjpHRVRfRklMRU5BTUVfRk9SX0FVRElPX0NPTlZFUlNBVElPTihzdHIpKTsKCQkJCQkJCQl9CgkJCQkJCQl9CgkJCQkJCX0KCQkJCQl9KTsKCQkJCX0KCgkJCQlpZiAoSW1HdWk6OlRyZWVOb2RlKCJJbmZvIikpCgkJCQl7CgkJCQkJaWYgKGF1dG8gbmV0Q29tcG9uZW50ID0gcmVpbnRlcnByZXRfY2FzdDxHdGFUaHJlYWQqPihjdXJUaHJlYWQpLT5tX05ldENvbXBvbmVudCkKCQkJCQl7CgkJCQkJCWlmIChhdXRvIGhvc3QgPSBuZXRDb21wb25lbnQtPkdldEhvc3QoKSkKCQkJCQkJewoJCQkJCQkJSW1HdWk6OlRleHQoIkhvc3Q6ICVzIiwgaG9zdC0+R2V0TmFtZSgpKTsKCQkJCQkJfQoJCQkJCQlJbUd1aTo6U2FtZUxpbmUoKTsKCQkJCQkJSW1HdWk6OkJlZ2luRGlzYWJsZWQobmV0Q29tcG9uZW50LT5Jc0xvY2FsUGxheWVySG9zdCgpKTsKCQkJCQkJaWYgKEltR3VpOjpTbWFsbEJ1dHRvbigiVGFrZSBDb250cm9sIikpCgkJCQkJCXsKCQkJCQkJCUZpYmVyUG9vbDo6UHVzaChbXSB7CgkJCQkJCQkJU2NyaXB0czo6Rm9yY2VTY3JpcHRIb3N0KGN1clRocmVhZCk7CgkJCQkJCQl9KTsKCQkJCQkJfQoJCQkJCQlJbUd1aTo6RW5kRGlzYWJsZWQoKTsKCQkJCQl9CgkJCQkJSW1HdWk6OkJlZ2luR3JvdXAoKTsKCQkJCQlJbUd1aTo6VGV4dCgiVGhyZWFkIElEOiAlZCIsIGN1clRocmVhZC0+bV9Db250ZXh0Lm1fVGhyZWFkSWQpOwoJCQkJCUltR3VpOjpUZXh0KCJTdGFjayBTaXplOiAlZCIsIGN1clRocmVhZC0+bV9Db250ZXh0Lm1fU3RhY2tTaXplKTsKCQkJCQlJbUd1aTo6VGV4dCgiU3RhY2sgUG9pbnRlcjogMHglWCIsIGN1clRocmVhZC0+bV9Db250ZXh0Lm1fU3RhY2tQb2ludGVyKTsKCQkJCQlJbUd1aTo6VGV4dCgiUHJvZ3JhbSBDb3VudGVyOiAweCVYIiwgY3VyVGhyZWFkLT5tX0NvbnRleHQubV9Qcm9ncmFtQ291bnRlcik7IC8vIFRoaXMgaXMgbm90IHJlYWxseSBhY2N1cmF0ZSAoYWx3YXlzIHBvaW50cyB0byB0aGUgV0FJVCkKCQkJCQlJbUd1aTo6VGV4dCgiQ29kZSBTaXplOiAlZCIsIGN1clByb2dyYW0tPm1fQ29kZVNpemUpOwoJCQkJCUltR3VpOjpFbmRHcm91cCgpOwoJCQkJCUltR3VpOjpTYW1lTGluZSgpOwoJCQkJCUltR3VpOjpCZWdpbkdyb3VwKCk7CgkJCQkJSW1HdWk6OlRleHQoIkFyZyBDb3VudDogJWQiLCBjdXJQcm9ncmFtLT5tX0FyZ0NvdW50KTsKCQkJCQlJbUd1aTo6VGV4dCgiTG9jYWwgQ291bnQ6ICVkIiwgY3VyUHJvZ3JhbS0+bV9Mb2NhbENvdW50KTsKCQkJCQlJbUd1aTo6VGV4dCgiR2xvYmFsIENvdW50OiAlZCIsIGN1clByb2dyYW0tPm1fR2xvYmFsQ291bnQpOwoJCQkJCUltR3VpOjpUZXh0KCJOYXRpdmUgQ291bnQ6ICVkIiwgY3VyUHJvZ3JhbS0+bV9OYXRpdmVDb3VudCk7CgkJCQkJSW1HdWk6OlRleHQoIlN0cmluZyBDb3VudDogJWQiLCBjdXJQcm9ncmFtLT5tX1N0cmluZ3NDb3VudCk7CgkJCQkJSW1HdWk6OkVuZEdyb3VwKCk7CgkJCQkJSW1HdWk6OlRyZWVQb3AoKTsKCQkJCX0KCQkJCWlmIChJbUd1aTo6VHJlZU5vZGUoIkJ5dGVjb2RlIikpCgkJCQl7CgkJCQkJUmVuZGVyQnl0ZWNvZGUoY3VyUHJvZ3JhbSk7CgkJCQkJSW1HdWk6OlRyZWVQb3AoKTsKCQkJCX0KCQkJfQoJCX0pKTsKCgkJc2NyaXB0LT5BZGRJdGVtKHN0ZDo6bWFrZV91bmlxdWU8SW1HdWlJdGVtPihbXSB7CgkJCXN0YXRpYyBzdGQ6OnN0cmluZyBzY3JpcHRTZWFyY2ggPSAiIjsKCQkJc3RhdGljIHN0ZDo6c3RyaW5nIHN0YWNrU2l6ZU5hbWUgPSBzdGFja1NpemVzWzBdLmZpcnN0OwoJCQlzdGF0aWMgc3RkOjpvcHRpb25hbDxpbnQ+IGxhdW5jaGVySW5kZXggPSBzdGQ6Om51bGxvcHQ7CgkJCXN0YXRpYyBpbnQgc3RhY2tTaXplID0gMDsKCQkJc3RhdGljIHN0ZDo6aW50NjRfdCogYXJncyA9IG51bGxwdHI7CgkJCXN0YXRpYyBpbnQgYXJnQ291bnQgPSAwOwoJCQlzdGF0aWMgaW50IHByZXZpb3VzQXJnQ291bnQgPSAwOwoJCQlzdGF0aWMgYm9vbCBwYXVzZUFmdGVyU3RhcnRpbmcgPSBmYWxzZTsKCgkJCWJvb2wgbW9kaWZpZWQgPSBJbUd1aTo6SW5wdXRUZXh0V2l0aEhpbnQoIuiEmuacrOWQjSIsICJTZWFyY2giLCAmc2NyaXB0U2VhcmNoKTsKCgkJCWlmIChJbUd1aTo6QmVnaW5Db21ibygiU3RhY2sgU2l6ZSIsIHN0YWNrU2l6ZU5hbWUuY19zdHIoKSkpCgkJCXsKCQkJCWZvciAoYXV0byYgcCA6IHN0YWNrU2l6ZXMpCgkJCQl7CgkJCQkJaWYgKEltR3VpOjpTZWxlY3RhYmxlKHN0ZDo6Zm9ybWF0KCJ7fSAoe30pIiwgcC5maXJzdCwgKGludClwLnNlY29uZCkuZGF0YSgpLCBzdGFja1NpemUgPT0gcC5zZWNvbmQpKQoJCQkJCXsKCQkJCQkJc3RhY2tTaXplTmFtZSA9IHAuZmlyc3Q7CgkJCQkJCXN0YWNrU2l6ZSA9IHAuc2Vjb25kOwoJCQkJCX0KCgkJCQkJaWYgKHAuc2Vjb25kID09IHN0YWNrU2l6ZSkKCQkJCQkJSW1HdWk6OlNldEl0ZW1EZWZhdWx0Rm9jdXMoKTsKCQkJCX0KCgkJCQlJbUd1aTo6RW5kQ29tYm8oKTsKCQkJfQoKCQkJaWYgKEltR3VpOjpJbnB1dEludCgiQXJnIENvdW50IiwgJmFyZ0NvdW50KSkKCQkJewoJCQkJaWYgKGFyZ0NvdW50IDwgMCkgLy8gc2hvdWxkIGNsYW1wIHRoaXMgdG8gYSBtYXggdmFsdWU/CgkJCQkJYXJnQ291bnQgPSAwOwoJCQl9CgkJCWlmIChhcmdDb3VudCAhPSBwcmV2aW91c0FyZ0NvdW50KQoJCQl7CgkJCQlzdGQ6OmludDY0X3QqIHRlbXAgPSBudWxscHRyOwoJCQkJaWYgKGFyZ0NvdW50ID4gMCkKCQkJCXsKCQkJCQl0ZW1wID0gbmV3IHN0ZDo6aW50NjRfdFthcmdDb3VudF17MH07CgkJCQkJaWYgKGFyZ3MpCgkJCQkJCXN0ZDo6bWVtY3B5KHRlbXAsIGFyZ3MsIHNpemVvZihpbnQ2NF90KSAqIHN0ZDo6bWluKGFyZ0NvdW50LCBwcmV2aW91c0FyZ0NvdW50KSk7CgkJCQl9CgkJCQlkZWxldGVbXSBhcmdzOwoJCQkJYXJncyA9IHRlbXA7CgkJCQlwcmV2aW91c0FyZ0NvdW50ID0gYXJnQ291bnQ7CgkJCX0KCQkJZm9yIChpbnQgaSA9IDA7IGkgPCBhcmdDb3VudDsgaSsrKQoJCQl7CgkJCQlJbUd1aTo6VGV4dCgiQXJnWyVkXSIsIGkpOwoJCQkJSW1HdWk6OlNhbWVMaW5lKCk7CgkJCQlJbUd1aTo6UHVzaElEKGkpOwoJCQkJSW1HdWk6OklucHV0U2NhbGFyKCIjI2FyZyIsIEltR3VpRGF0YVR5cGVfUzY0LCAmYXJnc1tpXSk7CgkJCQlJbUd1aTo6UG9wSUQoKTsKCQkJfQoKCQkJaWYgKEltR3VpOjpCZWdpbkxpc3RCb3goIiMjc2NyaXB0cyIpKQoJCQl7CgkJCQlzdGQ6OnN0cmluZyBsb3dlclNlYXJjaCA9IHNjcmlwdFNlYXJjaDsKCQkJCXN0ZDo6dHJhbnNmb3JtKGxvd2VyU2VhcmNoLmJlZ2luKCksIGxvd2VyU2VhcmNoLmVuZCgpLCBsb3dlclNlYXJjaC5iZWdpbigpLCA6OnRvbG93ZXIpOwoJCQkJZm9yIChhdXRvJiBzY3JpcHQgOiBzY3JpcHROYW1lcykKCQkJCXsKCQkJCQlzdGQ6OnN0cmluZyBsb3dlclNjcmlwdCA9IHNjcmlwdDsKCQkJCQlzdGQ6OnRyYW5zZm9ybShsb3dlclNjcmlwdC5iZWdpbigpLCBsb3dlclNjcmlwdC5lbmQoKSwgbG93ZXJTY3JpcHQuYmVnaW4oKSwgOjp0b2xvd2VyKTsKCQkJCQlpZiAobG93ZXJTY3JpcHQuZmluZChsb3dlclNlYXJjaCkgIT0gc3RkOjpzdHJpbmc6Om5wb3MpCgkJCQkJewoJCQkJCQlpZiAoSW1HdWk6OlNlbGVjdGFibGUoc2NyaXB0LCBzY3JpcHRTZWFyY2ggPT0gc2NyaXB0KSkKCQkJCQkJewoJCQkJCQkJc2NyaXB0U2VhcmNoID0gc2NyaXB0OwoJCQkJCQkJbW9kaWZpZWQgPSB0cnVlOwoJCQkJCQl9CgkJCQkJfQoJCQkJfQoKCQkJCUltR3VpOjpFbmRMaXN0Qm94KCk7CgkJCX0KCgkJCWlmIChtb2RpZmllZCkKCQkJewoJCQkJbGF1bmNoZXJJbmRleCA9IFNjcmlwdHM6OkdldExhdW5jaGVySW5kZXhGcm9tU2NyaXB0KEpvYWF0KHNjcmlwdFNlYXJjaCkpOwoJCQl9CgoJCQlJbUd1aTo6Q2hlY2tib3goIuWQr+WKqOWQjuaaguWBnCIsICZwYXVzZUFmdGVyU3RhcnRpbmcpOwoKCQkJaWYgKEltR3VpOjpCdXR0b24oIuWQr+WKqOiEmuacrCIpKQoJCQl7CgkJCQlGaWJlclBvb2w6OlB1c2goW10gewoJCQkJCWF1dG8gaGFzaCA9IEpvYWF0KHNjcmlwdFNlYXJjaCk7CgoJCQkJCWlmICghU0NSSVBUOjpET0VTX1NDUklQVF9XSVRIX05BTUVfSEFTSF9FWElTVChoYXNoKSkKCQkJCQl7CgkJCQkJCU5vdGlmaWNhdGlvbnM6OlNob3coIlN0YXJ0IFNjcmlwdCIsICJTY3JpcHQgZG9lcyBub3QgZXhpc3QuIiwgTm90aWZpY2F0aW9uVHlwZTo6RXJyb3IpOwoJCQkJCQlyZXR1cm47CgkJCQkJfQoKCQkJCQlpZiAoU0NSSVBUOjpHRVRfTlVNQkVSX09GX1RIUkVBRFNfUlVOTklOR19USEVfU0NSSVBUX1dJVEhfVEhJU19IQVNIKGhhc2gpID4gMCkKCQkJCQl7CgkJCQkJCU5vdGlmaWNhdGlvbnM6OlNob3coIlN0YXJ0IFNjcmlwdCIsICJTY3JpcHQgaXMgYWxyZWFkeSBydW5uaW5nLiIsIE5vdGlmaWNhdGlvblR5cGU6OkVycm9yKTsKCQkJCQkJcmV0dXJuOwoJCQkJCX0KCgkJCQkJaWYgKE1JU0M6OkdFVF9OVU1CRVJfT0ZfRlJFRV9TVEFDS1NfT0ZfVEhJU19TSVpFKHN0YWNrU2l6ZSkgPT0gMCkKCQkJCQl7CgkJCQkJCU5vdGlmaWNhdGlvbnM6OlNob3coIlN0YXJ0IFNjcmlwdCIsICJObyBmcmVlIHN0YWNrIG9mIHRoaXMgc2l6ZS4iLCBOb3RpZmljYXRpb25UeXBlOjpFcnJvcik7CgkJCQkJCXJldHVybjsKCQkJCQl9CgoJCQkJCXdoaWxlICghU0NSSVBUOjpIQVNfU0NSSVBUX1dJVEhfTkFNRV9IQVNIX0xPQURFRChoYXNoKSkKCQkJCQl7CgkJCQkJCVNDUklQVDo6UkVRVUVTVF9TQ1JJUFRfV0lUSF9OQU1FX0hBU0goaGFzaCk7CgkJCQkJCVNjcmlwdE1ncjo6WWllbGQoKTsKCQkJCQl9CgoJCQkJCWludCBpZCA9IDA7CgkJCQkJaWYgKGFyZ3MgJiYgYXJnQ291bnQgPiAwKQoJCQkJCXsKCQkJCQkJaWQgPSBCVUlMVElOOjpTVEFSVF9ORVdfU0NSSVBUX1dJVEhfTkFNRV9IQVNIX0FORF9BUkdTKGhhc2gsIGFyZ3MsIGFyZ0NvdW50LCBzdGFja1NpemUpOwoJCQkJCX0KCQkJCQllbHNlCgkJCQkJewoJCQkJCQlpZCA9IEJVSUxUSU46OlNUQVJUX05FV19TQ1JJUFRfV0lUSF9OQU1FX0hBU0goaGFzaCwgc3RhY2tTaXplKTsKCQkJCQl9CgoJCQkJCWlmIChwYXVzZUFmdGVyU3RhcnRpbmcpCgkJCQkJewoJCQkJCQlpZiAoYXV0byB0aHJlYWQgPSBTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkQnlJRChpZCkpCgkJCQkJCQl0aHJlYWQtPm1fQ29udGV4dC5tX1N0YXRlID0gcmFnZTo6c2NyVGhyZWFkOjpTdGF0ZTo6UEFVU0VEOwoJCQkJCX0KCgkJCQkJU0NSSVBUOjpTRVRfU0NSSVBUX1dJVEhfTkFNRV9IQVNIX0FTX05PX0xPTkdFUl9ORUVERUQoaGFzaCk7CgkJCQkJTm90aWZpY2F0aW9uczo6U2hvdygiU3RhcnQgU2NyaXB0Iiwgc3RkOjpmb3JtYXQoIlN0YXJ0ZWQgc2NyaXB0IHdpdGggSUQge30uIiwgaWQpLCBOb3RpZmljYXRpb25UeXBlOjpTdWNjZXNzKTsKCQkJCX0pOwoJCQl9CgoJCQlpZiAobGF1bmNoZXJJbmRleCAmJiAqUG9pbnRlcnMuSXNTZXNzaW9uU3RhcnRlZCkKCQkJewoJCQkJSW1HdWk6OlNhbWVMaW5lKCk7CgkJCQlpZiAoSW1HdWk6OkJ1dHRvbigi5ZCv5Yqo5oiY5bGA6ISa5pysIikpCgkJCQl7CgkJCQkJRmliZXJQb29sOjpQdXNoKFtdIHsKCQkJCQkJU2NyaXB0czo6U3RhcnRMYXVuY2hlclNjcmlwdChKb2FhdChzY3JpcHRTZWFyY2gpKTsKCQkJCQl9KTsKCQkJCX0KCQkJCUltR3VpOjpTYW1lTGluZSgpOwoJCQkJaWYgKEltR3VpOjpCdXR0b24oIuW4puS6i+S7tuWQr+WKqOiEmuacrCIpKQoJCQkJewoJCQkJCUZpYmVyUG9vbDo6UHVzaChbXSB7CgkJCQkJCVNjcmlwdHM6OkZvcmNlU2NyaXB0T25QbGF5ZXIoSm9hYXQoc2NyaXB0U2VhcmNoKSwgLTEpOwoJCQkJCX0pOwoJCQkJfQoJCQl9CgkJfSkpOwoKCQl0YWJCYXItPkFkZEl0ZW0oc3RkOjptb3ZlKHRocmVhZHMpKTsKCQl0YWJCYXItPkFkZEl0ZW0oc3RkOjptb3ZlKHNjcmlwdCkpOwoKCQltZW51LT5BZGRJdGVtKHN0ZDo6bW92ZSh0YWJCYXIpKTsKCgkJcmV0dXJuIG1lbnU7Cgl9Cn0=
+﻿#include "Scripts.hpp"
+#include "core/backend/FiberPool.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "core/frontend/Notifications.hpp"
+#include "game/gta/data/ScriptNames.hpp"
+#include "game/gta/data/StackSizes.hpp"
+#include "game/gta/Scripts.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/rage/atArray.hpp"
+#include "types/script/GtaThread.hpp"
+#include "types/script/scrProgram.hpp"
+#include "types/script/CGameScriptHandlerNetComponent.hpp"
+#include "types/network/CNetGamePlayer.hpp"
+#include "misc/cpp/imgui_stdlib.h"
+
+namespace YimMenu::Submenus
+{
+	static constexpr std::pair<const char*, int> stackSizes[] = {
+	    {"MICRO", static_cast<int>(eStackSizes::MICRO)},
+	    {"MINI", static_cast<int>(eStackSizes::MINI)},
+	    {"DEFAULT", static_cast<int>(eStackSizes::DEFAULT)},
+	    {"SPECIAL_ABILITY", static_cast<int>(eStackSizes::SPECIAL_ABILITY)},
+	    {"FRIEND", static_cast<int>(eStackSizes::FRIEND)},
+	    {"SHOP", static_cast<int>(eStackSizes::SHOP)},
+	    {"CELLPHONE", static_cast<int>(eStackSizes::CELLPHONE)},
+	    {"VEHICLE_SPAWN", static_cast<int>(eStackSizes::VEHICLE_SPAWN)},
+	    {"CAR_MOD_SHOP", static_cast<int>(eStackSizes::CAR_MOD_SHOP)},
+	    {"PAUSE_MENU_SCRIPT", static_cast<int>(eStackSizes::PAUSE_MENU_SCRIPT)},
+	    {"APP_INTERNET", static_cast<int>(eStackSizes::APP_INTERNET)},
+	    {"MULTIPLAYER_MISSION", static_cast<int>(eStackSizes::MULTIPLAYER_MISSION)},
+	    {"CONTACTS_APP", static_cast<int>(eStackSizes::CONTACTS_APP)},
+	    {"INTERACTION_MENU", static_cast<int>(eStackSizes::INTERACTION_MENU)},
+	    {"SCRIPT_XML", static_cast<int>(eStackSizes::SCRIPT_XML)},
+	    {"PROPERTY_INT", static_cast<int>(eStackSizes::PROPERTY_INT)},
+	    {"ACTIVITY_CREATOR_INT", static_cast<int>(eStackSizes::ACTIVITY_CREATOR_INT)},
+	    {"SMPL_INTERIOR", static_cast<int>(eStackSizes::SMPL_INTERIOR)},
+	    {"WAREHOUSE", static_cast<int>(eStackSizes::WAREHOUSE)},
+	    {"IE_DELIVERY", static_cast<int>(eStackSizes::IE_DELIVERY)},
+	    {"SHOP_CONTROLLER", static_cast<int>(eStackSizes::SHOP_CONTROLLER)},
+	    {"AM_MP_YACHT", static_cast<int>(eStackSizes::AM_MP_YACHT)},
+	    {"INGAMEHUD", static_cast<int>(eStackSizes::INGAMEHUD)},
+	    {"TRANSITION", static_cast<int>(eStackSizes::TRANSITION)},
+	    {"FMMC_LAUNCHER", static_cast<int>(eStackSizes::FMMC_LAUNCHER)},
+	    {"MULTIPLAYER_FREEMODE", static_cast<int>(eStackSizes::MULTIPLAYER_FREEMODE)},
+	    {"MISSION", static_cast<int>(eStackSizes::MISSION)},
+	    {"MP_LAUNCH_SCRIPT", static_cast<int>(eStackSizes::MP_LAUNCH_SCRIPT)}};
+
+	static void RenderBytecode(rage::scrProgram* program)
+	{
+		constexpr int bytesPerRow = 16;
+		const std::uint32_t codeSize = program->GetFullCodeSize();
+		const std::uint32_t totalRows = (codeSize + bytesPerRow - 1) / bytesPerRow;
+
+		static bool shouldJump = false;
+		static float targetScroll = -1.0f;
+		static char offsetInput[9] = "";
+
+		ImGui::SetNextItemWidth(150);
+		ImGui::InputText("##jumpoffset", offsetInput, IM_ARRAYSIZE(offsetInput));
+		ImGui::SameLine();
+		if (ImGui::Button("跳转到偏移"))
+		{
+			char* end = nullptr;
+			std::uint32_t offset = strtoul(offsetInput, &end, 0);
+			if (end != offsetInput && offset < codeSize)
+			{
+				std::uint32_t row = offset / bytesPerRow;
+				targetScroll = row * ImGui::GetFrameHeightWithSpacing();
+				shouldJump = true;
+			}
+		}
+
+		ImGui::BeginChild("##bytecode", ImVec2(610, 400), ImGuiChildFlags_Borders, ImGuiWindowFlags_HorizontalScrollbar);
+
+		if (shouldJump && targetScroll >= 0.0f)
+		{
+			ImGui::SetScrollY(targetScroll);
+			shouldJump = false;
+		}
+
+		ImGuiListClipper clipper;
+		clipper.Begin(totalRows);
+		while (clipper.Step())
+		{
+			for (int row = clipper.DisplayStart; row < clipper.DisplayEnd; ++row)
+			{
+				std::uint32_t offset = row * bytesPerRow;
+
+				ImGui::Text("%08X: ", offset);
+				ImGui::SameLine(80);
+
+				for (int i = 0; i < bytesPerRow; ++i)
+				{
+					std::uint32_t index = offset + i;
+					if (index >= codeSize)
+						break;
+
+					if (auto byte = program->GetCodeAddress(index))
+					{
+						char hexStr[3];
+						snprintf(hexStr, sizeof(hexStr), "%02X", *byte);
+
+						ImGui::SetNextItemWidth(24);
+						ImGui::PushID(index);
+						if (ImGui::InputText("##byte", hexStr, sizeof(hexStr), ImGuiInputTextFlags_CharsHexadecimal | ImGuiInputTextFlags_EnterReturnsTrue))
+						{
+							char* end = nullptr;
+							std::uint8_t newVal = static_cast<std::uint8_t>(strtoul(hexStr, &end, 16));
+							if (end != hexStr)
+								*byte = newVal; // this will conflict with the ScriptPatches class, but still useful to keep for quick testings
+						}
+						ImGui::PopID();
+						if (ImGui::IsItemActive() && ImGui::IsItemHovered())
+							ImGui::SetTooltip("Press ENTER to write.");
+
+						if (i < bytesPerRow - 1)
+							ImGui::SameLine();
+					}
+				}
+			}
+		}
+
+		clipper.End();
+		ImGui::EndChild();
+	}
+
+	std::shared_ptr<Category> BuildScriptsMenu()
+	{
+		auto menu = std::make_unique<Category>("脚本");
+
+		auto tabBar = std::make_unique<TabBarItem>("Scripts");
+		auto threads = std::make_unique<TabItem>("Threads");
+		auto script = std::make_unique<TabItem>("Start Script");
+
+		threads->AddItem(std::make_unique<ImGuiItem>([] {
+			static rage::scrThread* curThread = nullptr;
+			static rage::scrProgram* curProgram = nullptr;
+
+			if (!Pointers.ScriptThreads || Pointers.ScriptThreads->size() == 0)
+			{
+				curThread = nullptr;
+				curProgram = nullptr;
+				return ImGui::TextDisabled("None");
+			}
+
+			if (ImGui::BeginCombo("Thread", curThread ? curThread->m_ScriptName : "(Select)"))
+			{
+				for (auto thread : *Pointers.ScriptThreads)
+				{
+					if (thread)
+					{
+						if (thread->m_Context.m_State == rage::scrThread::State::KILLED || thread->m_Context.m_StackSize == 0)
+							continue;
+
+						ImGui::PushID(thread->m_Context.m_ThreadId);
+
+						if (ImGui::Selectable(thread->m_ScriptName, curThread == thread))
+						{
+							curThread = thread;
+							curProgram = Scripts::FindScriptProgram(thread->m_ScriptHash);
+						}
+
+						if (curThread == thread)
+							ImGui::SetItemDefaultFocus();
+
+						ImGui::PopID();
+					}
+				}
+
+				ImGui::EndCombo();
+			}
+
+			if (!curThread || !curProgram || !curProgram->IsValid() || curProgram->m_RefCount == 0)
+			{
+				curThread = nullptr;
+				curProgram = nullptr;
+				return;
+			}
+
+			ImGui::Combo("State", (int*)&curThread->m_Context.m_State, "Idle\0Running\0Killed\0Paused\0Unk4\0");
+
+			if (curThread->m_Context.m_State == rage::scrThread::State::KILLED)
+			{
+				ImGui::Text("Exit Reason: %s", curThread->m_ErrorMessage);
+			}
+			else
+			{
+				if (ImGui::Button("Kill"))
+				{
+					curThread->Kill();
+					curThread->m_Context.m_State = rage::scrThread::State::KILLED;
+				}
+				ImGui::SameLine();
+				if (ImGui::Button("记录标签"))
+				{
+					FiberPool::Push([] {
+						for (int i = 0; i < curProgram->m_StringsCount; i++)
+						{
+							if (auto str = curProgram->GetString(i))
+							{
+								if (HUD::DOES_TEXT_LABEL_EXIST(str))
+								{
+									LOGF(INFO, "{} - {} (0x{:X}): {}", i, str, Joaat(str), HUD::GET_FILENAME_FOR_AUDIO_CONVERSATION(str));
+								}
+							}
+						}
+					});
+				}
+
+				if (ImGui::TreeNode("Info"))
+				{
+					if (auto netComponent = reinterpret_cast<GtaThread*>(curThread)->m_NetComponent)
+					{
+						if (auto host = netComponent->GetHost())
+						{
+							ImGui::Text("Host: %s", host->GetName());
+						}
+						ImGui::SameLine();
+						ImGui::BeginDisabled(netComponent->IsLocalPlayerHost());
+						if (ImGui::SmallButton("Take Control"))
+						{
+							FiberPool::Push([] {
+								Scripts::ForceScriptHost(curThread);
+							});
+						}
+						ImGui::EndDisabled();
+					}
+					ImGui::BeginGroup();
+					ImGui::Text("Thread ID: %d", curThread->m_Context.m_ThreadId);
+					ImGui::Text("Stack Size: %d", curThread->m_Context.m_StackSize);
+					ImGui::Text("Stack Pointer: 0x%X", curThread->m_Context.m_StackPointer);
+					ImGui::Text("Program Counter: 0x%X", curThread->m_Context.m_ProgramCounter); // This is not really accurate (always points to the WAIT)
+					ImGui::Text("Code Size: %d", curProgram->m_CodeSize);
+					ImGui::EndGroup();
+					ImGui::SameLine();
+					ImGui::BeginGroup();
+					ImGui::Text("Arg Count: %d", curProgram->m_ArgCount);
+					ImGui::Text("Local Count: %d", curProgram->m_LocalCount);
+					ImGui::Text("Global Count: %d", curProgram->m_GlobalCount);
+					ImGui::Text("Native Count: %d", curProgram->m_NativeCount);
+					ImGui::Text("String Count: %d", curProgram->m_StringsCount);
+					ImGui::EndGroup();
+					ImGui::TreePop();
+				}
+				if (ImGui::TreeNode("Bytecode"))
+				{
+					RenderBytecode(curProgram);
+					ImGui::TreePop();
+				}
+			}
+		}));
+
+		script->AddItem(std::make_unique<ImGuiItem>([] {
+			static std::string scriptSearch = "";
+			static std::string stackSizeName = stackSizes[0].first;
+			static std::optional<int> launcherIndex = std::nullopt;
+			static int stackSize = 0;
+			static std::int64_t* args = nullptr;
+			static int argCount = 0;
+			static int previousArgCount = 0;
+			static bool pauseAfterStarting = false;
+
+			bool modified = ImGui::InputTextWithHint("脚本名", "Search", &scriptSearch);
+
+			if (ImGui::BeginCombo("Stack Size", stackSizeName.c_str()))
+			{
+				for (auto& p : stackSizes)
+				{
+					if (ImGui::Selectable(std::format("{} ({})", p.first, (int)p.second).data(), stackSize == p.second))
+					{
+						stackSizeName = p.first;
+						stackSize = p.second;
+					}
+
+					if (p.second == stackSize)
+						ImGui::SetItemDefaultFocus();
+				}
+
+				ImGui::EndCombo();
+			}
+
+			if (ImGui::InputInt("Arg Count", &argCount))
+			{
+				if (argCount < 0) // should clamp this to a max value?
+					argCount = 0;
+			}
+			if (argCount != previousArgCount)
+			{
+				std::int64_t* temp = nullptr;
+				if (argCount > 0)
+				{
+					temp = new std::int64_t[argCount]{0};
+					if (args)
+						std::memcpy(temp, args, sizeof(int64_t) * std::min(argCount, previousArgCount));
+				}
+				delete[] args;
+				args = temp;
+				previousArgCount = argCount;
+			}
+			for (int i = 0; i < argCount; i++)
+			{
+				ImGui::Text("Arg[%d]", i);
+				ImGui::SameLine();
+				ImGui::PushID(i);
+				ImGui::InputScalar("##arg", ImGuiDataType_S64, &args[i]);
+				ImGui::PopID();
+			}
+
+			if (ImGui::BeginListBox("##scripts"))
+			{
+				std::string lowerSearch = scriptSearch;
+				std::transform(lowerSearch.begin(), lowerSearch.end(), lowerSearch.begin(), ::tolower);
+				for (auto& script : scriptNames)
+				{
+					std::string lowerScript = script;
+					std::transform(lowerScript.begin(), lowerScript.end(), lowerScript.begin(), ::tolower);
+					if (lowerScript.find(lowerSearch) != std::string::npos)
+					{
+						if (ImGui::Selectable(script, scriptSearch == script))
+						{
+							scriptSearch = script;
+							modified = true;
+						}
+					}
+				}
+
+				ImGui::EndListBox();
+			}
+
+			if (modified)
+			{
+				launcherIndex = Scripts::GetLauncherIndexFromScript(Joaat(scriptSearch));
+			}
+
+			ImGui::Checkbox("启动后暂停", &pauseAfterStarting);
+
+			if (ImGui::Button("启动脚本"))
+			{
+				FiberPool::Push([] {
+					auto hash = Joaat(scriptSearch);
+
+					if (!SCRIPT::DOES_SCRIPT_WITH_NAME_HASH_EXIST(hash))
+					{
+						Notifications::Show("Start Script", "Script does not exist.", NotificationType::Error);
+						return;
+					}
+
+					if (SCRIPT::GET_NUMBER_OF_THREADS_RUNNING_THE_SCRIPT_WITH_THIS_HASH(hash) > 0)
+					{
+						Notifications::Show("Start Script", "Script is already running.", NotificationType::Error);
+						return;
+					}
+
+					if (MISC::GET_NUMBER_OF_FREE_STACKS_OF_THIS_SIZE(stackSize) == 0)
+					{
+						Notifications::Show("Start Script", "No free stack of this size.", NotificationType::Error);
+						return;
+					}
+
+					while (!SCRIPT::HAS_SCRIPT_WITH_NAME_HASH_LOADED(hash))
+					{
+						SCRIPT::REQUEST_SCRIPT_WITH_NAME_HASH(hash);
+						ScriptMgr::Yield();
+					}
+
+					int id = 0;
+					if (args && argCount > 0)
+					{
+						id = BUILTIN::START_NEW_SCRIPT_WITH_NAME_HASH_AND_ARGS(hash, args, argCount, stackSize);
+					}
+					else
+					{
+						id = BUILTIN::START_NEW_SCRIPT_WITH_NAME_HASH(hash, stackSize);
+					}
+
+					if (pauseAfterStarting)
+					{
+						if (auto thread = Scripts::FindScriptThreadByID(id))
+							thread->m_Context.m_State = rage::scrThread::State::PAUSED;
+					}
+
+					SCRIPT::SET_SCRIPT_WITH_NAME_HASH_AS_NO_LONGER_NEEDED(hash);
+					Notifications::Show("Start Script", std::format("Started script with ID {}.", id), NotificationType::Success);
+				});
+			}
+
+			if (launcherIndex && *Pointers.IsSessionStarted)
+			{
+				ImGui::SameLine();
+				if (ImGui::Button("启动战局脚本"))
+				{
+					FiberPool::Push([] {
+						Scripts::StartLauncherScript(Joaat(scriptSearch));
+					});
+				}
+				ImGui::SameLine();
+				if (ImGui::Button("带事件启动脚本"))
+				{
+					FiberPool::Push([] {
+						Scripts::ForceScriptOnPlayer(Joaat(scriptSearch), -1);
+					});
+				}
+			}
+		}));
+
+		tabBar->AddItem(std::move(threads));
+		tabBar->AddItem(std::move(script));
+
+		menu->AddItem(std::move(tabBar));
+
+		return menu;
+	}
+}

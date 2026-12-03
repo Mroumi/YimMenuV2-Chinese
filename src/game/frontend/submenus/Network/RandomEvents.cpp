@@ -1,1 +1,353 @@
-77u/I2luY2x1ZGUgIlJhbmRvbUV2ZW50cy5ocHAiCiNpbmNsdWRlICJjb3JlL2JhY2tlbmQvRmliZXJQb29sLmhwcCIKI2luY2x1ZGUgImNvcmUvYmFja2VuZC9TY3JpcHRNZ3IuaHBwIgojaW5jbHVkZSAiY29yZS9mcm9udGVuZC9Ob3RpZmljYXRpb25zLmhwcCIKI2luY2x1ZGUgImdhbWUvYmFja2VuZC9TZWxmLmhwcCIKI2luY2x1ZGUgImdhbWUvYmFja2VuZC9UdW5hYmxlcy5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2NyaXB0UGF0Y2hlcy5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9kYXRhL1JhbmRvbUV2ZW50cy5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdEZ1bmN0aW9uLmhwcCIKI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9nbG9iYWxzL0dQQkRfRk1fMi5ocHAiCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvZ2xvYmFscy9HU0JEX1JhbmRvbUV2ZW50cy5ocHAiCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvbG9jYWxzL0ZNUmFuZG9tRXZlbnRzLmhwcCIKI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9TY3JpcHRFdmVudC5ocHAiCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvR3RhVGhyZWFkLmhwcCIKI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9DR2FtZVNjcmlwdEhhbmRsZXJOZXRDb21wb25lbnQuaHBwIgojaW5jbHVkZSAidHlwZXMvbmV0d29yay9DTmV0R2FtZVBsYXllci5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6U3VibWVudXMKewoJZW51bSBlUmFuZG9tRXZlbnQKCXsKCQlEUlVHX1ZFSElDTEUsCgkJTU9WSUVfUFJPUFMsCgkJR09MREVOX0dVTiwKCQlWRUhJQ0xFX0xJU1QsCgkJU0xBU0hFUiwKCQlQSEFOVE9NX0NBUiwKCQlTSUdIVFNFRUlORywKCQlTTVVHR0xFUl9UUkFJTCwKCQlDRVJCRVJVUywKCQlTTVVHR0xFUl9QTEFORSwKCQlDUklNRV9TQ0VORSwKCQlNRVRBTF9ERVRFQ1RPUiwKCQlDT05WT1ksCgkJUk9CQkVSWSwKCQlYTUFTX01VR0dFUiwKCQlCQU5LX1NIT09UT1VULAoJCUFSTU9VUkVEX1RSVUNLLAoJCVBPU1NFU1NFRF9BTklNQUxTLAoJCUdIT1NUSFVOVCwKCQlYTUFTX1RSVUNLLAoJCUNPTU1VTklUWV9PVVRSRUFDSCwKCQlHRVRBV0FZX0RSSVZFUiwKCQlTVVJWSVZBTF9HUk9VUElORywKCQlWQUxFTlRJTkVfQ0hFQVRFUiwKCgkJTUFYX0VWRU5UUwoJfTsKCglzdGF0aWMgc3RkOjp2ZWN0b3I8U2NyaXB0UGF0Y2g+IHNlbmRVcGRhdGVSRUNvb3Jkc1RTRUNvb2xkb3duUGF0Y2hlc3t9OwoJc3RhdGljIEdQQkRfRk1fMiogR1BCREZNMiA9IG51bGxwdHI7CglzdGF0aWMgR1NCRF9SYW5kb21FdmVudHMqIEdTQkRSYW5kb21FdmVudHMgPSBudWxscHRyOwoJc3RhdGljIFJBTkRPTV9FVkVOVFNfRlJFRU1PREVfREFUQSogRk1SYW5kb21FdmVudHMgPSBudWxscHRyOwoJc3RhdGljIGVSYW5kb21FdmVudCBzZWxlY3RlZEV2ZW50ID0gRFJVR19WRUhJQ0xFOwoJc3RhdGljIGludCBzZWxlY3RlZFN1YnZhcmlhdGlvbiA9IDA7CglzdGF0aWMgaW50IG51bVN1YnZhcmlhdGlvbnMgPSAyOTsKCXN0YXRpYyBpbnQgc2V0Q29vbGRvd24gPSAxODAwMDAwOwoJc3RhdGljIGludCBzZXRBdmFpbGFiaWxpdHkgPSA5MDAwMDA7CglzdGF0aWMgYm9vbCBhcHBseUluTWludXRlcyA9IGZhbHNlOwoKCXN0YXRpYyBzdGQ6OnN0cmluZyBHZXRFdmVudFN0YXRlU3RyaW5nKCkKCXsKCQlzd2l0Y2ggKEdTQkRSYW5kb21FdmVudHMtPkV2ZW50RGF0YVtzZWxlY3RlZEV2ZW50XS5TdGF0ZSkKCQl7CgkJY2FzZSBlUmFuZG9tRXZlbnRTdGF0ZTo6SU5BQ1RJVkU6CgkJCXJldHVybiAiSW5hY3RpdmUgLSBsYXVuY2hpbmcgaW4gIiArIEdTQkRSYW5kb21FdmVudHMtPkV2ZW50RGF0YVtzZWxlY3RlZEV2ZW50XS5UaW1lclN0YXRlLkdldFJlbWFpbmluZ1RpbWVTdHIoRk1SYW5kb21FdmVudHMtPkV2ZW50RGF0YVtzZWxlY3RlZEV2ZW50XS5JbmFjdGl2ZVRpbWUpOwoJCWNhc2UgZVJhbmRvbUV2ZW50U3RhdGU6OkFWQUlMQUJMRToKCQkJcmV0dXJuICJBdmFpbGFibGUgLSBkZWFjdGl2YXRpbmcgaW4gIiArIEdTQkRSYW5kb21FdmVudHMtPkV2ZW50RGF0YVtzZWxlY3RlZEV2ZW50XS5UaW1lclN0YXRlLkdldFJlbWFpbmluZ1RpbWVTdHIoRk1SYW5kb21FdmVudHMtPkV2ZW50RGF0YVtzZWxlY3RlZEV2ZW50XS5BdmFpbGFibGVUaW1lKTsKCQljYXNlIGVSYW5kb21FdmVudFN0YXRlOjpBQ1RJVkU6CgkJCXJldHVybiAiQWN0aXZlIjsKCQljYXNlIGVSYW5kb21FdmVudFN0YXRlOjpDTEVBTlVQOgoJCQlyZXR1cm4gIkNsZWFudXAiOwoJCX0KCgkJcmV0dXJuICJOL0EiOwoJfQoKCXN0YXRpYyBpbnQgR2V0TnVtTG9jYWxseUFjdGl2ZUV2ZW50cygpCgl7CgkJaW50IG51bUV2ZW50c3t9OwoKCQlmb3IgKGludCBldmVudCA9IERSVUdfVkVISUNMRTsgZXZlbnQgPCBNQVhfRVZFTlRTOyBldmVudCsrKQoJCXsKCQkJaWYgKEdQQkRGTTItPkVudHJpZXNbU2VsZjo6R2V0UGxheWVyKCkuR2V0SWQoKV0uUmFuZG9tRXZlbnRzQ2xpZW50RGF0YS5FdmVudERhdGFbZXZlbnRdLlN0YXRlICE9IGVSYW5kb21FdmVudENsaWVudFN0YXRlOjpJTkFDVElWRSkKCQkJCW51bUV2ZW50cysrOwoJCX0KCgkJcmV0dXJuIG51bUV2ZW50czsKCX0KCglzdGF0aWMgdm9pZCBSZXNldEV2ZW50VHVuYWJsZXMoZVJhbmRvbUV2ZW50IGV2ZW50KQoJewoJCWlmIChldmVudCA9PSBBUk1PVVJFRF9UUlVDSykgLy8gSXQgZG9lc24ndCBoYXZlIHR1bmFibGVzCgkJewoJCQlzZXRDb29sZG93biA9ICpTY3JpcHRHbG9iYWwoMjYyMTQ1KS5BdCgzMzgwOCkuQXM8aW50Kj4oKTsKCQkJc2V0QXZhaWxhYmlsaXR5ID0gKlNjcmlwdEdsb2JhbCgyNjIxNDUpLkF0KDMzODA5KS5BczxpbnQqPigpOwoJCX0KCQllbHNlCgkJewoJCQkvLyBQaGFudG9tIENhcidzIGNvb2xkb3duIGlzIGFjdHVhbGx5IDIxNDc0ODM2NDdtcyBpZiBTVEFOREFSRFRBUkdFVFRJTkdUSU1FIGlzIG5vdCBlbmFibGVkCgkJCWlmIChhdXRvIHR1bmFibGUgPSBUdW5hYmxlczo6R2V0VHVuYWJsZShyYW5kb21FdmVudENvb2xkb3duc1tldmVudF0pKQoJCQkJc2V0Q29vbGRvd24gPSAqdHVuYWJsZS0+QXM8aW50Kj4oKTsKCQkJaWYgKGF1dG8gdHVuYWJsZSA9IFR1bmFibGVzOjpHZXRUdW5hYmxlKHJhbmRvbUV2ZW50QXZhaWxhYmlsaXRpZXNbZXZlbnRdKSkKCQkJCXNldEF2YWlsYWJpbGl0eSA9ICp0dW5hYmxlLT5BczxpbnQqPigpOwoJCX0KCX0KCglzdGF0aWMgdm9pZCBPbkNvbWJvQ2hhbmdlKCkKCXsKCQlzdGF0aWMgU2NyaXB0RnVuY3Rpb24gZ2V0TnVtRk1NQ1ZhcmlhdGlvbnMoImZyZWVtb2RlIl9KLCBTY3JpcHRQb2ludGVyKCJHZXROdW1GTU1DVmFyaWF0aW9ucyIsICI1RCA/ID8gPyAwMSA3MiAwMiAzOSAwNCIpLkFkZCgxKS5SaXAoKSk7CgkJbnVtU3VidmFyaWF0aW9ucyA9IGdldE51bUZNTUNWYXJpYXRpb25zLkNhbGw8aW50PihGTVJhbmRvbUV2ZW50cy0+TWlzc2lvbkRhdGEuRk1NQ0RhdGFbc2VsZWN0ZWRFdmVudF0uRk1NQ1R5cGUsIDApIC0gMTsKCQlzZWxlY3RlZFN1YnZhcmlhdGlvbiA9IDA7CgkJUmVzZXRFdmVudFR1bmFibGVzKHNlbGVjdGVkRXZlbnQpOwoJfQoKCXN0YXRpYyB2b2lkIEtpbGxBY3RpdmVFdmVudCgpCgl7CgkJaWYgKGF1dG8gZXZlbnRUaHJlYWQgPSBTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkKHJhbmRvbUV2ZW50U2NyaXB0c1tzdGF0aWNfY2FzdDxpbnQ+KHNlbGVjdGVkRXZlbnQpXSkpCgkJewoJCQlpZiAoYXV0byBOZXRDb21wb25lbnQgPSByZWludGVycHJldF9jYXN0PEd0YVRocmVhZCo+KGV2ZW50VGhyZWFkKS0+bV9OZXRDb21wb25lbnQpCgkJCXsKCQkJCWlmIChOZXRDb21wb25lbnQtPklzTG9jYWxQbGF5ZXJIb3N0KCkpCgkJCQl7CgkJCQkJU2NyaXB0RnVuY3Rpb24gc2V0Rk1Db250ZW50U2NyaXB0U2VydmVyU3RhdGUocmFuZG9tRXZlbnRTY3JpcHRzW3N0YXRpY19jYXN0PGludD4oc2VsZWN0ZWRFdmVudCldLCBTY3JpcHRQb2ludGVyKCJTZXRGTUNvbnRlbnRTY3JpcHRTZXJ2ZXJTdGF0ZSIsICI1RCA/ID8gPyA1NSAyRSAwMCA1RCIpLkFkZCgxKS5SaXAoKSk7CgkJCQkJc2V0Rk1Db250ZW50U2NyaXB0U2VydmVyU3RhdGUuQ2FsbDx2b2lkPigzKTsKCQkJCX0KCQkJCWVsc2UKCQkJCXsKCQkJCQlTY3JpcHRGdW5jdGlvbiBzZXRGTUNvbnRlbnRTY3JpcHRDbGllbnRTdGF0ZShyYW5kb21FdmVudFNjcmlwdHNbc3RhdGljX2Nhc3Q8aW50PihzZWxlY3RlZEV2ZW50KV0sIFNjcmlwdFBvaW50ZXIoIlNldEZNQ29udGVudFNjcmlwdENsaWVudFN0YXRlIiwgIjVEID8gPyA/IDU1IDA4IDAwIDc0IikuQWRkKDEpLlJpcCgpKTsKCQkJCQlzZXRGTUNvbnRlbnRTY3JpcHRDbGllbnRTdGF0ZS5DYWxsPHZvaWQ+KDMpOwoJCQkJfQoJCQl9CgkJfQoJCWVsc2UKCQl7CgkJCU5vdGlmaWNhdGlvbnM6OlNob3coIlJhbmRvbSBFdmVudHMiLCAiRXZlbnQgc2NyaXB0IGlzIG5vdCBhY3RpdmUuIEFyZSB5b3UgYSBwYXJ0aWNpcGFudD8iLCBOb3RpZmljYXRpb25UeXBlOjpFcnJvcik7CgkJfQoJfQoKCXN0ZDo6c2hhcmVkX3B0cjxDYXRlZ29yeT4gQnVpbGRSYW5kb21FdmVudHNNZW51KCkKCXsKCQlpZiAoc2VuZFVwZGF0ZVJFQ29vcmRzVFNFQ29vbGRvd25QYXRjaGVzLmVtcHR5KCkpCgkJewoJCQlmb3IgKGludCBldmVudCA9IERSVUdfVkVISUNMRTsgZXZlbnQgPCBNQVhfRVZFTlRTOyBldmVudCsrKQoJCQl7CgkJCQkvLyBUT0RPOiB0aGlzIGNhbiBjcmFzaCB0aGUgZ2FtZQoJCQkJc2VuZFVwZGF0ZVJFQ29vcmRzVFNFQ29vbGRvd25QYXRjaGVzLnB1c2hfYmFjayhTY3JpcHRQYXRjaGVzOjpBZGRQYXRjaChyYW5kb21FdmVudFNjcmlwdHNbZXZlbnRdLCBTY3JpcHRQb2ludGVyKCJTZW5kVXBkYXRlUkVDb29yZHNUU0VDb29sZG93blBhdGNoIiwgIjQzIDg4IDEzIDJFIDAwIDAxIiksIHsweDcxLCAweDAwLCAweDAwfSkpOwoJCQl9CgkJfQoKCQlmb3IgKGF1dG8mIHBhdGNoIDogc2VuZFVwZGF0ZVJFQ29vcmRzVFNFQ29vbGRvd25QYXRjaGVzKQoJCQlwYXRjaC0+RW5hYmxlKCk7CgoJCWF1dG8gbWVudSA9IHN0ZDo6bWFrZV9zaGFyZWQ8Q2F0ZWdvcnk+KCLpmo/mnLrkuovku7YiKTsKCgkJbWVudS0+QWRkSXRlbShzdGQ6Om1ha2VfdW5pcXVlPEltR3VpSXRlbT4oW10gewoJCQlHUEJERk0yID0gR1BCRF9GTV8yOjpHZXQoKTsKCQkJR1NCRFJhbmRvbUV2ZW50cyA9IEdTQkRfUmFuZG9tRXZlbnRzOjpHZXQoKTsKCQkJaWYgKCFHUEJERk0yIHx8ICFHU0JEUmFuZG9tRXZlbnRzKQoJCQkJcmV0dXJuIEltR3VpOjpUZXh0KCJGcmVlbW9kZSBnbG9iYWwgYmxvY2sgaXMgbm90IGxvYWRlZC4iKTsKCgkJCWlmIChHUEJERk0yLT5FbnRyaWVzW1NlbGY6OkdldFBsYXllcigpLkdldElkKCldLlJhbmRvbUV2ZW50c0NsaWVudERhdGEuSW5pdFN0YXRlICE9IGVSYW5kb21FdmVudENsaWVudEluaXRTdGF0ZTo6SU5JVElBTElaRUQpCgkJCQlyZXR1cm4gSW1HdWk6OlRleHQoIlJhbmRvbSBFdmVudHMgYXJlIG5vdCBpbml0aWFsaXplZC4iKTsKCgkJCWlmIChhdXRvIGZyZWVtb2RlID0gU2NyaXB0czo6RmluZFNjcmlwdFRocmVhZCgiZnJlZW1vZGUiX0opKQoJCQl7CgkJCQlGTVJhbmRvbUV2ZW50cyA9IFJBTkRPTV9FVkVOVFNfRlJFRU1PREVfREFUQTo6R2V0KGZyZWVtb2RlKTsKCQkJCWlmICghRk1SYW5kb21FdmVudHMpCgkJCQkJcmV0dXJuIEltR3VpOjpUZXh0KCJGcmVlbW9kZSBzdGFjayBpcyBub3QgdmFsaWQuIik7CgkJCX0KCQkJZWxzZQoJCQl7CgkJCQlyZXR1cm4gSW1HdWk6OlRleHQoIkZyZWVtb2RlIGlzIG5vdCBydW5uaW5nLiIpOwoJCQl9CgoJCQlpZiAoSW1HdWk6OkJlZ2luQ29tYm8oIlNlbGVjdCBFdmVudCIsIHJhbmRvbUV2ZW50TmFtZXNbc2VsZWN0ZWRFdmVudF0pKQoJCQl7CgkJCQlmb3IgKGludCBldmVudCA9IERSVUdfVkVISUNMRTsgZXZlbnQgPCBNQVhfRVZFTlRTOyBldmVudCsrKQoJCQkJewoJCQkJCXN3aXRjaCAoR1NCRFJhbmRvbUV2ZW50cy0+RXZlbnREYXRhW2V2ZW50XS5TdGF0ZSkKCQkJCQl7CgkJCQkJY2FzZSBlUmFuZG9tRXZlbnRTdGF0ZTo6SU5BQ1RJVkU6CgkJCQkJY2FzZSBlUmFuZG9tRXZlbnRTdGF0ZTo6Q0xFQU5VUDoKCQkJCQkJSW1HdWk6OlB1c2hTdHlsZUNvbG9yKEltR3VpQ29sX1RleHQsIEltVmVjNCgxLjBmLCAwLjBmLCAwLjBmLCAxLjBmKSk7CgkJCQkJCWJyZWFrOwoJCQkJCWNhc2UgZVJhbmRvbUV2ZW50U3RhdGU6OkFWQUlMQUJMRToKCQkJCQkJSW1HdWk6OlB1c2hTdHlsZUNvbG9yKEltR3VpQ29sX1RleHQsIEltVmVjNCgxLjBmLCAxLjBmLCAxLjBmLCAxLjBmKSk7CgkJCQkJCWJyZWFrOwoJCQkJCWNhc2UgZVJhbmRvbUV2ZW50U3RhdGU6OkFDVElWRToKCQkJCQkJSW1HdWk6OlB1c2hTdHlsZUNvbG9yKEltR3VpQ29sX1RleHQsIEltVmVjNCgwLjBmLCAxLjBmLCAwLjBmLCAxLjBmKSk7CgkJCQkJCWJyZWFrOwoJCQkJCX0KCgkJCQkJaWYgKEltR3VpOjpTZWxlY3RhYmxlKHJhbmRvbUV2ZW50TmFtZXNbZXZlbnRdLCBldmVudCA9PSBzZWxlY3RlZEV2ZW50KSkKCQkJCQl7CgkJCQkJCUZpYmVyUG9vbDo6UHVzaChbZXZlbnRdIHsKCQkJCQkJCXNlbGVjdGVkRXZlbnQgPSAoZVJhbmRvbUV2ZW50KWV2ZW50OwoJCQkJCQkJT25Db21ib0NoYW5nZSgpOwoJCQkJCQl9KTsKCQkJCQl9CgoJCQkJCUltR3VpOjpQb3BTdHlsZUNvbG9yKCk7CgkJCQl9CgoJCQkJSW1HdWk6OkVuZENvbWJvKCk7CgkJCX0KCgkJCWlmIChJbUd1aTo6SW5wdXRJbnQoc3RkOjpmb3JtYXQoIlNlbGVjdCBMb2NhdGlvbiAoMC17fSkiLCBudW1TdWJ2YXJpYXRpb25zKS5jX3N0cigpLCAmc2VsZWN0ZWRTdWJ2YXJpYXRpb24pKQoJCQl7CgkJCQlzZWxlY3RlZFN1YnZhcmlhdGlvbiA9IHN0ZDo6Y2xhbXAoc2VsZWN0ZWRTdWJ2YXJpYXRpb24sIDAsIG51bVN1YnZhcmlhdGlvbnMpOwoJCQl9CgoJCQlpbnQgbnVtQWN0aXZlRXZlbnRzID0gR2V0TnVtTG9jYWxseUFjdGl2ZUV2ZW50cygpOwoJCQlzdGF0aWMgVHVuYWJsZSBtYXhFdmVudHNUdW5leyJGTVJFTUFYQUNUSVZBVEVERVZFTlRTIl9KfTsKCQkJaW50IG1heEFjdGl2ZUV2ZW50cyA9IG1heEV2ZW50c1R1bmUuSXNSZWFkeSgpID8gbWF4RXZlbnRzVHVuZS5HZXQ8aW50PigpIDogMDsKCQkJaWYgKG51bUFjdGl2ZUV2ZW50cyA+PSBtYXhBY3RpdmVFdmVudHMpCgkJCQlJbUd1aTo6VGV4dENvbG9yZWQoSW1WZWM0KDEuMGYsIDAuMGYsIDAuMGYsIDEuMGYpLCAiQWN0aXZlIEV2ZW50czogJWQvJWQiLCBudW1BY3RpdmVFdmVudHMsIG1heEFjdGl2ZUV2ZW50cyk7CgkJCWVsc2UKCQkJCUltR3VpOjpUZXh0KCJBY3RpdmUgRXZlbnRzOiAlZC8lZCIsIG51bUFjdGl2ZUV2ZW50cywgbWF4QWN0aXZlRXZlbnRzKTsKCgkJCWlmIChJbUd1aTo6QnV0dG9uKCLlkK/liqjkuovku7YiKSkKCQkJewoJCQkJRmliZXJQb29sOjpQdXNoKFtdIHsKCQkJCQlpZiAoR1NCRFJhbmRvbUV2ZW50cy0+RXZlbnREYXRhW3NlbGVjdGVkRXZlbnRdLlN0YXRlICE9IGVSYW5kb21FdmVudFN0YXRlOjpBQ1RJVkUpCgkJCQkJewoJCQkJCQlTQ1JJUFRfRVZFTlRfUkVRVUVTVF9SQU5ET01fRVZFTlQgZXZlbnREYXRhOwoJCQkJCQlldmVudERhdGEuRk1NQ1R5cGUgPSBGTVJhbmRvbUV2ZW50cy0+TWlzc2lvbkRhdGEuRk1NQ0RhdGFbc2VsZWN0ZWRFdmVudF0uRk1NQ1R5cGU7CgkJCQkJCWV2ZW50RGF0YS5TdWJ2YXJpYXRpb24gPSBzZWxlY3RlZFN1YnZhcmlhdGlvbjsKCQkJCQkJZXZlbnREYXRhLlBsYXllcnNUb1NlbmQgPSAxOyAvLyBTZXQgRk9SQ0VfTEFVTkNIIGJpdCBvZiBhbGwgcGxheWVycwoJCQkJCQlldmVudERhdGEuU2VuZCgpOwoJCQkJCQlTY3JpcHRNZ3I6OllpZWxkKDEwMG1zKTsKCQkJCQkJaWYgKEdTQkRSYW5kb21FdmVudHMtPkV2ZW50RGF0YVtzZWxlY3RlZEV2ZW50XS5TdGF0ZSA9PSBlUmFuZG9tRXZlbnRTdGF0ZTo6SU5BQ1RJVkUpCgkJCQkJCXsKCQkJCQkJCU5vdGlmaWNhdGlvbnM6OlNob3coIlJhbmRvbSBFdmVudHMiLCAiRmFpbGVkIHRvIGxhdW5jaCBldmVudC4gQXJlIHlvdSBmcmVlbW9kZSBob3N0PyIsIE5vdGlmaWNhdGlvblR5cGU6OkVycm9yKTsKCQkJCQkJfQoJCQkJCX0KCQkJCQllbHNlCgkJCQkJewoJCQkJCQlOb3RpZmljYXRpb25zOjpTaG93KCJSYW5kb20gRXZlbnRzIiwgIkV2ZW50IGlzIGFscmVhZHkgYWN0aXZlLiIsIE5vdGlmaWNhdGlvblR5cGU6OkVycm9yKTsKCQkJCQl9CgkJCQl9KTsKCQkJfQoJCQlpZiAoSW1HdWk6OklzSXRlbUhvdmVyZWQoKSkKCQkJCUltR3VpOjpTZXRUb29sdGlwKCJSZXF1aXJlcyBmcmVlbW9kZSBzY3JpcHQgaG9zdC4iKTsKCgkJCUltR3VpOjpTYW1lTGluZSgpOwoKCQkJaWYgKEltR3VpOjpCdXR0b24oIue7iOatouS6i+S7tiIpKQoJCQl7CgkJCQlGaWJlclBvb2w6OlB1c2goW10gewoJCQkJCWlmIChHU0JEUmFuZG9tRXZlbnRzLT5FdmVudERhdGFbc2VsZWN0ZWRFdmVudF0uU3RhdGUgPT0gZVJhbmRvbUV2ZW50U3RhdGU6OkFWQUlMQUJMRSkKCQkJCQl7CgkJCQkJCUdTQkRSYW5kb21FdmVudHMtPkV2ZW50RGF0YVtzZWxlY3RlZEV2ZW50XS5TdGF0ZSA9IGVSYW5kb21FdmVudFN0YXRlOjpDTEVBTlVQOwoJCQkJCX0KCQkJCQllbHNlIGlmIChHU0JEUmFuZG9tRXZlbnRzLT5FdmVudERhdGFbc2VsZWN0ZWRFdmVudF0uU3RhdGUgPT0gZVJhbmRvbUV2ZW50U3RhdGU6OkFDVElWRSkKCQkJCQl7CgkJCQkJCUtpbGxBY3RpdmVFdmVudCgpOwoJCQkJCX0KCQkJCQllbHNlCgkJCQkJewoJCQkJCQlOb3RpZmljYXRpb25zOjpTaG93KCJSYW5kb20gRXZlbnRzIiwgIkV2ZW50IGlzIG5vdCBhY3RpdmUuIiwgTm90aWZpY2F0aW9uVHlwZTo6RXJyb3IpOwoJCQkJCX0KCQkJCX0pOwoJCQl9CgoJCQlJbUd1aTo6U2FtZUxpbmUoKTsKCgkJCWlmIChJbUd1aTo6QnV0dG9uKCLkvKDpgIHliLDkuovku7YiKSkKCQkJewoJCQkJRmliZXJQb29sOjpQdXNoKFtdIHsKCQkJCQlpZiAoR1NCRFJhbmRvbUV2ZW50cy0+RXZlbnREYXRhW3NlbGVjdGVkRXZlbnRdLlN0YXRlID49IGVSYW5kb21FdmVudFN0YXRlOjpBVkFJTEFCTEUpCgkJCQkJewoJCQkJCQlpZiAoYXV0byBjb29yZHMgPSBHU0JEUmFuZG9tRXZlbnRzLT5FdmVudERhdGFbc2VsZWN0ZWRFdmVudF0uVHJpZ2dlclBvc2l0aW9uKQoJCQkJCQl7CgkJCQkJCQlTZWxmOjpHZXRQZWQoKS5UZWxlcG9ydFRvKGNvb3Jkcyk7CgkJCQkJCX0KCQkJCQkJZWxzZSAvLyBFaXRoZXIgdXBkYXRlIGV2ZW50IGNvb3JkcyBUU0Ugbm90IHNlbnQgeWV0IG9yIGV2ZW50IGRvZXNuJ3QgcmVnaXN0ZXIgYSB0cmlnZ2VyIHBvaW50CgkJCQkJCXsKCQkJCQkJCU5vdGlmaWNhdGlvbnM6OlNob3coIlJhbmRvbSBFdmVudHMiLCAiRmFpbGVkIHRvIHRlbGVwb3J0IHRvIGV2ZW50LiBDb29yZGluYXRlcyBhcmUgbm90IHZhbGlkLiIsIE5vdGlmaWNhdGlvblR5cGU6OkVycm9yKTsKCQkJCQkJfQoJCQkJCX0KCQkJCQllbHNlCgkJCQkJewoJCQkJCQlOb3RpZmljYXRpb25zOjpTaG93KCJSYW5kb20gRXZlbnRzIiwgIkV2ZW50IGlzIG5vdCBhY3RpdmUuIiwgTm90aWZpY2F0aW9uVHlwZTo6RXJyb3IpOwoJCQkJCX0KCQkJCX0pOwoJCQl9CgoJCQlpZiAoR1NCRFJhbmRvbUV2ZW50cy0+RXZlbnREYXRhW3NlbGVjdGVkRXZlbnRdLlN0YXRlID09IGVSYW5kb21FdmVudFN0YXRlOjpBQ1RJVkUpCgkJCXsKCQkJCWlmIChhdXRvIGV2ZW50VGhyZWFkID0gU2NyaXB0czo6RmluZFNjcmlwdFRocmVhZChyYW5kb21FdmVudFNjcmlwdHNbc3RhdGljX2Nhc3Q8aW50PihzZWxlY3RlZEV2ZW50KV0pKQoJCQkJewoJCQkJCWlmIChhdXRvIG5ldENvbXBvbmVudCA9IHJlaW50ZXJwcmV0X2Nhc3Q8R3RhVGhyZWFkKj4oZXZlbnRUaHJlYWQpLT5tX05ldENvbXBvbmVudCkKCQkJCQl7CgkJCQkJCWlmIChhdXRvIGhvc3QgPSBuZXRDb21wb25lbnQtPkdldEhvc3QoKSkKCQkJCQkJewoJCQkJCQkJSW1HdWk6OlRleHQoIkhvc3Q6ICVzIiwgaG9zdC0+R2V0TmFtZSgpKTsKCQkJCQkJfQoJCQkJCQlJbUd1aTo6U2FtZUxpbmUoKTsKCQkJCQkJSW1HdWk6OkJlZ2luRGlzYWJsZWQobmV0Q29tcG9uZW50LT5Jc0xvY2FsUGxheWVySG9zdCgpKTsKCQkJCQkJaWYgKEltR3VpOjpTbWFsbEJ1dHRvbigiVGFrZSBDb250cm9sIikpCgkJCQkJCXsKCQkJCQkJCUZpYmVyUG9vbDo6UHVzaChbZXZlbnRUaHJlYWRdIHsKCQkJCQkJCQlTY3JpcHRzOjpGb3JjZVNjcmlwdEhvc3QoZXZlbnRUaHJlYWQpOwoJCQkJCQkJfSk7CgkJCQkJCX0KCQkJCQkJSW1HdWk6OkVuZERpc2FibGVkKCk7CgkJCQkJfQoJCQkJfQoJCQl9CgoJCQlJbUd1aTo6VGV4dCgiU3RhdGU6ICVzIiwgR2V0RXZlbnRTdGF0ZVN0cmluZygpLmNfc3RyKCkpOwoJCQlpZiAoR1NCRFJhbmRvbUV2ZW50cy0+RXZlbnREYXRhW3NlbGVjdGVkRXZlbnRdLlN0YXRlID09IGVSYW5kb21FdmVudFN0YXRlOjpJTkFDVElWRSkKCQkJewoJCQkJSW1HdWk6OlRleHQoIuS9jee9ru+8muaXoCIpOwoJCQkJSW1HdWk6OlRleHQoIlRyaWdnZXIgUmFuZ2U6IE4vQSIpOwoJCQl9CgkJCWVsc2UKCQkJewoJCQkJSW1HdWk6OlRleHQoIkxvY2F0aW9uOiAlZCIsIEdTQkRSYW5kb21FdmVudHMtPkV2ZW50RGF0YVtzZWxlY3RlZEV2ZW50XS5TdWJ2YXJpYXRpb24pOwoJCQkJSW1HdWk6OlRleHQoIlRyaWdnZXIgUmFuZ2U6ICUuMmYiLCBHU0JEUmFuZG9tRXZlbnRzLT5FdmVudERhdGFbc2VsZWN0ZWRFdmVudF0uVHJpZ2dlclJhbmdlKTsgLy8gRGVmYXVsdCB2YWx1ZSBpcyA0MDAsIGl0IHdpbGwgYmUgdXBkYXRlZCBvbmNlIHRoZSBldmVudCBzd2l0Y2hlcyB0byB0aGUgYXZhaWxhYmxlIHN0YXRlCgkJCX0KCgkJCS8vIFdlIHNob3VsZCBwcm9iYWJseSBwdXQgdGhpcyBpbnRvIGEgc2VwYXJhdGUgZ3JvdXAsIGJ1dCBJIGp1c3QgZG9uJ3Qgd2FudCB0byBkbyB0aGUgc2FtZSBzYWZldHkgY2hlY2tzIGJlZm9yZSByZW5kZXJpbmcgaXQKCQkJSW1HdWk6OlNlcGFyYXRvclRleHQoIkNvb2xkb3duICYgQXZhaWxhYmlsaXR5Iik7CgoJCQlJbUd1aTo6SW5wdXRJbnQoIiMjY29vbGRvd24iLCAmc2V0Q29vbGRvd24pOwoJCQlJbUd1aTo6U2FtZUxpbmUoKTsKCQkJaWYgKEltR3VpOjpCdXR0b24oIuiuvue9ruWGt+WNtCIpKQoJCQl7CgkJCQlpbnQgdmFsdWUgPSBhcHBseUluTWludXRlcyA/IChzZXRDb29sZG93biAqIDYwMDAwKSA6IHNldENvb2xkb3duOwoJCQkJRk1SYW5kb21FdmVudHMtPkV2ZW50RGF0YVtzZWxlY3RlZEV2ZW50XS5JbmFjdGl2ZVRpbWUgPSB2YWx1ZTsKCQkJfQoJCQlpZiAoSW1HdWk6OklzSXRlbUhvdmVyZWQoKSkKCQkJCUltR3VpOjpTZXRUb29sdGlwKCJSZXF1aXJlcyBmcmVlbW9kZSBzY3JpcHQgaG9zdC4iKTsKCgkJCUltR3VpOjpJbnB1dEludCgiIyNhdmFpbGFiaWxpdHkiLCAmc2V0QXZhaWxhYmlsaXR5KTsKCQkJSW1HdWk6OlNhbWVMaW5lKCk7CgkJCWlmIChJbUd1aTo6QnV0dG9uKCLorr7nva7lj6/nlKjmgKciKSkKCQkJewoJCQkJaW50IHZhbHVlID0gYXBwbHlJbk1pbnV0ZXMgPyAoc2V0QXZhaWxhYmlsaXR5ICogNjAwMDApIDogc2V0QXZhaWxhYmlsaXR5OwoJCQkJRk1SYW5kb21FdmVudHMtPkV2ZW50RGF0YVtzZWxlY3RlZEV2ZW50XS5BdmFpbGFibGVUaW1lID0gdmFsdWU7CgkJCX0KCQkJaWYgKEltR3VpOjpJc0l0ZW1Ib3ZlcmVkKCkpCgkJCQlJbUd1aTo6U2V0VG9vbHRpcCgiUmVxdWlyZXMgZnJlZW1vZGUgc2NyaXB0IGhvc3QuIik7CgoJCQlJbUd1aTo6Q2hlY2tib3goIkFwcGx5IGluIE1pbnV0ZXMiLCAmYXBwbHlJbk1pbnV0ZXMpOwoJCX0pKTsKCgkJcmV0dXJuIG1lbnU7Cgl9Cn0=
+﻿#include "RandomEvents.hpp"
+#include "core/backend/FiberPool.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "core/frontend/Notifications.hpp"
+#include "game/backend/Self.hpp"
+#include "game/backend/Tunables.hpp"
+#include "game/backend/ScriptPatches.hpp"
+#include "game/gta/data/RandomEvents.hpp"
+#include "game/gta/Scripts.hpp"
+#include "game/gta/ScriptFunction.hpp"
+#include "types/script/globals/GPBD_FM_2.hpp"
+#include "types/script/globals/GSBD_RandomEvents.hpp"
+#include "types/script/locals/FMRandomEvents.hpp"
+#include "types/script/ScriptEvent.hpp"
+#include "types/script/GtaThread.hpp"
+#include "types/script/CGameScriptHandlerNetComponent.hpp"
+#include "types/network/CNetGamePlayer.hpp"
+
+namespace YimMenu::Submenus
+{
+	enum eRandomEvent
+	{
+		DRUG_VEHICLE,
+		MOVIE_PROPS,
+		GOLDEN_GUN,
+		VEHICLE_LIST,
+		SLASHER,
+		PHANTOM_CAR,
+		SIGHTSEEING,
+		SMUGGLER_TRAIL,
+		CERBERUS,
+		SMUGGLER_PLANE,
+		CRIME_SCENE,
+		METAL_DETECTOR,
+		CONVOY,
+		ROBBERY,
+		XMAS_MUGGER,
+		BANK_SHOOTOUT,
+		ARMOURED_TRUCK,
+		POSSESSED_ANIMALS,
+		GHOSTHUNT,
+		XMAS_TRUCK,
+		COMMUNITY_OUTREACH,
+		GETAWAY_DRIVER,
+		SURVIVAL_GROUPING,
+		VALENTINE_CHEATER,
+
+		MAX_EVENTS
+	};
+
+	static std::vector<ScriptPatch> sendUpdateRECoordsTSECooldownPatches{};
+	static GPBD_FM_2* GPBDFM2 = nullptr;
+	static GSBD_RandomEvents* GSBDRandomEvents = nullptr;
+	static RANDOM_EVENTS_FREEMODE_DATA* FMRandomEvents = nullptr;
+	static eRandomEvent selectedEvent = DRUG_VEHICLE;
+	static int selectedSubvariation = 0;
+	static int numSubvariations = 29;
+	static int setCooldown = 1800000;
+	static int setAvailability = 900000;
+	static bool applyInMinutes = false;
+
+	static std::string GetEventStateString()
+	{
+		switch (GSBDRandomEvents->EventData[selectedEvent].State)
+		{
+		case eRandomEventState::INACTIVE:
+			return "Inactive - launching in " + GSBDRandomEvents->EventData[selectedEvent].TimerState.GetRemainingTimeStr(FMRandomEvents->EventData[selectedEvent].InactiveTime);
+		case eRandomEventState::AVAILABLE:
+			return "Available - deactivating in " + GSBDRandomEvents->EventData[selectedEvent].TimerState.GetRemainingTimeStr(FMRandomEvents->EventData[selectedEvent].AvailableTime);
+		case eRandomEventState::ACTIVE:
+			return "Active";
+		case eRandomEventState::CLEANUP:
+			return "Cleanup";
+		}
+
+		return "N/A";
+	}
+
+	static int GetNumLocallyActiveEvents()
+	{
+		int numEvents{};
+
+		for (int event = DRUG_VEHICLE; event < MAX_EVENTS; event++)
+		{
+			if (GPBDFM2->Entries[Self::GetPlayer().GetId()].RandomEventsClientData.EventData[event].State != eRandomEventClientState::INACTIVE)
+				numEvents++;
+		}
+
+		return numEvents;
+	}
+
+	static void ResetEventTunables(eRandomEvent event)
+	{
+		if (event == ARMOURED_TRUCK) // It doesn't have tunables
+		{
+			setCooldown = *ScriptGlobal(262145).At(33808).As<int*>();
+			setAvailability = *ScriptGlobal(262145).At(33809).As<int*>();
+		}
+		else
+		{
+			// Phantom Car's cooldown is actually 2147483647ms if STANDARDTARGETTINGTIME is not enabled
+			if (auto tunable = Tunables::GetTunable(randomEventCooldowns[event]))
+				setCooldown = *tunable->As<int*>();
+			if (auto tunable = Tunables::GetTunable(randomEventAvailabilities[event]))
+				setAvailability = *tunable->As<int*>();
+		}
+	}
+
+	static void OnComboChange()
+	{
+		static ScriptFunction getNumFMMCVariations("freemode"_J, ScriptPointer("GetNumFMMCVariations", "5D ? ? ? 01 72 02 39 04").Add(1).Rip());
+		numSubvariations = getNumFMMCVariations.Call<int>(FMRandomEvents->MissionData.FMMCData[selectedEvent].FMMCType, 0) - 1;
+		selectedSubvariation = 0;
+		ResetEventTunables(selectedEvent);
+	}
+
+	static void KillActiveEvent()
+	{
+		if (auto eventThread = Scripts::FindScriptThread(randomEventScripts[static_cast<int>(selectedEvent)]))
+		{
+			if (auto NetComponent = reinterpret_cast<GtaThread*>(eventThread)->m_NetComponent)
+			{
+				if (NetComponent->IsLocalPlayerHost())
+				{
+					ScriptFunction setFMContentScriptServerState(randomEventScripts[static_cast<int>(selectedEvent)], ScriptPointer("SetFMContentScriptServerState", "5D ? ? ? 55 2E 00 5D").Add(1).Rip());
+					setFMContentScriptServerState.Call<void>(3);
+				}
+				else
+				{
+					ScriptFunction setFMContentScriptClientState(randomEventScripts[static_cast<int>(selectedEvent)], ScriptPointer("SetFMContentScriptClientState", "5D ? ? ? 55 08 00 74").Add(1).Rip());
+					setFMContentScriptClientState.Call<void>(3);
+				}
+			}
+		}
+		else
+		{
+			Notifications::Show("Random Events", "Event script is not active. Are you a participant?", NotificationType::Error);
+		}
+	}
+
+	std::shared_ptr<Category> BuildRandomEventsMenu()
+	{
+		if (sendUpdateRECoordsTSECooldownPatches.empty())
+		{
+			for (int event = DRUG_VEHICLE; event < MAX_EVENTS; event++)
+			{
+				// TODO: this can crash the game
+				sendUpdateRECoordsTSECooldownPatches.push_back(ScriptPatches::AddPatch(randomEventScripts[event], ScriptPointer("SendUpdateRECoordsTSECooldownPatch", "43 88 13 2E 00 01"), {0x71, 0x00, 0x00}));
+			}
+		}
+
+		for (auto& patch : sendUpdateRECoordsTSECooldownPatches)
+			patch->Enable();
+
+		auto menu = std::make_shared<Category>("随机事件");
+
+		menu->AddItem(std::make_unique<ImGuiItem>([] {
+			GPBDFM2 = GPBD_FM_2::Get();
+			GSBDRandomEvents = GSBD_RandomEvents::Get();
+			if (!GPBDFM2 || !GSBDRandomEvents)
+				return ImGui::Text("Freemode global block is not loaded.");
+
+			if (GPBDFM2->Entries[Self::GetPlayer().GetId()].RandomEventsClientData.InitState != eRandomEventClientInitState::INITIALIZED)
+				return ImGui::Text("Random Events are not initialized.");
+
+			if (auto freemode = Scripts::FindScriptThread("freemode"_J))
+			{
+				FMRandomEvents = RANDOM_EVENTS_FREEMODE_DATA::Get(freemode);
+				if (!FMRandomEvents)
+					return ImGui::Text("Freemode stack is not valid.");
+			}
+			else
+			{
+				return ImGui::Text("Freemode is not running.");
+			}
+
+			if (ImGui::BeginCombo("Select Event", randomEventNames[selectedEvent]))
+			{
+				for (int event = DRUG_VEHICLE; event < MAX_EVENTS; event++)
+				{
+					switch (GSBDRandomEvents->EventData[event].State)
+					{
+					case eRandomEventState::INACTIVE:
+					case eRandomEventState::CLEANUP:
+						ImGui::PushStyleColor(ImGuiCol_Text, ImVec4(1.0f, 0.0f, 0.0f, 1.0f));
+						break;
+					case eRandomEventState::AVAILABLE:
+						ImGui::PushStyleColor(ImGuiCol_Text, ImVec4(1.0f, 1.0f, 1.0f, 1.0f));
+						break;
+					case eRandomEventState::ACTIVE:
+						ImGui::PushStyleColor(ImGuiCol_Text, ImVec4(0.0f, 1.0f, 0.0f, 1.0f));
+						break;
+					}
+
+					if (ImGui::Selectable(randomEventNames[event], event == selectedEvent))
+					{
+						FiberPool::Push([event] {
+							selectedEvent = (eRandomEvent)event;
+							OnComboChange();
+						});
+					}
+
+					ImGui::PopStyleColor();
+				}
+
+				ImGui::EndCombo();
+			}
+
+			if (ImGui::InputInt(std::format("Select Location (0-{})", numSubvariations).c_str(), &selectedSubvariation))
+			{
+				selectedSubvariation = std::clamp(selectedSubvariation, 0, numSubvariations);
+			}
+
+			int numActiveEvents = GetNumLocallyActiveEvents();
+			static Tunable maxEventsTune{"FMREMAXACTIVATEDEVENTS"_J};
+			int maxActiveEvents = maxEventsTune.IsReady() ? maxEventsTune.Get<int>() : 0;
+			if (numActiveEvents >= maxActiveEvents)
+				ImGui::TextColored(ImVec4(1.0f, 0.0f, 0.0f, 1.0f), "Active Events: %d/%d", numActiveEvents, maxActiveEvents);
+			else
+				ImGui::Text("Active Events: %d/%d", numActiveEvents, maxActiveEvents);
+
+			if (ImGui::Button("启动事件"))
+			{
+				FiberPool::Push([] {
+					if (GSBDRandomEvents->EventData[selectedEvent].State != eRandomEventState::ACTIVE)
+					{
+						SCRIPT_EVENT_REQUEST_RANDOM_EVENT eventData;
+						eventData.FMMCType = FMRandomEvents->MissionData.FMMCData[selectedEvent].FMMCType;
+						eventData.Subvariation = selectedSubvariation;
+						eventData.PlayersToSend = 1; // Set FORCE_LAUNCH bit of all players
+						eventData.Send();
+						ScriptMgr::Yield(100ms);
+						if (GSBDRandomEvents->EventData[selectedEvent].State == eRandomEventState::INACTIVE)
+						{
+							Notifications::Show("Random Events", "Failed to launch event. Are you freemode host?", NotificationType::Error);
+						}
+					}
+					else
+					{
+						Notifications::Show("Random Events", "Event is already active.", NotificationType::Error);
+					}
+				});
+			}
+			if (ImGui::IsItemHovered())
+				ImGui::SetTooltip("Requires freemode script host.");
+
+			ImGui::SameLine();
+
+			if (ImGui::Button("终止事件"))
+			{
+				FiberPool::Push([] {
+					if (GSBDRandomEvents->EventData[selectedEvent].State == eRandomEventState::AVAILABLE)
+					{
+						GSBDRandomEvents->EventData[selectedEvent].State = eRandomEventState::CLEANUP;
+					}
+					else if (GSBDRandomEvents->EventData[selectedEvent].State == eRandomEventState::ACTIVE)
+					{
+						KillActiveEvent();
+					}
+					else
+					{
+						Notifications::Show("Random Events", "Event is not active.", NotificationType::Error);
+					}
+				});
+			}
+
+			ImGui::SameLine();
+
+			if (ImGui::Button("传送到事件"))
+			{
+				FiberPool::Push([] {
+					if (GSBDRandomEvents->EventData[selectedEvent].State >= eRandomEventState::AVAILABLE)
+					{
+						if (auto coords = GSBDRandomEvents->EventData[selectedEvent].TriggerPosition)
+						{
+							Self::GetPed().TeleportTo(coords);
+						}
+						else // Either update event coords TSE not sent yet or event doesn't register a trigger point
+						{
+							Notifications::Show("Random Events", "Failed to teleport to event. Coordinates are not valid.", NotificationType::Error);
+						}
+					}
+					else
+					{
+						Notifications::Show("Random Events", "Event is not active.", NotificationType::Error);
+					}
+				});
+			}
+
+			if (GSBDRandomEvents->EventData[selectedEvent].State == eRandomEventState::ACTIVE)
+			{
+				if (auto eventThread = Scripts::FindScriptThread(randomEventScripts[static_cast<int>(selectedEvent)]))
+				{
+					if (auto netComponent = reinterpret_cast<GtaThread*>(eventThread)->m_NetComponent)
+					{
+						if (auto host = netComponent->GetHost())
+						{
+							ImGui::Text("Host: %s", host->GetName());
+						}
+						ImGui::SameLine();
+						ImGui::BeginDisabled(netComponent->IsLocalPlayerHost());
+						if (ImGui::SmallButton("Take Control"))
+						{
+							FiberPool::Push([eventThread] {
+								Scripts::ForceScriptHost(eventThread);
+							});
+						}
+						ImGui::EndDisabled();
+					}
+				}
+			}
+
+			ImGui::Text("State: %s", GetEventStateString().c_str());
+			if (GSBDRandomEvents->EventData[selectedEvent].State == eRandomEventState::INACTIVE)
+			{
+				ImGui::Text("位置：无");
+				ImGui::Text("Trigger Range: N/A");
+			}
+			else
+			{
+				ImGui::Text("Location: %d", GSBDRandomEvents->EventData[selectedEvent].Subvariation);
+				ImGui::Text("Trigger Range: %.2f", GSBDRandomEvents->EventData[selectedEvent].TriggerRange); // Default value is 400, it will be updated once the event switches to the available state
+			}
+
+			// We should probably put this into a separate group, but I just don't want to do the same safety checks before rendering it
+			ImGui::SeparatorText("Cooldown & Availability");
+
+			ImGui::InputInt("##cooldown", &setCooldown);
+			ImGui::SameLine();
+			if (ImGui::Button("设置冷却"))
+			{
+				int value = applyInMinutes ? (setCooldown * 60000) : setCooldown;
+				FMRandomEvents->EventData[selectedEvent].InactiveTime = value;
+			}
+			if (ImGui::IsItemHovered())
+				ImGui::SetTooltip("Requires freemode script host.");
+
+			ImGui::InputInt("##availability", &setAvailability);
+			ImGui::SameLine();
+			if (ImGui::Button("设置可用性"))
+			{
+				int value = applyInMinutes ? (setAvailability * 60000) : setAvailability;
+				FMRandomEvents->EventData[selectedEvent].AvailableTime = value;
+			}
+			if (ImGui::IsItemHovered())
+				ImGui::SetTooltip("Requires freemode script host.");
+
+			ImGui::Checkbox("Apply in Minutes", &applyInMinutes);
+		}));
+
+		return menu;
+	}
+}

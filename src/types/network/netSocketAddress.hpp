@@ -1,1 +1,18 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCg0Kc3RydWN0IG5ldFNvY2tldEFkZHJlc3MNCnsNCgl1bmlvbiB7DQoJCXVpbnQzMl90IG1fUGFja2VkOw0KCQlzdHJ1Y3QNCgkJew0KCQkJdWludDhfdCBtX0ZpZWxkNDsNCgkJCXVpbnQ4X3QgbV9GaWVsZDM7DQoJCQl1aW50OF90IG1fRmllbGQyOw0KCQkJdWludDhfdCBtX0ZpZWxkMTsNCgkJfTsNCgl9IG1fSXBBZGRyZXNzOw0KCXN0ZDo6dWludDE2X3QgbV9Qb3J0Ow0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKG5ldFNvY2tldEFkZHJlc3MpID09IDB4MDgpOw==
+#pragma once
+#include <cstdint>
+
+struct netSocketAddress
+{
+	union {
+		uint32_t m_Packed;
+		struct
+		{
+			uint8_t m_Field4;
+			uint8_t m_Field3;
+			uint8_t m_Field2;
+			uint8_t m_Field1;
+		};
+	} m_IpAddress;
+	std::uint16_t m_Port;
+};
+static_assert(sizeof(netSocketAddress) == 0x08);

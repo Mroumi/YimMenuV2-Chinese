@@ -1,1 +1,4 @@
-YnVpbGQvDQouY2FjaGUNCi52cw0Kb3V0Lw==
+build/
+.cache
+.vs
+out/

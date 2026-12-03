@@ -1,1 +1,7 @@
-I2luY2x1ZGUgImNvcmUvZnJvbnRlbmQvbWFuYWdlci9DYXRlZ29yeS5ocHAiDQojaW5jbHVkZSAiZ2FtZS9mcm9udGVuZC9pdGVtcy9JdGVtcy5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51OjpTdWJtZW51cw0Kew0KCXN0ZDo6c2hhcmVkX3B0cjxDYXRlZ29yeT4gQnVpbGRWZWhpY2xlRWRpdG9yTWVudSgpOw0KfQ==
+#include "core/frontend/manager/Category.hpp"
+#include "game/frontend/items/Items.hpp"
+
+namespace YimMenu::Submenus
+{
+	std::shared_ptr<Category> BuildVehicleEditorMenu();
+}

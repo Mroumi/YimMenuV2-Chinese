@@ -1,1 +1,90 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS91dGlsL0pvYWF0LmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHREYXRhLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRQb2ludGVyLmhwcCINCg0KbmFtZXNwYWNlIHJhZ2UNCnsNCgljbGFzcyBzY3JQcm9ncmFtOw0KfQ0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCWNsYXNzIFNjcmlwdFBhdGNoZXMNCgl7DQoJcHVibGljOg0KCQljbGFzcyBQYXRjaA0KCQl7DQoJCQlzdGQ6OnZlY3Rvcjx1aW50OF90PiBtX09yaWdpbmFsQnl0ZXM7DQoJCQlzdGQ6OnZlY3Rvcjx1aW50OF90PiBtX1BhdGNoZWRCeXRlczsNCgkJCXN0ZDo6b3B0aW9uYWw8dWludDMyX3Q+IG1fUGM7DQoJCQlTY3JpcHRQb2ludGVyIG1fUG9pbnRlcjsNCgkJCWJvb2wgbV9FbmFibGVkOw0KCQkJc3RkOjp1aW50MzJfdCBtX0hhc2g7DQoJCQlzdGQ6Om9wdGlvbmFsPHVpbnQzMl90PiBHZXRQQygpOw0KCQkJdm9pZCBBcHBseSgpOw0KCQkJdm9pZCBSZXN0b3JlKCk7DQoNCgkJcHVibGljOg0KCQkJUGF0Y2goam9hYXRfdCBzY3JpcHQsIFNjcmlwdFBvaW50ZXIgcG9pbnRlciwgc3RkOjp2ZWN0b3I8dWludDhfdD4gcGF0Y2gpOw0KCQkJdm9pZCBFbmFibGUoKTsNCgkJCXZvaWQgRGlzYWJsZSgpOw0KCQkJdm9pZCBVcGRhdGUoKTsNCgkJCWJvb2wgSW5TY29wZShzdGQ6OnVpbnQzMl90IGhhc2gpOw0KCQl9Ow0KDQoJCXN0YXRpYyBzdGQ6OnNoYXJlZF9wdHI8UGF0Y2g+IEFkZFBhdGNoKGpvYWF0X3Qgc2NyaXB0LCBTY3JpcHRQb2ludGVyIHBvaW50ZXIsIHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+IHBhdGNoKQ0KCQl7DQoJCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5BZGRQYXRjaEltcGwoc2NyaXB0LCBwb2ludGVyLCBwYXRjaCk7DQoJCX0NCgkJDQoJCXN0YXRpYyB2b2lkIFJlbW92ZVBhdGNoKGNvbnN0IHN0ZDo6c2hhcmVkX3B0cjxQYXRjaD4mIHBhdGNoKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLlJlbW92ZVBhdGNoSW1wbChwYXRjaCk7DQoJCX0NCg0KCQlzdGF0aWMgdm9pZCBSZWdpc3RlclByb2dyYW0ocmFnZTo6c2NyUHJvZ3JhbSogcHJvZ3JhbSkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5SZWdpc3RlclByb2dyYW1JbXBsKHByb2dyYW0pOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgVW5yZWdpc3RlclByb2dyYW0ocmFnZTo6c2NyUHJvZ3JhbSogcHJvZ3JhbSkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5VbnJlZ2lzdGVyUHJvZ3JhbUltcGwocHJvZ3JhbSk7DQoJCX0NCg0KCQlzdGF0aWMgdm9pZCBPblNjcmlwdFZNRW50ZXIocmFnZTo6c2NyUHJvZ3JhbSogcHJvZ3JhbSkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5PblNjcmlwdFZNRW50ZXJJbXBsKHByb2dyYW0pOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgT25TY3JpcHRWTUxlYXZlKHJhZ2U6OnNjclByb2dyYW0qIHByb2dyYW0pDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuT25TY3JpcHRWTUxlYXZlSW1wbChwcm9ncmFtKTsNCgkJfQ0KDQoJcHJpdmF0ZToNCgkJU2NyaXB0UGF0Y2hlcygpOw0KCQl+U2NyaXB0UGF0Y2hlcygpOw0KDQoJCXN0YXRpYyBTY3JpcHRQYXRjaGVzJiBHZXRJbnN0YW5jZSgpDQoJCXsNCgkJCXN0YXRpYyBTY3JpcHRQYXRjaGVzIEluc3RhbmNlOw0KCQkJcmV0dXJuIEluc3RhbmNlOw0KCQl9DQoNCgkJc3RkOjpzaGFyZWRfcHRyPFBhdGNoPiBBZGRQYXRjaEltcGwoam9hYXRfdCBzY3JpcHQsIFNjcmlwdFBvaW50ZXIgcG9pbnRlciwgc3RkOjp2ZWN0b3I8dWludDhfdD4gcGF0Y2gpOw0KCQl2b2lkIFJlbW92ZVBhdGNoSW1wbChjb25zdCBzdGQ6OnNoYXJlZF9wdHI8UGF0Y2g+JiBwYXRjaCk7DQoJCXZvaWQgUmVnaXN0ZXJQcm9ncmFtSW1wbChyYWdlOjpzY3JQcm9ncmFtKiBwcm9ncmFtKTsNCgkJdm9pZCBVbnJlZ2lzdGVyUHJvZ3JhbUltcGwocmFnZTo6c2NyUHJvZ3JhbSogcHJvZ3JhbSk7DQoJCXZvaWQgT25TY3JpcHRWTUVudGVySW1wbChyYWdlOjpzY3JQcm9ncmFtKiBwcm9ncmFtKTsNCgkJdm9pZCBPblNjcmlwdFZNTGVhdmVJbXBsKHJhZ2U6OnNjclByb2dyYW0qIHByb2dyYW0pOw0KCQlTY3JpcHREYXRhKiBHZXREYXRhSW1wbChqb2FhdF90IHNjcmlwdCk7DQoNCgkJc3RkOjp2ZWN0b3I8c3RkOjpzaGFyZWRfcHRyPFBhdGNoPj4gbV9QYXRjaGVzOw0KCQlzdGQ6OnVub3JkZXJlZF9tYXA8am9hYXRfdCwgc3RkOjp1bmlxdWVfcHRyPFNjcmlwdERhdGE+PiBtX0RhdGFzOw0KCQlzdGQ6OnVpbnQ4X3QqKiBtX0N1cnJlbnRseVJlcGxhY2VkQnl0ZWNvZGU7DQoJfTsNCg0KCXVzaW5nIFNjcmlwdFBhdGNoID0gc3RkOjpzaGFyZWRfcHRyPFNjcmlwdFBhdGNoZXM6OlBhdGNoPjsNCn0=
+#pragma once
+#include "core/util/Joaat.hpp"
+#include "game/gta/ScriptData.hpp"
+#include "game/gta/ScriptPointer.hpp"
+
+namespace rage
+{
+	class scrProgram;
+}
+
+namespace YimMenu
+{
+	class ScriptPatches
+	{
+	public:
+		class Patch
+		{
+			std::vector<uint8_t> m_OriginalBytes;
+			std::vector<uint8_t> m_PatchedBytes;
+			std::optional<uint32_t> m_Pc;
+			ScriptPointer m_Pointer;
+			bool m_Enabled;
+			std::uint32_t m_Hash;
+			std::optional<uint32_t> GetPC();
+			void Apply();
+			void Restore();
+
+		public:
+			Patch(joaat_t script, ScriptPointer pointer, std::vector<uint8_t> patch);
+			void Enable();
+			void Disable();
+			void Update();
+			bool InScope(std::uint32_t hash);
+		};
+
+		static std::shared_ptr<Patch> AddPatch(joaat_t script, ScriptPointer pointer, std::vector<uint8_t> patch)
+		{
+			return GetInstance().AddPatchImpl(script, pointer, patch);
+		}
+		
+		static void RemovePatch(const std::shared_ptr<Patch>& patch)
+		{
+			GetInstance().RemovePatchImpl(patch);
+		}
+
+		static void RegisterProgram(rage::scrProgram* program)
+		{
+			GetInstance().RegisterProgramImpl(program);
+		}
+
+		static void UnregisterProgram(rage::scrProgram* program)
+		{
+			GetInstance().UnregisterProgramImpl(program);
+		}
+
+		static void OnScriptVMEnter(rage::scrProgram* program)
+		{
+			GetInstance().OnScriptVMEnterImpl(program);
+		}
+
+		static void OnScriptVMLeave(rage::scrProgram* program)
+		{
+			GetInstance().OnScriptVMLeaveImpl(program);
+		}
+
+	private:
+		ScriptPatches();
+		~ScriptPatches();
+
+		static ScriptPatches& GetInstance()
+		{
+			static ScriptPatches Instance;
+			return Instance;
+		}
+
+		std::shared_ptr<Patch> AddPatchImpl(joaat_t script, ScriptPointer pointer, std::vector<uint8_t> patch);
+		void RemovePatchImpl(const std::shared_ptr<Patch>& patch);
+		void RegisterProgramImpl(rage::scrProgram* program);
+		void UnregisterProgramImpl(rage::scrProgram* program);
+		void OnScriptVMEnterImpl(rage::scrProgram* program);
+		void OnScriptVMLeaveImpl(rage::scrProgram* program);
+		ScriptData* GetDataImpl(joaat_t script);
+
+		std::vector<std::shared_ptr<Patch>> m_Patches;
+		std::unordered_map<joaat_t, std::unique_ptr<ScriptData>> m_Datas;
+		std::uint8_t** m_CurrentlyReplacedBytecode;
+	};
+
+	using ScriptPatch = std::shared_ptr<ScriptPatches::Patch>;
+}

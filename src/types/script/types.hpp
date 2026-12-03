@@ -1,1 +1,119 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAic2NyVmVjdG9yLmhwcCINCg0KI2luY2x1ZGUgPGNzdGRpbnQ+DQoNCiNpZm5kZWYgQk9PTA0KCSNkZWZpbmUgQk9PTCBpbnQNCiNlbmRpZg0KDQp1c2luZyBWb2lkID0gdm9pZDsNCnVzaW5nIEFueSA9IGludDsNCnVzaW5nIEhhc2ggPSBzdGQ6OnVpbnQzMl90Ow0KdXNpbmcgRW50aXR5ID0gc3RkOjppbnQzMl90Ow0KdXNpbmcgUGxheWVyID0gc3RkOjppbnQzMl90Ow0KdXNpbmcgRmlyZUlkID0gc3RkOjppbnQzMl90Ow0KdXNpbmcgSW50ZXJpb3IgPSBzdGQ6OmludDMyX3Q7DQp1c2luZyBQZWQgPSBFbnRpdHk7DQp1c2luZyBWZWhpY2xlID0gRW50aXR5Ow0KdXNpbmcgQ2FtID0gc3RkOjppbnQzMl90Ow0KdXNpbmcgT2JqZWN0ID0gRW50aXR5Ow0KdXNpbmcgUGlja3VwID0gT2JqZWN0Ow0KdXNpbmcgQmxpcCA9IHN0ZDo6aW50MzJfdDsNCnVzaW5nIENhbWVyYSA9IEVudGl0eTsNCnVzaW5nIFNjckhhbmRsZSA9IEVudGl0eTsNCnVzaW5nIFZlY3RvcjMgPSByYWdlOjpzY3JWZWN0b3I7DQoNCiNkZWZpbmUgUExBWUVSX0lOREVYIGFsaWduYXMoOCkgUGxheWVyDQojZGVmaW5lIEVOVElUWV9JTkRFWCBhbGlnbmFzKDgpIEVudGl0eQ0KI2RlZmluZSBQRURfSU5ERVggYWxpZ25hcyg4KSBQZWQNCiNkZWZpbmUgVkVISUNMRV9JTkRFWCBhbGlnbmFzKDgpIFZlaGljbGUNCiNkZWZpbmUgSU5URVJJT1JfSU5ERVggYWxpZ25hcyg4KSBJbnRlcmlvcg0KI2RlZmluZSBCTElQX0lOREVYIGFsaWduYXMoOCkgQmxpcA0KI2RlZmluZSBORVRXT1JLX0lOREVYIGFsaWduYXMoOCkgaW50DQoNCiNkZWZpbmUgU0NSX1NJWkVPRih4KSAoc2l6ZW9mKHgpIC8gOCkNCiNkZWZpbmUgU0NSX0hBU0ggYWxpZ25hcyg4KSBIYXNoDQojZGVmaW5lIFNDUl9JTlQgYWxpZ25hcyg4KSBpbnQNCiNkZWZpbmUgU0NSX0JPT0wgYWxpZ25hcyg4KSBCT09MDQojZGVmaW5lIFNDUl9GTE9BVCBhbGlnbmFzKDgpIGZsb2F0DQojZGVmaW5lIFNDUl9WRUMzIFZlY3RvcjMNCg0KdGVtcGxhdGU8aW50IFNJWkU+DQpzdHJ1Y3QgU0NSX1RFWFRfTEFCRUwNCnsNCglhbGlnbmFzKDgpIGNoYXIgRGF0YVtTSVpFXTsNCg0KcHJpdmF0ZToNCglhbGlnbmFzKDgpIGNoYXIgX1BBRFtTSVpFXTsNCg0KcHVibGljOg0KCW9wZXJhdG9yIGNoYXIqKCkNCgl7DQoJCXJldHVybiBEYXRhOw0KCX0NCn07DQoNCiNkZWZpbmUgVEVYVF9MQUJFTF8xNSBTQ1JfVEVYVF9MQUJFTDwxNj4NCiNkZWZpbmUgVEVYVF9MQUJFTF8yMyBTQ1JfVEVYVF9MQUJFTDwyND4NCiNkZWZpbmUgVEVYVF9MQUJFTF8zMSBTQ1JfVEVYVF9MQUJFTDwzMj4NCiNkZWZpbmUgVEVYVF9MQUJFTF82MyBTQ1JfVEVYVF9MQUJFTDw2ND4NCg0KdGVtcGxhdGU8dHlwZW5hbWUgVCwgaW50IFNJWkU+DQpzdHJ1Y3QgU0NSX0FSUkFZDQp7DQoJU0NSX0lOVCBTaXplOw0KCWFsaWduYXMoOCkgVCBEYXRhW1NJWkVdOw0KDQoJVCYgb3BlcmF0b3JbXShpbnQgaW5kZXgpDQoJew0KCQlyZXR1cm4gRGF0YVtpbmRleF07DQoJfQ0KfTsNCg0KdGVtcGxhdGU8dHlwZW5hbWUgVD4NCnN0cnVjdCBTQ1JfQklUU0VUDQp7DQoJYWxpZ25hcyg4KSBpbnQgVmFsdWU7DQoNCglib29sIElzU2V0KFQgdmFsKQ0KCXsNCgkJcmV0dXJuIFZhbHVlICYgKDEgPDwgKGludCl2YWwpOw0KCX0NCg0KCXZvaWQgU2V0KFQgdmFsKQ0KCXsNCgkJVmFsdWUgfD0gKDEgPDwgKGludCl2YWwpOw0KCX0NCg0KCXZvaWQgQ2xlYXIoVCB2YWwpDQoJew0KCQlWYWx1ZSAmPSB+KDEgPDwgKGludCl2YWwpOw0KCX0NCn07DQoNCnN0cnVjdCBDb2xvcjMNCnsNCglTQ1JfSU5UIFI7DQoJU0NSX0lOVCBHOw0KCVNDUl9JTlQgQjsNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDb2xvcjMpID09IDMgKiA4KTsNCg0Kc3RydWN0IERhdGUNCnsNCglTQ1JfSU5UIFllYXIsIE1vbnRoLCBEYXksIEhvdXIsIE1pbnV0ZSwgU2Vjb25kLCBNaWxsaXNlY29uZDsNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihEYXRlKSA9PSA3ICogOCk7DQoNCi8vIHNlcmlhbGl6ZWQgYml0YnVmZmVyIGRhdGEgb2YgcmFnZTo6cmxHYW1lckhhbmRsZSArIHNvbWUgcGFkZGluZyBmb3IgbGFzdCBnZW4gY29tcGF0aWJpbGl0eQ0KLy8gVE9ETzogaXMgdGhlIGFib3ZlIHN0YXRlbWVudCB0cnVlIGluIEVuaGFuY2VkPw0KLy8gc2VlbWluZ2x5IHllcw0Kc3RydWN0IEdBTUVSX0hBTkRMRQ0Kew0KcHJpdmF0ZToNCgl1aW50NjRfdCBEYXRhWzEzXTsNCn07DQpzdGF0aWNfYXNzZXJ0KHNpemVvZihHQU1FUl9IQU5ETEUpID09IDEzICogOCk7DQoNCiNkZWZpbmUgTlVNX0NPTlRBQ1RTIDg2
+#pragma once
+#include "scrVector.hpp"
+
+#include <cstdint>
+
+#ifndef BOOL
+	#define BOOL int
+#endif
+
+using Void = void;
+using Any = int;
+using Hash = std::uint32_t;
+using Entity = std::int32_t;
+using Player = std::int32_t;
+using FireId = std::int32_t;
+using Interior = std::int32_t;
+using Ped = Entity;
+using Vehicle = Entity;
+using Cam = std::int32_t;
+using Object = Entity;
+using Pickup = Object;
+using Blip = std::int32_t;
+using Camera = Entity;
+using ScrHandle = Entity;
+using Vector3 = rage::scrVector;
+
+#define PLAYER_INDEX alignas(8) Player
+#define ENTITY_INDEX alignas(8) Entity
+#define PED_INDEX alignas(8) Ped
+#define VEHICLE_INDEX alignas(8) Vehicle
+#define INTERIOR_INDEX alignas(8) Interior
+#define BLIP_INDEX alignas(8) Blip
+#define NETWORK_INDEX alignas(8) int
+
+#define SCR_SIZEOF(x) (sizeof(x) / 8)
+#define SCR_HASH alignas(8) Hash
+#define SCR_INT alignas(8) int
+#define SCR_BOOL alignas(8) BOOL
+#define SCR_FLOAT alignas(8) float
+#define SCR_VEC3 Vector3
+
+template<int SIZE>
+struct SCR_TEXT_LABEL
+{
+	alignas(8) char Data[SIZE];
+
+private:
+	alignas(8) char _PAD[SIZE];
+
+public:
+	operator char*()
+	{
+		return Data;
+	}
+};
+
+#define TEXT_LABEL_15 SCR_TEXT_LABEL<16>
+#define TEXT_LABEL_23 SCR_TEXT_LABEL<24>
+#define TEXT_LABEL_31 SCR_TEXT_LABEL<32>
+#define TEXT_LABEL_63 SCR_TEXT_LABEL<64>
+
+template<typename T, int SIZE>
+struct SCR_ARRAY
+{
+	SCR_INT Size;
+	alignas(8) T Data[SIZE];
+
+	T& operator[](int index)
+	{
+		return Data[index];
+	}
+};
+
+template<typename T>
+struct SCR_BITSET
+{
+	alignas(8) int Value;
+
+	bool IsSet(T val)
+	{
+		return Value & (1 << (int)val);
+	}
+
+	void Set(T val)
+	{
+		Value |= (1 << (int)val);
+	}
+
+	void Clear(T val)
+	{
+		Value &= ~(1 << (int)val);
+	}
+};
+
+struct Color3
+{
+	SCR_INT R;
+	SCR_INT G;
+	SCR_INT B;
+};
+static_assert(sizeof(Color3) == 3 * 8);
+
+struct Date
+{
+	SCR_INT Year, Month, Day, Hour, Minute, Second, Millisecond;
+};
+static_assert(sizeof(Date) == 7 * 8);
+
+// serialized bitbuffer data of rage::rlGamerHandle + some padding for last gen compatibility
+// TODO: is the above statement true in Enhanced?
+// seemingly yes
+struct GAMER_HANDLE
+{
+private:
+	uint64_t Data[13];
+};
+static_assert(sizeof(GAMER_HANDLE) == 13 * 8);
+
+#define NUM_CONTACTS 86

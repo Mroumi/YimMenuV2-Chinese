@@ -1,1 +1,82 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlICJhdEFycmF5LmhwcCINCiNpbmNsdWRlIDxjc3RkaW50Pg0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCXN0cnVjdCBnYW1lU2tlbGV0b25EYXRhDQoJew0KCQl2b2lkKiBtX0luaXRGdW5jOyAgICAgLy8gMHgwDQoJCXZvaWQqIG1fU2h1dGRvd25GdW5jOyAvLyAweDgNCgkJdWludDMyX3QgbV91bmsxOyAgICAgIC8vIDB4MTANCgkJdWludDMyX3QgbV91bmsyOyAgICAgIC8vIDB4MTQNCgkJdWludDMyX3QgbV91bmszOyAgICAgIC8vIDB4MTgNCgkJdWludDMyX3QgbV91bms0OyAgICAgIC8vIDB4MUMNCgkJdWludDMyX3QgbV9IYXNoOyAgICAgIC8vIDB4MjANCgl9Ow0KCXN0YXRpY19hc3NlcnQoc2l6ZW9mKGdhbWVTa2VsZXRvbkRhdGEpID09IDB4MjgpOw0KDQoJc3RydWN0IGdhbWVTa2VsZXRvblVwZGF0ZUJhc2UNCgl7DQoJCXZpcnR1YWwgfmdhbWVTa2VsZXRvblVwZGF0ZUJhc2UoKSA9IGRlZmF1bHQ7DQoJCXZpcnR1YWwgdm9pZCBSdW4oKSA9IDA7DQoJCXZpcnR1YWwgYm9vbCBTaG91bGRJbnRlZ3JpdHlDaGVjaygpID0gMDsNCg0KCQl1aW50NjRfdCBtX1BhZDsgICAgICAgICAgICAgICAgIC8vIDB4MDgNCgkJdWludDMyX3QgbV9IYXNoOyAgICAgICAgICAgICAgICAvLyAweDEwDQoJCWdhbWVTa2VsZXRvblVwZGF0ZUJhc2UqIG1fTmV4dDsgLy8gMHgxOA0KCX07DQoJc3RhdGljX2Fzc2VydChzaXplb2YoZ2FtZVNrZWxldG9uVXBkYXRlQmFzZSkgPT0gMHgyMCk7DQoNCglzdHJ1Y3QgZ2FtZVNrZWxldG9uVXBkYXRlR3JvdXAgOiBnYW1lU2tlbGV0b25VcGRhdGVCYXNlDQoJew0KCQlnYW1lU2tlbGV0b25VcGRhdGVCYXNlKiBtX0hlYWQ7IC8vIDB4MjANCgl9Ow0KCXN0YXRpY19hc3NlcnQoc2l6ZW9mKGdhbWVTa2VsZXRvblVwZGF0ZUdyb3VwKSA9PSAweDI4KTsNCg0KCXN0cnVjdCBnYW1lU2tlbGV0b25VcGRhdGVFbGVtZW50IDogZ2FtZVNrZWxldG9uVXBkYXRlQmFzZQ0KCXsNCgkJdm9pZCAoKm1fRnVuY3Rpb24pKCk7IC8vIDB4MjANCgl9Ow0KCXN0YXRpY19hc3NlcnQoc2l6ZW9mKGdhbWVTa2VsZXRvblVwZGF0ZUVsZW1lbnQpID09IDB4MjgpOw0KDQoJc3RydWN0IGdhbWVTa2VsZXRvblVwZGF0ZU1vZGUNCgl7DQoJCWludCBtX1R5cGU7ICAgICAgICAgICAgICAgICAgICAgLy8gMHgwMA0KCQlnYW1lU2tlbGV0b25VcGRhdGVCYXNlKiBtX0hlYWQ7IC8vIDB4MDgNCgkJZ2FtZVNrZWxldG9uVXBkYXRlTW9kZSogbV9OZXh0OyAvLyAweDEwDQoJfTsNCglzdGF0aWNfYXNzZXJ0KHNpemVvZihnYW1lU2tlbGV0b25VcGRhdGVNb2RlKSA9PSAweDE4KTsNCg0KCXN0cnVjdCBnYW1lU2tlbGV0b25Jbml0RGVwZW5kZW5jeQ0KCXsNCgkJaW50IG1fTGV2ZWw7ICAgICAgICAgICAgICAgICAgICAgICAgLy8gMHgwMA0KCQlhdEFycmF5PHVpbnQzMl90PiBtX0RhdGE7ICAgICAgICAgICAvLyAweDA4DQoJCWdhbWVTa2VsZXRvbkluaXREZXBlbmRlbmN5KiBtX05leHQ7IC8vIDB4MTANCgl9Ow0KDQoJc3RydWN0IGdhbWVTa2VsZXRvbk1vZGUNCgl7DQoJCWludCBtX1R5cGU7ICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MDANCgkJZ2FtZVNrZWxldG9uSW5pdERlcGVuZGVuY3kqIG1fSGVhZDsgLy8gMHgwOA0KCQlnYW1lU2tlbGV0b25Nb2RlKiBtX05leHQ7ICAgICAgICAgICAvLyAweDEwDQoJfTsNCglzdGF0aWNfYXNzZXJ0KHNpemVvZihnYW1lU2tlbGV0b25Nb2RlKSA9PSAweDE4KTsNCg0KCXN0cnVjdCBnYW1lU2tlbGV0b24NCgl7DQoJCXZpcnR1YWwgfmdhbWVTa2VsZXRvbigpID0gMDsNCgkJdWludDMyX3QgbV91bmsxOyAgICAgICAgICAgICAgICAgICAgICAgLy8gMHgwOA0KCQl1aW50MzJfdCBtX3VuazI7ICAgICAgICAgICAgICAgICAgICAgICAvLyAweDBDDQoJCXVpbnQzMl90IG1fdW5rMzsgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MTANCgkJdWludDMyX3QgbV91bms0OyAgICAgICAgICAgICAgICAgICAgICAgLy8gMHgxNA0KCQlhdEFycmF5PGdhbWVTa2VsZXRvbkRhdGE+IG1fU3lzRGF0YTsgICAvLyAweDE4DQoJCXVpbnQzMl90IG1fdW5rNTsgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MjgNCgkJdm9pZCogbV91bms2WzMyXTsgICAgICAgICAgICAgICAgICAgICAgLy8gMHgzMA0KCQlnYW1lU2tlbGV0b25Nb2RlKiBtX0luaXRNb2RlczsgICAgICAgICAvLyAweDEzMA0KCQlnYW1lU2tlbGV0b25Nb2RlKiBtX1NodXRkb3duTW9kZXM7ICAgICAvLyAweDEzOA0KCQlnYW1lU2tlbGV0b25VcGRhdGVNb2RlKiBtX1VwZGF0ZU1vZGVzOyAvLyAweDE0MA0KCX07DQoJc3RhdGljX2Fzc2VydChzaXplb2YoZ2FtZVNrZWxldG9uKSA9PSAweDE0OCk7DQp9
+#pragma once
+
+#include "atArray.hpp"
+#include <cstdint>
+
+namespace rage
+{
+	struct gameSkeletonData
+	{
+		void* m_InitFunc;     // 0x0
+		void* m_ShutdownFunc; // 0x8
+		uint32_t m_unk1;      // 0x10
+		uint32_t m_unk2;      // 0x14
+		uint32_t m_unk3;      // 0x18
+		uint32_t m_unk4;      // 0x1C
+		uint32_t m_Hash;      // 0x20
+	};
+	static_assert(sizeof(gameSkeletonData) == 0x28);
+
+	struct gameSkeletonUpdateBase
+	{
+		virtual ~gameSkeletonUpdateBase() = default;
+		virtual void Run() = 0;
+		virtual bool ShouldIntegrityCheck() = 0;
+
+		uint64_t m_Pad;                 // 0x08
+		uint32_t m_Hash;                // 0x10
+		gameSkeletonUpdateBase* m_Next; // 0x18
+	};
+	static_assert(sizeof(gameSkeletonUpdateBase) == 0x20);
+
+	struct gameSkeletonUpdateGroup : gameSkeletonUpdateBase
+	{
+		gameSkeletonUpdateBase* m_Head; // 0x20
+	};
+	static_assert(sizeof(gameSkeletonUpdateGroup) == 0x28);
+
+	struct gameSkeletonUpdateElement : gameSkeletonUpdateBase
+	{
+		void (*m_Function)(); // 0x20
+	};
+	static_assert(sizeof(gameSkeletonUpdateElement) == 0x28);
+
+	struct gameSkeletonUpdateMode
+	{
+		int m_Type;                     // 0x00
+		gameSkeletonUpdateBase* m_Head; // 0x08
+		gameSkeletonUpdateMode* m_Next; // 0x10
+	};
+	static_assert(sizeof(gameSkeletonUpdateMode) == 0x18);
+
+	struct gameSkeletonInitDependency
+	{
+		int m_Level;                        // 0x00
+		atArray<uint32_t> m_Data;           // 0x08
+		gameSkeletonInitDependency* m_Next; // 0x10
+	};
+
+	struct gameSkeletonMode
+	{
+		int m_Type;                         // 0x00
+		gameSkeletonInitDependency* m_Head; // 0x08
+		gameSkeletonMode* m_Next;           // 0x10
+	};
+	static_assert(sizeof(gameSkeletonMode) == 0x18);
+
+	struct gameSkeleton
+	{
+		virtual ~gameSkeleton() = 0;
+		uint32_t m_unk1;                       // 0x08
+		uint32_t m_unk2;                       // 0x0C
+		uint32_t m_unk3;                       // 0x10
+		uint32_t m_unk4;                       // 0x14
+		atArray<gameSkeletonData> m_SysData;   // 0x18
+		uint32_t m_unk5;                       // 0x28
+		void* m_unk6[32];                      // 0x30
+		gameSkeletonMode* m_InitModes;         // 0x130
+		gameSkeletonMode* m_ShutdownModes;     // 0x138
+		gameSkeletonUpdateMode* m_UpdateModes; // 0x140
+	};
+	static_assert(sizeof(gameSkeleton) == 0x148);
+}

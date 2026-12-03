@@ -1,1 +1,24 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8TWluSG9vay5oPg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCWNsYXNzIE1pbkhvb2sNCgl7DQoJcHVibGljOg0KCQlNaW5Ib29rKCkNCgkJew0KCQkJTUhfSW5pdGlhbGl6ZSgpOw0KCQl9DQoNCgkJfk1pbkhvb2soKQ0KCQl7DQoJCQlNSF9VbmluaXRpYWxpemUoKTsNCgkJfQ0KDQoJCU1IX1NUQVRVUyBBcHBseVF1ZXVlZCgpDQoJCXsNCgkJCXJldHVybiBNSF9BcHBseVF1ZXVlZCgpOw0KCQl9DQoJfTsNCn0=
+#pragma once
+#include <MinHook.h>
+
+namespace YimMenu
+{
+	class MinHook
+	{
+	public:
+		MinHook()
+		{
+			MH_Initialize();
+		}
+
+		~MinHook()
+		{
+			MH_Uninitialize();
+		}
+
+		MH_STATUS ApplyQueued()
+		{
+			return MH_ApplyQueued();
+		}
+	};
+}

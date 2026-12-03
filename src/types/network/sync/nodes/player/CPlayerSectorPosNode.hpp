@@ -1,1 +1,23 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9yYWdlL3ZlY3Rvci5ocHAiDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCmNsYXNzIENQbGF5ZXJTZWN0b3JQb3NOb2RlIDogQ1N5bmNEYXRhTm9kZUZyZXF1ZW50DQp7DQpwdWJsaWM6DQoJLy8gdGhpcyBpcyBub3QgYSB2ZWN0b3IhDQoJZmxvYXQgbV9TZWN0b3JQb3NYOyAgICAgICAgICAgICAgICAgICAgICAvLyAweEMwDQoJZmxvYXQgbV9TZWN0b3JQb3NZOyAgICAgICAgICAgICAgICAgICAgICAvLyAweEM0DQoJZmxvYXQgbV9TZWN0b3JQb3NaOyAgICAgICAgICAgICAgICAgICAgICAvLyAweEM4DQoJYm9vbCBtX0lzU3RhbmRpbmdPbkVudGl0eTsgICAgICAgICAgICAgICAvLzB4MDBDQw0KCWJvb2wgdW5rXzAwQ0Q7ICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAwQ0QNCglib29sIHVua18wMENFOyAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMENFDQoJY2hhciBwYWRfMDBDRlsxXTsgICAgICAgICAgICAgICAgICAgICAgICAvLzB4MDBDRg0KCXVpbnQxNl90IG1fRW50aXR5U3RhbmRpbmdPbjsgICAgICAgICAgICAgLy8weDAwRDANCgljaGFyIHBhZF8wMEQyWzEyXTsgICAgICAgICAgICAgICAgICAgICAgIC8vMHgwMEQyDQoJcmFnZTo6ZnZlY3RvcjMgbV9TdGFuZGluZ09uRW50aXR5T2Zmc2V0OyAvLzB4MDBFMA0KCWNoYXIgcGFkXzAwRjBbNF07ICAgICAgICAgICAgICAgICAgICAgICAgLy8weDAwRjANCgl1aW50MzJfdCBtX1N0ZWFsdGhOb2lzZTsgICAgICAgICAgICAgICAgIC8vMHgwMEY0DQp9OyAvL1NpemU6IDB4MDEwMA0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ1BsYXllclNlY3RvclBvc05vZGUpID09IDB4MTAwKTs=
+#pragma once
+#include <cstdint>
+#include "types/rage/vector.hpp"
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CPlayerSectorPosNode : CSyncDataNodeFrequent
+{
+public:
+	// this is not a vector!
+	float m_SectorPosX;                      // 0xC0
+	float m_SectorPosY;                      // 0xC4
+	float m_SectorPosZ;                      // 0xC8
+	bool m_IsStandingOnEntity;               //0x00CC
+	bool unk_00CD;                           //0x00CD
+	bool unk_00CE;                           //0x00CE
+	char pad_00CF[1];                        //0x00CF
+	uint16_t m_EntityStandingOn;             //0x00D0
+	char pad_00D2[12];                       //0x00D2
+	rage::fvector3 m_StandingOnEntityOffset; //0x00E0
+	char pad_00F0[4];                        //0x00F0
+	uint32_t m_StealthNoise;                 //0x00F4
+}; //Size: 0x0100
+static_assert(sizeof(CPlayerSectorPosNode) == 0x100);

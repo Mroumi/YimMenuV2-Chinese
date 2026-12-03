@@ -1,1 +1,154 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiUGF0dGVybkhhc2guaHBwIg0KI2luY2x1ZGUgImNvcmUvdXRpbC9TdHJUb0hleC5ocHAiDQoNCiNpbmNsdWRlIDxzdHJpbmdfdmlldz4NCiNpbmNsdWRlIDx2ZWN0b3I+DQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJdGVtcGxhdGU8c3RkOjpzaXplX3QgTj4NCglzdHJ1Y3QgU2lnbmF0dXJlDQoJew0KCQljaGFyIG1fU2lnbmF0dXJlW05de307DQoJCXN0ZDo6c2l6ZV90IG1fU2lnbmF0dXJlQnl0ZUxlbmd0aDsNCgkJUGF0dGVybkhhc2ggbV9IYXNoOw0KDQoJCWNvbnN0ZXhwciBTaWduYXR1cmUoY2hhciBjb25zdCAoJnNpZ25hdHVyZSlbTl0pIDoNCgkJICAgIG1fU2lnbmF0dXJlQnl0ZUxlbmd0aCgwKQ0KCQl7DQoJCQlzdGQ6OnJhbmdlczo6Y29weShzaWduYXR1cmUsIG1fU2lnbmF0dXJlKTsNCg0KCQkJZm9yIChzdGQ6OnNpemVfdCBpID0gMDsgaSA8IE47IGkrKykNCgkJCXsNCgkJCQltX0hhc2ggPSBtX0hhc2guVXBkYXRlKG1fU2lnbmF0dXJlW2ldKTsNCgkJCQlpZiAobV9TaWduYXR1cmVbaV0gPT0gJyAnIHx8IG1fU2lnbmF0dXJlW2ldID09ICdcMCcpDQoJCQkJCW1fU2lnbmF0dXJlQnl0ZUxlbmd0aCsrOw0KCQkJfQ0KDQoJCQltX0hhc2ggPSBtX0hhc2guVXBkYXRlKG1fU2lnbmF0dXJlQnl0ZUxlbmd0aCk7DQoJCX0NCg0KCQkvKioNCgkJICogQGJyaWVmIFNpZ25hdHVyZSBzdHJpbmcNCgkJICogDQoJCSAqIEByZXR1cm4gY29uc3RleHByIGNvbnN0IGRlY2x0eXBlKG1fU2lnbmF0dXJlKSYgDQoJCSAqLw0KCQlpbmxpbmUgY29uc3RleHByIGNvbnN0IGRlY2x0eXBlKG1fU2lnbmF0dXJlKSYgR2V0KCkgY29uc3QNCgkJew0KCQkJcmV0dXJuIG1fU2lnbmF0dXJlOw0KCQl9DQoJCS8qKg0KCQkgKiBAYnJpZWYgUmV0dXJucyB0aGUgTGVuZ3RoIG9mIHRoZSBvcmlnaW5hbCBzaWduYXR1cmUgc3RyaW5nDQoJCSAqIA0KCQkgKiBAcmV0dXJuIGNvbnN0ZXhwciBzdGQ6OnNpemVfdCANCgkJICovDQoJCWNvbnN0ZXhwciBzdGQ6OnNpemVfdCBMZW5ndGgoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gTjsNCgkJfQ0KCQkvKioNCgkJICogQGJyaWVmIFJldHVybnMgdGhlIGFjdHVhbCBsZW5ndGggaW4gYnl0ZXMgZm9yIHRoZSBzaWduYXR1cmUNCgkJICogDQoJCSAqIEByZXR1cm4gY29uc3RleHByIHN0ZDo6c2l6ZV90IA0KCQkgKi8NCgkJY29uc3RleHByIHN0ZDo6c2l6ZV90IEJ5dGVMZW5ndGgoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gbV9TaWduYXR1cmVCeXRlTGVuZ3RoOw0KCQl9DQoNCgkJY29uc3RleHByIFBhdHRlcm5IYXNoIEhhc2goKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gbV9IYXNoOw0KCQl9DQoJfTsNCg0KCWNsYXNzIElQYXR0ZXJuDQoJew0KCXB1YmxpYzoNCgkJY29uc3RleHByIElQYXR0ZXJuKCkgPSBkZWZhdWx0Ow0KCQl2aXJ0dWFsIH5JUGF0dGVybigpID0gZGVmYXVsdDsNCg0KCQl2aXJ0dWFsIGNvbnN0IHN0ZDo6c3RyaW5nX3ZpZXcgTmFtZSgpIGNvbnN0ID0gMDsNCgkJdmlydHVhbCBjb25zdGV4cHIgc3RkOjpzcGFuPGNvbnN0IHN0ZDo6b3B0aW9uYWw8c3RkOjp1aW50OF90Pj4gU2lnbmF0dXJlKCkgY29uc3QgPSAwOw0KCQl2aXJ0dWFsIGNvbnN0IFBhdHRlcm5IYXNoIEhhc2goKSBjb25zdCA9IDA7DQoJfTsNCg0KCXRlbXBsYXRlPFNpZ25hdHVyZSBTPg0KCWNsYXNzIFBhdHRlcm4gZmluYWwgOiBwdWJsaWMgSVBhdHRlcm4NCgl7DQoJcHJpdmF0ZToNCgkJY29uc3Qgc3RkOjpzdHJpbmdfdmlldyBtX05hbWU7DQoJCXN0ZDo6YXJyYXk8c3RkOjpvcHRpb25hbDxzdGQ6OnVpbnQ4X3Q+LCBTLkJ5dGVMZW5ndGgoKT4gbV9TaWduYXR1cmU7DQoJCVBhdHRlcm5IYXNoIG1fSGFzaDsNCg0KCXB1YmxpYzoNCgkJY29uc3RleHByIFBhdHRlcm4oY29uc3Qgc3RkOjpzdHJpbmdfdmlldyBuYW1lKTsNCg0KCQlpbmxpbmUgdmlydHVhbCBjb25zdCBzdGQ6OnN0cmluZ192aWV3IE5hbWUoKSBjb25zdCBvdmVycmlkZQ0KCQl7DQoJCQlyZXR1cm4gbV9OYW1lOw0KCQl9DQoJCWlubGluZSB2aXJ0dWFsIGNvbnN0ZXhwciBzdGQ6OnNwYW48Y29uc3Qgc3RkOjpvcHRpb25hbDxzdGQ6OnVpbnQ4X3Q+PiBTaWduYXR1cmUoKSBjb25zdCBvdmVycmlkZQ0KCQl7DQoJCQlyZXR1cm4gbV9TaWduYXR1cmU7DQoJCX0NCgkJaW5saW5lIHZpcnR1YWwgY29uc3QgUGF0dGVybkhhc2ggSGFzaCgpIGNvbnN0IG92ZXJyaWRlDQoJCXsNCgkJCXJldHVybiBtX0hhc2g7DQoJCX0NCgl9Ow0KDQoJdGVtcGxhdGU8U2lnbmF0dXJlIFM+DQoJaW5saW5lIGNvbnN0ZXhwciBQYXR0ZXJuPFM+OjpQYXR0ZXJuKGNvbnN0IHN0ZDo6c3RyaW5nX3ZpZXcgbmFtZSkgOg0KCSAgICBJUGF0dGVybigpLA0KCSAgICBtX05hbWUobmFtZSkNCgl7DQoJCW1fSGFzaCA9IFMuSGFzaCgpOw0KDQoJCWZvciAoc2l6ZV90IGkgPSAwLCBwb3MgPSAwOyBpIDwgUy5MZW5ndGgoKTsgaSsrKQ0KCQl7DQoJCQljb25zdCBhdXRvIGMgPSBTLkdldCgpW2ldOw0KCQkJaWYgKGMgPT0gJyAnKQ0KCQkJCWNvbnRpbnVlOw0KCQkJaWYgKGMgPT0gJ1wwJykNCgkJCQlicmVhazsNCg0KCQkJaWYgKFMuR2V0KClbaV0gPT0gJz8nKQ0KCQkJew0KCQkJCWlmIChTLkdldCgpW2kgKyAxXSA9PSAnPycpDQoJCQkJCWkrKzsNCg0KCQkJCW1fU2lnbmF0dXJlW3BvcysrXSA9IHN0ZDo6bnVsbG9wdDsNCg0KCQkJCWNvbnRpbnVlOw0KCQkJfQ0KDQoJCQlpbnQgbmV4dCA9IGkgKyAxOw0KCQkJbV9TaWduYXR1cmVbcG9zKytdID0gc3RhdGljX2Nhc3Q8c3RkOjp1aW50OF90PihTdHJUb0hleChTLkdldCgpW2ldKSAqIDB4MTAgKyBTdHJUb0hleChTLkdldCgpW25leHRdKSk7DQoJCQlpKys7DQoJCX0NCgl9DQoNCgljbGFzcyBTaW1wbGVQYXR0ZXJuDQoJew0KCXB1YmxpYzoNCgkJU2ltcGxlUGF0dGVybihzdGQ6OnN0cmluZ192aWV3IGlkYV9zaWcpOw0KCQlpbmxpbmUgU2ltcGxlUGF0dGVybihjb25zdCBjaGFyKiBpZGFfc2lnKSA6DQoJCSAgICBTaW1wbGVQYXR0ZXJuKHN0ZDo6c3RyaW5nX3ZpZXcoaWRhX3NpZykpDQoJCXsNCgkJfQ0KDQoJCWlubGluZSBTaW1wbGVQYXR0ZXJuKFNpbXBsZVBhdHRlcm4mJiBvdGhlcikgOg0KCQkgICAgbV9CeXRlcyhvdGhlci5tX0J5dGVzKQ0KCQl7DQoJCX0NCg0KCQlpbmxpbmUgU2ltcGxlUGF0dGVybihjb25zdCBTaW1wbGVQYXR0ZXJuJiBvdGhlcikgOg0KCQkgICAgbV9CeXRlcyhvdGhlci5tX0J5dGVzKQ0KCQl7DQoJCX0NCg0KCQlzdGQ6OnZlY3RvcjxzdGQ6Om9wdGlvbmFsPHVpbnQ4X3Q+PiBtX0J5dGVzOw0KCX07DQp9
+#pragma once
+#include "PatternHash.hpp"
+#include "core/util/StrToHex.hpp"
+
+#include <string_view>
+#include <vector>
+
+namespace YimMenu
+{
+	template<std::size_t N>
+	struct Signature
+	{
+		char m_Signature[N]{};
+		std::size_t m_SignatureByteLength;
+		PatternHash m_Hash;
+
+		constexpr Signature(char const (&signature)[N]) :
+		    m_SignatureByteLength(0)
+		{
+			std::ranges::copy(signature, m_Signature);
+
+			for (std::size_t i = 0; i < N; i++)
+			{
+				m_Hash = m_Hash.Update(m_Signature[i]);
+				if (m_Signature[i] == ' ' || m_Signature[i] == '\0')
+					m_SignatureByteLength++;
+			}
+
+			m_Hash = m_Hash.Update(m_SignatureByteLength);
+		}
+
+		/**
+		 * @brief Signature string
+		 * 
+		 * @return constexpr const decltype(m_Signature)& 
+		 */
+		inline constexpr const decltype(m_Signature)& Get() const
+		{
+			return m_Signature;
+		}
+		/**
+		 * @brief Returns the Length of the original signature string
+		 * 
+		 * @return constexpr std::size_t 
+		 */
+		constexpr std::size_t Length() const
+		{
+			return N;
+		}
+		/**
+		 * @brief Returns the actual length in bytes for the signature
+		 * 
+		 * @return constexpr std::size_t 
+		 */
+		constexpr std::size_t ByteLength() const
+		{
+			return m_SignatureByteLength;
+		}
+
+		constexpr PatternHash Hash() const
+		{
+			return m_Hash;
+		}
+	};
+
+	class IPattern
+	{
+	public:
+		constexpr IPattern() = default;
+		virtual ~IPattern() = default;
+
+		virtual const std::string_view Name() const = 0;
+		virtual constexpr std::span<const std::optional<std::uint8_t>> Signature() const = 0;
+		virtual const PatternHash Hash() const = 0;
+	};
+
+	template<Signature S>
+	class Pattern final : public IPattern
+	{
+	private:
+		const std::string_view m_Name;
+		std::array<std::optional<std::uint8_t>, S.ByteLength()> m_Signature;
+		PatternHash m_Hash;
+
+	public:
+		constexpr Pattern(const std::string_view name);
+
+		inline virtual const std::string_view Name() const override
+		{
+			return m_Name;
+		}
+		inline virtual constexpr std::span<const std::optional<std::uint8_t>> Signature() const override
+		{
+			return m_Signature;
+		}
+		inline virtual const PatternHash Hash() const override
+		{
+			return m_Hash;
+		}
+	};
+
+	template<Signature S>
+	inline constexpr Pattern<S>::Pattern(const std::string_view name) :
+	    IPattern(),
+	    m_Name(name)
+	{
+		m_Hash = S.Hash();
+
+		for (size_t i = 0, pos = 0; i < S.Length(); i++)
+		{
+			const auto c = S.Get()[i];
+			if (c == ' ')
+				continue;
+			if (c == '\0')
+				break;
+
+			if (S.Get()[i] == '?')
+			{
+				if (S.Get()[i + 1] == '?')
+					i++;
+
+				m_Signature[pos++] = std::nullopt;
+
+				continue;
+			}
+
+			int next = i + 1;
+			m_Signature[pos++] = static_cast<std::uint8_t>(StrToHex(S.Get()[i]) * 0x10 + StrToHex(S.Get()[next]));
+			i++;
+		}
+	}
+
+	class SimplePattern
+	{
+	public:
+		SimplePattern(std::string_view ida_sig);
+		inline SimplePattern(const char* ida_sig) :
+		    SimplePattern(std::string_view(ida_sig))
+		{
+		}
+
+		inline SimplePattern(SimplePattern&& other) :
+		    m_Bytes(other.m_Bytes)
+		{
+		}
+
+		inline SimplePattern(const SimplePattern& other) :
+		    m_Bytes(other.m_Bytes)
+		{
+		}
+
+		std::vector<std::optional<uint8_t>> m_Bytes;
+	};
+}

@@ -1,1 +1,84 @@
-77u/I2luY2x1ZGUgIlVJTWFuYWdlci5ocHAiCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCIKI2luY2x1ZGUgImdhbWUvZnJvbnRlbmQvTWVudS5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0xpc3RDb21tYW5kLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CglzdGF0aWMgY29uc3Qgc3RkOjp2ZWN0b3I8c3RkOjpwYWlyPGludCwgY29uc3QgY2hhcio+PiBnX1N0eWxlT3B0aW9ucyA9IHsKCQl7MCwgIue7j+WFuCJ9LAoJCXsxLCAi546w5LujIn0sCgkJezIsICLnjrDku6PvvIjlnoLnm7TvvIkifSwKCSAgICB7MywgIueOsOS7o++8iOaooeWdl+WMlu+8iSJ9LAoJfTsKCgkvLyBFeHBvc2UgYXMgZ2xvYmFsIHJlZmVyZW5jZSBzbyBvdGhlciBjb2RlIGNhbiB1c2UgaXQKCXN0YXRpYyBMaXN0Q29tbWFuZCBfU3R5bGVTZWxlY3RvcnsKCQkic3R5bGVzZWxlY3RvciIsICLnlYzpnaLmoLflvI8iLCAi6YCJ5oup55WM6Z2i5qC35byPIiwKCQlnX1N0eWxlT3B0aW9ucywKCQkwfTsKfQoKbmFtZXNwYWNlIFlpbU1lbnUKewoJdm9pZCBVSU1hbmFnZXI6OkFkZFN1Ym1lbnVJbXBsKGNvbnN0IHN0ZDo6c2hhcmVkX3B0cjxTdWJtZW51PiYmIHN1Ym1lbnUpCgl7CgkJaWYgKCFtX0FjdGl2ZVN1Ym1lbnUpCgkJCW1fQWN0aXZlU3VibWVudSA9IHN1Ym1lbnU7CgoJCW1fU3VibWVudXMucHVzaF9iYWNrKHN0ZDo6bW92ZShzdWJtZW51KSk7Cgl9CgoJdm9pZCBVSU1hbmFnZXI6OlJlbW92ZVN1Ym1lbnVJbXBsKGNvbnN0IHN0ZDo6c2hhcmVkX3B0cjxTdWJtZW51PiYgc3VibWVudSkKCXsKCQlzdGQ6OmVyYXNlKG1fU3VibWVudXMsIHN1Ym1lbnUpOwoKCQlpZiAobV9BY3RpdmVTdWJtZW51ID09IHN1Ym1lbnUpCgkJCW1fQWN0aXZlU3VibWVudSA9IG1fU3VibWVudXMuZW1wdHkoKSA/IG51bGxwdHIgOiBtX1N1Ym1lbnVzLmZyb250KCk7Cgl9CgoJdm9pZCBVSU1hbmFnZXI6OlNldEFjdGl2ZVN1Ym1lbnVJbXBsKGNvbnN0IHN0ZDo6c2hhcmVkX3B0cjxTdWJtZW51PiBzdWJtZW51KQoJewoJCW1fQWN0aXZlU3VibWVudSA9IHN1Ym1lbnU7Cgl9CgoJdm9pZCBVSU1hbmFnZXI6OkRyYXdJbXBsKCkKCXsKCQlpbnQgc2VsZWN0ZWRJbmRleCA9IEZlYXR1cmVzOjpfU3R5bGVTZWxlY3Rvci5HZXRTdGF0ZSgpOwoKCQkvLyBSZW5kZXIgdGhlIHNlbGVjdGVkIHRoZW1lIGJhc2VkIG9uIHRoZSBpbmRleCwgYXBwZW5kIHdoZW4gYWRkaW5nIG5ldyB0aGVtZXMKCQlzd2l0Y2ggKHN0YXRpY19jYXN0PFVJVGhlbWU+KHNlbGVjdGVkSW5kZXgpKQoJCXsKCQljYXNlIFVJVGhlbWU6OkNsYXNzaWM6CgkJCVJlbmRlckNsYXNzaWNUaGVtZSgpOwoJCQlicmVhazsKCQljYXNlIFVJVGhlbWU6Ok1vZGVybjoKCQkJUmVuZGVyTW9kZXJuVGhlbWUoKTsKCQkJYnJlYWs7CgkJY2FzZSBVSVRoZW1lOjpNb2Rlcm5WOgoJCQlSZW5kZXJNb2Rlcm5WVGhlbWUoKTsKCQkJYnJlYWs7CgkJY2FzZSBVSVRoZW1lOjpNb2R1bGFyOgoJCQlSZW5kZXJNb2R1bGFyVGhlbWUoKTsKCQkJYnJlYWs7CgkJZGVmYXVsdDoKCQkJUmVuZGVyQ2xhc3NpY1RoZW1lKCk7IC8vIERlZmF1bHQgdGhlbWUKCQkJYnJlYWs7CgkJfQoJfQoKCXN0ZDo6c2hhcmVkX3B0cjxTdWJtZW51PiBVSU1hbmFnZXI6OkdldEFjdGl2ZVN1Ym1lbnVJbXBsKCkKCXsKCQlyZXR1cm4gbV9BY3RpdmVTdWJtZW51OwoJfQoKCXN0ZDo6c2hhcmVkX3B0cjxDYXRlZ29yeT4gVUlNYW5hZ2VyOjpHZXRBY3RpdmVDYXRlZ29yeUltcGwoKQoJewoJCWlmIChtX0FjdGl2ZVN1Ym1lbnUpCgkJewoJCQlyZXR1cm4gbV9BY3RpdmVTdWJtZW51LT5HZXRBY3RpdmVDYXRlZ29yeSgpOwoJCX0KCgkJcmV0dXJuIG51bGxwdHI7Cgl9Cn0=
+﻿#include "UIManager.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "game/frontend/Menu.hpp"
+#include "core/commands/ListCommand.hpp"
+
+namespace YimMenu::Features
+{
+	static const std::vector<std::pair<int, const char*>> g_StyleOptions = {
+		{0, "经典"},
+		{1, "现代"},
+		{2, "现代（垂直）"},
+	    {3, "现代（模块化）"},
+	};
+
+	// Expose as global reference so other code can use it
+	static ListCommand _StyleSelector{
+		"styleselector", "界面样式", "选择界面样式",
+		g_StyleOptions,
+		0};
+}
+
+namespace YimMenu
+{
+	void UIManager::AddSubmenuImpl(const std::shared_ptr<Submenu>&& submenu)
+	{
+		if (!m_ActiveSubmenu)
+			m_ActiveSubmenu = submenu;
+
+		m_Submenus.push_back(std::move(submenu));
+	}
+
+	void UIManager::RemoveSubmenuImpl(const std::shared_ptr<Submenu>& submenu)
+	{
+		std::erase(m_Submenus, submenu);
+
+		if (m_ActiveSubmenu == submenu)
+			m_ActiveSubmenu = m_Submenus.empty() ? nullptr : m_Submenus.front();
+	}
+
+	void UIManager::SetActiveSubmenuImpl(const std::shared_ptr<Submenu> submenu)
+	{
+		m_ActiveSubmenu = submenu;
+	}
+
+	void UIManager::DrawImpl()
+	{
+		int selectedIndex = Features::_StyleSelector.GetState();
+
+		// Render the selected theme based on the index, append when adding new themes
+		switch (static_cast<UITheme>(selectedIndex))
+		{
+		case UITheme::Classic:
+			RenderClassicTheme();
+			break;
+		case UITheme::Modern:
+			RenderModernTheme();
+			break;
+		case UITheme::ModernV:
+			RenderModernVTheme();
+			break;
+		case UITheme::Modular:
+			RenderModularTheme();
+			break;
+		default:
+			RenderClassicTheme(); // Default theme
+			break;
+		}
+	}
+
+	std::shared_ptr<Submenu> UIManager::GetActiveSubmenuImpl()
+	{
+		return m_ActiveSubmenu;
+	}
+
+	std::shared_ptr<Category> UIManager::GetActiveCategoryImpl()
+	{
+		if (m_ActiveSubmenu)
+		{
+			return m_ActiveSubmenu->GetActiveCategory();
+		}
+
+		return nullptr;
+	}
+}

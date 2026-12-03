@@ -1,1 +1,79 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiY29yZS9ob29raW5nL0NhbGxIb29rLmhwcCIKI2luY2x1ZGUgImdhbWUvYmFja2VuZC9OYXRpdmVIb29rcy5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1N0YXRzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CglzdGF0aWMgQ2FsbEhvb2sgZm9ybWF0SW50Q2FsbGVyMUhvb2t7fTsKCXN0YXRpYyBDYWxsSG9vayBmb3JtYXRJbnRDYWxsZXIySG9va3t9OwoJc3RhdGljIHZvaWQgRm9ybWF0SW50SG9vayhpbnQ2NF90IGludGVnZXIsIGNoYXIqIHN0ciwgc2l6ZV90IHN0clNpemUsIGJvb2wgaW5zZXJ0Q29tbWFzKTsKCXN0YXRpYyB2b2lkIFNjYWxlZm9ybUFkZEludEhvb2socmFnZTo6c2NyTmF0aXZlQ2FsbENvbnRleHQqIGN0eCk7CgoJY2xhc3MgRm9ybWF0TW9uZXkgOiBwdWJsaWMgQm9vbENvbW1hbmQKCXsKCQl1c2luZyBCb29sQ29tbWFuZDo6Qm9vbENvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkVuYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlpZiAoIWZvcm1hdEludENhbGxlcjFIb29rKQoJCQl7CgkJCQlmb3JtYXRJbnRDYWxsZXIxSG9vayA9IENhbGxTaXRlSG9vazo6QWRkSG9vayhQb2ludGVycy5Gb3JtYXRJbnRDYWxsZXIxLCByZWludGVycHJldF9jYXN0PHZvaWQqPihGb3JtYXRJbnRIb29rKSk7CgkJCX0KCQkJZm9ybWF0SW50Q2FsbGVyMUhvb2stPkVuYWJsZSgpOwoJCQlpZiAoIWZvcm1hdEludENhbGxlcjJIb29rKQoJCQl7CgkJCQlmb3JtYXRJbnRDYWxsZXIySG9vayA9IENhbGxTaXRlSG9vazo6QWRkSG9vayhQb2ludGVycy5Gb3JtYXRJbnRDYWxsZXIyLCByZWludGVycHJldF9jYXN0PHZvaWQqPihGb3JtYXRJbnRIb29rKSk7CgkJCX0KCQkJZm9ybWF0SW50Q2FsbGVyMkhvb2stPkVuYWJsZSgpOwoJCQlzdGF0aWMgYXV0byBob29rZWQgPSBbXSgpCgkJCXsKCQkJCU5hdGl2ZUhvb2tzOjpBZGRIb29rKCJzaG9wX2NvbnRyb2xsZXIiX0osIE5hdGl2ZUluZGV4OjpTQ0FMRUZPUk1fTU9WSUVfTUVUSE9EX0FERF9QQVJBTV9JTlQsICZTY2FsZWZvcm1BZGRJbnRIb29rKTsKCQkJCXJldHVybiB0cnVlOwoJCQl9KCk7CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25EaXNhYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCWlmIChmb3JtYXRJbnRDYWxsZXIxSG9vaykKCQkJewoJCQkJZm9ybWF0SW50Q2FsbGVyMUhvb2stPkRpc2FibGUoKTsKCQkJfQoJCQlpZiAoZm9ybWF0SW50Q2FsbGVyMkhvb2spCgkJCXsKCQkJCWZvcm1hdEludENhbGxlcjJIb29rLT5EaXNhYmxlKCk7CgkJCX0KCQl9Cgl9OwoKCXN0YXRpYyBGb3JtYXRNb25leSBfRm9ybWF0TW9uZXl7ImZvcm1hdG1vbmV5IiwgIuagvOW8j+WMlumHkemSsSIsICLnlKjpgJflj7fmoLzlvI/ljJYgSFVEIOS4iueahOmHkemSseaYvuekuuOAgiJ9OwoKCXN0YXRpYyB2b2lkIEZvcm1hdEludEhvb2soaW50NjRfdCBpbnRlZ2VyLCBjaGFyKiBzdHIsIHNpemVfdCBzdHJTaXplLCBib29sIGluc2VydENvbW1hcykKCXsKCQlpbnNlcnRDb21tYXMgPSB0cnVlOwoKCQlhdXRvIG9yaWdpbmFsID0gZm9ybWF0SW50Q2FsbGVyMUhvb2stPkdldE9yaWdpbmFsPHZvaWQgKCopKGludDY0X3QsIGNoYXIqLCBzaXplX3QsIGJvb2wpPigpOwoJCW9yaWdpbmFsKGludGVnZXIsIHN0ciwgc3RyU2l6ZSwgaW5zZXJ0Q29tbWFzKTsKCX0KCglzdGF0aWMgdm9pZCBTY2FsZWZvcm1BZGRJbnRIb29rKHJhZ2U6OnNjck5hdGl2ZUNhbGxDb250ZXh0KiBjdHgpCgl7CgkJaW50IHZhbHVlID0gY3R4LT5HZXRBcmc8aW50PigwKTsKCQlpZiAoX0Zvcm1hdE1vbmV5LkdldFN0YXRlKCkpCgkJewoJCQlpbnQgY2hpcHMgPSBTdGF0czo6R2V0SW50KCJNUFhfQ0FTSU5PX0NISVBTIik7CgkJCWlmICh2YWx1ZSA9PSBjaGlwcyAmJiBjaGlwcyA+PSAxMDAwKQoJCQl7CgkJCQlhdXRvIGZvcm1hdHRlZCA9IHN0ZDo6dG9fc3RyaW5nKHZhbHVlKTsKCQkJCWZvciAoaW50IGkgPSBmb3JtYXR0ZWQuc2l6ZSgpIC0gMzsgaSA+IDA7IGkgLT0gMykKCQkJCXsKCQkJCQlmb3JtYXR0ZWQuaW5zZXJ0KGksICIsIik7CgkJCQl9CgkJCQlyZXR1cm4gR1JBUEhJQ1M6OlNDQUxFRk9STV9NT1ZJRV9NRVRIT0RfQUREX1BBUkFNX1BMQVlFUl9OQU1FX1NUUklORyhmb3JtYXR0ZWQuY19zdHIoKSk7CgkJCX0KCQl9CgoJCUdSQVBISUNTOjpTQ0FMRUZPUk1fTU9WSUVfTUVUSE9EX0FERF9QQVJBTV9JTlQodmFsdWUpOwoJfQp9
+﻿#include "core/commands/BoolCommand.hpp"
+#include "core/hooking/CallHook.hpp"
+#include "game/backend/NativeHooks.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/gta/Stats.hpp"
+
+namespace YimMenu::Features
+{
+	static CallHook formatIntCaller1Hook{};
+	static CallHook formatIntCaller2Hook{};
+	static void FormatIntHook(int64_t integer, char* str, size_t strSize, bool insertCommas);
+	static void ScaleformAddIntHook(rage::scrNativeCallContext* ctx);
+
+	class FormatMoney : public BoolCommand
+	{
+		using BoolCommand::BoolCommand;
+
+		virtual void OnEnable() override
+		{
+			if (!formatIntCaller1Hook)
+			{
+				formatIntCaller1Hook = CallSiteHook::AddHook(Pointers.FormatIntCaller1, reinterpret_cast<void*>(FormatIntHook));
+			}
+			formatIntCaller1Hook->Enable();
+			if (!formatIntCaller2Hook)
+			{
+				formatIntCaller2Hook = CallSiteHook::AddHook(Pointers.FormatIntCaller2, reinterpret_cast<void*>(FormatIntHook));
+			}
+			formatIntCaller2Hook->Enable();
+			static auto hooked = []()
+			{
+				NativeHooks::AddHook("shop_controller"_J, NativeIndex::SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT, &ScaleformAddIntHook);
+				return true;
+			}();
+		}
+
+		virtual void OnDisable() override
+		{
+			if (formatIntCaller1Hook)
+			{
+				formatIntCaller1Hook->Disable();
+			}
+			if (formatIntCaller2Hook)
+			{
+				formatIntCaller2Hook->Disable();
+			}
+		}
+	};
+
+	static FormatMoney _FormatMoney{"formatmoney", "格式化金钱", "用逗号格式化 HUD 上的金钱显示。"};
+
+	static void FormatIntHook(int64_t integer, char* str, size_t strSize, bool insertCommas)
+	{
+		insertCommas = true;
+
+		auto original = formatIntCaller1Hook->GetOriginal<void (*)(int64_t, char*, size_t, bool)>();
+		original(integer, str, strSize, insertCommas);
+	}
+
+	static void ScaleformAddIntHook(rage::scrNativeCallContext* ctx)
+	{
+		int value = ctx->GetArg<int>(0);
+		if (_FormatMoney.GetState())
+		{
+			int chips = Stats::GetInt("MPX_CASINO_CHIPS");
+			if (value == chips && chips >= 1000)
+			{
+				auto formatted = std::to_string(value);
+				for (int i = formatted.size() - 3; i > 0; i -= 3)
+				{
+					formatted.insert(i, ",");
+				}
+				return GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_PLAYER_NAME_STRING(formatted.c_str());
+			}
+		}
+
+		GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT(value);
+	}
+}

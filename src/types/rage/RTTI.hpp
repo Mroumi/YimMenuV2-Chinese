@@ -1,1 +1,13 @@
-I3ByYWdtYSBvbmNlDQoNCiNkZWZpbmUgREVGSU5FX1JBR0VfUlRUSShjbGFzc05hbWUpICAgICAgXA0KcHJpdmF0ZTogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBcDQoJdmlydHVhbCB2b2lkKiBfMHgwMCgpID0gMDsgICAgICAgICAgIFwNCgl2aXJ0dWFsIHZvaWQqIF8weDA4KCkgPSAwOyAgICAgICAgICAgXA0KCXZpcnR1YWwgdWludDMyX3QgXzB4MTAoKSA9IDA7ICAgICAgICBcDQoJdmlydHVhbCBjbGFzc05hbWUqIF8weDE4KHZvaWQqKSA9IDA7IFwNCgl2aXJ0dWFsIGJvb2wgXzB4MjAodm9pZCopID0gMDsgICAgICAgXA0KCXZpcnR1YWwgYm9vbCBfMHgyOCh2b2lkKiopID0gMDsgICAgICBcDQoJdmlydHVhbCB2b2lkIGRlc3RydWN0b3IoKSA9IDA7ICAgICAgIFwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgXA0KcHVibGljOg0K
+#pragma once
+
+#define DEFINE_RAGE_RTTI(className)      \
+private:                                 \
+	virtual void* _0x00() = 0;           \
+	virtual void* _0x08() = 0;           \
+	virtual uint32_t _0x10() = 0;        \
+	virtual className* _0x18(void*) = 0; \
+	virtual bool _0x20(void*) = 0;       \
+	virtual bool _0x28(void**) = 0;      \
+	virtual void destructor() = 0;       \
+                                         \
+public:

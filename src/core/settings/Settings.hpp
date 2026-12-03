@@ -1,1 +1,67 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS9maWxlbWdyL0ZpbGUuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCWNsYXNzIElTdGF0ZVNlcmlhbGl6ZXI7DQoNCgljbGFzcyBTZXR0aW5ncw0KCXsNCglwcml2YXRlOg0KCQlzdGQ6OmZpbGVzeXN0ZW06OnBhdGggbV9TZXR0aW5nc0ZpbGU7DQoJCXN0ZDo6dmVjdG9yPElTdGF0ZVNlcmlhbGl6ZXIqPiBtX1N0YXRlU2VyaWFsaXplcnM7DQoJCXN0ZDo6cXVldWU8SVN0YXRlU2VyaWFsaXplcio+IG1fTGF0ZUxvYWRlcnM7DQoJCWJvb2wgbV9Jbml0aWFsTG9hZERvbmU7DQoJCW5sb2htYW5uOjpqc29uIG1fSnNvbjsNCgkJc3RkOjptdXRleCBtX011dGV4Ow0KDQoJcHVibGljOg0KCQlTZXR0aW5ncygpOw0KDQoJCXN0YXRpYyB2b2lkIEluaXRpYWxpemUoRmlsZSBzZXR0aW5nc0ZpbGUpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuSW5pdGlhbGl6ZUltcGwoc2V0dGluZ3NGaWxlKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIFRpY2soKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLlRpY2tJbXBsKCk7DQoJCX0NCg0KCQlzdGF0aWMgdm9pZCBBZGRDb21wb25lbnQoSVN0YXRlU2VyaWFsaXplciogc2VyaWFsaXplcikNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5BZGRDb21wb25lbnRJbXBsKHNlcmlhbGl6ZXIpOw0KCQl9DQoNCgkJLy8gVE9ETzogdGhpcyBpcyBicm9rZW4NCgkJc3RhdGljIHZvaWQgTG9hZENvbXBvbmVudChJU3RhdGVTZXJpYWxpemVyKiBzZXJpYWxpemVyKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLkxvYWRDb21wb25lbnRJbXBsKHNlcmlhbGl6ZXIpOw0KCQl9DQoNCgkJc3RhdGljIGJvb2wgSW5pdGlhbExvYWREb25lKCkNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkubV9Jbml0aWFsTG9hZERvbmU7DQoJCX0NCg0KCQlzdGF0aWMgc3RkOjpzdHJpbmcgR2V0RmlsZVBhdGgoKQ0KCQl7DQoJCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5tX1NldHRpbmdzRmlsZS5zdHJpbmcoKTsNCgkJfQ0KDQoJcHJpdmF0ZToNCgkJc3RhdGljIFNldHRpbmdzJiBHZXRJbnN0YW5jZSgpDQoJCXsNCgkJCXN0YXRpYyBTZXR0aW5ncyBJbnN0YW5jZTsNCgkJCXJldHVybiBJbnN0YW5jZTsNCgkJfQ0KDQoJCXZvaWQgSW5pdGlhbGl6ZUltcGwoRmlsZSBzZXR0aW5nc0ZpbGUpOw0KCQl2b2lkIFRpY2tJbXBsKCk7DQoJCXZvaWQgQWRkQ29tcG9uZW50SW1wbChJU3RhdGVTZXJpYWxpemVyKiBzZXJpYWxpemVyKTsNCgkJdm9pZCBMb2FkQ29tcG9uZW50SW1wbChJU3RhdGVTZXJpYWxpemVyKiBzZXJpYWxpemVyKTsNCgkJdm9pZCBTYXZlQ29tcG9uZW50SW1wbChJU3RhdGVTZXJpYWxpemVyKiBzZXJpYWxpemVyKTsNCgkJdm9pZCBSZXNldCgpOw0KCQlib29sIFNob3VsZFNhdmUoKTsNCgl9Ow0KfQ==
+#pragma once
+#include "core/filemgr/File.hpp"
+
+namespace YimMenu
+{
+	class IStateSerializer;
+
+	class Settings
+	{
+	private:
+		std::filesystem::path m_SettingsFile;
+		std::vector<IStateSerializer*> m_StateSerializers;
+		std::queue<IStateSerializer*> m_LateLoaders;
+		bool m_InitialLoadDone;
+		nlohmann::json m_Json;
+		std::mutex m_Mutex;
+
+	public:
+		Settings();
+
+		static void Initialize(File settingsFile)
+		{
+			GetInstance().InitializeImpl(settingsFile);
+		}
+
+		static void Tick()
+		{
+			GetInstance().TickImpl();
+		}
+
+		static void AddComponent(IStateSerializer* serializer)
+		{
+			GetInstance().AddComponentImpl(serializer);
+		}
+
+		// TODO: this is broken
+		static void LoadComponent(IStateSerializer* serializer)
+		{
+			GetInstance().LoadComponentImpl(serializer);
+		}
+
+		static bool InitialLoadDone()
+		{
+			return GetInstance().m_InitialLoadDone;
+		}
+
+		static std::string GetFilePath()
+		{
+			return GetInstance().m_SettingsFile.string();
+		}
+
+	private:
+		static Settings& GetInstance()
+		{
+			static Settings Instance;
+			return Instance;
+		}
+
+		void InitializeImpl(File settingsFile);
+		void TickImpl();
+		void AddComponentImpl(IStateSerializer* serializer);
+		void LoadComponentImpl(IStateSerializer* serializer);
+		void SaveComponentImpl(IStateSerializer* serializer);
+		void Reset();
+		bool ShouldSave();
+	};
+}

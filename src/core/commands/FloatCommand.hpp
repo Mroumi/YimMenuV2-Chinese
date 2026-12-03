@@ -1,1 +1,25 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiQ29tbWFuZC5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgRmxvYXRDb21tYW5kIDogcHVibGljIENvbW1hbmQNCgl7DQoJcHJvdGVjdGVkOg0KCQl2aXJ0dWFsIHZvaWQgT25DaGFuZ2UoKSB7fTsNCgkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlOw0KCQl2aXJ0dWFsIHZvaWQgU2F2ZVN0YXRlKG5sb2htYW5uOjpqc29uJiB2YWx1ZSkgb3ZlcnJpZGU7DQoJCXZpcnR1YWwgdm9pZCBMb2FkU3RhdGUobmxvaG1hbm46Ompzb24mIHZhbHVlKSBvdmVycmlkZTsNCg0KCQlmbG9hdCBtX1N0YXRlID0gMDsNCgkJc3RkOjpvcHRpb25hbDxmbG9hdD4gbV9NaW47DQoJCXN0ZDo6b3B0aW9uYWw8ZmxvYXQ+IG1fTWF4Ow0KDQoJcHVibGljOg0KCQlGbG9hdENvbW1hbmQoc3RkOjpzdHJpbmcgbmFtZSwgc3RkOjpzdHJpbmcgbGFiZWwsIHN0ZDo6c3RyaW5nIGRlc2NyaXB0aW9uLCBzdGQ6Om9wdGlvbmFsPGZsb2F0PiBtaW4gPSBzdGQ6Om51bGxvcHQsIHN0ZDo6b3B0aW9uYWw8ZmxvYXQ+IG1heCA9IHN0ZDo6bnVsbG9wdCwgZmxvYXQgZGVmX3ZhbCA9IDAuMGYpOw0KCQlmbG9hdCBHZXRTdGF0ZSgpOw0KCQl2b2lkIFNldFN0YXRlKGZsb2F0IHN0YXRlKTsNCgkJc3RkOjpvcHRpb25hbDxmbG9hdD4gR2V0TWluaW11bSgpOw0KCQlzdGQ6Om9wdGlvbmFsPGZsb2F0PiBHZXRNYXhpbXVtKCk7DQoJfTsNCn0=
+#pragma once
+#include "Command.hpp"
+
+namespace YimMenu
+{
+	class FloatCommand : public Command
+	{
+	protected:
+		virtual void OnChange() {};
+		virtual void OnCall() override;
+		virtual void SaveState(nlohmann::json& value) override;
+		virtual void LoadState(nlohmann::json& value) override;
+
+		float m_State = 0;
+		std::optional<float> m_Min;
+		std::optional<float> m_Max;
+
+	public:
+		FloatCommand(std::string name, std::string label, std::string description, std::optional<float> min = std::nullopt, std::optional<float> max = std::nullopt, float def_val = 0.0f);
+		float GetState();
+		void SetState(float state);
+		std::optional<float> GetMinimum();
+		std::optional<float> GetMaximum();
+	};
+}

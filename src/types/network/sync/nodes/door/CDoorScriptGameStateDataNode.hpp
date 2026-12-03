@@ -1,1 +1,16 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCnN0cnVjdCBDRG9vclNjcmlwdEdhbWVTdGF0ZURhdGFOb2RlIDogQ1N5bmNEYXRhTm9kZUluZnJlcXVlbnQNCnsNCnB1YmxpYzoNCgl1aW50MzJfdCBtX0Rvb3JTeXN0ZW1TdGF0ZTsgLy8gMHhDMA0KCWZsb2F0IG1fQXV0b21hdGljRGlzdGFuY2U7ICAvLyAweEM0DQoJZmxvYXQgbV9TbGlkZVJhdGU7ICAgICAgICAgIC8vIDB4QzgNCglib29sIG1fSGFzQnJva2VuRmxhZ3M7ICAgICAgLy8gMHhDQw0KCXVpbnQzMl90IG1fQnJva2VuRmxhZ3M7ICAgICAvLyAweEQwDQoJYm9vbCBtX0hhc0RhbWFnZWRGbGFnczsgICAgIC8vIDB4RDQNCgl1aW50MzJfdCBtX0RhbWFnZWRGbGFnczsgICAgLy8gMHhEOA0KCWJvb2wgbV9Ib2xkT3BlbjsgICAgICAgICAgICAvLyAweERDDQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ0Rvb3JTY3JpcHRHYW1lU3RhdGVEYXRhTm9kZSkgPT0gMHhFMCk7
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+struct CDoorScriptGameStateDataNode : CSyncDataNodeInfrequent
+{
+public:
+	uint32_t m_DoorSystemState; // 0xC0
+	float m_AutomaticDistance;  // 0xC4
+	float m_SlideRate;          // 0xC8
+	bool m_HasBrokenFlags;      // 0xCC
+	uint32_t m_BrokenFlags;     // 0xD0
+	bool m_HasDamagedFlags;     // 0xD4
+	uint32_t m_DamagedFlags;    // 0xD8
+	bool m_HoldOpen;            // 0xDC
+};
+static_assert(sizeof(CDoorScriptGameStateDataNode) == 0xE0);

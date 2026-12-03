@@ -1,1 +1,9 @@
-I2luY2x1ZGUgImNvbW1vbi5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJc3RkOjphdG9taWM8Ym9vbD4gZ19SdW5uaW5ne3RydWV9Ow0KCUhJTlNUQU5DRSBnX0RsbEluc3RhbmNle251bGxwdHJ9Ow0KCUhBTkRMRSBnX01haW5UaHJlYWR7SU5WQUxJRF9IQU5ETEVfVkFMVUV9Ow0KCURXT1JEIGdfTWFpblRocmVhZElkID0gLTE7DQp9
+#include "common.hpp"
+
+namespace YimMenu
+{
+	std::atomic<bool> g_Running{true};
+	HINSTANCE g_DllInstance{nullptr};
+	HANDLE g_MainThread{INVALID_HANDLE_VALUE};
+	DWORD g_MainThreadId = -1;
+}

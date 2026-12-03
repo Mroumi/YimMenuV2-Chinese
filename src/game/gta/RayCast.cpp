@@ -1,1 +1,66 @@
-I2luY2x1ZGUgIlJheUNhc3QuaHBwIg0KI2luY2x1ZGUgImdhbWUvZ3RhL05hdGl2ZXMuaHBwIg0KI2luY2x1ZGUgImNvcmUvdXRpbC9NYXRoLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglSYXlDYXN0OjpSYXlDYXN0KEVudGl0eSogZW50aXR5LCBWZWN0b3IzKiBjb29yZHMpIDoNCgkgICAgbV9FbnRpdHkoZW50aXR5KSwNCgkgICAgbV9Db29yZHMoY29vcmRzKQ0KCXsNCgl9DQoNCglSYXlDYXN0OjpSYXlDYXN0KEVudGl0eSogZW50aXR5KSA6DQoJICAgIG1fRW50aXR5KGVudGl0eSksDQoJICAgIG1fQ29vcmRzKCkNCgl7DQoJfQ0KDQoJUmF5Q2FzdDo6UmF5Q2FzdChWZWN0b3IzKiBjb29yZHMpIDoNCgkgICAgbV9FbnRpdHkobnVsbHB0ciksDQoJICAgIG1fQ29vcmRzKGNvb3JkcykNCgl7DQoJfQ0KDQoJYm9vbCBSYXlDYXN0OjpDYXN0KCkNCgl7DQoJCVZlY3RvcjMgY2FtQ29vcmRzID0gQ0FNRVJBOjpHRVRfR0FNRVBMQVlfQ0FNX0NPT1JEKCk7DQoJCVZlY3RvcjMgcm90ID0gQ0FNRVJBOjpHRVRfR0FNRVBMQVlfQ0FNX1JPVCgyKTsNCgkJVmVjdG9yMyBkaXIgPSBNYXRoOjpSb3RhdGlvblRvRGlyZWN0aW9uKHJvdCk7DQoJCVZlY3RvcjMgZmFyQ29vcmRzOw0KDQoJCWZhckNvb3Jkcy54ID0gY2FtQ29vcmRzLnggKyBkaXIueCAqIDEwMDA7DQoJCWZhckNvb3Jkcy55ID0gY2FtQ29vcmRzLnkgKyBkaXIueSAqIDEwMDA7DQoJCWZhckNvb3Jkcy56ID0gY2FtQ29vcmRzLnogKyBkaXIueiAqIDEwMDA7DQoNCgkJaW50IHNoYXBlVGVzdEhhbmRsZSA9IFNIQVBFVEVTVDo6U1RBUlRfRVhQRU5TSVZFX1NZTkNIUk9OT1VTX1NIQVBFX1RFU1RfTE9TX1BST0JFKGNhbUNvb3Jkcy54LA0KCQkgICAgY2FtQ29vcmRzLnksDQoJCSAgICBjYW1Db29yZHMueiwNCgkJICAgIGZhckNvb3Jkcy54LA0KCQkgICAgZmFyQ29vcmRzLnksDQoJCSAgICBmYXJDb29yZHMueiwNCgkJICAgIC0xLA0KCQkgICAgMCwNCgkJICAgIDcpOw0KDQoJCUJPT0wgaGl0Ow0KCQlWZWN0b3IzIGVuZENvb3JkczsNCgkJVmVjdG9yMyBzdXJmYWNlTm9ybWFsOw0KCQlpbnQgZW50aXR5SGl0Ow0KDQoJCWludCB0ZXN0UmVzdWx0ID0gU0hBUEVURVNUOjpHRVRfU0hBUEVfVEVTVF9SRVNVTFQoc2hhcGVUZXN0SGFuZGxlLCAmaGl0LCAmZW5kQ29vcmRzLCAmc3VyZmFjZU5vcm1hbCwgJmVudGl0eUhpdCk7DQoNCgkJaWYgKHRlc3RSZXN1bHQgPT0gMiAmJiBoaXQgPT0gVFJVRSkNCgkJew0KCQkJaWYgKG1fRW50aXR5KQ0KCQkJCSptX0VudGl0eSA9IEVudGl0eShlbnRpdHlIaXQpOw0KDQoJCQlpZiAobV9Db29yZHMpDQoJCQkJKm1fQ29vcmRzID0gZW5kQ29vcmRzOw0KDQoJCQlyZXR1cm4gdHJ1ZTsNCgkJfQ0KDQoJCXJldHVybiBmYWxzZTsNCgl9DQp9
+#include "RayCast.hpp"
+#include "game/gta/Natives.hpp"
+#include "core/util/Math.hpp"
+
+namespace YimMenu
+{
+	RayCast::RayCast(Entity* entity, Vector3* coords) :
+	    m_Entity(entity),
+	    m_Coords(coords)
+	{
+	}
+
+	RayCast::RayCast(Entity* entity) :
+	    m_Entity(entity),
+	    m_Coords()
+	{
+	}
+
+	RayCast::RayCast(Vector3* coords) :
+	    m_Entity(nullptr),
+	    m_Coords(coords)
+	{
+	}
+
+	bool RayCast::Cast()
+	{
+		Vector3 camCoords = CAMERA::GET_GAMEPLAY_CAM_COORD();
+		Vector3 rot = CAMERA::GET_GAMEPLAY_CAM_ROT(2);
+		Vector3 dir = Math::RotationToDirection(rot);
+		Vector3 farCoords;
+
+		farCoords.x = camCoords.x + dir.x * 1000;
+		farCoords.y = camCoords.y + dir.y * 1000;
+		farCoords.z = camCoords.z + dir.z * 1000;
+
+		int shapeTestHandle = SHAPETEST::START_EXPENSIVE_SYNCHRONOUS_SHAPE_TEST_LOS_PROBE(camCoords.x,
+		    camCoords.y,
+		    camCoords.z,
+		    farCoords.x,
+		    farCoords.y,
+		    farCoords.z,
+		    -1,
+		    0,
+		    7);
+
+		BOOL hit;
+		Vector3 endCoords;
+		Vector3 surfaceNormal;
+		int entityHit;
+
+		int testResult = SHAPETEST::GET_SHAPE_TEST_RESULT(shapeTestHandle, &hit, &endCoords, &surfaceNormal, &entityHit);
+
+		if (testResult == 2 && hit == TRUE)
+		{
+			if (m_Entity)
+				*m_Entity = Entity(entityHit);
+
+			if (m_Coords)
+				*m_Coords = endCoords;
+
+			return true;
+		}
+
+		return false;
+	}
+}

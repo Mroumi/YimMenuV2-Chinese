@@ -1,1 +1,31 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgR29kbW9kZSA6IHB1YmxpYyBMb29wZWRDb21tYW5kCgl7CgkJdXNpbmcgTG9vcGVkQ29tbWFuZDo6TG9vcGVkQ29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uVGljaygpIG92ZXJyaWRlCgkJewoJCQlpZiAoIVNlbGY6OkdldFBlZCgpKQoJCQkJcmV0dXJuOwoKCQkJaWYgKFNlbGY6OkdldFBlZCgpLklzRGVhZCgpKQoJCQkJU2VsZjo6R2V0UGVkKCkuU2V0SW52aW5jaWJsZShmYWxzZSk7CgkJCWVsc2UKCQkJCVNlbGY6OkdldFBlZCgpLlNldEludmluY2libGUodHJ1ZSk7CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25EaXNhYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCWlmICghU2VsZjo6R2V0UGVkKCkpCgkJCQlyZXR1cm47CgoJCQlTZWxmOjpHZXRQZWQoKS5TZXRJbnZpbmNpYmxlKGZhbHNlKTsKCQl9Cgl9OwoKCXN0YXRpYyBHb2Rtb2RlIF9Hb2Rtb2RleyJnb2Rtb2RlIiwgIuaXoOaVjCIsICLlhY3nlqvmiYDmnInlj5fliLDnmoTkvKTlrrMifTsKfQ==
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu::Features
+{
+	class Godmode : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			if (!Self::GetPed())
+				return;
+
+			if (Self::GetPed().IsDead())
+				Self::GetPed().SetInvincible(false);
+			else
+				Self::GetPed().SetInvincible(true);
+		}
+
+		virtual void OnDisable() override
+		{
+			if (!Self::GetPed())
+				return;
+
+			Self::GetPed().SetInvincible(false);
+		}
+	};
+
+	static Godmode _Godmode{"godmode", "无敌", "免疫所有受到的伤害"};
+}

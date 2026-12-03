@@ -1,1 +1,24 @@
-I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiDQojaW5jbHVkZSAiZ2FtZS9ndGEvUG9vbHMuaHBwIg0KI2luY2x1ZGUgImdhbWUvYmFja2VuZC9TZWxmLmhwcCINCiNpbmNsdWRlIDxnYW1lL2d0YS9OYXRpdmVzLmhwcD4NCg0KbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzDQp7DQoJY2xhc3MgSW5maW5pdGVCb3VuZGFyeSA6IHB1YmxpYyBMb29wZWRDb21tYW5kDQoJew0KCQl1c2luZyBMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kOw0KCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgb3ZlcnJpZGUNCgkJew0KCQkJUExBWUVSOjpFWFRFTkRfV09STERfQk9VTkRBUllfRk9SX1BMQVlFUigtMWU1LCAtMWU1LCAtMWU1KTsNCgkJCVBMQVlFUjo6RVhURU5EX1dPUkxEX0JPVU5EQVJZX0ZPUl9QTEFZRVIoMWU1LCAxZTUsIDFlNSk7DQoJCX0NCgkJdmlydHVhbCB2b2lkIE9uRGlzYWJsZSgpIG92ZXJyaWRlDQoJCQl7DQoJCQlQTEFZRVI6OlJFU0VUX1dPUkxEX0JPVU5EQVJZX0ZPUl9QTEFZRVIoKTsNCgkJICAgIH0NCgl9Ow0KDQoJc3RhdGljIEluZmluaXRlQm91bmRhcnkgSW5maW5pdGVidW5kYXJ5eyJpbmZpbml0ZWJvdW5kYXJ5IiwgIkluZmluaXRlIEJvdW5kYXJ5IiwgIllvdSB3b24ndCBkaWUgYmVjYXVzZSBvZiBib3JkZXIgcmVzdHJpY3Rpb25zLiJ9Ow0KDQp9
+#include "core/commands/LoopedCommand.hpp"
+#include "game/gta/Pools.hpp"
+#include "game/backend/Self.hpp"
+#include <game/gta/Natives.hpp>
+
+namespace YimMenu::Features
+{
+	class InfiniteBoundary : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+		virtual void OnTick() override
+		{
+			PLAYER::EXTEND_WORLD_BOUNDARY_FOR_PLAYER(-1e5, -1e5, -1e5);
+			PLAYER::EXTEND_WORLD_BOUNDARY_FOR_PLAYER(1e5, 1e5, 1e5);
+		}
+		virtual void OnDisable() override
+			{
+			PLAYER::RESET_WORLD_BOUNDARY_FOR_PLAYER();
+		    }
+	};
+
+	static InfiniteBoundary Infinitebundary{"infiniteboundary", "Infinite Boundary", "You won't die because of border restrictions."};
+
+}

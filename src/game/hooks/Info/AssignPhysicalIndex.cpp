@@ -1,1 +1,46 @@
-77u/I2luY2x1ZGUgImNvcmUvaG9va2luZy9EZXRvdXJIb29rLmhwcCIKI2luY2x1ZGUgImdhbWUvaG9va3MvSG9va3MuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1BsYXllcnMuaHBwIgojaW5jbHVkZSAidHlwZXMvbmV0d29yay9DTmV0R2FtZVBsYXllci5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0Jvb2xDb21tYW5kLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL05hdGl2ZXMuaHBwIgojaW5jbHVkZSAiY29yZS9iYWNrZW5kL0ZpYmVyUG9vbC5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJc3RhdGljIEJvb2xDb21tYW5kIF9Ob3RpZnlPblBsYXllckpvaW57CgkgICAgIm5vdGlmeW9ucGxheWVyam9pbiIsICLnjqnlrrbliqDlhaXmj5DphpIiLCAi5b2T5pyJ546p5a625Yqg5YWl5pe25Zyo5Zyw5Zu+5LiK5pa55o+Q6YaS5L2gIiwKCSAgICB0cnVlfTsKfQoKbmFtZXNwYWNlIFlpbU1lbnU6Okhvb2tzCnsKCXZvaWQgSW5mbzo6QXNzaWduUGh5c2ljYWxJbmRleChDTmV0d29ya1BsYXllck1nciogbWdyLCBDTmV0R2FtZVBsYXllciogcGxheWVyLCBzdGQ6OnVpbnQ4X3QgaW5kZXgpCgl7CgkJaWYgKCFnX1J1bm5pbmcpCgkJCXJldHVybiBCYXNlSG9vazo6R2V0PEluZm86OkFzc2lnblBoeXNpY2FsSW5kZXgsIERldG91ckhvb2s8ZGVjbHR5cGUoJkluZm86OkFzc2lnblBoeXNpY2FsSW5kZXgpPj4oKS0+T3JpZ2luYWwoKShtZ3IsIHBsYXllciwgaW5kZXgpOwoKCQlpZiAoaW5kZXggIT0gMjU1KQoJCXsKCQkJaWYgKHBsYXllci0+bV9QbGF5ZXJJbmRleCAhPSAyNTUpCgkJCQlMT0dGKFdBUk5JTkcsICJQbGF5ZXIge30gY2hhbmdlZCB0aGVpciBwbGF5ZXIgaW5kZXggZnJvbSB7fSB0byB7fSIsIHBsYXllci0+R2V0TmFtZSgpLCBwbGF5ZXItPm1fUGxheWVySW5kZXgsIGluZGV4KTsKCQkJQmFzZUhvb2s6OkdldDxJbmZvOjpBc3NpZ25QaHlzaWNhbEluZGV4LCBEZXRvdXJIb29rPGRlY2x0eXBlKCZJbmZvOjpBc3NpZ25QaHlzaWNhbEluZGV4KT4+KCktPk9yaWdpbmFsKCkobWdyLCBwbGF5ZXIsIGluZGV4KTsKCQkJUGxheWVyczo6T25QbGF5ZXJKb2luKHBsYXllcik7CgkJCWlmIChGZWF0dXJlczo6X05vdGlmeU9uUGxheWVySm9pbi5HZXRTdGF0ZSgpICYmICFwbGF5ZXItPklzTG9jYWwoKSkKCQkJewoJCQkJc3RkOjpzdHJpbmcgbmFtZSA9IHBsYXllci0+R2V0TmFtZSgpOwoJCQkJRmliZXJQb29sOjpQdXNoKFtuYW1lXSB7CgkJCQkJSFVEOjpTRVRfVEVYVF9PVVRMSU5FKCk7CgkJCQkJSFVEOjpCRUdJTl9URVhUX0NPTU1BTkRfVEhFRkVFRF9QT1NUKCJTVFJJTkciKTsKCQkJCQlIVUQ6OkFERF9URVhUX0NPTVBPTkVOVF9TVUJTVFJJTkdfUExBWUVSX05BTUUoc3RkOjpmb3JtYXQoIjxDPnt9PC9DPiBqb2luZWQuIiwgbmFtZSkuZGF0YSgpKTsKCQkJCQlIVUQ6OkVORF9URVhUX0NPTU1BTkRfVEhFRkVFRF9QT1NUX1RJQ0tFUihmYWxzZSwgZmFsc2UpOwoJCQkJfSk7CgkJCX0KCQl9CgkJZWxzZQoJCXsKCQkJUGxheWVyczo6T25QbGF5ZXJMZWF2ZShwbGF5ZXIpOwoJCQlCYXNlSG9vazo6R2V0PEluZm86OkFzc2lnblBoeXNpY2FsSW5kZXgsIERldG91ckhvb2s8ZGVjbHR5cGUoJkluZm86OkFzc2lnblBoeXNpY2FsSW5kZXgpPj4oKS0+T3JpZ2luYWwoKShtZ3IsIHBsYXllciwgaW5kZXgpOwoJCX0KCX0KfQ==
+﻿#include "core/hooking/DetourHook.hpp"
+#include "game/hooks/Hooks.hpp"
+#include "game/backend/Players.hpp"
+#include "types/network/CNetGamePlayer.hpp"
+#include "core/commands/BoolCommand.hpp"
+#include "game/gta/Natives.hpp"
+#include "core/backend/FiberPool.hpp"
+
+namespace YimMenu::Features
+{
+	static BoolCommand _NotifyOnPlayerJoin{
+	    "notifyonplayerjoin", "玩家加入提醒", "当有玩家加入时在地图上方提醒你",
+	    true};
+}
+
+namespace YimMenu::Hooks
+{
+	void Info::AssignPhysicalIndex(CNetworkPlayerMgr* mgr, CNetGamePlayer* player, std::uint8_t index)
+	{
+		if (!g_Running)
+			return BaseHook::Get<Info::AssignPhysicalIndex, DetourHook<decltype(&Info::AssignPhysicalIndex)>>()->Original()(mgr, player, index);
+
+		if (index != 255)
+		{
+			if (player->m_PlayerIndex != 255)
+				LOGF(WARNING, "Player {} changed their player index from {} to {}", player->GetName(), player->m_PlayerIndex, index);
+			BaseHook::Get<Info::AssignPhysicalIndex, DetourHook<decltype(&Info::AssignPhysicalIndex)>>()->Original()(mgr, player, index);
+			Players::OnPlayerJoin(player);
+			if (Features::_NotifyOnPlayerJoin.GetState() && !player->IsLocal())
+			{
+				std::string name = player->GetName();
+				FiberPool::Push([name] {
+					HUD::SET_TEXT_OUTLINE();
+					HUD::BEGIN_TEXT_COMMAND_THEFEED_POST("STRING");
+					HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(std::format("<C>{}</C> joined.", name).data());
+					HUD::END_TEXT_COMMAND_THEFEED_POST_TICKER(false, false);
+				});
+			}
+		}
+		else
+		{
+			Players::OnPlayerLeave(player);
+			BaseHook::Get<Info::AssignPhysicalIndex, DetourHook<decltype(&Info::AssignPhysicalIndex)>>()->Original()(mgr, player, index);
+		}
+	}
+}

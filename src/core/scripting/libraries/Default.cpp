@@ -1,1 +1,70 @@
-I2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YUxpYnJhcnkuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVNjcmlwdC5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhUmVxdWlyZS5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51OjpMdWENCnsNCgljbGFzcyBEZWZhdWx0IDogTHVhTGlicmFyeQ0KCXsNCgkJdXNpbmcgTHVhTGlicmFyeTo6THVhTGlicmFyeTsNCg0KCQlzdGF0aWMgaW50IFVuc3VwcG9ydGVkT3NGdW5jdGlvbihsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlyZXR1cm4gbHVhTF9lcnJvcihzdGF0ZSwgIm9zLiVzIGlzIG5vdCBzdXBwb3J0ZWQiLCBsdWFfdG9zdHJpbmcoc3RhdGUsIGx1YV91cHZhbHVlaW5kZXgoMSkpKTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgT3NGaWxlT3BlcmF0aW9uKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCXJldHVybiBsdWFMX2Vycm9yKHN0YXRlLCAib3MuJXM6IHVzZSBGaWxlTWdyIGZvciBmaWxlIG9wZXJhdGlvbnMiLCBsdWFfdG9zdHJpbmcoc3RhdGUsIGx1YV91cHZhbHVlaW5kZXgoMSkpKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIFNhbmRib3hPcyhsdWFfU3RhdGUqIHN0YXRlKQ0KCQl7DQoJCQlsdWFfZ2V0Z2xvYmFsKHN0YXRlLCBMVUFfT1NMSUJOQU1FKTsNCgkJCWZvciAoY29uc3QgYXV0byBuYW1lIDogc3RkOjp0b19hcnJheSh7ImV4ZWN1dGUiLCAiZXhpdCIsICJnZXRlbnYiLCAic2V0bG9jYWxlIiwgInRtcG5hbWUifSkpDQoJCQl7DQoJCQkJbHVhX3B1c2hzdHJpbmcoc3RhdGUsIG5hbWUpOw0KCQkJCWx1YV9wdXNoY2Nsb3N1cmUoc3RhdGUsIFVuc3VwcG9ydGVkT3NGdW5jdGlvbiwgMSk7DQoJCQkJbHVhX3NldGZpZWxkKHN0YXRlLCAtMiwgbmFtZSk7DQoJCQl9DQoJCQlmb3IgKGNvbnN0IGF1dG8gbmFtZSA6IHN0ZDo6dG9fYXJyYXkoeyJyZW5hbWUiLCAicmVtb3ZlIn0pKQ0KCQkJew0KCQkJCWx1YV9wdXNoc3RyaW5nKHN0YXRlLCBuYW1lKTsNCgkJCQlsdWFfcHVzaGNjbG9zdXJlKHN0YXRlLCBPc0ZpbGVPcGVyYXRpb24sIDEpOw0KCQkJCWx1YV9zZXRmaWVsZChzdGF0ZSwgLTIsIG5hbWUpOw0KCQkJfQ0KDQoJCQlsdWFfZ2V0Z2xvYmFsKHN0YXRlLCBMVUFfTE9BRExJQk5BTUUpOw0KCQkJbHVhX2dldGZpZWxkKHN0YXRlLCAtMSwgImxvYWRlZCIpOw0KCQkJbHVhX3B1c2h2YWx1ZShzdGF0ZSwgLTMpOw0KCQkJbHVhX3NldGZpZWxkKHN0YXRlLCAtMiwgTFVBX09TTElCTkFNRSk7DQoJCQlsdWFfcG9wKHN0YXRlLCAzKTsNCgkJfQ0KDQoJCXZpcnR1YWwgdm9pZCBSZWdpc3RlcihsdWFfU3RhdGUqIHN0YXRlKSBvdmVycmlkZQ0KCQl7DQoJCQkvLyBlbnN1cmUgdGhhdCBvbmx5IHNhZmUgbGlicmFyaWVzIGFyZSBsb2FkZWQNCgkJCXN0YXRpYyBjb25zdGV4cHIgYXV0byBsaWJyYXJpZXMgPSBzdGQ6OnRvX2FycmF5PGx1YUxfUmVnPih7DQoJCQkgICAgeyIiLCBsdWFvcGVuX2Jhc2V9LA0KCQkJICAgIHtMVUFfTE9BRExJQk5BTUUsIGx1YW9wZW5fcGFja2FnZX0sDQoJCQkgICAge0xVQV9UQUJMSUJOQU1FLCBsdWFvcGVuX3RhYmxlfSwNCgkJCSAgICB7TFVBX1NUUkxJQk5BTUUsIGx1YW9wZW5fc3RyaW5nfSwNCgkJCSAgICB7TFVBX01BVEhMSUJOQU1FLCBsdWFvcGVuX21hdGh9LA0KCQkJICAgIHtMVUFfT1NMSUJOQU1FLCBsdWFvcGVuX29zfSwNCgkJCSAgICB7TFVBX0RCTElCTkFNRSwgbHVhb3Blbl9kZWJ1Z30sDQoJCQkgICAge0xVQV9CSVRMSUJOQU1FLCBsdWFvcGVuX2JpdH0sDQoJCQkgICAge0xVQV9KSVRMSUJOQU1FLCBsdWFvcGVuX2ppdH0sDQoJCQl9KTsNCgkJCWZvciAoY29uc3QgYXV0byYgbGlicmFyeSA6IGxpYnJhcmllcykNCgkJCXsNCgkJCQlsdWFfcHVzaGNmdW5jdGlvbihzdGF0ZSwgbGlicmFyeS5mdW5jKTsNCgkJCQlsdWFfcHVzaHN0cmluZyhzdGF0ZSwgbGlicmFyeS5uYW1lKTsNCgkJCQlsdWFfY2FsbChzdGF0ZSwgMSwgMCk7DQoJCQl9DQoJCQlSZWdpc3RlclJlcXVpcmUoc3RhdGUpOw0KCQkJU2FuZGJveE9zKHN0YXRlKTsNCgkJfQ0KCX07DQoNCglEZWZhdWx0IF9EZWZhdWx0Ow0KfQ0K
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaRequire.hpp"
+
+namespace YimMenu::Lua
+{
+	class Default : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+
+		static int UnsupportedOsFunction(lua_State* state)
+		{
+			return luaL_error(state, "os.%s is not supported", lua_tostring(state, lua_upvalueindex(1)));
+		}
+
+		static int OsFileOperation(lua_State* state)
+		{
+			return luaL_error(state, "os.%s: use FileMgr for file operations", lua_tostring(state, lua_upvalueindex(1)));
+		}
+
+		static void SandboxOs(lua_State* state)
+		{
+			lua_getglobal(state, LUA_OSLIBNAME);
+			for (const auto name : std::to_array({"execute", "exit", "getenv", "setlocale", "tmpname"}))
+			{
+				lua_pushstring(state, name);
+				lua_pushcclosure(state, UnsupportedOsFunction, 1);
+				lua_setfield(state, -2, name);
+			}
+			for (const auto name : std::to_array({"rename", "remove"}))
+			{
+				lua_pushstring(state, name);
+				lua_pushcclosure(state, OsFileOperation, 1);
+				lua_setfield(state, -2, name);
+			}
+
+			lua_getglobal(state, LUA_LOADLIBNAME);
+			lua_getfield(state, -1, "loaded");
+			lua_pushvalue(state, -3);
+			lua_setfield(state, -2, LUA_OSLIBNAME);
+			lua_pop(state, 3);
+		}
+
+		virtual void Register(lua_State* state) override
+		{
+			// ensure that only safe libraries are loaded
+			static constexpr auto libraries = std::to_array<luaL_Reg>({
+			    {"", luaopen_base},
+			    {LUA_LOADLIBNAME, luaopen_package},
+			    {LUA_TABLIBNAME, luaopen_table},
+			    {LUA_STRLIBNAME, luaopen_string},
+			    {LUA_MATHLIBNAME, luaopen_math},
+			    {LUA_OSLIBNAME, luaopen_os},
+			    {LUA_DBLIBNAME, luaopen_debug},
+			    {LUA_BITLIBNAME, luaopen_bit},
+			    {LUA_JITLIBNAME, luaopen_jit},
+			});
+			for (const auto& library : libraries)
+			{
+				lua_pushcfunction(state, library.func);
+				lua_pushstring(state, library.name);
+				lua_call(state, 1, 0);
+			}
+			RegisterRequire(state);
+			SandboxOs(state);
+		}
+	};
+
+	Default _Default;
+}

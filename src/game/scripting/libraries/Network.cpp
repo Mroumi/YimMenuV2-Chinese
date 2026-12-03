@@ -1,1 +1,135 @@
-I2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YUxpYnJhcnkuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVNjcmlwdC5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhVXRpbHMuaHBwIg0KI2luY2x1ZGUgImNvcmUvYmFja2VuZC9GaWJlclBvb2wuaHBwIg0KI2luY2x1ZGUgImdhbWUvYmFja2VuZC9TZWxmLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9OZXR3b3JrLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRzLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okx1YQ0Kew0KCWNsYXNzIEx1YU5ldHdvcmsgOiBMdWFMaWJyYXJ5DQoJew0KCQl1c2luZyBMdWFMaWJyYXJ5OjpMdWFMaWJyYXJ5Ow0KDQoJCS8vIHRyaWdnZXJfc2NyaXB0X2V2ZW50KDIwMDAsIC0xLCAiaWYiLCAyLCAyLjUpDQoJCXN0YXRpYyBpbnQgVHJpZ2dlclNjcmlwdEV2ZW50KGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8gaGFzaCA9IEdldEhhc2hBcmd1bWVudChzdGF0ZSwgMSk7DQoJCQlpbnQgYml0cyA9IGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCAyKTsNCgkJCXNpemVfdCBwYXJhbV9sZW5ndGg7DQoJCQlhdXRvIHBhcmFtX3N0ciA9IENoZWNrU3RyaW5nU2FmZShzdGF0ZSwgMywgJnBhcmFtX2xlbmd0aCk7DQoJCQlpbnQ2NF90IHRzZV9hcmdzWzQwXTsNCgkJCXRzZV9hcmdzWzBdID0gaGFzaDsNCgkJCXRzZV9hcmdzWzFdID0gU2VsZjo6R2V0UGxheWVyKCkuR2V0SWQoKTsNCgkJCXRzZV9hcmdzWzJdID0gYml0czsNCg0KCQkJaWYgKHBhcmFtX2xlbmd0aCA+PSAzNykNCgkJCQlsdWFMX2Vycm9yKHN0YXRlLCAidG9vIG1hbnkgYXJndW1lbnRzIik7DQoNCgkJCWZvciAoaW50IGkgPSAwOyBpIDwgcGFyYW1fbGVuZ3RoOyBpKyspDQoJCQl7DQoJCQkJc3dpdGNoIChwYXJhbV9zdHJbaV0pDQoJCQkJew0KCQkJCWNhc2UgJ2knOiAvLyBpbnRlZ2VyDQoJCQkJew0KCQkJCQlpbnQgYXNfaW50ID0gbHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDQgKyBpKTsNCgkJCQkJdHNlX2FyZ3NbMyArIGldID0gKihpbnQ2NF90KikmYXNfaW50Ow0KCQkJCQlicmVhazsNCgkJCQl9DQoJCQkJY2FzZSAnZic6IC8vIGZsb2F0DQoJCQkJew0KCQkJCQlmbG9hdCBhc19mbG9hdCA9IGx1YUxfY2hlY2tudW1iZXIoc3RhdGUsIDQgKyBpKTsgDQoJCQkJCXRzZV9hcmdzWzMgKyBpXSA9ICooaW50NjRfdCopJmFzX2Zsb2F0Ow0KCQkJCQlicmVhazsNCgkJCQl9DQoJCQkJY2FzZSAnbCc6IC8vIGxvbmcNCgkJCQl7DQoJCQkJCXRzZV9hcmdzWzMgKyBpXSA9IGx1YUxfY2hlY2tpbnRlZ2VyKHN0YXRlLCA0ICsgaSk7DQoJCQkJCWJyZWFrOw0KCQkJCX0NCgkJCQljYXNlICdoJzogLy8gaGFzaA0KCQkJCXsNCgkJCQkJc3RkOjp1aW50MzJfdCBhc191aW50ID0gR2V0SGFzaEFyZ3VtZW50KHN0YXRlLCA0ICsgaSk7DQoJCQkJCXRzZV9hcmdzWzMgKyBpXSA9ICooaW50NjRfdCopJmFzX3VpbnQ7DQoJCQkJCWJyZWFrOw0KCQkJCX0NCgkJCQlkZWZhdWx0Og0KCQkJCXsNCgkJCQkJbHVhTF9lcnJvcihzdGF0ZSwgInVua25vd24gZm9ybWF0IHNwZWNpZmllcjogJyVjJyIsIHBhcmFtX3N0cltpXSk7DQoJCQkJfQ0KCQkJCS8vIFRPRE86IGFkZCB0ZXh0IGxhYmVsIHN0dWZmIA0KCQkJCX0NCgkJCX0NCg0KCQkJU0NSSVBUOjpfU0VORF9UVV9TQ1JJUFRfRVZFTlRfTkVXKDEsIHRzZV9hcmdzLCAzICsgcGFyYW1fbGVuZ3RoLCBiaXRzLCBoYXNoKTsNCgkJCXJldHVybiAwOw0KCQl9DQoNCgkJc3RhdGljIGludCBGb3JjZVNjcmlwdEhvc3QobHVhX1N0YXRlKiBzdGF0ZSkNCiAgICAgICAgew0KICAgICAgICAgICAgYXV0byBzY3JpcHRfaGFzaCA9IEdldEhhc2hBcmd1bWVudChzdGF0ZSwgMSk7DQoNCiAgICAgICAgICAgIGF1dG8gdGhyZWFkID0gWWltTWVudTo6U2NyaXB0czo6RmluZFNjcmlwdFRocmVhZChzY3JpcHRfaGFzaCk7DQogICAgICAgICAgICBpZiAoIXRocmVhZCkNCiAgICAgICAgICAgICAgICByZXR1cm4gMDsNCg0KICAgICAgICAgICAgWWltTWVudTo6U2NyaXB0czo6Rm9yY2VTY3JpcHRIb3N0KHRocmVhZCk7DQoNCgkJCXJldHVybiAwOw0KICAgICAgICB9DQoNCgkJc3RhdGljIGludCBGb3JjZVNjcmlwdE9uUGxheWVyKGx1YV9TdGF0ZSogc3RhdGUpDQoJCXsNCgkJCWF1dG8gc2NyaXB0X2hhc2ggPSBHZXRIYXNoQXJndW1lbnQoc3RhdGUsIDEpOw0KCQkJYXV0byBiaXRzID0gbHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDIpOw0KDQoJCQlZaW1NZW51OjpTY3JpcHRzOjpGb3JjZVNjcmlwdE9uUGxheWVyKHNjcmlwdF9oYXNoLCBiaXRzKTsNCg0KCQkJcmV0dXJuIDA7DQoJCX0NCg0KCQlzdGF0aWMgaW50IElzU2Vzc2lvblN0YXJ0ZWQobHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJbHVhX3B1c2hib29sZWFuKHN0YXRlLCAqUG9pbnRlcnMuSXNTZXNzaW9uU3RhcnRlZCk7DQoJCQlyZXR1cm4gMTsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgSm9pblNlc3Npb24obHVhX1N0YXRlKiBzdGF0ZSkNCgkJew0KCQkJYXV0byBzZXNzaW9uX3R5cGUgPSAoTmV0d29yazo6Sm9pblR5cGUpbHVhTF9jaGVja2ludGVnZXIoc3RhdGUsIDEpOw0KDQoJCQlOZXR3b3JrOjpMYXVuY2hKb2luVHlwZShzZXNzaW9uX3R5cGUpOw0KCQkJDQoJCQlyZXR1cm4gMDsNCgkJfQ0KDQoJCXZpcnR1YWwgdm9pZCBSZWdpc3RlcihsdWFfU3RhdGUqIHN0YXRlKSBvdmVycmlkZQ0KCQl7DQoJCQlsdWFfbmV3dGFibGUoc3RhdGUpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFRyaWdnZXJTY3JpcHRFdmVudCwgInRyaWdnZXJfc2NyaXB0X2V2ZW50Iik7DQoJCQlTZXRGdW5jdGlvbihzdGF0ZSwgRm9yY2VTY3JpcHRIb3N0LCAiZm9yY2Vfc2NyaXB0X2hvc3QiKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBGb3JjZVNjcmlwdE9uUGxheWVyLCAiZm9yY2Vfc2NyaXB0X29uX3BsYXllciIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIElzU2Vzc2lvblN0YXJ0ZWQsICJpc19zZXNzaW9uX3N0YXJ0ZWQiKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBKb2luU2Vzc2lvbiwgImpvaW5fc2Vzc2lvbiIpOw0KCQkJbHVhX3NldGdsb2JhbChzdGF0ZSwgIm5ldHdvcmsiKTsNCg0KCQkJc3RhdGljIGNvbnN0ZXhwciBhdXRvIHNlc3Npb25fdHlwZXMgPSBzdGQ6OnRvX2FycmF5PEVudW1FbnRyeT4oew0KCQkJCXsicHVibGljIiwgc3RhdGljX2Nhc3Q8aW50PihOZXR3b3JrOjpKb2luVHlwZTo6Sk9JTl9QVUJMSUMpfSwNCgkJCQl7InNvbG9fcHVibGljIiwgc3RhdGljX2Nhc3Q8aW50PihOZXR3b3JrOjpKb2luVHlwZTo6TkVXX1BVQkxJQyl9LA0KCQkJCXsic2N0diIsIHN0YXRpY19jYXN0PGludD4oTmV0d29yazo6Sm9pblR5cGU6OlNDX1RWKX0sDQoJCQkJeyJjcmV3Iiwgc3RhdGljX2Nhc3Q8aW50PihOZXR3b3JrOjpKb2luVHlwZTo6Q1JFVyl9LA0KCQkJCXsiam9pbl9jcmV3Iiwgc3RhdGljX2Nhc3Q8aW50PihOZXR3b3JrOjpKb2luVHlwZTo6Sk9JTl9DUkVXKX0sDQoJCQkJeyJjbG9zZWRfY3JldyIsIHN0YXRpY19jYXN0PGludD4oTmV0d29yazo6Sm9pblR5cGU6OkNMT1NFRF9DUkVXKX0sDQoJCQkJeyJjbG9zZWRfZnJpZW5kIiwgc3RhdGljX2Nhc3Q8aW50PihOZXR3b3JrOjpKb2luVHlwZTo6Q0xPU0VEX0ZSSUVORFMpfSwNCgkJCQl7ImZpbmRfZnJpZW5kIiwgc3RhdGljX2Nhc3Q8aW50PihOZXR3b3JrOjpKb2luVHlwZTo6RklORF9GUklFTkQpfSwNCgkJCQl7Imludml0ZV9vbmx5Iiwgc3RhdGljX2Nhc3Q8aW50PihOZXR3b3JrOjpKb2luVHlwZTo6SU5WSVRFX09OTFkpfSwNCgkJCQl7InNvbG8iLCBzdGF0aWNfY2FzdDxpbnQ+KE5ldHdvcms6OkpvaW5UeXBlOjpTT0xPKX0sDQoJCQl9KTsNCgkJCVJlZ2lzdGVyRW51bShzdGF0ZSwgInNlc3Npb25fdHlwZXMiLCBzZXNzaW9uX3R5cGVzLmRhdGEoKSwgc2Vzc2lvbl90eXBlcy5zaXplKCkpOw0KCQl9DQoJfTsNCg0KCUx1YU5ldHdvcmsgX05ldHdvcms7DQp9
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "core/backend/FiberPool.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/gta/Network.hpp"
+#include "game/gta/Scripts.hpp"
+
+namespace YimMenu::Lua
+{
+	class LuaNetwork : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+
+		// trigger_script_event(2000, -1, "if", 2, 2.5)
+		static int TriggerScriptEvent(lua_State* state)
+		{
+			auto hash = GetHashArgument(state, 1);
+			int bits = luaL_checkinteger(state, 2);
+			size_t param_length;
+			auto param_str = CheckStringSafe(state, 3, &param_length);
+			int64_t tse_args[40];
+			tse_args[0] = hash;
+			tse_args[1] = Self::GetPlayer().GetId();
+			tse_args[2] = bits;
+
+			if (param_length >= 37)
+				luaL_error(state, "too many arguments");
+
+			for (int i = 0; i < param_length; i++)
+			{
+				switch (param_str[i])
+				{
+				case 'i': // integer
+				{
+					int as_int = luaL_checkinteger(state, 4 + i);
+					tse_args[3 + i] = *(int64_t*)&as_int;
+					break;
+				}
+				case 'f': // float
+				{
+					float as_float = luaL_checknumber(state, 4 + i); 
+					tse_args[3 + i] = *(int64_t*)&as_float;
+					break;
+				}
+				case 'l': // long
+				{
+					tse_args[3 + i] = luaL_checkinteger(state, 4 + i);
+					break;
+				}
+				case 'h': // hash
+				{
+					std::uint32_t as_uint = GetHashArgument(state, 4 + i);
+					tse_args[3 + i] = *(int64_t*)&as_uint;
+					break;
+				}
+				default:
+				{
+					luaL_error(state, "unknown format specifier: '%c'", param_str[i]);
+				}
+				// TODO: add text label stuff 
+				}
+			}
+
+			SCRIPT::_SEND_TU_SCRIPT_EVENT_NEW(1, tse_args, 3 + param_length, bits, hash);
+			return 0;
+		}
+
+		static int ForceScriptHost(lua_State* state)
+        {
+            auto script_hash = GetHashArgument(state, 1);
+
+            auto thread = YimMenu::Scripts::FindScriptThread(script_hash);
+            if (!thread)
+                return 0;
+
+            YimMenu::Scripts::ForceScriptHost(thread);
+
+			return 0;
+        }
+
+		static int ForceScriptOnPlayer(lua_State* state)
+		{
+			auto script_hash = GetHashArgument(state, 1);
+			auto bits = luaL_checkinteger(state, 2);
+
+			YimMenu::Scripts::ForceScriptOnPlayer(script_hash, bits);
+
+			return 0;
+		}
+
+		static int IsSessionStarted(lua_State* state)
+		{
+			lua_pushboolean(state, *Pointers.IsSessionStarted);
+			return 1;
+		}
+
+		static int JoinSession(lua_State* state)
+		{
+			auto session_type = (Network::JoinType)luaL_checkinteger(state, 1);
+
+			Network::LaunchJoinType(session_type);
+			
+			return 0;
+		}
+
+		virtual void Register(lua_State* state) override
+		{
+			lua_newtable(state);
+			SetFunction(state, TriggerScriptEvent, "trigger_script_event");
+			SetFunction(state, ForceScriptHost, "force_script_host");
+			SetFunction(state, ForceScriptOnPlayer, "force_script_on_player");
+			SetFunction(state, IsSessionStarted, "is_session_started");
+			SetFunction(state, JoinSession, "join_session");
+			lua_setglobal(state, "network");
+
+			static constexpr auto session_types = std::to_array<EnumEntry>({
+				{"public", static_cast<int>(Network::JoinType::JOIN_PUBLIC)},
+				{"solo_public", static_cast<int>(Network::JoinType::NEW_PUBLIC)},
+				{"sctv", static_cast<int>(Network::JoinType::SC_TV)},
+				{"crew", static_cast<int>(Network::JoinType::CREW)},
+				{"join_crew", static_cast<int>(Network::JoinType::JOIN_CREW)},
+				{"closed_crew", static_cast<int>(Network::JoinType::CLOSED_CREW)},
+				{"closed_friend", static_cast<int>(Network::JoinType::CLOSED_FRIENDS)},
+				{"find_friend", static_cast<int>(Network::JoinType::FIND_FRIEND)},
+				{"invite_only", static_cast<int>(Network::JoinType::INVITE_ONLY)},
+				{"solo", static_cast<int>(Network::JoinType::SOLO)},
+			});
+			RegisterEnum(state, "session_types", session_types.data(), session_types.size());
+		}
+	};
+
+	LuaNetwork _Network;
+}

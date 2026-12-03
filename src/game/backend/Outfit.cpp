@@ -1,1 +1,172 @@
-I2luY2x1ZGUgIk91dGZpdC5ocHAiDQojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1NlbGYuaHBwIg0KI2luY2x1ZGUgImdhbWUvZ3RhL05hdGl2ZXMuaHBwIg0KI2luY2x1ZGUgImNvcmUvZnJvbnRlbmQvTm90aWZpY2F0aW9ucy5ocHAiDQojaW5jbHVkZSA8ZnN0cmVhbT4NCiNpbmNsdWRlICJjb3JlL3V0aWwvU3RyaW5ncy5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJbmFtZXNwYWNlIE91dGZpdA0KCXsNCgkJdm9pZCBPdXRmaXRFZGl0b3I6OkNoZWNrQm91bmRzRHJhd2FibGUoQ29tcG9uZW50RGF0YSYgaXRlbSwgY29uc3QgaW50IGxvd2VyKQ0KCQl7DQoJCQlpZiAoaXRlbS5kcmF3YWJsZV9pZCA+IGl0ZW0uZHJhd2FibGVfaWRfbWF4KQ0KCQkJCWl0ZW0uZHJhd2FibGVfaWQgPSBpdGVtLmRyYXdhYmxlX2lkX21heDsNCgkJCWlmIChpdGVtLmRyYXdhYmxlX2lkIDwgbG93ZXIpDQoJCQkJaXRlbS5kcmF3YWJsZV9pZCA9IGxvd2VyOw0KCQl9DQoNCgkJdm9pZCBPdXRmaXRFZGl0b3I6OkNoZWNrQm91bmRzVGV4dHVyZShDb21wb25lbnREYXRhJiBpdGVtLCBjb25zdCBpbnQgbG93ZXIpDQoJCXsNCgkJCWlmIChpdGVtLnRleHR1cmVfaWQgPiBpdGVtLnRleHR1cmVfaWRfbWF4KQ0KCQkJCWl0ZW0udGV4dHVyZV9pZCA9IGl0ZW0udGV4dHVyZV9pZF9tYXg7DQoJCQlpZiAoaXRlbS50ZXh0dXJlX2lkIDwgbG93ZXIpDQoJCQkJaXRlbS50ZXh0dXJlX2lkID0gbG93ZXI7DQoJCX0NCg0KCQl2b2lkIE91dGZpdEVkaXRvcjo6U2V0U2VsZk91dGZpdChPdXRmaXRDb21wb25lbnRzIGNvbXBvbmVudHMsIE91dGZpdFByb3BzIHByb3BzLCBib29sIGFwcGx5SGFpcikNCgkJew0KCQkJZm9yIChhdXRvIHQgOiBjb21wb25lbnRzLml0ZW1zKQ0KCQkJew0KCQkJCWF1dG8gaXRlbSA9IHQuc2Vjb25kOw0KDQoJCQkJYXV0byBwYWxldHRlX3ZhciA9IGl0ZW0ucGFsZXR0ZV92YXI7DQoJCQkJaWYgKGl0ZW0ucGFsZXR0ZV92YXIgPT0gLTEpDQoJCQkJCXBhbGV0dGVfdmFyID0gUEVEOjpHRVRfUEVEX1BBTEVUVEVfVkFSSUFUSU9OKFNlbGY6OkdldFBlZCgpLkdldEhhbmRsZSgpLCB0LmZpcnN0KTsNCg0KCQkJCWlmICghYXBwbHlIYWlyICYmIHQuZmlyc3QgPT0gMikNCgkJCQkJY29udGludWU7DQoNCgkJCQlQRUQ6OlNFVF9QRURfQ09NUE9ORU5UX1ZBUklBVElPTihTZWxmOjpHZXRQZWQoKS5HZXRIYW5kbGUoKSwgdC5maXJzdCwgaXRlbS5kcmF3YWJsZV9pZCwgaXRlbS50ZXh0dXJlX2lkLCBwYWxldHRlX3Zhcik7DQoJCQl9DQoNCgkJCVBFRDo6Q0xFQVJfQUxMX1BFRF9QUk9QUyhTZWxmOjpHZXRQZWQoKS5HZXRIYW5kbGUoKSwgMCk7DQoNCgkJCWZvciAoYXV0byYgdCA6IHByb3BzLml0ZW1zKQ0KCQkJew0KCQkJCWF1dG8gaXRlbSA9IHQuc2Vjb25kOw0KCQkJCVBFRDo6U0VUX1BFRF9QUk9QX0lOREVYKFNlbGY6OkdldFBlZCgpLkdldEhhbmRsZSgpLCB0LmZpcnN0LCBpdGVtLmRyYXdhYmxlX2lkLCBpdGVtLnRleHR1cmVfaWQsIFRSVUUsIDApOw0KCQkJfQ0KCQl9DQoNCgkJRm9sZGVyIE91dGZpdEVkaXRvcjo6Q2hlY2tGb2xkZXIoc3RkOjpzdHJpbmcgZm9sZGVyTmFtZSkNCgkJew0KCQkJcmV0dXJuIEZpbGVNZ3I6OkdldFByb2plY3RGb2xkZXIoIi4vc2F2ZWRfb3V0Zml0cy8iICsgZm9sZGVyTmFtZSk7DQoJCX0NCg0KCQl2b2lkIE91dGZpdEVkaXRvcjo6QXBwbHlPdXRmaXRGcm9tSnNvbihzdGQ6OnN0cmluZyBmb2xkZXJOYW1lLCBzdGQ6OnN0cmluZyBmaWxlTmFtZSwgYm9vbCBhcHBseUhhaXIpDQoJCXsNCgkJCWNvbnN0IGF1dG8gZmlsZSA9IENoZWNrRm9sZGVyKGZvbGRlck5hbWUpLkdldEZpbGUoZmlsZU5hbWUpLlBhdGgoKTsNCg0KCQkJaWYgKCFzdGQ6OmZpbGVzeXN0ZW06OmV4aXN0cyhmaWxlKSkNCgkJCXsNCgkJCQlOb3RpZmljYXRpb25zOjpTaG93KCJPdXRmaXQiLCAiRmlsZSBkb2VzIG5vdCBleGlzdC4iLCBOb3RpZmljYXRpb25UeXBlOjpFcnJvcik7DQoJCQkJcmV0dXJuOw0KCQkJfQ0KDQoJCQlzdGQ6Omlmc3RyZWFtIGZpbGVfc3RyZWFtKGZpbGUpOw0KCQkJbmxvaG1hbm46Ompzb24gajsNCg0KCQkJdHJ5DQoJCQl7DQoJCQkJZmlsZV9zdHJlYW0gPj4gajsNCgkJCX0NCgkJCWNhdGNoIChzdGQ6OmV4Y2VwdGlvbiYgZSkNCgkJCXsNCgkJCQlMT0coV0FSTklORykgPDwgZS53aGF0KCk7DQoJCQl9DQoJCQlmaWxlX3N0cmVhbS5jbG9zZSgpOw0KDQoJCQlPdXRmaXRDb21wb25lbnRzIGNvbXBvbmVudHM7DQoJCQlPdXRmaXRQcm9wcyBwcm9wczsNCg0KCQkJaWYgKGpbIm1vZGVsIl0gIT0gU2VsZjo6R2V0UGVkKCkuR2V0TW9kZWwoKSkNCgkJCXsNCgkJCQlOb3RpZmljYXRpb25zOjpTaG93KCJPdWZpdCIsICJQZWQgbW9kZWxzIGRpZmZlcmVudC4iLCBOb3RpZmljYXRpb25UeXBlOjpFcnJvcik7DQoJCQkJcmV0dXJuOw0KCQkJfQ0KDQoJCQlmb3IgKGF1dG8mIGl0ZW0gOiBqWyJjb21wb25lbnRzIl0uaXRlbXMoKSkNCgkJCXsNCgkJCQlzdGQ6OnN0cmluZ3N0cmVhbSBzcyhpdGVtLmtleSgpKTsNCgkJCQlpbnQgaWQgPSAwOw0KCQkJCXNzID4+IGlkOw0KCQkJCWNvbXBvbmVudHMuaXRlbXNbaWRdLmRyYXdhYmxlX2lkID0gaXRlbS52YWx1ZSgpWyJkcmF3YWJsZV9pZCJdOw0KCQkJCWNvbXBvbmVudHMuaXRlbXNbaWRdLnRleHR1cmVfaWQgPSBpdGVtLnZhbHVlKClbInRleHR1cmVfaWQiXTsNCgkJCQlpZiAoYXV0byBwYWxldHRlX3ZhciA9IGl0ZW0udmFsdWUoKVsicGFsZXR0ZV92YXIiXTsgIXBhbGV0dGVfdmFyLmlzX251bGwoKSkNCgkJCQkJY29tcG9uZW50cy5pdGVtc1tpZF0ucGFsZXR0ZV92YXIgPSBwYWxldHRlX3ZhcjsNCgkJCX0NCgkJCWZvciAoYXV0byYgaXRlbSA6IGpbInByb3BzIl0uaXRlbXMoKSkNCgkJCXsNCgkJCQlzdGQ6OnN0cmluZ3N0cmVhbSBzcyhpdGVtLmtleSgpKTsNCgkJCQlpbnQgaWQgPSAwOw0KCQkJCXNzID4+IGlkOw0KCQkJCXByb3BzLml0ZW1zW2lkXS5kcmF3YWJsZV9pZCA9IGl0ZW0udmFsdWUoKVsiZHJhd2FibGVfaWQiXTsNCgkJCQlwcm9wcy5pdGVtc1tpZF0udGV4dHVyZV9pZCA9IGl0ZW0udmFsdWUoKVsidGV4dHVyZV9pZCJdOw0KCQkJfQ0KDQoJCQlTZXRTZWxmT3V0Zml0KGNvbXBvbmVudHMsIHByb3BzLCBhcHBseUhhaXIpOw0KCQl9DQoNCgkJdm9pZCBPdXRmaXRFZGl0b3I6OlNhdmVPdXRmaXQoc3RkOjpzdHJpbmcgZmlsZU5hbWUsIHN0ZDo6c3RyaW5nIGZvbGRlcikNCgkJew0KCQkJT3V0Zml0Q29tcG9uZW50cyBjb21wb25lbnRzOw0KCQkJT3V0Zml0UHJvcHMgcHJvcHM7DQoNCgkJCW5sb2htYW5uOjpqc29uIGo7DQoJCQlubG9obWFubjo6anNvbiBqX2NvbXBvbmVudHM7DQoJCQlubG9obWFubjo6anNvbiBqX3Byb3BzOw0KDQoJCQlSZXBsYWNlU3RyaW5nKGZpbGVOYW1lLCAiLiIsICIiKTsgLy8gZmlsZW5hbWUgc2F5ICJib2IuLiIgd2lsbCB0aHJvdyByZWxhdGl2ZSBwYXRoIGVycm9yIGZyb20gRm9sZGVyOjpHZXRGaWxlDQoJCQlmaWxlTmFtZSArPSAiLmpzb24iOw0KDQoJCQlhdXRvIG1vZGVsID0gU2VsZjo6R2V0UGVkKCkuR2V0TW9kZWwoKTsNCgkJCWF1dG8gcGVkID0gU2VsZjo6R2V0UGVkKCkuR2V0SGFuZGxlKCk7DQoNCgkJCWZvciAoYXV0byYgaXRlbSA6IGNvbXBvbmVudHMuaXRlbXMpDQoJCQl7DQoJCQkJbmxvaG1hbm46Ompzb24gdG1wOw0KCQkJCXRtcFsiZHJhd2FibGVfaWQiXSA9IFBFRDo6R0VUX1BFRF9EUkFXQUJMRV9WQVJJQVRJT04ocGVkLCBpdGVtLmZpcnN0KTsNCgkJCQl0bXBbInRleHR1cmVfaWQiXSA9IFBFRDo6R0VUX1BFRF9URVhUVVJFX1ZBUklBVElPTihwZWQsIGl0ZW0uZmlyc3QpOw0KCQkJCXRtcFsicGFsZXR0ZV92YXIiXSA9IFBFRDo6R0VUX1BFRF9QQUxFVFRFX1ZBUklBVElPTihwZWQsIGl0ZW0uZmlyc3QpOw0KCQkJCWpfY29tcG9uZW50c1tzdGQ6OnRvX3N0cmluZyhpdGVtLmZpcnN0KV0gPSB0bXA7DQoJCQl9DQoNCgkJCWZvciAoYXV0byYgaXRlbSA6IHByb3BzLml0ZW1zKQ0KCQkJew0KCQkJCW5sb2htYW5uOjpqc29uIHRtcDsNCgkJCQl0bXBbImRyYXdhYmxlX2lkIl0gPSBQRUQ6OkdFVF9QRURfUFJPUF9JTkRFWChwZWQsIGl0ZW0uZmlyc3QsIDApOw0KCQkJCXRtcFsidGV4dHVyZV9pZCJdID0gUEVEOjpHRVRfUEVEX1BST1BfVEVYVFVSRV9JTkRFWChwZWQsIGl0ZW0uZmlyc3QpOw0KCQkJCWpfcHJvcHNbc3RkOjp0b19zdHJpbmcoaXRlbS5maXJzdCldID0gdG1wOw0KCQkJfQ0KDQoJCQlqWyJjb21wb25lbnRzIl0gPSBqX2NvbXBvbmVudHM7DQoJCQlqWyJwcm9wcyJdID0gal9wcm9wczsNCgkJCWpbIm1vZGVsIl0gPSBtb2RlbDsNCg0KCQkJYXV0byBwYXRoID0gQ2hlY2tGb2xkZXIoZm9sZGVyKS5HZXRGaWxlKGZpbGVOYW1lKS5QYXRoKCk7DQoJCQlzdGQ6Om9mc3RyZWFtIG8ocGF0aCk7DQoJCQlvIDw8IHN0ZDo6c2V0dyg0KSA8PCBqIDw8IHN0ZDo6ZW5kbDsNCgkJCW8uY2xvc2UoKTsNCgkJfQ0KDQoJCXZvaWQgT3V0Zml0RWRpdG9yOjpSZWZyZXNoTGlzdChzdGQ6OnN0cmluZyBmb2xkZXJOYW1lLCBzdGQ6OnZlY3RvcjxzdGQ6OnN0cmluZz4mIGZvbGRlcnMsIHN0ZDo6dmVjdG9yPHN0ZDo6c3RyaW5nPiYgZmlsZXMpDQoJCXsNCgkJCWZvbGRlcnMuY2xlYXIoKTsNCg0KCQkJY29uc3QgYXV0byBmaWxlX3BhdGggPSBDaGVja0ZvbGRlcigpOw0KCQkJZm9yIChjb25zdCBhdXRvJiBkaXJlY3RvcnlfZW50cnkgOiBzdGQ6OmZpbGVzeXN0ZW06OmRpcmVjdG9yeV9pdGVyYXRvcihmaWxlX3BhdGguUGF0aCgpKSkNCgkJCQlpZiAoZGlyZWN0b3J5X2VudHJ5LmlzX2RpcmVjdG9yeSgpKQ0KCQkJCQlmb2xkZXJzLnB1c2hfYmFjayhkaXJlY3RvcnlfZW50cnkucGF0aCgpLmZpbGVuYW1lKCkuZ2VuZXJpY19zdHJpbmcoKSk7DQoNCgkJCWZpbGVzLmNsZWFyKCk7DQoNCgkJCWNvbnN0IGF1dG8gZmlsZV9wYXRoMiA9IENoZWNrRm9sZGVyKGZvbGRlck5hbWUpOw0KCQkJZm9yIChjb25zdCBhdXRvJiBkaXJlY3RvcnlfZW50cnkgOiBzdGQ6OmZpbGVzeXN0ZW06OmRpcmVjdG9yeV9pdGVyYXRvcihmaWxlX3BhdGgyLlBhdGgoKSkpDQoJCQkJaWYgKGRpcmVjdG9yeV9lbnRyeS5wYXRoKCkuZXh0ZW5zaW9uKCkgPT0gIi5qc29uIikNCgkJCQkJZmlsZXMucHVzaF9iYWNrKGRpcmVjdG9yeV9lbnRyeS5wYXRoKCkuZmlsZW5hbWUoKS5nZW5lcmljX3N0cmluZygpKTsNCgkJfQ0KDQoJfQ0KfQ==
+#include "Outfit.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+#include "core/frontend/Notifications.hpp"
+#include <fstream>
+#include "core/util/Strings.hpp"
+
+namespace YimMenu
+{
+	namespace Outfit
+	{
+		void OutfitEditor::CheckBoundsDrawable(ComponentData& item, const int lower)
+		{
+			if (item.drawable_id > item.drawable_id_max)
+				item.drawable_id = item.drawable_id_max;
+			if (item.drawable_id < lower)
+				item.drawable_id = lower;
+		}
+
+		void OutfitEditor::CheckBoundsTexture(ComponentData& item, const int lower)
+		{
+			if (item.texture_id > item.texture_id_max)
+				item.texture_id = item.texture_id_max;
+			if (item.texture_id < lower)
+				item.texture_id = lower;
+		}
+
+		void OutfitEditor::SetSelfOutfit(OutfitComponents components, OutfitProps props, bool applyHair)
+		{
+			for (auto t : components.items)
+			{
+				auto item = t.second;
+
+				auto palette_var = item.palette_var;
+				if (item.palette_var == -1)
+					palette_var = PED::GET_PED_PALETTE_VARIATION(Self::GetPed().GetHandle(), t.first);
+
+				if (!applyHair && t.first == 2)
+					continue;
+
+				PED::SET_PED_COMPONENT_VARIATION(Self::GetPed().GetHandle(), t.first, item.drawable_id, item.texture_id, palette_var);
+			}
+
+			PED::CLEAR_ALL_PED_PROPS(Self::GetPed().GetHandle(), 0);
+
+			for (auto& t : props.items)
+			{
+				auto item = t.second;
+				PED::SET_PED_PROP_INDEX(Self::GetPed().GetHandle(), t.first, item.drawable_id, item.texture_id, TRUE, 0);
+			}
+		}
+
+		Folder OutfitEditor::CheckFolder(std::string folderName)
+		{
+			return FileMgr::GetProjectFolder("./saved_outfits/" + folderName);
+		}
+
+		void OutfitEditor::ApplyOutfitFromJson(std::string folderName, std::string fileName, bool applyHair)
+		{
+			const auto file = CheckFolder(folderName).GetFile(fileName).Path();
+
+			if (!std::filesystem::exists(file))
+			{
+				Notifications::Show("Outfit", "File does not exist.", NotificationType::Error);
+				return;
+			}
+
+			std::ifstream file_stream(file);
+			nlohmann::json j;
+
+			try
+			{
+				file_stream >> j;
+			}
+			catch (std::exception& e)
+			{
+				LOG(WARNING) << e.what();
+			}
+			file_stream.close();
+
+			OutfitComponents components;
+			OutfitProps props;
+
+			if (j["model"] != Self::GetPed().GetModel())
+			{
+				Notifications::Show("Oufit", "Ped models different.", NotificationType::Error);
+				return;
+			}
+
+			for (auto& item : j["components"].items())
+			{
+				std::stringstream ss(item.key());
+				int id = 0;
+				ss >> id;
+				components.items[id].drawable_id = item.value()["drawable_id"];
+				components.items[id].texture_id = item.value()["texture_id"];
+				if (auto palette_var = item.value()["palette_var"]; !palette_var.is_null())
+					components.items[id].palette_var = palette_var;
+			}
+			for (auto& item : j["props"].items())
+			{
+				std::stringstream ss(item.key());
+				int id = 0;
+				ss >> id;
+				props.items[id].drawable_id = item.value()["drawable_id"];
+				props.items[id].texture_id = item.value()["texture_id"];
+			}
+
+			SetSelfOutfit(components, props, applyHair);
+		}
+
+		void OutfitEditor::SaveOutfit(std::string fileName, std::string folder)
+		{
+			OutfitComponents components;
+			OutfitProps props;
+
+			nlohmann::json j;
+			nlohmann::json j_components;
+			nlohmann::json j_props;
+
+			ReplaceString(fileName, ".", ""); // filename say "bob.." will throw relative path error from Folder::GetFile
+			fileName += ".json";
+
+			auto model = Self::GetPed().GetModel();
+			auto ped = Self::GetPed().GetHandle();
+
+			for (auto& item : components.items)
+			{
+				nlohmann::json tmp;
+				tmp["drawable_id"] = PED::GET_PED_DRAWABLE_VARIATION(ped, item.first);
+				tmp["texture_id"] = PED::GET_PED_TEXTURE_VARIATION(ped, item.first);
+				tmp["palette_var"] = PED::GET_PED_PALETTE_VARIATION(ped, item.first);
+				j_components[std::to_string(item.first)] = tmp;
+			}
+
+			for (auto& item : props.items)
+			{
+				nlohmann::json tmp;
+				tmp["drawable_id"] = PED::GET_PED_PROP_INDEX(ped, item.first, 0);
+				tmp["texture_id"] = PED::GET_PED_PROP_TEXTURE_INDEX(ped, item.first);
+				j_props[std::to_string(item.first)] = tmp;
+			}
+
+			j["components"] = j_components;
+			j["props"] = j_props;
+			j["model"] = model;
+
+			auto path = CheckFolder(folder).GetFile(fileName).Path();
+			std::ofstream o(path);
+			o << std::setw(4) << j << std::endl;
+			o.close();
+		}
+
+		void OutfitEditor::RefreshList(std::string folderName, std::vector<std::string>& folders, std::vector<std::string>& files)
+		{
+			folders.clear();
+
+			const auto file_path = CheckFolder();
+			for (const auto& directory_entry : std::filesystem::directory_iterator(file_path.Path()))
+				if (directory_entry.is_directory())
+					folders.push_back(directory_entry.path().filename().generic_string());
+
+			files.clear();
+
+			const auto file_path2 = CheckFolder(folderName);
+			for (const auto& directory_entry : std::filesystem::directory_iterator(file_path2.Path()))
+				if (directory_entry.path().extension() == ".json")
+					files.push_back(directory_entry.path().filename().generic_string());
+		}
+
+	}
+}

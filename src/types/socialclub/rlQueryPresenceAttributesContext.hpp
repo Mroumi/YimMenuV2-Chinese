@@ -1,1 +1,46 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCg0KbmFtZXNwYWNlIHJhZ2UNCnsNCgl1bmlvbiBybFByZXNlbmNlQXR0cmlidXRlVmFsdWUgew0KCQljaGFyIG1fU3RyaW5nVmFsdWVbMjU2XTsNCgkJdWludDY0X3QgbV9JbnRWYWx1ZTsNCg0KCQlybFByZXNlbmNlQXR0cmlidXRlVmFsdWUoY29uc3QgY2hhciogdmFsdWUpDQoJCXsNCgkJCXN0cm5jcHkobV9TdHJpbmdWYWx1ZSwgdmFsdWUsIHNpemVvZihtX1N0cmluZ1ZhbHVlKSk7DQoJCX0NCg0KCQlybFByZXNlbmNlQXR0cmlidXRlVmFsdWUoc3RkOjp1aW50NjRfdCB2YWx1ZSkNCgkJew0KCQkJbV9JbnRWYWx1ZSA9IHZhbHVlOw0KCQl9DQoJfTsNCg0KCWNsYXNzIHJsUXVlcnlQcmVzZW5jZUF0dHJpYnV0ZXNDb250ZXh0DQoJew0KCXB1YmxpYzoNCgkJZW51bSBjbGFzcyBUeXBlIDogc3RkOjp1aW50MzJfdA0KCQl7DQoJCQlJTlQgPSAxLA0KCQkJU1RSSU5HID0gMw0KCQl9Ow0KDQoJCWNoYXIgbV9LZXlbNjRde307DQoJCXJsUHJlc2VuY2VBdHRyaWJ1dGVWYWx1ZSBtX1ZhbHVleyhzdGQ6OnVpbnQ2NF90KTB9Ow0KCQlUeXBlIG1fVHlwZSA9IFR5cGU6OklOVDsNCg0KCQlybFF1ZXJ5UHJlc2VuY2VBdHRyaWJ1dGVzQ29udGV4dCgpDQoJCXsNCgkJfQ0KDQoJCXJsUXVlcnlQcmVzZW5jZUF0dHJpYnV0ZXNDb250ZXh0KHN0ZDo6c3RyaW5nX3ZpZXcga2V5LCBUeXBlIHR5cGUsIHJsUHJlc2VuY2VBdHRyaWJ1dGVWYWx1ZSBkZWZhdWx0X3ZhbHVlKQ0KCQl7DQoJCQlzdHJuY3B5KG1fS2V5LCBrZXkuZGF0YSgpLCBzaXplb2YobV9LZXkpKTsNCgkJCW1fVHlwZSA9IHR5cGU7DQoJCQltX1ZhbHVlID0gZGVmYXVsdF92YWx1ZTsNCgkJfQ0KCX07IC8vU2l6ZTogMHgwMTQ4DQoJc3RhdGljX2Fzc2VydChzaXplb2YocmFnZTo6cmxRdWVyeVByZXNlbmNlQXR0cmlidXRlc0NvbnRleHQpID09IDB4MTQ4KTsNCn0=
+#pragma once
+#include <cstdint>
+
+namespace rage
+{
+	union rlPresenceAttributeValue {
+		char m_StringValue[256];
+		uint64_t m_IntValue;
+
+		rlPresenceAttributeValue(const char* value)
+		{
+			strncpy(m_StringValue, value, sizeof(m_StringValue));
+		}
+
+		rlPresenceAttributeValue(std::uint64_t value)
+		{
+			m_IntValue = value;
+		}
+	};
+
+	class rlQueryPresenceAttributesContext
+	{
+	public:
+		enum class Type : std::uint32_t
+		{
+			INT = 1,
+			STRING = 3
+		};
+
+		char m_Key[64]{};
+		rlPresenceAttributeValue m_Value{(std::uint64_t)0};
+		Type m_Type = Type::INT;
+
+		rlQueryPresenceAttributesContext()
+		{
+		}
+
+		rlQueryPresenceAttributesContext(std::string_view key, Type type, rlPresenceAttributeValue default_value)
+		{
+			strncpy(m_Key, key.data(), sizeof(m_Key));
+			m_Type = type;
+			m_Value = default_value;
+		}
+	}; //Size: 0x0148
+	static_assert(sizeof(rage::rlQueryPresenceAttributesContext) == 0x148);
+}

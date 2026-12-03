@@ -1,1 +1,10 @@
-I2luY2x1ZGUgIkx1YVJlc291cmNlLmhwcCINCiNpbmNsdWRlICJMdWFNYW5hZ2VyLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgl2b2lkIEx1YVJlc291cmNlVHlwZTo6UmVnaXN0ZXIoKQ0KCXsNCgkJbV9JbmRleCA9IEx1YU1hbmFnZXI6OlJlZ2lzdGVyUmVzb3VyY2VUeXBlKHRoaXMpOw0KCX0NCn0=
+#include "LuaResource.hpp"
+#include "LuaManager.hpp"
+
+namespace YimMenu
+{
+	void LuaResourceType::Register()
+	{
+		m_Index = LuaManager::RegisterResourceType(this);
+	}
+}

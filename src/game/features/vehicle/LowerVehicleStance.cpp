@@ -1,1 +1,30 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgTG93ZXJWZWhpY2xlU3RhbmNlIDogcHVibGljIExvb3BlZENvbW1hbmQKCXsKCQl1c2luZyBMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCWF1dG8gdmVoID0gU2VsZjo6R2V0VmVoaWNsZSgpOwoJCQlpZiAodmVoKQoJCQl7CgkJCQl2ZWguTG93ZXJTdGFuY2UodHJ1ZSk7CgkJCX0KCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkRpc2FibGUoKSBvdmVycmlkZQoJCXsKCQkJYXV0byB2ZWggPSBTZWxmOjpHZXRWZWhpY2xlKCk7CgkJCWlmICh2ZWgpCgkJCXsKCQkJCXZlaC5Mb3dlclN0YW5jZShmYWxzZSk7CgkJCX0KCQl9Cgl9OwoKCXN0YXRpYyBMb3dlclZlaGljbGVTdGFuY2UgX0xvd2VyVmVoaWNsZVN0YW5jZXsibG93ZXJ2ZWhpY2xlc3RhbmNlIiwgIumZjeS9jui9pui6q+Wnv+aAgSIsICLpmY3kvY7lvZPliY3ovb3lhbfnmoTlp7/mgIHjgILku4Xpg6jliIbovb3lhbfmlK/mjIEifTsKfQ==
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu::Features
+{
+	class LowerVehicleStance : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			auto veh = Self::GetVehicle();
+			if (veh)
+			{
+				veh.LowerStance(true);
+			}
+		}
+
+		virtual void OnDisable() override
+		{
+			auto veh = Self::GetVehicle();
+			if (veh)
+			{
+				veh.LowerStance(false);
+			}
+		}
+	};
+
+	static LowerVehicleStance _LowerVehicleStance{"lowervehiclestance", "降低车身姿态", "降低当前载具的姿态。仅部分载具支持"};
+}

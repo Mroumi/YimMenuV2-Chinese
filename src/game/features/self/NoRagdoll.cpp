@@ -1,1 +1,30 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgTm9SYWdkb2xsIDogcHVibGljIExvb3BlZENvbW1hbmQKCXsKCQl1c2luZyBMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCWlmICghU2VsZjo6R2V0UGVkKCkpCgkJCQlyZXR1cm47CgoJCQlTZWxmOjpHZXRQZWQoKS5TZXRSYWdkb2xsKGZhbHNlKTsKCQkJU2VsZjo6R2V0UGxheWVyKCkuU2V0RmFsbERpc3RhbmNlT3ZlcnJpZGUoOTk5OTkuMGYpOwoJCX0KCgkJdmlydHVhbCB2b2lkIE9uRGlzYWJsZSgpIG92ZXJyaWRlCgkJewoJCQlpZiAoIVNlbGY6OkdldFBlZCgpKQoJCQkJcmV0dXJuOwoKCQkJU2VsZjo6R2V0UGVkKCkuU2V0UmFnZG9sbCh0cnVlKTsKCQkJU2VsZjo6R2V0UGxheWVyKCkuU2V0RmFsbERpc3RhbmNlT3ZlcnJpZGUoLTEuMGYpOwoJCX0KCX07CgoJc3RhdGljIE5vUmFnZG9sbCBfTm9SYWdkb2xseyJub3JhZ2RvbGwiLCAi6Ziy5biD5aiD5aiDIiwgIumYsuatouS9oOeahOinkuiJsuWHuueOsOW4g+Wog+Wog+aViOaenCJ9Owp9
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu::Features
+{
+	class NoRagdoll : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			if (!Self::GetPed())
+				return;
+
+			Self::GetPed().SetRagdoll(false);
+			Self::GetPlayer().SetFallDistanceOverride(99999.0f);
+		}
+
+		virtual void OnDisable() override
+		{
+			if (!Self::GetPed())
+				return;
+
+			Self::GetPed().SetRagdoll(true);
+			Self::GetPlayer().SetFallDistanceOverride(-1.0f);
+		}
+	};
+
+	static NoRagdoll _NoRagdoll{"noragdoll", "防布娃娃", "防止你的角色出现布娃娃效果"};
+}

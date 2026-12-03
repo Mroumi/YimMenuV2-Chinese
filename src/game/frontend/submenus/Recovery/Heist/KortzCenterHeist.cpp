@@ -1,1 +1,55 @@
-77u/I2luY2x1ZGUgIktvcnR6Q2VudGVySGVpc3QuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OlN1Ym1lbnVzCnsKCXN0ZDo6c2hhcmVkX3B0cjxUYWJJdGVtPiBSZW5kZXJLb3J0ekNlbnRlckhlaXN0TWVudSgpCgl7CgkJYXV0byB0YWIgPSBzdGQ6Om1ha2Vfc2hhcmVkPFRhYkl0ZW0+KCJLb3J0eiBDZW50ZXIgSGVpc3QiKTsKCgkJYXV0byB0YXJnZXQgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi5Li76KaB55uu5qCHIiwgMSk7CgkJYXV0byBzZXR1cHMgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi5Lu75Yqh5YeG5aSHIiwgNSk7CgkJYXV0byBhY3Rpb24gPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigiIiwgMSk7CgkJYXV0byBpbkhlaXN0ID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuadgumhuSIsIDMpOwoKCQl0YXJnZXQtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxMaXN0Q29tbWFuZEl0ZW0+KCJrb3J0emNlbnRlcmhlaXN0cHJpbWFyeXRhcmdldCJfSikpOwoKCQlzZXR1cHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJrb3J0emNlbnRlcmhlaXN0aGFyZG1vZGUiX0opKTsKCQlzZXR1cHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJrb3J0emNlbnRlcmhlaXN0c3RhZmZrZXljYXJkIl9KKSk7CgkJc2V0dXBzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigia29ydHpjZW50ZXJoZWlzdHRhY3RpY2FsZXF1aXAiX0opKTsKCQlzZXR1cHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJrb3J0emNlbnRlcmhlaXN0YWxwaGFtYWlsIl9KKSk7CgkJc2V0dXBzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigia29ydHpjZW50ZXJoZWlzdGhhem1hdCJfSikpOwoJCXNldHVwcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImtvcnR6Y2VudGVyaGVpc3R1bm1hcmtlZHdlYXBvbnMiX0opKTsKCQlzZXR1cHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJrb3J0emNlbnRlcmhlaXN0bWFuY2hleiJfSikpOwoJCXNldHVwcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImtvcnR6Y2VudGVyaGVpc3RjYXJhY2FyYSJfSikpOwoJCXNldHVwcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImtvcnR6Y2VudGVyaGVpc3Rhbm5paGlsYXRvciJfSikpOwoJCXNldHVwcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImtvcnR6Y2VudGVyaGVpc3RndWFyZHNoaXBtZW50cyJfSikpOwoJCXNldHVwcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImtvcnR6Y2VudGVyaGVpc3RndWFyZHJvdXRlcyJfSikpOwoJCXNldHVwcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImtvcnR6Y2VudGVyaGVpc3RnbGFzc2N1dHRlciJfSikpOwoJCXNldHVwcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImtvcnR6Y2VudGVyaGVpc3Rwb3dlcmRyaWxscyJfSikpOwoJCXNldHVwcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImtvcnR6Y2VudGVyaGVpc3RlbXBjaGFyZ2VzIl9KKSk7CgkJc2V0dXBzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigia29ydHpjZW50ZXJoZWlzdGFjY2Vzc2NvZGUiX0opKTsKCQlzZXR1cHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJrb3J0emNlbnRlcmhlaXN0aGFja2luZ2RldmljZSJfSikpOwoJCXNldHVwcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImtvcnR6Y2VudGVyaGVpc3RzY29wZW91dCJfSikpOwoJCXNldHVwcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImtvcnR6Y2VudGVyaGVpc3RzY29wZXNlY29uZGFyeSJfSikpOwoJCXNldHVwcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImtvcnR6Y2VudGVyaGVpc3RzY29wZXBvaSJfSikpOwoKCQlhY3Rpb24tPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImtvcnR6Y2VudGVyaGVpc3RzZXR1cCJfSikpOwoKCQlpbkhlaXN0LT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJrb3J0emNlbnRlcmhlaXN0c2tpcGZpbmdlcnByaW50Il9KKSk7CgkJaW5IZWlzdC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigia29ydHpjZW50ZXJoZWlzdHNraXBzaWduYWxub2RlcyJfSikpOwoJCWluSGVpc3QtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImtvcnR6Y2VudGVyaGVpc3Rza2lwZGF0YWNyYWNrIl9KKSk7CgkJaW5IZWlzdC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigia29ydHpjZW50ZXJoZWlzdGF1dG9lbnRlcnBjYWNjZXNzY29kZSJfSikpOwoJCWluSGVpc3QtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImtvcnR6Y2VudGVyaGVpc3RjdXRnbGFzcyJfSikpOwoJCWluSGVpc3QtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImtvcnR6Y2VudGVyaGVpc3RkaXNhYmxlbGFzZXIiX0opKTsKCQlpbkhlaXN0LT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJrb3J0emNlbnRlcmhlaXN0ZGlzYWJsZWNhbWVyYXMiX0opKTsKCQlpbkhlaXN0LT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJrb3J0emNlbnRlcmhlaXN0dGFrZXByaW1hcnkiX0opKTsKCQlpbkhlaXN0LT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJrb3J0emNlbnRlcmhlaXN0dGFrZXNlY29uZGFyeSJfSikpOwoKCQl0YWItPkFkZEl0ZW0odGFyZ2V0KTsKCQl0YWItPkFkZEl0ZW0oc2V0dXBzKTsKCQl0YWItPkFkZEl0ZW0oYWN0aW9uKTsKCQl0YWItPkFkZEl0ZW0oaW5IZWlzdCk7CgoJCXJldHVybiB0YWI7Cgl9Cn0K
+﻿#include "KortzCenterHeist.hpp"
+
+namespace YimMenu::Submenus
+{
+	std::shared_ptr<TabItem> RenderKortzCenterHeistMenu()
+	{
+		auto tab = std::make_shared<TabItem>("Kortz Center Heist");
+
+		auto target = std::make_shared<Group>("主要目标", 1);
+		auto setups = std::make_shared<Group>("任务准备", 5);
+		auto action = std::make_shared<Group>("", 1);
+		auto inHeist = std::make_shared<Group>("杂项", 3);
+
+		target->AddItem(std::make_shared<ListCommandItem>("kortzcenterheistprimarytarget"_J));
+
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheisthardmode"_J));
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheiststaffkeycard"_J));
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheisttacticalequip"_J));
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheistalphamail"_J));
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheisthazmat"_J));
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheistunmarkedweapons"_J));
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheistmanchez"_J));
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheistcaracara"_J));
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheistannihilator"_J));
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheistguardshipments"_J));
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheistguardroutes"_J));
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheistglasscutter"_J));
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheistpowerdrills"_J));
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheistempcharges"_J));
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheistaccesscode"_J));
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheisthackingdevice"_J));
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheistscopeout"_J));
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheistscopesecondary"_J));
+		setups->AddItem(std::make_shared<BoolCommandItem>("kortzcenterheistscopepoi"_J));
+
+		action->AddItem(std::make_shared<CommandItem>("kortzcenterheistsetup"_J));
+
+		inHeist->AddItem(std::make_shared<CommandItem>("kortzcenterheistskipfingerprint"_J));
+		inHeist->AddItem(std::make_shared<CommandItem>("kortzcenterheistskipsignalnodes"_J));
+		inHeist->AddItem(std::make_shared<CommandItem>("kortzcenterheistskipdatacrack"_J));
+		inHeist->AddItem(std::make_shared<CommandItem>("kortzcenterheistautoenterpcaccesscode"_J));
+		inHeist->AddItem(std::make_shared<CommandItem>("kortzcenterheistcutglass"_J));
+		inHeist->AddItem(std::make_shared<CommandItem>("kortzcenterheistdisablelaser"_J));
+		inHeist->AddItem(std::make_shared<CommandItem>("kortzcenterheistdisablecameras"_J));
+		inHeist->AddItem(std::make_shared<CommandItem>("kortzcenterheisttakeprimary"_J));
+		inHeist->AddItem(std::make_shared<CommandItem>("kortzcenterheisttakesecondary"_J));
+
+		tab->AddItem(target);
+		tab->AddItem(setups);
+		tab->AddItem(action);
+		tab->AddItem(inHeist);
+
+		return tab;
+	}
+}

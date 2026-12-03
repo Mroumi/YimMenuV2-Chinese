@@ -1,1 +1,25 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCmNsYXNzIENQZWRIZWFsdGhEYXRhTm9kZSA6IENTeW5jRGF0YU5vZGVJbmZyZXF1ZW50DQp7DQpwdWJsaWM6DQoJdWludDMyX3QgdW5rXzAwQzA7ICAgICAgICAgICAgICAgIC8vMHgwMEMwDQoJdWludDMyX3QgbV9IZWFsdGg7ICAgICAgICAgICAgICAgIC8vMHgwMEM0DQoJdWludDMyX3QgbV9Bcm1vcjsgICAgICAgICAgICAgICAgIC8vMHgwMEM4DQoJdWludDMyX3QgdW5rXzAwQ0M7ICAgICAgICAgICAgICAgIC8vMHgwMENDDQoJdWludDMyX3QgdW5rXzAwRDA7ICAgICAgICAgICAgICAgIC8vMHgwMEQwDQoJdWludDMyX3QgbV9XZWFwb25EYW1hZ2VIYXNoOyAgICAgIC8vMHgwMEQ0DQoJdWludDMyX3QgbV9IdXJ0RW5kVGltZTsgICAgICAgICAgIC8vMHgwMEQ4DQoJdWludDMyX3QgbV9XZWFwb25EYW1hZ2VDb21wb25lbnQ7IC8vMHgwMERDDQoJdWludDE2X3QgbV9XZWFwb25EYW1hZ2VFbnRpdHk7ICAgIC8vMHgwMEUwDQoJYm9vbCBtX0hhc01heEhlYWx0aDsgICAgICAgICAgICAgIC8vMHgwMEUyDQoJYm9vbCBtX0hhc0RlZmF1bHRBcm1vcjsgICAgICAgICAgIC8vMHgwMEUzDQoJYm9vbCB1bmtfMDBFNDsgICAgICAgICAgICAgICAgICAgIC8vMHgwMEU0DQoJYm9vbCBtX0tpbGxlZFdpdGhIZWFkc2hvdDsgICAgICAgIC8vMHgwMEU1DQoJYm9vbCBtX0tpbGxlZFdpdGhNZWxlZTsgICAgICAgICAgIC8vMHgwMEU2DQoJY2hhciBtX0h1cnRTdGFydGVkOyAgICAgICAgICAgICAgIC8vMHgwMEU3DQoJYm9vbCB1bmtfMDBFODsgICAgICAgICAgICAgICAgICAgIC8vMHgwMEU4DQoJYm9vbCB1bmtfMDBFOTsgICAgICAgICAgICAgICAgICAgIC8vMHgwMEU5DQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ1BlZEhlYWx0aERhdGFOb2RlKSA9PSAweEYwKTs=
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CPedHealthDataNode : CSyncDataNodeInfrequent
+{
+public:
+	uint32_t unk_00C0;                //0x00C0
+	uint32_t m_Health;                //0x00C4
+	uint32_t m_Armor;                 //0x00C8
+	uint32_t unk_00CC;                //0x00CC
+	uint32_t unk_00D0;                //0x00D0
+	uint32_t m_WeaponDamageHash;      //0x00D4
+	uint32_t m_HurtEndTime;           //0x00D8
+	uint32_t m_WeaponDamageComponent; //0x00DC
+	uint16_t m_WeaponDamageEntity;    //0x00E0
+	bool m_HasMaxHealth;              //0x00E2
+	bool m_HasDefaultArmor;           //0x00E3
+	bool unk_00E4;                    //0x00E4
+	bool m_KilledWithHeadshot;        //0x00E5
+	bool m_KilledWithMelee;           //0x00E6
+	char m_HurtStarted;               //0x00E7
+	bool unk_00E8;                    //0x00E8
+	bool unk_00E9;                    //0x00E9
+};
+static_assert(sizeof(CPedHealthDataNode) == 0xF0);

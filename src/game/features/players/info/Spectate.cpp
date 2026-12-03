@@ -1,1 +1,39 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvUGxheWVycy5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBTcGVjdGF0ZSA6IHB1YmxpYyBMb29wZWRDb21tYW5kCgl7CgkJdXNpbmcgTG9vcGVkQ29tbWFuZDo6TG9vcGVkQ29tbWFuZDsKCgkJUGxheWVyIG1fU3BlY3RhdGluZ1BsYXllcntudWxscHRyfTsKCgkJdmlydHVhbCB2b2lkIE9uVGljaygpIG92ZXJyaWRlCgkJewoJCQlhdXRvIHNlbGVjdGVkID0gUGxheWVyczo6R2V0U2VsZWN0ZWQoKTsKCQkJaWYgKHNlbGVjdGVkICE9IG1fU3BlY3RhdGluZ1BsYXllcikKCQkJewoJCQkJTkVUV09SSzo6TkVUV09SS19TRVRfSU5fU1BFQ1RBVE9SX01PREUoZmFsc2UsIDApOwoJCQkJSFVEOjpTRVRfTUlOSU1BUF9JTl9TUEVDVEFUT1JfTU9ERShmYWxzZSwgMCk7CgoJCQkJbV9TcGVjdGF0aW5nUGxheWVyID0gc2VsZWN0ZWQ7CgkJCX0KCgkJCWlmIChtX1NwZWN0YXRpbmdQbGF5ZXIpCgkJCXsKCQkJCU5FVFdPUks6Ok5FVFdPUktfU0VUX0lOX1NQRUNUQVRPUl9NT0RFKHRydWUsIG1fU3BlY3RhdGluZ1BsYXllci5HZXRQZWQoKS5HZXRIYW5kbGUoKSk7CgkJCQlIVUQ6OlNFVF9NSU5JTUFQX0lOX1NQRUNUQVRPUl9NT0RFKHRydWUsIG1fU3BlY3RhdGluZ1BsYXllci5HZXRQZWQoKS5HZXRIYW5kbGUoKSk7CgkJCX0KCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkRpc2FibGUoKSBvdmVycmlkZQoJCXsKCQkJTkVUV09SSzo6TkVUV09SS19TRVRfSU5fU1BFQ1RBVE9SX01PREUoZmFsc2UsIDApOwoJCQlIVUQ6OlNFVF9NSU5JTUFQX0lOX1NQRUNUQVRPUl9NT0RFKGZhbHNlLCAwKTsKCQl9Cgl9OwoKCXN0YXRpYyBTcGVjdGF0ZSBfU3BlY3RhdGV7InNwZWN0YXRlIiwgIuinguaImCIsICLop4LmiJjmiYDpgInnjqnlrrYifTsKfQ==
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Players.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Features
+{
+	class Spectate : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		Player m_SpectatingPlayer{nullptr};
+
+		virtual void OnTick() override
+		{
+			auto selected = Players::GetSelected();
+			if (selected != m_SpectatingPlayer)
+			{
+				NETWORK::NETWORK_SET_IN_SPECTATOR_MODE(false, 0);
+				HUD::SET_MINIMAP_IN_SPECTATOR_MODE(false, 0);
+
+				m_SpectatingPlayer = selected;
+			}
+
+			if (m_SpectatingPlayer)
+			{
+				NETWORK::NETWORK_SET_IN_SPECTATOR_MODE(true, m_SpectatingPlayer.GetPed().GetHandle());
+				HUD::SET_MINIMAP_IN_SPECTATOR_MODE(true, m_SpectatingPlayer.GetPed().GetHandle());
+			}
+		}
+
+		virtual void OnDisable() override
+		{
+			NETWORK::NETWORK_SET_IN_SPECTATOR_MODE(false, 0);
+			HUD::SET_MINIMAP_IN_SPECTATOR_MODE(false, 0);
+		}
+	};
+
+	static Spectate _Spectate{"spectate", "观战", "观战所选玩家"};
+}

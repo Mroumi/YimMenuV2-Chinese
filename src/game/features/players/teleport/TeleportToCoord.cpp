@@ -1,1 +1,20 @@
-77u/I2luY2x1ZGUgImdhbWUvYmFja2VuZC9TZWxmLmhwcCIKI2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL1ZlY3RvcjNDb21tYW5kLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CglzdGF0aWMgVmVjdG9yM0NvbW1hbmQgX1BsYXllclRlbGVwb3J0Q29vcmRpbmF0ZXsicGxheWVydHBjb29yZCIsICLnjqnlrrbkvKDpgIHlnZDmoIciLCAi6KaB5bCG546p5a625Lyg6YCB5Yiw55qE5Z2Q5qCHIn07CgoJY2xhc3MgVGVsZXBvcnRUb0Nvb3JkIDogcHVibGljIFBsYXllckNvbW1hbmQKCXsKCQl1c2luZyBQbGF5ZXJDb21tYW5kOjpQbGF5ZXJDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKFBsYXllciBwbGF5ZXIpIG92ZXJyaWRlCgkJewoJCQlwbGF5ZXIuVGVsZXBvcnRUbyhfUGxheWVyVGVsZXBvcnRDb29yZGluYXRlLkdldFN0YXRlKCkpOwoJCX0KCX07CgoJc3RhdGljIFRlbGVwb3J0VG9Db29yZCBfVGVsZXBvcnRUb0Nvb3JkeyJ0cHBsYXllcnRvY29vcmQiLCAi5Lyg6YCB546p5a625Yiw5Z2Q5qCHIiwgIuWwhueOqeWutuS8oOmAgeWIsOaMh+WumuWdkOaghyJ9Owp9
+﻿#include "game/backend/Self.hpp"
+#include "game/commands/PlayerCommand.hpp"
+#include "core/commands/Vector3Command.hpp"
+
+namespace YimMenu::Features
+{
+	static Vector3Command _PlayerTeleportCoordinate{"playertpcoord", "玩家传送坐标", "要将玩家传送到的坐标"};
+
+	class TeleportToCoord : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+
+		virtual void OnCall(Player player) override
+		{
+			player.TeleportTo(_PlayerTeleportCoordinate.GetState());
+		}
+	};
+
+	static TeleportToCoord _TeleportToCoord{"tpplayertocoord", "传送玩家到坐标", "将玩家传送到指定坐标"};
+}

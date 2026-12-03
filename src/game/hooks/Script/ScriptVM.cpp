@@ -1,1 +1,18 @@
-I2luY2x1ZGUgImNvcmUvaG9va2luZy9EZXRvdXJIb29rLmhwcCINCiNpbmNsdWRlICJnYW1lL2hvb2tzL0hvb2tzLmhwcCINCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2NyaXB0UGF0Y2hlcy5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51OjpIb29rcw0Kew0KCWludCBTY3JpcHQ6OlNjcmlwdFZNKHVpbnQ2NF90KiBzdGFjaywgdWludDY0X3QqKiBzY3JfZ2xvYmFscywgcmFnZTo6c2NyUHJvZ3JhbSogcHJvZ3JhbSwgdm9pZCogY3R4KQ0KCXsNCgkJaWYgKGdfUnVubmluZykNCgkJew0KCQkJU2NyaXB0UGF0Y2hlczo6T25TY3JpcHRWTUVudGVyKHByb2dyYW0pOw0KCQkJYXV0byByZXMgPSBCYXNlSG9vazo6R2V0PFNjcmlwdDo6U2NyaXB0Vk0sIERldG91ckhvb2s8ZGVjbHR5cGUoJlNjcmlwdDo6U2NyaXB0Vk0pPj4oKS0+T3JpZ2luYWwoKShzdGFjaywgc2NyX2dsb2JhbHMsIHByb2dyYW0sIGN0eCk7DQoJCQlTY3JpcHRQYXRjaGVzOjpPblNjcmlwdFZNTGVhdmUocHJvZ3JhbSk7DQoJCQlyZXR1cm4gcmVzOw0KCQl9DQoJCXJldHVybiBCYXNlSG9vazo6R2V0PFNjcmlwdDo6U2NyaXB0Vk0sIERldG91ckhvb2s8ZGVjbHR5cGUoJlNjcmlwdDo6U2NyaXB0Vk0pPj4oKS0+T3JpZ2luYWwoKShzdGFjaywgc2NyX2dsb2JhbHMsIHByb2dyYW0sIGN0eCk7DQoJfQ0KfQ==
+#include "core/hooking/DetourHook.hpp"
+#include "game/hooks/Hooks.hpp"
+#include "game/backend/ScriptPatches.hpp"
+
+namespace YimMenu::Hooks
+{
+	int Script::ScriptVM(uint64_t* stack, uint64_t** scr_globals, rage::scrProgram* program, void* ctx)
+	{
+		if (g_Running)
+		{
+			ScriptPatches::OnScriptVMEnter(program);
+			auto res = BaseHook::Get<Script::ScriptVM, DetourHook<decltype(&Script::ScriptVM)>>()->Original()(stack, scr_globals, program, ctx);
+			ScriptPatches::OnScriptVMLeave(program);
+			return res;
+		}
+		return BaseHook::Get<Script::ScriptVM, DetourHook<decltype(&Script::ScriptVM)>>()->Original()(stack, scr_globals, program, ctx);
+	}
+}

@@ -1,1 +1,27 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1N0YXRzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBJbmZpbml0ZUNvbWJhdFJvbGwgOiBwdWJsaWMgTG9vcGVkQ29tbWFuZAoJewoJCXVzaW5nIExvb3BlZENvbW1hbmQ6Okxvb3BlZENvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPblRpY2soKSBvdmVycmlkZQoJCXsKCQkJaWYgKCEqUG9pbnRlcnMuSXNTZXNzaW9uU3RhcnRlZCkKCQkJewoJCQkJZm9yIChpbnQgaSA9IDA7IGkgPD0gMjsgaSsrKQoJCQkJCVN0YXRzOjpTZXRJbnQoIlNQIiArIHN0ZDo6dG9fc3RyaW5nKGkpICsgIl9TSE9PVElOR19BQklMSVRZIiwgMTUwKTsKCQkJfQoJCQllbHNlCgkJCXsKCQkJCVN0YXRzOjpTZXRJbnQoIk1QWF9TSE9PVElOR19BQklMSVRZIiwgMTUwKTsKCQkJfQoJCX0KCX07CgoJc3RhdGljIEluZmluaXRlQ29tYmF0Um9sbCBfSW5maW5pdGVDb21iYXRSb2xseyJpbmZpbml0ZWNvbWJhdHJvbGwiLCAi5peg6ZmQ57+75ruaIiwgIuWFgeiuuOS9oOaXoOmZkOe/u+a7miJ9Owp9Ow==
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/gta/Stats.hpp"
+
+namespace YimMenu::Features
+{
+	class InfiniteCombatRoll : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			if (!*Pointers.IsSessionStarted)
+			{
+				for (int i = 0; i <= 2; i++)
+					Stats::SetInt("SP" + std::to_string(i) + "_SHOOTING_ABILITY", 150);
+			}
+			else
+			{
+				Stats::SetInt("MPX_SHOOTING_ABILITY", 150);
+			}
+		}
+	};
+
+	static InfiniteCombatRoll _InfiniteCombatRoll{"infinitecombatroll", "无限翻滚", "允许你无限翻滚"};
+};

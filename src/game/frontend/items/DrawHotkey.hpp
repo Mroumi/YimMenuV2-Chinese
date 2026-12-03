@@ -1,1 +1,7 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9Ib3RrZXlTeXN0ZW0uaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCXZvaWQgRHJhd0hvdGtleShDb21tYW5kTGluayogbGluaywgc3RkOjpzdHJpbmdfdmlldyBsYWJlbCk7DQp9
+#pragma once
+#include "core/commands/HotkeySystem.hpp"
+
+namespace YimMenu
+{
+	void DrawHotkey(CommandLink* link, std::string_view label);
+}

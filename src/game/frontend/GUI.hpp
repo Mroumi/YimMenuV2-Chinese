@@ -1,1 +1,80 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgR1VJIGZpbmFsDQoJew0KCXB1YmxpYzoNCgkJc3RhdGljIHZvaWQgSW5pdCgpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuSW5pdEltcGwoKTsNCgkJfQ0KDQoJCXN0YXRpYyBib29sIElzT3BlbigpDQoJCXsNCgkJCXJldHVybiBHZXRJbnN0YW5jZSgpLm1fSXNPcGVuOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgVG9nZ2xlKCkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5tX0lzT3BlbiBePSB0cnVlOw0KCQl9DQoNCgkJc3RhdGljIGJvb2wgSXNVc2luZ0tleWJvYXJkKCkNCgkJew0KCQkJcmV0dXJuIEltR3VpOjpHZXRJTygpLldhbnRUZXh0SW5wdXQ7DQoJCX0NCg0KCQlzdGF0aWMgdm9pZCBSdW5TY3JpcHQoKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLlJ1blNjcmlwdEltcGwoKTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIFNldE9uYm9hcmRpbmcoYm9vbCBzdGF0ZSkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5TZXRPbmJvYXJkaW5nSW1wbChzdGF0ZSk7DQoJCX0NCg0KCQlzdGF0aWMgYm9vbCBJc09uYm9hcmRpbmcoKQ0KCQl7DQoJCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5tX09uYm9hcmRpbmc7DQoJCX0NCg0KCQlzdGF0aWMgYm9vbCBJc01vdXNlT3ZlcnJpZGRlbigpDQoJCXsNCgkJCXJldHVybiBHZXRJbnN0YW5jZSgpLm1fTW91c2VPdmVycmlkZUNvdW50LmxvYWQoKSAhPSAwOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgVG9nZ2xlTW91c2UoKTsNCg0KCXByaXZhdGU6DQoJCWZyaWVuZCBjbGFzcyBMdWFVc2VySW50ZXJmYWNlOw0KDQoJCXN0YXRpYyB2b2lkIEFjcXVpcmVNb3VzZU92ZXJyaWRlKCkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5tX01vdXNlT3ZlcnJpZGVDb3VudC5mZXRjaF9hZGQoMSk7DQoJCX0NCg0KCQlzdGF0aWMgdm9pZCBSZWxlYXNlTW91c2VPdmVycmlkZSgpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkubV9Nb3VzZU92ZXJyaWRlQ291bnQuZmV0Y2hfc3ViKDEpOw0KCQl9DQoNCgkJdm9pZCBXbmRQcm9jKEhXTkQgaHduZCwgVUlOVCBtc2csIFdQQVJBTSB3cGFyYW0sIExQQVJBTSBscGFyYW0pOw0KDQoJCXZvaWQgSW5pdEltcGwoKTsNCgkJdm9pZCBTZXRPbmJvYXJkaW5nSW1wbChib29sIHN0YXRlKTsNCgkJdm9pZCBSdW5TY3JpcHRJbXBsKCk7DQoNCgkJc3RhdGljIEdVSSYgR2V0SW5zdGFuY2UoKQ0KCQl7DQoJCQlzdGF0aWMgR1VJIGl7fTsNCg0KCQkJcmV0dXJuIGk7DQoJCX0NCg0KCQlib29sIG1fSXNPcGVuOw0KCQlib29sIG1fT25ib2FyZGluZzsNCgkJc3RkOjphdG9taWM8c3RkOjp1aW50MzJfdD4gbV9Nb3VzZU92ZXJyaWRlQ291bnR7MH07DQoJfTsNCn0NCg==
+#pragma once
+
+namespace YimMenu
+{
+	class GUI final
+	{
+	public:
+		static void Init()
+		{
+			GetInstance().InitImpl();
+		}
+
+		static bool IsOpen()
+		{
+			return GetInstance().m_IsOpen;
+		}
+
+		static void Toggle()
+		{
+			GetInstance().m_IsOpen ^= true;
+		}
+
+		static bool IsUsingKeyboard()
+		{
+			return ImGui::GetIO().WantTextInput;
+		}
+
+		static void RunScript()
+		{
+			GetInstance().RunScriptImpl();
+		}
+
+		static void SetOnboarding(bool state)
+		{
+			GetInstance().SetOnboardingImpl(state);
+		}
+
+		static bool IsOnboarding()
+		{
+			return GetInstance().m_Onboarding;
+		}
+
+		static bool IsMouseOverridden()
+		{
+			return GetInstance().m_MouseOverrideCount.load() != 0;
+		}
+
+		static void ToggleMouse();
+
+	private:
+		friend class LuaUserInterface;
+
+		static void AcquireMouseOverride()
+		{
+			GetInstance().m_MouseOverrideCount.fetch_add(1);
+		}
+
+		static void ReleaseMouseOverride()
+		{
+			GetInstance().m_MouseOverrideCount.fetch_sub(1);
+		}
+
+		void WndProc(HWND hwnd, UINT msg, WPARAM wparam, LPARAM lparam);
+
+		void InitImpl();
+		void SetOnboardingImpl(bool state);
+		void RunScriptImpl();
+
+		static GUI& GetInstance()
+		{
+			static GUI i{};
+
+			return i;
+		}
+
+		bool m_IsOpen;
+		bool m_Onboarding;
+		std::atomic<std::uint32_t> m_MouseOverrideCount{0};
+	};
+}

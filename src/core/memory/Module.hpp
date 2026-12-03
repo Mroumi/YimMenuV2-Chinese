@@ -1,1 +1,168 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiUG9pbnRlckNhbGN1bGF0b3IuaHBwIg0KI2luY2x1ZGUgImNvbW1vbi5ocHAiDQoNCiNpbmNsdWRlIDx0eXBlX3RyYWl0cz4NCg0KI2luY2x1ZGUgPHdpbnRlcm5sLmg+DQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCgljb25jZXB0IFN5bWJvbCA9IHN0ZDo6aXNfY29udmVydGlibGVfdjxULCBpbnQ+IHx8IHN0ZDo6aXNfY29udmVydGlibGVfdjxULCBzdGQ6OnN0cmluZ192aWV3PjsNCg0KCWNsYXNzIE1vZHVsZQ0KCXsNCglwdWJsaWM6DQoJCU1vZHVsZShMRFJfREFUQV9UQUJMRV9FTlRSWSogZGxsRW50cnkpOw0KCQl+TW9kdWxlKCkgPSBkZWZhdWx0Ow0KDQoJCWNvbnN0IHN0ZDo6c3RyaW5nX3ZpZXcgTmFtZSgpIGNvbnN0Ow0KCQlpbmxpbmUgY29uc3Qgc3RkOjp1aW50cHRyX3QgQmFzZSgpIGNvbnN0Ow0KCQlpbmxpbmUgY29uc3Qgc3RkOjp1aW50cHRyX3QgU2l6ZSgpIGNvbnN0Ow0KCQlpbmxpbmUgY29uc3Qgc3RkOjp1aW50cHRyX3QgRW5kKCkgY29uc3Q7DQoNCgkJLyoqDQoJCSAqIEBicmllZiBQYXJzZXMgdGhlIEVBVCBvZiB0aGUgbW9kdWxlIGZvciB0aGUgcmVxdWVzdGVkIHN5bWJvbCBuYW1lDQoJCSAqIA0KCQkgKiBAcGFyYW0gc3ltYm9sTmFtZSBUaGUgZnVuY3Rpb24gbmFtZQ0KCQkgKiBAcmV0dXJuIHZvaWQqIEZ1bmN0aW9uIGFkZHJlc3Mgb2YgdGhlIGV4cG9ydGVkIGZ1bmN0aW9uDQoJCSAqLw0KCQl0ZW1wbGF0ZTx0eXBlbmFtZSBSID0gdm9pZCo+DQoJCVIgR2V0RXhwb3J0KGNvbnN0IHN0ZDo6c3RyaW5nX3ZpZXcgc3ltYm9sTmFtZSkgY29uc3Q7DQoJCS8qKg0KCQkgKiBAYnJpZWYgUGFyc2VzIHRoZSBFQVQgb2YgdGhlIG1vZHVsZSBmb3IgdGhlIHJlcXVlc3RlZCBzeW1ib2wgb3JkaW5hbA0KCQkgKiANCgkJICogQHBhcmFtIG9yZGluYWwgVGhlIGZ1bmN0aW9uIG9yZGluYWwNCgkJICogQHJldHVybiB2b2lkKiBGdW5jdGlvbiBhZGRyZXNzIG9mIHRoZSBleHBvcnRlZCBmdW5jdGlvbg0KCQkgKi8NCgkJdGVtcGxhdGU8dHlwZW5hbWUgUiA9IHZvaWQqPg0KCQlSIEdldEV4cG9ydChjb25zdCBpbnQgb3JkaW5hbCkgY29uc3Q7DQoJCS8qKg0KCQkgKiBAYnJpZWYgQ2hlY2tzIGlmIHRoZSBtb2R1bGUgZXhwb3J0cyBhIGZ1bmN0aW9uIHdpdGggdGhlIGdpdmVuIG5hbWUNCgkJICogDQoJCSAqIEBwYXJhbSBzeW1ib2xOYW1lIFRoZSBmdW5jdGlvbiBuYW1lDQoJCSAqIEByZXR1cm4gdHJ1ZSBJZiB0aGUgZnVuY3Rpb24gaXMgZXhwb3J0ZWQNCgkJICogQHJldHVybiBmYWxzZSBJZiB0aGUgZnVuY3Rpb24gaXMgbm90IGV4cG9ydGVkDQoJCSAqLw0KCQlbW25vZGlzY2FyZF1dDQoJCWJvb2wgSXNFeHBvcnRlZChjb25zdCBzdGQ6OnN0cmluZ192aWV3IHN5bWJvbE5hbWUpIGNvbnN0Ow0KCQkvKioNCgkJICogQGJyaWVmIENoZWNrcyBpZiB0aGUgbW9kdWxlIGV4cG9ydHMgYSBmdW5jdGlvbiB3aXRoIHRoZSBnaXZlbiBvcmRpbmFsDQoJCSAqIA0KCQkgKiBAcGFyYW0gb3JkaW5hbCBUaGUgZnVuY3Rpb24gb3JkaW5hbA0KCQkgKiBAcmV0dXJuIHRydWUgSWYgdGhlIGZ1bmN0aW9uIGlzIGV4cG9ydGVkDQoJCSAqIEByZXR1cm4gZmFsc2UgSWYgdGhlIGZ1bmN0aW9uIGlzIG5vdCBleHBvcnRlZA0KCQkgKi8NCgkJW1tub2Rpc2NhcmRdXQ0KCQlib29sIElzRXhwb3J0ZWQoY29uc3QgaW50IG9yZGluYWwpIGNvbnN0Ow0KCQkvKioNCgkJICogQGJyaWVmIEdldHMgdGhlIGFkZHJlc3Mgb2YgdGhlIGltcG9ydCBmdW5jdGlvbg0KCQkgKiANCgkJICogQHBhcmFtIG1vZHVsZU5hbWUgVGhlIG1vZHVsZSB0byBnZXQgdGhlIGltcG9ydCBmcm9tDQoJCSAqIEBwYXJhbSBzeW1ib2xOYW1lIFRoZSBmdW5jdGlvbiBuYW1lDQoJCSAqIEByZXR1cm4gdm9pZCoqIA0KCQkgKi8NCgkJdm9pZCoqIEdldEltcG9ydChjb25zdCBzdGQ6OnN0cmluZ192aWV3IG1vZHVsZU5hbWUsIGNvbnN0IHN0ZDo6c3RyaW5nX3ZpZXcgc3ltYm9sTmFtZSkgY29uc3Q7DQoNCgkJYm9vbCBWYWxpZCgpIGNvbnN0Ow0KDQoJCUlNQUdFX05UX0hFQURFUlMqIEdldE50SGVhZGVyKCkgY29uc3Q7DQoNCglwcml2YXRlOg0KCQl0ZW1wbGF0ZTx0eXBlbmFtZSBSID0gdm9pZCosIFN5bWJvbCBUPg0KCQlSIEdldEV4cG9ydEltcGwoY29uc3QgVCBzeW1ib2wpIGNvbnN0Ow0KDQoJcHJpdmF0ZToNCgkJY29uc3Qgc3RkOjpmaWxlc3lzdGVtOjpwYXRoIG1fUGF0aDsNCgkJY29uc3Qgc3RkOjpzdHJpbmcgbV9OYW1lOw0KCQlQb2ludGVyQ2FsY3VsYXRvciBtX0Jhc2U7DQoJCXN0ZDo6dWludHB0cl90IG1fU2l6ZTsNCgl9Ow0KDQoJaW5saW5lIGNvbnN0IHN0ZDo6dWludHB0cl90IE1vZHVsZTo6QmFzZSgpIGNvbnN0DQoJew0KCQlyZXR1cm4gbV9CYXNlLkFzPHN0ZDo6dWludHB0cl90PigpOw0KCX0NCg0KCWlubGluZSBjb25zdCBzdGQ6OnVpbnRwdHJfdCBNb2R1bGU6OlNpemUoKSBjb25zdA0KCXsNCgkJcmV0dXJuIG1fU2l6ZTsNCgl9DQoNCglpbmxpbmUgY29uc3Qgc3RkOjp1aW50cHRyX3QgTW9kdWxlOjpFbmQoKSBjb25zdA0KCXsNCgkJcmV0dXJuIEJhc2UoKSArIG1fU2l6ZTsNCgl9DQoNCgl0ZW1wbGF0ZTx0eXBlbmFtZSBSPg0KCWlubGluZSBSIE1vZHVsZTo6R2V0RXhwb3J0KGNvbnN0IHN0ZDo6c3RyaW5nX3ZpZXcgbmFtZSkgY29uc3QNCgl7DQoJCWF1dG8gcmVzdWx0ID0gR2V0RXhwb3J0SW1wbDxSLCBkZWNsdHlwZShuYW1lKT4obmFtZSk7DQoJCWlmIChyZXN1bHQpDQoJCQlyZXR1cm4gcmVzdWx0Ow0KDQoJCUxPRyhGQVRBTCkgPDwgIkNhbm5vdCBmaW5kIGV4cG9ydDogIiA8PCBuYW1lOw0KCQlyZXR1cm4gbnVsbHB0cjsNCgl9DQoNCgl0ZW1wbGF0ZTx0eXBlbmFtZSBSPg0KCWlubGluZSBSIE1vZHVsZTo6R2V0RXhwb3J0KGNvbnN0IGludCBvcmRpbmFsKSBjb25zdA0KCXsNCgkJYXV0byByZXN1bHQgPSBHZXRFeHBvcnRJbXBsPFIsIGRlY2x0eXBlKG9yZGluYWwpPihvcmRpbmFsKTsNCgkJaWYgKHJlc3VsdCkNCgkJCXJldHVybiByZXN1bHQ7DQoNCgkJTE9HKEZBVEFMKSA8PCAiQ2Fubm90IGZpbmQgZXhwb3J0OiAiIDw8IG9yZGluYWw7DQoJCXJldHVybiBudWxscHRyOw0KCX0NCg0KCWlubGluZSBib29sIE1vZHVsZTo6SXNFeHBvcnRlZChjb25zdCBzdGQ6OnN0cmluZ192aWV3IHN5bWJvbE5hbWUpIGNvbnN0DQoJew0KCQlyZXR1cm4gR2V0RXhwb3J0SW1wbDx2b2lkKiwgZGVjbHR5cGUoc3ltYm9sTmFtZSk+KHN5bWJvbE5hbWUpICE9IG51bGxwdHI7DQoJfQ0KDQoJaW5saW5lIGJvb2wgTW9kdWxlOjpJc0V4cG9ydGVkKGNvbnN0IGludCBvcmRpbmFsKSBjb25zdA0KCXsNCgkJcmV0dXJuIEdldEV4cG9ydEltcGw8dm9pZCosIGRlY2x0eXBlKG9yZGluYWwpPihvcmRpbmFsKSAhPSBudWxscHRyOw0KCX0NCg0KCXRlbXBsYXRlPHR5cGVuYW1lIFIsIFN5bWJvbCBUPg0KCWlubGluZSBSIE1vZHVsZTo6R2V0RXhwb3J0SW1wbChjb25zdCBUIHN5bWJvbCkgY29uc3QNCgl7DQoJCWNvbnN0IGF1dG8gbnRIZWFkZXIgPSBHZXROdEhlYWRlcigpOw0KCQlpZiAoIW50SGVhZGVyKQ0KCQkJcmV0dXJuIG51bGxwdHI7DQoNCgkJY29uc3QgYXV0byBpbWFnZURhdGFEaXJlY3RvcnkgPSBudEhlYWRlci0+T3B0aW9uYWxIZWFkZXIuRGF0YURpcmVjdG9yeVtJTUFHRV9ESVJFQ1RPUllfRU5UUllfRVhQT1JUXTsNCgkJY29uc3QgYXV0byBleHBvcnREaXJlY3RvcnkgPSBtX0Jhc2UuQWRkKGltYWdlRGF0YURpcmVjdG9yeS5WaXJ0dWFsQWRkcmVzcykuQXM8SU1BR0VfRVhQT1JUX0RJUkVDVE9SWSo+KCk7DQoJCWNvbnN0IGF1dG8gbmFtZXNPZmZzZXRzID0gbV9CYXNlLkFkZChleHBvcnREaXJlY3RvcnktPkFkZHJlc3NPZk5hbWVzKS5BczxEV09SRCo+KCk7DQoJCWNvbnN0IGF1dG8gb3JkaW5hbE9mZnNldHMgPSBtX0Jhc2UuQWRkKGV4cG9ydERpcmVjdG9yeS0+QWRkcmVzc09mTmFtZU9yZGluYWxzKS5Bczx1aW50MTZfdCo+KCk7DQoJCWNvbnN0IGF1dG8gZnVuY09mZnNldHMgPSBtX0Jhc2UuQWRkKGV4cG9ydERpcmVjdG9yeS0+QWRkcmVzc09mRnVuY3Rpb25zKS5BczxEV09SRCo+KCk7DQoNCgkJZm9yIChzdGQ6OnNpemVfdCBpID0gMDsgaSA8IGV4cG9ydERpcmVjdG9yeS0+TnVtYmVyT2ZOYW1lczsgaSsrKQ0KCQl7DQoJCQlpZiBjb25zdGV4cHIgKHN0ZDo6aXNfY29udmVydGlibGVfdjxULCBpbnQ+KQ0KCQkJew0KCQkJCWlmIChleHBvcnREaXJlY3RvcnktPkJhc2UgKyBvcmRpbmFsT2Zmc2V0c1tpXSAhPSBzeW1ib2wpDQoJCQkJCWNvbnRpbnVlOw0KDQoJCQkJcmV0dXJuIG1fQmFzZS5BZGQoZnVuY09mZnNldHNbb3JkaW5hbE9mZnNldHNbaV1dKS5BczxSPigpOw0KCQkJfQ0KCQkJZWxzZSBpZiBjb25zdGV4cHIgKHN0ZDo6aXNfY29udmVydGlibGVfdjxULCBzdGQ6OnN0cmluZ192aWV3PikNCgkJCXsNCgkJCQljb25zdCBhdXRvIGZ1bmN0aW9uTmFtZSA9IG1fQmFzZS5BZGQobmFtZXNPZmZzZXRzW2ldKS5Bczxjb25zdCBjaGFyKj4oKTsNCgkJCQlpZiAoc3RyY21wKGZ1bmN0aW9uTmFtZSwgc3ltYm9sLmRhdGEoKSkpDQoJCQkJCWNvbnRpbnVlOw0KDQoJCQkJcmV0dXJuIG1fQmFzZS5BZGQoZnVuY09mZnNldHNbb3JkaW5hbE9mZnNldHNbaV1dKS5BczxSPigpOw0KCQkJfQ0KCQkJZWxzZQ0KCQkJew0KCQkJCXN0YXRpY19hc3NlcnQoZmFsc2UsICJVbnN1cHBvcnRlZCBzeW1ib2wgdHlwZSIpOw0KCQkJfQ0KCQl9DQoNCgkJcmV0dXJuIG51bGxwdHI7DQoJfQ0KfQ==
+#pragma once
+#include "PointerCalculator.hpp"
+#include "common.hpp"
+
+#include <type_traits>
+
+#include <winternl.h>
+
+namespace YimMenu
+{
+	template<typename T>
+	concept Symbol = std::is_convertible_v<T, int> || std::is_convertible_v<T, std::string_view>;
+
+	class Module
+	{
+	public:
+		Module(LDR_DATA_TABLE_ENTRY* dllEntry);
+		~Module() = default;
+
+		const std::string_view Name() const;
+		inline const std::uintptr_t Base() const;
+		inline const std::uintptr_t Size() const;
+		inline const std::uintptr_t End() const;
+
+		/**
+		 * @brief Parses the EAT of the module for the requested symbol name
+		 * 
+		 * @param symbolName The function name
+		 * @return void* Function address of the exported function
+		 */
+		template<typename R = void*>
+		R GetExport(const std::string_view symbolName) const;
+		/**
+		 * @brief Parses the EAT of the module for the requested symbol ordinal
+		 * 
+		 * @param ordinal The function ordinal
+		 * @return void* Function address of the exported function
+		 */
+		template<typename R = void*>
+		R GetExport(const int ordinal) const;
+		/**
+		 * @brief Checks if the module exports a function with the given name
+		 * 
+		 * @param symbolName The function name
+		 * @return true If the function is exported
+		 * @return false If the function is not exported
+		 */
+		[[nodiscard]]
+		bool IsExported(const std::string_view symbolName) const;
+		/**
+		 * @brief Checks if the module exports a function with the given ordinal
+		 * 
+		 * @param ordinal The function ordinal
+		 * @return true If the function is exported
+		 * @return false If the function is not exported
+		 */
+		[[nodiscard]]
+		bool IsExported(const int ordinal) const;
+		/**
+		 * @brief Gets the address of the import function
+		 * 
+		 * @param moduleName The module to get the import from
+		 * @param symbolName The function name
+		 * @return void** 
+		 */
+		void** GetImport(const std::string_view moduleName, const std::string_view symbolName) const;
+
+		bool Valid() const;
+
+		IMAGE_NT_HEADERS* GetNtHeader() const;
+
+	private:
+		template<typename R = void*, Symbol T>
+		R GetExportImpl(const T symbol) const;
+
+	private:
+		const std::filesystem::path m_Path;
+		const std::string m_Name;
+		PointerCalculator m_Base;
+		std::uintptr_t m_Size;
+	};
+
+	inline const std::uintptr_t Module::Base() const
+	{
+		return m_Base.As<std::uintptr_t>();
+	}
+
+	inline const std::uintptr_t Module::Size() const
+	{
+		return m_Size;
+	}
+
+	inline const std::uintptr_t Module::End() const
+	{
+		return Base() + m_Size;
+	}
+
+	template<typename R>
+	inline R Module::GetExport(const std::string_view name) const
+	{
+		auto result = GetExportImpl<R, decltype(name)>(name);
+		if (result)
+			return result;
+
+		LOG(FATAL) << "Cannot find export: " << name;
+		return nullptr;
+	}
+
+	template<typename R>
+	inline R Module::GetExport(const int ordinal) const
+	{
+		auto result = GetExportImpl<R, decltype(ordinal)>(ordinal);
+		if (result)
+			return result;
+
+		LOG(FATAL) << "Cannot find export: " << ordinal;
+		return nullptr;
+	}
+
+	inline bool Module::IsExported(const std::string_view symbolName) const
+	{
+		return GetExportImpl<void*, decltype(symbolName)>(symbolName) != nullptr;
+	}
+
+	inline bool Module::IsExported(const int ordinal) const
+	{
+		return GetExportImpl<void*, decltype(ordinal)>(ordinal) != nullptr;
+	}
+
+	template<typename R, Symbol T>
+	inline R Module::GetExportImpl(const T symbol) const
+	{
+		const auto ntHeader = GetNtHeader();
+		if (!ntHeader)
+			return nullptr;
+
+		const auto imageDataDirectory = ntHeader->OptionalHeader.DataDirectory[IMAGE_DIRECTORY_ENTRY_EXPORT];
+		const auto exportDirectory = m_Base.Add(imageDataDirectory.VirtualAddress).As<IMAGE_EXPORT_DIRECTORY*>();
+		const auto namesOffsets = m_Base.Add(exportDirectory->AddressOfNames).As<DWORD*>();
+		const auto ordinalOffsets = m_Base.Add(exportDirectory->AddressOfNameOrdinals).As<uint16_t*>();
+		const auto funcOffsets = m_Base.Add(exportDirectory->AddressOfFunctions).As<DWORD*>();
+
+		for (std::size_t i = 0; i < exportDirectory->NumberOfNames; i++)
+		{
+			if constexpr (std::is_convertible_v<T, int>)
+			{
+				if (exportDirectory->Base + ordinalOffsets[i] != symbol)
+					continue;
+
+				return m_Base.Add(funcOffsets[ordinalOffsets[i]]).As<R>();
+			}
+			else if constexpr (std::is_convertible_v<T, std::string_view>)
+			{
+				const auto functionName = m_Base.Add(namesOffsets[i]).As<const char*>();
+				if (strcmp(functionName, symbol.data()))
+					continue;
+
+				return m_Base.Add(funcOffsets[ordinalOffsets[i]]).As<R>();
+			}
+			else
+			{
+				static_assert(false, "Unsupported symbol type");
+			}
+		}
+
+		return nullptr;
+	}
+}

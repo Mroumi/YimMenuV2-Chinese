@@ -1,1 +1,21 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9kYXRhL1dlYXBvbnMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCWNsYXNzIEdpdmVNYXhBbW1vIDogcHVibGljIENvbW1hbmQKCXsKCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQl7CgkJCWZvciAoYXV0byB3ZWFwb24gOiBnX1dlYXBvbkhhc2hlcykKCQkJewoJCQkJU2VsZjo6R2V0UGVkKCkuU2V0TWF4QW1tb0ZvcldlYXBvbih3ZWFwb24pOwoJCQl9CgkJfQoJfTsKCglzdGF0aWMgR2l2ZU1heEFtbW8gX0dpdmVNYXhBbW1veyJnaXZlbWF4YW1tbyIsICLooaXmu6HlvLnoja8iLCAi5bCG5L2g55qE5by56I2v6KGl5YWF6Iez5LiK6ZmQ44CCIn07Cn0=
+﻿#include "core/commands/Command.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/data/Weapons.hpp"
+
+namespace YimMenu::Features
+{
+	class GiveMaxAmmo : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			for (auto weapon : g_WeaponHashes)
+			{
+				Self::GetPed().SetMaxAmmoForWeapon(weapon);
+			}
+		}
+	};
+
+	static GiveMaxAmmo _GiveMaxAmmo{"givemaxammo", "补满弹药", "将你的弹药补充至上限。"};
+}

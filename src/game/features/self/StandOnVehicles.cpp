@@ -1,1 +1,18 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBTdGFuZE9uVmVoaWNsZXMgOiBwdWJsaWMgTG9vcGVkQ29tbWFuZAoJewoJCXVzaW5nIExvb3BlZENvbW1hbmQ6Okxvb3BlZENvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPblRpY2soKSBvdmVycmlkZQoJCXsKCQkJUEVEOjpTRVRfUEVEX1JFU0VUX0ZMQUcoU2VsZjo6R2V0UGVkKCkuR2V0SGFuZGxlKCksIDI3NCwgdHJ1ZSk7CgkJfQoJfTsKCglzdGF0aWMgU3RhbmRPblZlaGljbGVzIF9TdGFuZE9uVmVoaWNsZXN7InN0YW5kb252ZWhpY2xlcyIsICLnq5nnq4vlnKjovb3lhbfkuIoiLCAi6Ziy5q2i5L2g56uZ5Zyo6L295YW36aG26YOo5pe25Ye6546w5biD5aiD5aiD5pWI5p6c44CCIn07Cn07Cg==
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Features
+{
+	class StandOnVehicles : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			PED::SET_PED_RESET_FLAG(Self::GetPed().GetHandle(), 274, true);
+		}
+	};
+
+	static StandOnVehicles _StandOnVehicles{"standonvehicles", "站立在载具上", "防止你站在载具顶部时出现布娃娃效果。"};
+};

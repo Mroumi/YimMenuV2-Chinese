@@ -1,1 +1,47 @@
-I2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YUxpYnJhcnkuaHBwIg0KI2luY2x1ZGUgImNvcmUvc2NyaXB0aW5nL0x1YVNjcmlwdC5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhVXRpbHMuaHBwIg0KI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdHMuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudTo6THVhDQp7DQoJY2xhc3MgU2NyaXB0cyA6IEx1YUxpYnJhcnkNCgl7DQoJCXVzaW5nIEx1YUxpYnJhcnk6Okx1YUxpYnJhcnk7DQoNCiAgICAgICAgc3RhdGljIGludCBJc0FjdGl2ZShsdWFfU3RhdGUqIHN0YXRlKQ0KICAgICAgICB7DQogICAgICAgICAgICBsdWFfcHVzaGJvb2xlYW4oc3RhdGUsIFlpbU1lbnU6OlNjcmlwdHM6OklzU2NyaXB0QWN0aXZlKEdldEhhc2hBcmd1bWVudChzdGF0ZSwgMSkpKTsNCiAgICAgICAgICAgIHJldHVybiAxOw0KICAgICAgICB9DQoNCiAgICAgICAgc3RhdGljIGludCBSdW5Bc1NjcmlwdChsdWFfU3RhdGUqIHN0YXRlKQ0KICAgICAgICB7DQogICAgICAgICAgICBhdXRvIHNjcmlwdF9oYXNoID0gR2V0SGFzaEFyZ3VtZW50KHN0YXRlLCAxKTsNCiAgICAgICAgICAgIGx1YUxfY2hlY2t0eXBlKHN0YXRlLCAyLCBMVUFfVEZVTkNUSU9OKTsNCg0KICAgICAgICAgICAgYXV0byB0aHJlYWQgPSBZaW1NZW51OjpTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkKHNjcmlwdF9oYXNoKTsNCiAgICAgICAgICAgIGlmICghdGhyZWFkKQ0KICAgICAgICAgICAgICAgIHJldHVybiAwOw0KDQogICAgICAgICAgICBsdWFfcHVzaHZhbHVlKHN0YXRlLCAyKTsNCiAgICAgICAgICAgIA0KICAgICAgICAgICAgWWltTWVudTo6U2NyaXB0czo6UnVuQXNTY3JpcHQodGhyZWFkLCBbc3RhdGVdIHsNCiAgICAgICAgICAgICAgICBhdXRvJiBzY3JpcHQgPSBMdWFTY3JpcHQ6OkdldFNjcmlwdChzdGF0ZSk7DQogICAgICAgICAgICAgICAgc2NyaXB0LkNhbGxGdW5jdGlvbigwLCAwLCBzdGF0ZSk7DQogICAgICAgICAgICB9KTsNCg0KCQkJcmV0dXJuIDA7DQogICAgICAgIH0NCg0KCQl2aXJ0dWFsIHZvaWQgUmVnaXN0ZXIobHVhX1N0YXRlKiBzdGF0ZSkgb3ZlcnJpZGUNCgkJew0KCQkJbHVhX25ld3RhYmxlKHN0YXRlKTsNCgkJCVNldEZ1bmN0aW9uKHN0YXRlLCBJc0FjdGl2ZSwgImlzX2FjdGl2ZSIpOw0KCQkJU2V0RnVuY3Rpb24oc3RhdGUsIFJ1bkFzU2NyaXB0LCAicnVuX2FzX3NjcmlwdCIpOw0KCQkJbHVhX3NldGdsb2JhbChzdGF0ZSwgInNjcmlwdHMiKTsNCgkJfQ0KCX07DQoNCglTY3JpcHRzIF9TY3JpcHRzOw0KfQ==
+#include "core/scripting/LuaLibrary.hpp"
+#include "core/scripting/LuaScript.hpp"
+#include "core/scripting/LuaUtils.hpp"
+#include "game/gta/Scripts.hpp"
+
+namespace YimMenu::Lua
+{
+	class Scripts : LuaLibrary
+	{
+		using LuaLibrary::LuaLibrary;
+
+        static int IsActive(lua_State* state)
+        {
+            lua_pushboolean(state, YimMenu::Scripts::IsScriptActive(GetHashArgument(state, 1)));
+            return 1;
+        }
+
+        static int RunAsScript(lua_State* state)
+        {
+            auto script_hash = GetHashArgument(state, 1);
+            luaL_checktype(state, 2, LUA_TFUNCTION);
+
+            auto thread = YimMenu::Scripts::FindScriptThread(script_hash);
+            if (!thread)
+                return 0;
+
+            lua_pushvalue(state, 2);
+            
+            YimMenu::Scripts::RunAsScript(thread, [state] {
+                auto& script = LuaScript::GetScript(state);
+                script.CallFunction(0, 0, state);
+            });
+
+			return 0;
+        }
+
+		virtual void Register(lua_State* state) override
+		{
+			lua_newtable(state);
+			SetFunction(state, IsActive, "is_active");
+			SetFunction(state, RunAsScript, "run_as_script");
+			lua_setglobal(state, "scripts");
+		}
+	};
+
+	Scripts _Scripts;
+}

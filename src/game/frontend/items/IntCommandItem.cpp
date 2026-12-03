@@ -1,1 +1,43 @@
-77u/I2luY2x1ZGUgIkl0ZW1zLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0NvbW1hbmRzLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvSW50Q29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2Zyb250ZW5kL3dpZGdldHMvdG9nZ2xlL2ltZ3VpX3RvZ2dsZS5ocHAiCgpuYW1lc3BhY2UgWWltTWVudQp7CglJbnRDb21tYW5kSXRlbTo6SW50Q29tbWFuZEl0ZW0oam9hYXRfdCBpZCwgc3RkOjpvcHRpb25hbDxzdGQ6OnN0cmluZz4gbGFiZWxfb3ZlcnJpZGUsIGJvb2wgdXNlX3NsaWRlcikgOgoJICAgIG1fdXNlU2xpZGVyKHVzZV9zbGlkZXIpLAoJICAgIG1fQ29tbWFuZChDb21tYW5kczo6R2V0Q29tbWFuZDxJbnRDb21tYW5kPihpZCkpLAoJICAgIG1fTGFiZWxPdmVycmlkZShsYWJlbF9vdmVycmlkZSkKCXsKCX0KCgl2b2lkIEludENvbW1hbmRJdGVtOjpEcmF3KCkKCXsKCQlpZiAoIW1fQ29tbWFuZCkKCQl7CgkJCUltR3VpOjpUZXh0KCLmnKrnn6XvvIEiKTsKCQkJcmV0dXJuOwoJCX0KCgkJaW50IHZhbHVlID0gbV9Db21tYW5kLT5HZXRTdGF0ZSgpOwoJCWF1dG8gbGFiZWwgPSBtX0xhYmVsT3ZlcnJpZGUuaGFzX3ZhbHVlKCkgPyBtX0xhYmVsT3ZlcnJpZGUudmFsdWUoKS5jX3N0cigpIDogbV9Db21tYW5kLT5HZXRMYWJlbCgpLmNfc3RyKCk7CgkJaWYgKCFtX0NvbW1hbmQtPkdldE1pbmltdW0oKS5oYXNfdmFsdWUoKSB8fCAhbV9Db21tYW5kLT5HZXRNYXhpbXVtKCkuaGFzX3ZhbHVlKCkgfHwgIW1fdXNlU2xpZGVyKQoJCXsKCQkJSW1HdWk6OlNldE5leHRJdGVtV2lkdGgoMTUwKTsKCQkJaWYgKEltR3VpOjpJbnB1dEludChsYWJlbCwgJnZhbHVlKSkKCQkJewoJCQkJbV9Db21tYW5kLT5TZXRTdGF0ZSh2YWx1ZSk7CgkJCX0KCQl9CgkJZWxzZQoJCXsKCQkJSW1HdWk6OlNldE5leHRJdGVtV2lkdGgoMTUwKTsKCQkJaWYgKEltR3VpOjpTbGlkZXJJbnQobGFiZWwsICZ2YWx1ZSwgbV9Db21tYW5kLT5HZXRNaW5pbXVtKCkudmFsdWUoKSwgbV9Db21tYW5kLT5HZXRNYXhpbXVtKCkudmFsdWUoKSkpCgkJCXsKCQkJCW1fQ29tbWFuZC0+U2V0U3RhdGUodmFsdWUpOwoJCQl9CgkJfQoJfQp9
+﻿#include "Items.hpp"
+#include "core/commands/Command.hpp"
+#include "core/commands/Commands.hpp"
+#include "core/commands/IntCommand.hpp"
+#include "core/frontend/widgets/toggle/imgui_toggle.hpp"
+
+namespace YimMenu
+{
+	IntCommandItem::IntCommandItem(joaat_t id, std::optional<std::string> label_override, bool use_slider) :
+	    m_useSlider(use_slider),
+	    m_Command(Commands::GetCommand<IntCommand>(id)),
+	    m_LabelOverride(label_override)
+	{
+	}
+
+	void IntCommandItem::Draw()
+	{
+		if (!m_Command)
+		{
+			ImGui::Text("未知！");
+			return;
+		}
+
+		int value = m_Command->GetState();
+		auto label = m_LabelOverride.has_value() ? m_LabelOverride.value().c_str() : m_Command->GetLabel().c_str();
+		if (!m_Command->GetMinimum().has_value() || !m_Command->GetMaximum().has_value() || !m_useSlider)
+		{
+			ImGui::SetNextItemWidth(150);
+			if (ImGui::InputInt(label, &value))
+			{
+				m_Command->SetState(value);
+			}
+		}
+		else
+		{
+			ImGui::SetNextItemWidth(150);
+			if (ImGui::SliderInt(label, &value, m_Command->GetMinimum().value(), m_Command->GetMaximum().value()))
+			{
+				m_Command->SetState(value);
+			}
+		}
+	}
+}

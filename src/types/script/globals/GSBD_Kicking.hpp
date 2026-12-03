@@ -1,1 +1,10 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiLi4vdHlwZXMuaHBwIg0KDQpzdHJ1Y3QgR1NCRF9LaWNraW5nDQp7DQoJU0NSX0FSUkFZPHVpbnQ2NF90LCAzMj4gS2lja2VkUGxheWVyczsNCg0KCXN0YXRpYyBHU0JEX0tpY2tpbmcqIEdldCgpOw0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKEdTQkRfS2lja2luZykgPT0gMzMgKiA4KTs=
+#pragma once
+#include "../types.hpp"
+
+struct GSBD_Kicking
+{
+	SCR_ARRAY<uint64_t, 32> KickedPlayers;
+
+	static GSBD_Kicking* Get();
+};
+static_assert(sizeof(GSBD_Kicking) == 33 * 8);

@@ -1,1 +1,110 @@
-Ly8gQ3JlZGl0cyB0bzoNCi8vIGh0dHBzOi8vZ2l0aHViLmNvbS9wcmF5ZG9nL1JFRnJhbWV3b3JrL2Jsb2IvbWFzdGVyL3NyYy9EM0QxMkhvb2suY3BwDQovLyBodHRwczovL2dpdGh1Yi5jb20vcHJheWRvZy9SRUZyYW1ld29yay9ibG9iL21hc3Rlci9zcmMvRDNEMTJIb29rLmhwcA0KI3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS9ob29raW5nL1ZNVEhvb2suaHBwIg0KI2luY2x1ZGUgImdhbWUvcG9pbnRlcnMvUG9pbnRlcnMuaHBwIg0KI2luY2x1ZGUgPHdybC9jbGllbnQuaD4NCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCiAgICBjbGFzcyBEM0QxMkhvb2sNCiAgICB7DQogICAgcHVibGljOg0KICAgICAgICBzdGF0aWMgYm9vbCBJbml0KCkNCiAgICAgICAgew0KICAgICAgICAgICAgcmV0dXJuIEdldEluc3RhbmNlKCkuSW5pdEltcGwoKTsNCiAgICAgICAgfQ0KDQogICAgICAgIHN0YXRpYyB2b2lkIERlc3Ryb3koYm9vbCB1bmxvYWRpbmcgPSBmYWxzZSkNCiAgICAgICAgew0KICAgICAgICAgICAgR2V0SW5zdGFuY2UoKS5EZXN0cm95SW1wbCh1bmxvYWRpbmcpOw0KICAgICAgICB9DQoNCiAgICAgICAgc3RhdGljIHZvaWQgT25QcmVzZW50KHN0ZDo6ZnVuY3Rpb248dm9pZCgpPiBmbikNCiAgICAgICAgew0KICAgICAgICAgICAgR2V0SW5zdGFuY2UoKS5tX09uUHJlc2VudCA9IHN0ZDo6bW92ZShmbik7DQogICAgICAgIH0NCg0KICAgICAgICBzdGF0aWMgdm9pZCBPblJlc2l6ZUJ1ZmZlcnMoc3RkOjpmdW5jdGlvbjx2b2lkKCk+IGZuKQ0KICAgICAgICB7DQogICAgICAgICAgICBHZXRJbnN0YW5jZSgpLm1fT25SZXNpemVCdWZmZXJzID0gc3RkOjptb3ZlKGZuKTsNCiAgICAgICAgfQ0KDQogICAgICAgIHN0YXRpYyB2b2lkIE9uRGV2aWNlUmVzZXQoc3RkOjpmdW5jdGlvbjx2b2lkKCk+IGZuKQ0KICAgICAgICB7DQogICAgICAgICAgICBHZXRJbnN0YW5jZSgpLm1fT25EZXZpY2VSZXNldCA9IHN0ZDo6bW92ZShmbik7DQogICAgICAgIH0NCg0KICAgICAgICBzdGF0aWMgSURYR0lTd2FwQ2hhaW4zKiBHZXRTd2FwQ2hhaW4oKQ0KICAgICAgICB7DQogICAgICAgICAgICByZXR1cm4gR2V0SW5zdGFuY2UoKS5tX1N3YXBDaGFpbjsNCiAgICAgICAgfQ0KDQogICAgICAgIHN0YXRpYyBJRDNEMTJDb21tYW5kUXVldWUqIEdldENvbW1hbmRRdWV1ZSgpDQogICAgICAgIHsNCiAgICAgICAgICAgIGlmIChHZXRJbnN0YW5jZSgpLm1fQ29tbWFuZFF1ZXVlKQ0KICAgICAgICAgICAgICAgIHJldHVybiBHZXRJbnN0YW5jZSgpLm1fQ29tbWFuZFF1ZXVlLkdldCgpOw0KDQogICAgICAgICAgICByZXR1cm4gUG9pbnRlcnMuQ29tbWFuZFF1ZXVlID8gKlBvaW50ZXJzLkNvbW1hbmRRdWV1ZSA6IG51bGxwdHI7DQogICAgICAgIH0NCg0KICAgICAgICBzdGF0aWMgSFdORCBHZXRXaW5kb3coKQ0KICAgICAgICB7DQogICAgICAgICAgICByZXR1cm4gR2V0SW5zdGFuY2UoKS5tX1dpbmRvdzsNCiAgICAgICAgfQ0KDQogICAgcHJpdmF0ZToNCiAgICAgICAgLy8gVk1USG9vayBjbG9uZXMgdGhlIHZ0YWJsZSBwZXItaW5zdGFuY2UgKHNvIGhvb2tpbmcgb25lIG9iamVjdCBuZXZlcg0KICAgICAgICAvLyBhZmZlY3RzIGFub3RoZXIpLCB3aGljaCBpcyBleGFjdGx5IHRoZSBvcHBvc2l0ZSBvZiB3aGF0IHBoYXNlIDEgbmVlZHMsIHNvDQogICAgICAgIC8vIHRoaXMgb25lIHJhdyBwYXRjaCBpcyBkb25lIGJ5IGhhbmQuDQogICAgICAgIHN0cnVjdCBSYXdWdGFibGVQYXRjaA0KICAgICAgICB7DQogICAgICAgICAgICBib29sIEluc3RhbGwodm9pZCoqIHZ0YWJsZSwgc2l6ZV90IGluZGV4LCB2b2lkKiBuZXdGbik7DQogICAgICAgICAgICB2b2lkIFVuaW5zdGFsbCgpOw0KDQogICAgICAgICAgICB0ZW1wbGF0ZSA8dHlwZW5hbWUgVD4NCiAgICAgICAgICAgIFQgT3JpZ2luYWwoKSBjb25zdA0KICAgICAgICAgICAgew0KICAgICAgICAgICAgICAgIHJldHVybiByZWludGVycHJldF9jYXN0PFQ+KE9yaWdpbmFsRm4pOw0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICB2b2lkKiogU2xvdCA9IG51bGxwdHI7DQogICAgICAgICAgICB2b2lkKiBPcmlnaW5hbEZuID0gbnVsbHB0cjsNCiAgICAgICAgICAgIGJvb2wgSW5zdGFsbGVkID0gZmFsc2U7DQogICAgICAgIH07DQoNCiAgICAgICAgc3RhdGljIEQzRDEySG9vayYgR2V0SW5zdGFuY2UoKQ0KICAgICAgICB7DQogICAgICAgICAgICBzdGF0aWMgRDNEMTJIb29rIGluc3RhbmNlOw0KICAgICAgICAgICAgcmV0dXJuIGluc3RhbmNlOw0KICAgICAgICB9DQoNCiAgICAgICAgYm9vbCBJbml0SW1wbCgpOw0KICAgICAgICB2b2lkIERlc3Ryb3lJbXBsKGJvb2wgdW5sb2FkaW5nKTsNCiAgICAgICAgdm9pZCBJbnN0YWxsSG9va3MoKTsNCiAgICAgICAgdm9pZCBIb29rU3dhcGNoYWluKElEWEdJU3dhcENoYWluMyogc3dhcENoYWluKTsNCiAgICAgICAgdm9pZCBUZWFyZG93blN3YXBjaGFpbkhvb2soKTsNCiAgICAgICAgYm9vbCBQcmVwYXJlRm9yU3dhcGNoYWluQ3JlYXRpb24oKTsNCiAgICAgICAgdm9pZCBGaW5pc2hTd2FwY2hhaW5DcmVhdGlvbihJVW5rbm93biogZGV2aWNlLCBJVW5rbm93biogbmV3U3dhcGNoYWluLCBIUkVTVUxUIGhyKTsNCg0KICAgICAgICBzdGF0aWMgSFJFU1VMVCBQcmVzZW50KElEWEdJU3dhcENoYWluMyogc3dhcENoYWluLCBVSU5UIHN5bmNJbnRlcnZhbCwgVUlOVCBmbGFncywgdm9pZCogcjkpOw0KICAgICAgICBzdGF0aWMgSFJFU1VMVCBSZXNpemVCdWZmZXJzKElEWEdJU3dhcENoYWluMyogc3dhcENoYWluLCBVSU5UIGJ1ZmZlckNvdW50LCBVSU5UIHdpZHRoLCBVSU5UIGhlaWdodCwgRFhHSV9GT1JNQVQgbmV3Rm9ybWF0LCBVSU5UIHN3YXBDaGFpbkZsYWdzKTsNCiAgICAgICAgc3RhdGljIEhSRVNVTFQgQ3JlYXRlU3dhcENoYWluRm9ySHduZChJRFhHSUZhY3RvcnkyKiBmYWN0b3J5LCBJVW5rbm93biogZGV2aWNlLCBIV05EIGh3bmQsIGNvbnN0IERYR0lfU1dBUF9DSEFJTl9ERVNDMSogZGVzYywgY29uc3QgRFhHSV9TV0FQX0NIQUlOX0ZVTExTQ1JFRU5fREVTQyogcEZ1bGxzY3JlZW5EZXNjLCBJRFhHSU91dHB1dCogcFJlc3RyaWN0VG9PdXRwdXQsIElEWEdJU3dhcENoYWluMSoqIHN3YXBDaGFpbik7DQoNCiAgICAgICAgc3RkOjpmdW5jdGlvbjx2b2lkKCk+IG1fT25QcmVzZW50ID0gbnVsbHB0cjsNCiAgICAgICAgc3RkOjpmdW5jdGlvbjx2b2lkKCk+IG1fT25SZXNpemVCdWZmZXJzID0gbnVsbHB0cjsNCiAgICAgICAgc3RkOjpmdW5jdGlvbjx2b2lkKCk+IG1fT25EZXZpY2VSZXNldCA9IG51bGxwdHI7DQogICAgICAgIElEWEdJU3dhcENoYWluMyogbV9Td2FwQ2hhaW4gPSBudWxscHRyOw0KICAgICAgICBNaWNyb3NvZnQ6OldSTDo6Q29tUHRyPElEM0QxMkNvbW1hbmRRdWV1ZT4gbV9Db21tYW5kUXVldWUgPSB7fTsNCiAgICAgICAgSFdORCBtX1dpbmRvdyA9IG51bGxwdHI7DQogICAgICAgIGJvb2wgbV9Ib29rZWQgPSBmYWxzZTsNCiAgICAgICAgYm9vbCBtX0lzUGhhc2UxID0gdHJ1ZTsNCiAgICAgICAgdm9pZCoqIG1fRmFjdG9yeVZ0YWJsZSA9IG51bGxwdHI7DQogICAgICAgIHZvaWQqKiBtX1N3YXBjaGFpblZ0YWJsZSA9IG51bGxwdHI7DQogICAgICAgIFJhd1Z0YWJsZVBhdGNoIG1fQ3JlYXRlU3dhcGNoYWluRm9ySHduZFBhdGNoID0ge307DQogICAgICAgIFJhd1Z0YWJsZVBhdGNoIG1fUHJlc2VudFBhdGNoID0ge307DQogICAgICAgIFZNVEhvb2sqIG1fU3dhcGNoYWluVm10ID0gbnVsbHB0cjsgLy8gbmV2ZXIgZGVsZXRlZA0KICAgICAgICBzdGQ6OnJlY3Vyc2l2ZV9tdXRleCBtX0hvb2tNdXRleCA9IHt9Ow0KICAgIH07DQp9
+// Credits to:
+// https://github.com/praydog/REFramework/blob/master/src/D3D12Hook.cpp
+// https://github.com/praydog/REFramework/blob/master/src/D3D12Hook.hpp
+#pragma once
+#include "core/hooking/VMTHook.hpp"
+#include "game/pointers/Pointers.hpp"
+#include <wrl/client.h>
+
+namespace YimMenu
+{
+    class D3D12Hook
+    {
+    public:
+        static bool Init()
+        {
+            return GetInstance().InitImpl();
+        }
+
+        static void Destroy(bool unloading = false)
+        {
+            GetInstance().DestroyImpl(unloading);
+        }
+
+        static void OnPresent(std::function<void()> fn)
+        {
+            GetInstance().m_OnPresent = std::move(fn);
+        }
+
+        static void OnResizeBuffers(std::function<void()> fn)
+        {
+            GetInstance().m_OnResizeBuffers = std::move(fn);
+        }
+
+        static void OnDeviceReset(std::function<void()> fn)
+        {
+            GetInstance().m_OnDeviceReset = std::move(fn);
+        }
+
+        static IDXGISwapChain3* GetSwapChain()
+        {
+            return GetInstance().m_SwapChain;
+        }
+
+        static ID3D12CommandQueue* GetCommandQueue()
+        {
+            if (GetInstance().m_CommandQueue)
+                return GetInstance().m_CommandQueue.Get();
+
+            return Pointers.CommandQueue ? *Pointers.CommandQueue : nullptr;
+        }
+
+        static HWND GetWindow()
+        {
+            return GetInstance().m_Window;
+        }
+
+    private:
+        // VMTHook clones the vtable per-instance (so hooking one object never
+        // affects another), which is exactly the opposite of what phase 1 needs, so
+        // this one raw patch is done by hand.
+        struct RawVtablePatch
+        {
+            bool Install(void** vtable, size_t index, void* newFn);
+            void Uninstall();
+
+            template <typename T>
+            T Original() const
+            {
+                return reinterpret_cast<T>(OriginalFn);
+            }
+
+            void** Slot = nullptr;
+            void* OriginalFn = nullptr;
+            bool Installed = false;
+        };
+
+        static D3D12Hook& GetInstance()
+        {
+            static D3D12Hook instance;
+            return instance;
+        }
+
+        bool InitImpl();
+        void DestroyImpl(bool unloading);
+        void InstallHooks();
+        void HookSwapchain(IDXGISwapChain3* swapChain);
+        void TeardownSwapchainHook();
+        bool PrepareForSwapchainCreation();
+        void FinishSwapchainCreation(IUnknown* device, IUnknown* newSwapchain, HRESULT hr);
+
+        static HRESULT Present(IDXGISwapChain3* swapChain, UINT syncInterval, UINT flags, void* r9);
+        static HRESULT ResizeBuffers(IDXGISwapChain3* swapChain, UINT bufferCount, UINT width, UINT height, DXGI_FORMAT newFormat, UINT swapChainFlags);
+        static HRESULT CreateSwapChainForHwnd(IDXGIFactory2* factory, IUnknown* device, HWND hwnd, const DXGI_SWAP_CHAIN_DESC1* desc, const DXGI_SWAP_CHAIN_FULLSCREEN_DESC* pFullscreenDesc, IDXGIOutput* pRestrictToOutput, IDXGISwapChain1** swapChain);
+
+        std::function<void()> m_OnPresent = nullptr;
+        std::function<void()> m_OnResizeBuffers = nullptr;
+        std::function<void()> m_OnDeviceReset = nullptr;
+        IDXGISwapChain3* m_SwapChain = nullptr;
+        Microsoft::WRL::ComPtr<ID3D12CommandQueue> m_CommandQueue = {};
+        HWND m_Window = nullptr;
+        bool m_Hooked = false;
+        bool m_IsPhase1 = true;
+        void** m_FactoryVtable = nullptr;
+        void** m_SwapchainVtable = nullptr;
+        RawVtablePatch m_CreateSwapchainForHwndPatch = {};
+        RawVtablePatch m_PresentPatch = {};
+        VMTHook* m_SwapchainVmt = nullptr; // never deleted
+        std::recursive_mutex m_HookMutex = {};
+    };
+}

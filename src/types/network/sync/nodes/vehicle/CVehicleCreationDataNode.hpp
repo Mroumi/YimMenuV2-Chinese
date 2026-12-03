@@ -1,1 +1,20 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCiNpbmNsdWRlIDxjc3RkaW50Pg0KDQpjbGFzcyBDVmVoaWNsZUNyZWF0aW9uRGF0YU5vZGUgOiBDUHJvamVjdEJhc2VTeW5jRGF0YU5vZGUNCnsNCnB1YmxpYzoNCgl1aW50MzJfdCBtX1BvcFR5cGU7ICAgICAgIC8vMHgwMEMwDQoJdWludDMyX3QgbV9SYW5kb21TZWVkOyAgICAvLzB4MDBDNA0KCXVpbnQzMl90IG1fTW9kZWxIYXNoOyAgICAgLy8weDAwQzgNCgl1aW50MzJfdCBtX1ZlaGljbGVTdGF0dXM7IC8vMHgwMENDDQoJdWludDMyX3QgbV9NYXhIZWFsdGg7ICAgICAvLzB4MDBEMA0KCXVpbnQzMl90IG1fQ3JlYXRpb25Ub2tlbjsgLy8weDAwRDQNCglib29sIG1fQ2FyQnVkZ2V0OyAgICAgICAgIC8vMHgwMEQ4DQoJYm9vbCBtX05lZWRzVG9CZUhvdHdpcmVkOyAvLzB4MDBEOQ0KCWJvb2wgbV9UaXJlc0RvbnRCdXJzdDsgICAgLy8weDAwREENCglib29sIG1fMHhEQjsgICAgICAgICAgICAgIC8vMHgwMERCDQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ1ZlaGljbGVDcmVhdGlvbkRhdGFOb2RlKSA9PSAweEUwKTsNCg==
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+#include <cstdint>
+
+class CVehicleCreationDataNode : CProjectBaseSyncDataNode
+{
+public:
+	uint32_t m_PopType;       //0x00C0
+	uint32_t m_RandomSeed;    //0x00C4
+	uint32_t m_ModelHash;     //0x00C8
+	uint32_t m_VehicleStatus; //0x00CC
+	uint32_t m_MaxHealth;     //0x00D0
+	uint32_t m_CreationToken; //0x00D4
+	bool m_CarBudget;         //0x00D8
+	bool m_NeedsToBeHotwired; //0x00D9
+	bool m_TiresDontBurst;    //0x00DA
+	bool m_0xDB;              //0x00DB
+};
+static_assert(sizeof(CVehicleCreationDataNode) == 0xE0);

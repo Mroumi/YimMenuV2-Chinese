@@ -1,1 +1,46 @@
-I2luY2x1ZGUgIkl0ZW1zLmhwcCINCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0NvbW1hbmQuaHBwIg0KI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZHMuaHBwIg0KI2luY2x1ZGUgImNvcmUvYmFja2VuZC9GaWJlclBvb2wuaHBwIg0KI2luY2x1ZGUgImdhbWUvZnJvbnRlbmQvTWVudS5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJR3JvdXA6Okdyb3VwKGNvbnN0IHN0ZDo6c3RyaW5nJiBuYW1lLCBpbnQgaXRlbXNfcGVyX2NvbHVtbikgOg0KCSAgICBtX05hbWUobmFtZSksDQoJICAgIG1fSXRlbXNQZXJDb2x1bW4oaXRlbXNfcGVyX2NvbHVtbikNCgl7DQoJfQ0KDQoJdm9pZCBHcm91cDo6RHJhdygpDQoJew0KCQlpZiAoIW1fTmFtZS5lbXB0eSgpKQ0KCQl7DQoJCQlJbUd1aTo6UHVzaEZvbnQoTWVudTo6Rm9udDo6Z19DaGlsZFRpdGxlRm9udCk7DQoJCQlJbUd1aTo6VGV4dCgiJXMiLCBtX05hbWUuY19zdHIoKSk7DQoJCQlJbUd1aTo6UG9wRm9udCgpOw0KCQkJSW1HdWk6OlNlcGFyYXRvcigpOw0KCQkJSW1HdWk6OlNwYWNpbmcoKTsNCgkJfQ0KDQoJCWludCBpdGVtX2NvdW50ID0gMDsNCg0KCQlJbUd1aTo6QmVnaW5Hcm91cCgpOw0KCQlmb3IgKGF1dG8mIGl0ZW0gOiBtX0l0ZW1zKQ0KCQl7DQoJCQlpZiAoIWl0ZW0tPkNhbkRyYXcoKSkNCgkJCQljb250aW51ZTsNCg0KCQkJaXRlbS0+RHJhdygpOw0KCQkJaXRlbV9jb3VudCsrOw0KDQoJCQlpZiAobV9JdGVtc1BlckNvbHVtbiAhPSAtMSAmJiBpdGVtX2NvdW50ICUgbV9JdGVtc1BlckNvbHVtbiA9PSAwKQ0KCQkJew0KCQkJCUltR3VpOjpFbmRHcm91cCgpOw0KCQkJCUltR3VpOjpTYW1lTGluZSgpOw0KCQkJCUltR3VpOjpCZWdpbkdyb3VwKCk7DQoJCQl9DQoJCX0NCgkJSW1HdWk6OkVuZEdyb3VwKCk7DQoJfQ0KfQ==
+#include "Items.hpp"
+#include "core/commands/Command.hpp"
+#include "core/commands/Commands.hpp"
+#include "core/backend/FiberPool.hpp"
+#include "game/frontend/Menu.hpp"
+
+namespace YimMenu
+{
+	Group::Group(const std::string& name, int items_per_column) :
+	    m_Name(name),
+	    m_ItemsPerColumn(items_per_column)
+	{
+	}
+
+	void Group::Draw()
+	{
+		if (!m_Name.empty())
+		{
+			ImGui::PushFont(Menu::Font::g_ChildTitleFont);
+			ImGui::Text("%s", m_Name.c_str());
+			ImGui::PopFont();
+			ImGui::Separator();
+			ImGui::Spacing();
+		}
+
+		int item_count = 0;
+
+		ImGui::BeginGroup();
+		for (auto& item : m_Items)
+		{
+			if (!item->CanDraw())
+				continue;
+
+			item->Draw();
+			item_count++;
+
+			if (m_ItemsPerColumn != -1 && item_count % m_ItemsPerColumn == 0)
+			{
+				ImGui::EndGroup();
+				ImGui::SameLine();
+				ImGui::BeginGroup();
+			}
+		}
+		ImGui::EndGroup();
+	}
+}

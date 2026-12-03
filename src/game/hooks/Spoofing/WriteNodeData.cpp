@@ -1,1 +1,29 @@
-I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIg0KI2luY2x1ZGUgImNvcmUvaG9va2luZy9EZXRvdXJIb29rLmhwcCINCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvTm9kZUhvb2tzLmhwcCINCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiDQojaW5jbHVkZSAiZ2FtZS9ob29rcy9Ib29rcy5ocHAiDQojaW5jbHVkZSAiZ2FtZS9ndGEvTm9kZXMuaHBwIg0KDQojaW5jbHVkZSAidHlwZXMvcmFnZS9kYXRCaXRCdWZmZXIuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudTo6SG9va3MNCnsNCgl2b2lkIFNwb29maW5nOjpXcml0ZU5vZGVEYXRhKENQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZSogbm9kZSwgcmFnZTo6bmV0T2JqZWN0KiBvYmplY3QsIHJhZ2U6OmRhdEJpdEJ1ZmZlciogYnVmZmVyLCB2b2lkKiBsb2dnZXIsIGJvb2wgdXBkYXRlKQ0KCXsNCgkJYXV0byBvcmlnX2J1ZmZlciA9ICpidWZmZXI7DQoJCWJvb2wgbm9kZV9kaXJ0eSA9IGZhbHNlOw0KCQlOb2Rlczo6SW5pdCgpOw0KDQoJCUJhc2VIb29rOjpHZXQ8U3Bvb2Zpbmc6OldyaXRlTm9kZURhdGEsIERldG91ckhvb2s8ZGVjbHR5cGUoJlNwb29maW5nOjpXcml0ZU5vZGVEYXRhKT4+KCktPk9yaWdpbmFsKCkobm9kZSwgb2JqZWN0LCBidWZmZXIsIGxvZ2dlciwgdXBkYXRlKTsNCg0KCQlpZiAoTm9kZUhvb2tzOjpNb2RpZnlOb2RlRGF0YShub2RlLCBvYmplY3QpKQ0KCQkJbm9kZV9kaXJ0eSA9IHRydWU7DQoNCgkJaWYgKG5vZGVfZGlydHkpDQoJCXsNCgkJCSpidWZmZXIgPSBvcmlnX2J1ZmZlcjsNCgkJCUJhc2VIb29rOjpHZXQ8U3Bvb2Zpbmc6OldyaXRlTm9kZURhdGEsIERldG91ckhvb2s8ZGVjbHR5cGUoJlNwb29maW5nOjpXcml0ZU5vZGVEYXRhKT4+KCktPk9yaWdpbmFsKCkobm9kZSwgb2JqZWN0LCBidWZmZXIsIGxvZ2dlciwgZmFsc2UpOw0KCQl9DQoJfQ0KfQ==
+#include "core/commands/BoolCommand.hpp"
+#include "core/hooking/DetourHook.hpp"
+#include "game/backend/NodeHooks.hpp"
+#include "game/backend/Self.hpp"
+#include "game/hooks/Hooks.hpp"
+#include "game/gta/Nodes.hpp"
+
+#include "types/rage/datBitBuffer.hpp"
+
+namespace YimMenu::Hooks
+{
+	void Spoofing::WriteNodeData(CProjectBaseSyncDataNode* node, rage::netObject* object, rage::datBitBuffer* buffer, void* logger, bool update)
+	{
+		auto orig_buffer = *buffer;
+		bool node_dirty = false;
+		Nodes::Init();
+
+		BaseHook::Get<Spoofing::WriteNodeData, DetourHook<decltype(&Spoofing::WriteNodeData)>>()->Original()(node, object, buffer, logger, update);
+
+		if (NodeHooks::ModifyNodeData(node, object))
+			node_dirty = true;
+
+		if (node_dirty)
+		{
+			*buffer = orig_buffer;
+			BaseHook::Get<Spoofing::WriteNodeData, DetourHook<decltype(&Spoofing::WriteNodeData)>>()->Original()(node, object, buffer, logger, false);
+		}
+	}
+}

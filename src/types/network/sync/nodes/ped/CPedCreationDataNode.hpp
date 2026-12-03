@@ -1,1 +1,26 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3N5bmMvQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlLmhwcCINCg0KY2xhc3MgQ1BlZENyZWF0aW9uRGF0YU5vZGUgOiBDUHJvamVjdEJhc2VTeW5jRGF0YU5vZGUNCnsNCnB1YmxpYzoNCgl1aW50MzJfdCBtX1BvcFR5cGU7ICAgICAgICAgICAgICAgIC8vMHgwMEMwDQoJdWludDMyX3QgbV9Nb2RlbEhhc2g7ICAgICAgICAgICAgICAvLzB4MDBDNA0KCXVpbnQzMl90IG1fUmFuZG9tU2VlZDsgICAgICAgICAgICAgLy8weDAwQzgNCgl1aW50MzJfdCBtX01heEhlYWx0aDsgICAgICAgICAgICAgIC8vMHgwMENDDQoJYm9vbCBtX1NwYXduSW5WZWhpY2xlOyAgICAgICAgICAgICAvLzB4MDBEMA0KCWNoYXIgcGFkXzB4RDFbMV07ICAgICAgICAgICAgICAgICAgLy8weDAwRDENCgl1aW50MTZfdCBtX1ZlaGljbGVJZDsgICAgICAgICAgICAgIC8vMHgwMEQyDQoJdWludDMyX3QgbV9WZWhpY2xlU2VhdDsgICAgICAgICAgICAvLzB4MDBENA0KCWJvb2wgbV9IYXNQcm9wOyAgICAgICAgICAgICAgICAgICAgLy8weDAwRDgNCgljaGFyIHBhZF8weEQ5WzNdOyAgICAgICAgICAgICAgICAgIC8vMHgwMEQ5DQoJdWludDMyX3QgbV9Qcm9wTW9kZWw7ICAgICAgICAgICAgICAvLzB4MDBEQw0KCWJvb2wgbV9Jc1N0YW5kaW5nOyAgICAgICAgICAgICAgICAgLy8weDAwRTANCglib29sIG1fSXNSZXNwYXduT2JqZWN0SWQ7ICAgICAgICAgIC8vMHgwMEUxDQoJYm9vbCBtX0lzUmVzcGF3bkZsYWdnZWRGb3JSZW1vdmFsOyAvLzB4MDBFMg0KCWJvb2wgbV9IYXNBdHRyRGFtYWdlVG9QbGF5ZXI7ICAgICAgLy8weDAwRTMNCgl1aW50OF90IG1fQXR0ckRhbWFnZVRvUGxheWVyOyAgICAgIC8vMHgwMEU0DQoJdWludDMyX3QgbV9Wb2ljZUhhc2g7ICAgICAgICAgICAgICAvLzB4MDBFOA0KfTsgLy9TaXplOiAweDAwRUMNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKENQZWRDcmVhdGlvbkRhdGFOb2RlKSA9PSAweEYwKTs=
+#pragma once
+#include <cstdint>
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CPedCreationDataNode : CProjectBaseSyncDataNode
+{
+public:
+	uint32_t m_PopType;                //0x00C0
+	uint32_t m_ModelHash;              //0x00C4
+	uint32_t m_RandomSeed;             //0x00C8
+	uint32_t m_MaxHealth;              //0x00CC
+	bool m_SpawnInVehicle;             //0x00D0
+	char pad_0xD1[1];                  //0x00D1
+	uint16_t m_VehicleId;              //0x00D2
+	uint32_t m_VehicleSeat;            //0x00D4
+	bool m_HasProp;                    //0x00D8
+	char pad_0xD9[3];                  //0x00D9
+	uint32_t m_PropModel;              //0x00DC
+	bool m_IsStanding;                 //0x00E0
+	bool m_IsRespawnObjectId;          //0x00E1
+	bool m_IsRespawnFlaggedForRemoval; //0x00E2
+	bool m_HasAttrDamageToPlayer;      //0x00E3
+	uint8_t m_AttrDamageToPlayer;      //0x00E4
+	uint32_t m_VoiceHash;              //0x00E8
+}; //Size: 0x00EC
+static_assert(sizeof(CPedCreationDataNode) == 0xF0);

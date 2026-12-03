@@ -1,1 +1,52 @@
-77u/I2luY2x1ZGUgIlJlY292ZXJ5LmhwcCIKI2luY2x1ZGUgIlJlY292ZXJ5L0hlaXN0TW9kaWZpZXIuaHBwIgojaW5jbHVkZSAiUmVjb3ZlcnkvU3RhdEVkaXRvci5ocHAiCiNpbmNsdWRlICJSZWNvdmVyeS9UcmFuc2FjdGlvbnMuaHBwIgojaW5jbHVkZSAiUmVjb3ZlcnkvRGFpbHlBY3Rpdml0aWVzLmhwcCIKI2luY2x1ZGUgImdhbWUvZnJvbnRlbmQvaXRlbXMvSXRlbXMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OlN1Ym1lbnVzCnsKCVJlY292ZXJ5OjpSZWNvdmVyeSgpIDoKCQkjZGVmaW5lIElDT05fRkFfU0FDS19ET0xMQVIgIlx4ZWZceDkzXHg4MCIKCSAgICBTdWJtZW51OjpTdWJtZW51KCLliLfpkrEiLCBJQ09OX0ZBX1NBQ0tfRE9MTEFSKQoJewoJCWF1dG8gbWFpbiA9IHN0ZDo6bWFrZV9zaGFyZWQ8Q2F0ZWdvcnk+KCLkuLvoj5zljZUiKTsKCQlhdXRvIGJ1c2luZXNzZXMgPSBzdGQ6Om1ha2Vfc2hhcmVkPENhdGVnb3J5Pigi5Lqn5LiaIik7CgkJYXV0byBjYXNpbm8gPSBzdGQ6Om1ha2Vfc2hhcmVkPENhdGVnb3J5Pigi6LWM5Zy6Iik7CgoJCWF1dG8gZ2VuZXJhbEdyb3VwID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuW4uOinhCIpOwoJCWF1dG8gYnVzaW5lc3NHcm91cCA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLluLjop4QiKTsKCQlhdXRvIGNhc2lub1Nsb3RzID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuiAgeiZjuacuiIpOwoJCS8vYXV0byBjYXNpbm9XaGVlbCA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLlubjov5Dovaznm5giKTsKCQkvL2F1dG8gY2FzaW5vQmxhY2tKYWNrID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuS6jOWNgeS4gOeCuSIpOwoJCS8vYXV0byBjYXNpbm9Sb3VsZXR0ZSA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLova7nm5jotYwiKTsKCgkJZ2VuZXJhbEdyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiZnJlZXNob3BwaW5nIl9KKSk7CgkJZ2VuZXJhbEdyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigicGxheWFsbG1pc3Npb25zc29sbyJfSikpOwoJCWdlbmVyYWxHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oInVubG9ja2d0YXBsdXMiX0opKTsKCQlnZW5lcmFsR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJvdmVycmlkZXJwbXVsdGlwbGllciJfSikpOwoJCWdlbmVyYWxHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbmRpdGlvbmFsSXRlbT4oIm92ZXJyaWRlcnBtdWx0aXBsaWVyIl9KLCBzdGQ6Om1ha2Vfc2hhcmVkPEZsb2F0Q29tbWFuZEl0ZW0+KCJycG11bHRpcGxpZXJpbnB1dCJfSikpKTsKCQlnZW5lcmFsR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJmcmVlY2hhbmdlYXBwZWFyYW5jZSJfSikpOwoJCWdlbmVyYWxHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oIm5vY2hhbmdlYXBwZWFyYW5jZWNvb2xkb3duIl9KKSk7CgkJZ2VuZXJhbEdyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiYWxsb3dnZW5kZXJjaGFuZ2UiX0opKTsKCgkJYnVzaW5lc3NHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPExpc3RDb21tYW5kSXRlbT4oImJ1c2luZXNzc2FmZSJfSikpOwoJCWJ1c2luZXNzR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImNsYWltc2FmZWVhcm5pbmdzIl9KKSk7CgoJCWNhc2lub1Nsb3RzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiY2FzaW5vbWFuaXB1bGF0ZXJpZ3Nsb3RtYWNoaW5lcyJfSikpOwoJCQoKCQltYWluLT5BZGRJdGVtKGdlbmVyYWxHcm91cCk7CgkJYnVzaW5lc3Nlcy0+QWRkSXRlbShidXNpbmVzc0dyb3VwKTsKCQljYXNpbm8tPkFkZEl0ZW0oY2FzaW5vU2xvdHMpOwoKCQlBZGRDYXRlZ29yeShzdGQ6Om1vdmUobWFpbikpOwoJCUFkZENhdGVnb3J5KHN0ZDo6bW92ZShidXNpbmVzc2VzKSk7CgkJQWRkQ2F0ZWdvcnkoc3RkOjptb3ZlKGNhc2lubykpOwoJCUFkZENhdGVnb3J5KEJ1aWxkU3RhdEVkaXRvck1lbnUoKSk7CgkJQWRkQ2F0ZWdvcnkoQnVpbGRUcmFuc2FjdGlvbnNNZW51KCkpOwoJCUFkZENhdGVnb3J5KEJ1aWxkSGVpc3RNb2RpZmllck1lbnUoKSk7CgkJQWRkQ2F0ZWdvcnkoQnVpbGREYWlseUFjdGl2aXRpZXNNZW51KCkpOwoJfQp9Cg==
+﻿#include "Recovery.hpp"
+#include "Recovery/HeistModifier.hpp"
+#include "Recovery/StatEditor.hpp"
+#include "Recovery/Transactions.hpp"
+#include "Recovery/DailyActivities.hpp"
+#include "game/frontend/items/Items.hpp"
+
+namespace YimMenu::Submenus
+{
+	Recovery::Recovery() :
+		#define ICON_FA_SACK_DOLLAR "\xef\x93\x80"
+	    Submenu::Submenu("刷钱", ICON_FA_SACK_DOLLAR)
+	{
+		auto main = std::make_shared<Category>("主菜单");
+		auto businesses = std::make_shared<Category>("产业");
+		auto casino = std::make_shared<Category>("赌场");
+
+		auto generalGroup = std::make_shared<Group>("常规");
+		auto businessGroup = std::make_shared<Group>("常规");
+		auto casinoSlots = std::make_shared<Group>("老虎机");
+		//auto casinoWheel = std::make_shared<Group>("幸运转盘");
+		//auto casinoBlackJack = std::make_shared<Group>("二十一点");
+		//auto casinoRoulette = std::make_shared<Group>("轮盘赌");
+
+		generalGroup->AddItem(std::make_shared<BoolCommandItem>("freeshopping"_J));
+		generalGroup->AddItem(std::make_shared<BoolCommandItem>("playallmissionssolo"_J));
+		generalGroup->AddItem(std::make_shared<BoolCommandItem>("unlockgtaplus"_J));
+		generalGroup->AddItem(std::make_shared<BoolCommandItem>("overriderpmultiplier"_J));
+		generalGroup->AddItem(std::make_shared<ConditionalItem>("overriderpmultiplier"_J, std::make_shared<FloatCommandItem>("rpmultiplierinput"_J)));
+		generalGroup->AddItem(std::make_shared<BoolCommandItem>("freechangeappearance"_J));
+		generalGroup->AddItem(std::make_shared<BoolCommandItem>("nochangeappearancecooldown"_J));
+		generalGroup->AddItem(std::make_shared<BoolCommandItem>("allowgenderchange"_J));
+
+		businessGroup->AddItem(std::make_shared<ListCommandItem>("businesssafe"_J));
+		businessGroup->AddItem(std::make_shared<CommandItem>("claimsafeearnings"_J));
+
+		casinoSlots->AddItem(std::make_shared<BoolCommandItem>("casinomanipulaterigslotmachines"_J));
+		
+
+		main->AddItem(generalGroup);
+		businesses->AddItem(businessGroup);
+		casino->AddItem(casinoSlots);
+
+		AddCategory(std::move(main));
+		AddCategory(std::move(businesses));
+		AddCategory(std::move(casino));
+		AddCategory(BuildStatEditorMenu());
+		AddCategory(BuildTransactionsMenu());
+		AddCategory(BuildHeistModifierMenu());
+		AddCategory(BuildDailyActivitiesMenu());
+	}
+}

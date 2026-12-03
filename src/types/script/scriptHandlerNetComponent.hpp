@@ -1,1 +1,15 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3Mgc2NyaXB0SGFuZGxlcjsNCgljbGFzcyBzY3JpcHRIYW5kbGVyTmV0Q29tcG9uZW50DQoJew0KCXB1YmxpYzoNCgkJdmlydHVhbCB+c2NyaXB0SGFuZGxlck5ldENvbXBvbmVudCgpID0gZGVmYXVsdDsNCg0KCXB1YmxpYzoNCgkJc2NyaXB0SGFuZGxlciogbV9TY3JpcHRIYW5kbGVyOyAvLyAweDA4DQoJfTsNCglzdGF0aWNfYXNzZXJ0KHNpemVvZihzY3JpcHRIYW5kbGVyTmV0Q29tcG9uZW50KSA9PSAweDEwKTsNCn0=
+#pragma once
+
+namespace rage
+{
+	class scriptHandler;
+	class scriptHandlerNetComponent
+	{
+	public:
+		virtual ~scriptHandlerNetComponent() = default;
+
+	public:
+		scriptHandler* m_ScriptHandler; // 0x08
+	};
+	static_assert(sizeof(scriptHandlerNetComponent) == 0x10);
+}

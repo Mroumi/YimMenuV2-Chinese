@@ -1,1 +1,86 @@
-77u/I2luY2x1ZGUgIk9wZW5HdW5Mb2NrZXIuaHBwIgojaW5jbHVkZSAiY29yZS9jb21tYW5kcy9Db21tYW5kLmhwcCIKI2luY2x1ZGUgImNvcmUvYmFja2VuZC9TY3JpcHRNZ3IuaHBwIgojaW5jbHVkZSAiY29yZS9mcm9udGVuZC9Ob3RpZmljYXRpb25zLmhwcCIKI2luY2x1ZGUgImdhbWUvYmFja2VuZC9TZWxmLmhwcCIKI2luY2x1ZGUgImdhbWUvYmFja2VuZC9TY3JpcHRQYXRjaGVzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdHMuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvU2NyaXB0RnVuY3Rpb24uaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvU2NyaXB0TG9jYWwuaHBwIgojaW5jbHVkZSAiZ2FtZS9wb2ludGVycy9Qb2ludGVycy5ocHAiCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvc2NyVGhyZWFkLmhwcCIKI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9nbG9iYWxzL0dsb2JhbFBsYXllckJELmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CglzdGF0aWMgU2NyaXB0UGF0Y2ggc2tpcEd1bkxvY2tlck1lbnVDaGVja3NQYXRjaHt9OwoKCXZvaWQgT3Blbkd1bkxvY2tlcjo6UnVuU2NyaXB0SW1wbCgpCgl7CgkJd2hpbGUgKGdfUnVubmluZykKCQl7CgkJCVNjcmlwdE1ncjo6WWllbGQoKTsKCgkJCWlmICghbV9TaG91bGRSdW5TY3JpcHQpCgkJCQljb250aW51ZTsKCgkJCWlmICghbV9UaHJlYWQpCgkJCXsKCQkJCWludCBpZCA9IFNjcmlwdHM6OlN0YXJ0U2NyaXB0KCJBTV9NUF9BVVRPX1NIT1AiX0osIGVTdGFja1NpemVzOjpXQVJFSE9VU0UpOwoJCQkJbV9UaHJlYWQgPSBTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkQnlJRChpZCk7CgkJCQlpZiAobV9UaHJlYWQpCgkJCQl7CgkJCQkJbV9UaHJlYWQtPm1fQ29udGV4dC5tX1N0YXRlID0gcmFnZTo6c2NyVGhyZWFkOjpTdGF0ZTo6UEFVU0VEOwoJCQkJCWlmICghc2tpcEd1bkxvY2tlck1lbnVDaGVja3NQYXRjaCkKCQkJCQl7CgkJCQkJCXNraXBHdW5Mb2NrZXJNZW51Q2hlY2tzUGF0Y2ggPSBTY3JpcHRQYXRjaGVzOjpBZGRQYXRjaCgiQU1fTVBfQVVUT19TSE9QIl9KLCBTY3JpcHRQb2ludGVyKCJTa2lwR3VuTG9ja2VyTWVudUNoZWNrc1BhdGNoIiwgIjcyIDVEID8gPyA/IDU2ID8gPyAyQyA/ID8gPyAyQyA/ID8gPyAwNiIpLkFkZCg1KSwgezB4NTUsIDB4QjEsIDB4MDB9KTsKCQkJCQl9CgkJCQkJc2tpcEd1bkxvY2tlck1lbnVDaGVja3NQYXRjaC0+RW5hYmxlKCk7CgkJCQl9CgkJCQllbHNlCgkJCQl7CgkJCQkJbV9TaG91bGRSdW5TY3JpcHQgPSBmYWxzZTsKCQkJCQljb250aW51ZTsKCQkJCX0KCQkJfQoKCQkJc3RhdGljIFNjcmlwdEZ1bmN0aW9uIHJ1bkd1bkxvY2tlck1lbnUoIkFNX01QX0FVVE9fU0hPUCJfSiwgU2NyaXB0UG9pbnRlcigiUnVuR3VuTG9ja2VyTWVudSIsICIyRCAwNiAwOCAwMCAwMCAzOCAwMyA1RCA/ID8gPyA1NyAwMyAwMCIpKTsKCQkJYXV0byBndW5Mb2NrZXJEYXRhID0gU2NyaXB0TG9jYWwobV9UaHJlYWQsIDMwMSkuQXQoNTY4KTsKCgkJCWludCB1bnVzZWQ7CgkJCXJ1bkd1bkxvY2tlck1lbnUuQ2FsbDx2b2lkPihndW5Mb2NrZXJEYXRhLkFzPHZvaWQqPigpLCAmdW51c2VkLCBlU2ltcGxlSW50ZXJpb3JJbmRleDo6U0lNUExFX0lOVEVSSU9SX0FVVE9fU0hPUF9NSVNTSU9OX1JPVywgU2VsZjo6R2V0UGxheWVyKCkuR2V0SWQoKSwgZmFsc2UsIHRydWUpOwoJCQlpZiAoKmd1bkxvY2tlckRhdGEuQXQoMjApLkFzPGludCo+KCkgPT0gMCkKCQkJewoJCQkJc2tpcEd1bkxvY2tlck1lbnVDaGVja3NQYXRjaC0+RGlzYWJsZSgpOwoJCQkJbV9UaHJlYWQtPktpbGwoKTsKCQkJCW1fVGhyZWFkLT5tX0NvbnRleHQubV9TdGF0ZSA9IHJhZ2U6OnNjclRocmVhZDo6U3RhdGU6OktJTExFRDsKCQkJCW1fVGhyZWFkID0gbnVsbHB0cjsKCQkJCW1fU2hvdWxkUnVuU2NyaXB0ID0gZmFsc2U7CgkJCX0KCQl9Cgl9CgoJY2xhc3MgX09wZW5HdW5Mb2NrZXIgOiBwdWJsaWMgQ29tbWFuZAoJewoJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCXsKCQkJaWYgKCEqUG9pbnRlcnMuSXNTZXNzaW9uU3RhcnRlZCkKCQkJewoJCQkJTm90aWZpY2F0aW9uczo6U2hvdygiT3BlbiBHdW4gTG9ja2VyIiwgIlBsZWFzZSBqb2luIEdUQSBPbmxpbmUuIiwgTm90aWZpY2F0aW9uVHlwZTo6RXJyb3IpOwoJCQkJcmV0dXJuOwoJCQl9CgoJCQlpZiAoR2xvYmFsUGxheWVyQkQ6OkdldCgpLT5FbnRyaWVzW1NlbGY6OkdldFBsYXllcigpLkdldElkKCldLlNpbXBsZUludGVyaW9yRGF0YS5JbmRleCAhPSBlU2ltcGxlSW50ZXJpb3JJbmRleDo6U0lNUExFX0lOVEVSSU9SX0lOVkFMSUQpCgkJCXsKCQkJCU5vdGlmaWNhdGlvbnM6OlNob3coIk9wZW4gR3VuIExvY2tlciIsICJDYW5ub3Qgb3BlbiBndW4gbG9ja2VyIHdoaWxlIGluIGFuIGludGVyaW9yLiIsIE5vdGlmaWNhdGlvblR5cGU6OkVycm9yKTsKCQkJCXJldHVybjsKCQkJfQoKCQkJT3Blbkd1bkxvY2tlcjo6U2V0U2hvdWxkUnVuU2NyaXB0KHRydWUpOwoJCX0KCX07CgoJc3RhdGljIF9PcGVuR3VuTG9ja2VyIF9fT3Blbkd1bkxvY2tlcnsib3Blbmd1bmxvY2tlciIsICLmiZPlvIDmrablmajlupMiLCAi5YWB6K645L2g6L+c56iL6K6/6Zeu5q2m5Zmo5bqT44CCIn07Cn0=
+﻿#include "OpenGunLocker.hpp"
+#include "core/commands/Command.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "core/frontend/Notifications.hpp"
+#include "game/backend/Self.hpp"
+#include "game/backend/ScriptPatches.hpp"
+#include "game/gta/Scripts.hpp"
+#include "game/gta/ScriptFunction.hpp"
+#include "game/gta/ScriptLocal.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/script/scrThread.hpp"
+#include "types/script/globals/GlobalPlayerBD.hpp"
+
+namespace YimMenu::Features
+{
+	static ScriptPatch skipGunLockerMenuChecksPatch{};
+
+	void OpenGunLocker::RunScriptImpl()
+	{
+		while (g_Running)
+		{
+			ScriptMgr::Yield();
+
+			if (!m_ShouldRunScript)
+				continue;
+
+			if (!m_Thread)
+			{
+				int id = Scripts::StartScript("AM_MP_AUTO_SHOP"_J, eStackSizes::WAREHOUSE);
+				m_Thread = Scripts::FindScriptThreadByID(id);
+				if (m_Thread)
+				{
+					m_Thread->m_Context.m_State = rage::scrThread::State::PAUSED;
+					if (!skipGunLockerMenuChecksPatch)
+					{
+						skipGunLockerMenuChecksPatch = ScriptPatches::AddPatch("AM_MP_AUTO_SHOP"_J, ScriptPointer("SkipGunLockerMenuChecksPatch", "72 5D ? ? ? 56 ? ? 2C ? ? ? 2C ? ? ? 06").Add(5), {0x55, 0xB1, 0x00});
+					}
+					skipGunLockerMenuChecksPatch->Enable();
+				}
+				else
+				{
+					m_ShouldRunScript = false;
+					continue;
+				}
+			}
+
+			static ScriptFunction runGunLockerMenu("AM_MP_AUTO_SHOP"_J, ScriptPointer("RunGunLockerMenu", "2D 06 08 00 00 38 03 5D ? ? ? 57 03 00"));
+			auto gunLockerData = ScriptLocal(m_Thread, 301).At(568);
+
+			int unused;
+			runGunLockerMenu.Call<void>(gunLockerData.As<void*>(), &unused, eSimpleInteriorIndex::SIMPLE_INTERIOR_AUTO_SHOP_MISSION_ROW, Self::GetPlayer().GetId(), false, true);
+			if (*gunLockerData.At(20).As<int*>() == 0)
+			{
+				skipGunLockerMenuChecksPatch->Disable();
+				m_Thread->Kill();
+				m_Thread->m_Context.m_State = rage::scrThread::State::KILLED;
+				m_Thread = nullptr;
+				m_ShouldRunScript = false;
+			}
+		}
+	}
+
+	class _OpenGunLocker : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			if (!*Pointers.IsSessionStarted)
+			{
+				Notifications::Show("Open Gun Locker", "Please join GTA Online.", NotificationType::Error);
+				return;
+			}
+
+			if (GlobalPlayerBD::Get()->Entries[Self::GetPlayer().GetId()].SimpleInteriorData.Index != eSimpleInteriorIndex::SIMPLE_INTERIOR_INVALID)
+			{
+				Notifications::Show("Open Gun Locker", "Cannot open gun locker while in an interior.", NotificationType::Error);
+				return;
+			}
+
+			OpenGunLocker::SetShouldRunScript(true);
+		}
+	};
+
+	static _OpenGunLocker __OpenGunLocker{"opengunlocker", "打开武器库", "允许你远程访问武器库。"};
+}

@@ -1,1 +1,251 @@
-77u/I2luY2x1ZGUgIlNwYXduVmVoaWNsZS5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0Jvb2xDb21tYW5kLmhwcCIKI2luY2x1ZGUgImNvcmUvYmFja2VuZC9TY3JpcHRNZ3IuaHBwIgojaW5jbHVkZSAiY29yZS9iYWNrZW5kL0ZpYmVyUG9vbC5ocHAiCiNpbmNsdWRlICJjb3JlL2Zyb250ZW5kL05vdGlmaWNhdGlvbnMuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1NlbGYuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1BlcnNvbmFsVmVoaWNsZXMuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvZGF0YS9WZWhpY2xlcy5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpTdWJtZW51cwp7CglzdGF0aWMgQm9vbENvbW1hbmQgc3Bhd25JbnNpZGVWZWhpY2xleyJzcGF3bmluc2lkZXZlaCIsICJTcGF3biBJbnNpZGUiLCAiU3Bhd24gaW5zaWRlIHRoZSB2ZWhpY2xlLiJ9OwoJc3RhdGljIEJvb2xDb21tYW5kIHNwYXduVmVoaWNsZU1heGVkeyJzcGF3bnZlaG1heGVkIiwgIlNwYXduIE1heGVkIiwgIlNwYXduIHRoZSB2ZWhpY2xlIG1heGVkLiJ9OwoJc3RhdGljIEJvb2xDb21tYW5kIHNwYXduSW5zaWRlUGVyc29uYWxWZWhpY2xleyJzcGF3bmluc2lkZXB2IiwgIlNwYXduIEluc2lkZSIsICJTcGF3biBpbnNpZGUgdGhlIHBlcnNvbmFsIHZlaGljbGUuIn07CglzdGF0aWMgQm9vbENvbW1hbmQgc3Bhd25DbG9uZVBlcnNvbmFsVmVoaWNsZXsic3Bhd25jbG9uZXB2IiwgIlNwYXduIENsb25lIiwgIlNwYXduIGEgY2xvbmUgb2YgdGhlIHBlcnNvbmUgdmVoaWNsZS4ifTsKCglzdGQ6OnNoYXJlZF9wdHI8VGFiSXRlbT4gUmVuZGVyU3Bhd25OZXdWZWhpY2xlKCkKCXsKCQlhdXRvIHRhYiA9IHN0ZDo6bWFrZV9zaGFyZWQ8VGFiSXRlbT4oIk5ldyBWZWhpY2xlIik7CgoJCWF1dG8gc3Bhd24gPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi55Sf5oiQIik7CgkJYXV0byBzZXR0aW5ncyA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLorr7nva4iKTsKCgkJc3RhdGljIHN0ZDo6dmVjdG9yPHN0ZDo6c3RyaW5nPiB2ZWhpY2xlTmFtZXN7fTsKCQlzdGF0aWMgc3RkOjp2ZWN0b3I8aW50PiB2ZWhpY2xlQ2xhc3Nlc3t9OwoJCXN0YXRpYyBpbnQgc2VsZWN0ZWRDbGFzc3stMX07CgoJCXNwYXduLT5BZGRJdGVtKHN0ZDo6bWFrZV91bmlxdWU8SW1HdWlJdGVtPihbXSB7CgkJCXN0YXRpYyBib29sIGluaXQgPSBbXSB7CgkJCQlGaWJlclBvb2w6OlB1c2goW10gewoJCQkJCXN0ZDo6dW5vcmRlcmVkX21hcDxzdGQ6OnN0cmluZywgaW50PiBuYW1lQ291bnQ7CgoJCQkJCWZvciAoYXV0byYgdmVoIDogZ19WZWhpY2xlSGFzaGVzKQoJCQkJCXsKCQkJCQkJc3RkOjpzdHJpbmcgZ3h0ID0gVkVISUNMRTo6R0VUX0RJU1BMQVlfTkFNRV9GUk9NX1ZFSElDTEVfTU9ERUwodmVoKTsKCQkJCQkJc3RkOjpzdHJpbmcgZGlzcGxheSA9IEhVRDo6R0VUX0ZJTEVOQU1FX0ZPUl9BVURJT19DT05WRVJTQVRJT04oZ3h0LmNfc3RyKCkpOwoKCQkJCQkJaW50JiBjb3VudCA9IG5hbWVDb3VudFtkaXNwbGF5ID09ICJOVUxMIiA/IGd4dCA6IGRpc3BsYXldOwoJCQkJCQlzdGQ6OnN0cmluZyBmaW5hbE5hbWUgPSBkaXNwbGF5ID09ICJOVUxMIiA/IGd4dCA6IGRpc3BsYXk7CgkJCQkJCWlmIChjb3VudCA+IDApCgkJCQkJCXsKCQkJCQkJCWZpbmFsTmFtZSArPSAiICIgKyBzdGQ6OnRvX3N0cmluZyhjb3VudCArIDEpOwoJCQkJCQl9CgkJCQkJCSsrY291bnQ7CgoJCQkJCQlzdGQ6OnN0cmluZyBtYWtlciA9IEhVRDo6R0VUX0ZJTEVOQU1FX0ZPUl9BVURJT19DT05WRVJTQVRJT04oVkVISUNMRTo6R0VUX01BS0VfTkFNRV9GUk9NX1ZFSElDTEVfTU9ERUwodmVoKSk7CgkJCQkJCWlmIChtYWtlciAhPSAiTlVMTCIpCgkJCQkJCXsKCQkJCQkJCWZpbmFsTmFtZSA9IG1ha2VyICsgIiAiICsgZmluYWxOYW1lOwoJCQkJCQl9CgoJCQkJCQl2ZWhpY2xlTmFtZXMucHVzaF9iYWNrKGZpbmFsTmFtZSk7CgoJCQkJCQlpbnQgaWQgPSBWRUhJQ0xFOjpHRVRfVkVISUNMRV9DTEFTU19GUk9NX05BTUUodmVoKTsKCQkJCQkJdmVoaWNsZUNsYXNzZXMucHVzaF9iYWNrKGlkKTsKCQkJCQl9CgkJCQl9KTsKCgkJCQlyZXR1cm4gdHJ1ZTsKCQkJfSgpOwoKCQkJc3RhdGljIGNoYXIgc2VhcmNoWzY0XTsKCQkJSW1HdWk6OlNldE5leHRJdGVtV2lkdGgoMzAwLmYpOwoJCQlJbUd1aTo6SW5wdXRUZXh0V2l0aEhpbnQoIuWQjeensCIsICJTZWFyY2giLCBzZWFyY2gsIHNpemVvZihzZWFyY2gpKTsKCgkJCUltR3VpOjpTZXROZXh0SXRlbVdpZHRoKDMwMC5mKTsKCQkJaWYgKEltR3VpOjpCZWdpbkNvbWJvKCJDbGFzcyIsIHNlbGVjdGVkQ2xhc3MgPT0gLTEgPyAiQWxsIiA6IGdfVmVoaWNsZUNsYXNzTmFtZXNbc2VsZWN0ZWRDbGFzc10pKQoJCQl7CgkJCQlpZiAoSW1HdWk6OlNlbGVjdGFibGUoIuWFqOmDqCIsIHNlbGVjdGVkQ2xhc3MgPT0gLTEpKQoJCQkJewoJCQkJCXNlbGVjdGVkQ2xhc3MgPSAtMTsKCQkJCX0KCgkJCQlmb3IgKGludCBpID0gMDsgaSA8IGdfVmVoaWNsZUNsYXNzTmFtZXMuc2l6ZSgpOyBpKyspCgkJCQl7CgkJCQkJaWYgKEltR3VpOjpTZWxlY3RhYmxlKGdfVmVoaWNsZUNsYXNzTmFtZXNbaV0sIHNlbGVjdGVkQ2xhc3MgPT0gaSkpCgkJCQkJewoJCQkJCQlzZWxlY3RlZENsYXNzID0gaTsKCQkJCQl9CgkJCQl9CgoJCQkJSW1HdWk6OkVuZENvbWJvKCk7CgkJCX0KCgkJCWNvbnN0IGludCB2aXNpYmxlID0gc3RkOjptaW4oMjAsIHN0YXRpY19jYXN0PGludD4odmVoaWNsZU5hbWVzLnNpemUoKSkpOwoJCQljb25zdCBmbG9hdCBoZWlnaHQgPSB2aXNpYmxlICogSW1HdWk6OkdldFRleHRMaW5lSGVpZ2h0V2l0aFNwYWNpbmcoKTsKCQkJaWYgKEltR3VpOjpCZWdpbkxpc3RCb3goIiMjdmVoaWNsZXMiLCB7MzAwLmYsIGhlaWdodH0pKQoJCQl7CgkJCQlpZiAodmVoaWNsZU5hbWVzLmVtcHR5KCkpCgkJCQl7CgkJCQkJSW1HdWk6OlRleHQoIk5hdGl2ZXMgbm90IGNhY2hlZCB5ZXQuIik7CgkJCQl9CgkJCQllbHNlCgkJCQl7CgkJCQkJc3RkOjpzdHJpbmcgbG93ZXIgPSBzZWFyY2g7CgkJCQkJc3RkOjp0cmFuc2Zvcm0obG93ZXIuYmVnaW4oKSwgbG93ZXIuZW5kKCksIGxvd2VyLmJlZ2luKCksIDo6dG9sb3dlcik7CgkJCQkJZm9yIChpbnQgdmVoID0gMDsgdmVoIDwgdmVoaWNsZU5hbWVzLnNpemUoKTsgdmVoKyspCgkJCQkJewoJCQkJCQlhdXRvIGhhc2ggPSBnX1ZlaGljbGVIYXNoZXNbdmVoXTsKCQkJCQkJYXV0byBuYW1lID0gdmVoaWNsZU5hbWVzW3ZlaF07CgkJCQkJCWF1dG8gbG93ZXJOYW1lID0gbmFtZTsKCQkJCQkJc3RkOjp0cmFuc2Zvcm0obG93ZXJOYW1lLmJlZ2luKCksIGxvd2VyTmFtZS5lbmQoKSwgbG93ZXJOYW1lLmJlZ2luKCksIDo6dG9sb3dlcik7CgoJCQkJCQlib29sIG1hdGNoZXNTZWFyY2ggPSBsb3dlck5hbWUuZmluZChsb3dlcikgIT0gc3RkOjpzdHJpbmc6Om5wb3M7CgkJCQkJCWJvb2wgbWF0Y2hlc0NsYXNzID0gc2VsZWN0ZWRDbGFzcyA9PSAtMSB8fCB2ZWhpY2xlQ2xhc3Nlc1t2ZWhdID09IHNlbGVjdGVkQ2xhc3M7CgkJCQkJCWlmIChtYXRjaGVzU2VhcmNoICYmIG1hdGNoZXNDbGFzcykKCQkJCQkJewoJCQkJCQkJSW1HdWk6OlB1c2hJRChoYXNoKTsKCQkJCQkJCWlmIChJbUd1aTo6U2VsZWN0YWJsZShuYW1lLmNfc3RyKCkpKQoJCQkJCQkJewoJCQkJCQkJCUZpYmVyUG9vbDo6UHVzaChbaGFzaF0gewoJCQkJCQkJCQlhdXRvIGhhbmRsZSA9IFZlaGljbGU6OkNyZWF0ZShoYXNoLCBWZWhpY2xlOjpHZXRTcGF3bkxvY1JlbFRvUGVkKFNlbGY6OkdldFBlZCgpLkdldEhhbmRsZSgpLCBoYXNoKSwgU2VsZjo6R2V0UGVkKCkuR2V0SGVhZGluZygpKTsKCgkJCQkJCQkJCWlmIChzcGF3bkluc2lkZVZlaGljbGUuR2V0U3RhdGUoKSkKCQkJCQkJCQkJCVNlbGY6OkdldFBlZCgpLlNldEluVmVoaWNsZShoYW5kbGUpOwoKCQkJCQkJCQkJaWYgKHNwYXduVmVoaWNsZU1heGVkLkdldFN0YXRlKCkpCgkJCQkJCQkJCQloYW5kbGUuVXBncmFkZSgpOwoJCQkJCQkJCX0pOwoJCQkJCQkJfQoJCQkJCQkJSW1HdWk6OlBvcElEKCk7CgkJCQkJCX0KCQkJCQl9CgkJCQl9CgoJCQkJSW1HdWk6OkVuZExpc3RCb3goKTsKCQkJfQoJCX0pKTsKCgkJc2V0dGluZ3MtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJzcGF3bmluc2lkZXZlaCJfSikpOwoJCXNldHRpbmdzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigic3Bhd252ZWhtYXhlZCJfSikpOwoKCQl0YWItPkFkZEl0ZW0oc3Bhd24pOwoJCXRhYi0+QWRkSXRlbShzZXR0aW5ncyk7CgkJcmV0dXJuIHRhYjsKCX0KCglzdGQ6OnNoYXJlZF9wdHI8VGFiSXRlbT4gUmVuZGVyU3Bhd25QZXJzb25hbFZlaGljbGUoKQoJewoJCWF1dG8gdGFiID0gc3RkOjptYWtlX3NoYXJlZDxUYWJJdGVtPigiUGVyc29uYWwgVmVoaWNsZSIpOwoKCQlhdXRvIHNwYXduID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIueUn+aIkCIpOwoJCWF1dG8gc2V0dGluZ3MgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi6K6+572uIik7CgoJCXN0YXRpYyBzdGQ6OnN0cmluZyBzZWxlY3RlZEdhcmFnZVN0cnsiIn07CgoJCXNwYXduLT5BZGRJdGVtKHN0ZDo6bWFrZV91bmlxdWU8SW1HdWlJdGVtPihbXSB7CgkJCWlmICghKlBvaW50ZXJzLklzU2Vzc2lvblN0YXJ0ZWQpCgkJCQlyZXR1cm4gSW1HdWk6OlRleHREaXNhYmxlZCgiSm9pbiBHVEEgT25saW5lLiIpOwoKCQkJUGVyc29uYWxWZWhpY2xlczo6VXBkYXRlKCk7CgoJCQlzdGF0aWMgY2hhciBzZWFyY2hbNjRdOwoJCQlJbUd1aTo6U2V0TmV4dEl0ZW1XaWR0aCgzMDAuZik7CgkJCUltR3VpOjpJbnB1dFRleHRXaXRoSGludCgi5ZCN56ewIiwgIlNlYXJjaCIsIHNlYXJjaCwgc2l6ZW9mKHNlYXJjaCkpOwoKCQkJSW1HdWk6OlNldE5leHRJdGVtV2lkdGgoMzAwLmYpOwoJCQlpZiAoSW1HdWk6OkJlZ2luQ29tYm8oIkdhcmFnZSIsIHNlbGVjdGVkR2FyYWdlU3RyLmVtcHR5KCkgPyAiQWxsIiA6IHNlbGVjdGVkR2FyYWdlU3RyLmNfc3RyKCkpKQoJCQl7CgkJCQlpZiAoSW1HdWk6OlNlbGVjdGFibGUoIuWFqOmDqCIsIHNlbGVjdGVkR2FyYWdlU3RyLmVtcHR5KCkpKQoJCQkJewoJCQkJCXNlbGVjdGVkR2FyYWdlU3RyLmNsZWFyKCk7CgkJCQl9CgkJCQlmb3IgKGF1dG8gZ2FyYWdlIDogUGVyc29uYWxWZWhpY2xlczo6R2V0R2FyYWdlcygpKQoJCQkJewoJCQkJCWlmIChJbUd1aTo6U2VsZWN0YWJsZShnYXJhZ2UuY19zdHIoKSwgZ2FyYWdlID09IHNlbGVjdGVkR2FyYWdlU3RyKSkKCQkJCQl7CgkJCQkJCXNlbGVjdGVkR2FyYWdlU3RyID0gZ2FyYWdlOwoJCQkJCX0KCQkJCX0KCgkJCQlJbUd1aTo6RW5kQ29tYm8oKTsKCQkJfQoKCQkJY29uc3QgaW50IHZpc2libGUgPSBzdGQ6Om1pbigyMCwgc3RhdGljX2Nhc3Q8aW50PihQZXJzb25hbFZlaGljbGVzOjpHZXRQZXJzb25hbFZlaGljbGVzKCkuc2l6ZSgpKSk7CgkJCWNvbnN0IGZsb2F0IGhlaWdodCA9IHZpc2libGUgKiBJbUd1aTo6R2V0VGV4dExpbmVIZWlnaHRXaXRoU3BhY2luZygpOwoJCQlpZiAoSW1HdWk6OkJlZ2luTGlzdEJveCgiIyNwZXJzb25hbHZlaGljbGVzIiwgezMwMC5mLCBoZWlnaHR9KSkKCQkJewoJCQkJaWYgKFBlcnNvbmFsVmVoaWNsZXM6OkdldFBlcnNvbmFsVmVoaWNsZXMoKS5lbXB0eSgpKQoJCQkJewoJCQkJCUltR3VpOjpUZXh0KCJTdGF0cyBub3QgbG9hZGVkIHlldC4iKTsKCQkJCX0KCQkJCWVsc2UKCQkJCXsKCQkJCQlzdGQ6OnN0cmluZyBsb3dlclNlYXJjaCA9IHNlYXJjaDsKCQkJCQlzdGQ6OnRyYW5zZm9ybShsb3dlclNlYXJjaC5iZWdpbigpLCBsb3dlclNlYXJjaC5lbmQoKSwgbG93ZXJTZWFyY2guYmVnaW4oKSwgdG9sb3dlcik7CgkJCQkJZm9yIChjb25zdCBhdXRvJiBpdCA6IFBlcnNvbmFsVmVoaWNsZXM6OkdldFBlcnNvbmFsVmVoaWNsZXMoKSkKCQkJCQl7CgkJCQkJCWNvbnN0IGF1dG8mIGxhYmVsID0gaXQuZmlyc3Q7CgkJCQkJCWNvbnN0IGF1dG8mIHBlcnNvbmFsVmVoID0gaXQuc2Vjb25kOwoKCQkJCQkJYXV0byBsb3dlck5hbWUgPSBsYWJlbDsKCQkJCQkJc3RkOjp0cmFuc2Zvcm0obG93ZXJOYW1lLmJlZ2luKCksIGxvd2VyTmFtZS5lbmQoKSwgbG93ZXJOYW1lLmJlZ2luKCksIDo6dG9sb3dlcik7CgoJCQkJCQlib29sIG1hdGNoZXNTZWFyY2ggPSBsb3dlck5hbWUuZmluZChsb3dlclNlYXJjaCkgIT0gc3RkOjpzdHJpbmc6Om5wb3M7CgkJCQkJCWJvb2wgbWF0Y2hlc0dhcmFnZSA9IHNlbGVjdGVkR2FyYWdlU3RyLmVtcHR5KCkgfHwgcGVyc29uYWxWZWgtPkdldEdhcmFnZSgpID09IHNlbGVjdGVkR2FyYWdlU3RyOwoJCQkJCQlpZiAobWF0Y2hlc1NlYXJjaCAmJiBtYXRjaGVzR2FyYWdlKQoJCQkJCQl7CgkJCQkJCQlJbUd1aTo6UHVzaElEKHBlcnNvbmFsVmVoLT5HZXRJZCgpKTsKCQkJCQkJCWlmIChJbUd1aTo6U2VsZWN0YWJsZShsYWJlbC5jX3N0cigpKSkKCQkJCQkJCXsKCQkJCQkJCQlGaWJlclBvb2w6OlB1c2goWyZwZXJzb25hbFZlaF0gewoJCQkJCQkJCQlpZiAoc3Bhd25DbG9uZVBlcnNvbmFsVmVoaWNsZS5HZXRTdGF0ZSgpKQoJCQkJCQkJCQl7CgkJCQkJCQkJCQlhdXRvIGNvb3JkcyAgPSBWZWhpY2xlOjpHZXRTcGF3bkxvY1JlbFRvUGVkKFNlbGY6OkdldFBlZCgpLkdldEhhbmRsZSgpLCBwZXJzb25hbFZlaC0+R2V0TW9kZWwoKSk7CgkJCQkJCQkJCQlhdXRvIGhlYWRpbmcgPSBTZWxmOjpHZXRQZWQoKS5HZXRIZWFkaW5nKCk7CgkJCQkJCQkJCQlhdXRvIGhhbmRsZSAgPSBwZXJzb25hbFZlaC0+Q2xvbmUoY29vcmRzLCBoZWFkaW5nKTsKCQkJCQkJCQkJCQoJCQkJCQkJCQkJaWYgKHNwYXduSW5zaWRlUGVyc29uYWxWZWhpY2xlLkdldFN0YXRlKCkpCgkJCQkJCQkJCQkJU2VsZjo6R2V0UGVkKCkuU2V0SW5WZWhpY2xlKGhhbmRsZSk7CgkJCQkJCQkJCX0KCQkJCQkJCQkJZWxzZQoJCQkJCQkJCQl7CgkJCQkJCQkJCQlpZiAoIXBlcnNvbmFsVmVoLT5SZXF1ZXN0KHNwYXduSW5zaWRlUGVyc29uYWxWZWhpY2xlLkdldFN0YXRlKCkpKQoJCQkJCQkJCQkJCU5vdGlmaWNhdGlvbnM6OlNob3coIlNwYXduIFBlcnNvbmFsIFZlaGljbGUiLCAiRmFpbGVkIHRvIHNwYXduIFBlcnNvbmFsIFZlaGljbGUuIiwgTm90aWZpY2F0aW9uVHlwZTo6RXJyb3IpOwoJCQkJCQkJCQl9CgkJCQkJCQkJfSk7CgkJCQkJCQl9CgkJCQkJCQlJbUd1aTo6UG9wSUQoKTsKCQkJCQkJfQoJCQkJCX0KCQkJCX0KCgkJCQlJbUd1aTo6RW5kTGlzdEJveCgpOwoJCQl9CgkJfSkpOwoKCQlzZXR0aW5ncy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oInNwYXduaW5zaWRlcHYiX0opKTsKCQlzZXR0aW5ncy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oInNwYXduY2xvbmVwdiJfSikpOwoKCgkJdGFiLT5BZGRJdGVtKHNwYXduKTsKCQl0YWItPkFkZEl0ZW0oc2V0dGluZ3MpOwoJCXJldHVybiB0YWI7Cgl9CgoJc3RkOjpzaGFyZWRfcHRyPENhdGVnb3J5PiBCdWlsZFNwYXduVmVoaWNsZU1lbnUoKQoJewoJCWF1dG8gbWVudSA9IHN0ZDo6bWFrZV9zaGFyZWQ8Q2F0ZWdvcnk+KCLnlJ/miJAiKTsKCgkJYXV0byB0YWJCYXIgPSBzdGQ6Om1ha2Vfc2hhcmVkPFRhYkJhckl0ZW0+KCJTcGF3biIpOwoKCQl0YWJCYXItPkFkZEl0ZW0oUmVuZGVyU3Bhd25OZXdWZWhpY2xlKCkpOwoJCXRhYkJhci0+QWRkSXRlbShSZW5kZXJTcGF3blBlcnNvbmFsVmVoaWNsZSgpKTsKCgkJbWVudS0+QWRkSXRlbShzdGQ6Om1vdmUodGFiQmFyKSk7CgoJCXJldHVybiBtZW51OwoJfQp9
+﻿#include "SpawnVehicle.hpp"
+#include "core/commands/BoolCommand.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "core/backend/FiberPool.hpp"
+#include "core/frontend/Notifications.hpp"
+#include "game/backend/Self.hpp"
+#include "game/backend/PersonalVehicles.hpp"
+#include "game/gta/data/Vehicles.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Submenus
+{
+	static BoolCommand spawnInsideVehicle{"spawninsideveh", "Spawn Inside", "Spawn inside the vehicle."};
+	static BoolCommand spawnVehicleMaxed{"spawnvehmaxed", "Spawn Maxed", "Spawn the vehicle maxed."};
+	static BoolCommand spawnInsidePersonalVehicle{"spawninsidepv", "Spawn Inside", "Spawn inside the personal vehicle."};
+	static BoolCommand spawnClonePersonalVehicle{"spawnclonepv", "Spawn Clone", "Spawn a clone of the persone vehicle."};
+
+	std::shared_ptr<TabItem> RenderSpawnNewVehicle()
+	{
+		auto tab = std::make_shared<TabItem>("New Vehicle");
+
+		auto spawn = std::make_shared<Group>("生成");
+		auto settings = std::make_shared<Group>("设置");
+
+		static std::vector<std::string> vehicleNames{};
+		static std::vector<int> vehicleClasses{};
+		static int selectedClass{-1};
+
+		spawn->AddItem(std::make_unique<ImGuiItem>([] {
+			static bool init = [] {
+				FiberPool::Push([] {
+					std::unordered_map<std::string, int> nameCount;
+
+					for (auto& veh : g_VehicleHashes)
+					{
+						std::string gxt = VEHICLE::GET_DISPLAY_NAME_FROM_VEHICLE_MODEL(veh);
+						std::string display = HUD::GET_FILENAME_FOR_AUDIO_CONVERSATION(gxt.c_str());
+
+						int& count = nameCount[display == "NULL" ? gxt : display];
+						std::string finalName = display == "NULL" ? gxt : display;
+						if (count > 0)
+						{
+							finalName += " " + std::to_string(count + 1);
+						}
+						++count;
+
+						std::string maker = HUD::GET_FILENAME_FOR_AUDIO_CONVERSATION(VEHICLE::GET_MAKE_NAME_FROM_VEHICLE_MODEL(veh));
+						if (maker != "NULL")
+						{
+							finalName = maker + " " + finalName;
+						}
+
+						vehicleNames.push_back(finalName);
+
+						int id = VEHICLE::GET_VEHICLE_CLASS_FROM_NAME(veh);
+						vehicleClasses.push_back(id);
+					}
+				});
+
+				return true;
+			}();
+
+			static char search[64];
+			ImGui::SetNextItemWidth(300.f);
+			ImGui::InputTextWithHint("名称", "Search", search, sizeof(search));
+
+			ImGui::SetNextItemWidth(300.f);
+			if (ImGui::BeginCombo("Class", selectedClass == -1 ? "All" : g_VehicleClassNames[selectedClass]))
+			{
+				if (ImGui::Selectable("全部", selectedClass == -1))
+				{
+					selectedClass = -1;
+				}
+
+				for (int i = 0; i < g_VehicleClassNames.size(); i++)
+				{
+					if (ImGui::Selectable(g_VehicleClassNames[i], selectedClass == i))
+					{
+						selectedClass = i;
+					}
+				}
+
+				ImGui::EndCombo();
+			}
+
+			const int visible = std::min(20, static_cast<int>(vehicleNames.size()));
+			const float height = visible * ImGui::GetTextLineHeightWithSpacing();
+			if (ImGui::BeginListBox("##vehicles", {300.f, height}))
+			{
+				if (vehicleNames.empty())
+				{
+					ImGui::Text("Natives not cached yet.");
+				}
+				else
+				{
+					std::string lower = search;
+					std::transform(lower.begin(), lower.end(), lower.begin(), ::tolower);
+					for (int veh = 0; veh < vehicleNames.size(); veh++)
+					{
+						auto hash = g_VehicleHashes[veh];
+						auto name = vehicleNames[veh];
+						auto lowerName = name;
+						std::transform(lowerName.begin(), lowerName.end(), lowerName.begin(), ::tolower);
+
+						bool matchesSearch = lowerName.find(lower) != std::string::npos;
+						bool matchesClass = selectedClass == -1 || vehicleClasses[veh] == selectedClass;
+						if (matchesSearch && matchesClass)
+						{
+							ImGui::PushID(hash);
+							if (ImGui::Selectable(name.c_str()))
+							{
+								FiberPool::Push([hash] {
+									auto handle = Vehicle::Create(hash, Vehicle::GetSpawnLocRelToPed(Self::GetPed().GetHandle(), hash), Self::GetPed().GetHeading());
+
+									if (spawnInsideVehicle.GetState())
+										Self::GetPed().SetInVehicle(handle);
+
+									if (spawnVehicleMaxed.GetState())
+										handle.Upgrade();
+								});
+							}
+							ImGui::PopID();
+						}
+					}
+				}
+
+				ImGui::EndListBox();
+			}
+		}));
+
+		settings->AddItem(std::make_shared<BoolCommandItem>("spawninsideveh"_J));
+		settings->AddItem(std::make_shared<BoolCommandItem>("spawnvehmaxed"_J));
+
+		tab->AddItem(spawn);
+		tab->AddItem(settings);
+		return tab;
+	}
+
+	std::shared_ptr<TabItem> RenderSpawnPersonalVehicle()
+	{
+		auto tab = std::make_shared<TabItem>("Personal Vehicle");
+
+		auto spawn = std::make_shared<Group>("生成");
+		auto settings = std::make_shared<Group>("设置");
+
+		static std::string selectedGarageStr{""};
+
+		spawn->AddItem(std::make_unique<ImGuiItem>([] {
+			if (!*Pointers.IsSessionStarted)
+				return ImGui::TextDisabled("Join GTA Online.");
+
+			PersonalVehicles::Update();
+
+			static char search[64];
+			ImGui::SetNextItemWidth(300.f);
+			ImGui::InputTextWithHint("名称", "Search", search, sizeof(search));
+
+			ImGui::SetNextItemWidth(300.f);
+			if (ImGui::BeginCombo("Garage", selectedGarageStr.empty() ? "All" : selectedGarageStr.c_str()))
+			{
+				if (ImGui::Selectable("全部", selectedGarageStr.empty()))
+				{
+					selectedGarageStr.clear();
+				}
+				for (auto garage : PersonalVehicles::GetGarages())
+				{
+					if (ImGui::Selectable(garage.c_str(), garage == selectedGarageStr))
+					{
+						selectedGarageStr = garage;
+					}
+				}
+
+				ImGui::EndCombo();
+			}
+
+			const int visible = std::min(20, static_cast<int>(PersonalVehicles::GetPersonalVehicles().size()));
+			const float height = visible * ImGui::GetTextLineHeightWithSpacing();
+			if (ImGui::BeginListBox("##personalvehicles", {300.f, height}))
+			{
+				if (PersonalVehicles::GetPersonalVehicles().empty())
+				{
+					ImGui::Text("Stats not loaded yet.");
+				}
+				else
+				{
+					std::string lowerSearch = search;
+					std::transform(lowerSearch.begin(), lowerSearch.end(), lowerSearch.begin(), tolower);
+					for (const auto& it : PersonalVehicles::GetPersonalVehicles())
+					{
+						const auto& label = it.first;
+						const auto& personalVeh = it.second;
+
+						auto lowerName = label;
+						std::transform(lowerName.begin(), lowerName.end(), lowerName.begin(), ::tolower);
+
+						bool matchesSearch = lowerName.find(lowerSearch) != std::string::npos;
+						bool matchesGarage = selectedGarageStr.empty() || personalVeh->GetGarage() == selectedGarageStr;
+						if (matchesSearch && matchesGarage)
+						{
+							ImGui::PushID(personalVeh->GetId());
+							if (ImGui::Selectable(label.c_str()))
+							{
+								FiberPool::Push([&personalVeh] {
+									if (spawnClonePersonalVehicle.GetState())
+									{
+										auto coords  = Vehicle::GetSpawnLocRelToPed(Self::GetPed().GetHandle(), personalVeh->GetModel());
+										auto heading = Self::GetPed().GetHeading();
+										auto handle  = personalVeh->Clone(coords, heading);
+										
+										if (spawnInsidePersonalVehicle.GetState())
+											Self::GetPed().SetInVehicle(handle);
+									}
+									else
+									{
+										if (!personalVeh->Request(spawnInsidePersonalVehicle.GetState()))
+											Notifications::Show("Spawn Personal Vehicle", "Failed to spawn Personal Vehicle.", NotificationType::Error);
+									}
+								});
+							}
+							ImGui::PopID();
+						}
+					}
+				}
+
+				ImGui::EndListBox();
+			}
+		}));
+
+		settings->AddItem(std::make_shared<BoolCommandItem>("spawninsidepv"_J));
+		settings->AddItem(std::make_shared<BoolCommandItem>("spawnclonepv"_J));
+
+
+		tab->AddItem(spawn);
+		tab->AddItem(settings);
+		return tab;
+	}
+
+	std::shared_ptr<Category> BuildSpawnVehicleMenu()
+	{
+		auto menu = std::make_shared<Category>("生成");
+
+		auto tabBar = std::make_shared<TabBarItem>("Spawn");
+
+		tabBar->AddItem(RenderSpawnNewVehicle());
+		tabBar->AddItem(RenderSpawnPersonalVehicle());
+
+		menu->AddItem(std::move(tabBar));
+
+		return menu;
+	}
+}

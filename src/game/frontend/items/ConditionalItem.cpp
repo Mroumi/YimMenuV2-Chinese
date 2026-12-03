@@ -1,1 +1,40 @@
-I2luY2x1ZGUgIkl0ZW1zLmhwcCINCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0NvbW1hbmQuaHBwIg0KI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZHMuaHBwIg0KI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIg0KI2luY2x1ZGUgImNvcmUvZnJvbnRlbmQvd2lkZ2V0cy90b2dnbGUvaW1ndWlfdG9nZ2xlLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglDb25kaXRpb25hbEl0ZW06OkNvbmRpdGlvbmFsSXRlbShqb2FhdF90IGJvb2xfY21kX2lkLCBzdGQ6OnNoYXJlZF9wdHI8VUlJdGVtPiB0b19kcmF3LCBib29sIG5lZ2F0ZSkgOg0KCQltX0NvbmRpdGlvbihDb21tYW5kczo6R2V0Q29tbWFuZDxCb29sQ29tbWFuZD4oYm9vbF9jbWRfaWQpKSwNCgkJbV9Db25kaXRpb25GbihudWxscHRyKSwNCgkJbV9JdGVtKHRvX2RyYXcpLA0KCQltX05lZ2F0ZShuZWdhdGUpDQoJew0KCX0NCg0KCUNvbmRpdGlvbmFsSXRlbTo6Q29uZGl0aW9uYWxJdGVtKHN0ZDo6ZnVuY3Rpb248Ym9vbCgpPiBjb25kaXRpb25fZm4sIHN0ZDo6c2hhcmVkX3B0cjxVSUl0ZW0+IHRvX2RyYXcsIGJvb2wgbmVnYXRlKSA6DQoJCW1fQ29uZGl0aW9uKG51bGxwdHIpLA0KCQltX0NvbmRpdGlvbkZuKGNvbmRpdGlvbl9mbiksDQoJCW1fSXRlbSh0b19kcmF3KSwNCgkJbV9OZWdhdGUobmVnYXRlKQ0KCXsNCgl9DQoNCgl2b2lkIENvbmRpdGlvbmFsSXRlbTo6RHJhdygpDQoJew0KCQlpZiAoQ2FuRHJhdygpKQ0KCQkJbV9JdGVtLT5EcmF3KCk7DQoJfQ0KDQoJYm9vbCBDb25kaXRpb25hbEl0ZW06OkNhbkRyYXcoKQ0KCXsNCgkJaWYgKG1fQ29uZGl0aW9uKQ0KCQkJcmV0dXJuIG1fQ29uZGl0aW9uLT5HZXRTdGF0ZSgpIF4gbV9OZWdhdGU7DQoJCWVsc2UgaWYgKG1fQ29uZGl0aW9uRm4pDQoJCQlyZXR1cm4gbV9Db25kaXRpb25GbigpIF4gbV9OZWdhdGU7DQoNCgkJcmV0dXJuIGZhbHNlOw0KCX0NCn0=
+#include "Items.hpp"
+#include "core/commands/Command.hpp"
+#include "core/commands/Commands.hpp"
+#include "core/commands/BoolCommand.hpp"
+#include "core/frontend/widgets/toggle/imgui_toggle.hpp"
+
+namespace YimMenu
+{
+	ConditionalItem::ConditionalItem(joaat_t bool_cmd_id, std::shared_ptr<UIItem> to_draw, bool negate) :
+		m_Condition(Commands::GetCommand<BoolCommand>(bool_cmd_id)),
+		m_ConditionFn(nullptr),
+		m_Item(to_draw),
+		m_Negate(negate)
+	{
+	}
+
+	ConditionalItem::ConditionalItem(std::function<bool()> condition_fn, std::shared_ptr<UIItem> to_draw, bool negate) :
+		m_Condition(nullptr),
+		m_ConditionFn(condition_fn),
+		m_Item(to_draw),
+		m_Negate(negate)
+	{
+	}
+
+	void ConditionalItem::Draw()
+	{
+		if (CanDraw())
+			m_Item->Draw();
+	}
+
+	bool ConditionalItem::CanDraw()
+	{
+		if (m_Condition)
+			return m_Condition->GetState() ^ m_Negate;
+		else if (m_ConditionFn)
+			return m_ConditionFn() ^ m_Negate;
+
+		return false;
+	}
+}

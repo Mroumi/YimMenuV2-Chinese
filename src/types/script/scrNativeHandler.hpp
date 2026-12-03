@@ -1,1 +1,78 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGRlZj4NCiNpbmNsdWRlIDxjc3RkaW50Pg0KI2luY2x1ZGUgPHV0aWxpdHk+DQojaW5jbHVkZSAic2NyVmVjdG9yLmhwcCINCg0KbmFtZXNwYWNlIHJhZ2UNCnsNCgljbGFzcyBzY3JOYXRpdmVDYWxsQ29udGV4dA0KCXsNCglwdWJsaWM6DQoJCWNvbnN0ZXhwciB2b2lkIHJlc2V0KCkNCgkJew0KCQkJbV9BcmdDb3VudCA9IDA7DQoJCQltX051bVZlY3RvclJlZnMgPSAwOw0KCQl9DQoNCgkJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCgkJY29uc3RleHByIHZvaWQgUHVzaEFyZyhUJiYgdmFsdWUpDQoJCXsNCgkJCXN0YXRpY19hc3NlcnQoc2l6ZW9mKFQpIDw9IHNpemVvZihzdGQ6OnVpbnQ2NF90KSk7DQoJCQkqcmVpbnRlcnByZXRfY2FzdDxzdGQ6OnJlbW92ZV9jdl90PHN0ZDo6cmVtb3ZlX3JlZmVyZW5jZV90PFQ+Pio+KHJlaW50ZXJwcmV0X2Nhc3Q8c3RkOjp1aW50NjRfdCo+KG1fQXJncykgKyAobV9BcmdDb3VudCsrKSkgPSBzdGQ6OmZvcndhcmQ8VD4odmFsdWUpOw0KCQl9DQoNCgkJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCgkJY29uc3RleHByIFQmIEdldEFyZyhzdGQ6OnNpemVfdCBpbmRleCkNCgkJew0KCQkJc3RhdGljX2Fzc2VydChzaXplb2YoVCkgPD0gc2l6ZW9mKHN0ZDo6dWludDY0X3QpKTsNCgkJCXJldHVybiAqcmVpbnRlcnByZXRfY2FzdDxUKj4ocmVpbnRlcnByZXRfY2FzdDxzdGQ6OnVpbnQ2NF90Kj4obV9BcmdzKSArIGluZGV4KTsNCgkJfQ0KDQoJCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJCWNvbnN0ZXhwciB2b2lkIFNldEFyZyhzdGQ6OnNpemVfdCBpbmRleCwgVCYmIHZhbHVlKQ0KCQl7DQoJCQlzdGF0aWNfYXNzZXJ0KHNpemVvZihUKSA8PSBzaXplb2Yoc3RkOjp1aW50NjRfdCkpOw0KCQkJKnJlaW50ZXJwcmV0X2Nhc3Q8c3RkOjpyZW1vdmVfY3ZfdDxzdGQ6OnJlbW92ZV9yZWZlcmVuY2VfdDxUPj4qPihyZWludGVycHJldF9jYXN0PHN0ZDo6dWludDY0X3QqPihtX0FyZ3MpICsgaW5kZXgpID0gc3RkOjpmb3J3YXJkPFQ+KHZhbHVlKTsNCgkJfQ0KDQoJCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJCWNvbnN0ZXhwciBUKiBHZXRSZXR1cm5WYWx1ZSgpDQoJCXsNCgkJCXJldHVybiByZWludGVycHJldF9jYXN0PFQqPihtX1JldHVyblZhbHVlKTsNCgkJfQ0KDQoJCXRlbXBsYXRlPHR5cGVuYW1lIFQ+DQoJCWNvbnN0ZXhwciB2b2lkIFNldFJldHVyblZhbHVlKFQmJiB2YWx1ZSkNCgkJew0KCQkJKnJlaW50ZXJwcmV0X2Nhc3Q8c3RkOjpyZW1vdmVfY3ZfdDxzdGQ6OnJlbW92ZV9yZWZlcmVuY2VfdDxUPj4qPihtX1JldHVyblZhbHVlKSA9IHN0ZDo6Zm9yd2FyZDxUPih2YWx1ZSk7DQoJCX0NCg0KCQl2b2lkIEZpeFZlY3RvcnMoKQ0KCQl7DQoJCQlmb3IgKGludCBpID0gMDsgaSA8IG1fTnVtVmVjdG9yUmVmczsgaSsrKQ0KCQkJew0KCQkJCSptX1ZlY3RvclJlZlRhcmdldHNbaV0gPSBtX1ZlY3RvclJlZlNvdXJjZXNbaV07DQoJCQl9DQoJCQltX051bVZlY3RvclJlZnMgPSAwOw0KCQl9DQoNCgkJcmFnZTo6ZnZlY3RvcjMmIEdldFNvdXJjZVZlY3RvcihpbnQgaW5kZXgpDQoJCXsNCgkJCXJldHVybiBtX1ZlY3RvclJlZlNvdXJjZXNbaW5kZXhdOw0KCQl9DQoNCglwcm90ZWN0ZWQ6DQoJCXZvaWQqIG1fUmV0dXJuVmFsdWU7ICAgICAgICAgICAgICAgICAgICAvLyAweDAwDQoJCXN0ZDo6dWludDMyX3QgbV9BcmdDb3VudDsgICAgICAgICAgICAgICAvLyAweDA4DQoJCXZvaWQqIG1fQXJnczsgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyAweDEwDQoJCXN0ZDo6aW50MzJfdCBtX051bVZlY3RvclJlZnM7ICAgICAgICAgICAvLyAweDE4DQoJCXJhZ2U6OnNjclZlY3RvciogbV9WZWN0b3JSZWZUYXJnZXRzWzRdOyAvLyAweDIwDQoJCXJhZ2U6OmZ2ZWN0b3IzIG1fVmVjdG9yUmVmU291cmNlc1s0XTsgICAvLyAweDQwDQoJfTsNCglzdGF0aWNfYXNzZXJ0KHNpemVvZihzY3JOYXRpdmVDYWxsQ29udGV4dCkgPT0gMHg4MCk7DQoNCgl1c2luZyBzY3JOYXRpdmVIYXNoID0gc3RkOjp1aW50NjRfdDsNCgl1c2luZyBzY3JOYXRpdmVQYWlyID0gc3RkOjpwYWlyPHNjck5hdGl2ZUhhc2gsIHNjck5hdGl2ZUhhc2g+Ow0KCXVzaW5nIHNjck5hdGl2ZUhhbmRsZXIgPSB2b2lkICgqKShzY3JOYXRpdmVDYWxsQ29udGV4dCopOw0KfQ==
+#pragma once
+#include <cstddef>
+#include <cstdint>
+#include <utility>
+#include "scrVector.hpp"
+
+namespace rage
+{
+	class scrNativeCallContext
+	{
+	public:
+		constexpr void reset()
+		{
+			m_ArgCount = 0;
+			m_NumVectorRefs = 0;
+		}
+
+		template<typename T>
+		constexpr void PushArg(T&& value)
+		{
+			static_assert(sizeof(T) <= sizeof(std::uint64_t));
+			*reinterpret_cast<std::remove_cv_t<std::remove_reference_t<T>>*>(reinterpret_cast<std::uint64_t*>(m_Args) + (m_ArgCount++)) = std::forward<T>(value);
+		}
+
+		template<typename T>
+		constexpr T& GetArg(std::size_t index)
+		{
+			static_assert(sizeof(T) <= sizeof(std::uint64_t));
+			return *reinterpret_cast<T*>(reinterpret_cast<std::uint64_t*>(m_Args) + index);
+		}
+
+		template<typename T>
+		constexpr void SetArg(std::size_t index, T&& value)
+		{
+			static_assert(sizeof(T) <= sizeof(std::uint64_t));
+			*reinterpret_cast<std::remove_cv_t<std::remove_reference_t<T>>*>(reinterpret_cast<std::uint64_t*>(m_Args) + index) = std::forward<T>(value);
+		}
+
+		template<typename T>
+		constexpr T* GetReturnValue()
+		{
+			return reinterpret_cast<T*>(m_ReturnValue);
+		}
+
+		template<typename T>
+		constexpr void SetReturnValue(T&& value)
+		{
+			*reinterpret_cast<std::remove_cv_t<std::remove_reference_t<T>>*>(m_ReturnValue) = std::forward<T>(value);
+		}
+
+		void FixVectors()
+		{
+			for (int i = 0; i < m_NumVectorRefs; i++)
+			{
+				*m_VectorRefTargets[i] = m_VectorRefSources[i];
+			}
+			m_NumVectorRefs = 0;
+		}
+
+		rage::fvector3& GetSourceVector(int index)
+		{
+			return m_VectorRefSources[index];
+		}
+
+	protected:
+		void* m_ReturnValue;                    // 0x00
+		std::uint32_t m_ArgCount;               // 0x08
+		void* m_Args;                           // 0x10
+		std::int32_t m_NumVectorRefs;           // 0x18
+		rage::scrVector* m_VectorRefTargets[4]; // 0x20
+		rage::fvector3 m_VectorRefSources[4];   // 0x40
+	};
+	static_assert(sizeof(scrNativeCallContext) == 0x80);
+
+	using scrNativeHash = std::uint64_t;
+	using scrNativePair = std::pair<scrNativeHash, scrNativeHash>;
+	using scrNativeHandler = void (*)(scrNativeCallContext*);
+}

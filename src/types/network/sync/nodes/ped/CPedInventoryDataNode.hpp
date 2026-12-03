@@ -1,1 +1,21 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCiNpbmNsdWRlIDxjc3RkaW50Pg0KDQpjbGFzcyBDUGVkSW52ZW50b3J5RGF0YU5vZGUgOiBDU3luY0RhdGFOb2RlSW5mcmVxdWVudA0Kew0KcHVibGljOg0KCWNoYXIgcGFkXzAwMDBbNTI4MF07ICAgICAgICAgICAvLzB4MDBDMA0KCXVpbnQzMl90IG1fSXRlbXNbMTEwXTsgICAgICAgICAvLzB4MTU2MA0KCXVpbnQzMl90IG1fTnVtSXRlbXM7ICAgICAgICAgICAvLzB4MTcxOA0KCXVpbnQzMl90IG1fQW1tb3NbNjVdOyAgICAgICAgICAvLzB4MTcxQw0KCXVpbnQzMl90IG1fQW1tb1F1YW50aXRpZXNbNjVdOyAvLzB4MTgyMA0KCXVpbnQzMl90IG1fTnVtQW1tb3M7ICAgICAgICAgICAvLzB4MTkyNA0KCXVpbnQ4X3QgdW5rXzE2ODBbMTEwXTsgICAgICAgICAvLzB4MTkyOA0KCXVpbnQ4X3QgdW5rXzE2RTlbMTEwXTsgICAgICAgICAvLzB4MTk5Ng0KCWNoYXIgcGFkXzE2ODBbMTMyMF07ICAgICAgICAgICAvLzB4MUEwNA0KCWJvb2wgbV9JbmZpbml0ZUFtbW9zWzY1XTsgICAgICAvLzB4MUYyQw0KCWJvb2wgbV9BbW1vQWxsSW5maW5pdGU7ICAgICAgICAvLzB4MUY2RA0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKENQZWRJbnZlbnRvcnlEYXRhTm9kZSkgPT0gMHgxRjcwKTs=
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+#include <cstdint>
+
+class CPedInventoryDataNode : CSyncDataNodeInfrequent
+{
+public:
+	char pad_0000[5280];           //0x00C0
+	uint32_t m_Items[110];         //0x1560
+	uint32_t m_NumItems;           //0x1718
+	uint32_t m_Ammos[65];          //0x171C
+	uint32_t m_AmmoQuantities[65]; //0x1820
+	uint32_t m_NumAmmos;           //0x1924
+	uint8_t unk_1680[110];         //0x1928
+	uint8_t unk_16E9[110];         //0x1996
+	char pad_1680[1320];           //0x1A04
+	bool m_InfiniteAmmos[65];      //0x1F2C
+	bool m_AmmoAllInfinite;        //0x1F6D
+};
+static_assert(sizeof(CPedInventoryDataNode) == 0x1F70);

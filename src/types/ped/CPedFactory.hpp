@@ -1,1 +1,24 @@
-I3ByYWdtYSBvbmNlDQoNCmNsYXNzIENQZWQ7DQpjbGFzcyBDUGxheWVySW5mbzsNCmNsYXNzIENQZWRGYWN0b3J5DQp7DQpwdWJsaWM6DQoJZW51bSBjbGFzcyBQZWRDcmVhdGVGbGFncw0KCXsNCgkJSVNfTkVUV09SS0VEID0gKDEgPDwgMCksDQoJCUlTX1BMQVlFUiA9ICgxIDw8IDEpDQoJfTsNCg0KCXZpcnR1YWwgfkNQZWRGYWN0b3J5KCkgPSBkZWZhdWx0Ow0KCXZpcnR1YWwgQ1BlZCogQ3JlYXRlUGVkKHN0ZDo6dWludDhfdCogZmxhZ3MsIHN0ZDo6dWludDE2X3QqIG1vZGVsX2luZGV4LCB2b2lkKiBtYXRyaXgsIGJvb2wgZGVmYXVsdF9jb21wb25lbnRfdmFyaWF0aW9uLCBib29sIHJlZ2lzdGVyX25ldHdvcmtfb2JqZWN0LCBib29sIGdpdmVfZGVmYXVsdF9sb2Fkb3V0LCBib29sLCBib29sKSA9IDA7IC8vIDB4MDgNCgl2aXJ0dWFsIENQZWQqIENyZWF0ZUNsb25lKHN0ZDo6dWludDhfdCogZmxhZ3MsIHN0ZDo6dWludDE2X3QqIG1vZGVsX2luZGV4LCB2b2lkKiBtYXRyaXgsIGJvb2wgZGVmYXVsdF9jb21wb25lbnRfdmFyaWF0aW9uLCBib29sLCBib29sIHJlZ2lzdGVyX25ldHdvcmtfb2JqZWN0LCBib29sKSA9IDA7ICAgICAgICAgICAgICAgICAgICAgICAgICAvLyAweDEwDQoJdmlydHVhbCBDUGVkKiBDbG9uZVBlZChDUGVkKiBwZWQsIGJvb2wgcmVnaXN0ZXJfbmV0d29ya19vYmplY3QsIGJvb2wgbGlua19ibGVuZHMsIGJvb2wgY2xvbmVfY29tcHJlc3NlZF9kYW1hZ2UpID0gMDsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gMHgxOA0KCXZpcnR1YWwgQ1BlZCogQ2xvbmVQZWRUb1RhcmdldChDUGVkKiBzb3VyY2UsIENQZWQqIHRhcmdldCwgYm9vbCBjbG9uZV9jb21wcmVzc2VkX2RhbWFnZSkgPSAwOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MjANCgl2aXJ0dWFsIENQZWQqIENyZWF0ZVBsYXllcihzdGQ6OnVpbnQ4X3QqIGZsYWdzLCBzdGQ6OnVpbnQxNl90IG1vZGVsX2luZGV4LCB2b2lkKiBtYXRyaXgsIENQbGF5ZXJJbmZvKiBwbGF5ZXJfaW5mbykgPSAwOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyAweDI4DQoJdmlydHVhbCB2b2lkIERlc3Ryb3lQZWQoQ1BlZCogcGVkKSA9IDA7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gMHgzMA0KDQoJY2xhc3MgQ1BlZCogbV9Mb2NhbFBlZDsgLy8weDAwMDgNCn07IC8vU2l6ZTogMHgwMDEwDQpzdGF0aWNfYXNzZXJ0KHNpemVvZihDUGVkRmFjdG9yeSkgPT0gMHgxMCk7
+#pragma once
+
+class CPed;
+class CPlayerInfo;
+class CPedFactory
+{
+public:
+	enum class PedCreateFlags
+	{
+		IS_NETWORKED = (1 << 0),
+		IS_PLAYER = (1 << 1)
+	};
+
+	virtual ~CPedFactory() = default;
+	virtual CPed* CreatePed(std::uint8_t* flags, std::uint16_t* model_index, void* matrix, bool default_component_variation, bool register_network_object, bool give_default_loadout, bool, bool) = 0; // 0x08
+	virtual CPed* CreateClone(std::uint8_t* flags, std::uint16_t* model_index, void* matrix, bool default_component_variation, bool, bool register_network_object, bool) = 0;                          // 0x10
+	virtual CPed* ClonePed(CPed* ped, bool register_network_object, bool link_blends, bool clone_compressed_damage) = 0;                                                                               // 0x18
+	virtual CPed* ClonePedToTarget(CPed* source, CPed* target, bool clone_compressed_damage) = 0;                                                                                                      // 0x20
+	virtual CPed* CreatePlayer(std::uint8_t* flags, std::uint16_t model_index, void* matrix, CPlayerInfo* player_info) = 0;                                                                            // 0x28
+	virtual void DestroyPed(CPed* ped) = 0;                                                                                                                                                            // 0x30
+
+	class CPed* m_LocalPed; //0x0008
+}; //Size: 0x0010
+static_assert(sizeof(CPedFactory) == 0x10);

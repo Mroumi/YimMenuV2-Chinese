@@ -1,1 +1,29 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3MgcmxTZXNzaW9uSW5mbzsNCn0NCg0KbmFtZXNwYWNlIFlpbU1lbnU6Ok5ldHdvcmsNCnsNCgllbnVtIGNsYXNzIEpvaW5UeXBlDQoJew0KCQlKT0lOX1BVQkxJQywNCgkJTkVXX1BVQkxJQywNCgkJQ0xPU0VEX0NSRVcsDQoJCUNSRVcsDQoJCUNMT1NFRF9GUklFTkRTID0gNiwNCgkJRklORF9GUklFTkQgPSA5LA0KCQlTT0xPLA0KCQlJTlZJVEVfT05MWSwNCgkJSk9JTl9DUkVXLA0KCQlTQ19UViwNCgkJTEVBVkVfT05MSU5FID0gLTENCgl9Ow0KDQoJdm9pZCBMYXVuY2hKb2luVHlwZShKb2luVHlwZSB0b19sYXVuY2gpOw0KCXZvaWQgSm9pblNlc3Npb25JbmZvKHJhZ2U6OnJsU2Vzc2lvbkluZm8qIGluZm8pOw0KCXZvaWQgSm9pblJvY2tzdGFySWQoc3RkOjp1aW50NjRfdCBpZCk7DQoJc3RkOjpvcHRpb25hbDxzdGQ6OnVpbnQ2NF90PiBSZXNvbHZlUm9ja3N0YXJJZChzdGQ6OnN0cmluZ192aWV3IG5hbWUpOw0KfQ==
+#pragma once
+
+namespace rage
+{
+	class rlSessionInfo;
+}
+
+namespace YimMenu::Network
+{
+	enum class JoinType
+	{
+		JOIN_PUBLIC,
+		NEW_PUBLIC,
+		CLOSED_CREW,
+		CREW,
+		CLOSED_FRIENDS = 6,
+		FIND_FRIEND = 9,
+		SOLO,
+		INVITE_ONLY,
+		JOIN_CREW,
+		SC_TV,
+		LEAVE_ONLINE = -1
+	};
+
+	void LaunchJoinType(JoinType to_launch);
+	void JoinSessionInfo(rage::rlSessionInfo* info);
+	void JoinRockstarId(std::uint64_t id);
+	std::optional<std::uint64_t> ResolveRockstarId(std::string_view name);
+}

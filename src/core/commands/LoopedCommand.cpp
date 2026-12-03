@@ -1,1 +1,16 @@
-I2luY2x1ZGUgIkxvb3BlZENvbW1hbmQuaHBwIg0KI2luY2x1ZGUgIkNvbW1hbmRzLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kKHN0ZDo6c3RyaW5nIG5hbWUsIHN0ZDo6c3RyaW5nIGxhYmVsLCBzdGQ6OnN0cmluZyBkZXNjcmlwdGlvbikgOg0KCSAgICBCb29sQ29tbWFuZChuYW1lLCBsYWJlbCwgZGVzY3JpcHRpb24pDQoJew0KCQlDb21tYW5kczo6QWRkTG9vcGVkQ29tbWFuZCh0aGlzKTsNCgl9DQoNCgl2b2lkIExvb3BlZENvbW1hbmQ6OlRpY2soKQ0KCXsNCgkJT25UaWNrKCk7DQoJfQ0KfQ==
+#include "LoopedCommand.hpp"
+#include "Commands.hpp"
+
+namespace YimMenu
+{
+	LoopedCommand::LoopedCommand(std::string name, std::string label, std::string description) :
+	    BoolCommand(name, label, description)
+	{
+		Commands::AddLoopedCommand(this);
+	}
+
+	void LoopedCommand::Tick()
+	{
+		OnTick();
+	}
+}

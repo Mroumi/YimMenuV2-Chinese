@@ -1,1 +1,158 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y21hdGg+DQoNCiNwcmFnbWEgcGFjayhwdXNoLCAweDEwKQ0KbmFtZXNwYWNlIHJhZ2UNCnsNCgkvLyBhdFZlY3RvcjxmbG9hdCwgMj4/DQoJY2xhc3MgdmVjdG9yMg0KCXsNCglwdWJsaWM6DQoJCWZsb2F0IHgsIHk7DQoNCgkJY29uc3RleHByIHZlY3RvcjIoZmxvYXQgeCwgZmxvYXQgeSkgOg0KCQkgICAgeCh4KSwNCgkJICAgIHkoeSkNCgkJew0KCQl9DQoNCgkJY29uc3RleHByIHZlY3RvcjIoKSA6DQoJCSAgICB4KCksDQoJCSAgICB5KCkNCgkJew0KCQl9DQoJfTsNCg0KCS8vIGF0VmVjdG9yPGZsb2F0LCAzPj8NCgljbGFzcyBhbGlnbmFzKDE2KSB2ZWN0b3IzDQoJew0KCXB1YmxpYzoNCgkJZmxvYXQgeCwgeSwgejsNCg0KCXB1YmxpYzoNCgkJY29uc3RleHByIHZlY3RvcjMoZmxvYXQgeCwgZmxvYXQgeSwgZmxvYXQgeikgOg0KCQkgICAgeCh4KSwNCgkJICAgIHkoeSksDQoJCSAgICB6KHopDQoJCXsNCgkJfQ0KDQoJCWNvbnN0ZXhwciB2ZWN0b3IzKCkgOg0KCQkgICAgeCgpLA0KCQkgICAgeSgpLA0KCQkgICAgeigpDQoJCXsNCgkJfQ0KDQoJCWJvb2wgb3BlcmF0b3I9PShjb25zdCB2ZWN0b3IzJiBvdGhlcikgY29uc3QNCgkJew0KCQkJcmV0dXJuIHRoaXMtPnggPT0gb3RoZXIueCAmJiB0aGlzLT55ID09IG90aGVyLnkgJiYgdGhpcy0+eiA9PSBvdGhlci56Ow0KCQl9DQoNCgkJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCgkJYm9vbCBvcGVyYXRvciE9KGNvbnN0IHZlY3RvcjMmIG90aGVyKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gdGhpcy0+eCAhPSBvdGhlci54IHx8IHRoaXMtPnkgIT0gb3RoZXIueSB8fCB0aGlzLT56ICE9IG90aGVyLno7DQoJCX0NCg0KCQl2ZWN0b3IzIG9wZXJhdG9yKyhjb25zdCB2ZWN0b3IzJiBvdGhlcikgY29uc3QNCgkJew0KCQkJdmVjdG9yMyB2ZWM7DQoJCQl2ZWMueCA9IHRoaXMtPnggKyBvdGhlci54Ow0KCQkJdmVjLnkgPSB0aGlzLT55ICsgb3RoZXIueTsNCgkJCXZlYy56ID0gdGhpcy0+eiArIG90aGVyLno7DQoJCQlyZXR1cm4gdmVjOw0KCQl9DQoNCgkJdmVjdG9yMyBvcGVyYXRvci0oY29uc3QgdmVjdG9yMyYgb3RoZXIpIGNvbnN0DQoJCXsNCgkJCXZlY3RvcjMgdmVjOw0KCQkJdmVjLnggPSB0aGlzLT54IC0gb3RoZXIueDsNCgkJCXZlYy55ID0gdGhpcy0+eSAtIG90aGVyLnk7DQoJCQl2ZWMueiA9IHRoaXMtPnogLSBvdGhlci56Ow0KCQkJcmV0dXJuIHZlYzsNCgkJfQ0KDQoJCXZlY3RvcjMgb3BlcmF0b3IqKGNvbnN0IHZlY3RvcjMmIG90aGVyKSBjb25zdA0KCQl7DQoJCQl2ZWN0b3IzIHZlYzsNCgkJCXZlYy54ID0gdGhpcy0+eCAqIG90aGVyLng7DQoJCQl2ZWMueSA9IHRoaXMtPnkgKiBvdGhlci55Ow0KCQkJdmVjLnogPSB0aGlzLT56ICogb3RoZXIuejsNCgkJCXJldHVybiB2ZWM7DQoJCX0NCg0KCQl2ZWN0b3IzIG9wZXJhdG9yKihjb25zdCBmbG9hdCYgb3RoZXIpIGNvbnN0DQoJCXsNCgkJCXZlY3RvcjMgdmVjOw0KCQkJdmVjLnggPSB0aGlzLT54ICogb3RoZXI7DQoJCQl2ZWMueSA9IHRoaXMtPnkgKiBvdGhlcjsNCgkJCXZlYy56ID0gdGhpcy0+eiAqIG90aGVyOw0KCQkJcmV0dXJuIHZlYzsNCgkJfQ0KDQoJCWlubGluZSBmbG9hdCBHZXRNYWduaXR1ZGUoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gc3FydCh4ICogeCArIHkgKiB5ICsgeiAqIHopOw0KCQl9DQoNCgkJaW5saW5lIGZsb2F0IEdldERpc3RhbmNlKGNvbnN0IHZlY3RvcjMmIG90aGVyKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gKCp0aGlzIC0gb3RoZXIpLkdldE1hZ25pdHVkZSgpOw0KCQl9DQoJfTsNCglzdGF0aWNfYXNzZXJ0KHNpemVvZihyYWdlOjp2ZWN0b3IzKSA9PSAweDEwKTsNCg0KCS8vIGF0VmVjdG9yPGZsb2F0LCA0Pj8NCgljbGFzcyB2ZWN0b3I0DQoJew0KCXB1YmxpYzoNCgkJZmxvYXQgeCwgeSwgeiwgdzsNCg0KCQljb25zdGV4cHIgdmVjdG9yNChmbG9hdCB4LCBmbG9hdCB5LCBmbG9hdCB6LCBmbG9hdCB3KSA6DQoJCSAgICB4KHgpLA0KCQkgICAgeSh5KSwNCgkJICAgIHooeiksDQoJCSAgICB3KHcpDQoJCXsNCgkJfQ0KDQoJCWNvbnN0ZXhwciB2ZWN0b3I0KCkgOg0KCQkgICAgeCgpLA0KCQkgICAgeSgpLA0KCQkgICAgeigpLA0KCQkgICAgdygpDQoJCXsNCgkJfQ0KCX07DQoNCgl1bmlvbiBtYXRyaXgzNCB7DQoJCWZsb2F0IGRhdGFbNF1bNF07IC8vIHllcywgdGhlIHVuZGVybHlpbmcgcmVwcmVzZW50YXRpb24gaXMgNHg0DQoJCXN0cnVjdA0KCQl7DQoJCQlzdHJ1Y3QNCgkJCXsNCgkJCQlmbG9hdCB4LCB5LCB6LCB3Ow0KCQkJfSByb3dzWzNdOw0KCQl9Ow0KCX07DQoNCgl1bmlvbiBtYXRyaXg0NCB7DQoJCWZsb2F0IGRhdGFbNF1bNF07DQoJCXN0cnVjdA0KCQl7DQoJCQlzdHJ1Y3QNCgkJCXsNCgkJCQlmbG9hdCB4LCB5LCB6LCB3Ow0KCQkJfSByb3dzWzRdOw0KCQl9Ow0KCX07DQoNCg0KCS8vIGJhY2t3YXJkcyBjb21wYXRpYmlsaXR5DQoJLy8gVE9ETzogcmVtb3ZlIHRoZXNlIQ0KCXVzaW5nIGZ2ZWN0b3IyID0gdmVjdG9yMjsNCgl1c2luZyBmdmVjdG9yMyA9IHZlY3RvcjM7DQoJdXNpbmcgZnZlY3RvcjQgPSB2ZWN0b3I0Ow0KfTsNCiNwcmFnbWEgcGFjayhwb3Ap
+#pragma once
+#include <cmath>
+
+#pragma pack(push, 0x10)
+namespace rage
+{
+	// atVector<float, 2>?
+	class vector2
+	{
+	public:
+		float x, y;
+
+		constexpr vector2(float x, float y) :
+		    x(x),
+		    y(y)
+		{
+		}
+
+		constexpr vector2() :
+		    x(),
+		    y()
+		{
+		}
+	};
+
+	// atVector<float, 3>?
+	class alignas(16) vector3
+	{
+	public:
+		float x, y, z;
+
+	public:
+		constexpr vector3(float x, float y, float z) :
+		    x(x),
+		    y(y),
+		    z(z)
+		{
+		}
+
+		constexpr vector3() :
+		    x(),
+		    y(),
+		    z()
+		{
+		}
+
+		bool operator==(const vector3& other) const
+		{
+			return this->x == other.x && this->y == other.y && this->z == other.z;
+		}
+
+		template<typename T>
+		bool operator!=(const vector3& other) const
+		{
+			return this->x != other.x || this->y != other.y || this->z != other.z;
+		}
+
+		vector3 operator+(const vector3& other) const
+		{
+			vector3 vec;
+			vec.x = this->x + other.x;
+			vec.y = this->y + other.y;
+			vec.z = this->z + other.z;
+			return vec;
+		}
+
+		vector3 operator-(const vector3& other) const
+		{
+			vector3 vec;
+			vec.x = this->x - other.x;
+			vec.y = this->y - other.y;
+			vec.z = this->z - other.z;
+			return vec;
+		}
+
+		vector3 operator*(const vector3& other) const
+		{
+			vector3 vec;
+			vec.x = this->x * other.x;
+			vec.y = this->y * other.y;
+			vec.z = this->z * other.z;
+			return vec;
+		}
+
+		vector3 operator*(const float& other) const
+		{
+			vector3 vec;
+			vec.x = this->x * other;
+			vec.y = this->y * other;
+			vec.z = this->z * other;
+			return vec;
+		}
+
+		inline float GetMagnitude() const
+		{
+			return sqrt(x * x + y * y + z * z);
+		}
+
+		inline float GetDistance(const vector3& other) const
+		{
+			return (*this - other).GetMagnitude();
+		}
+	};
+	static_assert(sizeof(rage::vector3) == 0x10);
+
+	// atVector<float, 4>?
+	class vector4
+	{
+	public:
+		float x, y, z, w;
+
+		constexpr vector4(float x, float y, float z, float w) :
+		    x(x),
+		    y(y),
+		    z(z),
+		    w(w)
+		{
+		}
+
+		constexpr vector4() :
+		    x(),
+		    y(),
+		    z(),
+		    w()
+		{
+		}
+	};
+
+	union matrix34 {
+		float data[4][4]; // yes, the underlying representation is 4x4
+		struct
+		{
+			struct
+			{
+				float x, y, z, w;
+			} rows[3];
+		};
+	};
+
+	union matrix44 {
+		float data[4][4];
+		struct
+		{
+			struct
+			{
+				float x, y, z, w;
+			} rows[4];
+		};
+	};
+
+
+	// backwards compatibility
+	// TODO: remove these!
+	using fvector2 = vector2;
+	using fvector3 = vector3;
+	using fvector4 = vector4;
+};
+#pragma pack(pop)

@@ -1,1 +1,82 @@
-I2luY2x1ZGUgIlNjcmlwdE1nci5ocHAiDQojaW5jbHVkZSAiY29yZS9zY3JpcHRpbmcvTHVhTWFuYWdlci5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJU2NyaXB0OjpTY3JpcHQoc3RkOjpmdW5jdGlvbjx2b2lkKCk+IGNhbGxiYWNrKSA6DQoJICAgIG1fQ2FsbGJhY2soY2FsbGJhY2spLA0KCSAgICBtX0RvbmUoZmFsc2UpLA0KCSAgICBtX0NoaWxkRmliZXIoMCksDQoJICAgIG1fTWFpbkZpYmVyKDApLA0KCSAgICBtX1dha2VUaW1lKHN0ZDo6bnVsbG9wdCkNCgl7DQoJCW1fQ2hpbGRGaWJlciA9IENyZWF0ZUZpYmVyKA0KCQkgICAgMCwNCgkJICAgIFtdKHZvaWQqIHBhcmFtKSB7DQoJCQkgICAgYXV0byB0aGlzX3NjcmlwdCA9IHN0YXRpY19jYXN0PFNjcmlwdCo+KHBhcmFtKTsNCgkJCSAgICB0aGlzX3NjcmlwdC0+bV9DYWxsYmFjaygpOw0KCQkJICAgIHRoaXNfc2NyaXB0LT5tX0RvbmUgPSB0cnVlOw0KCQkJICAgIFN3aXRjaFRvRmliZXIodGhpc19zY3JpcHQtPm1fTWFpbkZpYmVyKTsNCgkJICAgIH0sDQoJCSAgICB0aGlzKTsNCgl9DQoNCglTY3JpcHQ6On5TY3JpcHQoKQ0KCXsNCgkJaWYgKG1fQ2hpbGRGaWJlcikNCgkJCURlbGV0ZUZpYmVyKG1fQ2hpbGRGaWJlcik7DQoJfQ0KDQoJdm9pZCBTY3JpcHQ6OlRpY2soKQ0KCXsNCgkJbV9NYWluRmliZXIgPSBHZXRDdXJyZW50RmliZXIoKTsNCgkJaWYgKCghbV9XYWtlVGltZS5oYXNfdmFsdWUoKSB8fCBtX1dha2VUaW1lLnZhbHVlKCkgPD0gc3RkOjpjaHJvbm86OmhpZ2hfcmVzb2x1dGlvbl9jbG9jazo6bm93KCkpICYmICFtX0RvbmUpDQoJCXsNCgkJCVN3aXRjaFRvRmliZXIobV9DaGlsZEZpYmVyKTsNCgkJfQ0KCX0NCg0KCXZvaWQgU2NyaXB0OjpZaWVsZChzdGQ6Om9wdGlvbmFsPHN0ZDo6Y2hyb25vOjpoaWdoX3Jlc29sdXRpb25fY2xvY2s6OmR1cmF0aW9uPiB0aW1lKQ0KCXsNCgkJaWYgKHRpbWUuaGFzX3ZhbHVlKCkpDQoJCQltX1dha2VUaW1lID0gc3RkOjpjaHJvbm86OmhpZ2hfcmVzb2x1dGlvbl9jbG9jazo6bm93KCkgKyB0aW1lLnZhbHVlKCk7DQoJCWVsc2UNCgkJCW1fV2FrZVRpbWUgPSBzdGQ6Om51bGxvcHQ7DQoNCgkJU3dpdGNoVG9GaWJlcihtX01haW5GaWJlcik7DQoJfQ0KDQoJdm9pZCBTY3JpcHRNZ3I6OkluaXRJbXBsKCkNCgl7DQoJCS8vIG5vbmUgcmVxdWlyZWQNCgl9DQoNCgl2b2lkIFNjcmlwdE1ncjo6RGVzdHJveUltcGwoKQ0KCXsNCgkJc3RkOjpsb2NrX2d1YXJkIGxvY2sobV9NdXRleCk7DQoJCW1fU2NyaXB0cy5jbGVhcigpOw0KCX0NCg0KCXZvaWQgU2NyaXB0TWdyOjpUaWNrSW1wbCgpDQoJew0KCQlzdGQ6OmxvY2tfZ3VhcmQgbG9jayhtX011dGV4KTsNCgkJc3RhdGljIGJvb2wgZW5zdXJlX21haW5fZmliZXIgPSAoQ29udmVydFRocmVhZFRvRmliZXIobnVsbHB0ciksIHRydWUpOw0KDQoJCWZvciAoY29uc3QgYXV0byYgc2NyaXB0IDogbV9TY3JpcHRzKQ0KCQkJc2NyaXB0LT5UaWNrKCk7DQoJfQ0KDQoJdm9pZCBTY3JpcHRNZ3I6OllpZWxkSW1wbChzdGQ6Om9wdGlvbmFsPHN0ZDo6Y2hyb25vOjpoaWdoX3Jlc29sdXRpb25fY2xvY2s6OmR1cmF0aW9uPiB0aW1lKQ0KCXsNCgkJaWYgKGF1dG8gc2NyaXB0ID0gTHVhTWFuYWdlcjo6R2V0UnVubmluZ0Nvcm91dGluZSgpKQ0KCQkJTHVhU2NyaXB0OjpHZXRTY3JpcHQoc2NyaXB0KS5ZaWVsZChzY3JpcHQsIHRpbWUgPyBzdGQ6OmNocm9ubzo6ZHVyYXRpb25fY2FzdDxzdGQ6OmNocm9ubzo6bWlsbGlzZWNvbmRzPigqdGltZSkuY291bnQoKSA6IDApOw0KCQllbHNlIGlmIChhdXRvIHNjcmlwdCA9IHN0YXRpY19jYXN0PFNjcmlwdCo+KEdldEZpYmVyRGF0YSgpKSkNCgkJCXNjcmlwdC0+WWllbGQodGltZSk7DQoJfQ0KDQoJdm9pZCBTY3JpcHRNZ3I6OkFkZFNjcmlwdEltcGwoc3RkOjp1bmlxdWVfcHRyPFNjcmlwdD4gc2NyaXB0KQ0KCXsNCgkJc3RkOjpsb2NrX2d1YXJkIGxvY2sobV9NdXRleCk7DQoJCW1fU2NyaXB0cy5wdXNoX2JhY2soc3RkOjptb3ZlKHNjcmlwdCkpOw0KCX0NCn0=
+#include "ScriptMgr.hpp"
+#include "core/scripting/LuaManager.hpp"
+
+namespace YimMenu
+{
+	Script::Script(std::function<void()> callback) :
+	    m_Callback(callback),
+	    m_Done(false),
+	    m_ChildFiber(0),
+	    m_MainFiber(0),
+	    m_WakeTime(std::nullopt)
+	{
+		m_ChildFiber = CreateFiber(
+		    0,
+		    [](void* param) {
+			    auto this_script = static_cast<Script*>(param);
+			    this_script->m_Callback();
+			    this_script->m_Done = true;
+			    SwitchToFiber(this_script->m_MainFiber);
+		    },
+		    this);
+	}
+
+	Script::~Script()
+	{
+		if (m_ChildFiber)
+			DeleteFiber(m_ChildFiber);
+	}
+
+	void Script::Tick()
+	{
+		m_MainFiber = GetCurrentFiber();
+		if ((!m_WakeTime.has_value() || m_WakeTime.value() <= std::chrono::high_resolution_clock::now()) && !m_Done)
+		{
+			SwitchToFiber(m_ChildFiber);
+		}
+	}
+
+	void Script::Yield(std::optional<std::chrono::high_resolution_clock::duration> time)
+	{
+		if (time.has_value())
+			m_WakeTime = std::chrono::high_resolution_clock::now() + time.value();
+		else
+			m_WakeTime = std::nullopt;
+
+		SwitchToFiber(m_MainFiber);
+	}
+
+	void ScriptMgr::InitImpl()
+	{
+		// none required
+	}
+
+	void ScriptMgr::DestroyImpl()
+	{
+		std::lock_guard lock(m_Mutex);
+		m_Scripts.clear();
+	}
+
+	void ScriptMgr::TickImpl()
+	{
+		std::lock_guard lock(m_Mutex);
+		static bool ensure_main_fiber = (ConvertThreadToFiber(nullptr), true);
+
+		for (const auto& script : m_Scripts)
+			script->Tick();
+	}
+
+	void ScriptMgr::YieldImpl(std::optional<std::chrono::high_resolution_clock::duration> time)
+	{
+		if (auto script = LuaManager::GetRunningCoroutine())
+			LuaScript::GetScript(script).Yield(script, time ? std::chrono::duration_cast<std::chrono::milliseconds>(*time).count() : 0);
+		else if (auto script = static_cast<Script*>(GetFiberData()))
+			script->Yield(time);
+	}
+
+	void ScriptMgr::AddScriptImpl(std::unique_ptr<Script> script)
+	{
+		std::lock_guard lock(m_Mutex);
+		m_Scripts.push_back(std::move(script));
+	}
+}

@@ -1,1 +1,31 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRHbG9iYWwuaHBwIgojaW5jbHVkZSAiZ2FtZS9wb2ludGVycy9Qb2ludGVycy5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgU2lsZW5jZVBob25lY2FsbHMgOiBwdWJsaWMgTG9vcGVkQ29tbWFuZAoJewoJCXVzaW5nIExvb3BlZENvbW1hbmQ6Okxvb3BlZENvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPblRpY2soKSBvdmVycmlkZQoJCXsKCQkJY29uc3RleHByIGF1dG8gaXNfaW5jb21pbmdfY2FsbCA9IFNjcmlwdEdsb2JhbCgyMzA1MCk7CgkJCWNvbnN0ZXhwciBhdXRvIGlzX3Bob25lX2NhbGxfaW5fcHJvZ3Jlc3MgPSBTY3JpcHRHbG9iYWwoMjMwNDYpOwoJCQljb25zdGV4cHIgYXV0byBwaG9uZV9jYWxsX3N0YXRlID0gU2NyaXB0R2xvYmFsKDIzMDQwKTsKCQkJY29uc3RleHByIGF1dG8gY2FsbGluZ19jaGFyYWN0ZXIgPSBTY3JpcHRHbG9iYWwoODgxOCk7CgoJCQlpZiAoKlBvaW50ZXJzLklzU2Vzc2lvblN0YXJ0ZWQpCgkJCXsKCQkJCWlmICgqcGhvbmVfY2FsbF9zdGF0ZS5BczxpbnQqPigpICE9IDAgJiYgKnBob25lX2NhbGxfc3RhdGUuQXM8aW50Kj4oKSAhPSA1ICYmICpwaG9uZV9jYWxsX3N0YXRlLkFzPGludCo+KCkgIT0gNgoJCQkJICAgICYmICppc19waG9uZV9jYWxsX2luX3Byb2dyZXNzLkFzPGJvb2wqPigpICYmICppc19pbmNvbWluZ19jYWxsLkFzPGJvb2wqPigpKQoJCQkJewoJCQkJCUxPR0YoVkVSQk9TRSwgIlNpbGVuY2VQaG9uZUNhbGxzOjpPblRpY2soKTogU2tpcHBlZCBwaG9uZSBjYWxsIGZyb20gY2hhcmFjdGVyIHt9IiwgKmNhbGxpbmdfY2hhcmFjdGVyLkFzPGludCo+KCkpOwoJCQkJCSpwaG9uZV9jYWxsX3N0YXRlLkFzPGludCo+KCkgPSA2OwoJCQkJfQoJCQl9CgkJfQoJfTsKCglzdGF0aWMgU2lsZW5jZVBob25lY2FsbHMgX1NpbGVuY2VQaG9uZWNhbGxzeyJub2NhbGxzIiwgIumdmemfs+adpeeUtSIsICLoh6rliqjpnZnpn7PmiYDmnInmnaXnlLUifTsKfQ==
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/gta/ScriptGlobal.hpp"
+#include "game/pointers/Pointers.hpp"
+
+namespace YimMenu::Features
+{
+	class SilencePhonecalls : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			constexpr auto is_incoming_call = ScriptGlobal(23050);
+			constexpr auto is_phone_call_in_progress = ScriptGlobal(23046);
+			constexpr auto phone_call_state = ScriptGlobal(23040);
+			constexpr auto calling_character = ScriptGlobal(8818);
+
+			if (*Pointers.IsSessionStarted)
+			{
+				if (*phone_call_state.As<int*>() != 0 && *phone_call_state.As<int*>() != 5 && *phone_call_state.As<int*>() != 6
+				    && *is_phone_call_in_progress.As<bool*>() && *is_incoming_call.As<bool*>())
+				{
+					LOGF(VERBOSE, "SilencePhoneCalls::OnTick(): Skipped phone call from character {}", *calling_character.As<int*>());
+					*phone_call_state.As<int*>() = 6;
+				}
+			}
+		}
+	};
+
+	static SilencePhonecalls _SilencePhonecalls{"nocalls", "静音来电", "自动静音所有来电"};
+}

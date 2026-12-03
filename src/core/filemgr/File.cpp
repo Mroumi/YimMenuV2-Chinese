@@ -1,1 +1,23 @@
-I2luY2x1ZGUgIkZpbGUuaHBwIg0KI2luY2x1ZGUgIkZpbGVNZ3IuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCUZpbGU6OkZpbGUoY29uc3Qgc3RkOjpmaWxlc3lzdGVtOjpwYXRoJiBwYXRoKSA6DQoJICAgIEJhc2VPYmoocGF0aCkNCgl7DQoJfQ0KDQoJRmlsZSBGaWxlOjpNb3ZlKHN0ZDo6ZmlsZXN5c3RlbTo6cGF0aCBuZXdQYXRoKQ0KCXsNCgkJaWYgKG5ld1BhdGguaXNfcmVsYXRpdmUoKSkNCgkJCW5ld1BhdGggPSBtX1BhdGgucGFyZW50X3BhdGgoKSAvIG5ld1BhdGg7DQoNCgkJRmlsZU1ncjo6RW5zdXJlRmlsZUNhbkJlQ3JlYXRlZChuZXdQYXRoKTsNCg0KCQlpZiAoc3RkOjpmaWxlc3lzdGVtOjpleGlzdHMobV9QYXRoKSkNCgkJCXN0ZDo6ZmlsZXN5c3RlbTo6cmVuYW1lKG1fUGF0aCwgbmV3UGF0aCk7DQoNCgkJcmV0dXJuIHtuZXdQYXRofTsNCgl9DQp9
+#include "File.hpp"
+#include "FileMgr.hpp"
+
+namespace YimMenu
+{
+	File::File(const std::filesystem::path& path) :
+	    BaseObj(path)
+	{
+	}
+
+	File File::Move(std::filesystem::path newPath)
+	{
+		if (newPath.is_relative())
+			newPath = m_Path.parent_path() / newPath;
+
+		FileMgr::EnsureFileCanBeCreated(newPath);
+
+		if (std::filesystem::exists(m_Path))
+			std::filesystem::rename(m_Path, newPath);
+
+		return {newPath};
+	}
+}

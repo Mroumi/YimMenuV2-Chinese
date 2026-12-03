@@ -1,1 +1,34 @@
-I2luY2x1ZGUgIkJhc2VIb29rLmhwcCINCg0KI2luY2x1ZGUgPE1pbkhvb2suaD4NCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglCYXNlSG9vazo6QmFzZUhvb2soY29uc3Qgc3RkOjpzdHJpbmdfdmlldyBuYW1lKSA6DQoJICAgIG1fTmFtZShuYW1lKSwNCgkgICAgbV9FbmFibGVkKGZhbHNlKQ0KCXsNCgkJbV9Ib29rcy5lbXBsYWNlX2JhY2sodGhpcyk7DQoJfQ0KDQoJc3RkOjp2ZWN0b3I8QmFzZUhvb2sqPiYgQmFzZUhvb2s6Okhvb2tzKCkNCgl7DQoJCXJldHVybiBtX0hvb2tzOw0KCX0NCg0KCXZvaWQgQmFzZUhvb2s6OkVuYWJsZUFsbCgpDQoJew0KCQlmb3IgKGF1dG8gaG9vayA6IG1fSG9va3MpDQoJCXsNCgkJCWhvb2stPkVuYWJsZSgpOw0KCQl9DQoJfQ0KDQoJdm9pZCBCYXNlSG9vazo6RGlzYWJsZUFsbCgpDQoJew0KCQlmb3IgKGF1dG8gaG9vayA6IG1fSG9va3MpDQoJCXsNCgkJCWhvb2stPkRpc2FibGUoKTsNCgkJfQ0KCX0NCn0=
+#include "BaseHook.hpp"
+
+#include <MinHook.h>
+
+namespace YimMenu
+{
+	BaseHook::BaseHook(const std::string_view name) :
+	    m_Name(name),
+	    m_Enabled(false)
+	{
+		m_Hooks.emplace_back(this);
+	}
+
+	std::vector<BaseHook*>& BaseHook::Hooks()
+	{
+		return m_Hooks;
+	}
+
+	void BaseHook::EnableAll()
+	{
+		for (auto hook : m_Hooks)
+		{
+			hook->Enable();
+		}
+	}
+
+	void BaseHook::DisableAll()
+	{
+		for (auto hook : m_Hooks)
+		{
+			hook->Disable();
+		}
+	}
+}

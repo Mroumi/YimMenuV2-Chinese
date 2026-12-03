@@ -1,1 +1,14 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAicmxHYW1lckluZm9CYXNlLmhwcCINCg0KbmFtZXNwYWNlIHJhZ2UNCnsNCgljbGFzcyBybFNlc3Npb25JbmZvDQoJew0KCXB1YmxpYzoNCgkJdWludDY0X3QgbV9TZXNzaW9uSWQ7ICAgICAgIC8vIDB4MDANCgkJdWludDY0X3QgbV9TZXNzaW9uVG9rZW47ICAgIC8vIDB4MDgNCgkJcmxHYW1lckluZm9CYXNlIG1fSG9zdEluZm87IC8vIDB4MTANCgl9Ow0KCXN0YXRpY19hc3NlcnQoc2l6ZW9mKHJsU2Vzc2lvbkluZm8pID09IDB4RDApOw0KfQ==
+#pragma once
+#include "rlGamerInfoBase.hpp"
+
+namespace rage
+{
+	class rlSessionInfo
+	{
+	public:
+		uint64_t m_SessionId;       // 0x00
+		uint64_t m_SessionToken;    // 0x08
+		rlGamerInfoBase m_HostInfo; // 0x10
+	};
+	static_assert(sizeof(rlSessionInfo) == 0xD0);
+}

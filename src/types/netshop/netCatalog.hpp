@@ -1,1 +1,46 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0c2hvcC9uZXRDYXRhbG9nQmFzZUl0ZW0uaHBwIg0KbmFtZXNwYWNlIHJhZ2UNCnsNCglzdHJ1Y3QgbmV0Q2F0YWxvZ05vZGUNCgl7DQoJCXN0ZDo6dWludDMyX3QgbV9LZXlIYXNoOyAgICAvLyAweDAwDQoJCXN0ZDo6dWludDMyX3QgbV9Vbmtub3duMDQ7ICAvLyAweDA0DQoJCW5ldENhdGFsb2dCYXNlSXRlbSogbV9JdGVtOyAvLyAweDA4DQoJCW5ldENhdGFsb2dOb2RlKiBtX05leHQ7ICAgICAvLyAweDEwDQoJfTsNCglzdGF0aWNfYXNzZXJ0KHNpemVvZihuZXRDYXRhbG9nTm9kZSkgPT0gMHgxOCk7DQoNCg0KCWNsYXNzIG5ldENhdGFsb2cNCgl7DQoJcHVibGljOg0KCQljaGFyIHBhZF8wMDAwWzB4MzBdOyAgICAgICAgICAgICAgICAgLy8gMHgwMCB0byAweDJGDQoJCW5ldENhdGFsb2dOb2RlKiogbV9CdWNrZXRBcnJheTsgICAgICAvLyAweDMwDQoJCXN0ZDo6dWludDE2X3QgbV9CdWNrZXRDb3VudDsgICAgICAgICAvLyAweDM4DQoJCWNoYXIgcGFkXzAwM0FbMHgxNl07ICAgICAgICAgICAgICAgICAvLyAweDNBIHRvIDB4NEYNCgkJc3RkOjp1aW50MzJfdCBtX0NhdGFsb2dDUkM7ICAgICAgICAgICAgICAgICAvLyAweDUwDQoJCXN0ZDo6dWludDMyX3QgbV9Vbmtub3duNTQ7ICAgICAgICAgICAvLyAweDU0DQoJCXN0ZDo6dWludDMyX3QgbV9DYXRhbG9nVmVyc2lvbjsgICAgICAgICAgICAgLy8gMHg1OA0KCQlzdGQ6OnVpbnQzMl90IG1fQ2F0YWxvZ0xhdGVzdFZlcnNpb247IC8vIDB4NUMNCg0KICAgICAgICB0ZW1wbGF0ZTx0eXBlbmFtZSBGbj4NCgkJdm9pZCBGb3JFYWNoSXRlbShGbiYmIGZuKSBjb25zdA0KCQl7DQoJCQlpZiAoIW1fQnVja2V0QXJyYXkgfHwgIW1fQnVja2V0Q291bnQpDQoJCQkJcmV0dXJuOw0KDQoJCQlmb3IgKHN0ZDo6dWludDMyX3QgaSA9IDA7IGkgPCBtX0J1Y2tldENvdW50OyArK2kpDQoJCQl7DQoJCQkJZm9yIChhdXRvKiBub2RlID0gbV9CdWNrZXRBcnJheVtpXTsNCgkJCQkgICAgbm9kZTsNCgkJCQkgICAgbm9kZSA9IG5vZGUtPm1fTmV4dCkNCgkJCQl7DQoJCQkJCWlmIChub2RlLT5tX0l0ZW0pDQoJCQkJCQlmbigqbm9kZS0+bV9JdGVtKTsNCgkJCQl9DQoJCQl9DQoJCX0NCgl9Ow0KDQp9
+#pragma once
+#include "types/netshop/netCatalogBaseItem.hpp"
+namespace rage
+{
+	struct netCatalogNode
+	{
+		std::uint32_t m_KeyHash;    // 0x00
+		std::uint32_t m_Unknown04;  // 0x04
+		netCatalogBaseItem* m_Item; // 0x08
+		netCatalogNode* m_Next;     // 0x10
+	};
+	static_assert(sizeof(netCatalogNode) == 0x18);
+
+
+	class netCatalog
+	{
+	public:
+		char pad_0000[0x30];                 // 0x00 to 0x2F
+		netCatalogNode** m_BucketArray;      // 0x30
+		std::uint16_t m_BucketCount;         // 0x38
+		char pad_003A[0x16];                 // 0x3A to 0x4F
+		std::uint32_t m_CatalogCRC;                 // 0x50
+		std::uint32_t m_Unknown54;           // 0x54
+		std::uint32_t m_CatalogVersion;             // 0x58
+		std::uint32_t m_CatalogLatestVersion; // 0x5C
+
+        template<typename Fn>
+		void ForEachItem(Fn&& fn) const
+		{
+			if (!m_BucketArray || !m_BucketCount)
+				return;
+
+			for (std::uint32_t i = 0; i < m_BucketCount; ++i)
+			{
+				for (auto* node = m_BucketArray[i];
+				    node;
+				    node = node->m_Next)
+				{
+					if (node->m_Item)
+						fn(*node->m_Item);
+				}
+			}
+		}
+	};
+
+}

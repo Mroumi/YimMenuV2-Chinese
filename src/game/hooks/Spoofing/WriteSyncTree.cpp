@@ -1,1 +1,19 @@
-I2luY2x1ZGUgImNvcmUvaG9va2luZy9EZXRvdXJIb29rLmhwcCINCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvTm9kZUhvb2tzLmhwcCINCiNpbmNsdWRlICJnYW1lL2hvb2tzL0hvb2tzLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okhvb2tzDQp7DQoJYm9vbCBIb29rczo6U3Bvb2Zpbmc6OldyaXRlU3luY1RyZWUodm9pZCogdHJlZSwgaW50IHR5cGUsIGludCBmbGFncywgcmFnZTo6bmV0T2JqZWN0KiBvYmplY3QsIHJhZ2U6OmRhdEJpdEJ1ZmZlciogYnVmZmVyLCBpbnQgdW5rLCB2b2lkKiBhNiwgc3RkOjp1aW50OF90IHBsYXllcl9pZCwgdm9pZCogYTgpDQoJew0KCQlOb2RlSG9va3M6OlNldFN5bmNpbmdPYmplY3Qob2JqZWN0KTsNCgkJTm9kZUhvb2tzOjpTZXRTeW5jaW5nUGxheWVyKFBsYXllcihwbGF5ZXJfaWQpKTsNCg0KCQlhdXRvIHJldCA9IEJhc2VIb29rOjpHZXQ8U3Bvb2Zpbmc6OldyaXRlU3luY1RyZWUsIERldG91ckhvb2s8ZGVjbHR5cGUoJlNwb29maW5nOjpXcml0ZVN5bmNUcmVlKT4+KCktPk9yaWdpbmFsKCkodHJlZSwgdHlwZSwgZmxhZ3MsIG9iamVjdCwgYnVmZmVyLCB1bmssIGE2LCBwbGF5ZXJfaWQsIGE4KTsNCg0KCQlOb2RlSG9va3M6OlNldFN5bmNpbmdPYmplY3QobnVsbHB0cik7DQoJCU5vZGVIb29rczo6U2V0U3luY2luZ1BsYXllcihudWxscHRyKTsNCg0KCQlyZXR1cm4gcmV0Ow0KCX0NCn0=
+#include "core/hooking/DetourHook.hpp"
+#include "game/backend/NodeHooks.hpp"
+#include "game/hooks/Hooks.hpp"
+
+namespace YimMenu::Hooks
+{
+	bool Hooks::Spoofing::WriteSyncTree(void* tree, int type, int flags, rage::netObject* object, rage::datBitBuffer* buffer, int unk, void* a6, std::uint8_t player_id, void* a8)
+	{
+		NodeHooks::SetSyncingObject(object);
+		NodeHooks::SetSyncingPlayer(Player(player_id));
+
+		auto ret = BaseHook::Get<Spoofing::WriteSyncTree, DetourHook<decltype(&Spoofing::WriteSyncTree)>>()->Original()(tree, type, flags, object, buffer, unk, a6, player_id, a8);
+
+		NodeHooks::SetSyncingObject(nullptr);
+		NodeHooks::SetSyncingPlayer(nullptr);
+
+		return ret;
+	}
+}

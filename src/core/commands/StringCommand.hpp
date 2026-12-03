@@ -1,1 +1,25 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiQ29tbWFuZC5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgU3RyaW5nQ29tbWFuZCA6IHB1YmxpYyBDb21tYW5kDQoJew0KCXByb3RlY3RlZDoNCgkJc3RkOjpzdHJpbmcgbV9TdHJpbmdWYWx1ZTsNCg0KCQl2aXJ0dWFsIHZvaWQgT25DaGFuZ2UoKQ0KCQl7DQoJCX0NCg0KCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGU7DQoJCXZpcnR1YWwgdm9pZCBTYXZlU3RhdGUobmxvaG1hbm46Ompzb24mIHZhbHVlKSBvdmVycmlkZTsNCgkJdmlydHVhbCB2b2lkIExvYWRTdGF0ZShubG9obWFubjo6anNvbiYgdmFsdWUpIG92ZXJyaWRlOw0KDQoJcHVibGljOg0KCQlTdHJpbmdDb21tYW5kKHN0ZDo6c3RyaW5nIG5hbWUsIHN0ZDo6c3RyaW5nIGxhYmVsLCBzdGQ6OnN0cmluZyBkZXNjcmlwdGlvbiwgc3RkOjpzdHJpbmcgZGVmYXVsdFZhbHVlID0gIiIpOw0KDQoJCXN0ZDo6c3RyaW5nIEdldFN0cmluZygpIGNvbnN0Ow0KCQl2b2lkIFNldFN0cmluZ1ZhbHVlKGNvbnN0IHN0ZDo6c3RyaW5nJiB2YWx1ZSk7DQoJfTsNCn0NCg==
+#pragma once
+#include "Command.hpp"
+
+namespace YimMenu
+{
+	class StringCommand : public Command
+	{
+	protected:
+		std::string m_StringValue;
+
+		virtual void OnChange()
+		{
+		}
+
+		virtual void OnCall() override;
+		virtual void SaveState(nlohmann::json& value) override;
+		virtual void LoadState(nlohmann::json& value) override;
+
+	public:
+		StringCommand(std::string name, std::string label, std::string description, std::string defaultValue = "");
+
+		std::string GetString() const;
+		void SetStringValue(const std::string& value);
+	};
+}

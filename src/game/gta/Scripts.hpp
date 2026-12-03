@@ -1,1 +1,28 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiY29yZS91dGlsL0pvYWF0LmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9kYXRhL1N0YWNrU2l6ZXMuaHBwIg0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCWNsYXNzIHNjclRocmVhZDsNCgljbGFzcyBzY3JQcm9ncmFtOw0KfQ0KDQpjbGFzcyBTaW1wbGVQYXR0ZXJuOw0KDQpuYW1lc3BhY2UgWWltTWVudTo6U2NyaXB0cw0Kew0KCWV4dGVybiBpbnQgU3RhcnRTY3JpcHQoam9hYXRfdCBoYXNoLCBlU3RhY2tTaXplcyBzdGFja1NpemUgPSBlU3RhY2tTaXplczo6REVGQVVMVCwgdm9pZCogYXJncyA9IG51bGxwdHIsIGludCBhcmdDb3VudCA9IDApOw0KCWV4dGVybiBib29sIElzU2NyaXB0QWN0aXZlKGpvYWF0X3QgaGFzaCk7DQoJZXh0ZXJuIHJhZ2U6OnNjclRocmVhZCogRmluZFNjcmlwdFRocmVhZChqb2FhdF90IGhhc2gpOw0KCWV4dGVybiByYWdlOjpzY3JUaHJlYWQqIEZpbmRTY3JpcHRUaHJlYWRCeUlEKHN0ZDo6dWludDMyX3QgaWQpOw0KCWV4dGVybiByYWdlOjpzY3JQcm9ncmFtKiBGaW5kU2NyaXB0UHJvZ3JhbShqb2FhdF90IGhhc2gpOw0KCWV4dGVybiB2b2lkIFJ1bkFzU2NyaXB0KHJhZ2U6OnNjclRocmVhZCogdGhyZWFkLCBzdGQ6OmZ1bmN0aW9uPHZvaWQoKT4gY2FsbGJhY2spOw0KCWV4dGVybiB2b2lkIFJ1bldpdGhTcG9vZmVkVGhyZWFkTmFtZShzdGQ6OnVpbnQzMl90IG5hbWUsIHN0ZDo6ZnVuY3Rpb248dm9pZCgpPiBjYWxsYmFjayk7IC8vIGNvbnNpZGVyIHVzaW5nIFJ1bkFzU2NyaXB0IGlmIHBvc3NpYmxlDQoJZXh0ZXJuIGJvb2wgU2FmZVRvTW9kaWZ5RnJlZW1vZGVCcm9hZGNhc3RHbG9iYWxzKCk7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gVE9ETzogZmluZCBhIGJldHRlciBtZXRob2QgZm9yIHRoaXMgdGhhdCB3b3JrcyBmb3IgYWxsIHNjcmlwdHMNCglleHRlcm4gc3RkOjpvcHRpb25hbDxzdGQ6OnVpbnQzMl90PiBHZXRDb2RlTG9jYXRpb25CeVBhdHRlcm4ocmFnZTo6c2NyUHJvZ3JhbSogcHJvZ3JhbSwgU2ltcGxlUGF0dGVybiBwYXR0ZXJuKTsNCglleHRlcm4gdm9pZCBGb3JjZVNjcmlwdEhvc3QocmFnZTo6c2NyVGhyZWFkKiB0aHJlYWQpOyAvLyBsaWtlbHkgdW5zdGFibGUsIGJld2FyZSENCglleHRlcm4gc3RkOjpvcHRpb25hbDxpbnQ+IEdldExhdW5jaGVySW5kZXhGcm9tU2NyaXB0KGpvYWF0X3QgaGFzaCk7DQoJZXh0ZXJuIHZvaWQgU3RhcnRMYXVuY2hlclNjcmlwdChqb2FhdF90IGhhc2gpOw0KCWV4dGVybiB2b2lkIEZvcmNlU2NyaXB0T25QbGF5ZXIoam9hYXRfdCBoYXNoLCBpbnQgYml0cyk7DQp9
+#pragma once
+#include "core/util/Joaat.hpp"
+#include "game/gta/data/StackSizes.hpp"
+
+namespace rage
+{
+	class scrThread;
+	class scrProgram;
+}
+
+class SimplePattern;
+
+namespace YimMenu::Scripts
+{
+	extern int StartScript(joaat_t hash, eStackSizes stackSize = eStackSizes::DEFAULT, void* args = nullptr, int argCount = 0);
+	extern bool IsScriptActive(joaat_t hash);
+	extern rage::scrThread* FindScriptThread(joaat_t hash);
+	extern rage::scrThread* FindScriptThreadByID(std::uint32_t id);
+	extern rage::scrProgram* FindScriptProgram(joaat_t hash);
+	extern void RunAsScript(rage::scrThread* thread, std::function<void()> callback);
+	extern void RunWithSpoofedThreadName(std::uint32_t name, std::function<void()> callback); // consider using RunAsScript if possible
+	extern bool SafeToModifyFreemodeBroadcastGlobals();                                       // TODO: find a better method for this that works for all scripts
+	extern std::optional<std::uint32_t> GetCodeLocationByPattern(rage::scrProgram* program, SimplePattern pattern);
+	extern void ForceScriptHost(rage::scrThread* thread); // likely unstable, beware!
+	extern std::optional<int> GetLauncherIndexFromScript(joaat_t hash);
+	extern void StartLauncherScript(joaat_t hash);
+	extern void ForceScriptOnPlayer(joaat_t hash, int bits);
+}

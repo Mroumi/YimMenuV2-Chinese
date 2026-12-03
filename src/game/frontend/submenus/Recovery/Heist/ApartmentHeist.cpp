@@ -1,1 +1,34 @@
-77u/I2luY2x1ZGUgIkFwYXJ0bWVudEhlaXN0LmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpTdWJtZW51cwp7CglzdGQ6OnNoYXJlZF9wdHI8VGFiSXRlbT4gUmVuZGVyQXBhcnRtZW50SGVpc3RNZW51KCkKCXsKCQlhdXRvIHRhYiA9IHN0ZDo6bWFrZV9zaGFyZWQ8VGFiSXRlbT4oIkFwYXJ0bWVudCBIZWlzdCIpOwoKCQlhdXRvIGN1dHMgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi5YiG5oiQIiwgMik7CgkJYXV0byBzZXR1cHMgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi5Lu75Yqh5YeG5aSHIik7CgkJYXV0byBtaXNjID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuadgumhuSIsIDEpOwoKCQljdXRzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8SW50Q29tbWFuZEl0ZW0+KCJhcGFydG1lbnRoZWlzdGN1dDEiX0opKTsKCQljdXRzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8SW50Q29tbWFuZEl0ZW0+KCJhcGFydG1lbnRoZWlzdGN1dDMiX0opKTsKCQljdXRzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8SW50Q29tbWFuZEl0ZW0+KCJhcGFydG1lbnRoZWlzdGN1dDIiX0opKTsKCQljdXRzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8SW50Q29tbWFuZEl0ZW0+KCJhcGFydG1lbnRoZWlzdGN1dDQiX0opKTsKCQljdXRzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJhcGFydG1lbnRoZWlzdGZvcmNlcmVhZHkiX0opKTsKCQljdXRzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJhcGFydG1lbnRoZWlzdHNldGN1dHMiX0opKTsKCgkJc2V0dXBzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJhcGFydG1lbnRoZWlzdHNldHVwIl9KKSk7CgoJCW1pc2MtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImFwYXJ0bWVudGhlaXN0c2tpcGhhY2tpbmciX0opKTsKCQltaXNjLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJhcGFydG1lbnRoZWlzdHNraXBkcmlsbGluZyJfSikpOwoJCW1pc2MtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImFwYXJ0bWVudGhlaXN0c2tpcHN3aXBpbmciX0opKTsKCQltaXNjLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJhcGFydG1lbnRoZWlzdGluc3RhbnRmaW5pc2giX0opKTsKCQltaXNjLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJhcGFydG1lbnRoZWlzdGluc3RhbnRmaW5pc2hwYWNpZmljIl9KKSk7CgoJCXRhYi0+QWRkSXRlbShjdXRzKTsKCQl0YWItPkFkZEl0ZW0oc2V0dXBzKTsKCQl0YWItPkFkZEl0ZW0obWlzYyk7CgoJCXJldHVybiB0YWI7Cgl9Cn0=
+﻿#include "ApartmentHeist.hpp"
+
+namespace YimMenu::Submenus
+{
+	std::shared_ptr<TabItem> RenderApartmentHeistMenu()
+	{
+		auto tab = std::make_shared<TabItem>("Apartment Heist");
+
+		auto cuts = std::make_shared<Group>("分成", 2);
+		auto setups = std::make_shared<Group>("任务准备");
+		auto misc = std::make_shared<Group>("杂项", 1);
+
+		cuts->AddItem(std::make_shared<IntCommandItem>("apartmentheistcut1"_J));
+		cuts->AddItem(std::make_shared<IntCommandItem>("apartmentheistcut3"_J));
+		cuts->AddItem(std::make_shared<IntCommandItem>("apartmentheistcut2"_J));
+		cuts->AddItem(std::make_shared<IntCommandItem>("apartmentheistcut4"_J));
+		cuts->AddItem(std::make_shared<CommandItem>("apartmentheistforceready"_J));
+		cuts->AddItem(std::make_shared<CommandItem>("apartmentheistsetcuts"_J));
+
+		setups->AddItem(std::make_shared<CommandItem>("apartmentheistsetup"_J));
+
+		misc->AddItem(std::make_shared<CommandItem>("apartmentheistskiphacking"_J));
+		misc->AddItem(std::make_shared<CommandItem>("apartmentheistskipdrilling"_J));
+		misc->AddItem(std::make_shared<CommandItem>("apartmentheistskipswiping"_J));
+		misc->AddItem(std::make_shared<CommandItem>("apartmentheistinstantfinish"_J));
+		misc->AddItem(std::make_shared<CommandItem>("apartmentheistinstantfinishpacific"_J));
+
+		tab->AddItem(cuts);
+		tab->AddItem(setups);
+		tab->AddItem(misc);
+
+		return tab;
+	}
+}

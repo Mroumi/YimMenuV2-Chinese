@@ -1,1 +1,16 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCmNsYXNzIENQbGF5ZXJFeHRlbmRlZEdhbWVTdGF0ZU5vZGUgOiBDU3luY0RhdGFOb2RlSW5mcmVxdWVudA0Kew0KcHVibGljOg0KCWZsb2F0IG1fV2F5cG9pbnRYOyAgICAgIC8vMHgwMEMwDQoJZmxvYXQgbV9XYXlwb2ludFk7ICAgICAgLy8weDAwQzQNCglib29sIHVuazE7ICAgICAgICAgICAgICAvLzB4MDBDNQ0KCWJvb2wgdW5rMjsgICAgICAgICAgICAgIC8vMHgwMEM2DQoJYm9vbCB1bmszOyAgICAgICAgICAgICAgLy8weDAwQzcNCglib29sIHVuazQ7ICAgICAgICAgICAgICAvLzB4MDBDOA0KCWJvb2wgdW5rNTsgICAgICAgICAgICAgIC8vMHgwMEM5DQoJYm9vbCBtX0hhc1dheXBvaW50RGF0YTsgLy8weDAwQ0ENCglib29sIG1fSXNXYXlwb2ludFNldDsgICAvLzB4MDBDQg0KfTs=
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CPlayerExtendedGameStateNode : CSyncDataNodeInfrequent
+{
+public:
+	float m_WaypointX;      //0x00C0
+	float m_WaypointY;      //0x00C4
+	bool unk1;              //0x00C5
+	bool unk2;              //0x00C6
+	bool unk3;              //0x00C7
+	bool unk4;              //0x00C8
+	bool unk5;              //0x00C9
+	bool m_HasWaypointData; //0x00CA
+	bool m_IsWaypointSet;   //0x00CB
+};

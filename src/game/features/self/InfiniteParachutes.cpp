@@ -1,1 +1,24 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBJbmZpbml0ZVBhcmFjaHV0ZXMgOiBwdWJsaWMgTG9vcGVkQ29tbWFuZAoJewoJCXVzaW5nIExvb3BlZENvbW1hbmQ6Okxvb3BlZENvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPblRpY2soKSBvdmVycmlkZQoJCXsKCQkJUExBWUVSOjpTRVRfUExBWUVSX0hBU19SRVNFUlZFX1BBUkFDSFVURShTZWxmOjpHZXRQbGF5ZXIoKS5HZXRJZCgpKTsKCgkJCWlmIChhdXRvIHBlZCA9IFNlbGY6OkdldFBlZCgpKQoJCQl7CgkJCQlpZiAoIXBlZC5IYXNXZWFwb24oIkdBREdFVF9QQVJBQ0hVVEUiX0opKQoJCQkJCXBlZC5HaXZlV2VhcG9uKCJHQURHRVRfUEFSQUNIVVRFIl9KKTsKCQkJfQoJCX0KCX07CgoJc3RhdGljIEluZmluaXRlUGFyYWNodXRlcyBfSW5maW5pdGVQYXJhY2h1dGVzeyJpbmZpbml0ZXBhcmFjaHV0ZXMiLCAi5peg6ZmQ6ZmN6JC95LyeIiwgIuWni+e7iOaLpeaciemZjeiQveS8niJ9Owp9Ow==
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Features
+{
+	class InfiniteParachutes : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			PLAYER::SET_PLAYER_HAS_RESERVE_PARACHUTE(Self::GetPlayer().GetId());
+
+			if (auto ped = Self::GetPed())
+			{
+				if (!ped.HasWeapon("GADGET_PARACHUTE"_J))
+					ped.GiveWeapon("GADGET_PARACHUTE"_J);
+			}
+		}
+	};
+
+	static InfiniteParachutes _InfiniteParachutes{"infiniteparachutes", "无限降落伞", "始终拥有降落伞"};
+};

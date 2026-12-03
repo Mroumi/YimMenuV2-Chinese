@@ -1,1 +1,17 @@
-77u/I2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvTmF0aXZlSG9va3MuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvTmF0aXZlcy5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgSG9zdEtpY2sgOiBwdWJsaWMgUGxheWVyQ29tbWFuZAoJewoJCXVzaW5nIFBsYXllckNvbW1hbmQ6OlBsYXllckNvbW1hbmQ7CgkJdmlydHVhbCB2b2lkIE9uQ2FsbChQbGF5ZXIgcGxheWVyKSBvdmVycmlkZQoJCXsKCQkJTkVUV09SSzo6TkVUV09SS19TRVNTSU9OX0tJQ0tfUExBWUVSKHBsYXllci5HZXRJZCgpKTsKCQl9Cgl9OwoKCXN0YXRpYyBIb3N0S2ljayBfSG9zdEtpY2t7IkhLaWNrIiwgIuaIv+S4u+i4ouWHuiIsICLku4XkvZzkuLrmiL/kuLvlj6/nlKjvvIznm67moIfml6Dms5XpmLLlvqEifTsKfQ==
+﻿#include "game/commands/PlayerCommand.hpp"
+#include "game/backend/NativeHooks.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Features
+{
+	class HostKick : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+		virtual void OnCall(Player player) override
+		{
+			NETWORK::NETWORK_SESSION_KICK_PLAYER(player.GetId());
+		}
+	};
+
+	static HostKick _HostKick{"HKick", "房主踢出", "仅作为房主可用，目标无法防御"};
+}

@@ -1,1 +1,7 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSBZaW1NZW51OjpGb250cw0Kew0KCWV4dGVybiBjb25zdCB1aW50OF90IE1haW5Gb250Wzc4OTQ4XTsNCglleHRlcm4gY29uc3QgdWludDhfdCBJY29uRm9udFsxMDQ5MTg4XTsNCn0=
+#pragma once
+
+namespace YimMenu::Fonts
+{
+	extern const uint8_t MainFont[78948];
+	extern const uint8_t IconFont[1049188];
+}

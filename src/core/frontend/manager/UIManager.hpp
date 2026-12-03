@@ -1,1 +1,95 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiQ2F0ZWdvcnkuaHBwIg0KI2luY2x1ZGUgIlN1Ym1lbnUuaHBwIg0KI2luY2x1ZGUgImNvcmUvZnJvbnRlbmQvbWFuYWdlci9zdHlsZXMvVGhlbWVzLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgkvLyBFbnVtIHRvIHJlcHJlc2VudCBkaWZmZXJlbnQgVUkgdGhlbWVzLCBhcHBlbmQgd2hlbiBhZGRpbmcgbmV3IHRoZW1lcw0KCWVudW0gY2xhc3MgVUlUaGVtZQ0KCXsNCgkJQ2xhc3NpYyA9IDAsDQoJCU1vZGVybiwNCgkJTW9kZXJuViwNCgkJTW9kdWxhciwNCgl9Ow0KDQoJY2xhc3MgVUlNYW5hZ2VyDQoJew0KCXB1YmxpYzoNCgkJc3RhdGljIHZvaWQgQWRkU3VibWVudShjb25zdCBzdGQ6OnNoYXJlZF9wdHI8U3VibWVudT4mJiBzdWJtZW51KQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLkFkZFN1Ym1lbnVJbXBsKHN0ZDo6bW92ZShzdWJtZW51KSk7DQoJCX0NCg0KCQlzdGF0aWMgdm9pZCBSZW1vdmVTdWJtZW51KGNvbnN0IHN0ZDo6c2hhcmVkX3B0cjxTdWJtZW51PiYgc3VibWVudSkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5SZW1vdmVTdWJtZW51SW1wbChzdWJtZW51KTsNCgkJfQ0KDQoJCXN0YXRpYyB2b2lkIFNldEFjdGl2ZVN1Ym1lbnUoY29uc3Qgc3RkOjpzaGFyZWRfcHRyPFN1Ym1lbnU+IHN1Ym1lbnUpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkuU2V0QWN0aXZlU3VibWVudUltcGwoc3VibWVudSk7DQoJCX0NCg0KCQlzdGF0aWMgdm9pZCBEcmF3KCkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5EcmF3SW1wbCgpOw0KCQl9DQoNCgkJc3RhdGljIHN0ZDo6c2hhcmVkX3B0cjxTdWJtZW51PiBHZXRBY3RpdmVTdWJtZW51KCkNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkuR2V0QWN0aXZlU3VibWVudUltcGwoKTsNCgkJfQ0KDQoJCXN0YXRpYyBzdGQ6OnNoYXJlZF9wdHI8Q2F0ZWdvcnk+IEdldEFjdGl2ZUNhdGVnb3J5KCkNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkuR2V0QWN0aXZlQ2F0ZWdvcnlJbXBsKCk7DQoJCX0NCg0KCQlzdGF0aWMgdm9pZCBTZXRPcHRpb25zRm9udChJbUZvbnQqIGZvbnQpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkubV9PcHRpb25zRm9udCA9IGZvbnQ7DQoJCX0NCg0KCQlzdGF0aWMgYm9vbCBTaG93aW5nQ29udGVudFdpbmRvdygpDQoJCXsNCgkJCXJldHVybiBHZXRJbnN0YW5jZSgpLm1fU2hvd0NvbnRlbnRXaW5kb3c7DQoJCX0NCg0KCQlzdGF0aWMgdm9pZCBTZXRTaG93Q29udGVudFdpbmRvdyhib29sIHNob3cpDQoJCXsNCgkJCUdldEluc3RhbmNlKCkubV9TaG93Q29udGVudFdpbmRvdyA9IHNob3c7DQoJCX0NCg0KCQlzdGF0aWMgY29uc3Qgc3RkOjp2ZWN0b3I8c3RkOjpzaGFyZWRfcHRyPFN1Ym1lbnU+PiYgR2V0U3VibWVudXMoKQ0KCQl7DQoJCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5tX1N1Ym1lbnVzOw0KCQl9DQoNCgkJc3RhdGljIEltRm9udCogR2V0T3B0aW9uc0ZvbnQoKQ0KCQl7DQoJCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5tX09wdGlvbnNGb250Ow0KCQl9DQoNCglwcml2YXRlOg0KCQlzdGF0aWMgaW5saW5lIFVJTWFuYWdlciYgR2V0SW5zdGFuY2UoKQ0KCQl7DQoJCQlzdGF0aWMgVUlNYW5hZ2VyIGluc3RhbmNlOw0KCQkJcmV0dXJuIGluc3RhbmNlOw0KCQl9DQoNCgkJdm9pZCBBZGRTdWJtZW51SW1wbChjb25zdCBzdGQ6OnNoYXJlZF9wdHI8U3VibWVudT4mJiBzdWJtZW51KTsNCgkJdm9pZCBSZW1vdmVTdWJtZW51SW1wbChjb25zdCBzdGQ6OnNoYXJlZF9wdHI8U3VibWVudT4mIHN1Ym1lbnUpOw0KCQl2b2lkIFNldEFjdGl2ZVN1Ym1lbnVJbXBsKGNvbnN0IHN0ZDo6c2hhcmVkX3B0cjxTdWJtZW51PiBzdWJtZW51KTsNCgkJdm9pZCBEcmF3SW1wbCgpOw0KCQlzdGQ6OnNoYXJlZF9wdHI8U3VibWVudT4gR2V0QWN0aXZlU3VibWVudUltcGwoKTsNCgkJc3RkOjpzaGFyZWRfcHRyPENhdGVnb3J5PiBHZXRBY3RpdmVDYXRlZ29yeUltcGwoKTsNCg0KCQlzdGQ6OnNoYXJlZF9wdHI8U3VibWVudT4gbV9BY3RpdmVTdWJtZW51Ow0KCQlzdGQ6OnZlY3RvcjxzdGQ6OnNoYXJlZF9wdHI8U3VibWVudT4+IG1fU3VibWVudXM7DQoNCgkJSW1Gb250KiBtX09wdGlvbnNGb250ID0gbnVsbHB0cjsNCgkJYm9vbCBtX1Nob3dDb250ZW50V2luZG93ID0gdHJ1ZTsNCgl9Ow0KfQ0K
+#pragma once
+#include "Category.hpp"
+#include "Submenu.hpp"
+#include "core/frontend/manager/styles/Themes.hpp"
+
+namespace YimMenu
+{
+	// Enum to represent different UI themes, append when adding new themes
+	enum class UITheme
+	{
+		Classic = 0,
+		Modern,
+		ModernV,
+		Modular,
+	};
+
+	class UIManager
+	{
+	public:
+		static void AddSubmenu(const std::shared_ptr<Submenu>&& submenu)
+		{
+			GetInstance().AddSubmenuImpl(std::move(submenu));
+		}
+
+		static void RemoveSubmenu(const std::shared_ptr<Submenu>& submenu)
+		{
+			GetInstance().RemoveSubmenuImpl(submenu);
+		}
+
+		static void SetActiveSubmenu(const std::shared_ptr<Submenu> submenu)
+		{
+			GetInstance().SetActiveSubmenuImpl(submenu);
+		}
+
+		static void Draw()
+		{
+			GetInstance().DrawImpl();
+		}
+
+		static std::shared_ptr<Submenu> GetActiveSubmenu()
+		{
+			return GetInstance().GetActiveSubmenuImpl();
+		}
+
+		static std::shared_ptr<Category> GetActiveCategory()
+		{
+			return GetInstance().GetActiveCategoryImpl();
+		}
+
+		static void SetOptionsFont(ImFont* font)
+		{
+			GetInstance().m_OptionsFont = font;
+		}
+
+		static bool ShowingContentWindow()
+		{
+			return GetInstance().m_ShowContentWindow;
+		}
+
+		static void SetShowContentWindow(bool show)
+		{
+			GetInstance().m_ShowContentWindow = show;
+		}
+
+		static const std::vector<std::shared_ptr<Submenu>>& GetSubmenus()
+		{
+			return GetInstance().m_Submenus;
+		}
+
+		static ImFont* GetOptionsFont()
+		{
+			return GetInstance().m_OptionsFont;
+		}
+
+	private:
+		static inline UIManager& GetInstance()
+		{
+			static UIManager instance;
+			return instance;
+		}
+
+		void AddSubmenuImpl(const std::shared_ptr<Submenu>&& submenu);
+		void RemoveSubmenuImpl(const std::shared_ptr<Submenu>& submenu);
+		void SetActiveSubmenuImpl(const std::shared_ptr<Submenu> submenu);
+		void DrawImpl();
+		std::shared_ptr<Submenu> GetActiveSubmenuImpl();
+		std::shared_ptr<Category> GetActiveCategoryImpl();
+
+		std::shared_ptr<Submenu> m_ActiveSubmenu;
+		std::vector<std::shared_ptr<Submenu>> m_Submenus;
+
+		ImFont* m_OptionsFont = nullptr;
+		bool m_ShowContentWindow = true;
+	};
+}

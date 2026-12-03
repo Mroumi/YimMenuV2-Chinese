@@ -1,1 +1,68 @@
-I3ByYWdtYSBvbmNlDQoNCi8vIFRPRE86IHVzZSBhbiBhY3R1YWwgaGFzaCBmdW5jdGlvbg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCgljbGFzcyBQYXR0ZXJuSGFzaA0KCXsNCglwdWJsaWM6DQoJCXN0ZDo6dWludDY0X3QgbV9IYXNoOw0KDQoJCWNvbnN0ZXhwciBQYXR0ZXJuSGFzaCgpIDoNCgkJICAgIG1fSGFzaCgweEQ4NEE5MTdBNjRENEQwMTZVTEwpDQoJCXsNCgkJfQ0KDQoJCWNvbnN0ZXhwciBQYXR0ZXJuSGFzaChzdGQ6OnVpbnQ2NF90IGhhc2gpIDoNCgkJICAgIG1fSGFzaChoYXNoKQ0KCQl7DQoJCX0NCg0KCQljb25zdGV4cHIgUGF0dGVybkhhc2goY29uc3QgUGF0dGVybkhhc2gmIG90aGVyKSA6DQoJCSAgICBtX0hhc2gob3RoZXIubV9IYXNoKQ0KCQl7DQoJCX0NCg0KCQljb25zdGV4cHIgUGF0dGVybkhhc2goUGF0dGVybkhhc2gmJiBvdGhlcikgOg0KCQkgICAgbV9IYXNoKG90aGVyLm1fSGFzaCkNCgkJew0KCQl9DQoNCgkJY29uc3RleHByIHZvaWQgb3BlcmF0b3I9KGNvbnN0IFBhdHRlcm5IYXNoJiBvdGhlcikNCgkJew0KCQkJbV9IYXNoID0gb3RoZXIubV9IYXNoOw0KCQl9DQoNCgkJY29uc3RleHByIFBhdHRlcm5IYXNoIFVwZGF0ZShjaGFyIGRhdGEpIGNvbnN0DQoJCXsNCgkJCWF1dG8gaGFzaCA9IG1fSGFzaDsNCgkJCWhhc2ggKz0gKHN0YXRpY19jYXN0PHN0ZDo6dWludDY0X3Q+KGRhdGEpKTsNCgkJCWhhc2ggKz0gaGFzaCA8PCAxMDsNCgkJCWhhc2ggXj0gKGhhc2ggPj4gNik7DQoJCQlyZXR1cm4gUGF0dGVybkhhc2goaGFzaCk7DQoJCX0NCg0KCQljb25zdGV4cHIgUGF0dGVybkhhc2ggVXBkYXRlKGludCBkYXRhKSBjb25zdA0KCQl7DQoJCQlhdXRvIGhhc2ggPSBtX0hhc2g7DQoJCQloYXNoIF49IChkYXRhID4+IDgpOw0KCQkJaGFzaCArPSBoYXNoIDw8IDEwOw0KCQkJaGFzaCBePSAoaGFzaCA+PiA3KTsNCgkJCXJldHVybiBQYXR0ZXJuSGFzaChoYXNoKTsNCgkJfQ0KDQoJCWNvbnN0ZXhwciBQYXR0ZXJuSGFzaCBVcGRhdGUoc3RkOjp1aW50NjRfdCBkYXRhKSBjb25zdA0KCQl7DQoJCQlhdXRvIGhhc2ggPSBtX0hhc2g7DQoJCQloYXNoIF49IChkYXRhICogMHhBNUMzODczNkM0MjZGQ0I4VUxMKTsNCgkJCWhhc2ggKz0gaGFzaCA8PCAxNTsNCgkJCWhhc2ggXj0gKGhhc2ggPj4gNSk7DQoJCQlyZXR1cm4gUGF0dGVybkhhc2goaGFzaCk7DQoJCX0NCg0KCQljb25zdGV4cHIgc3RkOjp1aW50NjRfdCBHZXRIYXNoKCkgY29uc3QNCgkJew0KCQkJcmV0dXJuIG1fSGFzaDsNCgkJfQ0KCX07DQp9
+#pragma once
+
+// TODO: use an actual hash function
+namespace YimMenu
+{
+	class PatternHash
+	{
+	public:
+		std::uint64_t m_Hash;
+
+		constexpr PatternHash() :
+		    m_Hash(0xD84A917A64D4D016ULL)
+		{
+		}
+
+		constexpr PatternHash(std::uint64_t hash) :
+		    m_Hash(hash)
+		{
+		}
+
+		constexpr PatternHash(const PatternHash& other) :
+		    m_Hash(other.m_Hash)
+		{
+		}
+
+		constexpr PatternHash(PatternHash&& other) :
+		    m_Hash(other.m_Hash)
+		{
+		}
+
+		constexpr void operator=(const PatternHash& other)
+		{
+			m_Hash = other.m_Hash;
+		}
+
+		constexpr PatternHash Update(char data) const
+		{
+			auto hash = m_Hash;
+			hash += (static_cast<std::uint64_t>(data));
+			hash += hash << 10;
+			hash ^= (hash >> 6);
+			return PatternHash(hash);
+		}
+
+		constexpr PatternHash Update(int data) const
+		{
+			auto hash = m_Hash;
+			hash ^= (data >> 8);
+			hash += hash << 10;
+			hash ^= (hash >> 7);
+			return PatternHash(hash);
+		}
+
+		constexpr PatternHash Update(std::uint64_t data) const
+		{
+			auto hash = m_Hash;
+			hash ^= (data * 0xA5C38736C426FCB8ULL);
+			hash += hash << 15;
+			hash ^= (hash >> 5);
+			return PatternHash(hash);
+		}
+
+		constexpr std::uint64_t GetHash() const
+		{
+			return m_Hash;
+		}
+	};
+}

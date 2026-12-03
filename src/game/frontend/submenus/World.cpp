@@ -1,1 +1,66 @@
-77u/I2luY2x1ZGUgIldvcmxkLmhwcCIKI2luY2x1ZGUgImdhbWUvZnJvbnRlbmQvaXRlbXMvSXRlbXMuaHBwIgojaW5jbHVkZSAiV29ybGQvU3Bhd25QZWQuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OlN1Ym1lbnVzCnsKCVdvcmxkOjpXb3JsZCgpIDoKCQkjZGVmaW5lIElDT05fRkFfR0xPQkUgIlx4ZWZceDgyXHhhYyIKCSAgICBTdWJtZW51OjpTdWJtZW51KCLkuJbnlYwiLCBJQ09OX0ZBX0dMT0JFKQoJewoJCWF1dG8gbWFpbiA9IHN0ZDo6bWFrZV9zaGFyZWQ8Q2F0ZWdvcnk+KCLkuLvoj5zljZUiKTsKCQlhdXRvIGlwbHNHcm91cCA9IHN0ZDo6bWFrZV9zaGFyZWQ8Q2F0ZWdvcnk+KCLlnLDlm77otYTmupAiKTsKCgkJYXV0byBraWxsUGVkcyA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLlh7vmnYAiLCAxKTsKCQlraWxsUGVkcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigia2lsbGFsbHBlZHMiX0opKTsKCQlraWxsUGVkcy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigia2lsbGFsbGVuZW1pZXMiX0opKTsKCQlhdXRvIGRlbGV0ZU9wdHMgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigi5Yig6ZmkIiwgMik7CgkJZGVsZXRlT3B0cy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiZGVscGVkcyJfSikpOwoJCWRlbGV0ZU9wdHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImRlbHZlaHMiX0opKTsKCQlkZWxldGVPcHRzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJkZWxvYmpzIl9KKSk7CgkJZGVsZXRlT3B0cy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiZGVsY2FtcyJfSikpOwoJCWF1dG8gYnJpbmdPcHRzID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuS8oOmAgei/h+adpSIsIDEpOwoJCWJyaW5nT3B0cy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiYnJpbmdwZWRzIl9KKSk7CgkJYnJpbmdPcHRzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29tbWFuZEl0ZW0+KCJicmluZ3ZlaHMiX0opKTsKCQlicmluZ09wdHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImJyaW5nb2JqcyJfSikpOwoKCQlhdXRvIHdlYXRoZXJPcHRzID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuWkqeawlCIsIDEpOwoJCXdlYXRoZXJPcHRzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8TGlzdENvbW1hbmRJdGVtPigid2VhdGhlciJfSikpOwoJCXdlYXRoZXJPcHRzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Q29uZGl0aW9uYWxJdGVtPigiZm9yY2V3ZWF0aGVyIl9KLCBzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigic2V0d2VhdGhlciJfSiksIHRydWUpKTsKCQl3ZWF0aGVyT3B0cy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImZvcmNld2VhdGhlciJfSikpOwoKCQlhdXRvIHRpbWVHcm91cCA9IHN0ZDo6bWFrZV9zaGFyZWQ8R3JvdXA+KCLml7bpl7QiKTsKCgkJYXV0byBobXMgPSBzdGQ6Om1ha2Vfc2hhcmVkPEdyb3VwPigiIiwgMSk7CgkJaG1zLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8SW50Q29tbWFuZEl0ZW0+KCJuZXR3b3JrdGltZWhvdXIiX0osICLlsI/ml7YiKSk7CgkJaG1zLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8SW50Q29tbWFuZEl0ZW0+KCJuZXR3b3JrdGltZW1pbnV0ZSJfSiwgIuWIhumSnyIpKTsKCQlobXMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxJbnRDb21tYW5kSXRlbT4oIm5ldHdvcmt0aW1lc2Vjb25kIl9KLCAi56eSIikpOwoJCXRpbWVHcm91cC0+QWRkSXRlbShzdGQ6Om1vdmUoaG1zKSk7CgoJCXRpbWVHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigic2V0bmV0d29ya3RpbWUiX0osICLorr7nva4iKSk7CgkJdGltZUdyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiZnJlZXplbmV0d29ya3RpbWUiX0osICLlhrvnu5MiKSk7CgoJCWF1dG8gb3RoZXJPcHRzID0gc3RkOjptYWtlX3NoYXJlZDxHcm91cD4oIuWFtuS7liIsIDEpOwoJCW90aGVyT3B0cy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oInBlZHNpZ25vcmUiX0opKTsKCQlvdGhlck9wdHMtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxCb29sQ29tbWFuZEl0ZW0+KCJQZWRSaW90TW9kZSJfSikpOwoJCW90aGVyT3B0cy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oIkNvcHNEaXNwYXRjaCJfSikpOwoJCW90aGVyT3B0cy0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPEJvb2xDb21tYW5kSXRlbT4oImVuYWJsZWNyZWF0b3JkZXZtb2RlIl9KKSk7CgkJb3RoZXJPcHRzLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8Qm9vbENvbW1hbmRJdGVtPigiaW5maW5pdGVib3VuZGFyeSJfSikpOwoKCQltYWluLT5BZGRJdGVtKHN0ZDo6bW92ZShraWxsUGVkcykpOwoJCW1haW4tPkFkZEl0ZW0oc3RkOjptb3ZlKGRlbGV0ZU9wdHMpKTsKCQltYWluLT5BZGRJdGVtKHN0ZDo6bW92ZShicmluZ09wdHMpKTsKCQltYWluLT5BZGRJdGVtKHN0ZDo6bW92ZSh3ZWF0aGVyT3B0cykpOwoJCW1haW4tPkFkZEl0ZW0oc3RkOjptb3ZlKG90aGVyT3B0cykpOwoJCW1haW4tPkFkZEl0ZW0odGltZUdyb3VwKTsKCgkJaXBsc0dyb3VwLT5BZGRJdGVtKHN0ZDo6bWFrZV9zaGFyZWQ8TGlzdENvbW1hbmRJdGVtPigiaXBsc2VsZWN0b3IiX0opKTsKCQlpcGxzR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oImxvYWRpcGwiX0opKTsKCQlpcGxzR3JvdXAtPkFkZEl0ZW0oc3RkOjptYWtlX3NoYXJlZDxDb21tYW5kSXRlbT4oInVubG9hZGlwbCJfSikpOwoJCWlwbHNHcm91cC0+QWRkSXRlbShzdGQ6Om1ha2Vfc2hhcmVkPENvbW1hbmRJdGVtPigiaXBsdHAiX0opKTsKCgkJQWRkQ2F0ZWdvcnkoc3RkOjptb3ZlKG1haW4pKTsKCQlBZGRDYXRlZ29yeShzdGQ6Om1vdmUoQnVpbGRTcGF3blBlZE1lbnUoKSkpOwoJCUFkZENhdGVnb3J5KHN0ZDo6bW92ZShpcGxzR3JvdXApKTsKCX0KfTs=
+﻿#include "World.hpp"
+#include "game/frontend/items/Items.hpp"
+#include "World/SpawnPed.hpp"
+
+namespace YimMenu::Submenus
+{
+	World::World() :
+		#define ICON_FA_GLOBE "\xef\x82\xac"
+	    Submenu::Submenu("世界", ICON_FA_GLOBE)
+	{
+		auto main = std::make_shared<Category>("主菜单");
+		auto iplsGroup = std::make_shared<Category>("地图资源");
+
+		auto killPeds = std::make_shared<Group>("击杀", 1);
+		killPeds->AddItem(std::make_shared<CommandItem>("killallpeds"_J));
+		killPeds->AddItem(std::make_shared<CommandItem>("killallenemies"_J));
+		auto deleteOpts = std::make_shared<Group>("删除", 2);
+		deleteOpts->AddItem(std::make_shared<CommandItem>("delpeds"_J));
+		deleteOpts->AddItem(std::make_shared<CommandItem>("delvehs"_J));
+		deleteOpts->AddItem(std::make_shared<CommandItem>("delobjs"_J));
+		deleteOpts->AddItem(std::make_shared<CommandItem>("delcams"_J));
+		auto bringOpts = std::make_shared<Group>("传送过来", 1);
+		bringOpts->AddItem(std::make_shared<CommandItem>("bringpeds"_J));
+		bringOpts->AddItem(std::make_shared<CommandItem>("bringvehs"_J));
+		bringOpts->AddItem(std::make_shared<CommandItem>("bringobjs"_J));
+
+		auto weatherOpts = std::make_shared<Group>("天气", 1);
+		weatherOpts->AddItem(std::make_shared<ListCommandItem>("weather"_J));
+		weatherOpts->AddItem(std::make_shared<ConditionalItem>("forceweather"_J, std::make_shared<CommandItem>("setweather"_J), true));
+		weatherOpts->AddItem(std::make_shared<BoolCommandItem>("forceweather"_J));
+
+		auto timeGroup = std::make_shared<Group>("时间");
+
+		auto hms = std::make_shared<Group>("", 1);
+		hms->AddItem(std::make_shared<IntCommandItem>("networktimehour"_J, "小时"));
+		hms->AddItem(std::make_shared<IntCommandItem>("networktimeminute"_J, "分钟"));
+		hms->AddItem(std::make_shared<IntCommandItem>("networktimesecond"_J, "秒"));
+		timeGroup->AddItem(std::move(hms));
+
+		timeGroup->AddItem(std::make_shared<CommandItem>("setnetworktime"_J, "设置"));
+		timeGroup->AddItem(std::make_shared<BoolCommandItem>("freezenetworktime"_J, "冻结"));
+
+		auto otherOpts = std::make_shared<Group>("其他", 1);
+		otherOpts->AddItem(std::make_shared<BoolCommandItem>("pedsignore"_J));
+		otherOpts->AddItem(std::make_shared<BoolCommandItem>("PedRiotMode"_J));
+		otherOpts->AddItem(std::make_shared<BoolCommandItem>("CopsDispatch"_J));
+		otherOpts->AddItem(std::make_shared<BoolCommandItem>("enablecreatordevmode"_J));
+		otherOpts->AddItem(std::make_shared<BoolCommandItem>("infiniteboundary"_J));
+
+		main->AddItem(std::move(killPeds));
+		main->AddItem(std::move(deleteOpts));
+		main->AddItem(std::move(bringOpts));
+		main->AddItem(std::move(weatherOpts));
+		main->AddItem(std::move(otherOpts));
+		main->AddItem(timeGroup);
+
+		iplsGroup->AddItem(std::make_shared<ListCommandItem>("iplselector"_J));
+		iplsGroup->AddItem(std::make_shared<CommandItem>("loadipl"_J));
+		iplsGroup->AddItem(std::make_shared<CommandItem>("unloadipl"_J));
+		iplsGroup->AddItem(std::make_shared<CommandItem>("ipltp"_J));
+
+		AddCategory(std::move(main));
+		AddCategory(std::move(BuildSpawnPedMenu()));
+		AddCategory(std::move(iplsGroup));
+	}
+};

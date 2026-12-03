@@ -1,1 +1,10 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9uZXR3b3JrL3N5bmMvQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlLmhwcCINCg0KY2xhc3MgQ1BoeXNpY2FsTWlncmF0aW9uRGF0YU5vZGUgOiBDUHJvamVjdEJhc2VTeW5jRGF0YU5vZGUNCnsNCnB1YmxpYzoNCglib29sIG1fVW5rOw0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKENQaHlzaWNhbE1pZ3JhdGlvbkRhdGFOb2RlKSA9PSAweEM4KTs=
+#pragma once
+#include <cstdint>
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CPhysicalMigrationDataNode : CProjectBaseSyncDataNode
+{
+public:
+	bool m_Unk;
+};
+static_assert(sizeof(CPhysicalMigrationDataNode) == 0xC8);

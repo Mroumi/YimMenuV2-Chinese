@@ -1,1 +1,117 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAibmV0U3luY0RhdGFOb2RlLmhwcCINCiNpbmNsdWRlICJOb2RlQ29tbW9uRGF0YU9wZXJhdGlvbnMuaHBwIg0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCWNsYXNzIG5ldFN5bmNEYXRhOw0KCWNsYXNzIG5ldE9iamVjdDsNCn0NCg0KY2xhc3MgQ1Byb2plY3RCYXNlU3luY0RhdGFOb2RlIDogcHVibGljIHJhZ2U6Om5ldFN5bmNEYXRhTm9kZQ0Kew0KcHVibGljOg0KCXZpcnR1YWwgYm9vbCBJc1N5bmNOb2RlKCkNCgl7DQoJCXJldHVybiBmYWxzZTsNCgl9IC8vIDB4NTANCgl2aXJ0dWFsIGJvb2wgXzB4NTgoKQ0KCXsNCgkJcmV0dXJuIGZhbHNlOw0KCX0gLy8gMHg1OA0KCXZpcnR1YWwgYm9vbCBJc0dsb2JhbEZsYWdzKCkNCgl7DQoJCXJldHVybiBmYWxzZTsNCgl9IC8vIDB4NjANCgl2aXJ0dWFsIHZvaWQgRG9QcmVDYWNoZShyYWdlOjpuZXRTeW5jRGF0YSogZGF0YSkNCgl7DQoJfSAvLyAweDY4DQoJdmlydHVhbCBzdGQ6OnVpbnQ4X3QgR2V0U3luY0ZyZXF1ZW5jeShpbnQgaW5kZXgpDQoJew0KCQlyZXR1cm4gMDsNCgl9IC8vIDB4NzANCgl2aXJ0dWFsIGludCBHZXRTeW5jSW50ZXJ2YWwoaW50IGluZGV4KQ0KCXsNCgkJcmV0dXJuIDA7DQoJfSAvLyAweDc4DQoJdmlydHVhbCBpbnQgR2V0QmFuZHdpZHRoRm9yUGxheWVyKGludCBwbGF5ZXIpDQoJew0KCQlyZXR1cm4gMjAwOw0KCX0gLy8gMHg4MCAoc2hvdWxkIGFsd2F5cyByZXR1cm4gMjAwKQ0KCXZpcnR1YWwgdm9pZCBfMHg4OCh2b2lkKikNCgl7DQoJfSAvLyAweDg4DQoJdmlydHVhbCBib29sIF8weDkwKHZvaWQqLCB2b2lkKiwgaW50LCBpbnQsIGludCkNCgl7DQoJCXJldHVybiBmYWxzZTsNCgl9IC8vIDB4OTANCgl2aXJ0dWFsIGludCBDYWxjdWxhdGVTaXplKCkNCgl7DQoJCXJldHVybiAwOw0KCX0gLy8gMHg5OCBuZWVkIHRvIHZlcmlmeSBsYXRlcg0KCXZpcnR1YWwgYm9vbCBJc1ByZUNhY2hlRGlzYWJsZWQoKQ0KCXsNCgkJcmV0dXJuIGZhbHNlOw0KCX0gLy8gMHhBMA0KCXZpcnR1YWwgYm9vbCBDYW5BcHBseShyYWdlOjpuZXRPYmplY3QqIG9iamVjdCkNCgl7DQoJCXJldHVybiBmYWxzZTsNCgl9IC8vIDB4QTgNCgl2aXJ0dWFsIGludCBHZXRQbGF5ZXJzSW5TY29wZSgpDQoJew0KCQlyZXR1cm4gLTE7DQoJfSAvLyAweEIwDQoJdmlydHVhbCB2b2lkIERlc2VyaWFsaXplSW1wbCgpDQoJew0KCX0gLy8gMHhCOCBuZWVkIHRvIHZlcmlmeSBsYXRlcg0KCXZpcnR1YWwgdm9pZCBTZXJpYWxpemVJbXBsKCkNCgl7DQoJfSAvLyAweEMwIG5lZWQgdG8gdmVyaWZ5IGxhdGVyDQoJdmlydHVhbCBpbnQgQ2FsY3VsYXRlU2l6ZTIoKQ0KCXsNCgkJcmV0dXJuIDA7DQoJfSAvLyAweEM4DQoJdmlydHVhbCBpbnQgXzB4RDAoKQ0KCXsNCgkJcmV0dXJuIDA7DQoJfSAvLyAweEQwIGNhbGxzIE5vZGVDb21tb25EYXRhT3BlcmF0aW9uczo6VW5rKCkNCgl2aXJ0dWFsIHZvaWQgTG9nKCkNCgl7DQoJfSAvLyAweEQ4DQoJdmlydHVhbCBib29sIENhblByZUNhY2hlKGludCkNCgl7DQoJCXJldHVybiBmYWxzZTsNCgl9IC8vIDB4RTAgYXJnIGlzIGFsd2F5cyB6ZXJvIGFmYWlrDQoJdmlydHVhbCBib29sIENhbkJlRW1wdHkoKQ0KCXsNCgkJcmV0dXJuIGZhbHNlOw0KCX0gLy8gMHhFOA0KCXZpcnR1YWwgYm9vbCBJc0VtcHR5KCkNCgl7DQoJCXJldHVybiBmYWxzZTsNCgl9IC8vIDB4RjAgcmV0dXJucyB0cnVlIGlmIGFsbCBkYXRhIGlzIGRlZmF1bHQNCgl2aXJ0dWFsIHZvaWQgU2V0RW1wdHkoKQ0KCXsNCgl9IC8vIDB4Rjggc2V0cyBhbGwgZGF0YSB0byB0aGVpciBkZWZhdWx0IHZhbHVlcw0KCXZpcnR1YWwgdm9pZCBMb2cyKCkNCgl7DQoJfSAvLyAweDEwMA0KCXZpcnR1YWwgdm9pZCBSZXNldFNjcmlwdERhdGEoKQ0KCXsNCgl9IC8vIDB4MTA4DQoJdmlydHVhbCBib29sIF8weDExMCgpDQoJew0KCQlyZXR1cm4gZmFsc2U7DQoJfSAvLyAweDExMA0KDQpwcml2YXRlOg0KCU5vZGVDb21tb25EYXRhT3BlcmF0aW9ucyBtX2NvbW1vbl9kYXRhX29wZXJhdGlvbnM7IC8vIDB4QjAgdGhpcyBpcyBnZW5lcmFsbHkgaW52YWxpZGF0ZWQgYnkgTW92ZUNvbW1vbkRhdGFPcHNWRlQoKQ0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKENQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZSkgPT0gMHhDMCk7DQoNCmNsYXNzIENTeW5jRGF0YU5vZGVGcmVxdWVudCA6IHB1YmxpYyBDUHJvamVjdEJhc2VTeW5jRGF0YU5vZGUNCnsNCn07DQpjbGFzcyBDU3luY0RhdGFOb2RlSW5mcmVxdWVudCA6IHB1YmxpYyBDUHJvamVjdEJhc2VTeW5jRGF0YU5vZGUNCnsNCn07
+#pragma once
+#include "netSyncDataNode.hpp"
+#include "NodeCommonDataOperations.hpp"
+
+namespace rage
+{
+	class netSyncData;
+	class netObject;
+}
+
+class CProjectBaseSyncDataNode : public rage::netSyncDataNode
+{
+public:
+	virtual bool IsSyncNode()
+	{
+		return false;
+	} // 0x50
+	virtual bool _0x58()
+	{
+		return false;
+	} // 0x58
+	virtual bool IsGlobalFlags()
+	{
+		return false;
+	} // 0x60
+	virtual void DoPreCache(rage::netSyncData* data)
+	{
+	} // 0x68
+	virtual std::uint8_t GetSyncFrequency(int index)
+	{
+		return 0;
+	} // 0x70
+	virtual int GetSyncInterval(int index)
+	{
+		return 0;
+	} // 0x78
+	virtual int GetBandwidthForPlayer(int player)
+	{
+		return 200;
+	} // 0x80 (should always return 200)
+	virtual void _0x88(void*)
+	{
+	} // 0x88
+	virtual bool _0x90(void*, void*, int, int, int)
+	{
+		return false;
+	} // 0x90
+	virtual int CalculateSize()
+	{
+		return 0;
+	} // 0x98 need to verify later
+	virtual bool IsPreCacheDisabled()
+	{
+		return false;
+	} // 0xA0
+	virtual bool CanApply(rage::netObject* object)
+	{
+		return false;
+	} // 0xA8
+	virtual int GetPlayersInScope()
+	{
+		return -1;
+	} // 0xB0
+	virtual void DeserializeImpl()
+	{
+	} // 0xB8 need to verify later
+	virtual void SerializeImpl()
+	{
+	} // 0xC0 need to verify later
+	virtual int CalculateSize2()
+	{
+		return 0;
+	} // 0xC8
+	virtual int _0xD0()
+	{
+		return 0;
+	} // 0xD0 calls NodeCommonDataOperations::Unk()
+	virtual void Log()
+	{
+	} // 0xD8
+	virtual bool CanPreCache(int)
+	{
+		return false;
+	} // 0xE0 arg is always zero afaik
+	virtual bool CanBeEmpty()
+	{
+		return false;
+	} // 0xE8
+	virtual bool IsEmpty()
+	{
+		return false;
+	} // 0xF0 returns true if all data is default
+	virtual void SetEmpty()
+	{
+	} // 0xF8 sets all data to their default values
+	virtual void Log2()
+	{
+	} // 0x100
+	virtual void ResetScriptData()
+	{
+	} // 0x108
+	virtual bool _0x110()
+	{
+		return false;
+	} // 0x110
+
+private:
+	NodeCommonDataOperations m_common_data_operations; // 0xB0 this is generally invalidated by MoveCommonDataOpsVFT()
+};
+static_assert(sizeof(CProjectBaseSyncDataNode) == 0xC0);
+
+class CSyncDataNodeFrequent : public CProjectBaseSyncDataNode
+{
+};
+class CSyncDataNodeInfrequent : public CProjectBaseSyncDataNode
+{
+};

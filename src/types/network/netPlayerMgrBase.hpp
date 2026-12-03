@@ -1,1 +1,41 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiQ05ldEdhbWVQbGF5ZXIuaHBwIg0KDQojaW5jbHVkZSA8Y3N0ZGludD4NCg0KY2xhc3MgQ05ldEdhbWVQbGF5ZXJEYXRhTXNnOw0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCWNsYXNzIG5ldENvbm5lY3Rpb25NYW5hZ2VyOw0KCWNsYXNzIG5ldFBsYXllck1nckJhc2UNCgl7DQoJcHVibGljOg0KCQl2aXJ0dWFsIH5uZXRQbGF5ZXJNZ3JCYXNlKCkgPSBkZWZhdWx0Ow0KCQl2aXJ0dWFsIHZvaWQgSW5pdGlhbGl6ZSgpID0gMDsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4OA0KCQl2aXJ0dWFsIHZvaWQgU2h1dGRvd24oKSA9IDA7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MTANCgkJdmlydHVhbCB2b2lkIFVwZGF0ZSgpID0gMDsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyB1cGRhdGVzIHNvbWV0aGluZyBldmVyeSBYIHNlY29uZHMgKDB4MTgpDQoJCXZpcnR1YWwgQ05ldEdhbWVQbGF5ZXIqIEFkZFBsYXllcihyYWdlOjpybEdhbWVySW5mbyogZ2FtZXJfaW5mbywgdWludDMyX3QgYTIsIENOZXRHYW1lUGxheWVyRGF0YU1zZyogcGxheWVyX2RhdGEsIENOb25QaHlzaWNhbFBsYXllckRhdGEqIG5vbl9waHlzaWNhbF9wbGF5ZXJfZGF0YSkgPSAwOyAgLy8gMHgyMA0KCQl2aXJ0dWFsIHZvaWQgUmVtb3ZlUGxheWVyKENOZXRHYW1lUGxheWVyKiBwbGF5ZXIpID0gMDsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MjgNCgkJdmlydHVhbCB2b2lkIFVwZGF0ZVBsYXllckxpc3RzRm9yUGxheWVyKENOZXRHYW1lUGxheWVyKiBwbGF5ZXIpID0gMDsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyAweDMwDQoJCXZpcnR1YWwgQ05ldEdhbWVQbGF5ZXIqIEFkZFBsYXllcjIocmFnZTo6cmxHYW1lckluZm8qIGdhbWVyX2luZm8sIHVpbnQzMl90IGEzLCBDTmV0R2FtZVBsYXllckRhdGFNc2cqIHBsYXllcl9kYXRhLCBDTm9uUGh5c2ljYWxQbGF5ZXJEYXRhKiBub25fcGh5c2ljYWxfcGxheWVyX2RhdGEpID0gMDsgLy8gMHgzOA0KCQkvLyBUT0RPOiByZXZlcnNlIHRoZSByZXN0DQoNCgkJcmFnZTo6bmV0Q29ubmVjdGlvbk1hbmFnZXIqIG1fTmV0Q29ubmVjdGlvbk1ncjsgLy8gMHgwOA0KCQl2b2lkKiBtX0JhbmR3aWR0aE1ncjsgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyAweDEwDQoJCWNoYXIgcGFkXzAwMThbMjE2XTsgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MTgNCgkJQ05ldEdhbWVQbGF5ZXIqIG1fTG9jYWxQbGF5ZXI7ICAgICAgICAgICAgICAgICAgLy8gMHhGMA0KCQljaGFyIHBhZF8wMEY4WzE0NF07ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyAweEY4DQoJCUNOZXRHYW1lUGxheWVyKiBtX1BsYXllcnNbMzJdOyAgICAgICAgICAgICAgICAgIC8vIDB4MTg4DQoJCXVpbnQzMl90IG1fTWF4UGxheWVyczsgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4Mjg4DQoJCWNoYXIgcGFkXzAyOENbNF07ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MjhDDQoJCWludCBtX1VubG9hZGVkUGxheWVyQ291bnQ7ICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MjkwIHNlZW1zIGxpa2UgdGhlIGludmVyc2Ugb2YgdGhlIGJlbG93IHRoaW5nDQoJCWludCBtX0xvYWRlZFBsYXllckNvdW50OyAgICAgICAgICAgICAgICAgICAgICAgIC8vIDB4Mjk0DQoJCWludCBtX0xvYWRlZE5vbkxvY2FsUGxheWVyQ291bnQ7ICAgICAgICAgICAgICAgIC8vIDB4Mjk4DQoJCWludCBtX1BoeXNpY2FsUGxheWVyQ291bnQ7ICAgICAgICAgICAgICAgICAgICAgIC8vIDB4MjlDDQoJCWludCBtX0xvY2FsUGh5c2ljYWxQbGF5ZXJDb3VudDsgICAgICAgICAgICAgICAgIC8vIDB4MkEwIGxvbD8gc2hvdWxkIGFsd2F5cyBiZSBvbmUNCgkJaW50IG1fTm9uTG9jYWxQaHlzaWNhbFBsYXllckNvdW50OyAgICAgICAgICAgICAgLy8gMHgyQTQNCgkJY2hhciBwYWRfMDI5NlsxNjA4XTsgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gMHgyOTYNCgl9Ow0KCXN0YXRpY19hc3NlcnQoc2l6ZW9mKG5ldFBsYXllck1nckJhc2UpID09IDB4OEYwKTsNCn0=
+#pragma once
+#include "CNetGamePlayer.hpp"
+
+#include <cstdint>
+
+class CNetGamePlayerDataMsg;
+
+namespace rage
+{
+	class netConnectionManager;
+	class netPlayerMgrBase
+	{
+	public:
+		virtual ~netPlayerMgrBase() = default;
+		virtual void Initialize() = 0;                                                                                                                                            // 0x8
+		virtual void Shutdown() = 0;                                                                                                                                              // 0x10
+		virtual void Update() = 0;                                                                                                                                                // updates something every X seconds (0x18)
+		virtual CNetGamePlayer* AddPlayer(rage::rlGamerInfo* gamer_info, uint32_t a2, CNetGamePlayerDataMsg* player_data, CNonPhysicalPlayerData* non_physical_player_data) = 0;  // 0x20
+		virtual void RemovePlayer(CNetGamePlayer* player) = 0;                                                                                                                    // 0x28
+		virtual void UpdatePlayerListsForPlayer(CNetGamePlayer* player) = 0;                                                                                                      // 0x30
+		virtual CNetGamePlayer* AddPlayer2(rage::rlGamerInfo* gamer_info, uint32_t a3, CNetGamePlayerDataMsg* player_data, CNonPhysicalPlayerData* non_physical_player_data) = 0; // 0x38
+		// TODO: reverse the rest
+
+		rage::netConnectionManager* m_NetConnectionMgr; // 0x08
+		void* m_BandwidthMgr;                           // 0x10
+		char pad_0018[216];                             // 0x18
+		CNetGamePlayer* m_LocalPlayer;                  // 0xF0
+		char pad_00F8[144];                             // 0xF8
+		CNetGamePlayer* m_Players[32];                  // 0x188
+		uint32_t m_MaxPlayers;                          // 0x288
+		char pad_028C[4];                               // 0x28C
+		int m_UnloadedPlayerCount;                      // 0x290 seems like the inverse of the below thing
+		int m_LoadedPlayerCount;                        // 0x294
+		int m_LoadedNonLocalPlayerCount;                // 0x298
+		int m_PhysicalPlayerCount;                      // 0x29C
+		int m_LocalPhysicalPlayerCount;                 // 0x2A0 lol? should always be one
+		int m_NonLocalPhysicalPlayerCount;              // 0x2A4
+		char pad_0296[1608];                            // 0x296
+	};
+	static_assert(sizeof(netPlayerMgrBase) == 0x8F0);
+}

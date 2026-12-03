@@ -1,1 +1,93 @@
-I2luY2x1ZGUgIkNoYXREaXNwbGF5LmhwcCINCg0KI2luY2x1ZGUgIk1lbnUuaHBwIg0KI2luY2x1ZGUgImNvcmUvbG9nZ2VyL0xvZ0hlbHBlci5ocHAiDQojaW5jbHVkZSAiY29yZS9iYWNrZW5kL0ZpYmVyUG9vbC5ocHAiDQojaW5jbHVkZSAiZ2FtZS9wb2ludGVycy9Qb2ludGVycy5ocHAiDQojaW5jbHVkZSAiY29yZS9mcm9udGVuZC93aWRnZXRzL2ltZ3VpX2NvbG9ycy5oIg0KDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJdm9pZCBDaGF0RGlzcGxheTo6U2hvd0ltcGwoc3RkOjpzdHJpbmcgc2VuZGVyLCBzdGQ6OnN0cmluZyBtZXNzYWdlLCBJbUNvbG9yIGNvbG9yKQ0KCXsNCgkJaWYgKHNlbmRlci5lbXB0eSgpIHx8IG1lc3NhZ2UuZW1wdHkoKSkNCgkJCXJldHVybjsNCg0KCQlNZXNzYWdlIG5vdGlmaWNhdGlvbnt9Ow0KCQlub3RpZmljYXRpb24ubV9TZW5kZXIgPSBzZW5kZXI7DQoJCW5vdGlmaWNhdGlvbi5tX01lc3NhZ2UgPSBtZXNzYWdlOw0KCQlub3RpZmljYXRpb24ubV9Db2xvciA9IGNvbG9yOw0KDQoJCXN0YXRpYyBjb25zdCBib29sIGlzQmlnU2NyZWVuID0gKlBvaW50ZXJzLlNjcmVlblJlc1ggPiAxNjAwICYmICpQb2ludGVycy5TY3JlZW5SZXNZID4gOTAwOw0KCQlzdGF0aWMgY29uc3QgaW50IG1heE1lc3NhZ2VzID0gaXNCaWdTY3JlZW4gPyAxNyA6IDc7DQoNCgkJc3RkOjpsb2NrX2d1YXJkPHN0ZDo6bXV0ZXg+IGxvY2sobV9NdXRleCk7DQoNCgkJaWYgKG1fTWVzc2FnZXMuc2l6ZSgpID49IG1heE1lc3NhZ2VzKQ0KCQl7DQoJCQltX01lc3NhZ2VzLmVyYXNlKG1fTWVzc2FnZXMuYmVnaW4oKSk7DQoJCX0NCg0KCQltX01lc3NhZ2VzLnB1c2hfYmFjayhub3RpZmljYXRpb24pOw0KCQlNYXJrQWNjZXNzZWQoKTsNCgl9DQoNCgl2b2lkIENoYXREaXNwbGF5OjpEcmF3SW1wbCgpDQoJew0KCQlzdGQ6OmxvY2tfZ3VhcmQ8c3RkOjptdXRleD4gbG9jayhtX011dGV4KTsNCgkJaW50IHBvc2l0aW9uID0gMDsNCg0KCQlzdGF0aWMgY29uc3QgZmxvYXQgeV9wb3MgPSBwb3NpdGlvbiAqIDEwMCArIDIwMDsNCgkJc3RhdGljIGNvbnN0IGZsb2F0IHhfcG9zID0gKlBvaW50ZXJzLlNjcmVlblJlc1ggLSA0NzA7DQoNCgkJaWYgKG1fTWVzc2FnZXMuc2l6ZSgpICYmIG1fT3BhY2l0eSA+PSAwLjAxMWYpDQoJCXsNCgkJCUltR3VpOjpTZXROZXh0V2luZG93U2l6ZShJbVZlYzIoKlBvaW50ZXJzLlNjcmVlblJlc1ggLSB4X3BvcyAtIDEwLCAqUG9pbnRlcnMuU2NyZWVuUmVzWSAtIHlfcG9zKSwgSW1HdWlDb25kX0Fsd2F5cyk7DQoJCQlJbUd1aTo6U2V0TmV4dFdpbmRvd1BvcyhJbVZlYzIoeF9wb3MsIHlfcG9zKSwgSW1HdWlDb25kX0Fsd2F5cyk7DQoNCgkJCWlmIChJbUd1aTo6QmVnaW4oIiMjY2hhdHdpbiIsIG51bGxwdHIsIEltR3VpV2luZG93RmxhZ3NfTm9UaXRsZUJhciB8IEltR3VpV2luZG93RmxhZ3NfTm9SZXNpemUgfCBJbUd1aVdpbmRvd0ZsYWdzX05vTW92ZSB8IEltR3VpV2luZG93RmxhZ3NfTm9Db2xsYXBzZSB8IEltR3VpV2luZG93RmxhZ3NfTm9TYXZlZFNldHRpbmdzIHwgSW1HdWlXaW5kb3dGbGFnc19Ob1Njcm9sbGJhciB8IEltR3VpV2luZG93RmxhZ3NfTm9TY3JvbGxXaXRoTW91c2UgfCBJbUd1aVdpbmRvd0ZsYWdzX05vQmFja2dyb3VuZCB8IEltR3VpV2luZG93RmxhZ3NfTm9JbnB1dHMpKQ0KCQkJew0KCQkJCUltR3VpOjpQdXNoU3R5bGVDb2xvcihJbUd1aUNvbF9Cb3JkZXIsIEltVmVjNCgwLjBmLCAwLjBmLCAwLjBmLCAwLjBmKSk7DQoJCQkJSW1HdWk6OlB1c2hGb250KE1lbnU6OkZvbnQ6OmdfQ2hhdEZvbnQpOw0KDQoJCQkJZm9yIChhdXRvJiBtZXNzYWdlIDogbV9NZXNzYWdlcykNCgkJCQl7DQoJCQkJCWF1dG8gY29sb3IgPSBtZXNzYWdlLm1fQ29sb3I7DQoJCQkJCWNvbG9yLlZhbHVlLncgPSBtX09wYWNpdHk7DQoJCQkJCUltR3VpOjpQdXNoU3R5bGVDb2xvcihJbUd1aUNvbF9UZXh0LCBjb2xvci5WYWx1ZSk7DQoJCQkJCUltR3VpOjpUZXh0V3JhcHBlZCgiJXM6IiwgbWVzc2FnZS5tX1NlbmRlci5kYXRhKCkpOw0KCQkJCQlJbUd1aTo6UG9wU3R5bGVDb2xvcigpOw0KCQkJCQlJbUd1aTo6U2FtZUxpbmUoKTsNCgkJCQkJSW1HdWk6OlB1c2hTdHlsZUNvbG9yKEltR3VpQ29sX1RleHQsIEltVmVjNCgxLjBmLCAxLjBmLCAxLjBmLCBtX09wYWNpdHkpKTsNCgkJCQkJSW1HdWk6OlRleHRXcmFwcGVkKCIlcyIsIG1lc3NhZ2UubV9NZXNzYWdlLmRhdGEoKSk7DQoJCQkJCUltR3VpOjpQb3BTdHlsZUNvbG9yKCk7DQoJCQkJfQ0KDQoJCQkJSW1HdWk6OlBvcEZvbnQoKTsNCgkJCQlJbUd1aTo6UG9wU3R5bGVDb2xvcigpOw0KCQkJfQ0KDQoJCQlJbUd1aTo6RW5kKCk7DQoJCX0NCg0KCQkvLyBUT0RPOiB1bmxpbmsgZmFkZSBzcGVlZCB3aXRoIEZQUw0KCQlpZiAoc3RkOjpjaHJvbm86OnN5c3RlbV9jbG9jazo6bm93KCkgLSBtX0xhc3RBY2Nlc3NUaW1lID4gMTVzICYmIG1fT3BhY2l0eSAhPSAwLjBmKQ0KCQl7DQoJCQltX09wYWNpdHkgLT0gMC4wMWY7DQoJCQlpZiAobV9PcGFjaXR5IDw9IDAuMDExZikNCgkJCQltX09wYWNpdHkgPSAwLjBmOw0KCQl9DQoJfQ0KDQoJdm9pZCBDaGF0RGlzcGxheTo6Q2xlYXJJbXBsKCkNCgl7DQoJCW1fTWVzc2FnZXMuY2xlYXIoKTsNCgl9DQoNCgl2b2lkIENoYXREaXNwbGF5OjpNYXJrQWNjZXNzZWRJbXBsKCkNCgl7DQoJCW1fT3BhY2l0eSA9IDEuMGY7DQoJCW1fTGFzdEFjY2Vzc1RpbWUgPSBzdGQ6OmNocm9ubzo6c3lzdGVtX2Nsb2NrOjpub3coKTsNCgl9DQp9
+#include "ChatDisplay.hpp"
+
+#include "Menu.hpp"
+#include "core/logger/LogHelper.hpp"
+#include "core/backend/FiberPool.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "core/frontend/widgets/imgui_colors.h"
+
+
+namespace YimMenu
+{
+	void ChatDisplay::ShowImpl(std::string sender, std::string message, ImColor color)
+	{
+		if (sender.empty() || message.empty())
+			return;
+
+		Message notification{};
+		notification.m_Sender = sender;
+		notification.m_Message = message;
+		notification.m_Color = color;
+
+		static const bool isBigScreen = *Pointers.ScreenResX > 1600 && *Pointers.ScreenResY > 900;
+		static const int maxMessages = isBigScreen ? 17 : 7;
+
+		std::lock_guard<std::mutex> lock(m_Mutex);
+
+		if (m_Messages.size() >= maxMessages)
+		{
+			m_Messages.erase(m_Messages.begin());
+		}
+
+		m_Messages.push_back(notification);
+		MarkAccessed();
+	}
+
+	void ChatDisplay::DrawImpl()
+	{
+		std::lock_guard<std::mutex> lock(m_Mutex);
+		int position = 0;
+
+		static const float y_pos = position * 100 + 200;
+		static const float x_pos = *Pointers.ScreenResX - 470;
+
+		if (m_Messages.size() && m_Opacity >= 0.011f)
+		{
+			ImGui::SetNextWindowSize(ImVec2(*Pointers.ScreenResX - x_pos - 10, *Pointers.ScreenResY - y_pos), ImGuiCond_Always);
+			ImGui::SetNextWindowPos(ImVec2(x_pos, y_pos), ImGuiCond_Always);
+
+			if (ImGui::Begin("##chatwin", nullptr, ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_NoResize | ImGuiWindowFlags_NoMove | ImGuiWindowFlags_NoCollapse | ImGuiWindowFlags_NoSavedSettings | ImGuiWindowFlags_NoScrollbar | ImGuiWindowFlags_NoScrollWithMouse | ImGuiWindowFlags_NoBackground | ImGuiWindowFlags_NoInputs))
+			{
+				ImGui::PushStyleColor(ImGuiCol_Border, ImVec4(0.0f, 0.0f, 0.0f, 0.0f));
+				ImGui::PushFont(Menu::Font::g_ChatFont);
+
+				for (auto& message : m_Messages)
+				{
+					auto color = message.m_Color;
+					color.Value.w = m_Opacity;
+					ImGui::PushStyleColor(ImGuiCol_Text, color.Value);
+					ImGui::TextWrapped("%s:", message.m_Sender.data());
+					ImGui::PopStyleColor();
+					ImGui::SameLine();
+					ImGui::PushStyleColor(ImGuiCol_Text, ImVec4(1.0f, 1.0f, 1.0f, m_Opacity));
+					ImGui::TextWrapped("%s", message.m_Message.data());
+					ImGui::PopStyleColor();
+				}
+
+				ImGui::PopFont();
+				ImGui::PopStyleColor();
+			}
+
+			ImGui::End();
+		}
+
+		// TODO: unlink fade speed with FPS
+		if (std::chrono::system_clock::now() - m_LastAccessTime > 15s && m_Opacity != 0.0f)
+		{
+			m_Opacity -= 0.01f;
+			if (m_Opacity <= 0.011f)
+				m_Opacity = 0.0f;
+		}
+	}
+
+	void ChatDisplay::ClearImpl()
+	{
+		m_Messages.clear();
+	}
+
+	void ChatDisplay::MarkAccessedImpl()
+	{
+		m_Opacity = 1.0f;
+		m_LastAccessTime = std::chrono::system_clock::now();
+	}
+}

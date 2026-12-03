@@ -1,1 +1,20 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvc2NyaXB0L3R5cGVzLmhwcCINCg0KbmFtZXNwYWNlIHJhZ2UNCnsNCgljbGFzcyBzY3JUaHJlYWQ7DQp9DQoNCnN0cnVjdCBCaWtlVGltZVRyaWFsRGF0YQ0Kew0KCVNDUl9JTlQgU3RhdHVzOyAvLyAwDQoJU0NSX0FSUkFZPHVpbnQ2NF90LCAxPiBGbGFnczsgLy8gMQ0KCVNDUl9JTlQgTG9jYXRpb247IC8vIDMNCglTQ1JfSU5UIFVOS180OyAvLyA0DQoJU0NSX0lOVCBCbGlwSW5kZXg7IC8vIDUNCglCTElQX0lOREVYIENoZWNrcG9pbnRJbmRleDsgLy8gNg0KDQoJc3RhdGljIEJpa2VUaW1lVHJpYWxEYXRhKiBHZXQocmFnZTo6c2NyVGhyZWFkKiB0aHJlYWQpOw0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKEJpa2VUaW1lVHJpYWxEYXRhKSA9PSA3ICogOCk7
+#pragma once
+#include "types/script/types.hpp"
+
+namespace rage
+{
+	class scrThread;
+}
+
+struct BikeTimeTrialData
+{
+	SCR_INT Status; // 0
+	SCR_ARRAY<uint64_t, 1> Flags; // 1
+	SCR_INT Location; // 3
+	SCR_INT UNK_4; // 4
+	SCR_INT BlipIndex; // 5
+	BLIP_INDEX CheckpointIndex; // 6
+
+	static BikeTimeTrialData* Get(rage::scrThread* thread);
+};
+static_assert(sizeof(BikeTimeTrialData) == 7 * 8);

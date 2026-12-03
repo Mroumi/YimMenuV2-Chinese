@@ -1,1 +1,34 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiZ2FtZS9ndGEvU2NyaXB0RGF0YS5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgU2NyaXB0UG9pbnRlcg0KCXsNCgkJY29uc3Qgc3RkOjpzdHJpbmcgbV9OYW1lOw0KCQlTaW1wbGVQYXR0ZXJuIG1fUGF0dGVybjsNCgkJc3RkOjppbnQzMl90IG1fT2Zmc2V0Ow0KCQlib29sIG1fUmlwOw0KCQlzdGQ6OnVpbnQzMl90IG1fQWRkcmVzczsNCg0KCXB1YmxpYzoNCgkJU2NyaXB0UG9pbnRlcihjb25zdCBzdGQ6OnN0cmluZyYgbmFtZSwgY29uc3QgU2ltcGxlUGF0dGVybiYgcGF0dGVybiwgc3RkOjppbnQzMl90IG9mZnNldCA9IDAsIGJvb2wgcmlwID0gZmFsc2UsIHN0ZDo6dWludDMyX3QgYWRkcmVzcyA9IDApOw0KDQoJCVNjcmlwdFBvaW50ZXIgQWRkKHN0ZDo6dWludDMyX3Qgb2Zmc2V0KTsNCgkJU2NyaXB0UG9pbnRlciBTdWIoc3RkOjp1aW50MzJfdCBvZmZzZXQpOw0KCQlTY3JpcHRQb2ludGVyIFJpcCgpOw0KCQlTY3JpcHRQb2ludGVyIFNjYW4ocmFnZTo6c2NyUHJvZ3JhbSogcHJvZ3JhbSk7DQoJCVNjcmlwdFBvaW50ZXIgU2NhbihTY3JpcHREYXRhKiBkYXRhKTsgLy8gRm9yIHNjcmlwdCBwYXRjaGVzDQoNCgkJdGVtcGxhdGU8dHlwZW5hbWUgVD4NCgkJVCBBcygpDQoJCXsNCgkJCXJldHVybiAoVCltX0FkZHJlc3M7DQoJCX0NCg0KCQlzdGQ6OnN0cmluZyBHZXROYW1lKCkgY29uc3QNCgkJew0KCQkJcmV0dXJuIG1fTmFtZTsNCgkJfQ0KCX07DQp9
+#pragma once
+#include "game/gta/ScriptData.hpp"
+
+namespace YimMenu
+{
+	class ScriptPointer
+	{
+		const std::string m_Name;
+		SimplePattern m_Pattern;
+		std::int32_t m_Offset;
+		bool m_Rip;
+		std::uint32_t m_Address;
+
+	public:
+		ScriptPointer(const std::string& name, const SimplePattern& pattern, std::int32_t offset = 0, bool rip = false, std::uint32_t address = 0);
+
+		ScriptPointer Add(std::uint32_t offset);
+		ScriptPointer Sub(std::uint32_t offset);
+		ScriptPointer Rip();
+		ScriptPointer Scan(rage::scrProgram* program);
+		ScriptPointer Scan(ScriptData* data); // For script patches
+
+		template<typename T>
+		T As()
+		{
+			return (T)m_Address;
+		}
+
+		std::string GetName() const
+		{
+			return m_Name;
+		}
+	};
+}

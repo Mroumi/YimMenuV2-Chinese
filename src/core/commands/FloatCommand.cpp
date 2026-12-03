@@ -1,1 +1,51 @@
-I2luY2x1ZGUgIkZsb2F0Q29tbWFuZC5ocHAiDQojaW5jbHVkZSAiY29yZS9iYWNrZW5kL0ZpYmVyUG9vbC5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJdm9pZCBGbG9hdENvbW1hbmQ6Ok9uQ2FsbCgpDQoJew0KCX0NCg0KCXZvaWQgRmxvYXRDb21tYW5kOjpTYXZlU3RhdGUobmxvaG1hbm46Ompzb24mIHZhbHVlKQ0KCXsNCgkJdmFsdWUgPSBtX1N0YXRlOw0KCX0NCg0KCXZvaWQgRmxvYXRDb21tYW5kOjpMb2FkU3RhdGUobmxvaG1hbm46Ompzb24mIHZhbHVlKQ0KCXsNCgkJbV9TdGF0ZSA9IHZhbHVlOw0KCX0NCg0KCUZsb2F0Q29tbWFuZDo6RmxvYXRDb21tYW5kKHN0ZDo6c3RyaW5nIG5hbWUsIHN0ZDo6c3RyaW5nIGxhYmVsLCBzdGQ6OnN0cmluZyBkZXNjcmlwdGlvbiwgc3RkOjpvcHRpb25hbDxmbG9hdD4gbWluLCBzdGQ6Om9wdGlvbmFsPGZsb2F0PiBtYXgsIGZsb2F0IGRlZl92YWwpIDoNCgkgICAgQ29tbWFuZChuYW1lLCBsYWJlbCwgZGVzY3JpcHRpb24sIDApLA0KCSAgICBtX01pbihtaW4pLA0KCSAgICBtX01heChtYXgpLA0KCSAgICBtX1N0YXRlKGRlZl92YWwpDQoJew0KCX0NCg0KCWZsb2F0IEZsb2F0Q29tbWFuZDo6R2V0U3RhdGUoKQ0KCXsNCgkJcmV0dXJuIG1fU3RhdGU7DQoJfQ0KDQoJdm9pZCBGbG9hdENvbW1hbmQ6OlNldFN0YXRlKGZsb2F0IHN0YXRlKQ0KCXsNCgkJRmliZXJQb29sOjpQdXNoKFt0aGlzXSB7DQoJCQlPbkNoYW5nZSgpOw0KCQl9KTsNCgkJbV9TdGF0ZSA9IHN0YXRlOw0KCQlNYXJrRGlydHkoKTsNCgl9DQoNCglzdGQ6Om9wdGlvbmFsPGZsb2F0PiBGbG9hdENvbW1hbmQ6OkdldE1pbmltdW0oKQ0KCXsNCgkJcmV0dXJuIG1fTWluOw0KCX0NCg0KCXN0ZDo6b3B0aW9uYWw8ZmxvYXQ+IEZsb2F0Q29tbWFuZDo6R2V0TWF4aW11bSgpDQoJew0KCQlyZXR1cm4gbV9NYXg7DQoJfQ0KfQ==
+#include "FloatCommand.hpp"
+#include "core/backend/FiberPool.hpp"
+
+namespace YimMenu
+{
+	void FloatCommand::OnCall()
+	{
+	}
+
+	void FloatCommand::SaveState(nlohmann::json& value)
+	{
+		value = m_State;
+	}
+
+	void FloatCommand::LoadState(nlohmann::json& value)
+	{
+		m_State = value;
+	}
+
+	FloatCommand::FloatCommand(std::string name, std::string label, std::string description, std::optional<float> min, std::optional<float> max, float def_val) :
+	    Command(name, label, description, 0),
+	    m_Min(min),
+	    m_Max(max),
+	    m_State(def_val)
+	{
+	}
+
+	float FloatCommand::GetState()
+	{
+		return m_State;
+	}
+
+	void FloatCommand::SetState(float state)
+	{
+		FiberPool::Push([this] {
+			OnChange();
+		});
+		m_State = state;
+		MarkDirty();
+	}
+
+	std::optional<float> FloatCommand::GetMinimum()
+	{
+		return m_Min;
+	}
+
+	std::optional<float> FloatCommand::GetMaximum()
+	{
+		return m_Max;
+	}
+}

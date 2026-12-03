@@ -1,1 +1,34 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiQ2F0ZWdvcnkuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCWNsYXNzIFN1Ym1lbnUNCgl7DQoJcHVibGljOg0KCQljb25zdGV4cHIgU3VibWVudShzdGQ6OnN0cmluZyBuYW1lLCBzdGQ6OnN0cmluZyBpY29uID0gIiIpIDoNCgkJICAgIG1fTmFtZShuYW1lKSwNCgkJICAgIG1fSWNvbihpY29uKQ0KCQl7DQoJCX0NCg0KCQlzdGQ6OnNoYXJlZF9wdHI8Q2F0ZWdvcnk+IEdldEFjdGl2ZUNhdGVnb3J5KCkgY29uc3QNCgkJew0KCQkJcmV0dXJuIG1fQWN0aXZlQ2F0ZWdvcnk7DQoJCX0NCg0KCQl2b2lkIEFkZENhdGVnb3J5KHN0ZDo6c2hhcmVkX3B0cjxDYXRlZ29yeT4mJiBjYXRlZ29yeSk7DQoJCXZvaWQgUmVtb3ZlQ2F0ZWdvcnkoY29uc3Qgc3RkOjpzaGFyZWRfcHRyPENhdGVnb3J5PiYgY2F0ZWdvcnkpOw0KCQl2b2lkIERyYXdDYXRlZ29yeVNlbGVjdG9ycygpOw0KCQl2b2lkIFNldEFjdGl2ZUNhdGVnb3J5KGNvbnN0IHN0ZDo6c2hhcmVkX3B0cjxDYXRlZ29yeT4gY2F0ZWdvcnkpOw0KCQl2b2lkIERyYXcoKTsNCg0KCXByaXZhdGU6DQoJCXN0ZDo6c2hhcmVkX3B0cjxDYXRlZ29yeT4gbV9BY3RpdmVDYXRlZ29yeTsNCg0KCXB1YmxpYzoNCgkJc3RkOjp2ZWN0b3I8c3RkOjpzaGFyZWRfcHRyPENhdGVnb3J5Pj4gbV9DYXRlZ29yaWVzOw0KCQlzdGQ6OnN0cmluZyBtX05hbWU7DQoJCXN0ZDo6c3RyaW5nIG1fSWNvbjsgLy8gY3VycmVudGx5IHVudXNlZA0KCX07DQp9
+#pragma once
+#include "Category.hpp"
+
+namespace YimMenu
+{
+	class Submenu
+	{
+	public:
+		constexpr Submenu(std::string name, std::string icon = "") :
+		    m_Name(name),
+		    m_Icon(icon)
+		{
+		}
+
+		std::shared_ptr<Category> GetActiveCategory() const
+		{
+			return m_ActiveCategory;
+		}
+
+		void AddCategory(std::shared_ptr<Category>&& category);
+		void RemoveCategory(const std::shared_ptr<Category>& category);
+		void DrawCategorySelectors();
+		void SetActiveCategory(const std::shared_ptr<Category> category);
+		void Draw();
+
+	private:
+		std::shared_ptr<Category> m_ActiveCategory;
+
+	public:
+		std::vector<std::shared_ptr<Category>> m_Categories;
+		std::string m_Name;
+		std::string m_Icon; // currently unused
+	};
+}

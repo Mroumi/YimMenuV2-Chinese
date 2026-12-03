@@ -1,1 +1,38 @@
-I2luY2x1ZGUgIkxhdGVudEZ1bmN0aW9uLmhwcCINCg0KbmFtZXNwYWNlIFlpbU1lbnU6Okx1YQ0Kew0KCXN0YXRpYyB2b2lkIExhdGVudEZpYmVyKExQVk9JRCBwYXJhbWV0ZXIpDQoJew0KCQlhdXRvIGNhbGxiYWNrID0gcmVpbnRlcnByZXRfY2FzdDxMdWFTY3JpcHQ6OlNjcmlwdENhbGxiYWNrKj4ocGFyYW1ldGVyKTsNCgkJY2FsbGJhY2stPm1fTGFzdFJldHVyblZhbHVlID0gY2FsbGJhY2stPm1fTGF0ZW50VGFyZ2V0KGNhbGxiYWNrLT5tX0Nvcm9TdGF0ZSk7DQoJCVN3aXRjaFRvRmliZXIoY2FsbGJhY2stPm1fUGFyZW50RmliZXIpOw0KCX0NCg0KCWludCBMYXRlbnRGdW5jdGlvbkludGVybmFsKGx1YV9TdGF0ZSogc3RhdGUsIGx1YV9DRnVuY3Rpb24gZnVuYykNCgl7DQoJCWF1dG8mIHNjcmlwdCA9IEx1YVNjcmlwdDo6R2V0U2NyaXB0KHN0YXRlKTsNCgkJYXV0byBjYWxsYmFjayA9IHNjcmlwdC5HZXRSdW5uaW5nQ2FsbGJhY2soKTsNCg0KCQlpZiAoIXNjcmlwdC5Jc0luc2lkZVNjcmlwdENhbGxiYWNrKHN0YXRlKSkNCgkJCWx1YUxfZXJyb3Ioc3RhdGUsICJBdHRlbXB0ZWQgdG8gY2FsbCBhIGxhdGVudCBmdW5jdGlvbiBvdXRzaWRlIGEgc2NyaXB0IGNhbGxiYWNrIik7DQoNCgkJLy8gZGVzdHJveSByZW1uYW50cyBmcm9tIGEgcHJldmlvdXMgbGF0ZW50IGZ1bmN0aW9uIGNhbGwNCgkJaWYgKGNhbGxiYWNrLT5tX0ZpYmVyKQ0KCQl7DQoJCQlEZWxldGVGaWJlcihjYWxsYmFjay0+bV9GaWJlcik7DQoJCQljYWxsYmFjay0+bV9GaWJlciA9IG51bGxwdHI7DQoJCX0NCg0KCQljYWxsYmFjay0+bV9GaWJlciA9IENyZWF0ZUZpYmVyKDAsICZMYXRlbnRGaWJlciwgY2FsbGJhY2spOyAvLyBUT0RPOiBtYXliZSBjcmVhdGUgYSBsYXRlbnQgZnVuY3Rpb24gZmliZXIgcG9vbD8NCgkJY2FsbGJhY2stPm1fUGFyZW50RmliZXIgPSBHZXRDdXJyZW50RmliZXIoKTsgLy8gdGhlIHNjcmlwdGluZyBzeXN0ZW0gaGFzIGFscmVhZHkgdHVybmVkIHRoZSBtYWluIHRocmVhZCBpbnRvIGEgZmliZXINCgkJY2FsbGJhY2stPm1fTGF0ZW50VGFyZ2V0ID0gZnVuYzsNCgkJY2FsbGJhY2stPm1fQ29yb1N0YXRlID0gc3RhdGU7DQoJCWNhbGxiYWNrLT5tX0xhc3RSZXR1cm5WYWx1ZSA9IC0xOw0KDQoJCVN3aXRjaFRvRmliZXIoY2FsbGJhY2stPm1fRmliZXIpOyAvLyBzd2l0Y2ggdG8gdGhlIG5ldyBmaWJlcg0KCQkvLyB3ZSdsbCBiZSBiYWNrIGV2ZW50dWFsbHkNCg0KCQlyZXR1cm4gc2NyaXB0LkdldFJ1bm5pbmdDYWxsYmFjaygpLT5tX0xhc3RSZXR1cm5WYWx1ZTsNCgl9DQp9DQo=
+#include "LatentFunction.hpp"
+
+namespace YimMenu::Lua
+{
+	static void LatentFiber(LPVOID parameter)
+	{
+		auto callback = reinterpret_cast<LuaScript::ScriptCallback*>(parameter);
+		callback->m_LastReturnValue = callback->m_LatentTarget(callback->m_CoroState);
+		SwitchToFiber(callback->m_ParentFiber);
+	}
+
+	int LatentFunctionInternal(lua_State* state, lua_CFunction func)
+	{
+		auto& script = LuaScript::GetScript(state);
+		auto callback = script.GetRunningCallback();
+
+		if (!script.IsInsideScriptCallback(state))
+			luaL_error(state, "Attempted to call a latent function outside a script callback");
+
+		// destroy remnants from a previous latent function call
+		if (callback->m_Fiber)
+		{
+			DeleteFiber(callback->m_Fiber);
+			callback->m_Fiber = nullptr;
+		}
+
+		callback->m_Fiber = CreateFiber(0, &LatentFiber, callback); // TODO: maybe create a latent function fiber pool?
+		callback->m_ParentFiber = GetCurrentFiber(); // the scripting system has already turned the main thread into a fiber
+		callback->m_LatentTarget = func;
+		callback->m_CoroState = state;
+		callback->m_LastReturnValue = -1;
+
+		SwitchToFiber(callback->m_Fiber); // switch to the new fiber
+		// we'll be back eventually
+
+		return script.GetRunningCallback()->m_LastReturnValue;
+	}
+}

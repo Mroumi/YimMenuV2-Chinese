@@ -1,1 +1,85 @@
-I2luY2x1ZGUgIkx1YUNvbmZpZy5ocHAiDQojaW5jbHVkZSAiY29yZS9maWxlbWdyL0ZpbGVNZ3IuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCUx1YUNvbmZpZzo6THVhQ29uZmlnKHN0ZDo6c3RyaW5nX3ZpZXcgc2NyaXB0X25hbWUpIDoNCgkgICAgbV9Db25maWdGaWxlKEZpbGVNZ3I6OkdldFByb2plY3RGaWxlKHN0ZDo6c3RyaW5nKCIuL3NjcmlwdHMvY29uZmlnLyIpICsgc2NyaXB0X25hbWUuZGF0YSgpICsgIi5qc29uIikpLA0KCSAgICBtX0RpcnR5KGZhbHNlKQ0KCXsNCgl9DQoNCgl2b2lkIEx1YUNvbmZpZzo6TG9hZCgpDQoJew0KCQlpZiAobV9Db25maWdGaWxlLkV4aXN0cygpKQ0KCQl7DQoJCQl0cnkNCgkJCXsNCgkJCQlzdGQ6Omlmc3RyZWFtIHN0cmVhbShtX0NvbmZpZ0ZpbGUuUGF0aCgpKTsNCg0KCQkJCW5sb2htYW5uOjpqc29uIGpzb247DQoJCQkJc3RyZWFtID4+IGpzb247DQoJCQkJc3RyZWFtLmNsb3NlKCk7DQoNCgkJCQlmb3IgKGF1dG8mIFtrZXksIHZhbHVlXSA6IGpzb25bIml0ZW1fc3RhdGVzIl0uaXRlbXMoKSkNCgkJCQl7DQoJCQkJCWF1dG8gYXNfdWludCA9IHN0ZDo6c3RvbChrZXkuY19zdHIoKSk7DQoJCQkJCW1fSXRlbVN0YXRlcy5lbXBsYWNlKGFzX3VpbnQsIHZhbHVlKTsNCgkJCQl9DQoJCQl9DQoJCQljYXRjaCAoY29uc3Qgc3RkOjpleGNlcHRpb24mIGUpDQoJCQl7DQoJCQkJTE9HRihGQVRBTCwgIkVycm9yIGxvYWRpbmcgY29uZmlnIGZpbGUge306IHt9IiwgbV9Db25maWdGaWxlLlBhdGgoKS5maWxlbmFtZSgpLnN0cmluZygpLCBlLndoYXQoKSk7DQoJCQkJc3RkOjpmaWxlc3lzdGVtOjpyZW1vdmUobV9Db25maWdGaWxlLlBhdGgoKSk7IC8vIFRPRE86IHRoaXMgaXMgcHJvYmFibHkgYSBiYWQgaWRlYQ0KCQkJfQ0KCQl9DQoJfQ0KDQoJdm9pZCBMdWFDb25maWc6OlVwZGF0ZSgpDQoJew0KCQlpZiAoIW1fRGlydHkpDQoJCQlyZXR1cm47DQoNCgkJdHJ5DQoJCXsNCgkJCXN0ZDo6bG9ja19ndWFyZCBsb2NrKG1fTXV0ZXgpOw0KDQoJCQlubG9obWFubjo6anNvbiBqc29uOw0KDQoJCQlqc29uWyJpdGVtX3N0YXRlcyJdID0gbmxvaG1hbm46Ompzb246Om9iamVjdCgpOw0KDQoJCQlmb3IgKGF1dG8mIFtrZXksIHZhbHVlXSA6IG1fSXRlbVN0YXRlcykNCgkJCXsNCgkJCQlqc29uW3N0ZDo6dG9fc3RyaW5nKGtleSldID0gdmFsdWU7DQoJCQl9DQoNCgkJCXN0ZDo6b2ZzdHJlYW0gc3RyZWFtKG1fQ29uZmlnRmlsZS5QYXRoKCkpOw0KCQkJc3RyZWFtIDw8IGpzb247DQoJCQlzdHJlYW0uY2xvc2UoKTsNCgkJfQ0KCQljYXRjaCAoY29uc3Qgc3RkOjpleGNlcHRpb24mIGUpDQoJCXsNCgkJCUxPR0YoRkFUQUwsICJFcnJvciBzYXZpbmcgY29uZmlnIGZpbGUge306IHt9IiwgbV9Db25maWdGaWxlLlBhdGgoKS5maWxlbmFtZSgpLnN0cmluZygpLCBlLndoYXQoKSk7DQoJCX0NCgl9DQoNCglzdGQ6Om9wdGlvbmFsPG5sb2htYW5uOjpqc29uPiBMdWFDb25maWc6OkdldEl0ZW1TdGF0ZShzdGQ6OnVpbnQzMl90IGhhc2gpDQoJew0KCQkvLyBubyBuZWVkIHRvIGxvY2sgd2hlbiB3ZSdyZSBqdXN0IHJlYWRpbmcgZnJvbSB0aGUgYXJyYXkNCg0KCQlpZiAoYXV0byBpdCA9IG1fSXRlbVN0YXRlcy5maW5kKGhhc2gpOyBpdCAhPSBtX0l0ZW1TdGF0ZXMuZW5kKCkpDQoJCQlyZXR1cm4gaXQtPnNlY29uZDsNCgkJZWxzZQ0KCQkJcmV0dXJuIHN0ZDo6bnVsbG9wdDsNCgl9DQoNCgl2b2lkIEx1YUNvbmZpZzo6U2V0SXRlbVN0YXRlKHN0ZDo6dWludDMyX3QgaGFzaCwgbmxvaG1hbm46Ompzb24gdmFsdWUpDQoJew0KCQlzdGQ6OmxvY2tfZ3VhcmQgbG9jayhtX011dGV4KTsNCg0KCQlpZiAoYXV0byBpdCA9IG1fSXRlbVN0YXRlcy5maW5kKGhhc2gpOyBpdCAhPSBtX0l0ZW1TdGF0ZXMuZW5kKCkpDQoJCQlpdC0+c2Vjb25kID0gdmFsdWU7DQoJCWVsc2UNCgkJCW1fSXRlbVN0YXRlcy5lbXBsYWNlKGhhc2gsIHZhbHVlKTsNCgl9DQp9
+#include "LuaConfig.hpp"
+#include "core/filemgr/FileMgr.hpp"
+
+namespace YimMenu
+{
+	LuaConfig::LuaConfig(std::string_view script_name) :
+	    m_ConfigFile(FileMgr::GetProjectFile(std::string("./scripts/config/") + script_name.data() + ".json")),
+	    m_Dirty(false)
+	{
+	}
+
+	void LuaConfig::Load()
+	{
+		if (m_ConfigFile.Exists())
+		{
+			try
+			{
+				std::ifstream stream(m_ConfigFile.Path());
+
+				nlohmann::json json;
+				stream >> json;
+				stream.close();
+
+				for (auto& [key, value] : json["item_states"].items())
+				{
+					auto as_uint = std::stol(key.c_str());
+					m_ItemStates.emplace(as_uint, value);
+				}
+			}
+			catch (const std::exception& e)
+			{
+				LOGF(FATAL, "Error loading config file {}: {}", m_ConfigFile.Path().filename().string(), e.what());
+				std::filesystem::remove(m_ConfigFile.Path()); // TODO: this is probably a bad idea
+			}
+		}
+	}
+
+	void LuaConfig::Update()
+	{
+		if (!m_Dirty)
+			return;
+
+		try
+		{
+			std::lock_guard lock(m_Mutex);
+
+			nlohmann::json json;
+
+			json["item_states"] = nlohmann::json::object();
+
+			for (auto& [key, value] : m_ItemStates)
+			{
+				json[std::to_string(key)] = value;
+			}
+
+			std::ofstream stream(m_ConfigFile.Path());
+			stream << json;
+			stream.close();
+		}
+		catch (const std::exception& e)
+		{
+			LOGF(FATAL, "Error saving config file {}: {}", m_ConfigFile.Path().filename().string(), e.what());
+		}
+	}
+
+	std::optional<nlohmann::json> LuaConfig::GetItemState(std::uint32_t hash)
+	{
+		// no need to lock when we're just reading from the array
+
+		if (auto it = m_ItemStates.find(hash); it != m_ItemStates.end())
+			return it->second;
+		else
+			return std::nullopt;
+	}
+
+	void LuaConfig::SetItemState(std::uint32_t hash, nlohmann::json value)
+	{
+		std::lock_guard lock(m_Mutex);
+
+		if (auto it = m_ItemStates.find(hash); it != m_ItemStates.end())
+			it->second = value;
+		else
+			m_ItemStates.emplace(hash, value);
+	}
+}

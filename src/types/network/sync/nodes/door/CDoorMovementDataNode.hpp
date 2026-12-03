@@ -1,1 +1,15 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlICJ0eXBlcy9yYWdlL3ZlY3Rvci5ocHAiDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCmNsYXNzIENEb29yTW92ZW1lbnREYXRhTm9kZSA6IENTeW5jRGF0YU5vZGVGcmVxdWVudA0Kew0KcHVibGljOg0KCWJvb2wgbV9Jc01hbnVhbERvb3I7IC8vIDB4QzANCglmbG9hdCBtX09wZW5SYXRpbzsgICAvLyAweEM0DQoJYm9vbCBtX09wZW5pbmc7ICAgICAgLy8gMHhDOA0KCWJvb2wgbV9GdWxseU9wZW47ICAgIC8vIDB4QzkNCglib29sIG1fQ2xvc2VkOyAgICAgICAvLyAweENBDQp9Ow0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ0Rvb3JNb3ZlbWVudERhdGFOb2RlKSA9PSAweEQwKTs=
+#pragma once
+#include <cstdint>
+#include "types/rage/vector.hpp"
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CDoorMovementDataNode : CSyncDataNodeFrequent
+{
+public:
+	bool m_IsManualDoor; // 0xC0
+	float m_OpenRatio;   // 0xC4
+	bool m_Opening;      // 0xC8
+	bool m_FullyOpen;    // 0xC9
+	bool m_Closed;       // 0xCA
+};
+static_assert(sizeof(CDoorMovementDataNode) == 0xD0);

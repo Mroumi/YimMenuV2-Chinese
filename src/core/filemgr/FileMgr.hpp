@@ -1,1 +1,51 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8ZmlsZXN5c3RlbT4NCiNpbmNsdWRlICJGaWxlLmhwcCINCiNpbmNsdWRlICJGb2xkZXIuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCWNsYXNzIEZpbGVNZ3IgZmluYWwNCgl7DQoJcHJpdmF0ZToNCgkJRmlsZU1ncigpID0gZGVmYXVsdDsNCg0KCXB1YmxpYzoNCgkJfkZpbGVNZ3IoKSA9IGRlZmF1bHQ7DQoNCgkJRmlsZU1ncihjb25zdCBGaWxlTWdyJikgPSBkZWxldGU7DQoJCUZpbGVNZ3IoRmlsZU1nciYmKSBub2V4Y2VwdCA9IGRlbGV0ZTsNCgkJRmlsZU1nciYgb3BlcmF0b3I9KGNvbnN0IEZpbGVNZ3ImKSA9IGRlbGV0ZTsNCgkJRmlsZU1nciYgb3BlcmF0b3I9KEZpbGVNZ3ImJikgbm9leGNlcHQgPSBkZWxldGU7DQoNCgkJc3RhdGljIHZvaWQgSW5pdChjb25zdCBzdGQ6OmZpbGVzeXN0ZW06OnBhdGgmIHJvb3RGb2xkZXIpOw0KDQoJCVtbbm9kaXNjYXJkXV0gc3RhdGljIEZpbGUgR2V0UHJvamVjdEZpbGUoY29uc3Qgc3RkOjpmaWxlc3lzdGVtOjpwYXRoJiBmaWxlKQ0KCQl7DQoJCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5HZXRQcm9qZWN0RmlsZUltcGwoZmlsZSk7DQoJCX0NCgkJW1tub2Rpc2NhcmRdXSBzdGF0aWMgRm9sZGVyIEdldFByb2plY3RGb2xkZXIoY29uc3Qgc3RkOjpmaWxlc3lzdGVtOjpwYXRoJiBmb2xkZXIpDQoJCXsNCgkJCXJldHVybiBHZXRJbnN0YW5jZSgpLkdldFByb2plY3RGb2xkZXJJbXBsKGZvbGRlcik7DQoJCX0NCg0KCQlzdGF0aWMgY29uc3Qgc3RkOjpmaWxlc3lzdGVtOjpwYXRoJiBDcmVhdGVGb2xkZXJJZk5vdEV4aXN0cyhjb25zdCBzdGQ6OmZpbGVzeXN0ZW06OnBhdGgmIGZvbGRlcik7DQoJCXN0YXRpYyBjb25zdCBzdGQ6OmZpbGVzeXN0ZW06OnBhdGgmIEVuc3VyZUZpbGVDYW5CZUNyZWF0ZWQoY29uc3Qgc3RkOjpmaWxlc3lzdGVtOjpwYXRoJiBmaWxlKTsNCg0KCXByaXZhdGU6DQoJCXZvaWQgSW5pdEltcGwoY29uc3Qgc3RkOjpmaWxlc3lzdGVtOjpwYXRoJiByb290Rm9sZGVyKTsNCg0KCQlGaWxlIEdldFByb2plY3RGaWxlSW1wbChjb25zdCBzdGQ6OmZpbGVzeXN0ZW06OnBhdGgmIGZpbGUpIGNvbnN0Ow0KCQlGb2xkZXIgR2V0UHJvamVjdEZvbGRlckltcGwoY29uc3Qgc3RkOjpmaWxlc3lzdGVtOjpwYXRoJiBmb2xkZXIpIGNvbnN0Ow0KDQoJCXN0YXRpYyBGaWxlTWdyJiBHZXRJbnN0YW5jZSgpDQoJCXsNCgkJCXN0YXRpYyBGaWxlTWdyIGl7fTsNCg0KCQkJcmV0dXJuIGk7DQoJCX0NCg0KCXByaXZhdGU6DQoJCXN0ZDo6ZmlsZXN5c3RlbTo6cGF0aCBtX1Jvb3RGb2xkZXI7DQoJfTsNCn0NCg==
+#pragma once
+#include <filesystem>
+#include "File.hpp"
+#include "Folder.hpp"
+
+namespace YimMenu
+{
+	class FileMgr final
+	{
+	private:
+		FileMgr() = default;
+
+	public:
+		~FileMgr() = default;
+
+		FileMgr(const FileMgr&) = delete;
+		FileMgr(FileMgr&&) noexcept = delete;
+		FileMgr& operator=(const FileMgr&) = delete;
+		FileMgr& operator=(FileMgr&&) noexcept = delete;
+
+		static void Init(const std::filesystem::path& rootFolder);
+
+		[[nodiscard]] static File GetProjectFile(const std::filesystem::path& file)
+		{
+			return GetInstance().GetProjectFileImpl(file);
+		}
+		[[nodiscard]] static Folder GetProjectFolder(const std::filesystem::path& folder)
+		{
+			return GetInstance().GetProjectFolderImpl(folder);
+		}
+
+		static const std::filesystem::path& CreateFolderIfNotExists(const std::filesystem::path& folder);
+		static const std::filesystem::path& EnsureFileCanBeCreated(const std::filesystem::path& file);
+
+	private:
+		void InitImpl(const std::filesystem::path& rootFolder);
+
+		File GetProjectFileImpl(const std::filesystem::path& file) const;
+		Folder GetProjectFolderImpl(const std::filesystem::path& folder) const;
+
+		static FileMgr& GetInstance()
+		{
+			static FileMgr i{};
+
+			return i;
+		}
+
+	private:
+		std::filesystem::path m_RootFolder;
+	};
+}

@@ -1,1 +1,24 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBJbmZpbml0ZVNwZWNpYWxBYmlsaXR5IDogcHVibGljIExvb3BlZENvbW1hbmQKCXsKCQl1c2luZyBMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCWlmICghU2VsZjo6R2V0UGVkKCkpCgkJCQlyZXR1cm47CgoJCQlhdXRvIGlkID0gU2VsZjo6R2V0UGxheWVyKCkuR2V0SWQoKTsKCgkJCWlmIChQTEFZRVI6OklTX1NQRUNJQUxfQUJJTElUWV9VTkxPQ0tFRChTZWxmOjpHZXRQZWQoKS5HZXRNb2RlbCgpKSAmJiAhUExBWUVSOjpJU19TUEVDSUFMX0FCSUxJVFlfTUVURVJfRlVMTChpZCwgMCkpCgkJCQlQTEFZRVI6OlNQRUNJQUxfQUJJTElUWV9DSEFSR0VfQUJTT0xVVEUoaWQsIDIwMCwgdHJ1ZSwgMCk7CgkJfQoJfTsKCglzdGF0aWMgSW5maW5pdGVTcGVjaWFsQWJpbGl0eSBfSW5maW5pdGVTcGVjaWFsQWJpbGl0eXsiaW5mc3BlY2lhbGFiaWxpdHkiLCAi5peg6ZmQ54m55q6K6IO95YqbIiwgIuehruS/neeJueauiuiDveWKm+adoeawuOi/nOS4jeS8muiAl+WwvSJ9Owp9
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Features
+{
+	class InfiniteSpecialAbility : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			if (!Self::GetPed())
+				return;
+
+			auto id = Self::GetPlayer().GetId();
+
+			if (PLAYER::IS_SPECIAL_ABILITY_UNLOCKED(Self::GetPed().GetModel()) && !PLAYER::IS_SPECIAL_ABILITY_METER_FULL(id, 0))
+				PLAYER::SPECIAL_ABILITY_CHARGE_ABSOLUTE(id, 200, true, 0);
+		}
+	};
+
+	static InfiniteSpecialAbility _InfiniteSpecialAbility{"infspecialability", "无限特殊能力", "确保特殊能力条永远不会耗尽"};
+}

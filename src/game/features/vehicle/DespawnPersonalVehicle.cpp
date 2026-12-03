@@ -1,1 +1,21 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvUGVyc29uYWxWZWhpY2xlcy5ocHAiCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51CnsKCWNsYXNzIERlc3Bhd25QZXJzb25hbFZlaGljbGUgOiBwdWJsaWMgQ29tbWFuZAoJewoJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCXsKCQkJaWYgKCEqUG9pbnRlcnMuSXNTZXNzaW9uU3RhcnRlZCkKCQkJCXJldHVybjsKCgkJCVBlcnNvbmFsVmVoaWNsZXM6OkdldEN1cnJlbnQoKS0+RGVzcGF3bigpOwoJCX0KCX07CgoJc3RhdGljIERlc3Bhd25QZXJzb25hbFZlaGljbGUgX0Rlc3Bhd25QZXJzb25hbFZlaGljbGV7ImRlc3Bhd25wdiIsICLmlLblm57kuKrkurrovb3lhbciLCAi5bCG5b2T5YmN5Liq5Lq66L295YW36YCB5Zue5LuT5bqT44CCIn07Cn0=
+﻿#include "core/commands/Command.hpp"
+#include "game/backend/PersonalVehicles.hpp"
+#include "game/pointers/Pointers.hpp"
+
+namespace YimMenu
+{
+	class DespawnPersonalVehicle : public Command
+	{
+		using Command::Command;
+
+		virtual void OnCall() override
+		{
+			if (!*Pointers.IsSessionStarted)
+				return;
+
+			PersonalVehicles::GetCurrent()->Despawn();
+		}
+	};
+
+	static DespawnPersonalVehicle _DespawnPersonalVehicle{"despawnpv", "收回个人载具", "将当前个人载具送回仓库。"};
+}

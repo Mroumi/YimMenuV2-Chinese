@@ -1,1 +1,15 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9zeW5jL0NQcm9qZWN0QmFzZVN5bmNEYXRhTm9kZS5ocHAiDQoNCmNsYXNzIENQZWRNb3ZlbWVudERhdGFOb2RlIDogQ1N5bmNEYXRhTm9kZUZyZXF1ZW50DQp7DQpwdWJsaWM6DQoJYm9vbCBtX0hhc0Rlc2lyZWRNb3ZlQmxlbmRSYXRpb1g7IC8vMHgwMEMwDQoJYm9vbCBtX0hhc0Rlc2lyZWRNb3ZlQmxlbmRSYXRpb1k7IC8vMHgwMEMxDQoJYm9vbCB1bmtfMDBDMjsgICAgICAgICAgICAgICAgICAgIC8vMHgwMEMyDQoJZmxvYXQgbV9EZXNpcmVkTW92ZUJsZW5kUmF0aW9YOyAgIC8vMHgwMEM0DQoJZmxvYXQgbV9EZXNpcmVkTW92ZUJsZW5kUmF0aW9ZOyAgIC8vMHgwMEM4DQoJZmxvYXQgdW5rXzAwQ0M7ICAgICAgICAgICAgICAgICAgIC8vMHgwMENDDQoJZmxvYXQgbV9EZXNpcmVkUGl0Y2g7ICAgICAgICAgICAgIC8vMHgwMEQwDQp9OyAvL1NpemU6IDB4MDBENA0Kc3RhdGljX2Fzc2VydChzaXplb2YoQ1BlZE1vdmVtZW50RGF0YU5vZGUpID09IDB4RDgpOw==
+#pragma once
+#include "types/network/sync/CProjectBaseSyncDataNode.hpp"
+
+class CPedMovementDataNode : CSyncDataNodeFrequent
+{
+public:
+	bool m_HasDesiredMoveBlendRatioX; //0x00C0
+	bool m_HasDesiredMoveBlendRatioY; //0x00C1
+	bool unk_00C2;                    //0x00C2
+	float m_DesiredMoveBlendRatioX;   //0x00C4
+	float m_DesiredMoveBlendRatioY;   //0x00C8
+	float unk_00CC;                   //0x00CC
+	float m_DesiredPitch;             //0x00D0
+}; //Size: 0x00D4
+static_assert(sizeof(CPedMovementDataNode) == 0xD8);

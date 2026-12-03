@@ -1,1 +1,23 @@
-I2luY2x1ZGUgIkNTdGF0c01wQ2hhcmFjdGVyTWFwcGluZ0RhdGEuaHBwIg0KDQppbnQgQ1N0YXRzTXBDaGFyYWN0ZXJNYXBwaW5nRGF0YTo6R2V0U3RhdENvdW50KFR5cGUgdHlwZSkNCnsNCglpZiAodHlwZSA8IFR5cGU6OkludCB8fCB0eXBlID4gVHlwZTo6Qm9vbEF3YXJkKQ0KCQlyZXR1cm4gMDsNCg0KCXJldHVybiBtX0RhdGFbKGludCl0eXBlXS5zaXplKCk7DQp9DQoNCmludCBDU3RhdHNNcENoYXJhY3Rlck1hcHBpbmdEYXRhOjpHZXRTdGF0SGFzaChUeXBlIHR5cGUsIGludCBpbmRleCwgaW50IHNsb3QpDQp7DQoJaWYgKHR5cGUgPCBUeXBlOjpJbnQgfHwgdHlwZSA+IFR5cGU6OkJvb2xBd2FyZCkNCgkJcmV0dXJuIDA7DQoNCglpZiAoaW5kZXggPCAwIHx8IGluZGV4ID49IG1fRGF0YVsoaW50KXR5cGVdLnNpemUoKSkNCgkJcmV0dXJuIDA7DQoNCglpZiAoc2xvdCA8IDAgfHwgc2xvdCA+IDEpDQoJCXJldHVybiAwOw0KDQoJcmV0dXJuIHNsb3QgPyBtX0RhdGFbKGludCl0eXBlXVtpbmRleF0ubV9TbG90MUhhc2ggOiBtX0RhdGFbKGludCl0eXBlXVtpbmRleF0ubV9TbG90MEhhc2g7DQp9
+#include "CStatsMpCharacterMappingData.hpp"
+
+int CStatsMpCharacterMappingData::GetStatCount(Type type)
+{
+	if (type < Type::Int || type > Type::BoolAward)
+		return 0;
+
+	return m_Data[(int)type].size();
+}
+
+int CStatsMpCharacterMappingData::GetStatHash(Type type, int index, int slot)
+{
+	if (type < Type::Int || type > Type::BoolAward)
+		return 0;
+
+	if (index < 0 || index >= m_Data[(int)type].size())
+		return 0;
+
+	if (slot < 0 || slot > 1)
+		return 0;
+
+	return slot ? m_Data[(int)type][index].m_Slot1Hash : m_Data[(int)type][index].m_Slot0Hash;
+}

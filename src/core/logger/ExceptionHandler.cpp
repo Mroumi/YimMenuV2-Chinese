@@ -1,1 +1,124 @@
-I2luY2x1ZGUgIkV4Y2VwdGlvbkhhbmRsZXIuaHBwIg0KDQojaW5jbHVkZSAiU3RhY2tUcmFjZS5ocHAiDQoNCiNpbmNsdWRlIDxoZGU2NC5oPg0KI2luY2x1ZGUgPHVub3JkZXJlZF9zZXQ+DQoNCg0KbmFtZXNwYWNlIFlpbU1lbnUNCnsNCglpbmxpbmUgYXV0byBIYXNoU3RhY2tUcmFjZShzdGQ6OnZlY3Rvcjx1aW50NjRfdD4gc3RhY2tfdHJhY2UpDQoJew0KCQlhdXRvIGRhdGEgPSByZWludGVycHJldF9jYXN0PGNvbnN0IGNoYXIqPihzdGFja190cmFjZS5kYXRhKCkpOw0KCQlzdGQ6OnNpemVfdCBzaXplID0gc3RhY2tfdHJhY2Uuc2l6ZSgpICogc2l6ZW9mKHVpbnQ2NF90KTsNCg0KCQlyZXR1cm4gc3RkOjpoYXNoPHN0ZDo6c3RyaW5nX3ZpZXc+KCkoe2RhdGEsIHNpemV9KTsNCgl9DQoNCglFeGNlcHRpb25IYW5kbGVyOjpFeGNlcHRpb25IYW5kbGVyKCkNCgl7DQoJCUxPRyhJTkZPKSA8PCAiRXhjZXB0aW9uSGFuZGxlciBpbml0aWFsaXplZCI7DQoJCW1fT2xkRXJyb3JNb2RlID0gU2V0RXJyb3JNb2RlKDApOw0KCQltX0hhbmRsZXIgPSByZWludGVycHJldF9jYXN0PHZvaWQqPihTZXRVbmhhbmRsZWRFeGNlcHRpb25GaWx0ZXIoJlZlY3RvcmVkRXhjZXB0aW9uSGFuZGxlcikpOw0KCX0NCg0KCUV4Y2VwdGlvbkhhbmRsZXI6On5FeGNlcHRpb25IYW5kbGVyKCkNCgl7DQoJCVNldEVycm9yTW9kZShtX09sZEVycm9yTW9kZSk7DQoJCVNldFVuaGFuZGxlZEV4Y2VwdGlvbkZpbHRlcihyZWludGVycHJldF9jYXN0PGRlY2x0eXBlKCZWZWN0b3JlZEV4Y2VwdGlvbkhhbmRsZXIpPihtX0hhbmRsZXIpKTsNCgl9DQoNCglpbmxpbmUgdGhyZWFkX2xvY2FsIHN0YXRpYyBTdGFja1RyYWNlIHRyYWNlOw0KCUxPTkcgVmVjdG9yZWRFeGNlcHRpb25IYW5kbGVyKEVYQ0VQVElPTl9QT0lOVEVSUyogZXhjZXB0aW9uX2luZm8pDQoJew0KCQljb25zdCBhdXRvIGV4Y2VwdGlvbl9jb2RlID0gZXhjZXB0aW9uX2luZm8tPkV4Y2VwdGlvblJlY29yZC0+RXhjZXB0aW9uQ29kZTsNCgkJaWYgKGV4Y2VwdGlvbl9jb2RlID09IEVYQ0VQVElPTl9CUkVBS1BPSU5UIHx8IGV4Y2VwdGlvbl9jb2RlID09IERCR19QUklOVEVYQ0VQVElPTl9DIHx8IGV4Y2VwdGlvbl9jb2RlID09IERCR19QUklOVEVYQ0VQVElPTl9XSURFX0MpDQoJCQlyZXR1cm4gRVhDRVBUSU9OX0NPTlRJTlVFX1NFQVJDSDsNCg0KCQlzdGF0aWMgc3RkOjp1bm9yZGVyZWRfc2V0PHN0ZDo6c2l6ZV90PiBsb2dnZWRfZXhjZXB0aW9uczsNCg0KCQl0cmFjZS5OZXdTdGFja1RyYWNlKGV4Y2VwdGlvbl9pbmZvKTsNCgkJY29uc3QgYXV0byB0cmFjZV9oYXNoID0gSGFzaFN0YWNrVHJhY2UodHJhY2UuR2V0RnJhbWVQb2ludGVycygpKTsNCgkJaWYgKGNvbnN0IGF1dG8gaXQgPSBsb2dnZWRfZXhjZXB0aW9ucy5maW5kKHRyYWNlX2hhc2gpOyBpdCA9PSBsb2dnZWRfZXhjZXB0aW9ucy5lbmQoKSkNCgkJew0KCQkJTE9HKEZBVEFMKSA8PCB0cmFjZTsNCgkJCUxvZ2dlcjo6Rmx1c2hRdWV1ZSgpOw0KDQoJCQlsb2dnZWRfZXhjZXB0aW9ucy5pbnNlcnQodHJhY2VfaGFzaCk7DQoJCX0NCg0KCQlpZiAoZXhjZXB0aW9uX2luZm8tPkV4Y2VwdGlvblJlY29yZC0+RXhjZXB0aW9uSW5mb3JtYXRpb25bMF0gPT0gRVhDRVBUSU9OX0VYRUNVVEVfRkFVTFQpDQoJCXsNCgkJCWF1dG8gcmV0dXJuX2FkZHJlc3NfcHRyID0gKHVpbnQ2NF90KilleGNlcHRpb25faW5mby0+Q29udGV4dFJlY29yZC0+UnNwOw0KCQkJaWYgKElzQmFkUmVhZFB0cihyZWludGVycHJldF9jYXN0PHZvaWQqPihyZXR1cm5fYWRkcmVzc19wdHIpLCA4KSkNCgkJCXsNCgkJCQlMT0coRkFUQUwpIDw8ICJDYW5ub3QgcmVzdW1lIGV4ZWN1dGlvbiwgY3Jhc2hpbmcgKGZhaWxlZCB0byBmaW5kIHZhbGlkIHJldHVybiBhZGRyZXNzKSI7DQoJCQkJcmV0dXJuIEVYQ0VQVElPTl9DT05USU5VRV9TRUFSQ0g7DQoJCQl9DQoJCQllbHNlDQoJCQl7DQoJCQkJTE9HKEZBVEFMKSA8PCAiRm9yY2UgcmV0dXJuaW5nIGZyb20gZnVuY3Rpb24iOw0KCQkJCWV4Y2VwdGlvbl9pbmZvLT5Db250ZXh0UmVjb3JkLT5SaXAgPSAqcmV0dXJuX2FkZHJlc3NfcHRyOw0KCQkJCWV4Y2VwdGlvbl9pbmZvLT5Db250ZXh0UmVjb3JkLT5Sc3AgKz0gODsNCgkJCX0NCgkJfQ0KCQllbHNlDQoJCXsNCgkJCWhkZTY0cyBvcGNvZGV7fTsNCgkJCWhkZTY0X2Rpc2FzbShyZWludGVycHJldF9jYXN0PHZvaWQqPihleGNlcHRpb25faW5mby0+Q29udGV4dFJlY29yZC0+UmlwKSwgJm9wY29kZSk7DQoJCQlpZiAob3Bjb2RlLmZsYWdzICYgRl9FUlJPUikNCgkJCXsNCgkJCQlMT0coRkFUQUwpIDw8ICJDYW5ub3QgcmVzdW1lIGV4ZWN1dGlvbiwgY3Jhc2hpbmcgKGZhaWxlZCB0byBkZWNvZGUgaW5zbikiOw0KCQkJCXJldHVybiBFWENFUFRJT05fQ09OVElOVUVfU0VBUkNIOw0KCQkJfQ0KDQoJCQlpZiAob3Bjb2RlLm9wY29kZSA9PSAweEZGICYmIG9wY29kZS5tb2RybV9yZWcgPT0gNCkgLy8gSk1QIChGRiAvNCkNCgkJCXsNCgkJCQlhdXRvIHJldHVybl9hZGRyZXNzX3B0ciA9ICh1aW50NjRfdCopZXhjZXB0aW9uX2luZm8tPkNvbnRleHRSZWNvcmQtPlJzcDsNCgkJCQlpZiAoSXNCYWRSZWFkUHRyKHJlaW50ZXJwcmV0X2Nhc3Q8dm9pZCo+KHJldHVybl9hZGRyZXNzX3B0ciksIDgpKQ0KCQkJCXsNCgkJCQkJTE9HKEZBVEFMKSA8PCAiQ2Fubm90IHJlc3VtZSBleGVjdXRpb24sIGNyYXNoaW5nIjsNCgkJCQkJcmV0dXJuIEVYQ0VQVElPTl9DT05USU5VRV9TRUFSQ0g7DQoJCQkJfQ0KCQkJCWVsc2UNCgkJCQl7DQoJCQkJCWV4Y2VwdGlvbl9pbmZvLT5Db250ZXh0UmVjb3JkLT5SaXAgPSAqcmV0dXJuX2FkZHJlc3NfcHRyOw0KCQkJCQlleGNlcHRpb25faW5mby0+Q29udGV4dFJlY29yZC0+UnNwICs9IDg7DQoJCQkJfQ0KCQkJfQ0KCQkJZWxzZQ0KCQkJew0KCQkJCWV4Y2VwdGlvbl9pbmZvLT5Db250ZXh0UmVjb3JkLT5SaXAgKz0gb3Bjb2RlLmxlbjsNCg0KCQkJCWlmIChvcGNvZGUub3Bjb2RlID09IDB4OEIgJiYgb3Bjb2RlLm1vZHJtX21vZCAhPSAzKQ0KCQkJCXsNCgkJCQkJdWludDhfdCByZWdJZHggPSBvcGNvZGUucmV4X3IgPDwgMyB8IG9wY29kZS5tb2RybV9yZWc7DQoJCQkJCXN3aXRjaCAocmVnSWR4KQ0KCQkJCQl7DQoJCQkJCWNhc2UgMDogZXhjZXB0aW9uX2luZm8tPkNvbnRleHRSZWNvcmQtPlJheCA9IDA7IGJyZWFrOw0KCQkJCQljYXNlIDE6IGV4Y2VwdGlvbl9pbmZvLT5Db250ZXh0UmVjb3JkLT5SY3ggPSAwOyBicmVhazsNCgkJCQkJY2FzZSAyOiBleGNlcHRpb25faW5mby0+Q29udGV4dFJlY29yZC0+UmR4ID0gMDsgYnJlYWs7DQoJCQkJCWNhc2UgMzogZXhjZXB0aW9uX2luZm8tPkNvbnRleHRSZWNvcmQtPlJieCA9IDA7IGJyZWFrOw0KCQkJCQljYXNlIDQ6IGV4Y2VwdGlvbl9pbmZvLT5Db250ZXh0UmVjb3JkLT5Sc3AgPSAwOyBicmVhazsNCgkJCQkJY2FzZSA1OiBleGNlcHRpb25faW5mby0+Q29udGV4dFJlY29yZC0+UmJwID0gMDsgYnJlYWs7DQoJCQkJCWNhc2UgNjogZXhjZXB0aW9uX2luZm8tPkNvbnRleHRSZWNvcmQtPlJzaSA9IDA7IGJyZWFrOw0KCQkJCQljYXNlIDc6IGV4Y2VwdGlvbl9pbmZvLT5Db250ZXh0UmVjb3JkLT5SZGkgPSAwOyBicmVhazsNCgkJCQkJY2FzZSA4OiBleGNlcHRpb25faW5mby0+Q29udGV4dFJlY29yZC0+UjggPSAwOyBicmVhazsNCgkJCQkJY2FzZSA5OiBleGNlcHRpb25faW5mby0+Q29udGV4dFJlY29yZC0+UjkgPSAwOyBicmVhazsNCgkJCQkJY2FzZSAxMDogZXhjZXB0aW9uX2luZm8tPkNvbnRleHRSZWNvcmQtPlIxMCA9IDA7IGJyZWFrOw0KCQkJCQljYXNlIDExOiBleGNlcHRpb25faW5mby0+Q29udGV4dFJlY29yZC0+UjExID0gMDsgYnJlYWs7DQoJCQkJCWNhc2UgMTI6IGV4Y2VwdGlvbl9pbmZvLT5Db250ZXh0UmVjb3JkLT5SMTIgPSAwOyBicmVhazsNCgkJCQkJY2FzZSAxMzogZXhjZXB0aW9uX2luZm8tPkNvbnRleHRSZWNvcmQtPlIxMyA9IDA7IGJyZWFrOw0KCQkJCQljYXNlIDE0OiBleGNlcHRpb25faW5mby0+Q29udGV4dFJlY29yZC0+UjE0ID0gMDsgYnJlYWs7DQoJCQkJCWNhc2UgMTU6IGV4Y2VwdGlvbl9pbmZvLT5Db250ZXh0UmVjb3JkLT5SMTUgPSAwOyBicmVhazsNCgkJCQkJfQ0KCQkJCX0NCgkJCX0NCgkJfQ0KDQoJCXJldHVybiBFWENFUFRJT05fQ09OVElOVUVfRVhFQ1VUSU9OOw0KCX0NCn0NCg0Kc3RhdGljIFlpbU1lbnU6OkV4Y2VwdGlvbkhhbmRsZXIgX0V4Y2VwdGlvbkhhbmRsZXJ7fTs=
+#include "ExceptionHandler.hpp"
+
+#include "StackTrace.hpp"
+
+#include <hde64.h>
+#include <unordered_set>
+
+
+namespace YimMenu
+{
+	inline auto HashStackTrace(std::vector<uint64_t> stack_trace)
+	{
+		auto data = reinterpret_cast<const char*>(stack_trace.data());
+		std::size_t size = stack_trace.size() * sizeof(uint64_t);
+
+		return std::hash<std::string_view>()({data, size});
+	}
+
+	ExceptionHandler::ExceptionHandler()
+	{
+		LOG(INFO) << "ExceptionHandler initialized";
+		m_OldErrorMode = SetErrorMode(0);
+		m_Handler = reinterpret_cast<void*>(SetUnhandledExceptionFilter(&VectoredExceptionHandler));
+	}
+
+	ExceptionHandler::~ExceptionHandler()
+	{
+		SetErrorMode(m_OldErrorMode);
+		SetUnhandledExceptionFilter(reinterpret_cast<decltype(&VectoredExceptionHandler)>(m_Handler));
+	}
+
+	inline thread_local static StackTrace trace;
+	LONG VectoredExceptionHandler(EXCEPTION_POINTERS* exception_info)
+	{
+		const auto exception_code = exception_info->ExceptionRecord->ExceptionCode;
+		if (exception_code == EXCEPTION_BREAKPOINT || exception_code == DBG_PRINTEXCEPTION_C || exception_code == DBG_PRINTEXCEPTION_WIDE_C)
+			return EXCEPTION_CONTINUE_SEARCH;
+
+		static std::unordered_set<std::size_t> logged_exceptions;
+
+		trace.NewStackTrace(exception_info);
+		const auto trace_hash = HashStackTrace(trace.GetFramePointers());
+		if (const auto it = logged_exceptions.find(trace_hash); it == logged_exceptions.end())
+		{
+			LOG(FATAL) << trace;
+			Logger::FlushQueue();
+
+			logged_exceptions.insert(trace_hash);
+		}
+
+		if (exception_info->ExceptionRecord->ExceptionInformation[0] == EXCEPTION_EXECUTE_FAULT)
+		{
+			auto return_address_ptr = (uint64_t*)exception_info->ContextRecord->Rsp;
+			if (IsBadReadPtr(reinterpret_cast<void*>(return_address_ptr), 8))
+			{
+				LOG(FATAL) << "Cannot resume execution, crashing (failed to find valid return address)";
+				return EXCEPTION_CONTINUE_SEARCH;
+			}
+			else
+			{
+				LOG(FATAL) << "Force returning from function";
+				exception_info->ContextRecord->Rip = *return_address_ptr;
+				exception_info->ContextRecord->Rsp += 8;
+			}
+		}
+		else
+		{
+			hde64s opcode{};
+			hde64_disasm(reinterpret_cast<void*>(exception_info->ContextRecord->Rip), &opcode);
+			if (opcode.flags & F_ERROR)
+			{
+				LOG(FATAL) << "Cannot resume execution, crashing (failed to decode insn)";
+				return EXCEPTION_CONTINUE_SEARCH;
+			}
+
+			if (opcode.opcode == 0xFF && opcode.modrm_reg == 4) // JMP (FF /4)
+			{
+				auto return_address_ptr = (uint64_t*)exception_info->ContextRecord->Rsp;
+				if (IsBadReadPtr(reinterpret_cast<void*>(return_address_ptr), 8))
+				{
+					LOG(FATAL) << "Cannot resume execution, crashing";
+					return EXCEPTION_CONTINUE_SEARCH;
+				}
+				else
+				{
+					exception_info->ContextRecord->Rip = *return_address_ptr;
+					exception_info->ContextRecord->Rsp += 8;
+				}
+			}
+			else
+			{
+				exception_info->ContextRecord->Rip += opcode.len;
+
+				if (opcode.opcode == 0x8B && opcode.modrm_mod != 3)
+				{
+					uint8_t regIdx = opcode.rex_r << 3 | opcode.modrm_reg;
+					switch (regIdx)
+					{
+					case 0: exception_info->ContextRecord->Rax = 0; break;
+					case 1: exception_info->ContextRecord->Rcx = 0; break;
+					case 2: exception_info->ContextRecord->Rdx = 0; break;
+					case 3: exception_info->ContextRecord->Rbx = 0; break;
+					case 4: exception_info->ContextRecord->Rsp = 0; break;
+					case 5: exception_info->ContextRecord->Rbp = 0; break;
+					case 6: exception_info->ContextRecord->Rsi = 0; break;
+					case 7: exception_info->ContextRecord->Rdi = 0; break;
+					case 8: exception_info->ContextRecord->R8 = 0; break;
+					case 9: exception_info->ContextRecord->R9 = 0; break;
+					case 10: exception_info->ContextRecord->R10 = 0; break;
+					case 11: exception_info->ContextRecord->R11 = 0; break;
+					case 12: exception_info->ContextRecord->R12 = 0; break;
+					case 13: exception_info->ContextRecord->R13 = 0; break;
+					case 14: exception_info->ContextRecord->R14 = 0; break;
+					case 15: exception_info->ContextRecord->R15 = 0; break;
+					}
+				}
+			}
+		}
+
+		return EXCEPTION_CONTINUE_EXECUTION;
+	}
+}
+
+static YimMenu::ExceptionHandler _ExceptionHandler{};

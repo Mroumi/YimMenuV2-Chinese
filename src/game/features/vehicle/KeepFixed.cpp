@@ -1,1 +1,19 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgS2VlcEZpeGVkIDogcHVibGljIExvb3BlZENvbW1hbmQKCXsKCQl1c2luZyBMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCWF1dG8gdmVoID0gU2VsZjo6R2V0VmVoaWNsZSgpOwoJCQlpZiAodmVoKQoJCQkJdmVoLkZpeCgpOwoJCX0KCX07CgoJc3RhdGljIEtlZXBGaXhlZCBfS2VlcEZpeGVkeyJrZWVwZml4ZWQiLCAi5L+d5oyB6L295YW35a6M5aW9IiwgIuS/neaMgei9veWFt+a4hea0geWSjOWujOWlvSJ9Owp9
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu::Features
+{
+	class KeepFixed : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			auto veh = Self::GetVehicle();
+			if (veh)
+				veh.Fix();
+		}
+	};
+
+	static KeepFixed _KeepFixed{"keepfixed", "保持载具完好", "保持载具清洁和完好"};
+}

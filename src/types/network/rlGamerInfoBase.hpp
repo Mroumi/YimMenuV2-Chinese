@@ -1,1 +1,23 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAibmV0U29ja2V0QWRkcmVzcy5ocHAiDQojaW5jbHVkZSAibmV0QWRkcmVzcy5ocHAiDQojaW5jbHVkZSAicmxHYW1lckhhbmRsZS5ocHAiDQoNCm5hbWVzcGFjZSByYWdlDQp7DQoJY2xhc3MgcmxHYW1lckluZm9CYXNlDQoJew0KCXB1YmxpYzoNCgkJYm9vbCBtX1NlY3VyaXR5RW5hYmxlZDsgICAgICAgICAgICAgLy8gMHgwMA0KCQl1aW50NjRfdCBtX1BlZXJJZDsgICAgICAgICAgICAgICAgICAvLyAweDA4DQoJCXJsR2FtZXJIYW5kbGUgbV9HYW1lckhhbmRsZTsgICAgICAgIC8vIDB4MTANCgkJY2hhciBtX0FFU0tleVsweDI4XTsgICAgICAgICAgICAgICAgLy8gMHgyMA0KCQluZXRBZGRyZXNzIG1fUmVsYXlBZGRyZXNzOyAgICAgICAgICAvLyAweDQ4DQoJCWNoYXIgbV9SZWxheVNpZ25hdHVyZVsweDQwXTsgICAgICAgIC8vIDB4NjgNCgkJbmV0U29ja2V0QWRkcmVzcyBtX0V4dGVybmFsQWRkcmVzczsgLy8gMHhBOA0KCQluZXRTb2NrZXRBZGRyZXNzIG1fSW50ZXJuYWxBZGRyZXNzOyAvLyAweEIwDQoJCXVpbnQzMl90IG1fTmF0VHlwZTsgICAgICAgICAgICAgICAgIC8vIDB4QjgNCgkJYm9vbCBtX0ZvcmNlUmVsYXlzOyAgICAgICAgICAgICAgICAgLy8gMHhCQw0KCX07DQoJc3RhdGljX2Fzc2VydChzaXplb2YocmxHYW1lckluZm9CYXNlKSA9PSAweEMwKTsNCn0=
+#pragma once
+#include "netSocketAddress.hpp"
+#include "netAddress.hpp"
+#include "rlGamerHandle.hpp"
+
+namespace rage
+{
+	class rlGamerInfoBase
+	{
+	public:
+		bool m_SecurityEnabled;             // 0x00
+		uint64_t m_PeerId;                  // 0x08
+		rlGamerHandle m_GamerHandle;        // 0x10
+		char m_AESKey[0x28];                // 0x20
+		netAddress m_RelayAddress;          // 0x48
+		char m_RelaySignature[0x40];        // 0x68
+		netSocketAddress m_ExternalAddress; // 0xA8
+		netSocketAddress m_InternalAddress; // 0xB0
+		uint32_t m_NatType;                 // 0xB8
+		bool m_ForceRelays;                 // 0xBC
+	};
+	static_assert(sizeof(rlGamerInfoBase) == 0xC0);
+}

@@ -1,1 +1,18 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKCm5hbWVzcGFjZSBZaW1NZW51OjpGZWF0dXJlcwp7CgljbGFzcyBEaXNhYmxlQWN0aW9uTW9kZSA6IHB1YmxpYyBMb29wZWRDb21tYW5kCgl7CgkJdXNpbmcgTG9vcGVkQ29tbWFuZDo6TG9vcGVkQ29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uVGljaygpIG92ZXJyaWRlCgkJewoJCQlQRUQ6OlNFVF9QRURfUkVTRVRfRkxBRyhTZWxmOjpHZXRQZWQoKS5HZXRIYW5kbGUoKSwgMjAwLCB0cnVlKTsKCQl9Cgl9OwoKCXN0YXRpYyBEaXNhYmxlQWN0aW9uTW9kZSBfRGlzYWJsZUFjdGlvbk1vZGV7ImRpc2FibGVhY3Rpb25tb2RlIiwgIuWFs+mXreihjOWKqOaooeW8jyIsICLlhbPpl63njqnlrrblnKjmiJjmlpfkuK3nmoTlg7XnoazliqjkvZzjgIIifTsKfTsK
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+
+namespace YimMenu::Features
+{
+	class DisableActionMode : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			PED::SET_PED_RESET_FLAG(Self::GetPed().GetHandle(), 200, true);
+		}
+	};
+
+	static DisableActionMode _DisableActionMode{"disableactionmode", "关闭行动模式", "关闭玩家在战斗中的僵硬动作。"};
+};

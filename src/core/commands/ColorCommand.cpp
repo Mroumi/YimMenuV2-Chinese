@@ -1,1 +1,68 @@
-I2luY2x1ZGUgIkNvbG9yQ29tbWFuZC5ocHAiDQojaW5jbHVkZSAiY29yZS9iYWNrZW5kL0ZpYmVyUG9vbC5ocHAiDQoNCm5hbWVzcGFjZQ0Kew0KCWJvb2wgQXJlQ29sb3JzRXF1YWwoSW1WZWM0IGNvbDEsIEltVmVjNCBjb2wyKQ0KCXsNCgkJcmV0dXJuIGNvbDEueCA9PSBjb2wyLnggJiYgY29sMS55ID09IGNvbDIueSAmJiBjb2wxLnogPT0gY29sMi56ICYmIGNvbDEudyA9PSBjb2wyLnc7DQoJfQ0KfQ0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCXZvaWQgQ29sb3JDb21tYW5kOjpPbkNhbGwoKQ0KCXsNCgl9DQoNCgl2b2lkIENvbG9yQ29tbWFuZDo6U2F2ZVN0YXRlKG5sb2htYW5uOjpqc29uJiB2YWx1ZSkNCgl7DQoJCXZhbHVlID0gbmxvaG1hbm46Ompzb246Om9iamVjdCgpOw0KCQl2YWx1ZVsiciJdID0gbV9TdGF0ZS54Ow0KCQl2YWx1ZVsiZyJdID0gbV9TdGF0ZS55Ow0KCQl2YWx1ZVsiYiJdID0gbV9TdGF0ZS56Ow0KCQl2YWx1ZVsiYSJdID0gbV9TdGF0ZS53Ow0KCX0NCg0KCXZvaWQgQ29sb3JDb21tYW5kOjpMb2FkU3RhdGUobmxvaG1hbm46Ompzb24mIHZhbHVlKQ0KCXsNCgkJaWYgKHZhbHVlLmlzX29iamVjdCgpKQ0KCQl7DQoJCQltX1N0YXRlLnggPSB2YWx1ZVsiciJdOw0KCQkJbV9TdGF0ZS55ID0gdmFsdWVbImciXTsNCgkJCW1fU3RhdGUueiA9IHZhbHVlWyJiIl07DQoJCQltX1N0YXRlLncgPSB2YWx1ZVsiYSJdOw0KCQl9DQoJCWVsc2UgaWYgKHZhbHVlLmlzX2FycmF5KCkpDQoJCXsNCgkJCWF1dG8gYXJyID0gdmFsdWUuZ2V0PHN0ZDo6YXJyYXk8ZmxvYXQsIDQ+PigpOw0KCQkJbV9TdGF0ZS54ID0gYXJyWzBdOw0KCQkJbV9TdGF0ZS55ID0gYXJyWzFdOw0KCQkJbV9TdGF0ZS56ID0gYXJyWzJdOw0KCQkJbV9TdGF0ZS53ID0gYXJyWzNdOw0KCQl9DQoJfQ0KDQoJQ29sb3JDb21tYW5kOjpDb2xvckNvbW1hbmQoc3RkOjpzdHJpbmcgbmFtZSwgc3RkOjpzdHJpbmcgbGFiZWwsIHN0ZDo6c3RyaW5nIGRlc2NyaXB0aW9uLCBJbVZlYzQgY29sb3IpIDoNCgkgICAgQ29tbWFuZChuYW1lLCBsYWJlbCwgZGVzY3JpcHRpb24sIDApLA0KCSAgICBtX1N0YXRlKGNvbG9yKQ0KCXsNCgl9DQoNCglJbVZlYzQgQ29sb3JDb21tYW5kOjpHZXRTdGF0ZSgpDQoJew0KCQlyZXR1cm4gbV9TdGF0ZTsNCgl9DQoNCgl2b2lkIENvbG9yQ29tbWFuZDo6U2V0U3RhdGUoSW1WZWM0IHN0YXRlKQ0KCXsNCgkJaWYgKCFBcmVDb2xvcnNFcXVhbChtX1N0YXRlLCBzdGF0ZSkpDQoJCXsNCgkJCUZpYmVyUG9vbDo6UHVzaChbdGhpc10gew0KCQkJCU9uQ2hhbmdlKCk7DQoJCQl9KTsNCgkJCW1fU3RhdGUgPSBzdGF0ZTsNCgkJCU1hcmtEaXJ0eSgpOw0KCQl9DQoJfQ0KfQ==
+#include "ColorCommand.hpp"
+#include "core/backend/FiberPool.hpp"
+
+namespace
+{
+	bool AreColorsEqual(ImVec4 col1, ImVec4 col2)
+	{
+		return col1.x == col2.x && col1.y == col2.y && col1.z == col2.z && col1.w == col2.w;
+	}
+}
+
+namespace YimMenu
+{
+	void ColorCommand::OnCall()
+	{
+	}
+
+	void ColorCommand::SaveState(nlohmann::json& value)
+	{
+		value = nlohmann::json::object();
+		value["r"] = m_State.x;
+		value["g"] = m_State.y;
+		value["b"] = m_State.z;
+		value["a"] = m_State.w;
+	}
+
+	void ColorCommand::LoadState(nlohmann::json& value)
+	{
+		if (value.is_object())
+		{
+			m_State.x = value["r"];
+			m_State.y = value["g"];
+			m_State.z = value["b"];
+			m_State.w = value["a"];
+		}
+		else if (value.is_array())
+		{
+			auto arr = value.get<std::array<float, 4>>();
+			m_State.x = arr[0];
+			m_State.y = arr[1];
+			m_State.z = arr[2];
+			m_State.w = arr[3];
+		}
+	}
+
+	ColorCommand::ColorCommand(std::string name, std::string label, std::string description, ImVec4 color) :
+	    Command(name, label, description, 0),
+	    m_State(color)
+	{
+	}
+
+	ImVec4 ColorCommand::GetState()
+	{
+		return m_State;
+	}
+
+	void ColorCommand::SetState(ImVec4 state)
+	{
+		if (!AreColorsEqual(m_State, state))
+		{
+			FiberPool::Push([this] {
+				OnChange();
+			});
+			m_State = state;
+			MarkDirty();
+		}
+	}
+}

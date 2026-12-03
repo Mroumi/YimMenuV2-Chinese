@@ -1,1 +1,60 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgQW50aWNoZWF0QnlwYXNzDQoJew0KCXByaXZhdGU6DQoJCXN0YXRpYyBBbnRpY2hlYXRCeXBhc3MmIEdldEluc3RhbmNlKCkNCgkJew0KCQkJc3RhdGljIEFudGljaGVhdEJ5cGFzcyBpbnN0YW5jZTsNCgkJCXJldHVybiBpbnN0YW5jZTsNCgkJfQ0KDQoJCXZvaWQgUnVuT25TdGFydHVwSW1wbCgpOw0KCQl2b2lkIFJ1blNjcmlwdEltcGwoKTsNCg0KCQlib29sIG1fSXNGU0xMb2FkZWQgPSBmYWxzZTsNCgkJYm9vbCBtX0JhdHRsRXllUnVubmluZyA9IGZhbHNlOw0KCQlpbnQgbV9GU0xWZXJzaW9uID0gLTE7DQoJCWJvb2wgbV9GU0xQcm92aWRlc0xvY2FsU2F2ZXMgPSBmYWxzZTsNCgkJYm9vbCBtX0ZTTFByb3ZpZGVzQkVCeXBhc3MgPSBmYWxzZTsNCg0KCXB1YmxpYzoNCgkJc3RhdGljIHZvaWQgUnVuT25TdGFydHVwKCkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5SdW5PblN0YXJ0dXBJbXBsKCk7DQoJCX0NCg0KCQlzdGF0aWMgdm9pZCBSdW5TY3JpcHQoKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLlJ1blNjcmlwdEltcGwoKTsNCgkJfQ0KDQoJCXN0YXRpYyBib29sIElzRlNMTG9hZGVkKCkNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkubV9Jc0ZTTExvYWRlZDsNCgkJfQ0KDQoJCS8vIGFjdHVhbCBiYXR0bGV5ZSwgYXMgb3Bwb3NlZCB0byB0aGUgRlNMIHNoaW0NCgkJc3RhdGljIGJvb2wgSXNCYXR0bEV5ZVJ1bm5pbmcoKQ0KCQl7DQoJCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5tX0JhdHRsRXllUnVubmluZzsNCgkJfQ0KDQoJCXN0YXRpYyBpbnQgR2V0RlNMVmVyc2lvbigpDQoJCXsNCgkJCXJldHVybiBHZXRJbnN0YW5jZSgpLm1fRlNMVmVyc2lvbjsNCgkJfQ0KDQoJCXN0YXRpYyBib29sIElzRlNMUHJvdmlkaW5nTG9jYWxTYXZlcygpDQoJCXsNCgkJCXJldHVybiBHZXRJbnN0YW5jZSgpLm1fRlNMUHJvdmlkZXNMb2NhbFNhdmVzOw0KCQl9DQoNCgkJc3RhdGljIGJvb2wgSXNGU0xQcm92aWRpbmdCYXR0bEV5ZUJ5cGFzcygpDQoJCXsNCgkJCXJldHVybiBHZXRJbnN0YW5jZSgpLm1fRlNMUHJvdmlkZXNCRUJ5cGFzczsNCgkJfQ0KCX07DQp9
+#pragma once
+
+namespace YimMenu
+{
+	class AnticheatBypass
+	{
+	private:
+		static AnticheatBypass& GetInstance()
+		{
+			static AnticheatBypass instance;
+			return instance;
+		}
+
+		void RunOnStartupImpl();
+		void RunScriptImpl();
+
+		bool m_IsFSLLoaded = false;
+		bool m_BattlEyeRunning = false;
+		int m_FSLVersion = -1;
+		bool m_FSLProvidesLocalSaves = false;
+		bool m_FSLProvidesBEBypass = false;
+
+	public:
+		static void RunOnStartup()
+		{
+			GetInstance().RunOnStartupImpl();
+		}
+
+		static void RunScript()
+		{
+			GetInstance().RunScriptImpl();
+		}
+
+		static bool IsFSLLoaded()
+		{
+			return GetInstance().m_IsFSLLoaded;
+		}
+
+		// actual battleye, as opposed to the FSL shim
+		static bool IsBattlEyeRunning()
+		{
+			return GetInstance().m_BattlEyeRunning;
+		}
+
+		static int GetFSLVersion()
+		{
+			return GetInstance().m_FSLVersion;
+		}
+
+		static bool IsFSLProvidingLocalSaves()
+		{
+			return GetInstance().m_FSLProvidesLocalSaves;
+		}
+
+		static bool IsFSLProvidingBattlEyeBypass()
+		{
+			return GetInstance().m_FSLProvidesBEBypass;
+		}
+	};
+}

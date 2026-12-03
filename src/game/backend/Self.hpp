@@ -1,1 +1,52 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiZ2FtZS9ndGEvRW50aXR5LmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9QZWQuaHBwIg0KI2luY2x1ZGUgImdhbWUvZ3RhL1BsYXllci5ocHAiDQojaW5jbHVkZSAiZ2FtZS9ndGEvVmVoaWNsZS5ocHAiDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgU2VsZg0KCXsNCgkJUGVkIG1fU2VsZlBlZDsNCgkJUGxheWVyIG1fU2VsZlBsYXllcjsNCgkJVmVoaWNsZSBtX1ZlaGljbGU7DQoNCglwdWJsaWM6DQoJCXN0YXRpYyBQZWQgR2V0UGVkKCkNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkubV9TZWxmUGVkOw0KCQl9DQoNCgkJc3RhdGljIFBsYXllciBHZXRQbGF5ZXIoKQ0KCQl7DQoJCQlyZXR1cm4gR2V0SW5zdGFuY2UoKS5tX1NlbGZQbGF5ZXI7DQoJCX0NCg0KCQlzdGF0aWMgVmVoaWNsZSBHZXRWZWhpY2xlKCkNCgkJew0KCQkJcmV0dXJuIEdldEluc3RhbmNlKCkubV9WZWhpY2xlOw0KCQl9DQoNCgkJc3RhdGljIHZvaWQgUnVuU2NyaXB0KCkNCgkJew0KCQkJR2V0SW5zdGFuY2UoKS5SdW5TY3JpcHRJbXBsKCk7DQoJCX0NCg0KCQlzdGF0aWMgdm9pZCBVcGRhdGUoKQ0KCQl7DQoJCQlHZXRJbnN0YW5jZSgpLlVwZGF0ZUltcGwoKTsNCgkJfQ0KDQoJcHJpdmF0ZToNCgkJU2VsZigpOw0KCQl2b2lkIFJ1blNjcmlwdEltcGwoKTsNCgkJdm9pZCBVcGRhdGVJbXBsKCk7DQoNCgkJc3RhdGljIFNlbGYmIEdldEluc3RhbmNlKCkNCgkJew0KCQkJc3RhdGljIFNlbGYgSW5zdGFuY2U7DQoJCQlyZXR1cm4gSW5zdGFuY2U7DQoJCX0NCgl9Ow0KfQ==
+#pragma once
+#include "game/gta/Entity.hpp"
+#include "game/gta/Ped.hpp"
+#include "game/gta/Player.hpp"
+#include "game/gta/Vehicle.hpp"
+
+namespace YimMenu
+{
+	class Self
+	{
+		Ped m_SelfPed;
+		Player m_SelfPlayer;
+		Vehicle m_Vehicle;
+
+	public:
+		static Ped GetPed()
+		{
+			return GetInstance().m_SelfPed;
+		}
+
+		static Player GetPlayer()
+		{
+			return GetInstance().m_SelfPlayer;
+		}
+
+		static Vehicle GetVehicle()
+		{
+			return GetInstance().m_Vehicle;
+		}
+
+		static void RunScript()
+		{
+			GetInstance().RunScriptImpl();
+		}
+
+		static void Update()
+		{
+			GetInstance().UpdateImpl();
+		}
+
+	private:
+		Self();
+		void RunScriptImpl();
+		void UpdateImpl();
+
+		static Self& GetInstance()
+		{
+			static Self Instance;
+			return Instance;
+		}
+	};
+}

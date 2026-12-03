@@ -1,1 +1,13 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAic1N0YXREYXRhLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9yYWdlL2F0QXJyYXkuaHBwIg0KDQpjbGFzcyBDU3RhdHNNZ3INCnsNCnB1YmxpYzoNCglib29sIG1fSW5pdGlhbGl6ZWQ7DQoJcmFnZTo6YXRBcnJheTxzU3RhdE1hcD4gbV9TdGF0czsNCgkvLyAuLi4NCg0KCXNTdGF0RGF0YSogR2V0U3RhdChzdGQ6OnVpbnQzMl90IHN0YXQpOw0KfTs=
+#pragma once
+#include "sStatData.hpp"
+#include "types/rage/atArray.hpp"
+
+class CStatsMgr
+{
+public:
+	bool m_Initialized;
+	rage::atArray<sStatMap> m_Stats;
+	// ...
+
+	sStatData* GetStat(std::uint32_t stat);
+};

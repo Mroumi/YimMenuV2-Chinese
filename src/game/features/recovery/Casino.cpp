@@ -1,1 +1,102 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdExvY2FsLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1N0YXRzLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTGlzdENvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1R1bmFibGVzLmhwcCIKI2luY2x1ZGUgImNvcmUvYmFja2VuZC9TY3JpcHRNZ3IuaHBwIgoKI2luY2x1ZGUgPHNldD4KCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgQ2FzaW5vTWFuaXB1bGF0ZVJpZ1Nsb3RNYWNoaW5lcyA6IHB1YmxpYyBMb29wZWRDb21tYW5kCgl7CgkJdXNpbmcgTG9vcGVkQ29tbWFuZDo6TG9vcGVkQ29tbWFuZDsKCgkJaW50IHNsb3RzX3JhbmRvbV9yZXN1bHRzX3RhYmxlID0gMTM1NzsgLy8gU3RhdGljXzEzODEuZl8xW11bXQoJCXN0ZDo6c2V0PGludD4gc2xvdHNfYmxhY2tsaXN0ID0gezksIDIxLCAyMiwgODcsIDE1Mn07CgkJaW50IHNwaW5fc3RhdGVfdmFyID0gMTY3NTsKCQlzdGQ6OnNldDxpbnQ+IHNwaW5fc3RhdGVfd2hpdGVsaXN0ID0gezgsIDE0fTsKCgkJdmlydHVhbCB2b2lkIE9uVGljaygpIG92ZXJyaWRlCgkJewoJCQlpZiAoU2NyaXB0czo6U2FmZVRvTW9kaWZ5RnJlZW1vZGVCcm9hZGNhc3RHbG9iYWxzKCkgJiYgU0NSSVBUOjpHRVRfTlVNQkVSX09GX1RIUkVBRFNfUlVOTklOR19USEVfU0NSSVBUX1dJVEhfVEhJU19IQVNIKCJjYXNpbm9fc2xvdHMiX0opKQoJCQl7CgkJCQlQbGF5ZXIgY2FzaW5vU2xvdHNTY3JpcHRIb3N0UGxheWVyID0gTkVUV09SSzo6TkVUV09SS19HRVRfSE9TVF9PRl9TQ1JJUFQoImNhc2lub19zbG90cyIsIC0xLCAwKTsKCQkJCWF1dG8gY2FzaW5vU2xvdHNTY3JpcHRIb3N0UGxheWVySWQgPSBjYXNpbm9TbG90c1NjcmlwdEhvc3RQbGF5ZXIuR2V0SWQoKTsKCQkJCWF1dG8gc2VsZlBsYXllcklkID0gU2VsZjo6R2V0UGxheWVyKCkuR2V0SWQoKTsKCQkJCWlmIChjYXNpbm9TbG90c1NjcmlwdEhvc3RQbGF5ZXJJZCAhPSBzZWxmUGxheWVySWQpCgkJCQl7CgkJCQkJU2NyaXB0czo6Rm9yY2VTY3JpcHRIb3N0KFNjcmlwdHM6OkZpbmRTY3JpcHRUaHJlYWQoImNhc2lub19zbG90cyJfSikpOwoJCQkJfQoJCQkJaW50KiBzcGluX3N0YXRlID0gU2NyaXB0TG9jYWwoImNhc2lub19zbG90cyJfSiwgc3Bpbl9zdGF0ZV92YXIpLkFzPGludCo+KCk7CgoKCQkJCWJvb2wgbmVlZHNfcnVuID0gZmFsc2U7CgkJCQlmb3IgKGludCBzbG90c19pdGVyID0gMzsgc2xvdHNfaXRlciA8PSAxOTY7ICsrc2xvdHNfaXRlcikKCQkJCXsKCQkJCQlpZiAoIXNsb3RzX2JsYWNrbGlzdC5jb250YWlucyhzbG90c19pdGVyKSkKCQkJCQl7CgkJCQkJCWlmICgqU2NyaXB0TG9jYWwoImNhc2lub19zbG90cyJfSiwgc2xvdHNfcmFuZG9tX3Jlc3VsdHNfdGFibGUgKyBzbG90c19pdGVyKS5BczxpbnQqPigpICE9IDYpCgkJCQkJCXsKCQkJCQkJCW5lZWRzX3J1biA9IHRydWU7CgkJCQkJCQlicmVhazsKCQkJCQkJfQoJCQkJCX0KCQkJCX0KCQkJCWlmIChuZWVkc19ydW4pCgkJCQl7CgkJCQkJZm9yIChpbnQgc2xvdHNfaXRlciA9IDM7IHNsb3RzX2l0ZXIgPD0gMTk2OyArK3Nsb3RzX2l0ZXIpCgkJCQkJewoJCQkJCQlpZiAoIXNsb3RzX2JsYWNrbGlzdC5jb250YWlucyhzbG90c19pdGVyKSAmJiBzcGluX3N0YXRlX3doaXRlbGlzdC5jb250YWlucygqc3Bpbl9zdGF0ZSkpCgkJCQkJCXsKCQkJCQkJCWludCBzbG90X3Jlc3VsdCA9IDY7CgkJCQkJCQkqU2NyaXB0TG9jYWwoImNhc2lub19zbG90cyJfSiwgc2xvdHNfcmFuZG9tX3Jlc3VsdHNfdGFibGUgKyBzbG90c19pdGVyKS5BczxpbnQqPigpID0gc2xvdF9yZXN1bHQ7CgkJCQkJCX0KCQkJCQl9CgkJCQl9CgkJCX0KCQl9Cgp2aXJ0dWFsIHZvaWQgT25EaXNhYmxlKCkgb3ZlcnJpZGUKCQl7CgkJCWlmIChTY3JpcHRzOjpTYWZlVG9Nb2RpZnlGcmVlbW9kZUJyb2FkY2FzdEdsb2JhbHMoKSAmJiBTQ1JJUFQ6OkdFVF9OVU1CRVJfT0ZfVEhSRUFEU19SVU5OSU5HX1RIRV9TQ1JJUFRfV0lUSF9USElTX0hBU0goImNhc2lub19zbG90cyJfSikpCgkJCXsKCQkJCVBsYXllciBjYXNpbm9TbG90c1NjcmlwdEhvc3RQbGF5ZXIgPSBORVRXT1JLOjpORVRXT1JLX0dFVF9IT1NUX09GX1NDUklQVCgiY2FzaW5vX3Nsb3RzIiwgLTEsIDApOwoJCQkJYXV0byBjYXNpbm9TbG90c1NjcmlwdEhvc3RQbGF5ZXJJZCA9IGNhc2lub1Nsb3RzU2NyaXB0SG9zdFBsYXllci5HZXRJZCgpOwoJCQkJYXV0byBzZWxmUGxheWVySWQgPSBTZWxmOjpHZXRQbGF5ZXIoKS5HZXRJZCgpOwoJCQkJaWYgKGNhc2lub1Nsb3RzU2NyaXB0SG9zdFBsYXllcklkICE9IHNlbGZQbGF5ZXJJZCkKCQkJCXsKCQkJCQlTY3JpcHRzOjpGb3JjZVNjcmlwdEhvc3QoU2NyaXB0czo6RmluZFNjcmlwdFRocmVhZCgiY2FzaW5vX3Nsb3RzIl9KKSk7CgkJCQl9CgoJCQkJaW50KiBzcGluX3N0YXRlID0gU2NyaXB0TG9jYWwoImNhc2lub19zbG90cyJfSiwgc3Bpbl9zdGF0ZV92YXIpLkFzPGludCo+KCk7CgkJCQkvLyB3YWl0aW5nIGZvciByZXNldCB1bnRpbCBuZXh0IHRpbWUgdXNpbmcKCQkJCXdoaWxlICghc3Bpbl9zdGF0ZV93aGl0ZWxpc3QuY29udGFpbnMoKnNwaW5fc3RhdGUpKQoJCQkJewoJCQkJCVNjcmlwdE1ncjo6WWllbGQoKTsKCQkJCQlzcGluX3N0YXRlID0gU2NyaXB0TG9jYWwoImNhc2lub19zbG90cyJfSiwgc3Bpbl9zdGF0ZV92YXIpLkFzPGludCo+KCk7CgkJCQkJaWYgKHNwaW5fc3RhdGUgPT0gbnVsbHB0cil7CgkJCQkJCXJldHVybjsKCQkJCQl9CgkJCQl9CgoJCQkJZm9yIChpbnQgc2xvdHNfaXRlciA9IDM7IHNsb3RzX2l0ZXIgPD0gMTk2OyArK3Nsb3RzX2l0ZXIpCgkJCQl7CgkJCQkJaWYgKCFzbG90c19ibGFja2xpc3QuY29udGFpbnMoc2xvdHNfaXRlcikpCgkJCQkJewoJCQkJCQlpbnQgc2xvdF9yZXN1bHQgPSA2OwoJCQkJCQlzdGQ6OnNyYW5kKHN0YXRpY19jYXN0PHVuc2lnbmVkIGludD4oc3RkOjp0aW1lKDApKSArIHNsb3RzX2l0ZXIpOwoJCQkJCQlzbG90X3Jlc3VsdCA9IDMgKyBzdGQgOjpyYW5kKCkgJSA3OyAvLyBHZW5lcmF0ZXMgYSBwc2V1ZG8gcmFuZG9tIG51bWJlciBbMyw5XSAKCQkJCQkJKlNjcmlwdExvY2FsKCJjYXNpbm9fc2xvdHMiX0osIHNsb3RzX3JhbmRvbV9yZXN1bHRzX3RhYmxlICsgc2xvdHNfaXRlcikuQXM8aW50Kj4oKSA9IHNsb3RfcmVzdWx0OwoJCQkJCX0KCQkJCX0KCQkJfQoJCX0KCX07CgoJc3RhdGljIENhc2lub01hbmlwdWxhdGVSaWdTbG90TWFjaGluZXMgX0Nhc2lub01hbmlwdWxhdGVSaWdTbG90TWFjaGluZXN7ImNhc2lub21hbmlwdWxhdGVyaWdzbG90bWFjaGluZXMiLCAi5pON5o6n6ICB6JmO5py6IiwgIuiuqeS9oOavj+asoemDveiDvei1ouiAgeiZjuacuiJ9Owp9Cg==
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/gta/ScriptLocal.hpp"
+#include "game/gta/Stats.hpp"
+#include "core/commands/ListCommand.hpp"
+#include "game/backend/Tunables.hpp"
+#include "core/backend/ScriptMgr.hpp"
+
+#include <set>
+
+
+namespace YimMenu::Features
+{
+	class CasinoManipulateRigSlotMachines : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		int slots_random_results_table = 1357; // Static_1381.f_1[][]
+		std::set<int> slots_blacklist = {9, 21, 22, 87, 152};
+		int spin_state_var = 1675;
+		std::set<int> spin_state_whitelist = {8, 14};
+
+		virtual void OnTick() override
+		{
+			if (Scripts::SafeToModifyFreemodeBroadcastGlobals() && SCRIPT::GET_NUMBER_OF_THREADS_RUNNING_THE_SCRIPT_WITH_THIS_HASH("casino_slots"_J))
+			{
+				Player casinoSlotsScriptHostPlayer = NETWORK::NETWORK_GET_HOST_OF_SCRIPT("casino_slots", -1, 0);
+				auto casinoSlotsScriptHostPlayerId = casinoSlotsScriptHostPlayer.GetId();
+				auto selfPlayerId = Self::GetPlayer().GetId();
+				if (casinoSlotsScriptHostPlayerId != selfPlayerId)
+				{
+					Scripts::ForceScriptHost(Scripts::FindScriptThread("casino_slots"_J));
+				}
+				int* spin_state = ScriptLocal("casino_slots"_J, spin_state_var).As<int*>();
+
+
+				bool needs_run = false;
+				for (int slots_iter = 3; slots_iter <= 196; ++slots_iter)
+				{
+					if (!slots_blacklist.contains(slots_iter))
+					{
+						if (*ScriptLocal("casino_slots"_J, slots_random_results_table + slots_iter).As<int*>() != 6)
+						{
+							needs_run = true;
+							break;
+						}
+					}
+				}
+				if (needs_run)
+				{
+					for (int slots_iter = 3; slots_iter <= 196; ++slots_iter)
+					{
+						if (!slots_blacklist.contains(slots_iter) && spin_state_whitelist.contains(*spin_state))
+						{
+							int slot_result = 6;
+							*ScriptLocal("casino_slots"_J, slots_random_results_table + slots_iter).As<int*>() = slot_result;
+						}
+					}
+				}
+			}
+		}
+
+virtual void OnDisable() override
+		{
+			if (Scripts::SafeToModifyFreemodeBroadcastGlobals() && SCRIPT::GET_NUMBER_OF_THREADS_RUNNING_THE_SCRIPT_WITH_THIS_HASH("casino_slots"_J))
+			{
+				Player casinoSlotsScriptHostPlayer = NETWORK::NETWORK_GET_HOST_OF_SCRIPT("casino_slots", -1, 0);
+				auto casinoSlotsScriptHostPlayerId = casinoSlotsScriptHostPlayer.GetId();
+				auto selfPlayerId = Self::GetPlayer().GetId();
+				if (casinoSlotsScriptHostPlayerId != selfPlayerId)
+				{
+					Scripts::ForceScriptHost(Scripts::FindScriptThread("casino_slots"_J));
+				}
+
+				int* spin_state = ScriptLocal("casino_slots"_J, spin_state_var).As<int*>();
+				// waiting for reset until next time using
+				while (!spin_state_whitelist.contains(*spin_state))
+				{
+					ScriptMgr::Yield();
+					spin_state = ScriptLocal("casino_slots"_J, spin_state_var).As<int*>();
+					if (spin_state == nullptr){
+						return;
+					}
+				}
+
+				for (int slots_iter = 3; slots_iter <= 196; ++slots_iter)
+				{
+					if (!slots_blacklist.contains(slots_iter))
+					{
+						int slot_result = 6;
+						std::srand(static_cast<unsigned int>(std::time(0)) + slots_iter);
+						slot_result = 3 + std ::rand() % 7; // Generates a pseudo random number [3,9] 
+						*ScriptLocal("casino_slots"_J, slots_random_results_table + slots_iter).As<int*>() = slot_result;
+					}
+				}
+			}
+		}
+	};
+
+	static CasinoManipulateRigSlotMachines _CasinoManipulateRigSlotMachines{"casinomanipulaterigslotmachines", "操控老虎机", "让你每次都能赢老虎机"};
+}

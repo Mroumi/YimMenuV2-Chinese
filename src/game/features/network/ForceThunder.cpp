@@ -1,1 +1,34 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvTG9vcGVkQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJnYW1lL2JhY2tlbmQvU2VsZi5ocHAiCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRzLmhwcCIKI2luY2x1ZGUgInR5cGVzL3NjcmlwdC9nbG9iYWxzL0dQQkRfRk1fMy5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgRm9yY2VUaHVuZGVyIDogcHVibGljIExvb3BlZENvbW1hbmQKCXsKCQl1c2luZyBMb29wZWRDb21tYW5kOjpMb29wZWRDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25UaWNrKCkgb3ZlcnJpZGUKCQl7CgkJCWlmIChhdXRvIGdsb2JhbCA9IEdQQkRfRk1fMzo6R2V0KCk7IGdsb2JhbCAmJiBTY3JpcHRzOjpTYWZlVG9Nb2RpZnlGcmVlbW9kZUJyb2FkY2FzdEdsb2JhbHMoKSkKCQkJewoJCQkJZ2xvYmFsLT5FbnRyaWVzW1NlbGY6OkdldFBsYXllcigpLkdldElkKCldLkJvc3NHb29uLkFjdGl2ZUZyZWVtb2RlRXZlbnRzWzBdIHw9ICgxIDw8IDkpOwoJCQkJZ2xvYmFsLT5FbnRyaWVzW1NlbGY6OkdldFBsYXllcigpLkdldElkKCldLkJvc3NHb29uLkFjdGl2ZUZyZWVtb2RlRXZlbnRzWzBdIHw9ICgxIDw8IDEwKTsKCQkJCWdsb2JhbC0+RW50cmllc1tTZWxmOjpHZXRQbGF5ZXIoKS5HZXRJZCgpXS5Cb3NzR29vbi5BY3RpdmVGcmVlbW9kZUV2ZW50c1swXSB8PSAoMSA8PCAxMSk7CgkJCX0KCQl9CgoJCXZpcnR1YWwgdm9pZCBPbkRpc2FibGUoKSBvdmVycmlkZQoJCXsKCQkJaWYgKGF1dG8gZ2xvYmFsID0gR1BCRF9GTV8zOjpHZXQoKTsgZ2xvYmFsICYmIFNjcmlwdHM6OlNhZmVUb01vZGlmeUZyZWVtb2RlQnJvYWRjYXN0R2xvYmFscygpKQoJCQl7CgkJCQlnbG9iYWwtPkVudHJpZXNbU2VsZjo6R2V0UGxheWVyKCkuR2V0SWQoKV0uQm9zc0dvb24uQWN0aXZlRnJlZW1vZGVFdmVudHNbMF0gJj0gfigxIDw8IDkpOwoJCQkJZ2xvYmFsLT5FbnRyaWVzW1NlbGY6OkdldFBsYXllcigpLkdldElkKCldLkJvc3NHb29uLkFjdGl2ZUZyZWVtb2RlRXZlbnRzWzBdICY9IH4oMSA8PCAxMCk7CgkJCQlnbG9iYWwtPkVudHJpZXNbU2VsZjo6R2V0UGxheWVyKCkuR2V0SWQoKV0uQm9zc0dvb24uQWN0aXZlRnJlZW1vZGVFdmVudHNbMF0gJj0gfigxIDw8IDExKTsKCQkJfQoJCX0KCX07CgoJc3RhdGljIEZvcmNlVGh1bmRlciBfRm9yY2VUaHVuZGVyeyJmb3JjZXRodW5kZXIiLCAi5by65Yi26Zu36ZuoIiwgIuS4uuaImOWxgOS4reaJgOacieeOqeWutuW8uuWItumbt+mbqOWkqeawlCJ9Owp9
+﻿#include "core/commands/LoopedCommand.hpp"
+#include "game/backend/Self.hpp"
+#include "game/gta/Scripts.hpp"
+#include "types/script/globals/GPBD_FM_3.hpp"
+
+namespace YimMenu::Features
+{
+	class ForceThunder : public LoopedCommand
+	{
+		using LoopedCommand::LoopedCommand;
+
+		virtual void OnTick() override
+		{
+			if (auto global = GPBD_FM_3::Get(); global && Scripts::SafeToModifyFreemodeBroadcastGlobals())
+			{
+				global->Entries[Self::GetPlayer().GetId()].BossGoon.ActiveFreemodeEvents[0] |= (1 << 9);
+				global->Entries[Self::GetPlayer().GetId()].BossGoon.ActiveFreemodeEvents[0] |= (1 << 10);
+				global->Entries[Self::GetPlayer().GetId()].BossGoon.ActiveFreemodeEvents[0] |= (1 << 11);
+			}
+		}
+
+		virtual void OnDisable() override
+		{
+			if (auto global = GPBD_FM_3::Get(); global && Scripts::SafeToModifyFreemodeBroadcastGlobals())
+			{
+				global->Entries[Self::GetPlayer().GetId()].BossGoon.ActiveFreemodeEvents[0] &= ~(1 << 9);
+				global->Entries[Self::GetPlayer().GetId()].BossGoon.ActiveFreemodeEvents[0] &= ~(1 << 10);
+				global->Entries[Self::GetPlayer().GetId()].BossGoon.ActiveFreemodeEvents[0] &= ~(1 << 11);
+			}
+		}
+	};
+
+	static ForceThunder _ForceThunder{"forcethunder", "强制雷雨", "为战局中所有玩家强制雷雨天气"};
+}

@@ -1,1 +1,17 @@
-77u/I2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCgpuYW1lc3BhY2UgWWltTWVudTo6RmVhdHVyZXMKewoJY2xhc3MgRGVsZXRlVmVoaWNsZSA6IHB1YmxpYyBQbGF5ZXJDb21tYW5kCgl7CgkJdXNpbmcgUGxheWVyQ29tbWFuZDo6UGxheWVyQ29tbWFuZDsKCgkJdmlydHVhbCB2b2lkIE9uQ2FsbChQbGF5ZXIgcGxheWVyKSBvdmVycmlkZQoJCXsKCQkJaWYgKGF1dG8gcGVkID0gcGxheWVyLkdldFBlZCgpKQoJCQkJRW50aXR5OjpEZWxldGVOZXR3b3JrKHBlZC5HZXRWZWhpY2xlT2JqZWN0SWQoKSk7CgkJfQoJfTsKCglzdGF0aWMgRGVsZXRlVmVoaWNsZSBfRGVsZXRlVmVoaWNsZXsiZGVsZXRldmVoIiwgIuWIoOmZpOi9veWFtyIsICLliKDpmaTnjqnlrrbmiYDlnKjnmoTovb3lhbcifTsKfQ==
+﻿#include "game/commands/PlayerCommand.hpp"
+
+namespace YimMenu::Features
+{
+	class DeleteVehicle : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+
+		virtual void OnCall(Player player) override
+		{
+			if (auto ped = player.GetPed())
+				Entity::DeleteNetwork(ped.GetVehicleObjectId());
+		}
+	};
+
+	static DeleteVehicle _DeleteVehicle{"deleteveh", "删除载具", "删除玩家所在的载具"};
+}

@@ -1,1 +1,35 @@
-77u/I2luY2x1ZGUgImdhbWUvYmFja2VuZC9TZWxmLmhwcCIKI2luY2x1ZGUgImdhbWUvY29tbWFuZHMvUGxheWVyQ29tbWFuZC5ocHAiCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvZ2xvYmFscy9HbG9iYWxQbGF5ZXJCRC5ocHAiCiNpbmNsdWRlICJ0eXBlcy9zY3JpcHQvU2NyaXB0RXZlbnQuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCWNsYXNzIEJsYWNrc2NyZWVuIDogcHVibGljIFBsYXllckNvbW1hbmQKCXsKCQl1c2luZyBQbGF5ZXJDb21tYW5kOjpQbGF5ZXJDb21tYW5kOwoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKFBsYXllciBwbGF5ZXIpIG92ZXJyaWRlCgkJewoJCQlPbkNhbGwoc3RkOjp2ZWN0b3J7cGxheWVyfSk7CgkJfQoKCQl2aXJ0dWFsIHZvaWQgT25DYWxsKGNvbnN0IHN0ZDo6dmVjdG9yPFBsYXllcj4mIHBsYXllcnMpIG92ZXJyaWRlCgkJewoJCQlTQ1JJUFRfRVZFTlRfU0VORF9UT19QUk9QRVJUWSBtZXNzYWdlOwoJCQltZXNzYWdlLk93bmVyID0gU2VsZjo6R2V0UGxheWVyKCkuR2V0SWQoKTsKCQkJbWVzc2FnZS5Qcm9wZXJ0eUluZGV4ID0gMTE0OwoJCQltZXNzYWdlLlN1YlByb3BlcnlJbmRleCA9IDk5OTsKCQkJbWVzc2FnZS5NaXNzaW9uUGFzc05vdGlmeTEgPSB0cnVlOwoJCQltZXNzYWdlLk1pc3Npb25QYXNzTm90aWZ5MiA9IHRydWU7CgkJCW1lc3NhZ2UuUEFEXzAwMDQgPSA5OTk7CgkJCW1lc3NhZ2UuVmFyaWF0aW9uID0gOTk5OwoJCQltZXNzYWdlLkZsYWdzID0gMzsgCgkJCWZvciAoYXV0byYgcGxheWVyIDogcGxheWVycykKCQkJCW1lc3NhZ2UuU2V0UGxheWVyKHBsYXllci5HZXRJZCgpKTsKCQkJbWVzc2FnZS5TZW5kKCk7CgkJfQoJfTsKCglzdGF0aWMgQmxhY2tzY3JlZW4gX0JsYWNrc2NyZWVueyJibGFja3NjcmVlbiIsICLpu5HlsY8iLCAi5bCG546p5a625Zuw5Zyo5peg6ZmQ5Yqg6L2955S76Z2i5Lit77yM5Y+q6IO96YCa6L+H6YeN5ZCv5ri45oiP6Kej5YazIn07Cn0=
+﻿#include "game/backend/Self.hpp"
+#include "game/commands/PlayerCommand.hpp"
+#include "types/script/globals/GlobalPlayerBD.hpp"
+#include "types/script/ScriptEvent.hpp"
+
+namespace YimMenu::Features
+{
+	class Blackscreen : public PlayerCommand
+	{
+		using PlayerCommand::PlayerCommand;
+
+		virtual void OnCall(Player player) override
+		{
+			OnCall(std::vector{player});
+		}
+
+		virtual void OnCall(const std::vector<Player>& players) override
+		{
+			SCRIPT_EVENT_SEND_TO_PROPERTY message;
+			message.Owner = Self::GetPlayer().GetId();
+			message.PropertyIndex = 114;
+			message.SubProperyIndex = 999;
+			message.MissionPassNotify1 = true;
+			message.MissionPassNotify2 = true;
+			message.PAD_0004 = 999;
+			message.Variation = 999;
+			message.Flags = 3; 
+			for (auto& player : players)
+				message.SetPlayer(player.GetId());
+			message.Send();
+		}
+	};
+
+	static Blackscreen _Blackscreen{"blackscreen", "黑屏", "将玩家困在无限加载画面中，只能通过重启游戏解决"};
+}

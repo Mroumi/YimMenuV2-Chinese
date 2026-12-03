@@ -1,1 +1,29 @@
-77u/I2luY2x1ZGUgImNvcmUvaG9va2luZy9EZXRvdXJIb29rLmhwcCIKI2luY2x1ZGUgImNvcmUvY29tbWFuZHMvQm9vbENvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9ob29rcy9Ib29rcy5ocHAiCiNpbmNsdWRlICJ0eXBlcy9lbnRpdHkvQ0R5bmFtaWNFbnRpdHkuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvUGVkLmhwcCIKI2luY2x1ZGUgImdhbWUvcG9pbnRlcnMvUG9pbnRlcnMuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6Okhvb2tzCnsKCXN0YXRpYyBCb29sQ29tbWFuZCBfQWltYm90UmVsZWFzZURlYWRQZWR7ImFpbWJvdHJlbGVhc2VkZWFkcGVkIiwgIumHiuaUvuatu+S6oeebruaghyIsICLnm67moIfmrbvkuqHlkI7op6PpmaTplIHlrpoifTsKCglib29sIE1pc2M6OkFzc2lzdGVkQWltU2hvdWxkUmVsZWFzZUVudGl0eShfX2ludDY0IGExKQoJewoJCWF1dG8gZW50aXR5ID0gKihDRHluYW1pY0VudGl0eSoqKShhMSArIDB4MzgpOwoKCQlpZiAoZW50aXR5ICYmIGVudGl0eS0+SXNQZWQoKSAmJiBQZWQoZW50aXR5KS5Jc0RlYWQoKSkKCQl7CgkJCSooQ0R5bmFtaWNFbnRpdHkqKikoYTEgKyAweDM4KSA9IG51bGxwdHI7CgkJCWlmICghUG9pbnRlcnMuQXNzaXN0ZWRBaW1GaW5kTmV3VGFyZ2V0KGExKSkKCQkJewoJCQkJKihDRHluYW1pY0VudGl0eSoqKShhMSArIDB4MzgpID0gZW50aXR5OyAvLyBmYWlsZWQsIHJlc3RvcmUgb3JpZ2luYWwgZW50aXR5IHRvIGF2b2lkIGlzc3VlcwoJCQkJaWYgKF9BaW1ib3RSZWxlYXNlRGVhZFBlZC5HZXRTdGF0ZSgpKQoJCQkJCXJldHVybiB0cnVlOwoJCQl9CgkJfQoKCQlyZXR1cm4gQmFzZUhvb2s6OkdldDxNaXNjOjpBc3Npc3RlZEFpbVNob3VsZFJlbGVhc2VFbnRpdHksIERldG91ckhvb2s8ZGVjbHR5cGUoJk1pc2M6OkFzc2lzdGVkQWltU2hvdWxkUmVsZWFzZUVudGl0eSk+PigpLT5PcmlnaW5hbCgpKGExKTsKCX0KfQ==
+﻿#include "core/hooking/DetourHook.hpp"
+#include "core/commands/BoolCommand.hpp"
+#include "game/hooks/Hooks.hpp"
+#include "types/entity/CDynamicEntity.hpp"
+#include "game/gta/Ped.hpp"
+#include "game/pointers/Pointers.hpp"
+
+namespace YimMenu::Hooks
+{
+	static BoolCommand _AimbotReleaseDeadPed{"aimbotreleasedeadped", "释放死亡目标", "目标死亡后解除锁定"};
+
+	bool Misc::AssistedAimShouldReleaseEntity(__int64 a1)
+	{
+		auto entity = *(CDynamicEntity**)(a1 + 0x38);
+
+		if (entity && entity->IsPed() && Ped(entity).IsDead())
+		{
+			*(CDynamicEntity**)(a1 + 0x38) = nullptr;
+			if (!Pointers.AssistedAimFindNewTarget(a1))
+			{
+				*(CDynamicEntity**)(a1 + 0x38) = entity; // failed, restore original entity to avoid issues
+				if (_AimbotReleaseDeadPed.GetState())
+					return true;
+			}
+		}
+
+		return BaseHook::Get<Misc::AssistedAimShouldReleaseEntity, DetourHook<decltype(&Misc::AssistedAimShouldReleaseEntity)>>()->Original()(a1);
+	}
+}

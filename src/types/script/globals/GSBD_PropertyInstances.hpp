@@ -1,1 +1,13 @@
-I3ByYWdtYSBvbmNlDQojaW5jbHVkZSAiLi4vdHlwZXMuaHBwIg0KDQovLyB0aGlzIGlzIHdoeSB5b3VyIGFwYXJ0bWVudCBnZW5lcmFsbHkgdGFrZXMgeWVhcnMgdG8gbG9hZA0Kc3RydWN0IEdTQkRfUHJvcGVydHlJbnN0YW5jZXMNCnsNCglTQ1JfQVJSQVk8R0FNRVJfSEFORExFLCAzMj4gUHJvcGVydHlPd25lcnM7DQoJdWludDY0X3QgUEFEXzA0MTdbMTRdOyAvLyB1bnVzZWQNCglTQ1JfQVJSQVk8dWludDY0X3QsIDMyPiBQcm9wZXJ0eU93bmVySW5zdGFuY2VzOw0KDQoJc3RhdGljIEdTQkRfUHJvcGVydHlJbnN0YW5jZXMqIEdldCgpOw0KfTsNCnN0YXRpY19hc3NlcnQoc2l6ZW9mKEdTQkRfUHJvcGVydHlJbnN0YW5jZXMpID09IDQ2NCAqIDgpOw==
+#pragma once
+#include "../types.hpp"
+
+// this is why your apartment generally takes years to load
+struct GSBD_PropertyInstances
+{
+	SCR_ARRAY<GAMER_HANDLE, 32> PropertyOwners;
+	uint64_t PAD_0417[14]; // unused
+	SCR_ARRAY<uint64_t, 32> PropertyOwnerInstances;
+
+	static GSBD_PropertyInstances* Get();
+};
+static_assert(sizeof(GSBD_PropertyInstances) == 464 * 8);

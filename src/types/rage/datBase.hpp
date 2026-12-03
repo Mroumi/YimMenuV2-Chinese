@@ -1,1 +1,10 @@
-I3ByYWdtYSBvbmNlDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCWNsYXNzIGRhdEJhc2UNCgl7DQoJcHVibGljOg0KCQl2aXJ0dWFsIH5kYXRCYXNlKCkgPSBkZWZhdWx0Ow0KCX07IC8vU2l6ZTogMHgwMDA4DQoJc3RhdGljX2Fzc2VydChzaXplb2YoZGF0QmFzZSkgPT0gMHg4KTsNCn0=
+#pragma once
+namespace rage
+{
+	class datBase
+	{
+	public:
+		virtual ~datBase() = default;
+	}; //Size: 0x0008
+	static_assert(sizeof(datBase) == 0x8);
+}

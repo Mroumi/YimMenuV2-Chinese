@@ -1,1 +1,51 @@
-I2luY2x1ZGUgIkludENvbW1hbmQuaHBwIg0KI2luY2x1ZGUgImNvcmUvYmFja2VuZC9GaWJlclBvb2wuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudQ0Kew0KCXZvaWQgSW50Q29tbWFuZDo6T25DYWxsKCkNCgl7DQoJfQ0KDQoJdm9pZCBJbnRDb21tYW5kOjpTYXZlU3RhdGUobmxvaG1hbm46Ompzb24mIHZhbHVlKQ0KCXsNCgkJdmFsdWUgPSBtX1N0YXRlOw0KCX0NCg0KCXZvaWQgSW50Q29tbWFuZDo6TG9hZFN0YXRlKG5sb2htYW5uOjpqc29uJiB2YWx1ZSkNCgl7DQoJCW1fU3RhdGUgPSB2YWx1ZTsNCgl9DQoNCglJbnRDb21tYW5kOjpJbnRDb21tYW5kKHN0ZDo6c3RyaW5nIG5hbWUsIHN0ZDo6c3RyaW5nIGxhYmVsLCBzdGQ6OnN0cmluZyBkZXNjcmlwdGlvbiwgc3RkOjpvcHRpb25hbDxpbnQ+IG1pbiwgc3RkOjpvcHRpb25hbDxpbnQ+IG1heCwgaW50IGRlZl92YWwpIDoNCgkgICAgQ29tbWFuZChuYW1lLCBsYWJlbCwgZGVzY3JpcHRpb24sIDApLA0KCSAgICBtX01pbihtaW4pLA0KCSAgICBtX01heChtYXgpLA0KCSAgICBtX1N0YXRlKGRlZl92YWwpDQoJew0KCX0NCg0KCWludCBJbnRDb21tYW5kOjpHZXRTdGF0ZSgpDQoJew0KCQlyZXR1cm4gbV9TdGF0ZTsNCgl9DQoNCgl2b2lkIEludENvbW1hbmQ6OlNldFN0YXRlKGludCBzdGF0ZSkNCgl7DQoJCUZpYmVyUG9vbDo6UHVzaChbdGhpc10gew0KCQkJT25DaGFuZ2UoKTsNCgkJfSk7DQoJCW1fU3RhdGUgPSBzdGF0ZTsNCgkJTWFya0RpcnR5KCk7DQoJfQ0KDQoJc3RkOjpvcHRpb25hbDxpbnQ+IEludENvbW1hbmQ6OkdldE1pbmltdW0oKQ0KCXsNCgkJcmV0dXJuIG1fTWluOw0KCX0NCg0KCXN0ZDo6b3B0aW9uYWw8aW50PiBJbnRDb21tYW5kOjpHZXRNYXhpbXVtKCkNCgl7DQoJCXJldHVybiBtX01heDsNCgl9DQp9
+#include "IntCommand.hpp"
+#include "core/backend/FiberPool.hpp"
+
+namespace YimMenu
+{
+	void IntCommand::OnCall()
+	{
+	}
+
+	void IntCommand::SaveState(nlohmann::json& value)
+	{
+		value = m_State;
+	}
+
+	void IntCommand::LoadState(nlohmann::json& value)
+	{
+		m_State = value;
+	}
+
+	IntCommand::IntCommand(std::string name, std::string label, std::string description, std::optional<int> min, std::optional<int> max, int def_val) :
+	    Command(name, label, description, 0),
+	    m_Min(min),
+	    m_Max(max),
+	    m_State(def_val)
+	{
+	}
+
+	int IntCommand::GetState()
+	{
+		return m_State;
+	}
+
+	void IntCommand::SetState(int state)
+	{
+		FiberPool::Push([this] {
+			OnChange();
+		});
+		m_State = state;
+		MarkDirty();
+	}
+
+	std::optional<int> IntCommand::GetMinimum()
+	{
+		return m_Min;
+	}
+
+	std::optional<int> IntCommand::GetMaximum()
+	{
+		return m_Max;
+	}
+}

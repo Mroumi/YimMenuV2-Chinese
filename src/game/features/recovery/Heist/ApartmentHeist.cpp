@@ -1,1 +1,161 @@
-77u/I2luY2x1ZGUgImNvcmUvY29tbWFuZHMvSW50Q29tbWFuZC5ocHAiCiNpbmNsdWRlICJjb3JlL2NvbW1hbmRzL0NvbW1hbmQuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvU3RhdHMuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1BsYXllcnMuaHBwIgojaW5jbHVkZSAiZ2FtZS9ndGEvU2NyaXB0R2xvYmFsLmhwcCIKI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdExvY2FsLmhwcCIKI2luY2x1ZGUgImNvcmUvYmFja2VuZC9TY3JpcHRNZ3IuaHBwIgojaW5jbHVkZSAidHlwZXMvc2NyaXB0L2dsb2JhbHMvR2xvYmFsUGxheWVyQkQuaHBwIgojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL1NlbGYuaHBwIgoKbmFtZXNwYWNlIFlpbU1lbnU6OkZlYXR1cmVzCnsKCW5hbWVzcGFjZSBBcGFydG1lbnRIZWlzdAoJewoJCXN0YXRpYyBJbnRDb21tYW5kIF9BcGFydG1lbnRIZWlzdEN1dDF7ImFwYXJ0bWVudGhlaXN0Y3V0MSIsICLnjqnlrrYgMSIsICLnjqnlrrYgMSDliIbmiJAiLCBzdGQ6Om51bGxvcHQsIHN0ZDo6bnVsbG9wdCwgMH07CgkJc3RhdGljIEludENvbW1hbmQgX0FwYXJ0bWVudEhlaXN0Q3V0MnsiYXBhcnRtZW50aGVpc3RjdXQyIiwgIueOqeWutiAyIiwgIueOqeWutiAyIOWIhuaIkCIsIHN0ZDo6bnVsbG9wdCwgc3RkOjpudWxsb3B0LCAwfTsKCQlzdGF0aWMgSW50Q29tbWFuZCBfQXBhcnRtZW50SGVpc3RDdXQzeyJhcGFydG1lbnRoZWlzdGN1dDMiLCAi546p5a62IDMiLCAi546p5a62IDMg5YiG5oiQIiwgc3RkOjpudWxsb3B0LCBzdGQ6Om51bGxvcHQsIDB9OwoJCXN0YXRpYyBJbnRDb21tYW5kIF9BcGFydG1lbnRIZWlzdEN1dDR7ImFwYXJ0bWVudGhlaXN0Y3V0NCIsICLnjqnlrrYgNCIsICLnjqnlrrYgNCDliIbmiJAiLCBzdGQ6Om51bGxvcHQsIHN0ZDo6bnVsbG9wdCwgMH07CgoJCWNsYXNzIFNldEN1dHMgOiBwdWJsaWMgQ29tbWFuZAoJCXsKCQkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCQl7CgkJCQlhdXRvIGJhc2UxID0gU2NyaXB0R2xvYmFsKDE5MzY0MDYpLkF0KDEpOwoJCQkJYXV0byBiYXNlMiA9IFNjcmlwdEdsb2JhbCgxOTM4Mzc0KS5BdCgzMDA4KTsKCgkJCQkqYmFzZTEuQXQoMCwgMSkuQXM8aW50Kj4oKSA9IDEwMCAtIChfQXBhcnRtZW50SGVpc3RDdXQxLkdldFN0YXRlKCkgKyBfQXBhcnRtZW50SGVpc3RDdXQyLkdldFN0YXRlKCkgKyBfQXBhcnRtZW50SGVpc3RDdXQzLkdldFN0YXRlKCkgKyBfQXBhcnRtZW50SGVpc3RDdXQ0LkdldFN0YXRlKCkpOwoJCQkJKmJhc2UxLkF0KDEsIDEpLkFzPGludCo+KCkgPSBfQXBhcnRtZW50SGVpc3RDdXQyLkdldFN0YXRlKCk7CgkJCQkqYmFzZTEuQXQoMiwgMSkuQXM8aW50Kj4oKSA9IF9BcGFydG1lbnRIZWlzdEN1dDMuR2V0U3RhdGUoKTsKCQkJCSpiYXNlMS5BdCgzLCAxKS5BczxpbnQqPigpID0gX0FwYXJ0bWVudEhlaXN0Q3V0NC5HZXRTdGF0ZSgpOwoKCQkJCVNjcmlwdE1ncjo6WWllbGQoNTAwbXMpOwoKCQkJCSpiYXNlMi5BdCgwLCAxKS5BczxpbnQqPigpID0gLTEgKiAoKmJhc2UxLkF0KDAsIDEpLkFzPGludCo+KCkgKyAqYmFzZTEuQXQoMSwgMSkuQXM8aW50Kj4oKSArICpiYXNlMS5BdCgyLCAxKS5BczxpbnQqPigpICsgKmJhc2UxLkF0KDMsIDEpLkFzPGludCo+KCkgLSAxMDApOwoJCQkJCgkJCQlmb3IgKGludCBpID0gMTsgaSA8PSAzOyBpKyspCgkJCQl7CgkJCQkJKmJhc2UyLkF0KGksIDEpLkFzPGludCo+KCkgPSAqYmFzZTEuQXQoaSwgMSkuQXM8aW50Kj4oKTsKCQkJCX0KCQkJfQoJCX07CgoJCWNsYXNzIEZvcmNlUmVhZHkgOiBwdWJsaWMgQ29tbWFuZAoJCXsKCQkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCQl7CgkJCQlpZiAoYXV0byBncGJkID0gR2xvYmFsUGxheWVyQkQ6OkdldCgpOyBncGJkICYmIFNjcmlwdHM6OlNhZmVUb01vZGlmeUZyZWVtb2RlQnJvYWRjYXN0R2xvYmFscygpKQoJCQkJewoJCQkJCWZvciAoYXV0byYgcGxheWVyIDogUGxheWVyczo6R2V0UGxheWVycygpKQoJCQkJCXsKCQkJCQkJZ3BiZC0+RW50cmllc1twbGF5ZXIuc2Vjb25kLkdldElkKCldLkhlaXN0Q3V0U2VsZWN0aW9uU3RhZ2UgPSA2OwoJCQkJCX0KCQkJCX0KCQkJfQoJCX07CgoJCWNsYXNzIFNldHVwIDogcHVibGljIENvbW1hbmQKCQl7CgkJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQkJewoJCQkJU3RhdHM6OlNldEludCgiTVBYX0hFSVNUX1BMQU5OSU5HX1NUQUdFIiwgLTEpOwoJCQl9CgkJfTsKCgkJY2xhc3MgU2tpcEhhY2tpbmcgOiBwdWJsaWMgQ29tbWFuZAoJCXsKCQkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCQl7CgkJCQlpZiAoYXV0byB0aHJlYWQgPSBTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkKCJmbV9taXNzaW9uX2NvbnRyb2xsZXIiX0opKQoJCQkJewoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDEyMjM5KS5BdCgyNCkuQXM8aW50Kj4oKSA9IDc7CgkJCQkJKlNjcmlwdExvY2FsKHRocmVhZCwgMTAyMzMpLkFzPGludCo+KCkgPSAqU2NyaXB0TG9jYWwodGhyZWFkLCAxMDIzMykuQXM8aW50Kj4oKSB8ICgxIDw8IDkpOwoJCQkJfQoJCQl9CgkJfTsKCgkJY2xhc3MgU2tpcERyaWxsaW5nIDogcHVibGljIENvbW1hbmQKCQl7CgkJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQkJewoJCQkJaWYgKGF1dG8gdGhyZWFkID0gU2NyaXB0czo6RmluZFNjcmlwdFRocmVhZCgiZm1fbWlzc2lvbl9jb250cm9sbGVyIl9KKSkKCQkJCXsKCQkJCQkqU2NyaXB0TG9jYWwodGhyZWFkLCAxMDUyNykuQXQoMTEpLkFzPGZsb2F0Kj4oKSA9IDEwMC4wZjsKCQkJCX0KCQkJfQoJCX07CgoJCWNsYXNzIFNraXBTd2lwaW5nIDogcHVibGljIENvbW1hbmQKCQl7CgkJCXVzaW5nIENvbW1hbmQ6OkNvbW1hbmQ7CgoJCQl2aXJ0dWFsIHZvaWQgT25DYWxsKCkgb3ZlcnJpZGUKCQkJewoJCQkJaWYgKGF1dG8gdGhyZWFkID0gU2NyaXB0czo6RmluZFNjcmlwdFRocmVhZCgiZm1fbWlzc2lvbl9jb250cm9sbGVyIl9KKSkKCQkJCXsKCQkJCQkqU2NyaXB0TG9jYWwodGhyZWFkLCAzMjc4NSkuQXQoU2VsZjo6R2V0UGxheWVyKCkuR2V0SWQoKSwgMjk0KS5BdCgxNDMpLkFzPGludCo+KCkgPSA4OwoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDY0NjU1KS5BczxpbnQqPigpID0gNTsKCQkJCX0KCQkJfQoJCX07CgoJCWNsYXNzIEluc3RhbnRGaW5pc2ggOiBwdWJsaWMgQ29tbWFuZAoJCXsKCQkJdXNpbmcgQ29tbWFuZDo6Q29tbWFuZDsKCgkJCXZpcnR1YWwgdm9pZCBPbkNhbGwoKSBvdmVycmlkZQoJCQl7CgkJCQlpZiAoYXV0byB0aHJlYWQgPSBTY3JpcHRzOjpGaW5kU2NyaXB0VGhyZWFkKCJmbV9taXNzaW9uX2NvbnRyb2xsZXIiX0opKQoJCQkJewoJCQkJCVNjcmlwdHM6OkZvcmNlU2NyaXB0SG9zdCh0aHJlYWQpOwoJCQkJCVNjcmlwdE1ncjo6WWllbGQoNTAwbXMpOwoKCQkJCQkqU2NyaXB0TG9jYWwodGhyZWFkLCAyMDQxMikuQXQoMTcyNSkuQXQoMCwgMSkuQXM8aW50Kj4oKSA9IDgwOwoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDIwNDEyKS5BczxpbnQqPigpID0gMTI7CgkJCQkJKlNjcmlwdExvY2FsKHRocmVhZCwgMjkzMjYpLkF0KDAsIDEpLkFzPGludCo+KCkgPSA5OTk5OTsKCQkJCQkqU2NyaXB0TG9jYWwodGhyZWFkLCAzMjc4NSkuQXQoMCwgMjk0KS5BdCg2OCkuQXM8aW50Kj4oKSA9IDk5OTk5OwoJCQkJfQoJCQkJLy8gVE9ETzogZmluZCBhIHdheSBvZiBnZXR0aW5nIGN1cnJlbnQgaGVpc3QgaW5mbyBzbyB0aGF0IEluc3RhbnRGaW5pc2hQYWNpZmljIGNhbiBiZSBpbXBsZW1lbnRlZCBoZXJlIGNvbmRpdGlvbmFsbHkuCgkJCX0KCQl9OwoKCQljbGFzcyBJbnN0YW50RmluaXNoUGFjaWZpYyA6IHB1YmxpYyBDb21tYW5kCgkJewoJCQl1c2luZyBDb21tYW5kOjpDb21tYW5kOwoKCQkJdmlydHVhbCB2b2lkIE9uQ2FsbCgpIG92ZXJyaWRlCgkJCXsKCQkJCWlmIChhdXRvIHRocmVhZCA9IFNjcmlwdHM6OkZpbmRTY3JpcHRUaHJlYWQoImZtX21pc3Npb25fY29udHJvbGxlciJfSikpCgkJCQl7CgkJCQkJU2NyaXB0czo6Rm9yY2VTY3JpcHRIb3N0KHRocmVhZCk7CgkJCQkJU2NyaXB0TWdyOjpZaWVsZCg1MDBtcyk7CgoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDIwNDEyKS5BdCgyNjg2KS5BczxpbnQqPigpID0gMTg3NTAwMDsKCQkJCQkqU2NyaXB0TG9jYWwodGhyZWFkLCAyMDQxMikuQXQoMTA2MikuQXM8aW50Kj4oKSA9IDU7CgkJCQkJKlNjcmlwdExvY2FsKHRocmVhZCwgMjA0MTIpLkFzPGludCo+KCkgPSAxMjsKCQkJCQkqU2NyaXB0TG9jYWwodGhyZWFkLCAyOTMyNikuQXQoMCwgMSkuQXM8aW50Kj4oKSA9IDk5OTk5OwoJCQkJCSpTY3JpcHRMb2NhbCh0aHJlYWQsIDMyNzg1KS5BdCgwLCAyOTQpLkF0KDY4KS5BczxpbnQqPigpID0gOTk5OTk7CgkJCQl9CgkJCX0KCQl9OwoKCQlzdGF0aWMgU2V0Q3V0cyBfQXBhcnRtZW50SGVpc3RTZXRDdXRzeyJhcGFydG1lbnRoZWlzdHNldGN1dHMiLCAi6K6+572u5YiG5oiQIiwgIuiuvue9ruaKouWKq+WIhuaIkCJ9OwoJCXN0YXRpYyBGb3JjZVJlYWR5IF9BcGFydG1lbnRIZWlzdEZvcmNlUmVhZHl7ImFwYXJ0bWVudGhlaXN0Zm9yY2VyZWFkeSIsICLlvLrliLblh4blpIciLCAi5by65Yi25omA5pyJ546p5a625YeG5aSHIn07CgkJc3RhdGljIFNldHVwIF9BcGFydG1lbnRIZWlzdFNldHVweyJhcGFydG1lbnRoZWlzdHNldHVwIiwgIuWHhuWkh+S7u+WKoSIsICLorr7nva7lvZPliY3lhazlr5PmiqLliqvku7vliqEifTsKCQlzdGF0aWMgU2tpcEhhY2tpbmcgX0FwYXJ0bWVudEhlaXN0U2tpcEhhY2tpbmd7ImFwYXJ0bWVudGhlaXN0c2tpcGhhY2tpbmciLCAi6Lez6L+H6buR5a6iIiwgIui3s+i/h+m7keWuoueOr+iKgiJ9OwoJCXN0YXRpYyBTa2lwRHJpbGxpbmcgX0FwYXJ0bWVudEhlaXN0U2tpcERyaWxsaW5neyJhcGFydG1lbnRoZWlzdHNraXBkcmlsbGluZyIsICLot7Pov4fpkrvlrZQiLCAi6Lez6L+H6ZK75a2U546v6IqCIn07CgkJc3RhdGljIFNraXBTd2lwaW5nIF9BcGFydG1lbnRIZWlzdFNraXBTd2lwaW5neyJhcGFydG1lbnRoZWlzdHNraXBzd2lwaW5nIiwgIui3s+i/h+WIt+WNoSIsICLot7Pov4fliLfljaHnjq/oioIifTsKCQlzdGF0aWMgSW5zdGFudEZpbmlzaCBfQXBhcnRtZW50SGVpc3RJbnN0YW50RmluaXNoeyJhcGFydG1lbnRoZWlzdGluc3RhbnRmaW5pc2giLCAi56uL5Y2z5a6M5oiQIiwgIueri+WNs+mAmui/h+aKouWKq+S7u+WKoSJ9OwoJCXN0YXRpYyBJbnN0YW50RmluaXNoUGFjaWZpYyBfQXBhcnRtZW50SGVpc3RJbnN0YW50RmluaXNoUGFjaWZpY3siYXBhcnRtZW50aGVpc3RpbnN0YW50ZmluaXNocGFjaWZpYyIsICLnq4vljbPlrozmiJDvvIjlpKrlubPmtIvvvIkiLCAi56uL5Y2z6YCa6L+H5aSq5bmz5rSL5qCH5YeG5beu5LqLIn07Cgl9Cn0=
+﻿#include "core/commands/IntCommand.hpp"
+#include "core/commands/Command.hpp"
+#include "game/gta/Stats.hpp"
+#include "game/backend/Players.hpp"
+#include "game/gta/ScriptGlobal.hpp"
+#include "game/gta/ScriptLocal.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "types/script/globals/GlobalPlayerBD.hpp"
+#include "game/backend/Self.hpp"
+
+namespace YimMenu::Features
+{
+	namespace ApartmentHeist
+	{
+		static IntCommand _ApartmentHeistCut1{"apartmentheistcut1", "玩家 1", "玩家 1 分成", std::nullopt, std::nullopt, 0};
+		static IntCommand _ApartmentHeistCut2{"apartmentheistcut2", "玩家 2", "玩家 2 分成", std::nullopt, std::nullopt, 0};
+		static IntCommand _ApartmentHeistCut3{"apartmentheistcut3", "玩家 3", "玩家 3 分成", std::nullopt, std::nullopt, 0};
+		static IntCommand _ApartmentHeistCut4{"apartmentheistcut4", "玩家 4", "玩家 4 分成", std::nullopt, std::nullopt, 0};
+
+		class SetCuts : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				auto base1 = ScriptGlobal(1936406).At(1);
+				auto base2 = ScriptGlobal(1938374).At(3008);
+
+				*base1.At(0, 1).As<int*>() = 100 - (_ApartmentHeistCut1.GetState() + _ApartmentHeistCut2.GetState() + _ApartmentHeistCut3.GetState() + _ApartmentHeistCut4.GetState());
+				*base1.At(1, 1).As<int*>() = _ApartmentHeistCut2.GetState();
+				*base1.At(2, 1).As<int*>() = _ApartmentHeistCut3.GetState();
+				*base1.At(3, 1).As<int*>() = _ApartmentHeistCut4.GetState();
+
+				ScriptMgr::Yield(500ms);
+
+				*base2.At(0, 1).As<int*>() = -1 * (*base1.At(0, 1).As<int*>() + *base1.At(1, 1).As<int*>() + *base1.At(2, 1).As<int*>() + *base1.At(3, 1).As<int*>() - 100);
+				
+				for (int i = 1; i <= 3; i++)
+				{
+					*base2.At(i, 1).As<int*>() = *base1.At(i, 1).As<int*>();
+				}
+			}
+		};
+
+		class ForceReady : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto gpbd = GlobalPlayerBD::Get(); gpbd && Scripts::SafeToModifyFreemodeBroadcastGlobals())
+				{
+					for (auto& player : Players::GetPlayers())
+					{
+						gpbd->Entries[player.second.GetId()].HeistCutSelectionStage = 6;
+					}
+				}
+			}
+		};
+
+		class Setup : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				Stats::SetInt("MPX_HEIST_PLANNING_STAGE", -1);
+			}
+		};
+
+		class SkipHacking : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller"_J))
+				{
+					*ScriptLocal(thread, 12239).At(24).As<int*>() = 7;
+					*ScriptLocal(thread, 10233).As<int*>() = *ScriptLocal(thread, 10233).As<int*>() | (1 << 9);
+				}
+			}
+		};
+
+		class SkipDrilling : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller"_J))
+				{
+					*ScriptLocal(thread, 10527).At(11).As<float*>() = 100.0f;
+				}
+			}
+		};
+
+		class SkipSwiping : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller"_J))
+				{
+					*ScriptLocal(thread, 32785).At(Self::GetPlayer().GetId(), 294).At(143).As<int*>() = 8;
+					*ScriptLocal(thread, 64655).As<int*>() = 5;
+				}
+			}
+		};
+
+		class InstantFinish : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller"_J))
+				{
+					Scripts::ForceScriptHost(thread);
+					ScriptMgr::Yield(500ms);
+
+					*ScriptLocal(thread, 20412).At(1725).At(0, 1).As<int*>() = 80;
+					*ScriptLocal(thread, 20412).As<int*>() = 12;
+					*ScriptLocal(thread, 29326).At(0, 1).As<int*>() = 99999;
+					*ScriptLocal(thread, 32785).At(0, 294).At(68).As<int*>() = 99999;
+				}
+				// TODO: find a way of getting current heist info so that InstantFinishPacific can be implemented here conditionally.
+			}
+		};
+
+		class InstantFinishPacific : public Command
+		{
+			using Command::Command;
+
+			virtual void OnCall() override
+			{
+				if (auto thread = Scripts::FindScriptThread("fm_mission_controller"_J))
+				{
+					Scripts::ForceScriptHost(thread);
+					ScriptMgr::Yield(500ms);
+
+					*ScriptLocal(thread, 20412).At(2686).As<int*>() = 1875000;
+					*ScriptLocal(thread, 20412).At(1062).As<int*>() = 5;
+					*ScriptLocal(thread, 20412).As<int*>() = 12;
+					*ScriptLocal(thread, 29326).At(0, 1).As<int*>() = 99999;
+					*ScriptLocal(thread, 32785).At(0, 294).At(68).As<int*>() = 99999;
+				}
+			}
+		};
+
+		static SetCuts _ApartmentHeistSetCuts{"apartmentheistsetcuts", "设置分成", "设置抢劫分成"};
+		static ForceReady _ApartmentHeistForceReady{"apartmentheistforceready", "强制准备", "强制所有玩家准备"};
+		static Setup _ApartmentHeistSetup{"apartmentheistsetup", "准备任务", "设置当前公寓抢劫任务"};
+		static SkipHacking _ApartmentHeistSkipHacking{"apartmentheistskiphacking", "跳过黑客", "跳过黑客环节"};
+		static SkipDrilling _ApartmentHeistSkipDrilling{"apartmentheistskipdrilling", "跳过钻孔", "跳过钻孔环节"};
+		static SkipSwiping _ApartmentHeistSkipSwiping{"apartmentheistskipswiping", "跳过刷卡", "跳过刷卡环节"};
+		static InstantFinish _ApartmentHeistInstantFinish{"apartmentheistinstantfinish", "立即完成", "立即通过抢劫任务"};
+		static InstantFinishPacific _ApartmentHeistInstantFinishPacific{"apartmentheistinstantfinishpacific", "立即完成（太平洋）", "立即通过太平洋标准差事"};
+	}
+}

@@ -1,1 +1,18 @@
-I2luY2x1ZGUgImNvcmUvaG9va2luZy9EZXRvdXJIb29rLmhwcCINCiNpbmNsdWRlICJnYW1lL2hvb2tzL0hvb2tzLmhwcCINCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9hbnRpY2hlYXQvQ0FudGljaGVhdENvbnRleHQuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudTo6SG9va3MNCnsNCglzdGQ6OnVpbnQzMl90IEFudGljaGVhdDo6R2V0QW50aWNoZWF0SW5pdGlhbGl6ZWRIYXNoMih2b2lkKiBhY192YXIsIHN0ZDo6dWludDMyX3Qgc2VlZCkNCgl7DQoJCWF1dG8gb3JpZyA9ICgqUG9pbnRlcnMuQW50aWNoZWF0Q29udGV4dCkgPyAoKlBvaW50ZXJzLkFudGljaGVhdENvbnRleHQpLT5tX0JhdHRsRXllRW5hYmxlZCA6IGZhbHNlOw0KCQlpZiAoKlBvaW50ZXJzLkFudGljaGVhdENvbnRleHQpDQoJCQkoKlBvaW50ZXJzLkFudGljaGVhdENvbnRleHQpLT5tX0JhdHRsRXllRW5hYmxlZCA9IHRydWU7IC8vIGludGVnIGNoZWNrcyB3aWxsIGJvb3QgdXMgb3V0IGlmIHdlIHNldCB0aGlzIG91dHNpZGUgdGhpcyBmdW5jdGlvbg0KCQlhdXRvIHJldCA9IEJhc2VIb29rOjpHZXQ8QW50aWNoZWF0OjpHZXRBbnRpY2hlYXRJbml0aWFsaXplZEhhc2gyLCBEZXRvdXJIb29rPGRlY2x0eXBlKCZBbnRpY2hlYXQ6OkdldEFudGljaGVhdEluaXRpYWxpemVkSGFzaDIpPj4oKS0+T3JpZ2luYWwoKShhY192YXIsIHNlZWQpOw0KCQlpZiAoKlBvaW50ZXJzLkFudGljaGVhdENvbnRleHQpDQoJCQkoKlBvaW50ZXJzLkFudGljaGVhdENvbnRleHQpLT5tX0JhdHRsRXllRW5hYmxlZCA9IG9yaWc7DQoJCXJldHVybiByZXQ7DQoJfQ0KfQ==
+#include "core/hooking/DetourHook.hpp"
+#include "game/hooks/Hooks.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/anticheat/CAnticheatContext.hpp"
+
+namespace YimMenu::Hooks
+{
+	std::uint32_t Anticheat::GetAnticheatInitializedHash2(void* ac_var, std::uint32_t seed)
+	{
+		auto orig = (*Pointers.AnticheatContext) ? (*Pointers.AnticheatContext)->m_BattlEyeEnabled : false;
+		if (*Pointers.AnticheatContext)
+			(*Pointers.AnticheatContext)->m_BattlEyeEnabled = true; // integ checks will boot us out if we set this outside this function
+		auto ret = BaseHook::Get<Anticheat::GetAnticheatInitializedHash2, DetourHook<decltype(&Anticheat::GetAnticheatInitializedHash2)>>()->Original()(ac_var, seed);
+		if (*Pointers.AnticheatContext)
+			(*Pointers.AnticheatContext)->m_BattlEyeEnabled = orig;
+		return ret;
+	}
+}

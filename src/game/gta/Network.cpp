@@ -1,1 +1,126 @@
-I2luY2x1ZGUgIk5ldHdvcmsuaHBwIg0KI2luY2x1ZGUgImNvcmUvYmFja2VuZC9TY3JpcHRNZ3IuaHBwIg0KI2luY2x1ZGUgImNvcmUvZnJvbnRlbmQvTm90aWZpY2F0aW9ucy5ocHAiDQojaW5jbHVkZSAiZ2FtZS9iYWNrZW5kL05hdGl2ZUhvb2tzLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9OYXRpdmVzLmhwcCINCiNpbmNsdWRlICJnYW1lL2d0YS9TY3JpcHRHbG9iYWwuaHBwIg0KI2luY2x1ZGUgImdhbWUvZ3RhL1NjcmlwdEZ1bmN0aW9uLmhwcCINCiNpbmNsdWRlICJnYW1lL3BvaW50ZXJzL1BvaW50ZXJzLmhwcCINCiNpbmNsdWRlICJ0eXBlcy9yYWdlL2F0QXJyYXkuaHBwIg0KI2luY2x1ZGUgInR5cGVzL25ldHdvcmsvcmxTZXNzaW9uSW5mby5ocHAiDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9ybFNlc3Npb25CeUdhbWVySGFuZGxlVGFza1Jlc3VsdC5ocHAiDQojaW5jbHVkZSAidHlwZXMvbmV0d29yay9ybFRhc2tTdGF0dXMuaHBwIg0KI2luY2x1ZGUgInR5cGVzL3NvY2lhbGNsdWIvcmxRdWVyeUFjY291bnRzUmVzdWx0LmhwcCINCiNpbmNsdWRlICJ0eXBlcy9zb2NpYWxjbHViL3JsR2V0QXZhdGFyc0NvbnRleHQuaHBwIg0KI2luY2x1ZGUgInR5cGVzL3NvY2lhbGNsdWIvcmxTY1Rhc2tTdGF0dXMuaHBwIg0KDQpuYW1lc3BhY2UgWWltTWVudTo6TmV0d29yaw0Kew0KCXZvaWQgTGF1bmNoSm9pblR5cGUoSm9pblR5cGUgdG9fbGF1bmNoKQ0KCXsNCgkJc3RhdGljIFNjcmlwdEZ1bmN0aW9uIHNlbmRUb0Nsb3Vkcygic2hvcF9jb250cm9sbGVyIl9KLCBTY3JpcHRQb2ludGVyKCJTZW5kVG9DbG91ZHMiLCAiMkQgMDAgMDIgMDAgMDAgNzIgNUQgPyA/ID8gNzIiKSk7DQoJCXN0YXRpYyBTY3JpcHRHbG9iYWwgam9pbl90eXBlX2dsb2JhbCgxNTc1MDQ4KTsNCg0KCQlzZW5kVG9DbG91ZHMuQ2FsbDx2b2lkPigpOw0KCQkqam9pbl90eXBlX2dsb2JhbC5BczxKb2luVHlwZSo+KCkgPSB0b19sYXVuY2g7DQoJfQ0KDQoJdm9pZCBKb2luU2Vzc2lvbkluZm8ocmFnZTo6cmxTZXNzaW9uSW5mbyogaW5mbykNCgl7DQoJCXN0YXRpYyBzdGQ6Om9wdGlvbmFsPHJhZ2U6OnJsU2Vzc2lvbkluZm8+IHNlc3Npb25fdG9fam9pbjsNCgkJc3RhdGljIGJvb2wgZW5zdXJlX25hdGl2ZV9ob29rX2luaXRpYWxpemVkID0gKFtdIHsNCgkJCU5hdGl2ZUhvb2tzOjpBZGRIb29rKCJtYWludHJhbnNpdGlvbiJfSiwgTmF0aXZlSW5kZXg6Ok5FVFdPUktfU0VTU0lPTl9IT1NULCBbXShyYWdlOjpzY3JOYXRpdmVDYWxsQ29udGV4dCogY3R4KSB7DQoJCQkJaWYgKHNlc3Npb25fdG9fam9pbikNCgkJCQl7DQoJCQkJCWlmICghUG9pbnRlcnMuSm9pblNlc3Npb25CeUluZm8oKlBvaW50ZXJzLk5ldHdvcmtTZXNzaW9uLCAmKnNlc3Npb25fdG9fam9pbiwgMSwgMSB8IDIsIG51bGxwdHIsIDApKQ0KCQkJCQl7DQoJCQkJCQlOb3RpZmljYXRpb25zOjpTaG93KCJKb2luZXIiLCAiRmFpbGVkIHRvIGpvaW4gc2Vzc2lvbiIsIE5vdGlmaWNhdGlvblR5cGU6OkVycm9yKTsNCgkJCQkJCU5hdGl2ZUludm9rZXI6OkdldE5hdGl2ZUhhbmRsZXIoTmF0aXZlSW5kZXg6Ok5FVFdPUktfU0VTU0lPTl9IT1NUKShjdHgpOw0KCQkJCQl9DQoJCQkJCWVsc2UNCgkJCQkJew0KCQkJCQkJY3R4LT5TZXRSZXR1cm5WYWx1ZShUUlVFKTsNCgkJCQkJfQ0KCQkJCQlzZXNzaW9uX3RvX2pvaW4gPSBzdGQ6Om51bGxvcHQ7DQoJCQkJfQ0KCQkJCWVsc2UNCgkJCQl7DQoJCQkJCU5hdGl2ZUludm9rZXI6OkdldE5hdGl2ZUhhbmRsZXIoTmF0aXZlSW5kZXg6Ok5FVFdPUktfU0VTU0lPTl9IT1NUKShjdHgpOw0KCQkJCX0NCgkJCX0pOw0KCQkJcmV0dXJuIHRydWU7DQoJCX0pKCk7DQoNCgkJaWYgKFNDUklQVDo6R0VUX05VTUJFUl9PRl9USFJFQURTX1JVTk5JTkdfVEhFX1NDUklQVF9XSVRIX1RISVNfSEFTSCgibWFpbnRyYW5zaXRpb24iX0opID4gMCB8fCBTVFJFQU1JTkc6OklTX1BMQVlFUl9TV0lUQ0hfSU5fUFJPR1JFU1MoKSkNCgkJew0KCQkJTm90aWZpY2F0aW9uczo6U2hvdygiSm9pbmVyIiwgIkFuIGV4aXN0aW5nIHRyYW5zaXRpb24gaXMgaW4gcHJvZ3Jlc3MiLCBOb3RpZmljYXRpb25UeXBlOjpFcnJvcik7DQoJCQlyZXR1cm47DQoJCX0NCg0KCQlzZXNzaW9uX3RvX2pvaW4gPSAqaW5mbzsNCgkJTGF1bmNoSm9pblR5cGUoSm9pblR5cGU6Ok5FV19QVUJMSUMpOw0KCX0NCg0KCXZvaWQgSm9pblJvY2tzdGFySWQoc3RkOjp1aW50NjRfdCBpZCkNCgl7DQoJCXJhZ2U6OnJsU2Vzc2lvbkJ5R2FtZXJUYXNrUmVzdWx0IHJlc3VsdDsNCgkJcmFnZTo6cmxUYXNrU3RhdHVzIHN0YXR1czsNCgkJcmFnZTo6cmxHYW1lckhhbmRsZSBoYW5kbGUoaWQpOw0KCQlib29sIHN1Y2Nlc3M7DQoNCgkJaWYgKFBvaW50ZXJzLkdldFNlc3Npb25CeUdhbWVySGFuZGxlKDAsICZoYW5kbGUsIDEsICZyZXN1bHQsIDEsICZzdWNjZXNzLCAmc3RhdHVzKSkNCgkJew0KCQkJd2hpbGUgKHN0YXR1cy5tX1N0YXR1cyA9PSAxKQ0KCQkJCVNjcmlwdE1ncjo6WWllbGQoKTsNCg0KCQkJaWYgKHN0YXR1cy5tX1N0YXR1cyA9PSAzICYmIHN1Y2Nlc3MpDQoJCQl7DQoJCQkJSm9pblNlc3Npb25JbmZvKCZyZXN1bHQubV9TZXNzaW9uSW5mbyk7DQoJCQl9DQoJCQllbHNlDQoJCQl7DQoJCQkJTm90aWZpY2F0aW9uczo6U2hvdygiSm9pbmVyIiwgIkZhaWxlZCB0byBnZXQgc2Vzc2lvbiBpbmZvIGJ5IFJJRCIsIE5vdGlmaWNhdGlvblR5cGU6OkVycm9yKTsNCgkJCQlyZXR1cm47DQoJCQl9DQoJCX0NCgkJZWxzZQ0KCQl7DQoJCQlOb3RpZmljYXRpb25zOjpTaG93KCJKb2luZXIiLCAiRmFpbGVkIHRvIGdldCBzZXNzaW9uIGluZm8gYnkgUklEIiwgTm90aWZpY2F0aW9uVHlwZTo6RXJyb3IpOw0KCQkJcmV0dXJuOw0KCQl9DQoJfQ0KDQoJc3RkOjpvcHRpb25hbDxzdGQ6OnVpbnQ2NF90PiBSZXNvbHZlUm9ja3N0YXJJZChzdGQ6OnN0cmluZ192aWV3IG5hbWUpDQoJew0KCQlpZiAoIVBvaW50ZXJzLkdldEF2YXRhcnMpDQoJCQlyZXR1cm4gc3RkOjpudWxsb3B0Ow0KDQoJCS8vIHRoZXNlIGFyZSBwcm9iYWJseSB0b28gbGFyZ2UgdG8ga2VlcCBvbiB0aGUgc3RhY2sNCgkJYXV0byByZXN1bHRzID0gc3RkOjptYWtlX3VuaXF1ZTxyYWdlOjpybEdldEF2YXRhcnNSZXN1bHRzPigpOw0KCQlhdXRvIHBsYXllcnMgPSBzdGQ6Om1ha2VfdW5pcXVlPHJhZ2U6OnJsR2V0QXZhdGFyc1BsYXllckxpc3Q+KCk7DQoNCgkJcmFnZTo6cmxHZXRBdmF0YXJzQ29udGV4dCBjb250ZXh0Ow0KDQoJCXN0cm5jcHkocGxheWVycy0+bV9QbGF5ZXJOYW1lc1swXSwgbmFtZS5kYXRhKCksIHNpemVvZihwbGF5ZXJzLT5tX1BsYXllck5hbWVzWzBdKSk7DQoJCXBsYXllcnMtPm1fTnVtRW50cmllcyA9IDE7DQoNCgkJY29udGV4dC5tX1R5cGUgPSByYWdlOjpybEdldEF2YXRhcnNDb250ZXh0OjpUeXBlOjpCWV9OSUNLTkFNRTsNCgkJY29udGV4dC5tX0F2YXRhclNpemUgPSByYWdlOjpybEdldEF2YXRhcnNDb250ZXh0OjpBdmF0YXJTaXplOjpTTUFMTDsgLy8gd2UgZG9uJ3QgbmVlZCB0aGUgYXZhdGFycywgYnV0IHlvdSBnb3R0YSBnaXZlIGl0IHNvbWV0aGluZw0KCQljb250ZXh0Lm1fUmVzdWx0ID0gcmVzdWx0cy5nZXQoKTsNCg0KCQlpZiAoUG9pbnRlcnMuR2V0QXZhdGFycygmY29udGV4dCwgcGxheWVycy5nZXQoKSkpDQoJCXsNCgkJCXdoaWxlIChjb250ZXh0Lm1fU3RhdHVzLm1fU3RhdHVzID09IDEpDQoJCQl7DQoJCQkJU2NyaXB0TWdyOjpZaWVsZCgpOw0KCQkJfQ0KDQoJCQlpZiAoY29udGV4dC5tX1N0YXR1cy5tX1N0YXR1cyA9PSAzICYmIHJlc3VsdHMtPm1fTnVtUmVzdWx0cyA9PSAxKQ0KCQkJew0KCQkJCXJldHVybiByZXN1bHRzLT5tX1Jlc3VsdHNbMF0ubV9Sb2Nrc3RhcklkOw0KCQkJfQ0KCQl9DQoNCgkJcmV0dXJuIHN0ZDo6bnVsbG9wdDsNCgl9DQp9
+#include "Network.hpp"
+#include "core/backend/ScriptMgr.hpp"
+#include "core/frontend/Notifications.hpp"
+#include "game/backend/NativeHooks.hpp"
+#include "game/gta/Natives.hpp"
+#include "game/gta/ScriptGlobal.hpp"
+#include "game/gta/ScriptFunction.hpp"
+#include "game/pointers/Pointers.hpp"
+#include "types/rage/atArray.hpp"
+#include "types/network/rlSessionInfo.hpp"
+#include "types/network/rlSessionByGamerHandleTaskResult.hpp"
+#include "types/network/rlTaskStatus.hpp"
+#include "types/socialclub/rlQueryAccountsResult.hpp"
+#include "types/socialclub/rlGetAvatarsContext.hpp"
+#include "types/socialclub/rlScTaskStatus.hpp"
+
+namespace YimMenu::Network
+{
+	void LaunchJoinType(JoinType to_launch)
+	{
+		static ScriptFunction sendToClouds("shop_controller"_J, ScriptPointer("SendToClouds", "2D 00 02 00 00 72 5D ? ? ? 72"));
+		static ScriptGlobal join_type_global(1575048);
+
+		sendToClouds.Call<void>();
+		*join_type_global.As<JoinType*>() = to_launch;
+	}
+
+	void JoinSessionInfo(rage::rlSessionInfo* info)
+	{
+		static std::optional<rage::rlSessionInfo> session_to_join;
+		static bool ensure_native_hook_initialized = ([] {
+			NativeHooks::AddHook("maintransition"_J, NativeIndex::NETWORK_SESSION_HOST, [](rage::scrNativeCallContext* ctx) {
+				if (session_to_join)
+				{
+					if (!Pointers.JoinSessionByInfo(*Pointers.NetworkSession, &*session_to_join, 1, 1 | 2, nullptr, 0))
+					{
+						Notifications::Show("Joiner", "Failed to join session", NotificationType::Error);
+						NativeInvoker::GetNativeHandler(NativeIndex::NETWORK_SESSION_HOST)(ctx);
+					}
+					else
+					{
+						ctx->SetReturnValue(TRUE);
+					}
+					session_to_join = std::nullopt;
+				}
+				else
+				{
+					NativeInvoker::GetNativeHandler(NativeIndex::NETWORK_SESSION_HOST)(ctx);
+				}
+			});
+			return true;
+		})();
+
+		if (SCRIPT::GET_NUMBER_OF_THREADS_RUNNING_THE_SCRIPT_WITH_THIS_HASH("maintransition"_J) > 0 || STREAMING::IS_PLAYER_SWITCH_IN_PROGRESS())
+		{
+			Notifications::Show("Joiner", "An existing transition is in progress", NotificationType::Error);
+			return;
+		}
+
+		session_to_join = *info;
+		LaunchJoinType(JoinType::NEW_PUBLIC);
+	}
+
+	void JoinRockstarId(std::uint64_t id)
+	{
+		rage::rlSessionByGamerTaskResult result;
+		rage::rlTaskStatus status;
+		rage::rlGamerHandle handle(id);
+		bool success;
+
+		if (Pointers.GetSessionByGamerHandle(0, &handle, 1, &result, 1, &success, &status))
+		{
+			while (status.m_Status == 1)
+				ScriptMgr::Yield();
+
+			if (status.m_Status == 3 && success)
+			{
+				JoinSessionInfo(&result.m_SessionInfo);
+			}
+			else
+			{
+				Notifications::Show("Joiner", "Failed to get session info by RID", NotificationType::Error);
+				return;
+			}
+		}
+		else
+		{
+			Notifications::Show("Joiner", "Failed to get session info by RID", NotificationType::Error);
+			return;
+		}
+	}
+
+	std::optional<std::uint64_t> ResolveRockstarId(std::string_view name)
+	{
+		if (!Pointers.GetAvatars)
+			return std::nullopt;
+
+		// these are probably too large to keep on the stack
+		auto results = std::make_unique<rage::rlGetAvatarsResults>();
+		auto players = std::make_unique<rage::rlGetAvatarsPlayerList>();
+
+		rage::rlGetAvatarsContext context;
+
+		strncpy(players->m_PlayerNames[0], name.data(), sizeof(players->m_PlayerNames[0]));
+		players->m_NumEntries = 1;
+
+		context.m_Type = rage::rlGetAvatarsContext::Type::BY_NICKNAME;
+		context.m_AvatarSize = rage::rlGetAvatarsContext::AvatarSize::SMALL; // we don't need the avatars, but you gotta give it something
+		context.m_Result = results.get();
+
+		if (Pointers.GetAvatars(&context, players.get()))
+		{
+			while (context.m_Status.m_Status == 1)
+			{
+				ScriptMgr::Yield();
+			}
+
+			if (context.m_Status.m_Status == 3 && results->m_NumResults == 1)
+			{
+				return results->m_Results[0].m_RockstarId;
+			}
+		}
+
+		return std::nullopt;
+	}
+}

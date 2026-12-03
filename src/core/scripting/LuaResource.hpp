@@ -1,1 +1,43 @@
-I3ByYWdtYSBvbmNlDQoNCm5hbWVzcGFjZSBZaW1NZW51DQp7DQoJY2xhc3MgTHVhUmVzb3VyY2UNCgl7DQoJCWludCBtX1R5cGU7DQoNCglwdWJsaWM6DQoJCWludCBHZXRUeXBlKCkgY29uc3QgeyByZXR1cm4gbV9UeXBlOyB9DQoJCXZvaWQgU2V0VHlwZShpbnQgdHlwZSkgeyBtX1R5cGUgPSB0eXBlOyB9DQoJCXZpcnR1YWwgdm9pZCBPbkVuYWJsZSgpIHt9OyAvLyBjYWxsZWQgZHVyaW5nIHJlc3VtZSBhbmQgYWxzbyBpbW1lZGlhdGVseSBhZnRlciBBZGRSZXNvdXJjZQ0KCQl2aXJ0dWFsIHZvaWQgT25EaXNhYmxlKCkge307IC8vIGNhbGxlZCBkdXJpbmcgcGF1c2UgYW5kIGJlZm9yZSB1bmxvYWQNCgl9Ow0KDQoJY2xhc3MgTHVhUmVzb3VyY2VUeXBlDQoJew0KCQlpbnQgbV9JbmRleHt9Ow0KCQlzdGQ6Om11dGV4IG1fTXV0ZXh7fTsNCg0KCQl2b2lkIFJlZ2lzdGVyKCk7DQoJcHVibGljOg0KCQlMdWFSZXNvdXJjZVR5cGUoKQ0KCQl7DQoJCQlSZWdpc3RlcigpOw0KCQl9DQoNCgkJdm9pZCBMb2NrKCkNCgkJew0KCQkJbV9NdXRleC5sb2NrKCk7DQoJCX0NCg0KCQl2b2lkIFVubG9jaygpDQoJCXsNCgkJCW1fTXV0ZXgudW5sb2NrKCk7DQoJCX0NCg0KCQlpbnQgR2V0SW5kZXgoKSBjb25zdA0KCQl7DQoJCQlyZXR1cm4gbV9JbmRleDsNCgkJfQ0KCX07DQp9
+#pragma once
+
+namespace YimMenu
+{
+	class LuaResource
+	{
+		int m_Type;
+
+	public:
+		int GetType() const { return m_Type; }
+		void SetType(int type) { m_Type = type; }
+		virtual void OnEnable() {}; // called during resume and also immediately after AddResource
+		virtual void OnDisable() {}; // called during pause and before unload
+	};
+
+	class LuaResourceType
+	{
+		int m_Index{};
+		std::mutex m_Mutex{};
+
+		void Register();
+	public:
+		LuaResourceType()
+		{
+			Register();
+		}
+
+		void Lock()
+		{
+			m_Mutex.lock();
+		}
+
+		void Unlock()
+		{
+			m_Mutex.unlock();
+		}
+
+		int GetIndex() const
+		{
+			return m_Index;
+		}
+	};
+}

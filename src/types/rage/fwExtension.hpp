@@ -1,1 +1,16 @@
-I3ByYWdtYSBvbmNlDQoNCiNpbmNsdWRlIDxjc3RkaW50Pg0KDQpuYW1lc3BhY2UgcmFnZQ0Kew0KCWNsYXNzIGZ3RXh0ZW5zaW9uDQoJew0KCXB1YmxpYzoNCgkJdmlydHVhbCB+ZndFeHRlbnNpb24oKSA9IGRlZmF1bHQ7DQoJCXZpcnR1YWwgdm9pZCB1bmtfMHgwOCgpID0gMDsNCgkJdmlydHVhbCB2b2lkIHVua18weDEwKCkgPSAwOw0KCQl2aXJ0dWFsIHVpbnQzMl90IEdldElkKCkgPSAwOw0KCX07IC8vU2l6ZTogMHgwMDA4DQoJc3RhdGljX2Fzc2VydChzaXplb2YoZndFeHRlbnNpb24pID09IDB4OCk7DQp9
+#pragma once
+
+#include <cstdint>
+
+namespace rage
+{
+	class fwExtension
+	{
+	public:
+		virtual ~fwExtension() = default;
+		virtual void unk_0x08() = 0;
+		virtual void unk_0x10() = 0;
+		virtual uint32_t GetId() = 0;
+	}; //Size: 0x0008
+	static_assert(sizeof(fwExtension) == 0x8);
+}
