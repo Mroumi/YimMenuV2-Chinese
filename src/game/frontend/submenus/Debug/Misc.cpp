@@ -27,7 +27,7 @@ namespace YimMenu::Submenus
 			ImGui::InputInt("interiorIndex", &interiorIndex);
 
 			static bool enterOwnerInterior = false;
-			ImGui::Checkbox("enterOwnerInterior", &enterOwnerInterior);
+			ImGui::Checkbox("进入所有者室内", &enterOwnerInterior);
 
 			if (ImGui::Button("执行传送"))
 			{

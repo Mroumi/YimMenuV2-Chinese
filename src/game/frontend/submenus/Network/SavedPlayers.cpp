@@ -130,16 +130,16 @@ namespace YimMenu::Submenus
 			if (g_SelectedPlayer->m_FetchedData)
 			{
 				auto& data = *g_SelectedPlayer->m_FetchedData;
-				ImGui::Text("Session Type: %s", FetchedPlayerData::GameStateToString(data.m_GameState).data());
-				ImGui::Text("Host of Session: %s", data.m_HostOfSession ? "Yes" : "No");
-				ImGui::Text("Is Spectating: %s", data.m_Spectating ? "Yes" : "No");
-				ImGui::Text("Is Job Lobby: %s", data.m_InTransition ? "Yes" : "No");
-				ImGui::Text("Host of Job Lobby: %s", data.m_HostOfTransition ? "Yes" : "No");
+				ImGui::Text("战局类型：%s", FetchedPlayerData::GameStateToString(data.m_GameState).data());
+				ImGui::Text("战局房主：%s", data.m_HostOfSession ? "Yes" : "No");
+				ImGui::Text("是否观战：%s", data.m_Spectating ? "Yes" : "No");
+				ImGui::Text("是否差事大厅：%s", data.m_InTransition ? "Yes" : "No");
+				ImGui::Text("差事大厅房主：%s", data.m_HostOfTransition ? "Yes" : "No");
 				if (data.m_MissionType != FetchedPlayerData::MissionType::NONE)
 				{
-					ImGui::Text("Mission Type: %s", FetchedPlayerData::MissionTypeToString(data.m_MissionType).data());
+					ImGui::Text("任务类型：%s", FetchedPlayerData::MissionTypeToString(data.m_MissionType).data());
 					if (data.m_MissionName)
-						ImGui::Text("Mission Name: %s", data.m_MissionName->data());
+						ImGui::Text("任务名称：%s", data.m_MissionName->data());
 					else
 						; // TODO: add fetch mission name
 				}
@@ -183,7 +183,7 @@ namespace YimMenu::Submenus
 		static char name_buf[24]{};
 
 		ImGui::SetNextItemWidth(180.0f);
-		ImGui::InputText("Username", name_buf, sizeof(name_buf));
+		ImGui::InputText("用户名", name_buf, sizeof(name_buf));
 		ImGui::SameLine();
 		if (ImGui::Button("添加"))
 			FiberPool::Push([] {

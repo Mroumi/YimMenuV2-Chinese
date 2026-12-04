@@ -32,9 +32,9 @@ namespace YimMenu::Submenus
 			static char name_buf[24]{};
 
 			ImGui::SetNextItemWidth(150.0f);
-			ImGui::InputText("Username", name_buf, sizeof(name_buf));
+			ImGui::InputText("用户名", name_buf, sizeof(name_buf));
 			ImGui::SameLine();
-			if (ImGui::Button("Join##username"))
+			if (ImGui::Button("加入##username"))
 				FiberPool::Push([] {
 					auto rid = YimMenu::Network::ResolveRockstarId(name_buf);
 					if (rid)
@@ -50,7 +50,7 @@ namespace YimMenu::Submenus
 			ImGui::SetNextItemWidth(150.0f);
 			ImGui::InputScalar("Rockstar Id", ImGuiDataType_U64, &rockstar_id);
 			ImGui::SameLine();
-			if (ImGui::Button("Join##rid"))
+			if (ImGui::Button("加入##rid"))
 				FiberPool::Push([] {
 					YimMenu::Network::JoinRockstarId(rockstar_id);
 				});

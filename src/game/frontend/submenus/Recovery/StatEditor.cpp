@@ -475,9 +475,9 @@ namespace YimMenu::Submenus
 	{
 		ImGui::SetNextItemWidth(150.f);
 		if (info.m_IsBoolStat)
-			return ImGui::Checkbox("Value##packed", &value.m_AsBool);
+			return ImGui::Checkbox("值##packed", &value.m_AsBool);
 		else
-			return ImGui::InputScalar("Value##packed", ImGuiDataType_U8, &value.m_AsInt);
+			return ImGui::InputScalar("值##packed", ImGuiDataType_U8, &value.m_AsInt);
 	}
 
 	std::shared_ptr<Category> BuildStatEditorMenu()
@@ -508,7 +508,7 @@ namespace YimMenu::Submenus
 				return ImGui::TextDisabled("Stat not found");
 			else if (current_info.m_Normalized)
 			{
-				ImGui::Text("Normalized name to: %s", current_info.m_Name.data());
+				ImGui::Text("规范化名称：%s", current_info.m_Name.data());
 			}
 
 			bool can_edit = RenderStatEditor(value, current_info.m_Data);
@@ -554,10 +554,10 @@ namespace YimMenu::Submenus
 
 			RenderPackedStatEditor(value, current_info);
 
-			if (ImGui::Button("Refresh##packed"))
+			if (ImGui::Button("刷新##packed"))
 				ReadPackedStat(value, current_info);
 			ImGui::SameLine();
-			if (ImGui::Button("Write##packed"))
+			if (ImGui::Button("写入##packed"))
 				FiberPool::Push([] {
 					WritePackedStat(value, current_info);
 				});
@@ -577,7 +577,7 @@ namespace YimMenu::Submenus
 			ImGui::SetNextItemWidth(150.f);
 			ImGui::InputScalar("Value##packed_range", ImGuiDataType_U8, &value);
 			ImGui::SameLine();
-			if (ImGui::Button("Write##packed_range"))
+			if (ImGui::Button("写入##packed_range"))
 				FiberPool::Push([] {
 					WritePackedStatRange(start, end, value);
 				});

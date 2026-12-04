@@ -125,7 +125,7 @@ namespace YimMenu
 				ImGui::SetNextItemWidth(300.f);
 				if (ImGui::BeginCombo("", folder.empty() ? "Root" : folder.c_str()))
 				{
-					if (ImGui::Selectable("Root", folder == ""))
+					if (ImGui::Selectable("根目录", folder == ""))
 					{
 						folder.clear();
 						FiberPool::Push([this] {
@@ -198,13 +198,13 @@ namespace YimMenu
 		{
 			ImGui::BeginGroup();
 			{
-				if (ImGui::Button("Refresh list"))
+				if (ImGui::Button("刷新列表"))
 					FiberPool::Push([this] {
 						Outfit::OutfitEditor::RefreshList(folder, folders, files);
 					});
 				ImGui::Spacing();
 				static bool applyHair = false;
-				ImGui::Checkbox("Apply hair", &applyHair);
+				ImGui::Checkbox("应用发型", &applyHair);
 				ImGui::Spacing();
 				if (ImGui::Button("应用所选服装"))
 					FiberPool::Push([this] {

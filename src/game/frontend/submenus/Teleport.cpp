@@ -25,7 +25,7 @@ namespace YimMenu::Submenus
 
 		if (ImGui::BeginPopupModal("##deletelocation", nullptr, ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_NoResize | ImGuiWindowFlags_NoMove))
 		{
-			ImGui::Text("Are you sure you want to delete %s?", locationToDelete.name.data());
+			ImGui::Text("确定要删除 %s 吗？", locationToDelete.name.data());
 
 			ImGui::Spacing();
 
@@ -86,7 +86,7 @@ namespace YimMenu::Submenus
 
 		ImGui::Separator();
 
-		ImGui::Text("Double click to teleport\nShift click to delete");
+		ImGui::Text("双击传送\nShift 点击删除");
 
 		ImGui::Spacing();
 
@@ -151,7 +151,7 @@ namespace YimMenu::Submenus
 						ImGui::BeginTooltip();
 						if (l.name.length() > 27)
 							ImGui::Text("%s", l.name.data());
-						ImGui::Text("Distance: %f", GetDistanceFromLocation(l));
+						ImGui::Text("距离：%f", GetDistanceFromLocation(l));
 						ImGui::EndTooltip();
 					}
 				}

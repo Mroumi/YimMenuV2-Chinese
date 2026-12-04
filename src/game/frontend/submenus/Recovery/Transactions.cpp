@@ -515,7 +515,7 @@ namespace YimMenu::Submenus
 			if (!NETSHOPPING::NET_GAMESERVER_CATALOG_IS_VALID())
 				return ImGui::TextDisabled("Catalog not loaded yet");
 
-			ImGui::Text("Warning: You are solely responsible for what you do with this tool. If you don't know what you're doing, you'll likely get banned");
+			ImGui::Text("警告：你对自己使用此工具的行为负全部责任。如果你不确定自己在做什么，很可能会被封号");
 
 			static TransactionInfo info{};
 			bool txn_valid{true};

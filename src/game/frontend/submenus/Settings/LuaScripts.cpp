@@ -42,7 +42,7 @@ namespace YimMenu::Submenus
 		menu->AddItem(std::make_unique<ImGuiItem>([] {
 			ImGui::BeginGroup();
 			const float height = 15 * ImGui::GetTextLineHeightWithSpacing();
-			ImGui::TextUnformatted("Enabled");
+			ImGui::TextUnformatted("已启用");
 			if (ImGui::BeginListBox("##enabledluascripts", {300.f, height}))
 			{
 				LuaManager::ForAllLoadedScripts([](std::shared_ptr<LuaScript>& script) {
@@ -54,7 +54,7 @@ namespace YimMenu::Submenus
 			ImGui::EndGroup();
 			ImGui::SameLine();
 			ImGui::BeginGroup();
-			ImGui::TextUnformatted("Disabled");
+			ImGui::TextUnformatted("已禁用");
 			if (ImGui::BeginListBox("##disabledluascripts", {300.f, height}))
 			{
 				static std::optional<std::string> loadingScript;

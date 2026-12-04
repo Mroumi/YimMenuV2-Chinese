@@ -67,7 +67,7 @@ namespace YimMenu::Submenus
 			auto folder_display = folder.empty() ? "Root" : folder.c_str();
 			if (ImGui::BeginCombo("Folder", folder_display))
 			{
-				if (ImGui::Selectable("Root", folder == ""))
+				if (ImGui::Selectable("根目录", folder == ""))
 				{
 					folder.clear();
 					FiberPool::Push([] {
@@ -140,7 +140,7 @@ namespace YimMenu::Submenus
 				ImGui::OpenPopup("##spawncarmodel2");
 			if (ImGui::BeginPopupModal("##spawncarmodel2", nullptr, ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_NoMove))
 			{
-				ImGui::Text("Are you sure you want to spawn %s", file.c_str());
+				ImGui::Text("确定要生成 %s 吗？", file.c_str());
 				ImGui::Spacing();
 				if (ImGui::Button("是"))
 				{

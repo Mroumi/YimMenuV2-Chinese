@@ -199,12 +199,12 @@ namespace YimMenu::Submenus
 			ImGui::BeginGroup();
 			ImGui::BulletText("Ctrl+Click to set player model");
 			ImGui::Checkbox("无敌", &invincible);
-			ImGui::Checkbox("Spawn Dead", &spawnDead);
-			ImGui::Checkbox("Spawn As Bodyguard", &spawnAsBodyguard);
-			ImGui::Checkbox("Spawn As Cop", &spawnAsCop);
-			ImGui::Checkbox("Spawn In My Vehicle", &spawnInMyVehicle);
+			ImGui::Checkbox("生成已死亡", &spawnDead);
+			ImGui::Checkbox("生成为保镖", &spawnAsBodyguard);
+			ImGui::Checkbox("生成为警察", &spawnAsCop);
+			ImGui::Checkbox("生成到我的载具", &spawnInMyVehicle);
 			ImGui::Checkbox("给予所有武器", &giveAllWeapons);
-			ImGui::Checkbox("Spawn As Prostitute", &spawnAsProstitute);
+			ImGui::Checkbox("生成为妓女", &spawnAsProstitute);
 			ImGui::Checkbox("随机服装", &randomizeOutfit);
 			ImGui::Checkbox("标记行人", &blipPed);
 			if (ImGui::Button("全部移除"))

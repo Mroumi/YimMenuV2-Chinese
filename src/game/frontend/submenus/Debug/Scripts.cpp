@@ -182,11 +182,11 @@ namespace YimMenu::Submenus
 
 			if (curThread->m_Context.m_State == rage::scrThread::State::KILLED)
 			{
-				ImGui::Text("Exit Reason: %s", curThread->m_ErrorMessage);
+				ImGui::Text("退出原因：%s", curThread->m_ErrorMessage);
 			}
 			else
 			{
-				if (ImGui::Button("Kill"))
+				if (ImGui::Button("终止"))
 				{
 					curThread->Kill();
 					curThread->m_Context.m_State = rage::scrThread::State::KILLED;
@@ -214,7 +214,7 @@ namespace YimMenu::Submenus
 					{
 						if (auto host = netComponent->GetHost())
 						{
-							ImGui::Text("Host: %s", host->GetName());
+							ImGui::Text("房主：%s", host->GetName());
 						}
 						ImGui::SameLine();
 						ImGui::BeginDisabled(netComponent->IsLocalPlayerHost());
@@ -227,19 +227,19 @@ namespace YimMenu::Submenus
 						ImGui::EndDisabled();
 					}
 					ImGui::BeginGroup();
-					ImGui::Text("Thread ID: %d", curThread->m_Context.m_ThreadId);
-					ImGui::Text("Stack Size: %d", curThread->m_Context.m_StackSize);
-					ImGui::Text("Stack Pointer: 0x%X", curThread->m_Context.m_StackPointer);
-					ImGui::Text("Program Counter: 0x%X", curThread->m_Context.m_ProgramCounter); // This is not really accurate (always points to the WAIT)
-					ImGui::Text("Code Size: %d", curProgram->m_CodeSize);
+					ImGui::Text("线程 ID：%d", curThread->m_Context.m_ThreadId);
+					ImGui::Text("栈大小：%d", curThread->m_Context.m_StackSize);
+					ImGui::Text("栈指针：0x%X", curThread->m_Context.m_StackPointer);
+					ImGui::Text("程序计数器：0x%X", curThread->m_Context.m_ProgramCounter); // This is not really accurate (always points to the WAIT)
+					ImGui::Text("代码大小：%d", curProgram->m_CodeSize);
 					ImGui::EndGroup();
 					ImGui::SameLine();
 					ImGui::BeginGroup();
-					ImGui::Text("Arg Count: %d", curProgram->m_ArgCount);
-					ImGui::Text("Local Count: %d", curProgram->m_LocalCount);
-					ImGui::Text("Global Count: %d", curProgram->m_GlobalCount);
-					ImGui::Text("Native Count: %d", curProgram->m_NativeCount);
-					ImGui::Text("String Count: %d", curProgram->m_StringsCount);
+					ImGui::Text("参数数量：%d", curProgram->m_ArgCount);
+					ImGui::Text("本地数量：%d", curProgram->m_LocalCount);
+					ImGui::Text("全局数量：%d", curProgram->m_GlobalCount);
+					ImGui::Text("原生函数数量：%d", curProgram->m_NativeCount);
+					ImGui::Text("字符串数量：%d", curProgram->m_StringsCount);
 					ImGui::EndGroup();
 					ImGui::TreePop();
 				}
@@ -300,7 +300,7 @@ namespace YimMenu::Submenus
 			}
 			for (int i = 0; i < argCount; i++)
 			{
-				ImGui::Text("Arg[%d]", i);
+				ImGui::Text("参数[%d]", i);
 				ImGui::SameLine();
 				ImGui::PushID(i);
 				ImGui::InputScalar("##arg", ImGuiDataType_S64, &args[i]);
